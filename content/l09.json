@@ -21,7 +21,11 @@
       ],
       "exemplo": "Autor publica e vende livros que negam o Holocausto e pregam ódio aos judeus. Para o STF, é racismo (judeus como grupo atingido por preconceito de raça em sentido social), crime imprescritível.",
       "juris": [
-        {"t": "STF, HC 82.424/RS (caso Ellwanger, 2003): publicar e comerciar obras antissemitas configura racismo, imprescritível; a liberdade de expressão não protege a incitação ao racismo.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STF, HC 82.424/RS (caso Ellwanger, 2003): publicar e comerciar obras antissemitas configura racismo, imprescritível; a liberdade de expressão não protege a incitação ao racismo.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "Imprescritibilidade e inafiançabilidade não impedem liberdade provisória sem fiança. O que a CF veda é a fiança, não a liberdade."
     },
@@ -45,7 +49,11 @@
       ],
       "exemplo": "Em uma discussão de trânsito, A chama B de macaco por causa da cor da pele dele. É injúria racial (art. 2º-A): ofensa à honra de pessoa determinada, imprescritível, pena de 2 a 5 anos. Se A e um amigo ofendem juntos, a pena aumenta de metade.",
       "juris": [
-        {"t": "STF, HC 154.248/DF (2021): a injúria racial, espécie do gênero racismo, é imprescritível.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STF, HC 154.248/DF (2021): a injúria racial, espécie do gênero racismo, é imprescritível.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "A pegadinha clássica é dizer que a injúria racial ainda está no art. 140, § 3º, do CP, ou que depende de representação. As duas afirmações estão erradas desde 2023. Outra: incluir religião no art. 2º-A."
     },
@@ -70,7 +78,11 @@
       ],
       "exemplo": "Um influenciador grava vídeo dizendo que pessoas de determinada etnia devem ser expulsas da cidade e publica em rede social. É o art. 20, § 2º: reclusão de 2 a 5 anos. O juiz pode mandar retirar o vídeo do ar antes mesmo de instaurado o inquérito.",
       "juris": [
-        {"t": "STJ, CC 102.454/RJ: no racismo praticado pela internet, o crime se consuma no local de onde partiram as manifestações; mensagens na mesma comunidade virtual, com o mesmo modo de agir, justificam a reunião dos processos por conexão probatória. Confira o acórdão.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "STJ, CC 102.454/RJ: no racismo praticado pela internet, o crime se consuma no local de onde partiram as manifestações; mensagens na mesma comunidade virtual, com o mesmo modo de agir, justificam a reunião dos processos por conexão probatória. Confira o acórdão.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "Não troque as faixas: o caput é 1 a 3 anos; os §§ 1º, 2º e 2º-A sobem para 2 a 5. O § 2º-B (culto religioso) volta para a pena do caput."
     },
@@ -173,117 +185,637 @@
       ],
       "exemplo": "Dono de bar se recusa a atender casal homoafetivo por causa da orientação sexual. Pela tese da ADO 26, o fato se enquadra no art. 8º da Lei 7.716 (bares e restaurantes): reclusão de 1 a 3 anos.",
       "juris": [
-        {"t": "STF, ADO 26/DF e MI 4.733/DF (13/06/2019): até que sobrevenha lei, as condutas homofóbicas e transfóbicas se ajustam aos tipos da Lei 7.716/1989 e, no homicídio doloso, configuram motivo torpe; ressalvada a liberdade religiosa, salvo discurso de ódio.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STF, ADO 26/DF e MI 4.733/DF (13/06/2019): até que sobrevenha lei, as condutas homofóbicas e transfóbicas se ajustam aos tipos da Lei 7.716/1989 e, no homicídio doloso, configuram motivo torpe; ressalvada a liberdade religiosa, salvo discurso de ódio.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "Se a questão disser que a Lei 7.716 prevê expressamente orientação sexual no art. 1º, está errada. A proteção existe, mas por interpretação do STF."
+    },
+    {
+      "titulo": "O. Crimes de preconceito: racismo, injúria racial e exemplos",
+      "texto": [
+        "A Lei 7.716/1989 pune crimes de preconceito de raça, cor, etnia, religião ou procedência nacional. O STF entende que o racismo é imprescritível e inafiançável. A injúria racial foi incluída no art. 2º-A, pela Lei 14.532/2023."
+      ],
+      "itens": [
+        "Recusar atendimento em loja por causa da cor da pele: crime do art. 5º.",
+        "Injúria racial: chamar alguém de forma ofensiva por raça, art. 2º-A.",
+        "Racismo: discriminação que atinge toda uma coletividade."
+      ],
+      "exemplo": "Lojista que recusa a venda a cliente negro pratica crime do art. 5º da Lei 7.716/1989.",
+      "atencao": "Pegadinha: a banca diz que injúria racial é crime contra a honra comum. Após a Lei 14.532/2023, é tratada com as regras de racismo."
     }
   ],
   "mnem": [],
   "quadros": [
-    {"titulo": "Mapa das penas da Lei 7.716", "cor": "azul", "linhas": ["Art. 20, caput, e arts. 5º, 8º a 12: [[1 a 3 anos]]", "Arts. 13 e 14 (Forças Armadas, casamento): [[2 a 4 anos]]", "Arts. 2º-A, 3º, 4º e 20, §§ 1º, 2º e 2º-A: 2 a 5 anos", "Arts. 6º e 7º (escola e hotel): [[3 a 5 anos]]", "Art. 4º, § 2º (anúncio com aparência racial): multa e serviços à comunidade"], "caiEmProva": "As bancas trocam a pena do hotel (3 a 5) pela do comércio (1 a 3)."},
-    {"titulo": "Racismo × injúria racial", "cor": "vermelho", "linhas": ["Racismo: atinge o [[grupo]] (coletividade)", "Injúria racial: ofende [[pessoa determinada]]", "Ambos: Lei 7.716, imprescritíveis e inafiançáveis", "Ambos: ação pública incondicionada", "Injúria racial: 2 a 5 anos; art. 20, caput: 1 a 3 anos"], "caiEmProva": "Afirmar que injúria racial prescreve ou depende de representação é sempre errado."},
-    {"titulo": "Onde está cada injúria qualificada hoje", "cor": "roxo", "linhas": ["Raça, cor, etnia, procedência nacional: [[Lei 7.716, art. 2º-A]]", "Religião: [[CP, art. 140, § 3º]]", "Pessoa idosa ou com deficiência: CP, art. 140, § 3º", "Pena do CP, § 3º: reclusão de 1 a 3 anos e multa", "Pena do art. 2º-A: reclusão de 2 a 5 anos e multa"], "caiEmProva": "Injúria por motivo religioso não migrou para a Lei 7.716."},
-    {"titulo": "Formas qualificadas do art. 20", "cor": "laranja", "linhas": ["§ 1º: cruz suástica ou gamada para divulgar o [[nazismo]]", "§ 2º: mídia, redes sociais, internet, publicação", "§ 2º-A: atividades esportivas, religiosas, artísticas ou culturais", "Todas: reclusão de [[2 a 5 anos]] e multa", "§ 2º-A soma proibição de frequência por [[3 anos]]", "§ 2º-B (impedir culto): pena do caput"], "caiEmProva": "Torcedor racista no estádio: § 2º-A, com proibição de frequentar estádios."},
-    {"titulo": "Frações de aumento na lei", "cor": "verde", "linhas": ["Injúria racial em concurso de 2+ pessoas: [[metade]]", "Escola contra menor de 18: [[1/3]]", "Descontração ou recreação (20-A): 1/3 até a metade", "Funcionário público (20-B): 1/3 até a metade", "20-A: todos os crimes; 20-B: só [[arts. 2º-A e 20]]"], "caiEmProva": "Troca de alcance entre 20-A e 20-B."},
-    {"titulo": "Medidas do art. 20, §§ 3º e 4º", "cor": "azul", "linhas": ["Cabem no crime do § 2º (mídia e internet)", "Quem decreta: o juiz, ouvido o MP ou a pedido dele", "Momento: [[ainda antes do inquérito]]", "Recolhimento ou busca e apreensão do material", "Cessação de transmissões; interdição de páginas", "Destruição do material: após o [[trânsito em julgado]]"], "caiEmProva": "Destruição do material como medida cautelar: errado, é efeito da condenação."},
-    {"titulo": "Efeitos da condenação", "cor": "vermelho", "linhas": ["Perda do [[cargo ou função pública]]", "Suspensão do estabelecimento por até [[3 meses]]", "Não automáticos: declaração motivada na sentença", "Art. 17: vetado"], "caiEmProva": "Perda automática do cargo é a pegadinha recorrente."},
-    {"titulo": "Exigências de local nos crimes de acesso", "cor": "roxo", "linhas": ["Arts. 8º e 9º: local [[aberto ao público]]", "Art. 11: entradas sociais e elevadores de edifícios", "Art. 12: transporte [[público ou concedido]]", "Art. 3º: cargo da administração direta, indireta e concessionárias", "Art. 4º: emprego em empresa privada"], "caiEmProva": "Clube fechado e sem abertura ao público não se encaixa no art. 9º."}
+    {
+      "titulo": "Mapa das penas da Lei 7.716",
+      "cor": "azul",
+      "linhas": [
+        "Art. 20, caput, e arts. 5º, 8º a 12: [[1 a 3 anos]]",
+        "Arts. 13 e 14 (Forças Armadas, casamento): [[2 a 4 anos]]",
+        "Arts. 2º-A, 3º, 4º e 20, §§ 1º, 2º e 2º-A: 2 a 5 anos",
+        "Arts. 6º e 7º (escola e hotel): [[3 a 5 anos]]",
+        "Art. 4º, § 2º (anúncio com aparência racial): multa e serviços à comunidade"
+      ],
+      "caiEmProva": "As bancas trocam a pena do hotel (3 a 5) pela do comércio (1 a 3)."
+    },
+    {
+      "titulo": "Racismo × injúria racial",
+      "cor": "vermelho",
+      "linhas": [
+        "Racismo: atinge o [[grupo]] (coletividade)",
+        "Injúria racial: ofende [[pessoa determinada]]",
+        "Ambos: Lei 7.716, imprescritíveis e inafiançáveis",
+        "Ambos: ação pública incondicionada",
+        "Injúria racial: 2 a 5 anos; art. 20, caput: 1 a 3 anos"
+      ],
+      "caiEmProva": "Afirmar que injúria racial prescreve ou depende de representação é sempre errado."
+    },
+    {
+      "titulo": "Onde está cada injúria qualificada hoje",
+      "cor": "roxo",
+      "linhas": [
+        "Raça, cor, etnia, procedência nacional: [[Lei 7.716, art. 2º-A]]",
+        "Religião: [[CP, art. 140, § 3º]]",
+        "Pessoa idosa ou com deficiência: CP, art. 140, § 3º",
+        "Pena do CP, § 3º: reclusão de 1 a 3 anos e multa",
+        "Pena do art. 2º-A: reclusão de 2 a 5 anos e multa"
+      ],
+      "caiEmProva": "Injúria por motivo religioso não migrou para a Lei 7.716."
+    },
+    {
+      "titulo": "Formas qualificadas do art. 20",
+      "cor": "laranja",
+      "linhas": [
+        "§ 1º: cruz suástica ou gamada para divulgar o [[nazismo]]",
+        "§ 2º: mídia, redes sociais, internet, publicação",
+        "§ 2º-A: atividades esportivas, religiosas, artísticas ou culturais",
+        "Todas: reclusão de [[2 a 5 anos]] e multa",
+        "§ 2º-A soma proibição de frequência por [[3 anos]]",
+        "§ 2º-B (impedir culto): pena do caput"
+      ],
+      "caiEmProva": "Torcedor racista no estádio: § 2º-A, com proibição de frequentar estádios."
+    },
+    {
+      "titulo": "Frações de aumento na lei",
+      "cor": "verde",
+      "linhas": [
+        "Injúria racial em concurso de 2+ pessoas: [[metade]]",
+        "Escola contra menor de 18: [[1/3]]",
+        "Descontração ou recreação (20-A): 1/3 até a metade",
+        "Funcionário público (20-B): 1/3 até a metade",
+        "20-A: todos os crimes; 20-B: só [[arts. 2º-A e 20]]"
+      ],
+      "caiEmProva": "Troca de alcance entre 20-A e 20-B."
+    },
+    {
+      "titulo": "Medidas do art. 20, §§ 3º e 4º",
+      "cor": "azul",
+      "linhas": [
+        "Cabem no crime do § 2º (mídia e internet)",
+        "Quem decreta: o juiz, ouvido o MP ou a pedido dele",
+        "Momento: [[ainda antes do inquérito]]",
+        "Recolhimento ou busca e apreensão do material",
+        "Cessação de transmissões; interdição de páginas",
+        "Destruição do material: após o [[trânsito em julgado]]"
+      ],
+      "caiEmProva": "Destruição do material como medida cautelar: errado, é efeito da condenação."
+    },
+    {
+      "titulo": "Efeitos da condenação",
+      "cor": "vermelho",
+      "linhas": [
+        "Perda do [[cargo ou função pública]]",
+        "Suspensão do estabelecimento por até [[3 meses]]",
+        "Não automáticos: declaração motivada na sentença",
+        "Art. 17: vetado"
+      ],
+      "caiEmProva": "Perda automática do cargo é a pegadinha recorrente."
+    },
+    {
+      "titulo": "Exigências de local nos crimes de acesso",
+      "cor": "roxo",
+      "linhas": [
+        "Arts. 8º e 9º: local [[aberto ao público]]",
+        "Art. 11: entradas sociais e elevadores de edifícios",
+        "Art. 12: transporte [[público ou concedido]]",
+        "Art. 3º: cargo da administração direta, indireta e concessionárias",
+        "Art. 4º: emprego em empresa privada"
+      ],
+      "caiEmProva": "Clube fechado e sem abertura ao público não se encaixa no art. 9º."
+    }
   ],
   "prova": [
-    {"ponto": "Localização da injúria racial", "banca": "Ambas", "como": "Afirmam que a injúria racial continua no art. 140, § 3º, do CP. Desde a Lei 14.532/2023 ela está no art. 2º-A da Lei 7.716."},
-    {"ponto": "Ação penal e prescrição da injúria racial", "banca": "Cebraspe", "como": "Dizem que depende de representação ou que prescreve. É pública incondicionada e imprescritível."},
-    {"ponto": "Religião no art. 2º-A", "banca": "Cebraspe", "como": "Incluem religião entre os elementos da injúria do art. 2º-A. A injúria religiosa ficou no CP."},
-    {"ponto": "Penas do art. 20", "banca": "Ambas", "como": "Trocam a pena do caput (1 a 3) pela das formas qualificadas (2 a 5)."},
-    {"ponto": "Racismo em redes sociais", "banca": "Ambas", "como": "Caso concreto de postagem em rede social para enquadrar no art. 20, § 2º."},
-    {"ponto": "Racismo em estádio", "banca": "AOCP", "como": "Pedem a pena do § 2º-A e a proibição de frequência por 3 anos."},
-    {"ponto": "Medidas do § 3º", "banca": "Cebraspe", "como": "Dizem que só cabem após instaurado o inquérito ou que podem ser decretadas pelo delegado. É o juiz, ainda antes do inquérito."},
-    {"ponto": "Penas de escola e hotel", "banca": "AOCP", "como": "Alternativas com 1 a 3 anos para hospedagem; o correto é 3 a 5."},
-    {"ponto": "Aumento de 1/3 no art. 6º", "banca": "AOCP", "como": "Exigem saber que a recusa de matrícula de menor de 18 anos aumenta 1/3."},
-    {"ponto": "Efeitos da condenação", "banca": "Cebraspe", "como": "Afirmam que a perda do cargo é automática. O art. 18 exige declaração motivada."},
-    {"ponto": "Alcance do art. 20-B", "banca": "Cebraspe", "como": "Estendem o aumento do funcionário público a todos os crimes da lei."},
-    {"ponto": "Racismo recreativo", "banca": "Ambas", "como": "Piada ou contexto de diversão como causa de aumento (art. 20-A), não de exclusão."},
-    {"ponto": "ADO 26", "banca": "Ambas", "como": "Perguntam se homofobia é punida pela Lei 7.716 e se isso decorre de texto legal ou do STF."},
-    {"ponto": "Art. 4º, § 2º", "banca": "AOCP", "como": "Pedem a pena da exigência de aparência racial em anúncio: multa e serviços à comunidade."}
+    {
+      "ponto": "Localização da injúria racial",
+      "banca": "Ambas",
+      "como": "Afirmam que a injúria racial continua no art. 140, § 3º, do CP. Desde a Lei 14.532/2023 ela está no art. 2º-A da Lei 7.716."
+    },
+    {
+      "ponto": "Ação penal e prescrição da injúria racial",
+      "banca": "Cebraspe",
+      "como": "Dizem que depende de representação ou que prescreve. É pública incondicionada e imprescritível."
+    },
+    {
+      "ponto": "Religião no art. 2º-A",
+      "banca": "Cebraspe",
+      "como": "Incluem religião entre os elementos da injúria do art. 2º-A. A injúria religiosa ficou no CP."
+    },
+    {
+      "ponto": "Penas do art. 20",
+      "banca": "Ambas",
+      "como": "Trocam a pena do caput (1 a 3) pela das formas qualificadas (2 a 5)."
+    },
+    {
+      "ponto": "Racismo em redes sociais",
+      "banca": "Ambas",
+      "como": "Caso concreto de postagem em rede social para enquadrar no art. 20, § 2º."
+    },
+    {
+      "ponto": "Racismo em estádio",
+      "banca": "AOCP",
+      "como": "Pedem a pena do § 2º-A e a proibição de frequência por 3 anos."
+    },
+    {
+      "ponto": "Medidas do § 3º",
+      "banca": "Cebraspe",
+      "como": "Dizem que só cabem após instaurado o inquérito ou que podem ser decretadas pelo delegado. É o juiz, ainda antes do inquérito."
+    },
+    {
+      "ponto": "Penas de escola e hotel",
+      "banca": "AOCP",
+      "como": "Alternativas com 1 a 3 anos para hospedagem; o correto é 3 a 5."
+    },
+    {
+      "ponto": "Aumento de 1/3 no art. 6º",
+      "banca": "AOCP",
+      "como": "Exigem saber que a recusa de matrícula de menor de 18 anos aumenta 1/3."
+    },
+    {
+      "ponto": "Efeitos da condenação",
+      "banca": "Cebraspe",
+      "como": "Afirmam que a perda do cargo é automática. O art. 18 exige declaração motivada."
+    },
+    {
+      "ponto": "Alcance do art. 20-B",
+      "banca": "Cebraspe",
+      "como": "Estendem o aumento do funcionário público a todos os crimes da lei."
+    },
+    {
+      "ponto": "Racismo recreativo",
+      "banca": "Ambas",
+      "como": "Piada ou contexto de diversão como causa de aumento (art. 20-A), não de exclusão."
+    },
+    {
+      "ponto": "ADO 26",
+      "banca": "Ambas",
+      "como": "Perguntam se homofobia é punida pela Lei 7.716 e se isso decorre de texto legal ou do STF."
+    },
+    {
+      "ponto": "Art. 4º, § 2º",
+      "banca": "AOCP",
+      "como": "Pedem a pena da exigência de aparência racial em anúncio: multa e serviços à comunidade."
+    }
   ],
   "flash": [
-    {"f": "Quais as cinco motivações do art. 1º da Lei 7.716?", "v": "Raça, cor, etnia, religião e procedência nacional."},
-    {"f": "Injúria racial: artigo e pena.", "v": "Art. 2º-A da Lei 7.716 (Lei 14.532/2023): reclusão de 2 a 5 anos e multa."},
-    {"f": "Injúria racial cometida por duas pessoas juntas: qual o aumento?", "v": "Metade (art. 2º-A, parágrafo único)."},
-    {"f": "Injúria por motivo de religião: Lei 7.716 ou CP?", "v": "CP, art. 140, § 3º (reclusão de 1 a 3 anos e multa). O art. 2º-A só fala em raça, cor, etnia e procedência nacional."},
-    {"f": "Racismo × injúria racial: qual o critério de distinção?", "v": "Racismo atinge o grupo (coletividade); injúria racial ofende pessoa determinada. Hoje ambos estão na Lei 7.716 e são imprescritíveis."},
-    {"f": "A injúria racial depende de representação?", "v": "Não. Ação penal pública incondicionada."},
-    {"f": "Pena do art. 20, caput.", "v": "Reclusão de 1 a 3 anos e multa."},
-    {"f": "Art. 20, § 1º: qual conduta e qual pena?", "v": "Fabricar, comercializar, distribuir ou veicular símbolos com a cruz suástica ou gamada para divulgar o nazismo: reclusão de 2 a 5 anos e multa."},
-    {"f": "Postagem racista em rede social: qual dispositivo?", "v": "Art. 20, § 2º: reclusão de 2 a 5 anos e multa."},
-    {"f": "Torcedor incita discriminação racial no estádio: pena?", "v": "Art. 20, § 2º-A: reclusão de 2 a 5 anos e proibição de frequentar locais esportivos por 3 anos."},
-    {"f": "Grupo invade e impede culto de religião de matriz africana: qual dispositivo?", "v": "Art. 20, § 2º-B: penas do caput (1 a 3 anos), sem prejuízo da pena da violência."},
-    {"f": "Quem decreta a retirada de páginas racistas do ar (art. 20, § 3º) e quando?", "v": "O juiz, ouvido o MP ou a pedido dele, ainda antes do inquérito policial, sob pena de desobediência."},
-    {"f": "Quando ocorre a destruição do material racista apreendido?", "v": "Como efeito da condenação, após o trânsito em julgado (art. 20, § 4º)."},
-    {"f": "Impedir pessoa habilitada de assumir cargo público por racismo: artigo e pena.", "v": "Art. 3º: reclusão de 2 a 5 anos (mesma pena para quem obsta a promoção funcional)."},
-    {"f": "Negar emprego em empresa privada por cor: pena.", "v": "Art. 4º: reclusão de 2 a 5 anos."},
-    {"f": "Anúncio de vaga de recepcionista exige aparência de determinada raça: pena.", "v": "Art. 4º, § 2º: multa e prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial."},
-    {"f": "Escola recusa matrícula de criança por ser negra: pena.", "v": "Art. 6º: reclusão de 3 a 5 anos, agravada de 1/3 porque a vítima é menor de 18."},
-    {"f": "Hotel recusa hospedagem por preconceito de etnia: pena.", "v": "Art. 7º: reclusão de 3 a 5 anos."},
-    {"f": "Restaurante recusa atendimento por cor: artigo e pena.", "v": "Art. 8º: reclusão de 1 a 3 anos (local aberto ao público)."},
-    {"f": "Barbearia recusa cliente por cor: artigo e pena.", "v": "Art. 10: reclusão de 1 a 3 anos."},
-    {"f": "Síndico proíbe moradora negra de usar o elevador social: artigo.", "v": "Art. 11 (entradas sociais e elevadores): reclusão de 1 a 3 anos."},
-    {"f": "Motorista de ônibus impede o embarque de passageiro por etnia: artigo.", "v": "Art. 12 (transportes públicos ou concedidos): reclusão de 1 a 3 anos."},
-    {"f": "Penas dos arts. 13 (Forças Armadas) e 14 (casamento ou convivência).", "v": "Reclusão de 2 a 4 anos, nos dois."},
-    {"f": "Suspensão do estabelecimento particular como efeito da condenação: prazo máximo.", "v": "3 meses (art. 16)."},
-    {"f": "A perda do cargo pelo servidor condenado é automática?", "v": "Não. Os efeitos devem ser motivadamente declarados na sentença (art. 18)."},
-    {"f": "Art. 20-A: quando incide e qual o aumento?", "v": "Contexto ou intuito de descontração, diversão ou recreação: 1/3 até a metade, para todos os crimes da lei."},
-    {"f": "Art. 20-B: a quais crimes se aplica?", "v": "Só aos arts. 2º-A e 20, quando praticados por funcionário público no exercício das funções ou a pretexto de exercê-las: 1/3 até a metade."},
-    {"f": "O que o art. 20-C manda o juiz considerar discriminatório?", "v": "Atitude ou tratamento que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a pessoa ou grupo minoritário e que não se dispensaria a outros grupos."},
-    {"f": "Art. 20-D: qual a garantia da vítima?", "v": "Estar acompanhada de advogado ou defensor público em todos os atos processuais, cíveis e criminais."},
-    {"f": "Homofobia é punida pela Lei 7.716? Por quê?", "v": "Sim, por decisão do STF (ADO 26 e MI 4.733, 2019), como racismo social, até que o Congresso legisle. Não está no texto da lei."},
-    {"f": "Homicídio motivado por transfobia: qual a consequência segundo a ADO 26?", "v": "Configura motivo torpe (qualificadora do homicídio)."},
-    {"f": "Caso Ellwanger (HC 82.424): o que o STF decidiu?", "v": "Antissemitismo é racismo, pois raça é conceito político-social; o crime é imprescritível e a liberdade de expressão não protege a incitação."},
-    {"f": "Existe forma culposa de algum crime da Lei 7.716?", "v": "Não. Todos são dolosos."}
+    {
+      "f": "Quais as cinco motivações do art. 1º da Lei 7.716?",
+      "v": "Raça, cor, etnia, religião e procedência nacional."
+    },
+    {
+      "f": "Injúria racial: artigo e pena.",
+      "v": "Art. 2º-A da Lei 7.716 (Lei 14.532/2023): reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Injúria racial cometida por duas pessoas juntas: qual o aumento?",
+      "v": "Metade (art. 2º-A, parágrafo único)."
+    },
+    {
+      "f": "Injúria por motivo de religião: Lei 7.716 ou CP?",
+      "v": "CP, art. 140, § 3º (reclusão de 1 a 3 anos e multa). O art. 2º-A só fala em raça, cor, etnia e procedência nacional."
+    },
+    {
+      "f": "Racismo × injúria racial: qual o critério de distinção?",
+      "v": "Racismo atinge o grupo (coletividade); injúria racial ofende pessoa determinada. Hoje ambos estão na Lei 7.716 e são imprescritíveis."
+    },
+    {
+      "f": "A injúria racial depende de representação?",
+      "v": "Não. Ação penal pública incondicionada."
+    },
+    {
+      "f": "Pena do art. 20, caput.",
+      "v": "Reclusão de 1 a 3 anos e multa."
+    },
+    {
+      "f": "Art. 20, § 1º: qual conduta e qual pena?",
+      "v": "Fabricar, comercializar, distribuir ou veicular símbolos com a cruz suástica ou gamada para divulgar o nazismo: reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Postagem racista em rede social: qual dispositivo?",
+      "v": "Art. 20, § 2º: reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Torcedor incita discriminação racial no estádio: pena?",
+      "v": "Art. 20, § 2º-A: reclusão de 2 a 5 anos e proibição de frequentar locais esportivos por 3 anos."
+    },
+    {
+      "f": "Grupo invade e impede culto de religião de matriz africana: qual dispositivo?",
+      "v": "Art. 20, § 2º-B: penas do caput (1 a 3 anos), sem prejuízo da pena da violência."
+    },
+    {
+      "f": "Quem decreta a retirada de páginas racistas do ar (art. 20, § 3º) e quando?",
+      "v": "O juiz, ouvido o MP ou a pedido dele, ainda antes do inquérito policial, sob pena de desobediência."
+    },
+    {
+      "f": "Quando ocorre a destruição do material racista apreendido?",
+      "v": "Como efeito da condenação, após o trânsito em julgado (art. 20, § 4º)."
+    },
+    {
+      "f": "Impedir pessoa habilitada de assumir cargo público por racismo: artigo e pena.",
+      "v": "Art. 3º: reclusão de 2 a 5 anos (mesma pena para quem obsta a promoção funcional)."
+    },
+    {
+      "f": "Negar emprego em empresa privada por cor: pena.",
+      "v": "Art. 4º: reclusão de 2 a 5 anos."
+    },
+    {
+      "f": "Anúncio de vaga de recepcionista exige aparência de determinada raça: pena.",
+      "v": "Art. 4º, § 2º: multa e prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial."
+    },
+    {
+      "f": "Escola recusa matrícula de criança por ser negra: pena.",
+      "v": "Art. 6º: reclusão de 3 a 5 anos, agravada de 1/3 porque a vítima é menor de 18."
+    },
+    {
+      "f": "Hotel recusa hospedagem por preconceito de etnia: pena.",
+      "v": "Art. 7º: reclusão de 3 a 5 anos."
+    },
+    {
+      "f": "Restaurante recusa atendimento por cor: artigo e pena.",
+      "v": "Art. 8º: reclusão de 1 a 3 anos (local aberto ao público)."
+    },
+    {
+      "f": "Barbearia recusa cliente por cor: artigo e pena.",
+      "v": "Art. 10: reclusão de 1 a 3 anos."
+    },
+    {
+      "f": "Síndico proíbe moradora negra de usar o elevador social: artigo.",
+      "v": "Art. 11 (entradas sociais e elevadores): reclusão de 1 a 3 anos."
+    },
+    {
+      "f": "Motorista de ônibus impede o embarque de passageiro por etnia: artigo.",
+      "v": "Art. 12 (transportes públicos ou concedidos): reclusão de 1 a 3 anos."
+    },
+    {
+      "f": "Penas dos arts. 13 (Forças Armadas) e 14 (casamento ou convivência).",
+      "v": "Reclusão de 2 a 4 anos, nos dois."
+    },
+    {
+      "f": "Suspensão do estabelecimento particular como efeito da condenação: prazo máximo.",
+      "v": "3 meses (art. 16)."
+    },
+    {
+      "f": "A perda do cargo pelo servidor condenado é automática?",
+      "v": "Não. Os efeitos devem ser motivadamente declarados na sentença (art. 18)."
+    },
+    {
+      "f": "Art. 20-A: quando incide e qual o aumento?",
+      "v": "Contexto ou intuito de descontração, diversão ou recreação: 1/3 até a metade, para todos os crimes da lei."
+    },
+    {
+      "f": "Art. 20-B: a quais crimes se aplica?",
+      "v": "Só aos arts. 2º-A e 20, quando praticados por funcionário público no exercício das funções ou a pretexto de exercê-las: 1/3 até a metade."
+    },
+    {
+      "f": "O que o art. 20-C manda o juiz considerar discriminatório?",
+      "v": "Atitude ou tratamento que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a pessoa ou grupo minoritário e que não se dispensaria a outros grupos."
+    },
+    {
+      "f": "Art. 20-D: qual a garantia da vítima?",
+      "v": "Estar acompanhada de advogado ou defensor público em todos os atos processuais, cíveis e criminais."
+    },
+    {
+      "f": "Homofobia é punida pela Lei 7.716? Por quê?",
+      "v": "Sim, por decisão do STF (ADO 26 e MI 4.733, 2019), como racismo social, até que o Congresso legisle. Não está no texto da lei."
+    },
+    {
+      "f": "Homicídio motivado por transfobia: qual a consequência segundo a ADO 26?",
+      "v": "Configura motivo torpe (qualificadora do homicídio)."
+    },
+    {
+      "f": "Caso Ellwanger (HC 82.424): o que o STF decidiu?",
+      "v": "Antissemitismo é racismo, pois raça é conceito político-social; o crime é imprescritível e a liberdade de expressão não protege a incitação."
+    },
+    {
+      "f": "Existe forma culposa de algum crime da Lei 7.716?",
+      "v": "Não. Todos são dolosos."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos, em discussão no supermercado, chamou o caixa de macaco em razão da cor de sua pele. Nesse caso, Carlos responde pelo crime de injúria racial previsto na Lei 7.716/1989, de ação penal pública incondicionada.", "alternativas": [], "gabarito": "C", "comentario": "Ofensa à honra de pessoa determinada por elemento de cor é injúria racial, hoje no art. 2º-A da Lei 7.716 (Lei 14.532/2023). A ação é pública incondicionada e o crime é imprescritível."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A injúria consistente na utilização de elementos referentes a religião passou a ser tipificada no art. 2º-A da Lei 7.716/1989, com pena de reclusão de dois a cinco anos.", "alternativas": [], "gabarito": "E", "comentario": "O art. 2º-A fala em raça, cor, etnia ou procedência nacional. A injúria por religião, idade ou deficiência permanece no art. 140, § 3º, do CP, com reclusão de 1 a 3 anos e multa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se a injúria racial for cometida mediante concurso de duas ou mais pessoas, a pena será aumentada de metade.", "alternativas": [], "gabarito": "C", "comentario": "É o parágrafo único do art. 2º-A. A fração é fixa (metade), diferentemente das majorantes dos arts. 20-A e 20-B (1/3 até a metade)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ana publicou, em rede social, texto incitando a discriminação contra nordestinos por sua procedência. A conduta se amolda ao caput do art. 20 da Lei 7.716/1989, punido com reclusão de um a três anos.", "alternativas": [], "gabarito": "E", "comentario": "A incitação por meio de rede social é a forma qualificada do art. 20, § 2º, com reclusão de 2 a 5 anos e multa. O caput (1 a 3 anos) é a forma simples."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Nos crimes do art. 20 praticados por meios de comunicação ou pela internet, o juiz pode determinar, ouvido o Ministério Público ou a pedido deste, a interdição das páginas na internet ainda antes do inquérito policial.", "alternativas": [], "gabarito": "C", "comentario": "Art. 20, § 3º, III. A medida pode ser determinada antes mesmo do inquérito, sob pena de desobediência."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A destruição do material racista apreendido pode ser determinada pelo juiz como medida cautelar, antes da sentença.", "alternativas": [], "gabarito": "E", "comentario": "A destruição é efeito da condenação e só ocorre após o trânsito em julgado (art. 20, § 4º). Antes disso cabem recolhimento, apreensão, cessação de transmissões e interdição de páginas."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um policial militar que, durante abordagem, ofende o abordado com termos racistas dirigidos a ele terá a pena da injúria racial aumentada de um terço até a metade.", "alternativas": [], "gabarito": "C", "comentario": "O art. 20-B aumenta de 1/3 até a metade as penas dos arts. 2º-A e 20 quando praticados por funcionário público no exercício das funções ou a pretexto de exercê-las."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A causa de aumento relativa ao funcionário público no exercício das funções aplica-se a todos os crimes previstos na Lei 7.716/1989.", "alternativas": [], "gabarito": "E", "comentario": "O art. 20-B restringe-se aos arts. 2º-A e 20. Quem alcança todos os crimes da lei é o art. 20-A (descontração, diversão ou recreação)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A perda do cargo público é efeito automático da condenação do servidor por crime previsto na Lei 7.716/1989.", "alternativas": [], "gabarito": "E", "comentario": "O art. 18 diz que os efeitos do art. 16 não são automáticos e devem ser motivadamente declarados na sentença."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A recusa de hospedagem em hotel por preconceito de raça é punida com reclusão de três a cinco anos, pena superior à prevista para a recusa de atendimento em restaurante.", "alternativas": [], "gabarito": "C", "comentario": "Art. 7º (hospedagem): 3 a 5 anos. Art. 8º (restaurantes e bares): 1 a 3 anos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STF, as condutas homofóbicas e transfóbicas se ajustam aos tipos penais da Lei 7.716/1989, por constituírem racismo em sua dimensão social, até que o Congresso Nacional edite lei específica.", "alternativas": [], "gabarito": "C", "comentario": "É a tese da ADO 26 e do MI 4.733 (2019). A proteção decorre da decisão do STF, não do texto do art. 1º."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Por expressa previsão do art. 1º da Lei 7.716/1989, são punidos os crimes resultantes de discriminação ou preconceito de orientação sexual.", "alternativas": [], "gabarito": "E", "comentario": "O art. 1º menciona raça, cor, etnia, religião e procedência nacional. A homofobia é alcançada por interpretação do STF (ADO 26)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Comete crime da Lei 7.716/1989 o dono de empresa que publica anúncio de emprego exigindo aparência própria de determinada etnia para vaga de auxiliar administrativo, ficando sujeito a multa e prestação de serviços à comunidade.", "alternativas": [], "gabarito": "C", "comentario": "Art. 4º, § 2º. A exigência não é justificada pela atividade; a pena é multa e prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Contar piada racista em um evento de humor, por ter contexto de diversão, afasta o dolo e torna atípica a conduta discriminatória.", "alternativas": [], "gabarito": "E", "comentario": "O contexto de descontração, diversão ou recreação é causa de aumento de 1/3 até a metade (art. 20-A), não excludente do crime."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a injúria racial, após a Lei 14.532/2023, assinale a alternativa correta.", "alternativas": ["A) Continua prevista no art. 140, § 3º, do Código Penal, com pena de reclusão de 1 a 3 anos.", "B) Passou ao art. 2º-A da Lei 7.716/1989, com pena de reclusão de 2 a 5 anos e multa.", "C) É crime de ação penal pública condicionada à representação.", "D) Abrange a ofensa em razão de religião, idade ou deficiência.", "E) Prescreve no prazo comum do Código Penal, por não ser espécie de racismo."], "gabarito": "B", "comentario": "B está correta (art. 2º-A). A está errada porque a injúria racial saiu do CP. C: a ação é incondicionada. D: religião, idade e deficiência ficaram no art. 140, § 3º, do CP. E: é imprescritível (STF, HC 154.248)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Durante partida de futebol, um torcedor passa a incitar, com cânticos, a discriminação contra pessoas de determinada cor. A pena prevista é:", "alternativas": ["A) reclusão de 1 a 3 anos e multa.", "B) detenção de 6 meses a 2 anos.", "C) reclusão de 2 a 5 anos e proibição de frequência, por 3 anos, a locais destinados a práticas esportivas.", "D) reclusão de 3 a 5 anos.", "E) multa e prestação de serviços à comunidade."], "gabarito": "C", "comentario": "É o art. 20, § 2º-A. A é a pena do caput. B não existe na lei (todos os crimes são de reclusão). D é a pena da escola e do hotel. E é a pena do art. 4º, § 2º."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta crime da Lei 7.716/1989 punido com reclusão de 3 a 5 anos.", "alternativas": ["A) Recusar atendimento em restaurante.", "B) Impedir acesso a elevador social.", "C) Impedir acesso ao serviço nas Forças Armadas.", "D) Recusar hospedagem em hotel.", "E) Negar emprego em empresa privada."], "gabarito": "D", "comentario": "Hospedagem (art. 7º) e matrícula escolar (art. 6º) têm 3 a 5 anos. Restaurante (A) e elevador (B): 1 a 3. Forças Armadas (C): 2 a 4. Emprego privado (E): 2 a 5."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto às causas de aumento da Lei 7.716/1989, é correto afirmar:", "alternativas": ["A) O art. 20-A aumenta a pena de metade quando o crime ocorre em contexto de recreação.", "B) O art. 20-B aplica-se a todos os crimes da lei praticados por funcionário público.", "C) A recusa de matrícula de aluno menor de 18 anos aumenta a pena de 1/3.", "D) O concurso de pessoas na injúria racial aumenta a pena de 1/3 até a metade.", "E) O contexto de diversão exclui a tipicidade da conduta."], "gabarito": "C", "comentario": "C reproduz o art. 6º, parágrafo único. A: a fração do 20-A é de 1/3 até a metade. B: o 20-B só alcança os arts. 2º-A e 20. D: o concurso aumenta de metade. E: a diversão aumenta a pena (art. 20-A)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre os efeitos da condenação pelos crimes da Lei 7.716/1989, assinale a correta.", "alternativas": ["A) A perda do cargo público decorre automaticamente da condenação.", "B) A suspensão do estabelecimento particular pode durar até 3 anos.", "C) Os efeitos devem ser motivadamente declarados na sentença.", "D) A lei não prevê efeitos específicos da condenação.", "E) A suspensão do estabelecimento é decretada pelo delegado de polícia."], "gabarito": "C", "comentario": "Art. 18: efeitos não automáticos, declarados motivadamente. A contraria o art. 18. B: o prazo é de até 3 meses. D: o art. 16 os prevê. E: só o juiz, na sentença."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação aos arts. 20-C e 20-D da Lei 7.716/1989, é correto afirmar:", "alternativas": ["A) A vítima deve estar acompanhada de advogado ou defensor público em todos os atos processuais, cíveis e criminais.", "B) A vítima só tem direito a advogado na fase judicial criminal.", "C) O art. 20-C cria novo tipo penal de constrangimento racial.", "D) O art. 20-C proíbe o juiz de considerar o medo causado à vítima.", "E) O art. 20-D aplica-se apenas à injúria racial."], "gabarito": "A", "comentario": "A reproduz o art. 20-D. B restringe indevidamente. C: o art. 20-C é regra de interpretação, não tipo penal. D: o medo está entre os critérios. E: o art. 20-D fala em vítima dos crimes de racismo em geral."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Fabricar e vender camisetas com a cruz suástica, para fins de divulgação do nazismo, configura:", "alternativas": ["A) fato atípico, protegido pela liberdade de expressão.", "B) art. 20, § 1º, com reclusão de 2 a 5 anos e multa.", "C) art. 20, caput, com reclusão de 1 a 3 anos.", "D) contravenção penal.", "E) art. 20, § 2º-B, com penas do caput."], "gabarito": "B", "comentario": "O § 1º do art. 20 pune expressamente fabricar e comercializar símbolos com a suástica para divulgar o nazismo. A: a liberdade de expressão não protege o discurso racista (HC 82.424). C é a forma simples. D: é crime. E trata de manifestações religiosas."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acerca da ADO 26, julgada pelo STF, assinale a alternativa correta.", "alternativas": ["A) O STF criou um novo tipo penal de homofobia, com pena própria.", "B) As condutas homofóbicas e transfóbicas passaram a se enquadrar nos tipos da Lei 7.716/1989, até que sobrevenha lei específica.", "C) A decisão proibiu a pregação religiosa contrária à homossexualidade em qualquer hipótese.", "D) No homicídio doloso, a motivação homofóbica é causa de diminuição de pena.", "E) A Lei 7.716/1989 foi alterada pelo Congresso para incluir orientação sexual no art. 1º."], "gabarito": "B", "comentario": "B é a tese. A: o STF não criou tipo, enquadrou nos existentes. C: a liberdade religiosa foi preservada, salvo discurso de ódio. D: é motivo torpe, qualificadora. E: não houve alteração legislativa."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Carlos, em discussão no supermercado, chamou o caixa de macaco em razão da cor de sua pele. Nesse caso, Carlos responde pelo crime de injúria racial previsto na Lei 7.716/1989, de ação penal pública incondicionada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Ofensa à honra de pessoa determinada por elemento de cor é injúria racial, hoje no art. 2º-A da Lei 7.716 (Lei 14.532/2023). A ação é pública incondicionada e o crime é imprescritível."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A injúria consistente na utilização de elementos referentes a religião passou a ser tipificada no art. 2º-A da Lei 7.716/1989, com pena de reclusão de dois a cinco anos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 2º-A fala em raça, cor, etnia ou procedência nacional. A injúria por religião, idade ou deficiência permanece no art. 140, § 3º, do CP, com reclusão de 1 a 3 anos e multa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se a injúria racial for cometida mediante concurso de duas ou mais pessoas, a pena será aumentada de metade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o parágrafo único do art. 2º-A. A fração é fixa (metade), diferentemente das majorantes dos arts. 20-A e 20-B (1/3 até a metade)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ana publicou, em rede social, texto incitando a discriminação contra nordestinos por sua procedência. A conduta se amolda ao caput do art. 20 da Lei 7.716/1989, punido com reclusão de um a três anos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A incitação por meio de rede social é a forma qualificada do art. 20, § 2º, com reclusão de 2 a 5 anos e multa. O caput (1 a 3 anos) é a forma simples."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nos crimes do art. 20 praticados por meios de comunicação ou pela internet, o juiz pode determinar, ouvido o Ministério Público ou a pedido deste, a interdição das páginas na internet ainda antes do inquérito policial.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 20, § 3º, III. A medida pode ser determinada antes mesmo do inquérito, sob pena de desobediência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A destruição do material racista apreendido pode ser determinada pelo juiz como medida cautelar, antes da sentença.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A destruição é efeito da condenação e só ocorre após o trânsito em julgado (art. 20, § 4º). Antes disso cabem recolhimento, apreensão, cessação de transmissões e interdição de páginas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um policial militar que, durante abordagem, ofende o abordado com termos racistas dirigidos a ele terá a pena da injúria racial aumentada de um terço até a metade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 20-B aumenta de 1/3 até a metade as penas dos arts. 2º-A e 20 quando praticados por funcionário público no exercício das funções ou a pretexto de exercê-las."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A causa de aumento relativa ao funcionário público no exercício das funções aplica-se a todos os crimes previstos na Lei 7.716/1989.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 20-B restringe-se aos arts. 2º-A e 20. Quem alcança todos os crimes da lei é o art. 20-A (descontração, diversão ou recreação)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A perda do cargo público é efeito automático da condenação do servidor por crime previsto na Lei 7.716/1989.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 18 diz que os efeitos do art. 16 não são automáticos e devem ser motivadamente declarados na sentença."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A recusa de hospedagem em hotel por preconceito de raça é punida com reclusão de três a cinco anos, pena superior à prevista para a recusa de atendimento em restaurante.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 7º (hospedagem): 3 a 5 anos. Art. 8º (restaurantes e bares): 1 a 3 anos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o STF, as condutas homofóbicas e transfóbicas se ajustam aos tipos penais da Lei 7.716/1989, por constituírem racismo em sua dimensão social, até que o Congresso Nacional edite lei específica.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a tese da ADO 26 e do MI 4.733 (2019). A proteção decorre da decisão do STF, não do texto do art. 1º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Por expressa previsão do art. 1º da Lei 7.716/1989, são punidos os crimes resultantes de discriminação ou preconceito de orientação sexual.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 1º menciona raça, cor, etnia, religião e procedência nacional. A homofobia é alcançada por interpretação do STF (ADO 26)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Comete crime da Lei 7.716/1989 o dono de empresa que publica anúncio de emprego exigindo aparência própria de determinada etnia para vaga de auxiliar administrativo, ficando sujeito a multa e prestação de serviços à comunidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 4º, § 2º. A exigência não é justificada pela atividade; a pena é multa e prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Contar piada racista em um evento de humor, por ter contexto de diversão, afasta o dolo e torna atípica a conduta discriminatória.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O contexto de descontração, diversão ou recreação é causa de aumento de 1/3 até a metade (art. 20-A), não excludente do crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a injúria racial, após a Lei 14.532/2023, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Continua prevista no art. 140, § 3º, do Código Penal, com pena de reclusão de 1 a 3 anos.",
+        "B) Passou ao art. 2º-A da Lei 7.716/1989, com pena de reclusão de 2 a 5 anos e multa.",
+        "C) É crime de ação penal pública condicionada à representação.",
+        "D) Abrange a ofensa em razão de religião, idade ou deficiência.",
+        "E) Prescreve no prazo comum do Código Penal, por não ser espécie de racismo."
+      ],
+      "gabarito": "B",
+      "comentario": "B está correta (art. 2º-A). A está errada porque a injúria racial saiu do CP. C: a ação é incondicionada. D: religião, idade e deficiência ficaram no art. 140, § 3º, do CP. E: é imprescritível (STF, HC 154.248)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Durante partida de futebol, um torcedor passa a incitar, com cânticos, a discriminação contra pessoas de determinada cor. A pena prevista é:",
+      "alternativas": [
+        "A) reclusão de 1 a 3 anos e multa.",
+        "B) detenção de 6 meses a 2 anos.",
+        "C) reclusão de 2 a 5 anos e proibição de frequência, por 3 anos, a locais destinados a práticas esportivas.",
+        "D) reclusão de 3 a 5 anos.",
+        "E) multa e prestação de serviços à comunidade."
+      ],
+      "gabarito": "C",
+      "comentario": "É o art. 20, § 2º-A. A é a pena do caput. B não existe na lei (todos os crimes são de reclusão). D é a pena da escola e do hotel. E é a pena do art. 4º, § 2º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta crime da Lei 7.716/1989 punido com reclusão de 3 a 5 anos.",
+      "alternativas": [
+        "A) Recusar atendimento em restaurante.",
+        "B) Impedir acesso a elevador social.",
+        "C) Impedir acesso ao serviço nas Forças Armadas.",
+        "D) Recusar hospedagem em hotel.",
+        "E) Negar emprego em empresa privada."
+      ],
+      "gabarito": "D",
+      "comentario": "Hospedagem (art. 7º) e matrícula escolar (art. 6º) têm 3 a 5 anos. Restaurante (A) e elevador (B): 1 a 3. Forças Armadas (C): 2 a 4. Emprego privado (E): 2 a 5."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto às causas de aumento da Lei 7.716/1989, é correto afirmar:",
+      "alternativas": [
+        "A) O art. 20-A aumenta a pena de metade quando o crime ocorre em contexto de recreação.",
+        "B) O art. 20-B aplica-se a todos os crimes da lei praticados por funcionário público.",
+        "C) A recusa de matrícula de aluno menor de 18 anos aumenta a pena de 1/3.",
+        "D) O concurso de pessoas na injúria racial aumenta a pena de 1/3 até a metade.",
+        "E) O contexto de diversão exclui a tipicidade da conduta."
+      ],
+      "gabarito": "C",
+      "comentario": "C reproduz o art. 6º, parágrafo único. A: a fração do 20-A é de 1/3 até a metade. B: o 20-B só alcança os arts. 2º-A e 20. D: o concurso aumenta de metade. E: a diversão aumenta a pena (art. 20-A)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre os efeitos da condenação pelos crimes da Lei 7.716/1989, assinale a correta.",
+      "alternativas": [
+        "A) A perda do cargo público decorre automaticamente da condenação.",
+        "B) A suspensão do estabelecimento particular pode durar até 3 anos.",
+        "C) Os efeitos devem ser motivadamente declarados na sentença.",
+        "D) A lei não prevê efeitos específicos da condenação.",
+        "E) A suspensão do estabelecimento é decretada pelo delegado de polícia."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 18: efeitos não automáticos, declarados motivadamente. A contraria o art. 18. B: o prazo é de até 3 meses. D: o art. 16 os prevê. E: só o juiz, na sentença."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação aos arts. 20-C e 20-D da Lei 7.716/1989, é correto afirmar:",
+      "alternativas": [
+        "A) A vítima deve estar acompanhada de advogado ou defensor público em todos os atos processuais, cíveis e criminais.",
+        "B) A vítima só tem direito a advogado na fase judicial criminal.",
+        "C) O art. 20-C cria novo tipo penal de constrangimento racial.",
+        "D) O art. 20-C proíbe o juiz de considerar o medo causado à vítima.",
+        "E) O art. 20-D aplica-se apenas à injúria racial."
+      ],
+      "gabarito": "A",
+      "comentario": "A reproduz o art. 20-D. B restringe indevidamente. C: o art. 20-C é regra de interpretação, não tipo penal. D: o medo está entre os critérios. E: o art. 20-D fala em vítima dos crimes de racismo em geral."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Fabricar e vender camisetas com a cruz suástica, para fins de divulgação do nazismo, configura:",
+      "alternativas": [
+        "A) fato atípico, protegido pela liberdade de expressão.",
+        "B) art. 20, § 1º, com reclusão de 2 a 5 anos e multa.",
+        "C) art. 20, caput, com reclusão de 1 a 3 anos.",
+        "D) contravenção penal.",
+        "E) art. 20, § 2º-B, com penas do caput."
+      ],
+      "gabarito": "B",
+      "comentario": "O § 1º do art. 20 pune expressamente fabricar e comercializar símbolos com a suástica para divulgar o nazismo. A: a liberdade de expressão não protege o discurso racista (HC 82.424). C é a forma simples. D: é crime. E trata de manifestações religiosas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Acerca da ADO 26, julgada pelo STF, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O STF criou um novo tipo penal de homofobia, com pena própria.",
+        "B) As condutas homofóbicas e transfóbicas passaram a se enquadrar nos tipos da Lei 7.716/1989, até que sobrevenha lei específica.",
+        "C) A decisão proibiu a pregação religiosa contrária à homossexualidade em qualquer hipótese.",
+        "D) No homicídio doloso, a motivação homofóbica é causa de diminuição de pena.",
+        "E) A Lei 7.716/1989 foi alterada pelo Congresso para incluir orientação sexual no art. 1º."
+      ],
+      "gabarito": "B",
+      "comentario": "B é a tese. A: o STF não criou tipo, enquadrou nos existentes. C: a liberdade religiosa foi preservada, salvo discurso de ódio. D: é motivo torpe, qualificadora. E: não houve alteração legislativa."
+    }
   ],
   "ofic": [],
   "lei": [
-    {"a": "Art. 1º", "x": "Serão punidos, na forma desta Lei, os crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional."},
-    {"a": "Art. 2º-A", "x": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional. Pena: reclusão, de 2 (dois) a 5 (cinco) anos, e multa. Parágrafo único. A pena é aumentada de metade se o crime for cometido mediante concurso de 2 (duas) ou mais pessoas."},
-    {"a": "Art. 3º", "x": "Impedir ou obstar o acesso de alguém, devidamente habilitado, a qualquer cargo da Administração Direta ou Indireta, bem como das concessionárias de serviços públicos. Parágrafo único. Incorre na mesma pena quem, por motivo de discriminação de raça, cor, etnia, religião ou procedência nacional, obstar a promoção funcional. Pena: reclusão de dois a cinco anos."},
-    {"a": "Art. 4º", "x": "Negar ou obstar emprego em empresa privada. § 1º Incorre na mesma pena quem, por motivo de discriminação de raça ou de cor ou práticas resultantes do preconceito de descendência ou origem nacional ou étnica: I - deixar de conceder os equipamentos necessários ao empregado em igualdade de condições com os demais trabalhadores; II - impedir a ascensão funcional do empregado ou obstar outra forma de benefício profissional; III - proporcionar ao empregado tratamento diferenciado no ambiente de trabalho, especialmente quanto ao salário. § 2º Ficará sujeito às penas de multa e de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial, quem, em anúncios ou qualquer outra forma de recrutamento de trabalhadores, exigir aspectos de aparência próprios de raça ou etnia para emprego cujas atividades não justifiquem essas exigências. Pena: reclusão de dois a cinco anos."},
-    {"a": "Art. 5º", "x": "Recusar ou impedir acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador. Pena: reclusão de um a três anos."},
-    {"a": "Art. 6º", "x": "Recusar, negar ou impedir a inscrição ou ingresso de aluno em estabelecimento de ensino público ou privado de qualquer grau. Pena: reclusão de três a cinco anos. Parágrafo único. Se o crime for praticado contra menor de dezoito anos a pena é agravada de 1/3 (um terço)."},
-    {"a": "Art. 7º", "x": "Impedir o acesso ou recusar hospedagem em hotel, pensão, estalagem, ou qualquer estabelecimento similar. Pena: reclusão de três a cinco anos."},
-    {"a": "Art. 8º", "x": "Impedir o acesso ou recusar atendimento em restaurantes, bares, confeitarias, ou locais semelhantes abertos ao público. Pena: reclusão de um a três anos."},
-    {"a": "Art. 11", "x": "Impedir o acesso às entradas sociais em edifícios públicos ou residenciais e elevadores ou escada de acesso aos mesmos. Pena: reclusão de um a três anos."},
-    {"a": "Art. 12", "x": "Impedir o acesso ou uso de transportes públicos, como aviões, navios, barcas, barcos, ônibus, trens, metrô ou qualquer outro meio de transporte concedido. Pena: reclusão de um a três anos."},
-    {"a": "Art. 13", "x": "Impedir ou obstar o acesso de alguém ao serviço em qualquer ramo das Forças Armadas. Pena: reclusão de dois a quatro anos."},
-    {"a": "Art. 14", "x": "Impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social. Pena: reclusão de dois a quatro anos."},
-    {"a": "Art. 16", "x": "Constitui efeito da condenação a perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses."},
-    {"a": "Art. 18", "x": "Os efeitos de que tratam os arts. 16 e 17 desta Lei não são automáticos, devendo ser motivadamente declarados na sentença."},
-    {"a": "Art. 20", "x": "Praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional. Pena: reclusão de um a três anos e multa. § 1º Fabricar, comercializar, distribuir ou veicular símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo. Pena: reclusão de dois a cinco anos e multa. § 2º Se qualquer dos crimes previstos neste artigo for cometido por intermédio dos meios de comunicação social, de publicação em redes sociais, da rede mundial de computadores ou de publicação de qualquer natureza: Pena: reclusão de dois a cinco anos e multa. § 2º-A Se qualquer dos crimes previstos neste artigo for cometido no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público: Pena: reclusão, de 2 (dois) a 5 (cinco) anos, e proibição de frequência, por 3 (três) anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso. § 2º-B Sem prejuízo da pena correspondente à violência, incorre nas mesmas penas previstas no caput deste artigo quem obstar, impedir ou empregar violência contra quaisquer manifestações ou práticas religiosas. § 3º No caso do § 2º deste artigo, o juiz poderá determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, sob pena de desobediência: I - o recolhimento imediato ou a busca e apreensão dos exemplares do material respectivo; II - a cessação das respectivas transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio; III - a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores. § 4º Na hipótese do § 2º, constitui efeito da condenação, após o trânsito em julgado da decisão, a destruição do material apreendido."},
-    {"a": "Art. 20-A", "x": "Os crimes previstos nesta Lei terão as penas aumentadas de 1/3 (um terço) até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação."},
-    {"a": "Art. 20-B", "x": "Os crimes previstos nos arts. 2º-A e 20 desta Lei terão as penas aumentadas de 1/3 (um terço) até a metade, quando praticados por funcionário público, conforme definição prevista no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), no exercício de suas funções ou a pretexto de exercê-las."},
-    {"a": "Art. 20-C", "x": "Na interpretação desta Lei, o juiz deve considerar como discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência."},
-    {"a": "Art. 20-D", "x": "Em todos os atos processuais, cíveis e criminais, a vítima dos crimes de racismo deverá estar acompanhada de advogado ou defensor público."}
+    {
+      "a": "Art. 1º",
+      "x": "Serão punidos, na forma desta Lei, os crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional."
+    },
+    {
+      "a": "Art. 2º-A",
+      "x": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional. Pena: reclusão, de 2 (dois) a 5 (cinco) anos, e multa. Parágrafo único. A pena é aumentada de metade se o crime for cometido mediante concurso de 2 (duas) ou mais pessoas."
+    },
+    {
+      "a": "Art. 3º",
+      "x": "Impedir ou obstar o acesso de alguém, devidamente habilitado, a qualquer cargo da Administração Direta ou Indireta, bem como das concessionárias de serviços públicos. Parágrafo único. Incorre na mesma pena quem, por motivo de discriminação de raça, cor, etnia, religião ou procedência nacional, obstar a promoção funcional. Pena: reclusão de dois a cinco anos."
+    },
+    {
+      "a": "Art. 4º",
+      "x": "Negar ou obstar emprego em empresa privada. § 1º Incorre na mesma pena quem, por motivo de discriminação de raça ou de cor ou práticas resultantes do preconceito de descendência ou origem nacional ou étnica: I - deixar de conceder os equipamentos necessários ao empregado em igualdade de condições com os demais trabalhadores; II - impedir a ascensão funcional do empregado ou obstar outra forma de benefício profissional; III - proporcionar ao empregado tratamento diferenciado no ambiente de trabalho, especialmente quanto ao salário. § 2º Ficará sujeito às penas de multa e de prestação de serviços à comunidade, incluindo atividades de promoção da igualdade racial, quem, em anúncios ou qualquer outra forma de recrutamento de trabalhadores, exigir aspectos de aparência próprios de raça ou etnia para emprego cujas atividades não justifiquem essas exigências. Pena: reclusão de dois a cinco anos."
+    },
+    {
+      "a": "Art. 5º",
+      "x": "Recusar ou impedir acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador. Pena: reclusão de um a três anos."
+    },
+    {
+      "a": "Art. 6º",
+      "x": "Recusar, negar ou impedir a inscrição ou ingresso de aluno em estabelecimento de ensino público ou privado de qualquer grau. Pena: reclusão de três a cinco anos. Parágrafo único. Se o crime for praticado contra menor de dezoito anos a pena é agravada de 1/3 (um terço)."
+    },
+    {
+      "a": "Art. 7º",
+      "x": "Impedir o acesso ou recusar hospedagem em hotel, pensão, estalagem, ou qualquer estabelecimento similar. Pena: reclusão de três a cinco anos."
+    },
+    {
+      "a": "Art. 8º",
+      "x": "Impedir o acesso ou recusar atendimento em restaurantes, bares, confeitarias, ou locais semelhantes abertos ao público. Pena: reclusão de um a três anos."
+    },
+    {
+      "a": "Art. 11",
+      "x": "Impedir o acesso às entradas sociais em edifícios públicos ou residenciais e elevadores ou escada de acesso aos mesmos. Pena: reclusão de um a três anos."
+    },
+    {
+      "a": "Art. 12",
+      "x": "Impedir o acesso ou uso de transportes públicos, como aviões, navios, barcas, barcos, ônibus, trens, metrô ou qualquer outro meio de transporte concedido. Pena: reclusão de um a três anos."
+    },
+    {
+      "a": "Art. 13",
+      "x": "Impedir ou obstar o acesso de alguém ao serviço em qualquer ramo das Forças Armadas. Pena: reclusão de dois a quatro anos."
+    },
+    {
+      "a": "Art. 14",
+      "x": "Impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social. Pena: reclusão de dois a quatro anos."
+    },
+    {
+      "a": "Art. 16",
+      "x": "Constitui efeito da condenação a perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a três meses."
+    },
+    {
+      "a": "Art. 18",
+      "x": "Os efeitos de que tratam os arts. 16 e 17 desta Lei não são automáticos, devendo ser motivadamente declarados na sentença."
+    },
+    {
+      "a": "Art. 20",
+      "x": "Praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional. Pena: reclusão de um a três anos e multa. § 1º Fabricar, comercializar, distribuir ou veicular símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo. Pena: reclusão de dois a cinco anos e multa. § 2º Se qualquer dos crimes previstos neste artigo for cometido por intermédio dos meios de comunicação social, de publicação em redes sociais, da rede mundial de computadores ou de publicação de qualquer natureza: Pena: reclusão de dois a cinco anos e multa. § 2º-A Se qualquer dos crimes previstos neste artigo for cometido no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público: Pena: reclusão, de 2 (dois) a 5 (cinco) anos, e proibição de frequência, por 3 (três) anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso. § 2º-B Sem prejuízo da pena correspondente à violência, incorre nas mesmas penas previstas no caput deste artigo quem obstar, impedir ou empregar violência contra quaisquer manifestações ou práticas religiosas. § 3º No caso do § 2º deste artigo, o juiz poderá determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, sob pena de desobediência: I - o recolhimento imediato ou a busca e apreensão dos exemplares do material respectivo; II - a cessação das respectivas transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio; III - a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores. § 4º Na hipótese do § 2º, constitui efeito da condenação, após o trânsito em julgado da decisão, a destruição do material apreendido."
+    },
+    {
+      "a": "Art. 20-A",
+      "x": "Os crimes previstos nesta Lei terão as penas aumentadas de 1/3 (um terço) até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação."
+    },
+    {
+      "a": "Art. 20-B",
+      "x": "Os crimes previstos nos arts. 2º-A e 20 desta Lei terão as penas aumentadas de 1/3 (um terço) até a metade, quando praticados por funcionário público, conforme definição prevista no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), no exercício de suas funções ou a pretexto de exercê-las."
+    },
+    {
+      "a": "Art. 20-C",
+      "x": "Na interpretação desta Lei, o juiz deve considerar como discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência."
+    },
+    {
+      "a": "Art. 20-D",
+      "x": "Em todos os atos processuais, cíveis e criminais, a vítima dos crimes de racismo deverá estar acompanhada de advogado ou defensor público."
+    }
   ]
 }

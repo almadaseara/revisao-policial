@@ -130,6 +130,19 @@
       "exemplo": "O advogado sugere ao réu que colabore, e ele aceita. Não há espontaneidade pura, mas a colaboração é voluntária, e isso basta para o perdão, segundo o STF.",
       "juris": [],
       "atencao": "Voluntária não é espontânea. Esta é a pegadinha mais cobrada do tópico, e a afirmação de que o perdão exige espontaneidade está errada."
+    },
+    {
+      "titulo": "O. Proteção de vítimas e testemunhas: medidas e exemplos",
+      "texto": [
+        "A Lei 9.807/1999 institui programas de proteção a vítimas e testemunhas ameaçadas. As medidas incluem escolta, mudança de residência, alteração de identidade e acompanhamento psicológico (art. 7º)."
+      ],
+      "itens": [
+        "Testemunha de homicídio ameaçada pelo réu pode ser incluída no programa de proteção.",
+        "Mudança de residência e alteração de identidade, em casos extremos.",
+        "Proteção depende de voluntariedade da pessoa e de avaliação do órgão responsável."
+      ],
+      "exemplo": "Testemunha ameaçada de morte por chefe de organização criminosa pode ser incluída no programa de proteção.",
+      "atencao": "Pegadinha: a inclusão depende de voluntariedade e de avaliação, não é automática. A banca cobra esse requisito."
     }
   ],
   "mnem": [],
@@ -296,75 +309,406 @@
     }
   ],
   "flash": [
-    {"f": "Quem decide o ingresso no programa de proteção?", "v": "O conselho deliberativo, por maioria absoluta. O MP é consultado."},
-    {"f": "Quem pode solicitar o ingresso no programa?", "v": "O interessado, o MP, a autoridade policial que conduz a investigação, o juiz da instrução e órgãos de direitos humanos."},
-    {"f": "Quem é excluído do programa?", "v": "Pessoa de conduta incompatível, condenado cumprindo pena e indiciado ou acusado preso cautelarmente."},
-    {"f": "Prazo máximo de permanência no programa?", "v": "2 anos, prorrogável apenas de forma excepcional."},
-    {"f": "Número de medidas do art. 7º?", "v": "Nove, aplicáveis isolada ou cumulativamente."},
-    {"f": "Ajuda financeira mensal do art. 7º tem teto?", "v": "Sim, fixado pelo conselho deliberativo no início de cada exercício financeiro."},
-    {"f": "Suspensão de atividades funcionais é temporária ou definitiva?", "v": "Temporária, sem prejuízo dos vencimentos ou vantagens."},
-    {"f": "A mudança de nome é medida comum ou excepcional?", "v": "Excepcional, decidida pelo juiz de registros públicos sob segredo de justiça."},
-    {"f": "Qual o rito da mudança de nome?", "v": "Sumaríssimo, em segredo de justiça, com o MP ouvido."},
-    {"f": "Como é feita a averbação da mudança de nome?", "v": "Sigilosa, sem o nome alterado no registro original."},
-    {"f": "Quem é o titular do pedido de mudança de nome?", "v": "O conselho deliberativo encaminha o requerimento da pessoa protegida."},
-    {"f": "Requisito do perdão judicial ao colaborador?", "v": "Ser primário, colaborar efetiva e voluntariamente e obter um dos resultados do art. 13."},
-    {"f": "Quais são os três resultados do art. 13?", "v": "Identificação dos coautores ou partícipes; localização da vítima com integridade física preservada; recuperação total ou parcial do produto do crime."},
-    {"f": "Perdão judicial: qual o efeito?", "v": "Extingue a punibilidade do acusado."},
-    {"f": "Redução de pena do colaborador: qual faixa?", "v": "De um a dois terços, após condenação (art. 14, confira)."},
-    {"f": "O perdão exige espontaneidade?", "v": "Não. Basta a voluntariedade, segundo o STF no HC 129.877."},
-    {"f": "Caso: sugestão do advogado para colaborar afasta o perdão?", "v": "Não. A colaboração é voluntária, e a sugestão de terceiro não impede o benefício."},
-    {"f": "Caso: réu primário localiza a vítima viva e sem lesões. Qual o benefício?", "v": "Perdão judicial, se os demais requisitos estiverem presentes (art. 13, II)."},
-    {"f": "Caso: réu reincidente colabora e é condenado. Cabe perdão?", "v": "Não cabe perdão, que exige primariedade. Pode caber a redução de pena após a condenação (art. 14, confira)."},
-    {"f": "Quem é ouvido pelo conselho antes de decidir o ingresso?", "v": "O Ministério Público."},
-    {"f": "Qual a prioridade do art. 19-A?", "v": "Tramitação prioritária do inquérito e do processo com protegidos e colaboradores."},
-    {"f": "Preso colaborador pode ficar em qual local?", "v": "Em local separado dos demais presos (art. 15, confira)."},
-    {"f": "As medidas de segurança do colaborador valem só na prisão?", "v": "Não. Valem na prisão ou fora dela (art. 15, confira)."},
-    {"f": "Qual a diferença entre voluntária e espontânea?", "v": "Voluntária é livre de constrangimento; espontânea é a iniciativa partir do próprio agente."},
-    {"f": "A lei fixa o programa federal em qual órgão?", "v": "Órgão do Ministério da Justiça com atribuições de direitos humanos, à época da lei (confira a atual)."},
-    {"f": "Quem presta a proteção do programa?", "v": "A União, os Estados e o DF, cada um no âmbito de sua competência."},
-    {"f": "A exclusão do programa pode ocorrer quando?", "v": "A qualquer tempo, por pedido do interessado ou decisão do conselho."},
-    {"f": "Sigilo: quais atos são protegidos?", "v": "Os praticados em virtude da proteção concedida (art. 7º, VIII)."},
-    {"f": "Caso: testemunha ameaçada quer mudar de nome. Quem inicia?", "v": "O conselho deliberativo encaminha o requerimento ao juiz de registros públicos."},
-    {"f": "Os familiares do protegido também podem entrar no programa?", "v": "Sim, desde que tenham convivência habitual, como cônjuge, ascendentes e descendentes."},
-    {"f": "Perdão judicial: quem pode requerer?", "v": "O juiz, de ofício, ou as partes, a requerimento."},
-    {"f": "Qual o efeito da suspensão de atividades para o servidor?", "v": "Mantém os vencimentos ou vantagens durante a suspensão."},
-    {"f": "Prazo de permanência ou prazo mínimo?", "v": "Máximo de 2 anos, não mínimo."}
+    {
+      "f": "Quem decide o ingresso no programa de proteção?",
+      "v": "O conselho deliberativo, por maioria absoluta. O MP é consultado."
+    },
+    {
+      "f": "Quem pode solicitar o ingresso no programa?",
+      "v": "O interessado, o MP, a autoridade policial que conduz a investigação, o juiz da instrução e órgãos de direitos humanos."
+    },
+    {
+      "f": "Quem é excluído do programa?",
+      "v": "Pessoa de conduta incompatível, condenado cumprindo pena e indiciado ou acusado preso cautelarmente."
+    },
+    {
+      "f": "Prazo máximo de permanência no programa?",
+      "v": "2 anos, prorrogável apenas de forma excepcional."
+    },
+    {
+      "f": "Número de medidas do art. 7º?",
+      "v": "Nove, aplicáveis isolada ou cumulativamente."
+    },
+    {
+      "f": "Ajuda financeira mensal do art. 7º tem teto?",
+      "v": "Sim, fixado pelo conselho deliberativo no início de cada exercício financeiro."
+    },
+    {
+      "f": "Suspensão de atividades funcionais é temporária ou definitiva?",
+      "v": "Temporária, sem prejuízo dos vencimentos ou vantagens."
+    },
+    {
+      "f": "A mudança de nome é medida comum ou excepcional?",
+      "v": "Excepcional, decidida pelo juiz de registros públicos sob segredo de justiça."
+    },
+    {
+      "f": "Qual o rito da mudança de nome?",
+      "v": "Sumaríssimo, em segredo de justiça, com o MP ouvido."
+    },
+    {
+      "f": "Como é feita a averbação da mudança de nome?",
+      "v": "Sigilosa, sem o nome alterado no registro original."
+    },
+    {
+      "f": "Quem é o titular do pedido de mudança de nome?",
+      "v": "O conselho deliberativo encaminha o requerimento da pessoa protegida."
+    },
+    {
+      "f": "Requisito do perdão judicial ao colaborador?",
+      "v": "Ser primário, colaborar efetiva e voluntariamente e obter um dos resultados do art. 13."
+    },
+    {
+      "f": "Quais são os três resultados do art. 13?",
+      "v": "Identificação dos coautores ou partícipes; localização da vítima com integridade física preservada; recuperação total ou parcial do produto do crime."
+    },
+    {
+      "f": "Perdão judicial: qual o efeito?",
+      "v": "Extingue a punibilidade do acusado."
+    },
+    {
+      "f": "Redução de pena do colaborador: qual faixa?",
+      "v": "De um a dois terços, após condenação (art. 14, confira)."
+    },
+    {
+      "f": "O perdão exige espontaneidade?",
+      "v": "Não. Basta a voluntariedade, segundo o STF no HC 129.877."
+    },
+    {
+      "f": "Caso: sugestão do advogado para colaborar afasta o perdão?",
+      "v": "Não. A colaboração é voluntária, e a sugestão de terceiro não impede o benefício."
+    },
+    {
+      "f": "Caso: réu primário localiza a vítima viva e sem lesões. Qual o benefício?",
+      "v": "Perdão judicial, se os demais requisitos estiverem presentes (art. 13, II)."
+    },
+    {
+      "f": "Caso: réu reincidente colabora e é condenado. Cabe perdão?",
+      "v": "Não cabe perdão, que exige primariedade. Pode caber a redução de pena após a condenação (art. 14, confira)."
+    },
+    {
+      "f": "Quem é ouvido pelo conselho antes de decidir o ingresso?",
+      "v": "O Ministério Público."
+    },
+    {
+      "f": "Qual a prioridade do art. 19-A?",
+      "v": "Tramitação prioritária do inquérito e do processo com protegidos e colaboradores."
+    },
+    {
+      "f": "Preso colaborador pode ficar em qual local?",
+      "v": "Em local separado dos demais presos (art. 15, confira)."
+    },
+    {
+      "f": "As medidas de segurança do colaborador valem só na prisão?",
+      "v": "Não. Valem na prisão ou fora dela (art. 15, confira)."
+    },
+    {
+      "f": "Qual a diferença entre voluntária e espontânea?",
+      "v": "Voluntária é livre de constrangimento; espontânea é a iniciativa partir do próprio agente."
+    },
+    {
+      "f": "A lei fixa o programa federal em qual órgão?",
+      "v": "Órgão do Ministério da Justiça com atribuições de direitos humanos, à época da lei (confira a atual)."
+    },
+    {
+      "f": "Quem presta a proteção do programa?",
+      "v": "A União, os Estados e o DF, cada um no âmbito de sua competência."
+    },
+    {
+      "f": "A exclusão do programa pode ocorrer quando?",
+      "v": "A qualquer tempo, por pedido do interessado ou decisão do conselho."
+    },
+    {
+      "f": "Sigilo: quais atos são protegidos?",
+      "v": "Os praticados em virtude da proteção concedida (art. 7º, VIII)."
+    },
+    {
+      "f": "Caso: testemunha ameaçada quer mudar de nome. Quem inicia?",
+      "v": "O conselho deliberativo encaminha o requerimento ao juiz de registros públicos."
+    },
+    {
+      "f": "Os familiares do protegido também podem entrar no programa?",
+      "v": "Sim, desde que tenham convivência habitual, como cônjuge, ascendentes e descendentes."
+    },
+    {
+      "f": "Perdão judicial: quem pode requerer?",
+      "v": "O juiz, de ofício, ou as partes, a requerimento."
+    },
+    {
+      "f": "Qual o efeito da suspensão de atividades para o servidor?",
+      "v": "Mantém os vencimentos ou vantagens durante a suspensão."
+    },
+    {
+      "f": "Prazo de permanência ou prazo mínimo?",
+      "v": "Máximo de 2 anos, não mínimo."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Uma testemunha ameaçada por colaborar com inquérito policial solicita ingresso no programa de proteção. Nesse caso, a decisão sobre o ingresso cabe ao conselho deliberativo do programa, que deve ouvir o Ministério Público antes de decidir.", "alternativas": [], "gabarito": "C", "comentario": "O art. 6º da Lei 9.807/1999 atribui ao conselho deliberativo a decisão sobre o ingresso e a exclusão. O Ministério Público participa do conselho e é consultado antes da decisão, conforme o art. 3º."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Acusado que esteja cumprindo prisão cautelar pode ingressar no programa de proteção a vítimas e testemunhas, desde que apresente ameaça concreta à sua integridade física.", "alternativas": [], "gabarito": "E", "comentario": "A lei exclui do programa os indiciados ou acusados sob prisão cautelar. A ameaça concreta não supre essa exclusão, e a questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A permanência de uma pessoa protegida no programa é de, no máximo, dois anos, admitida prorrogação apenas em caráter excepcional.", "alternativas": [], "gabarito": "C", "comentario": "O art. 10 da Lei 9.807/1999 fixa o limite de dois anos e admite prorrogação excepcional. A questão reproduz o texto da lei em outras palavras."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A mudança de nome do protegido é medida ordinária, que o próprio interessado pode requerer diretamente ao juiz de registros públicos, sem passar pelo conselho deliberativo.", "alternativas": [], "gabarito": "E", "comentario": "O art. 9º trata a mudança de nome como caso excepcional, encaminhado pelo conselho deliberativo ao juiz de registros públicos. O pedido direto do interessado não é o caminho previsto."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a concessão do perdão judicial ao acusado colaborador, é necessário que ele seja primário e que a colaboração seja efetiva e voluntária, bastando que ela resulte em pelo menos um dos resultados previstos em lei.", "alternativas": [], "gabarito": "C", "comentario": "O art. 13 da lei exige primariedade, colaboração efetiva e voluntária e ao menos um dos três resultados. A questão cobra exatamente esses requisitos, sem exigir todos os resultados."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o entendimento do STF no HC 129.877/RJ, o perdão judicial ao réu colaborador exige que a iniciativa de colaborar parta do próprio agente, sendo insuficiente a voluntariedade.", "alternativas": [], "gabarito": "E", "comentario": "A 1ª Turma do STF entendeu que basta a voluntariedade, e não a espontaneidade. A questão inverte esse entendimento e por isso está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao decidir sobre o perdão judicial, o juiz considera a personalidade do beneficiado e a natureza, as circunstâncias, a gravidade e a repercussão social do fato criminoso.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 13 manda considerar esses critérios. A questão reproduz o critério legal, sem acrescentar exigências."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um réu primário que tenha colaborado e permitido a localização da vítima, mas que a tenha entregue ferida, faz jus ao perdão judicial, pois basta a localização para cumprir o inciso II do art. 13.", "alternativas": [], "gabarito": "E", "comentario": "O inciso II exige que a vítima seja localizada com a integridade física preservada. Localizar a vítima ferida não basta para esse resultado, e a questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Réu condenado que colaborou voluntariamente com a investigação, sem obter perdão judicial, pode ter sua pena reduzida de um a dois terços, desde que a colaboração tenha produzido os resultados previstos no art. 13.", "alternativas": [], "gabarito": "C", "comentario": "O art. 14, na síntese do material, prevê a redução de um a dois terços para o colaborador condenado. Confira o texto literal no Planalto antes de usar essa faixa em prova."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A suspensão temporária das atividades funcionais de servidor público protegido pelo programa é definitiva, com perda dos vencimentos, uma vez decidida pelo conselho deliberativo.", "alternativas": [], "gabarito": "E", "comentario": "O inciso VI do art. 7º prevê suspensão temporária, sem prejuízo dos vencimentos ou vantagens. A questão troca os dois elementos e está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O art. 19-A da Lei 9.807/1999 confere prioridade de tramitação ao inquérito e ao processo em que figurem réus colaboradores, além das vítimas e testemunhas protegidas.", "alternativas": [], "gabarito": "C", "comentario": "O dispositivo menciona indiciado, acusado, vítima ou réu colaboradores, e vítima ou testemunha protegidas. A questão apenas resume o alcance da prioridade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "As medidas de proteção do art. 7º devem ser aplicadas obrigatoriamente em conjunto, todas de uma vez, em todos os casos de ingresso no programa.", "alternativas": [], "gabarito": "E", "comentario": "O caput do art. 7º permite aplicação isolada ou cumulativa, segundo a gravidade de cada caso. Não há obrigação de aplicar todas as medidas juntas, e a questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A ajuda financeira mensal prevista no programa não tem limite, podendo ser fixada pelo conselho sem teto em cada exercício financeiro.", "alternativas": [], "gabarito": "E", "comentario": "O parágrafo único do art. 7º determina que a ajuda tenha teto, fixado pelo conselho no início de cada exercício financeiro. A questão nega esse limite e está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A decisão sobre o ingresso no programa de proteção é tomada por maioria absoluta dos membros do conselho deliberativo, e a execução das medidas fica sujeita à disponibilidade orçamentária.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 6º fixa a maioria absoluta e a sujeição à disponibilidade orçamentária. A questão reproduz esses dois pontos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o programa de proteção a vítimas e testemunhas (Lei 9.807/1999), assinale a alternativa correta.", "alternativas": ["A) A decisão sobre o ingresso no programa cabe ao juiz criminal, após ouvir a autoridade policial.", "B) O conselho deliberativo decide o ingresso e a exclusão, por maioria absoluta de seus membros.", "C) Somente o Ministério Público pode requerer o ingresso no programa.", "D) A permanência no programa é de no mínimo dois anos.", "E) A ajuda financeira mensal não tem teto, pois depende apenas da necessidade do protegido."], "gabarito": "B", "comentario": "O art. 6º atribui ao conselho deliberativo a decisão, por maioria absoluta. A alternativa A troca o decisor, C restringe os legitimados do art. 5º, D inverte o prazo e E nega o teto do parágrafo único do art. 7º."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica corretamente quem pode solicitar o ingresso de uma pessoa no programa de proteção.", "alternativas": ["A) Apenas a própria vítima ou testemunha, por meio de advogado.", "B) Somente o juiz da instrução, por meio de decisão fundamentada.", "C) Exclusivamente o órgão de segurança pública que atende o caso.", "D) A autoridade policial que conduz a investigação criminal.", "E) Somente o Ministério Público, por ofício ao conselho."], "gabarito": "D", "comentario": "O art. 5º lista cinco legitimados, entre eles a autoridade policial que conduz a investigação. As demais alternativas restringem indevidamente esse rol."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que descreve corretamente uma das medidas de proteção previstas no art. 7º da Lei 9.807/1999.", "alternativas": ["A) A suspensão definitiva das atividades funcionais, sem vencimentos, para o servidor protegido.", "B) A ajuda financeira mensal, sem limite, fixada pelo próprio protegido.", "C) A suspensão temporária das atividades funcionais, sem prejuízo dos vencimentos ou vantagens.", "D) O afastamento do protegido por tempo indeterminado, sem sigilo dos atos.", "E) A obrigação de o protegido custear sua própria segurança nos deslocamentos."], "gabarito": "C", "comentario": "O inciso VI do art. 7º prevê suspensão temporária, com vencimentos mantidos. As demais alternativas trocam temporária por definitiva, negam o teto e o sigilo, ou atribuem custos ao protegido, que a lei não prevê."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa INCORRETA sobre a mudança de nome do protegido, nos termos da Lei 9.807/1999.", "alternativas": ["A) É medida de caráter excepcional, considerando a gravidade da coação ou ameaça.", "B) O conselho deliberativo pode encaminhar o requerimento ao juiz competente para registros públicos.", "C) O processo é ordinário, de rito longo, e corre em audiência pública.", "D) A sentença determina a averbação sigilosa no registro original, sem o nome alterado.", "E) O processo corre em segredo de justiça, ouvido o Ministério Público."], "gabarito": "C", "comentario": "O art. 9º prevê segredo de justiça e rito sumaríssimo, não rito longo nem audiência pública. As demais alternativas reproduzem corretamente o artigo."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o perdão judicial ao acusado colaborador, de acordo com a Lei 9.807/1999, assinale a alternativa correta.", "alternativas": ["A) Pode ser concedido ao acusado reincidente, desde que a colaboração seja espontânea.", "B) Extingue a punibilidade do acusado primário que colaborou efetiva e voluntariamente.", "C) Reduz a pena de um a dois terços, independentemente de condenação.", "D) Exige que todos os três resultados do art. 13 sejam alcançados.", "E) Não depende de a colaboração ter produzido qualquer dos resultados legais."], "gabarito": "B", "comentario": "O art. 13 exige primariedade, colaboração efetiva e voluntária e pelo menos um dos resultados, e o efeito é extinguir a punibilidade. As demais alternativas trocam a primariedade, a espontaneidade, o efeito e os requisitos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que corresponde à posição do STF no HC 129.877/RJ sobre o perdão judicial ao réu colaborador.", "alternativas": ["A) É indispensável que a iniciativa de colaborar parta do próprio agente.", "B) Basta que a colaboração seja voluntária, livre de constrangimento, ainda que sugerida por terceiros.", "C) O perdão não se aplica quando a colaboração ocorre após a denúncia.", "D) A voluntariedade só é reconhecida quando o acusado confessa integralmente os fatos.", "E) O perdão depende de homologação prévia do Ministério Público."], "gabarito": "B", "comentario": "A 1ª Turma entendeu que basta a voluntariedade, sem exigir espontaneidade, conforme o material. As demais alternativas criam requisitos que o julgado não exigiu."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a colaboração do acusado e a redução de pena prevista na Lei 9.807/1999.", "alternativas": ["A) A redução é de um a dois terços e exige que o colaborador seja primário.", "B) A redução é de um terço a dois terços, após a condenação, quando não houver perdão (confira o art. 14).", "C) A redução só se aplica quando a vítima for localizada com vida, e não com integridade física.", "D) A redução extingue a punibilidade e impede a condenação do colaborador.", "E) A redução depende de o colaborador ter sido preso em flagrante."], "gabarito": "B", "comentario": "O art. 14, conforme o material, prevê redução de um a dois terços, o que corresponde a 1/3 a 2/3 da pena, após condenação. A alternativa A confunde a exigência de primariedade do perdão com a redução, que não a exige."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica corretamente o efeito do perdão judicial e da redução de pena do colaborador.", "alternativas": ["A) Ambos extinguem a punibilidade do acusado.", "B) Ambos reduzem a pena em um terço, sem efeito sobre a punibilidade.", "C) O perdão extingue a punibilidade; a redução reduz a pena após a condenação.", "D) O perdão reduz a pena; a redução extingue a punibilidade.", "E) Nenhum dos dois produz efeito sobre a pena ou sobre a punibilidade."], "gabarito": "C", "comentario": "O perdão do art. 13 extingue a punibilidade, e a redução do art. 14 atua sobre a pena após a condenação. As demais alternativas invertem ou apagam os efeitos."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma testemunha ameaçada por colaborar com inquérito policial solicita ingresso no programa de proteção. Nesse caso, a decisão sobre o ingresso cabe ao conselho deliberativo do programa, que deve ouvir o Ministério Público antes de decidir.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 6º da Lei 9.807/1999 atribui ao conselho deliberativo a decisão sobre o ingresso e a exclusão. O Ministério Público participa do conselho e é consultado antes da decisão, conforme o art. 3º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Acusado que esteja cumprindo prisão cautelar pode ingressar no programa de proteção a vítimas e testemunhas, desde que apresente ameaça concreta à sua integridade física.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A lei exclui do programa os indiciados ou acusados sob prisão cautelar. A ameaça concreta não supre essa exclusão, e a questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A permanência de uma pessoa protegida no programa é de, no máximo, dois anos, admitida prorrogação apenas em caráter excepcional.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 10 da Lei 9.807/1999 fixa o limite de dois anos e admite prorrogação excepcional. A questão reproduz o texto da lei em outras palavras."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A mudança de nome do protegido é medida ordinária, que o próprio interessado pode requerer diretamente ao juiz de registros públicos, sem passar pelo conselho deliberativo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 9º trata a mudança de nome como caso excepcional, encaminhado pelo conselho deliberativo ao juiz de registros públicos. O pedido direto do interessado não é o caminho previsto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a concessão do perdão judicial ao acusado colaborador, é necessário que ele seja primário e que a colaboração seja efetiva e voluntária, bastando que ela resulte em pelo menos um dos resultados previstos em lei.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 13 da lei exige primariedade, colaboração efetiva e voluntária e ao menos um dos três resultados. A questão cobra exatamente esses requisitos, sem exigir todos os resultados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o entendimento do STF no HC 129.877/RJ, o perdão judicial ao réu colaborador exige que a iniciativa de colaborar parta do próprio agente, sendo insuficiente a voluntariedade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A 1ª Turma do STF entendeu que basta a voluntariedade, e não a espontaneidade. A questão inverte esse entendimento e por isso está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao decidir sobre o perdão judicial, o juiz considera a personalidade do beneficiado e a natureza, as circunstâncias, a gravidade e a repercussão social do fato criminoso.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 13 manda considerar esses critérios. A questão reproduz o critério legal, sem acrescentar exigências."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um réu primário que tenha colaborado e permitido a localização da vítima, mas que a tenha entregue ferida, faz jus ao perdão judicial, pois basta a localização para cumprir o inciso II do art. 13.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O inciso II exige que a vítima seja localizada com a integridade física preservada. Localizar a vítima ferida não basta para esse resultado, e a questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Réu condenado que colaborou voluntariamente com a investigação, sem obter perdão judicial, pode ter sua pena reduzida de um a dois terços, desde que a colaboração tenha produzido os resultados previstos no art. 13.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 14, na síntese do material, prevê a redução de um a dois terços para o colaborador condenado. Confira o texto literal no Planalto antes de usar essa faixa em prova."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A suspensão temporária das atividades funcionais de servidor público protegido pelo programa é definitiva, com perda dos vencimentos, uma vez decidida pelo conselho deliberativo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O inciso VI do art. 7º prevê suspensão temporária, sem prejuízo dos vencimentos ou vantagens. A questão troca os dois elementos e está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O art. 19-A da Lei 9.807/1999 confere prioridade de tramitação ao inquérito e ao processo em que figurem réus colaboradores, além das vítimas e testemunhas protegidas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O dispositivo menciona indiciado, acusado, vítima ou réu colaboradores, e vítima ou testemunha protegidas. A questão apenas resume o alcance da prioridade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "As medidas de proteção do art. 7º devem ser aplicadas obrigatoriamente em conjunto, todas de uma vez, em todos os casos de ingresso no programa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O caput do art. 7º permite aplicação isolada ou cumulativa, segundo a gravidade de cada caso. Não há obrigação de aplicar todas as medidas juntas, e a questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A ajuda financeira mensal prevista no programa não tem limite, podendo ser fixada pelo conselho sem teto em cada exercício financeiro.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O parágrafo único do art. 7º determina que a ajuda tenha teto, fixado pelo conselho no início de cada exercício financeiro. A questão nega esse limite e está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A decisão sobre o ingresso no programa de proteção é tomada por maioria absoluta dos membros do conselho deliberativo, e a execução das medidas fica sujeita à disponibilidade orçamentária.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 6º fixa a maioria absoluta e a sujeição à disponibilidade orçamentária. A questão reproduz esses dois pontos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o programa de proteção a vítimas e testemunhas (Lei 9.807/1999), assinale a alternativa correta.",
+      "alternativas": [
+        "A) A decisão sobre o ingresso no programa cabe ao juiz criminal, após ouvir a autoridade policial.",
+        "B) O conselho deliberativo decide o ingresso e a exclusão, por maioria absoluta de seus membros.",
+        "C) Somente o Ministério Público pode requerer o ingresso no programa.",
+        "D) A permanência no programa é de no mínimo dois anos.",
+        "E) A ajuda financeira mensal não tem teto, pois depende apenas da necessidade do protegido."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 6º atribui ao conselho deliberativo a decisão, por maioria absoluta. A alternativa A troca o decisor, C restringe os legitimados do art. 5º, D inverte o prazo e E nega o teto do parágrafo único do art. 7º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica corretamente quem pode solicitar o ingresso de uma pessoa no programa de proteção.",
+      "alternativas": [
+        "A) Apenas a própria vítima ou testemunha, por meio de advogado.",
+        "B) Somente o juiz da instrução, por meio de decisão fundamentada.",
+        "C) Exclusivamente o órgão de segurança pública que atende o caso.",
+        "D) A autoridade policial que conduz a investigação criminal.",
+        "E) Somente o Ministério Público, por ofício ao conselho."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 5º lista cinco legitimados, entre eles a autoridade policial que conduz a investigação. As demais alternativas restringem indevidamente esse rol."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que descreve corretamente uma das medidas de proteção previstas no art. 7º da Lei 9.807/1999.",
+      "alternativas": [
+        "A) A suspensão definitiva das atividades funcionais, sem vencimentos, para o servidor protegido.",
+        "B) A ajuda financeira mensal, sem limite, fixada pelo próprio protegido.",
+        "C) A suspensão temporária das atividades funcionais, sem prejuízo dos vencimentos ou vantagens.",
+        "D) O afastamento do protegido por tempo indeterminado, sem sigilo dos atos.",
+        "E) A obrigação de o protegido custear sua própria segurança nos deslocamentos."
+      ],
+      "gabarito": "C",
+      "comentario": "O inciso VI do art. 7º prevê suspensão temporária, com vencimentos mantidos. As demais alternativas trocam temporária por definitiva, negam o teto e o sigilo, ou atribuem custos ao protegido, que a lei não prevê."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa INCORRETA sobre a mudança de nome do protegido, nos termos da Lei 9.807/1999.",
+      "alternativas": [
+        "A) É medida de caráter excepcional, considerando a gravidade da coação ou ameaça.",
+        "B) O conselho deliberativo pode encaminhar o requerimento ao juiz competente para registros públicos.",
+        "C) O processo é ordinário, de rito longo, e corre em audiência pública.",
+        "D) A sentença determina a averbação sigilosa no registro original, sem o nome alterado.",
+        "E) O processo corre em segredo de justiça, ouvido o Ministério Público."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 9º prevê segredo de justiça e rito sumaríssimo, não rito longo nem audiência pública. As demais alternativas reproduzem corretamente o artigo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o perdão judicial ao acusado colaborador, de acordo com a Lei 9.807/1999, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser concedido ao acusado reincidente, desde que a colaboração seja espontânea.",
+        "B) Extingue a punibilidade do acusado primário que colaborou efetiva e voluntariamente.",
+        "C) Reduz a pena de um a dois terços, independentemente de condenação.",
+        "D) Exige que todos os três resultados do art. 13 sejam alcançados.",
+        "E) Não depende de a colaboração ter produzido qualquer dos resultados legais."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 13 exige primariedade, colaboração efetiva e voluntária e pelo menos um dos resultados, e o efeito é extinguir a punibilidade. As demais alternativas trocam a primariedade, a espontaneidade, o efeito e os requisitos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que corresponde à posição do STF no HC 129.877/RJ sobre o perdão judicial ao réu colaborador.",
+      "alternativas": [
+        "A) É indispensável que a iniciativa de colaborar parta do próprio agente.",
+        "B) Basta que a colaboração seja voluntária, livre de constrangimento, ainda que sugerida por terceiros.",
+        "C) O perdão não se aplica quando a colaboração ocorre após a denúncia.",
+        "D) A voluntariedade só é reconhecida quando o acusado confessa integralmente os fatos.",
+        "E) O perdão depende de homologação prévia do Ministério Público."
+      ],
+      "gabarito": "B",
+      "comentario": "A 1ª Turma entendeu que basta a voluntariedade, sem exigir espontaneidade, conforme o material. As demais alternativas criam requisitos que o julgado não exigiu."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a colaboração do acusado e a redução de pena prevista na Lei 9.807/1999.",
+      "alternativas": [
+        "A) A redução é de um a dois terços e exige que o colaborador seja primário.",
+        "B) A redução é de um terço a dois terços, após a condenação, quando não houver perdão (confira o art. 14).",
+        "C) A redução só se aplica quando a vítima for localizada com vida, e não com integridade física.",
+        "D) A redução extingue a punibilidade e impede a condenação do colaborador.",
+        "E) A redução depende de o colaborador ter sido preso em flagrante."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 14, conforme o material, prevê redução de um a dois terços, o que corresponde a 1/3 a 2/3 da pena, após condenação. A alternativa A confunde a exigência de primariedade do perdão com a redução, que não a exige."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica corretamente o efeito do perdão judicial e da redução de pena do colaborador.",
+      "alternativas": [
+        "A) Ambos extinguem a punibilidade do acusado.",
+        "B) Ambos reduzem a pena em um terço, sem efeito sobre a punibilidade.",
+        "C) O perdão extingue a punibilidade; a redução reduz a pena após a condenação.",
+        "D) O perdão reduz a pena; a redução extingue a punibilidade.",
+        "E) Nenhum dos dois produz efeito sobre a pena ou sobre a punibilidade."
+      ],
+      "gabarito": "C",
+      "comentario": "O perdão do art. 13 extingue a punibilidade, e a redução do art. 14 atua sobre a pena após a condenação. As demais alternativas invertem ou apagam os efeitos."
+    }
   ],
   "ofic": [],
   "lei": [
-    {"a": "Art. 1º", "x": "As medidas de proteção requeridas por vítimas ou por testemunhas de crimes que estejam coagidas ou expostas a grave ameaça em razão de colaborarem com a investigação ou processo criminal serão prestadas pela União, pelos Estados e pelo Distrito Federal, no âmbito das respectivas competências, na forma de programas especiais organizados com base nas disposições desta Lei."},
-    {"a": "Art. 2º", "x": "A proteção concedida pelos programas e as medidas dela decorrentes levarão em conta a gravidade da coação ou da ameaça à integridade física ou psicológica, a dificuldade de preveni-las ou reprimi-las pelos meios convencionais e a sua importância para a produção da prova."},
-    {"a": "Art. 4º", "x": "Cada programa será dirigido por um conselho deliberativo em cuja composição haverá representantes do Ministério Público, do Poder Judiciário e de órgãos públicos e privados relacionados com a segurança pública e a defesa dos direitos humanos."},
-    {"a": "Art. 5º", "x": "A solicitação objetivando ingresso no programa poderá ser encaminhada ao órgão executor: I – pelo interessado; II – por representante do Ministério Público; III – pela autoridade policial que conduz a investigação criminal; IV – pelo juiz competente para a instrução do processo criminal; V – por órgãos públicos e entidades com atribuições de defesa dos direitos humanos."},
-    {"a": "Art. 6º", "x": "O conselho deliberativo decidirá sobre: I – o ingresso do protegido no programa ou a sua exclusão; II – as providências necessárias ao cumprimento do programa. Parágrafo único. As deliberações do conselho serão tomadas por maioria absoluta de seus membros e sua execução ficará sujeita à disponibilidade orçamentária."},
-    {"a": "Art. 7º", "x": "Os programas compreendem, dentre outras, as seguintes medidas, aplicáveis isolada ou cumulativamente em benefício da pessoa protegida, segundo a gravidade de cada caso: I – segurança na residência, incluindo o controle de telecomunicações; II – escolta e segurança nos deslocamentos da residência, inclusive para fins de trabalho ou para a prestação de depoimentos; III – transferência de residência ou acomodação provisória em local compatível com a proteção; IV – preservação da identidade, imagem e dados pessoais; V – ajuda financeira mensal para prover as despesas necessárias à subsistência individual ou familiar, no caso de a pessoa protegida estar impossibilitada de desenvolver trabalho regular ou de inexistência de qualquer fonte de renda; VI – suspensão temporária das atividades funcionais, sem prejuízo dos respectivos vencimentos ou vantagens, quando servidor público ou militar; VII – apoio e assistência social, médica e psicológica; VIII – sigilo em relação aos atos praticados em virtude da proteção concedida; IX – apoio do órgão executor do programa para o cumprimento de obrigações civis e administrativas que exijam o comparecimento pessoal. Parágrafo único. A ajuda financeira terá um teto fixado pelo conselho deliberativo no início de cada exercício financeiro."},
-    {"a": "Art. 9º", "x": "Em casos excepcionais e considerando as características e gravidade da coação ou ameaça, poderá o conselho deliberativo encaminhar requerimento da pessoa protegida ao juiz competente para registros públicos objetivando a alteração de nome completo. (O processo corre em segredo de justiça, observado o rito sumaríssimo, ouvido o Ministério Público; a sentença determina a averbação sigilosa no registro original, sem o nome alterado, a emissão dos documentos e a remessa ao órgão do registro único de identificação civil.)"},
-    {"a": "Art. 10", "x": "A exclusão da pessoa protegida de programa de proteção a vítimas e a testemunhas poderá ocorrer a qualquer tempo: I – por solicitação do próprio interessado; II – por decisão do conselho deliberativo, em consequência de: a) cessação dos motivos que ensejaram a proteção; b) conduta incompatível do protegido. (A permanência é de, no máximo, 2 anos, excepcionalmente prorrogável.)"},
-    {"a": "Art. 13", "x": "Poderá o juiz, de ofício ou a requerimento das partes, conceder o perdão judicial e a consequente extinção da punibilidade ao acusado que, sendo primário, tenha colaborado efetiva e voluntariamente com a investigação e o processo criminal, desde que dessa colaboração tenha resultado: I – a identificação dos demais coautores ou partícipes da ação criminosa; II – a localização da vítima com a sua integridade física preservada; III – a recuperação total ou parcial do produto do crime. Parágrafo único. A concessão do perdão judicial levará em conta a personalidade do beneficiado e a natureza, circunstâncias, gravidade e repercussão social do fato criminoso."},
-    {"a": "Art. 19-A", "x": "Terão prioridade na tramitação o inquérito e o processo criminal em que figure indiciado, acusado, vítima ou réu colaboradores, vítima ou testemunha protegidas pelos programas de que trata esta Lei."}
+    {
+      "a": "Art. 1º",
+      "x": "As medidas de proteção requeridas por vítimas ou por testemunhas de crimes que estejam coagidas ou expostas a grave ameaça em razão de colaborarem com a investigação ou processo criminal serão prestadas pela União, pelos Estados e pelo Distrito Federal, no âmbito das respectivas competências, na forma de programas especiais organizados com base nas disposições desta Lei."
+    },
+    {
+      "a": "Art. 2º",
+      "x": "A proteção concedida pelos programas e as medidas dela decorrentes levarão em conta a gravidade da coação ou da ameaça à integridade física ou psicológica, a dificuldade de preveni-las ou reprimi-las pelos meios convencionais e a sua importância para a produção da prova."
+    },
+    {
+      "a": "Art. 4º",
+      "x": "Cada programa será dirigido por um conselho deliberativo em cuja composição haverá representantes do Ministério Público, do Poder Judiciário e de órgãos públicos e privados relacionados com a segurança pública e a defesa dos direitos humanos."
+    },
+    {
+      "a": "Art. 5º",
+      "x": "A solicitação objetivando ingresso no programa poderá ser encaminhada ao órgão executor: I – pelo interessado; II – por representante do Ministério Público; III – pela autoridade policial que conduz a investigação criminal; IV – pelo juiz competente para a instrução do processo criminal; V – por órgãos públicos e entidades com atribuições de defesa dos direitos humanos."
+    },
+    {
+      "a": "Art. 6º",
+      "x": "O conselho deliberativo decidirá sobre: I – o ingresso do protegido no programa ou a sua exclusão; II – as providências necessárias ao cumprimento do programa. Parágrafo único. As deliberações do conselho serão tomadas por maioria absoluta de seus membros e sua execução ficará sujeita à disponibilidade orçamentária."
+    },
+    {
+      "a": "Art. 7º",
+      "x": "Os programas compreendem, dentre outras, as seguintes medidas, aplicáveis isolada ou cumulativamente em benefício da pessoa protegida, segundo a gravidade de cada caso: I – segurança na residência, incluindo o controle de telecomunicações; II – escolta e segurança nos deslocamentos da residência, inclusive para fins de trabalho ou para a prestação de depoimentos; III – transferência de residência ou acomodação provisória em local compatível com a proteção; IV – preservação da identidade, imagem e dados pessoais; V – ajuda financeira mensal para prover as despesas necessárias à subsistência individual ou familiar, no caso de a pessoa protegida estar impossibilitada de desenvolver trabalho regular ou de inexistência de qualquer fonte de renda; VI – suspensão temporária das atividades funcionais, sem prejuízo dos respectivos vencimentos ou vantagens, quando servidor público ou militar; VII – apoio e assistência social, médica e psicológica; VIII – sigilo em relação aos atos praticados em virtude da proteção concedida; IX – apoio do órgão executor do programa para o cumprimento de obrigações civis e administrativas que exijam o comparecimento pessoal. Parágrafo único. A ajuda financeira terá um teto fixado pelo conselho deliberativo no início de cada exercício financeiro."
+    },
+    {
+      "a": "Art. 9º",
+      "x": "Em casos excepcionais e considerando as características e gravidade da coação ou ameaça, poderá o conselho deliberativo encaminhar requerimento da pessoa protegida ao juiz competente para registros públicos objetivando a alteração de nome completo. (O processo corre em segredo de justiça, observado o rito sumaríssimo, ouvido o Ministério Público; a sentença determina a averbação sigilosa no registro original, sem o nome alterado, a emissão dos documentos e a remessa ao órgão do registro único de identificação civil.)"
+    },
+    {
+      "a": "Art. 10",
+      "x": "A exclusão da pessoa protegida de programa de proteção a vítimas e a testemunhas poderá ocorrer a qualquer tempo: I – por solicitação do próprio interessado; II – por decisão do conselho deliberativo, em consequência de: a) cessação dos motivos que ensejaram a proteção; b) conduta incompatível do protegido. (A permanência é de, no máximo, 2 anos, excepcionalmente prorrogável.)"
+    },
+    {
+      "a": "Art. 13",
+      "x": "Poderá o juiz, de ofício ou a requerimento das partes, conceder o perdão judicial e a consequente extinção da punibilidade ao acusado que, sendo primário, tenha colaborado efetiva e voluntariamente com a investigação e o processo criminal, desde que dessa colaboração tenha resultado: I – a identificação dos demais coautores ou partícipes da ação criminosa; II – a localização da vítima com a sua integridade física preservada; III – a recuperação total ou parcial do produto do crime. Parágrafo único. A concessão do perdão judicial levará em conta a personalidade do beneficiado e a natureza, circunstâncias, gravidade e repercussão social do fato criminoso."
+    },
+    {
+      "a": "Art. 19-A",
+      "x": "Terão prioridade na tramitação o inquérito e o processo criminal em que figure indiciado, acusado, vítima ou réu colaboradores, vítima ou testemunha protegidas pelos programas de que trata esta Lei."
+    }
   ]
 }

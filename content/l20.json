@@ -138,6 +138,19 @@
         }
       ],
       "atencao": "A magnitude da lesão é fundamento da preventiva, mas não basta por si só. Confira o acórdão do STF antes de citar."
+    },
+    {
+      "titulo": "O. Crimes contra o sistema financeiro: exemplos",
+      "texto": [
+        "A Lei 7.492/1986 pune gestão fraudulenta de instituição financeira, operação sem autorização e outras condutas contra o sistema financeiro nacional (arts. 4º a 16)."
+      ],
+      "itens": [
+        "Gestão fraudulenta: diretor de banco que desvia recursos da instituição.",
+        "Operação sem autorização (art. 16): instituição que atua sem autorização do Banco Central.",
+        "Evasão de divisas, em certos casos."
+      ],
+      "exemplo": "Diretor de instituição financeira que desvia recursos para empresa própria pratica gestão fraudulenta.",
+      "atencao": "Pegadinha: a lei exige que a instituição esteja no sistema financeiro. Empresa comum não se enquadra."
     }
   ],
   "mnem": [],
@@ -299,74 +312,402 @@
     }
   ],
   "flash": [
-    {"f": "Qual o bem jurídico protegido pela Lei 7.492?", "v": "O Sistema Financeiro Nacional, contra o risco sistêmico."},
-    {"f": "O que é instituição financeira para a lei?", "v": "Pessoa jurídica que capta, intermedeia ou aplica recursos de terceiros, ou cuida de custódia, emissão ou negociação de valores mobiliários."},
-    {"f": "Pessoa natural que, eventualmente, administra recursos de terceiros: é equiparada?", "v": "Sim, nos termos do art. 1º, parágrafo único, II."},
-    {"f": "Serviços com ativos virtuais equiparam a pessoa jurídica?", "v": "Sim, pelo inciso I-A do parágrafo único do art. 1º."},
-    {"f": "Quem responde penalmente pelos crimes da lei?", "v": "O controlador e os administradores (diretores e gerentes)."},
-    {"f": "Quem é equiparado aos administradores?", "v": "O interventor, o liquidante e o síndico (art. 25, § 1º)."},
-    {"f": "Pena da delação do art. 25, § 2º?", "v": "Redução de um a dois terços, por confissão espontânea que revele toda a trama."},
-    {"f": "Gestão fraudulenta: pena?", "v": "Reclusão de 3 a 12 anos e multa (art. 4º)."},
-    {"f": "Gestão temerária: pena?", "v": "Reclusão de 2 a 8 anos e multa (art. 4º, parágrafo único)."},
-    {"f": "Art. 2º: pena?", "v": "Reclusão de 2 a 8 anos e multa, por emitir título sem autorização escrita."},
-    {"f": "Art. 3º: pena?", "v": "Reclusão de 2 a 6 anos e multa, por informação falsa ou prejudicialmente incompleta."},
-    {"f": "Art. 11: qual conduta?", "v": "Manter ou movimentar recurso paralelamente à contabilidade exigida (caixa dois), reclusão de 1 a 5 anos."},
-    {"f": "Art. 12: quem é o sujeito?", "v": "O ex-administrador que não presta informações ao interventor, liquidante ou síndico."},
-    {"f": "Art. 5º: apropriação pelo art. 25: pena?", "v": "Reclusão de 2 a 6 anos e multa."},
-    {"f": "Art. 17: qual o crime?", "v": "Tomar ou receber crédito vedado, ou deferir operação vedada, reclusão de 2 a 6 anos."},
-    {"f": "Art. 18: violação de sigilo: pena?", "v": "Reclusão de 1 a 4 anos e multa."},
-    {"f": "Art. 19: aumento de pena?", "v": "Um terço, se o crime é cometido em detrimento de instituição oficial ou credenciada para repasse."},
-    {"f": "Art. 13: desvio de bem indisponível: pena?", "v": "Reclusão de 2 a 6 anos e multa."},
-    {"f": "Art. 14: declaração de crédito falsa em liquidação: pena?", "v": "Reclusão de 2 a 8 anos e multa."},
-    {"f": "Art. 16: operar instituição sem autorização: pena?", "v": "Reclusão de 1 a 4 anos e multa."},
-    {"f": "Art. 21: falsa identidade em câmbio: pena?", "v": "Detenção de 1 a 4 anos e multa."},
-    {"f": "Art. 22: evasão de divisas: pena?", "v": "Reclusão de 2 a 6 anos e multa."},
-    {"f": "Art. 22, parágrafo único: qual conduta?", "v": "Promover saída de moeda sem autorização ou manter depósito não declarado no exterior."},
-    {"f": "Art. 23: quem é o sujeito?", "v": "O funcionário público que omite, retarda ou pratica ato contra disposição expressa de lei."},
-    {"f": "Caso: diretor revela só parte da trama. Cabe a delação?", "v": "Não. A lei exige revelar toda a trama delituosa."},
-    {"f": "Caso: banco privado é lesado. Quem processa?", "v": "O MPF, perante a Justiça Federal, por força da competência constitucional."},
-    {"f": "Art. 26: quem promove a ação penal?", "v": "O Ministério Público Federal, perante a Justiça Federal."},
-    {"f": "Art. 27: o que o ofendido pode fazer se o MPF não denunciar no prazo?", "v": "Representar ao Procurador-Geral da República."},
-    {"f": "Art. 28: quem deve informar o MPF?", "v": "O Banco Central e a CVM, ao verificar crime desta lei."},
-    {"f": "Art. 30: fundamento da prisão preventiva?", "v": "Magnitude da lesão causada, sem prejuízo do art. 312 do CPP."},
-    {"f": "Gestão fraudulenta é crime residual?", "v": "Sim, segundo o STF (ARE 920.688): fica absorvida por tipo específico, como os arts. 16 e 22."},
-    {"f": "Art. 9º: pena?", "v": "Reclusão de 1 a 5 anos e multa, por fraudar a fiscalização ou o investidor com declaração falsa."}
+    {
+      "f": "Qual o bem jurídico protegido pela Lei 7.492?",
+      "v": "O Sistema Financeiro Nacional, contra o risco sistêmico."
+    },
+    {
+      "f": "O que é instituição financeira para a lei?",
+      "v": "Pessoa jurídica que capta, intermedeia ou aplica recursos de terceiros, ou cuida de custódia, emissão ou negociação de valores mobiliários."
+    },
+    {
+      "f": "Pessoa natural que, eventualmente, administra recursos de terceiros: é equiparada?",
+      "v": "Sim, nos termos do art. 1º, parágrafo único, II."
+    },
+    {
+      "f": "Serviços com ativos virtuais equiparam a pessoa jurídica?",
+      "v": "Sim, pelo inciso I-A do parágrafo único do art. 1º."
+    },
+    {
+      "f": "Quem responde penalmente pelos crimes da lei?",
+      "v": "O controlador e os administradores (diretores e gerentes)."
+    },
+    {
+      "f": "Quem é equiparado aos administradores?",
+      "v": "O interventor, o liquidante e o síndico (art. 25, § 1º)."
+    },
+    {
+      "f": "Pena da delação do art. 25, § 2º?",
+      "v": "Redução de um a dois terços, por confissão espontânea que revele toda a trama."
+    },
+    {
+      "f": "Gestão fraudulenta: pena?",
+      "v": "Reclusão de 3 a 12 anos e multa (art. 4º)."
+    },
+    {
+      "f": "Gestão temerária: pena?",
+      "v": "Reclusão de 2 a 8 anos e multa (art. 4º, parágrafo único)."
+    },
+    {
+      "f": "Art. 2º: pena?",
+      "v": "Reclusão de 2 a 8 anos e multa, por emitir título sem autorização escrita."
+    },
+    {
+      "f": "Art. 3º: pena?",
+      "v": "Reclusão de 2 a 6 anos e multa, por informação falsa ou prejudicialmente incompleta."
+    },
+    {
+      "f": "Art. 11: qual conduta?",
+      "v": "Manter ou movimentar recurso paralelamente à contabilidade exigida (caixa dois), reclusão de 1 a 5 anos."
+    },
+    {
+      "f": "Art. 12: quem é o sujeito?",
+      "v": "O ex-administrador que não presta informações ao interventor, liquidante ou síndico."
+    },
+    {
+      "f": "Art. 5º: apropriação pelo art. 25: pena?",
+      "v": "Reclusão de 2 a 6 anos e multa."
+    },
+    {
+      "f": "Art. 17: qual o crime?",
+      "v": "Tomar ou receber crédito vedado, ou deferir operação vedada, reclusão de 2 a 6 anos."
+    },
+    {
+      "f": "Art. 18: violação de sigilo: pena?",
+      "v": "Reclusão de 1 a 4 anos e multa."
+    },
+    {
+      "f": "Art. 19: aumento de pena?",
+      "v": "Um terço, se o crime é cometido em detrimento de instituição oficial ou credenciada para repasse."
+    },
+    {
+      "f": "Art. 13: desvio de bem indisponível: pena?",
+      "v": "Reclusão de 2 a 6 anos e multa."
+    },
+    {
+      "f": "Art. 14: declaração de crédito falsa em liquidação: pena?",
+      "v": "Reclusão de 2 a 8 anos e multa."
+    },
+    {
+      "f": "Art. 16: operar instituição sem autorização: pena?",
+      "v": "Reclusão de 1 a 4 anos e multa."
+    },
+    {
+      "f": "Art. 21: falsa identidade em câmbio: pena?",
+      "v": "Detenção de 1 a 4 anos e multa."
+    },
+    {
+      "f": "Art. 22: evasão de divisas: pena?",
+      "v": "Reclusão de 2 a 6 anos e multa."
+    },
+    {
+      "f": "Art. 22, parágrafo único: qual conduta?",
+      "v": "Promover saída de moeda sem autorização ou manter depósito não declarado no exterior."
+    },
+    {
+      "f": "Art. 23: quem é o sujeito?",
+      "v": "O funcionário público que omite, retarda ou pratica ato contra disposição expressa de lei."
+    },
+    {
+      "f": "Caso: diretor revela só parte da trama. Cabe a delação?",
+      "v": "Não. A lei exige revelar toda a trama delituosa."
+    },
+    {
+      "f": "Caso: banco privado é lesado. Quem processa?",
+      "v": "O MPF, perante a Justiça Federal, por força da competência constitucional."
+    },
+    {
+      "f": "Art. 26: quem promove a ação penal?",
+      "v": "O Ministério Público Federal, perante a Justiça Federal."
+    },
+    {
+      "f": "Art. 27: o que o ofendido pode fazer se o MPF não denunciar no prazo?",
+      "v": "Representar ao Procurador-Geral da República."
+    },
+    {
+      "f": "Art. 28: quem deve informar o MPF?",
+      "v": "O Banco Central e a CVM, ao verificar crime desta lei."
+    },
+    {
+      "f": "Art. 30: fundamento da prisão preventiva?",
+      "v": "Magnitude da lesão causada, sem prejuízo do art. 312 do CPP."
+    },
+    {
+      "f": "Gestão fraudulenta é crime residual?",
+      "v": "Sim, segundo o STF (ARE 920.688): fica absorvida por tipo específico, como os arts. 16 e 22."
+    },
+    {
+      "f": "Art. 9º: pena?",
+      "v": "Reclusão de 1 a 5 anos e multa, por fraudar a fiscalização ou o investidor com declaração falsa."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Uma pessoa física que, de forma eventual, recebe recursos de terceiros para aplicação no mercado de valores mobiliários pode ser equiparada a instituição financeira, para fins da Lei 7.492/1986.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 1º equipara à instituição financeira a pessoa natural que exerça as atividades referidas, ainda que de forma eventual. A afirmação reproduz essa regra."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A equiparação a instituição financeira alcança somente a pessoa jurídica que capte ou administre seguros, câmbio, consórcio ou capitalização, excluindo a pessoa natural.", "alternativas": [], "gabarito": "E", "comentario": "O parágrafo único do art. 1º inclui a pessoa natural que exerça as atividades, em seu inciso II. A questão exclui indevidamente a pessoa natural e está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O controlador e os administradores de instituição financeira, assim considerados diretores e gerentes, respondem penalmente pelos crimes da Lei 7.492/1986, e o interventor, o liquidante e o síndico a eles se equiparam.", "alternativas": [], "gabarito": "C", "comentario": "O art. 25 e seu § 1º dizem exatamente isso. Os responsáveis são o controlador e os administradores, com equiparação do interventor, do liquidante e do síndico."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a redução de pena da delação prevista no art. 25, § 2º, basta que o coautor confesse parte da trama delituosa, desde que a confissão seja espontânea.", "alternativas": [], "gabarito": "E", "comentario": "O § 2º exige que o coautor revele toda a trama delituosa. Confissão parcial, ainda que espontânea, não basta, e a questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A pena de reclusão para a gestão fraudulenta de instituição financeira é de dois a oito anos, enquanto a gestão temerária é punida com pena de três a doze anos.", "alternativas": [], "gabarito": "E", "comentario": "O art. 4º prevê reclusão de 3 a 12 anos para a gestão fraudulenta e de 2 a 8 anos para a temerária. A questão inverte as faixas."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STF no ARE 920.688/RJ, a gestão fraudulenta é crime residual e fica absorvida quando há tipo específico, como os arts. 16 e 22 da Lei 7.492/1986, sob pena de bis in idem.", "alternativas": [], "gabarito": "C", "comentario": "O julgado, tal como resumido no material, trata a gestão fraudulenta como norma geral e residual. Confira o acórdão antes de citar em prova."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O art. 21 da Lei 7.492/1986 pune a falsa identidade em operação de câmbio com pena de reclusão de dois a seis anos, mesma pena do art. 22.", "alternativas": [], "gabarito": "E", "comentario": "O art. 21 prevê detenção de 1 a 4 anos. O art. 22 é que prevê reclusão de 2 a 6 anos. A questão confunde as duas penas e está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Aquele que, por operação de câmbio não autorizada, promover a evasão de divisas do País responde pelo art. 22, sendo exigido o fim específico de promover a evasão.", "alternativas": [], "gabarito": "C", "comentario": "O caput do art. 22 exige a finalidade de promover evasão de divisas, como elemento específico. A afirmação está correta."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A manutenção de depósito não declarado à repartição federal competente, no exterior, não configura crime, pois a conduta só é punível quando há operação de câmbio para evasão de divisas.", "alternativas": [], "gabarito": "E", "comentario": "O parágrafo único do art. 22 equipara à evasão a conduta de manter depósitos não declarados no exterior. A questão nega essa punição e está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao registrar que o prejuízo decorrente de crime contra o sistema financeiro é suportado exclusivamente por instituição privada, o MPF perde a competência, que passa para a Justiça Estadual.", "alternativas": [], "gabarito": "E", "comentario": "O material indica que a competência da Justiça Federal tem assento constitucional e não se afasta pelo prejuízo exclusivamente privado (HC 93.733). A questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o Ministério Público Federal não oferecer a denúncia no prazo legal, o ofendido poderá representar ao Procurador-Geral da República, que poderá oferecer a denúncia, designar outro órgão ou determinar o arquivamento.", "alternativas": [], "gabarito": "C", "comentario": "O art. 27 da lei prevê exatamente essas três possibilidades. A questão reproduz o texto legal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A prisão preventiva do acusado por crime contra o sistema financeiro pode ser decretada em razão da magnitude da lesão causada, e essa magnitude basta, por si só, para justificá-la.", "alternativas": [], "gabarito": "E", "comentario": "O art. 30 admite a preventiva pela magnitude da lesão, sem prejuízo do art. 312 do CPP. Ela não basta sozinha, como ressalta o material, e a questão está errada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O Banco Central do Brasil, ao verificar no exercício de suas atribuições a ocorrência de crime previsto na Lei 7.492/1986, deve informar ao Ministério Público Federal, enviando-lhe os documentos necessários.", "alternativas": [], "gabarito": "C", "comentario": "O art. 28 impõe esse dever ao Banco Central e à CVM. A questão reproduz a regra legal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os arts. 16 e 22 da Lei 7.492/1986 punem, respectivamente, operar instituição financeira sem autorização e operação de câmbio não autorizada com fim de evasão de divisas, ambos com pena de reclusão.", "alternativas": [], "gabarito": "C", "comentario": "O art. 16 prevê reclusão de 1 a 4 anos e o art. 22 prevê reclusão de 2 a 6 anos. A questão está correta ao indicar a espécie de pena dos dois dispositivos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a Lei 7.492/1986 (crimes contra o Sistema Financeiro Nacional).", "alternativas": ["A) Somente o banco comercial se enquadra no conceito de instituição financeira.", "B) A pessoa natural que exerça atividades de instituição financeira, ainda que eventualmente, é equiparada à instituição financeira.", "C) A gestão temerária é punida com reclusão de três a doze anos.", "D) A ação penal é de competência da Justiça Estadual, promovida pelo Ministério Público estadual.", "E) O art. 21 prevê reclusão de dois a seis anos para a falsa identidade em câmbio."], "gabarito": "B", "comentario": "O parágrafo único do art. 1º, inciso II, equipara a pessoa natural. A alternativa A restringe indevidamente o conceito, C troca a faixa de pena, D inverte a competência e E confunde o art. 21 (detenção) com o art. 22."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica corretamente a pena prevista para a gestão fraudulenta de instituição financeira, nos termos do art. 4º da Lei 7.492/1986.", "alternativas": ["A) Detenção de um a quatro anos e multa.", "B) Reclusão de dois a oito anos e multa.", "C) Reclusão de três a doze anos e multa.", "D) Reclusão de um a cinco anos, sem multa.", "E) Reclusão de dois a seis anos e multa."], "gabarito": "C", "comentario": "O caput do art. 4º prevê reclusão de 3 a 12 anos e multa para a gestão fraudulenta. A alternativa B é a faixa da gestão temerária, e as demais não correspondem a nenhum tipo da lei."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a delação prevista no art. 25, § 2º, da Lei 7.492/1986, assinale a alternativa correta.", "alternativas": ["A) Basta a confissão de parte da trama, desde que feita à autoridade policial.", "B) Exige confissão espontânea que revele toda a trama delituosa, com redução de um a dois terços.", "C) Extingue a punibilidade do coautor, em qualquer hipótese.", "D) Aplica-se somente aos administradores, e não aos demais coautores.", "E) Reduz a pena de um quarto a metade, conforme a colaboração."], "gabarito": "B", "comentario": "O § 2º exige revelar toda a trama, por confissão espontânea, com redução de um a dois terços. A alternativa A contraria a exigência de toda a trama, C confunde com a extinção da punibilidade do perdão, D restringe indevidamente os sujeitos e E traz fração que a lei não prevê."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que descreve corretamente o crime do art. 19 da Lei 7.492/1986.", "alternativas": ["A) Aplicar, em finalidade diversa, recursos de financiamento oficial.", "B) Obter, mediante fraude, financiamento em instituição financeira, com pena de dois a seis anos e multa.", "C) Violar sigilo de operação conhecido em razão do ofício.", "D) Operar instituição financeira sem autorização.", "E) Desviar bem indisponível em razão de intervenção."], "gabarito": "B", "comentario": "O art. 19 pune a obtenção de financiamento por fraude, com pena de 2 a 6 anos e multa, com aumento de um terço se a vítima for instituição oficial. As demais alternativas descrevem os arts. 20, 18, 16 e 13."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa INCORRETA sobre a ação penal e a competência nos crimes da Lei 7.492/1986.", "alternativas": ["A) A ação penal é promovida pelo Ministério Público Federal.", "B) A competência é da Justiça Federal.", "C) Se o MPF não denunciar no prazo, o ofendido pode representar ao Procurador-Geral da República.", "D) O Banco Central e a CVM devem informar o MPF sobre crimes da lei.", "E) A competência federal se afasta quando o prejuízo é só de instituição privada."], "gabarito": "E", "comentario": "O art. 26 e a jurisprudência do STF (HC 93.733) afirmam que o prejuízo exclusivamente privado não afasta a competência federal. As demais alternativas estão corretas, conforme os arts. 26, 27 e 28."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a evasão de divisas, nos termos do art. 22 da Lei 7.492/1986.", "alternativas": ["A) O crime se configura com qualquer operação de câmbio, mesmo sem finalidade específica.", "B) A pena é de detenção de um a quatro anos.", "C) Manter depósito não declarado no exterior não é crime, por ausência de finalidade.", "D) Operação de câmbio não autorizada com fim de evasão tem pena de reclusão de dois a seis anos.", "E) O parágrafo único se aplica somente a pessoas jurídicas."], "gabarito": "D", "comentario": "O caput do art. 22 prevê reclusão de 2 a 6 anos e multa, com finalidade específica de evasão. A alternativa A dispensa essa finalidade, B descreve o art. 21, C nega a punição do parágrafo único e E restringe indevidamente o alcance."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que descreve corretamente o crime do art. 13 da Lei 7.492/1986.", "alternativas": ["A) Divulgar informação falsa sobre a instituição, com pena de dois a seis anos.", "B) Desviar bem alcançado pela indisponibilidade legal decorrente de intervenção, liquidação extrajudicial ou falência, com pena de dois a seis anos e multa.", "C) Apresentar declaração de crédito falsa em liquidação, com pena de dois a oito anos.", "D) Manifestar-se falsamente o interventor sobre a intervenção, com pena de um a quatro anos.", "E) Omitir ato de ofício necessário ao sistema financeiro, com pena de um a quatro anos."], "gabarito": "B", "comentario": "O art. 13 pune o desvio de bem indisponível, com pena de 2 a 6 anos e multa, e o parágrafo único alcança o interventor, o liquidante e o síndico. As demais alternativas descrevem os arts. 3º, 14, 15 e 23 e trazem penas não correspondentes."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a declaração de crédito falsa apresentada em liquidação extrajudicial ou falência de instituição financeira, nos termos da Lei 7.492/1986.", "alternativas": ["A) A conduta é punida com detenção de seis meses a dois anos.", "B) A pena é de reclusão de dois a oito anos e multa, prevista no art. 14.", "C) A conduta só é punível se o crédito for reconhecido judicialmente.", "D) A pena é de reclusão de três a doze anos, a mesma da gestão fraudulenta.", "E) Somente o interventor pode praticar o crime, por ser ele o representante da instituição."], "gabarito": "B", "comentario": "O art. 14 pune a apresentação de declaração de crédito ou reclamação falsa, com reclusão de 2 a 8 anos e multa. A alternativa A troca a espécie e a faixa de pena, C cria requisito inexistente, D copia a pena do art. 4º e E restringe indevidamente o sujeito, pois a conduta do art. 14 não exige a condição de interventor."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma pessoa física que, de forma eventual, recebe recursos de terceiros para aplicação no mercado de valores mobiliários pode ser equiparada a instituição financeira, para fins da Lei 7.492/1986.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 1º equipara à instituição financeira a pessoa natural que exerça as atividades referidas, ainda que de forma eventual. A afirmação reproduz essa regra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A equiparação a instituição financeira alcança somente a pessoa jurídica que capte ou administre seguros, câmbio, consórcio ou capitalização, excluindo a pessoa natural.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O parágrafo único do art. 1º inclui a pessoa natural que exerça as atividades, em seu inciso II. A questão exclui indevidamente a pessoa natural e está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O controlador e os administradores de instituição financeira, assim considerados diretores e gerentes, respondem penalmente pelos crimes da Lei 7.492/1986, e o interventor, o liquidante e o síndico a eles se equiparam.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 25 e seu § 1º dizem exatamente isso. Os responsáveis são o controlador e os administradores, com equiparação do interventor, do liquidante e do síndico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a redução de pena da delação prevista no art. 25, § 2º, basta que o coautor confesse parte da trama delituosa, desde que a confissão seja espontânea.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O § 2º exige que o coautor revele toda a trama delituosa. Confissão parcial, ainda que espontânea, não basta, e a questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A pena de reclusão para a gestão fraudulenta de instituição financeira é de dois a oito anos, enquanto a gestão temerária é punida com pena de três a doze anos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 4º prevê reclusão de 3 a 12 anos para a gestão fraudulenta e de 2 a 8 anos para a temerária. A questão inverte as faixas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o STF no ARE 920.688/RJ, a gestão fraudulenta é crime residual e fica absorvida quando há tipo específico, como os arts. 16 e 22 da Lei 7.492/1986, sob pena de bis in idem.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O julgado, tal como resumido no material, trata a gestão fraudulenta como norma geral e residual. Confira o acórdão antes de citar em prova."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O art. 21 da Lei 7.492/1986 pune a falsa identidade em operação de câmbio com pena de reclusão de dois a seis anos, mesma pena do art. 22.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 21 prevê detenção de 1 a 4 anos. O art. 22 é que prevê reclusão de 2 a 6 anos. A questão confunde as duas penas e está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Aquele que, por operação de câmbio não autorizada, promover a evasão de divisas do País responde pelo art. 22, sendo exigido o fim específico de promover a evasão.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O caput do art. 22 exige a finalidade de promover evasão de divisas, como elemento específico. A afirmação está correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A manutenção de depósito não declarado à repartição federal competente, no exterior, não configura crime, pois a conduta só é punível quando há operação de câmbio para evasão de divisas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O parágrafo único do art. 22 equipara à evasão a conduta de manter depósitos não declarados no exterior. A questão nega essa punição e está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao registrar que o prejuízo decorrente de crime contra o sistema financeiro é suportado exclusivamente por instituição privada, o MPF perde a competência, que passa para a Justiça Estadual.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O material indica que a competência da Justiça Federal tem assento constitucional e não se afasta pelo prejuízo exclusivamente privado (HC 93.733). A questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o Ministério Público Federal não oferecer a denúncia no prazo legal, o ofendido poderá representar ao Procurador-Geral da República, que poderá oferecer a denúncia, designar outro órgão ou determinar o arquivamento.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 27 da lei prevê exatamente essas três possibilidades. A questão reproduz o texto legal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A prisão preventiva do acusado por crime contra o sistema financeiro pode ser decretada em razão da magnitude da lesão causada, e essa magnitude basta, por si só, para justificá-la.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 30 admite a preventiva pela magnitude da lesão, sem prejuízo do art. 312 do CPP. Ela não basta sozinha, como ressalta o material, e a questão está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O Banco Central do Brasil, ao verificar no exercício de suas atribuições a ocorrência de crime previsto na Lei 7.492/1986, deve informar ao Ministério Público Federal, enviando-lhe os documentos necessários.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 28 impõe esse dever ao Banco Central e à CVM. A questão reproduz a regra legal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os arts. 16 e 22 da Lei 7.492/1986 punem, respectivamente, operar instituição financeira sem autorização e operação de câmbio não autorizada com fim de evasão de divisas, ambos com pena de reclusão.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 16 prevê reclusão de 1 a 4 anos e o art. 22 prevê reclusão de 2 a 6 anos. A questão está correta ao indicar a espécie de pena dos dois dispositivos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a Lei 7.492/1986 (crimes contra o Sistema Financeiro Nacional).",
+      "alternativas": [
+        "A) Somente o banco comercial se enquadra no conceito de instituição financeira.",
+        "B) A pessoa natural que exerça atividades de instituição financeira, ainda que eventualmente, é equiparada à instituição financeira.",
+        "C) A gestão temerária é punida com reclusão de três a doze anos.",
+        "D) A ação penal é de competência da Justiça Estadual, promovida pelo Ministério Público estadual.",
+        "E) O art. 21 prevê reclusão de dois a seis anos para a falsa identidade em câmbio."
+      ],
+      "gabarito": "B",
+      "comentario": "O parágrafo único do art. 1º, inciso II, equipara a pessoa natural. A alternativa A restringe indevidamente o conceito, C troca a faixa de pena, D inverte a competência e E confunde o art. 21 (detenção) com o art. 22."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica corretamente a pena prevista para a gestão fraudulenta de instituição financeira, nos termos do art. 4º da Lei 7.492/1986.",
+      "alternativas": [
+        "A) Detenção de um a quatro anos e multa.",
+        "B) Reclusão de dois a oito anos e multa.",
+        "C) Reclusão de três a doze anos e multa.",
+        "D) Reclusão de um a cinco anos, sem multa.",
+        "E) Reclusão de dois a seis anos e multa."
+      ],
+      "gabarito": "C",
+      "comentario": "O caput do art. 4º prevê reclusão de 3 a 12 anos e multa para a gestão fraudulenta. A alternativa B é a faixa da gestão temerária, e as demais não correspondem a nenhum tipo da lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a delação prevista no art. 25, § 2º, da Lei 7.492/1986, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Basta a confissão de parte da trama, desde que feita à autoridade policial.",
+        "B) Exige confissão espontânea que revele toda a trama delituosa, com redução de um a dois terços.",
+        "C) Extingue a punibilidade do coautor, em qualquer hipótese.",
+        "D) Aplica-se somente aos administradores, e não aos demais coautores.",
+        "E) Reduz a pena de um quarto a metade, conforme a colaboração."
+      ],
+      "gabarito": "B",
+      "comentario": "O § 2º exige revelar toda a trama, por confissão espontânea, com redução de um a dois terços. A alternativa A contraria a exigência de toda a trama, C confunde com a extinção da punibilidade do perdão, D restringe indevidamente os sujeitos e E traz fração que a lei não prevê."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que descreve corretamente o crime do art. 19 da Lei 7.492/1986.",
+      "alternativas": [
+        "A) Aplicar, em finalidade diversa, recursos de financiamento oficial.",
+        "B) Obter, mediante fraude, financiamento em instituição financeira, com pena de dois a seis anos e multa.",
+        "C) Violar sigilo de operação conhecido em razão do ofício.",
+        "D) Operar instituição financeira sem autorização.",
+        "E) Desviar bem indisponível em razão de intervenção."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 19 pune a obtenção de financiamento por fraude, com pena de 2 a 6 anos e multa, com aumento de um terço se a vítima for instituição oficial. As demais alternativas descrevem os arts. 20, 18, 16 e 13."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa INCORRETA sobre a ação penal e a competência nos crimes da Lei 7.492/1986.",
+      "alternativas": [
+        "A) A ação penal é promovida pelo Ministério Público Federal.",
+        "B) A competência é da Justiça Federal.",
+        "C) Se o MPF não denunciar no prazo, o ofendido pode representar ao Procurador-Geral da República.",
+        "D) O Banco Central e a CVM devem informar o MPF sobre crimes da lei.",
+        "E) A competência federal se afasta quando o prejuízo é só de instituição privada."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 26 e a jurisprudência do STF (HC 93.733) afirmam que o prejuízo exclusivamente privado não afasta a competência federal. As demais alternativas estão corretas, conforme os arts. 26, 27 e 28."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a evasão de divisas, nos termos do art. 22 da Lei 7.492/1986.",
+      "alternativas": [
+        "A) O crime se configura com qualquer operação de câmbio, mesmo sem finalidade específica.",
+        "B) A pena é de detenção de um a quatro anos.",
+        "C) Manter depósito não declarado no exterior não é crime, por ausência de finalidade.",
+        "D) Operação de câmbio não autorizada com fim de evasão tem pena de reclusão de dois a seis anos.",
+        "E) O parágrafo único se aplica somente a pessoas jurídicas."
+      ],
+      "gabarito": "D",
+      "comentario": "O caput do art. 22 prevê reclusão de 2 a 6 anos e multa, com finalidade específica de evasão. A alternativa A dispensa essa finalidade, B descreve o art. 21, C nega a punição do parágrafo único e E restringe indevidamente o alcance."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que descreve corretamente o crime do art. 13 da Lei 7.492/1986.",
+      "alternativas": [
+        "A) Divulgar informação falsa sobre a instituição, com pena de dois a seis anos.",
+        "B) Desviar bem alcançado pela indisponibilidade legal decorrente de intervenção, liquidação extrajudicial ou falência, com pena de dois a seis anos e multa.",
+        "C) Apresentar declaração de crédito falsa em liquidação, com pena de dois a oito anos.",
+        "D) Manifestar-se falsamente o interventor sobre a intervenção, com pena de um a quatro anos.",
+        "E) Omitir ato de ofício necessário ao sistema financeiro, com pena de um a quatro anos."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 13 pune o desvio de bem indisponível, com pena de 2 a 6 anos e multa, e o parágrafo único alcança o interventor, o liquidante e o síndico. As demais alternativas descrevem os arts. 3º, 14, 15 e 23 e trazem penas não correspondentes."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a declaração de crédito falsa apresentada em liquidação extrajudicial ou falência de instituição financeira, nos termos da Lei 7.492/1986.",
+      "alternativas": [
+        "A) A conduta é punida com detenção de seis meses a dois anos.",
+        "B) A pena é de reclusão de dois a oito anos e multa, prevista no art. 14.",
+        "C) A conduta só é punível se o crédito for reconhecido judicialmente.",
+        "D) A pena é de reclusão de três a doze anos, a mesma da gestão fraudulenta.",
+        "E) Somente o interventor pode praticar o crime, por ser ele o representante da instituição."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 14 pune a apresentação de declaração de crédito ou reclamação falsa, com reclusão de 2 a 8 anos e multa. A alternativa A troca a espécie e a faixa de pena, C cria requisito inexistente, D copia a pena do art. 4º e E restringe indevidamente o sujeito, pois a conduta do art. 14 não exige a condição de interventor."
+    }
   ],
   "ofic": [],
   "lei": [
-    {"a": "Art. 1º", "x": "Considera-se instituição financeira, para efeito desta lei, a pessoa jurídica de direito público ou privado, que tenha como atividade principal ou acessória, cumulativamente ou não, a captação, intermediação ou aplicação de recursos financeiros de terceiros, em moeda nacional ou estrangeira, ou a custódia, emissão, distribuição, negociação, intermediação ou administração de valores mobiliários. Parágrafo único. Equipara-se à instituição financeira: I - a pessoa jurídica que capte ou administre seguros, câmbio, consórcio, capitalização ou qualquer tipo de poupança, ou recursos de terceiros; I-A - a pessoa jurídica que ofereça serviços referentes a operações com ativos virtuais, inclusive intermediação, negociação ou custódia; II - a pessoa natural que exerça quaisquer das atividades referidas neste artigo, ainda que de forma eventual."},
-    {"a": "Art. 4º", "x": "Gerir fraudulentamente instituição financeira: Pena - reclusão, de 3 a 12 anos, e multa. Parágrafo único. Se a gestão é temerária: Pena - reclusão, de 2 a 8 anos, e multa."},
-    {"a": "Art. 5º", "x": "Apropriar-se, quaisquer das pessoas mencionadas no art. 25, de dinheiro, título, valor ou qualquer outro bem móvel de que tem a posse, ou desviá-lo em proveito próprio ou alheio: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Incorre na mesma pena quem negociar direito, título ou qualquer outro bem móvel ou imóvel de que tem a posse, sem autorização de quem de direito."},
-    {"a": "Art. 13", "x": "Desviar bem alcançado pela indisponibilidade legal resultante de intervenção, liquidação extrajudicial ou falência de instituição financeira: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Na mesma pena incorre o interventor, o liquidante ou o síndico que se apropriar de bem abrangido pelo caput, ou desviá-lo em proveito próprio ou alheio."},
-    {"a": "Art. 16", "x": "Fazer operar, sem a devida autorização, ou com autorização obtida mediante declaração falsa, instituição financeira, inclusive de distribuição de valores mobiliários ou de câmbio: Pena - reclusão, de 1 a 4 anos, e multa."},
-    {"a": "Art. 22", "x": "Efetuar operação de câmbio não autorizada, com o fim de promover evasão de divisas do País: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Incorre na mesma pena quem, a qualquer título, promove, sem autorização legal, a saída de moeda ou divisa para o exterior, ou nele mantiver depósitos não declarados à repartição federal competente."},
-    {"a": "Art. 25", "x": "São penalmente responsáveis, nos termos desta lei, o controlador e os administradores de instituição financeira, assim considerados os diretores, gerentes. § 1º Equiparam-se aos administradores de instituição financeira o interventor, o liquidante ou o síndico. § 2º Nos crimes previstos nesta Lei, cometidos em quadrilha ou coautoria, o coautor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços."},
-    {"a": "Art. 26", "x": "A ação penal, nos crimes previstos nesta lei, será promovida pelo Ministério Público Federal, perante a Justiça Federal."},
-    {"a": "Art. 27", "x": "Quando a denúncia não for intentada no prazo legal, o ofendido poderá representar ao Procurador-Geral da República, para que este a ofereça, designe outro órgão do Ministério Público para oferecê-la ou determine o arquivamento."},
-    {"a": "Art. 30", "x": "Sem prejuízo do disposto no art. 312 do CPP, a prisão preventiva do acusado da prática de crime previsto nesta lei poderá ser decretada em razão da magnitude da lesão causada."}
+    {
+      "a": "Art. 1º",
+      "x": "Considera-se instituição financeira, para efeito desta lei, a pessoa jurídica de direito público ou privado, que tenha como atividade principal ou acessória, cumulativamente ou não, a captação, intermediação ou aplicação de recursos financeiros de terceiros, em moeda nacional ou estrangeira, ou a custódia, emissão, distribuição, negociação, intermediação ou administração de valores mobiliários. Parágrafo único. Equipara-se à instituição financeira: I - a pessoa jurídica que capte ou administre seguros, câmbio, consórcio, capitalização ou qualquer tipo de poupança, ou recursos de terceiros; I-A - a pessoa jurídica que ofereça serviços referentes a operações com ativos virtuais, inclusive intermediação, negociação ou custódia; II - a pessoa natural que exerça quaisquer das atividades referidas neste artigo, ainda que de forma eventual."
+    },
+    {
+      "a": "Art. 4º",
+      "x": "Gerir fraudulentamente instituição financeira: Pena - reclusão, de 3 a 12 anos, e multa. Parágrafo único. Se a gestão é temerária: Pena - reclusão, de 2 a 8 anos, e multa."
+    },
+    {
+      "a": "Art. 5º",
+      "x": "Apropriar-se, quaisquer das pessoas mencionadas no art. 25, de dinheiro, título, valor ou qualquer outro bem móvel de que tem a posse, ou desviá-lo em proveito próprio ou alheio: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Incorre na mesma pena quem negociar direito, título ou qualquer outro bem móvel ou imóvel de que tem a posse, sem autorização de quem de direito."
+    },
+    {
+      "a": "Art. 13",
+      "x": "Desviar bem alcançado pela indisponibilidade legal resultante de intervenção, liquidação extrajudicial ou falência de instituição financeira: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Na mesma pena incorre o interventor, o liquidante ou o síndico que se apropriar de bem abrangido pelo caput, ou desviá-lo em proveito próprio ou alheio."
+    },
+    {
+      "a": "Art. 16",
+      "x": "Fazer operar, sem a devida autorização, ou com autorização obtida mediante declaração falsa, instituição financeira, inclusive de distribuição de valores mobiliários ou de câmbio: Pena - reclusão, de 1 a 4 anos, e multa."
+    },
+    {
+      "a": "Art. 22",
+      "x": "Efetuar operação de câmbio não autorizada, com o fim de promover evasão de divisas do País: Pena - reclusão, de 2 a 6 anos, e multa. Parágrafo único. Incorre na mesma pena quem, a qualquer título, promove, sem autorização legal, a saída de moeda ou divisa para o exterior, ou nele mantiver depósitos não declarados à repartição federal competente."
+    },
+    {
+      "a": "Art. 25",
+      "x": "São penalmente responsáveis, nos termos desta lei, o controlador e os administradores de instituição financeira, assim considerados os diretores, gerentes. § 1º Equiparam-se aos administradores de instituição financeira o interventor, o liquidante ou o síndico. § 2º Nos crimes previstos nesta Lei, cometidos em quadrilha ou coautoria, o coautor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços."
+    },
+    {
+      "a": "Art. 26",
+      "x": "A ação penal, nos crimes previstos nesta lei, será promovida pelo Ministério Público Federal, perante a Justiça Federal."
+    },
+    {
+      "a": "Art. 27",
+      "x": "Quando a denúncia não for intentada no prazo legal, o ofendido poderá representar ao Procurador-Geral da República, para que este a ofereça, designe outro órgão do Ministério Público para oferecê-la ou determine o arquivamento."
+    },
+    {
+      "a": "Art. 30",
+      "x": "Sem prejuízo do disposto no art. 312 do CPP, a prisão preventiva do acusado da prática de crime previsto nesta lei poderá ser decretada em razão da magnitude da lesão causada."
+    }
   ]
 }

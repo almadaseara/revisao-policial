@@ -20,7 +20,11 @@
       ],
       "exemplo": "Preso em flagrante apresenta passaporte válido, sem rasuras e com foto atual. Em regra, não será identificado criminalmente: o passaporte atesta identificação civil (art. 2º, IV).",
       "juris": [
-        {"t": "STF, Súmula 568: dizia que a identificação criminal não constitui constrangimento ilegal, ainda que o indiciado já tenha sido identificado civilmente. Entendimento anterior à CF/1988, superado pelo art. 5º, LVIII. Confira se a banca a trata como superada.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp", "status": "atencao"}
+        {
+          "t": "STF, Súmula 568: dizia que a identificação criminal não constitui constrangimento ilegal, ainda que o indiciado já tenha sido identificado civilmente. Entendimento anterior à CF/1988, superado pelo art. 5º, LVIII. Confira se a banca a trata como superada.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp",
+          "status": "atencao"
+        }
       ],
       "atencao": "Enunciado que diz que só a carteira de identidade (RG) prova a identificação civil está errado: o rol do art. 2º é amplo e aberto."
     },
@@ -140,6 +144,19 @@
       ],
       "exemplo": "Delegado quer consultar o banco multibiométrico para comparar a face de um suspeito captada por câmera. Deve requerer o acesso ao juiz, no inquérito instaurado.",
       "atencao": "O acesso ao banco não é livre para a polícia: depende de requerimento ao juiz. E o banco não pode ser vendido nem cedido comercialmente."
+    },
+    {
+      "titulo": "O. Identificação criminal: hipóteses e exemplos",
+      "texto": [
+        "A identificação criminal é feita por datiloscopia e fotografia, nas hipóteses da Lei 12.037/2009. A regra constitucional é que o civilmente identificado não será submetido à identificação criminal, salvo exceções legais (CF, art. 5º, LVIII)."
+      ],
+      "itens": [
+        "Identificação criminal de pessoa presa em flagrante, sem documento.",
+        "Identificação civil, com RG e documento válido: não é identificação criminal.",
+        "Identificação de pessoa com documento falso ou sem documento legal."
+      ],
+      "exemplo": "Pessoa que apresenta RG válido, sem indício de falsidade, não pode ser submetida à identificação criminal.",
+      "atencao": "Pegadinha: a regra constitucional protege o civilmente identificado, salvo exceções. A banca cobra essa exceção."
     }
   ],
   "mnem": [],
@@ -242,84 +259,450 @@
     }
   ],
   "prova": [
-    {"ponto": "Regra do art. 5º, LVIII, da CF", "banca": "Ambas", "como": "Afirma que o civilmente identificado nunca será identificado criminalmente. Há exceções legais (art. 3º)."},
-    {"ponto": "Documentos do art. 2º", "banca": "Cebraspe", "como": "Diz que só o RG atesta a identificação civil, ou que documento militar não vale. O rol é aberto e os militares são equiparados."},
-    {"ponto": "Inciso IV e o juiz", "banca": "Ambas", "como": "Atribui ao delegado a decisão de identificar criminalmente por necessidade da investigação. A decisão é judicial."},
-    {"ponto": "Legitimados para representar", "banca": "Cebraspe", "como": "Exclui a defesa do rol do inciso IV. Ela está incluída, ao lado da polícia e do MP."},
-    {"ponto": "Inciso VII (Lei 15.295/2025)", "banca": "Ambas", "como": "Cobra as quatro alíneas e o marco do recebimento da denúncia; troca por indiciamento."},
-    {"ponto": "Orcrim armada", "banca": "Cebraspe", "como": "Diz que qualquer organização criminosa enseja identificação do inciso VII. Só se usar ou tiver à disposição armas de fogo."},
-    {"ponto": "Composição da identificação criminal", "banca": "AOCP", "como": "Pergunta o que integra a identificação criminal: processo datiloscópico e fotográfico."},
-    {"ponto": "Hipóteses de coleta de DNA", "banca": "Ambas", "como": "Afirma que toda identificação criminal inclui perfil genético. Só incisos IV e VII e o flagrante pelos crimes do VII."},
-    {"ponto": "Traços somáticos e gênero", "banca": "Cebraspe", "como": "Diz que o banco pode revelar traços físicos ou comportamentais. Só a determinação genética de gênero."},
-    {"ponto": "Exclusão do perfil genético", "banca": "Ambas", "como": "Troca os 20 anos do cumprimento da pena pela prescrição ou pelo trânsito em julgado; omite o requerimento."},
-    {"ponto": "Atestado de antecedentes", "banca": "Cebraspe", "como": "Diz que a menção é vedada inclusive ao juízo criminal. A vedação é para informações não destinadas ao juízo criminal."},
-    {"ponto": "Retirada da fotografia", "banca": "Cebraspe", "como": "Inclui as digitais no art. 7º ou diz que a retirada é automática. É só a foto e depende de requerimento com prova da identificação civil."},
-    {"ponto": "Juntada de cópias", "banca": "AOCP", "como": "Diz que cópias insuficientes não devem ser juntadas. Devem ser juntadas mesmo assim (art. 3º, parágrafo único)."},
-    {"ponto": "Constrangimento", "banca": "AOCP", "como": "Pergunta o dever da autoridade no art. 4º: evitar o constrangimento do identificado."}
+    {
+      "ponto": "Regra do art. 5º, LVIII, da CF",
+      "banca": "Ambas",
+      "como": "Afirma que o civilmente identificado nunca será identificado criminalmente. Há exceções legais (art. 3º)."
+    },
+    {
+      "ponto": "Documentos do art. 2º",
+      "banca": "Cebraspe",
+      "como": "Diz que só o RG atesta a identificação civil, ou que documento militar não vale. O rol é aberto e os militares são equiparados."
+    },
+    {
+      "ponto": "Inciso IV e o juiz",
+      "banca": "Ambas",
+      "como": "Atribui ao delegado a decisão de identificar criminalmente por necessidade da investigação. A decisão é judicial."
+    },
+    {
+      "ponto": "Legitimados para representar",
+      "banca": "Cebraspe",
+      "como": "Exclui a defesa do rol do inciso IV. Ela está incluída, ao lado da polícia e do MP."
+    },
+    {
+      "ponto": "Inciso VII (Lei 15.295/2025)",
+      "banca": "Ambas",
+      "como": "Cobra as quatro alíneas e o marco do recebimento da denúncia; troca por indiciamento."
+    },
+    {
+      "ponto": "Orcrim armada",
+      "banca": "Cebraspe",
+      "como": "Diz que qualquer organização criminosa enseja identificação do inciso VII. Só se usar ou tiver à disposição armas de fogo."
+    },
+    {
+      "ponto": "Composição da identificação criminal",
+      "banca": "AOCP",
+      "como": "Pergunta o que integra a identificação criminal: processo datiloscópico e fotográfico."
+    },
+    {
+      "ponto": "Hipóteses de coleta de DNA",
+      "banca": "Ambas",
+      "como": "Afirma que toda identificação criminal inclui perfil genético. Só incisos IV e VII e o flagrante pelos crimes do VII."
+    },
+    {
+      "ponto": "Traços somáticos e gênero",
+      "banca": "Cebraspe",
+      "como": "Diz que o banco pode revelar traços físicos ou comportamentais. Só a determinação genética de gênero."
+    },
+    {
+      "ponto": "Exclusão do perfil genético",
+      "banca": "Ambas",
+      "como": "Troca os 20 anos do cumprimento da pena pela prescrição ou pelo trânsito em julgado; omite o requerimento."
+    },
+    {
+      "ponto": "Atestado de antecedentes",
+      "banca": "Cebraspe",
+      "como": "Diz que a menção é vedada inclusive ao juízo criminal. A vedação é para informações não destinadas ao juízo criminal."
+    },
+    {
+      "ponto": "Retirada da fotografia",
+      "banca": "Cebraspe",
+      "como": "Inclui as digitais no art. 7º ou diz que a retirada é automática. É só a foto e depende de requerimento com prova da identificação civil."
+    },
+    {
+      "ponto": "Juntada de cópias",
+      "banca": "AOCP",
+      "como": "Diz que cópias insuficientes não devem ser juntadas. Devem ser juntadas mesmo assim (art. 3º, parágrafo único)."
+    },
+    {
+      "ponto": "Constrangimento",
+      "banca": "AOCP",
+      "como": "Pergunta o dever da autoridade no art. 4º: evitar o constrangimento do identificado."
+    }
   ],
   "flash": [
-    {"f": "Preso apresenta carteira de trabalho válida. Pode ser identificado criminalmente?", "v": "Em regra não, pois a CTPS atesta identificação civil (art. 2º, II). Só nas hipóteses do art. 3º."},
-    {"f": "Documento militar serve como identificação civil para a Lei 12.037?", "v": "Sim, é equiparado (art. 2º, parágrafo único)."},
-    {"f": "Quem decide a identificação criminal \"essencial às investigações\" (art. 3º, IV)?", "v": "A autoridade judiciária, de ofício ou por representação da polícia, do MP ou da defesa."},
-    {"f": "O delegado pode, por despacho próprio, identificar criminalmente o investigado com RG válido por ser essencial à investigação?", "v": "Não. No inciso IV ele representa ao juiz; quem decide é o juiz."},
-    {"f": "Investigado porta dois RGs com datas de nascimento diferentes. Hipótese?", "v": "Art. 3º, III: documentos distintos com informações conflitantes."},
-    {"f": "Constam registros policiais do investigado com outro nome. Hipótese?", "v": "Art. 3º, V."},
-    {"f": "RG expedido há 40 anos, com foto de criança. Hipótese?", "v": "Art. 3º, VI: distância temporal impede identificar os caracteres essenciais."},
-    {"f": "Lei que incluiu o inciso VII no art. 3º.", "v": "Lei 15.295/2025."},
-    {"f": "Marco do inciso VII.", "v": "Recebimento da denúncia pelo juiz pelos crimes listados."},
-    {"f": "Organização criminosa sem armas de fogo: entra no inciso VII?", "v": "Não. A alínea d exige que a organização utilize ou tenha à disposição armas de fogo."},
-    {"f": "Quais crimes do ECA estão no inciso VII?", "v": "Arts. 240, 241, 241-A, 241-B e 241-C."},
-    {"f": "Preso em flagrante por estupro de vulnerável, com RG perfeito. Haverá coleta de DNA?", "v": "Sim: art. 5º, § 2º (flagrante pelos crimes do inciso VII)."},
-    {"f": "O que sempre integra a identificação criminal (art. 5º)?", "v": "Processo datiloscópico e fotográfico."},
-    {"f": "Em quais incisos do art. 3º a identificação inclui perfil genético?", "v": "IV e VII (art. 5º, § 1º)."},
-    {"f": "Quem gerencia o banco de perfis genéticos?", "v": "Unidade oficial de perícia criminal (art. 5º-A)."},
-    {"f": "O banco genético pode revelar traços comportamentais?", "v": "Não. Só pode revelar a determinação genética de gênero (art. 5º-A, § 1º)."},
-    {"f": "Condenado cumpriu a pena em 2020. Quando pode pedir exclusão do perfil?", "v": "A partir de 2040: 20 anos do cumprimento da pena, mediante requerimento (art. 7º-A, II)."},
-    {"f": "Réu absolvido: e o perfil genético?", "v": "É excluído do banco (art. 7º-A, I)."},
-    {"f": "Atestado de antecedentes pode mencionar a identificação criminal antes do trânsito em julgado?", "v": "Não (art. 6º). Mas a informação pode ir ao juízo criminal."},
-    {"f": "Inquérito arquivado em definitivo: o que o indiciado pode pedir e com que condição?", "v": "Retirada da fotografia dos autos, provando sua identificação civil (art. 7º)."},
-    {"f": "O art. 7º permite retirar as impressões digitais dos autos?", "v": "Não, só a identificação fotográfica."},
-    {"f": "Cópia de documento insuficiente para identificar deve ir aos autos?", "v": "Sim (art. 3º, parágrafo único)."},
-    {"f": "Onde fica o Banco Nacional Multibiométrico e de Impressões Digitais?", "v": "No Ministério da Justiça e Segurança Pública (art. 7º-C)."},
-    {"f": "Polícia quer acessar o Banco Multibiométrico. Como?", "v": "Requerendo ao juiz, em inquérito ou ação penal instaurados."},
-    {"f": "Lacuna: \"a autoridade encarregada tomará as providências necessárias para evitar o ____ do identificado\" (art. 4º).", "v": "constrangimento"},
-    {"f": "A defesa pode pedir a identificação criminal do acusado?", "v": "Sim: representação da defesa ao juiz no inciso IV (útil, por exemplo, para afastar confusão de identidade)."}
+    {
+      "f": "Preso apresenta carteira de trabalho válida. Pode ser identificado criminalmente?",
+      "v": "Em regra não, pois a CTPS atesta identificação civil (art. 2º, II). Só nas hipóteses do art. 3º."
+    },
+    {
+      "f": "Documento militar serve como identificação civil para a Lei 12.037?",
+      "v": "Sim, é equiparado (art. 2º, parágrafo único)."
+    },
+    {
+      "f": "Quem decide a identificação criminal \"essencial às investigações\" (art. 3º, IV)?",
+      "v": "A autoridade judiciária, de ofício ou por representação da polícia, do MP ou da defesa."
+    },
+    {
+      "f": "O delegado pode, por despacho próprio, identificar criminalmente o investigado com RG válido por ser essencial à investigação?",
+      "v": "Não. No inciso IV ele representa ao juiz; quem decide é o juiz."
+    },
+    {
+      "f": "Investigado porta dois RGs com datas de nascimento diferentes. Hipótese?",
+      "v": "Art. 3º, III: documentos distintos com informações conflitantes."
+    },
+    {
+      "f": "Constam registros policiais do investigado com outro nome. Hipótese?",
+      "v": "Art. 3º, V."
+    },
+    {
+      "f": "RG expedido há 40 anos, com foto de criança. Hipótese?",
+      "v": "Art. 3º, VI: distância temporal impede identificar os caracteres essenciais."
+    },
+    {
+      "f": "Lei que incluiu o inciso VII no art. 3º.",
+      "v": "Lei 15.295/2025."
+    },
+    {
+      "f": "Marco do inciso VII.",
+      "v": "Recebimento da denúncia pelo juiz pelos crimes listados."
+    },
+    {
+      "f": "Organização criminosa sem armas de fogo: entra no inciso VII?",
+      "v": "Não. A alínea d exige que a organização utilize ou tenha à disposição armas de fogo."
+    },
+    {
+      "f": "Quais crimes do ECA estão no inciso VII?",
+      "v": "Arts. 240, 241, 241-A, 241-B e 241-C."
+    },
+    {
+      "f": "Preso em flagrante por estupro de vulnerável, com RG perfeito. Haverá coleta de DNA?",
+      "v": "Sim: art. 5º, § 2º (flagrante pelos crimes do inciso VII)."
+    },
+    {
+      "f": "O que sempre integra a identificação criminal (art. 5º)?",
+      "v": "Processo datiloscópico e fotográfico."
+    },
+    {
+      "f": "Em quais incisos do art. 3º a identificação inclui perfil genético?",
+      "v": "IV e VII (art. 5º, § 1º)."
+    },
+    {
+      "f": "Quem gerencia o banco de perfis genéticos?",
+      "v": "Unidade oficial de perícia criminal (art. 5º-A)."
+    },
+    {
+      "f": "O banco genético pode revelar traços comportamentais?",
+      "v": "Não. Só pode revelar a determinação genética de gênero (art. 5º-A, § 1º)."
+    },
+    {
+      "f": "Condenado cumpriu a pena em 2020. Quando pode pedir exclusão do perfil?",
+      "v": "A partir de 2040: 20 anos do cumprimento da pena, mediante requerimento (art. 7º-A, II)."
+    },
+    {
+      "f": "Réu absolvido: e o perfil genético?",
+      "v": "É excluído do banco (art. 7º-A, I)."
+    },
+    {
+      "f": "Atestado de antecedentes pode mencionar a identificação criminal antes do trânsito em julgado?",
+      "v": "Não (art. 6º). Mas a informação pode ir ao juízo criminal."
+    },
+    {
+      "f": "Inquérito arquivado em definitivo: o que o indiciado pode pedir e com que condição?",
+      "v": "Retirada da fotografia dos autos, provando sua identificação civil (art. 7º)."
+    },
+    {
+      "f": "O art. 7º permite retirar as impressões digitais dos autos?",
+      "v": "Não, só a identificação fotográfica."
+    },
+    {
+      "f": "Cópia de documento insuficiente para identificar deve ir aos autos?",
+      "v": "Sim (art. 3º, parágrafo único)."
+    },
+    {
+      "f": "Onde fica o Banco Nacional Multibiométrico e de Impressões Digitais?",
+      "v": "No Ministério da Justiça e Segurança Pública (art. 7º-C)."
+    },
+    {
+      "f": "Polícia quer acessar o Banco Multibiométrico. Como?",
+      "v": "Requerendo ao juiz, em inquérito ou ação penal instaurados."
+    },
+    {
+      "f": "Lacuna: \"a autoridade encarregada tomará as providências necessárias para evitar o ____ do identificado\" (art. 4º).",
+      "v": "constrangimento"
+    },
+    {
+      "f": "A defesa pode pedir a identificação criminal do acusado?",
+      "v": "Sim: representação da defesa ao juiz no inciso IV (útil, por exemplo, para afastar confusão de identidade)."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Conforme a Lei 12.037/2009, o passaporte é documento apto a atestar a identificação civil do indiciado.", "alternativas": [], "gabarito": "C", "comentario": "O art. 2º, IV, inclui o passaporte no rol, que é exemplificativo (inciso VI)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante inquérito por homicídio, o delegado, por despacho fundamentado, determinou a identificação criminal do investigado, civilmente identificado, por entendê-la essencial às investigações. O procedimento está de acordo com a Lei 12.037/2009.", "alternativas": [], "gabarito": "E", "comentario": "Na hipótese do art. 3º, IV, a identificação depende de despacho da autoridade judiciária. O delegado pode apenas representar ao juiz."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A identificação criminal essencial às investigações pode ser determinada pelo juiz mediante representação da defesa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 3º, IV, prevê decisão de ofício ou mediante representação da autoridade policial, do Ministério Público ou da defesa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A identificação criminal do civilmente identificado sempre incluirá a coleta de material biológico para a obtenção do perfil genético.", "alternativas": [], "gabarito": "E", "comentario": "A regra é datiloscopia e fotografia (art. 5º). O perfil genético só nas hipóteses dos incisos IV e VII do art. 3º e no flagrante pelos crimes do inciso VII."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Recebida a denúncia por crime contra a liberdade sexual, o acusado poderá ser identificado criminalmente, ainda que apresente documento de identificação civil idôneo.", "alternativas": [], "gabarito": "C", "comentario": "É a hipótese do art. 3º, VII, b, incluída pela Lei 15.295/2025, com coleta de material biológico (art. 5º, § 1º)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Recebida denúncia pelo crime de integrar organização criminosa, o acusado será identificado criminalmente com coleta de perfil genético, independentemente de a organização dispor de armas de fogo.", "alternativas": [], "gabarito": "E", "comentario": "A alínea d do inciso VII exige que a organização criminosa utilize ou tenha à sua disposição armas de fogo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "As informações genéticas contidas nos bancos de perfis genéticos não podem revelar traços somáticos ou comportamentais das pessoas, exceto a determinação genética de gênero.", "alternativas": [], "gabarito": "C", "comentario": "Literalidade do art. 5º-A, § 1º."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No caso de condenação, o perfil genético do condenado será excluído do banco de dados automaticamente com a extinção da punibilidade pela prescrição.", "alternativas": [], "gabarito": "E", "comentario": "O art. 7º-A, II, prevê exclusão mediante requerimento, após 20 anos do cumprimento da pena. A referência à prescrição era da redação anterior."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "É vedado mencionar a identificação criminal do indiciado em atestado de antecedentes antes do trânsito em julgado da sentença condenatória.", "alternativas": [], "gabarito": "C", "comentario": "Art. 6º. A vedação alcança atestados e informações não destinadas ao juízo criminal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Rejeitada a denúncia e transitada em julgado a decisão, o réu pode requerer a retirada de sua identificação fotográfica e datiloscópica do processo, independentemente de prova de sua identificação civil.", "alternativas": [], "gabarito": "E", "comentario": "O art. 7º trata apenas da identificação fotográfica e exige que o interessado apresente provas de sua identificação civil."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Preso em flagrante apresentou carteira de identidade com indícios de adulteração na data de nascimento. Nessa situação, admite-se a identificação criminal, devendo a cópia do documento ser juntada aos autos.", "alternativas": [], "gabarito": "C", "comentario": "Art. 3º, I (rasura ou indício de falsificação) e parágrafo único (juntada das cópias, ainda que insuficientes)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os documentos de identificação militares não se prestam a atestar a identificação civil, por terem natureza funcional.", "alternativas": [], "gabarito": "E", "comentario": "O art. 2º, parágrafo único, equipara os documentos militares aos civis. Além disso, a carteira funcional também consta do rol (inciso V)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O banco de dados de perfis genéticos é gerenciado por unidade oficial de perícia criminal, e seus dados têm caráter sigiloso.", "alternativas": [], "gabarito": "C", "comentario": "Art. 5º-A, caput e § 2º. Quem permitir uso indevido responde civil, penal e administrativamente."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A autoridade policial pode acessar diretamente o Banco Nacional Multibiométrico e de Impressões Digitais, sem necessidade de requerimento judicial.", "alternativas": [], "gabarito": "E", "comentario": "O art. 7º-C prevê que a autoridade policial e o MP requeiram ao juiz o acesso, no inquérito ou na ação penal instaurados."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos da Lei 12.037/2009, a identificação criminal incluirá", "alternativas": ["A) apenas o processo fotográfico.", "B) o processo datiloscópico e o fotográfico.", "C) sempre o perfil genético, a datiloscopia e a fotografia.", "D) apenas o perfil genético.", "E) o reconhecimento de voz e o mapeamento da íris."], "gabarito": "B", "comentario": "Art. 5º, caput. A e D são incompletas; C erra ao dizer \"sempre\" quanto ao DNA (só incisos IV e VII); E trata de dados do banco multibiométrico, não do conteúdo obrigatório da identificação."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Segundo a Lei 12.037/2009, a identificação criminal por ser essencial às investigações policiais depende de", "alternativas": ["A) despacho do delegado de polícia.", "B) requisição do Ministério Público.", "C) despacho da autoridade judiciária competente.", "D) autorização do secretário de segurança pública.", "E) concordância do indiciado."], "gabarito": "C", "comentario": "Art. 3º, IV. O delegado e o MP podem representar, mas não decidem; secretário e concordância do indiciado não constam da lei."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A exclusão do perfil genético dos bancos de dados ocorrerá, no caso de condenação,", "alternativas": ["A) com o trânsito em julgado da condenação.", "B) automaticamente, após 10 anos do cumprimento da pena.", "C) mediante requerimento, após 20 anos do cumprimento da pena.", "D) com a prescrição da pretensão executória.", "E) nunca, pois o perfil do condenado é perpétuo."], "gabarito": "C", "comentario": "Art. 7º-A, II. As demais alternativas trocam o prazo, o marco ou a necessidade de requerimento."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que NÃO corresponde a hipótese de identificação criminal do civilmente identificado prevista no art. 3º da Lei 12.037/2009.", "alternativas": ["A) Documento com rasura ou indício de falsificação.", "B) Indiciado que porta documentos distintos com informações conflitantes.", "C) Registros policiais com uso de outros nomes.", "D) Indiciado de nacionalidade estrangeira, por esse único motivo.", "E) Documento cujo estado de conservação impossibilite a completa identificação."], "gabarito": "D", "comentario": "Ser estrangeiro não é hipótese legal. A, B, C e E correspondem aos incisos I, III, V e VI."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "De acordo com a Lei 12.037/2009, com a redação dada pela Lei 15.295/2025, haverá identificação criminal com coleta de material biológico quando houver recebimento da denúncia por", "alternativas": ["A) qualquer crime punido com reclusão.", "B) crime de furto qualificado.", "C) crime praticado com grave violência contra a pessoa.", "D) qualquer crime hediondo, ainda que sem violência.", "E) contravenção penal reiterada."], "gabarito": "C", "comentario": "Art. 3º, VII, a. A lei não usa os critérios de reclusão, hediondez ou contravenção, e o furto qualificado não envolve grave violência."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a retirada da identificação fotográfica prevista no art. 7º da Lei 12.037/2009, é correto afirmar que", "alternativas": ["A) é automática após o arquivamento do inquérito.", "B) abrange também as impressões digitais.", "C) depende de requerimento e de prova da identificação civil.", "D) só é cabível em caso de absolvição por negativa de autoria.", "E) pode ser pedida antes do arquivamento definitivo do inquérito."], "gabarito": "C", "comentario": "Art. 7º. A é errada (é faculdade); B amplia o objeto; D restringe as hipóteses (vale também para não oferecimento ou rejeição da denúncia e qualquer absolvição); E ignora o marco do arquivamento definitivo ou trânsito em julgado."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "O banco de dados de perfis genéticos previsto na Lei 12.037/2009", "alternativas": ["A) é público e pode ser consultado por qualquer interessado.", "B) pode revelar traços comportamentais, se houver decisão judicial.", "C) é gerenciado por unidade oficial de perícia criminal e tem caráter sigiloso.", "D) é gerenciado pelo Ministério Público.", "E) pode ser comercializado para fins científicos."], "gabarito": "C", "comentario": "Art. 5º-A. O banco é sigiloso (A errada), não revela traços comportamentais (B errada), não é gerido pelo MP (D errada) e não admite comercialização (E errada)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A Lei 12.037/2009 regulamenta qual dispositivo constitucional?", "alternativas": ["A) Art. 5º, LXIII.", "B) Art. 5º, LVIII.", "C) Art. 5º, LVII.", "D) Art. 144, § 4º.", "E) Art. 5º, XII."], "gabarito": "B", "comentario": "O art. 5º, LVIII, garante que o civilmente identificado não será submetido a identificação criminal, salvo hipóteses legais. LXIII trata do direito ao silêncio; LVII, da presunção de inocência; o art. 144, § 4º, das polícias civis; o XII, do sigilo das comunicações."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Conforme a Lei 12.037/2009, o passaporte é documento apto a atestar a identificação civil do indiciado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 2º, IV, inclui o passaporte no rol, que é exemplificativo (inciso VI)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante inquérito por homicídio, o delegado, por despacho fundamentado, determinou a identificação criminal do investigado, civilmente identificado, por entendê-la essencial às investigações. O procedimento está de acordo com a Lei 12.037/2009.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Na hipótese do art. 3º, IV, a identificação depende de despacho da autoridade judiciária. O delegado pode apenas representar ao juiz."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A identificação criminal essencial às investigações pode ser determinada pelo juiz mediante representação da defesa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 3º, IV, prevê decisão de ofício ou mediante representação da autoridade policial, do Ministério Público ou da defesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A identificação criminal do civilmente identificado sempre incluirá a coleta de material biológico para a obtenção do perfil genético.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A regra é datiloscopia e fotografia (art. 5º). O perfil genético só nas hipóteses dos incisos IV e VII do art. 3º e no flagrante pelos crimes do inciso VII."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Recebida a denúncia por crime contra a liberdade sexual, o acusado poderá ser identificado criminalmente, ainda que apresente documento de identificação civil idôneo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a hipótese do art. 3º, VII, b, incluída pela Lei 15.295/2025, com coleta de material biológico (art. 5º, § 1º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Recebida denúncia pelo crime de integrar organização criminosa, o acusado será identificado criminalmente com coleta de perfil genético, independentemente de a organização dispor de armas de fogo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A alínea d do inciso VII exige que a organização criminosa utilize ou tenha à sua disposição armas de fogo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "As informações genéticas contidas nos bancos de perfis genéticos não podem revelar traços somáticos ou comportamentais das pessoas, exceto a determinação genética de gênero.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Literalidade do art. 5º-A, § 1º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No caso de condenação, o perfil genético do condenado será excluído do banco de dados automaticamente com a extinção da punibilidade pela prescrição.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 7º-A, II, prevê exclusão mediante requerimento, após 20 anos do cumprimento da pena. A referência à prescrição era da redação anterior."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "É vedado mencionar a identificação criminal do indiciado em atestado de antecedentes antes do trânsito em julgado da sentença condenatória.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 6º. A vedação alcança atestados e informações não destinadas ao juízo criminal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Rejeitada a denúncia e transitada em julgado a decisão, o réu pode requerer a retirada de sua identificação fotográfica e datiloscópica do processo, independentemente de prova de sua identificação civil.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 7º trata apenas da identificação fotográfica e exige que o interessado apresente provas de sua identificação civil."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Preso em flagrante apresentou carteira de identidade com indícios de adulteração na data de nascimento. Nessa situação, admite-se a identificação criminal, devendo a cópia do documento ser juntada aos autos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 3º, I (rasura ou indício de falsificação) e parágrafo único (juntada das cópias, ainda que insuficientes)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os documentos de identificação militares não se prestam a atestar a identificação civil, por terem natureza funcional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 2º, parágrafo único, equipara os documentos militares aos civis. Além disso, a carteira funcional também consta do rol (inciso V)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O banco de dados de perfis genéticos é gerenciado por unidade oficial de perícia criminal, e seus dados têm caráter sigiloso.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 5º-A, caput e § 2º. Quem permitir uso indevido responde civil, penal e administrativamente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A autoridade policial pode acessar diretamente o Banco Nacional Multibiométrico e de Impressões Digitais, sem necessidade de requerimento judicial.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 7º-C prevê que a autoridade policial e o MP requeiram ao juiz o acesso, no inquérito ou na ação penal instaurados."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos da Lei 12.037/2009, a identificação criminal incluirá",
+      "alternativas": [
+        "A) apenas o processo fotográfico.",
+        "B) o processo datiloscópico e o fotográfico.",
+        "C) sempre o perfil genético, a datiloscopia e a fotografia.",
+        "D) apenas o perfil genético.",
+        "E) o reconhecimento de voz e o mapeamento da íris."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 5º, caput. A e D são incompletas; C erra ao dizer \"sempre\" quanto ao DNA (só incisos IV e VII); E trata de dados do banco multibiométrico, não do conteúdo obrigatório da identificação."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Segundo a Lei 12.037/2009, a identificação criminal por ser essencial às investigações policiais depende de",
+      "alternativas": [
+        "A) despacho do delegado de polícia.",
+        "B) requisição do Ministério Público.",
+        "C) despacho da autoridade judiciária competente.",
+        "D) autorização do secretário de segurança pública.",
+        "E) concordância do indiciado."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 3º, IV. O delegado e o MP podem representar, mas não decidem; secretário e concordância do indiciado não constam da lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A exclusão do perfil genético dos bancos de dados ocorrerá, no caso de condenação,",
+      "alternativas": [
+        "A) com o trânsito em julgado da condenação.",
+        "B) automaticamente, após 10 anos do cumprimento da pena.",
+        "C) mediante requerimento, após 20 anos do cumprimento da pena.",
+        "D) com a prescrição da pretensão executória.",
+        "E) nunca, pois o perfil do condenado é perpétuo."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 7º-A, II. As demais alternativas trocam o prazo, o marco ou a necessidade de requerimento."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que NÃO corresponde a hipótese de identificação criminal do civilmente identificado prevista no art. 3º da Lei 12.037/2009.",
+      "alternativas": [
+        "A) Documento com rasura ou indício de falsificação.",
+        "B) Indiciado que porta documentos distintos com informações conflitantes.",
+        "C) Registros policiais com uso de outros nomes.",
+        "D) Indiciado de nacionalidade estrangeira, por esse único motivo.",
+        "E) Documento cujo estado de conservação impossibilite a completa identificação."
+      ],
+      "gabarito": "D",
+      "comentario": "Ser estrangeiro não é hipótese legal. A, B, C e E correspondem aos incisos I, III, V e VI."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "De acordo com a Lei 12.037/2009, com a redação dada pela Lei 15.295/2025, haverá identificação criminal com coleta de material biológico quando houver recebimento da denúncia por",
+      "alternativas": [
+        "A) qualquer crime punido com reclusão.",
+        "B) crime de furto qualificado.",
+        "C) crime praticado com grave violência contra a pessoa.",
+        "D) qualquer crime hediondo, ainda que sem violência.",
+        "E) contravenção penal reiterada."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 3º, VII, a. A lei não usa os critérios de reclusão, hediondez ou contravenção, e o furto qualificado não envolve grave violência."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a retirada da identificação fotográfica prevista no art. 7º da Lei 12.037/2009, é correto afirmar que",
+      "alternativas": [
+        "A) é automática após o arquivamento do inquérito.",
+        "B) abrange também as impressões digitais.",
+        "C) depende de requerimento e de prova da identificação civil.",
+        "D) só é cabível em caso de absolvição por negativa de autoria.",
+        "E) pode ser pedida antes do arquivamento definitivo do inquérito."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 7º. A é errada (é faculdade); B amplia o objeto; D restringe as hipóteses (vale também para não oferecimento ou rejeição da denúncia e qualquer absolvição); E ignora o marco do arquivamento definitivo ou trânsito em julgado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O banco de dados de perfis genéticos previsto na Lei 12.037/2009",
+      "alternativas": [
+        "A) é público e pode ser consultado por qualquer interessado.",
+        "B) pode revelar traços comportamentais, se houver decisão judicial.",
+        "C) é gerenciado por unidade oficial de perícia criminal e tem caráter sigiloso.",
+        "D) é gerenciado pelo Ministério Público.",
+        "E) pode ser comercializado para fins científicos."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 5º-A. O banco é sigiloso (A errada), não revela traços comportamentais (B errada), não é gerido pelo MP (D errada) e não admite comercialização (E errada)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A Lei 12.037/2009 regulamenta qual dispositivo constitucional?",
+      "alternativas": [
+        "A) Art. 5º, LXIII.",
+        "B) Art. 5º, LVIII.",
+        "C) Art. 5º, LVII.",
+        "D) Art. 144, § 4º.",
+        "E) Art. 5º, XII."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 5º, LVIII, garante que o civilmente identificado não será submetido a identificação criminal, salvo hipóteses legais. LXIII trata do direito ao silêncio; LVII, da presunção de inocência; o art. 144, § 4º, das polícias civis; o XII, do sigilo das comunicações."
+    }
   ],
   "ofic": [],
   "lei": [
-    {"a": "Art. 1º", "x": "O civilmente identificado não será submetido a identificação criminal, salvo nos casos previstos nesta Lei."},
-    {"a": "Art. 2º", "x": "A identificação civil é atestada por qualquer dos seguintes documentos: I – carteira de identidade; II – carteira de trabalho; III – carteira profissional; IV – passaporte; V – carteira de identificação funcional; VI – outro documento público que permita a identificação do indiciado. Parágrafo único. Para as finalidades desta Lei, equiparam-se aos documentos de identificação civis os documentos de identificação militares."},
-    {"a": "Art. 3º", "x": "Embora apresentado documento de identificação, poderá ocorrer identificação criminal quando: I – o documento apresentar rasura ou tiver indício de falsificação; II – o documento apresentado for insuficiente para identificar cabalmente o indiciado; III – o indiciado portar documentos de identidade distintos, com informações conflitantes entre si; IV – a identificação criminal for essencial às investigações policiais, segundo despacho da autoridade judiciária competente, que decidirá de ofício ou mediante representação da autoridade policial, do Ministério Público ou da defesa; V – constar de registros policiais o uso de outros nomes ou diferentes qualificações; VI – o estado de conservação ou a distância temporal ou da localidade da expedição do documento apresentado impossibilite a completa identificação dos caracteres essenciais; VII – houver recebimento da denúncia pelo juiz por: a) crime praticado com grave violência contra a pessoa; b) crime contra a liberdade sexual ou crime sexual contra vulnerável; c) crimes contra criança ou adolescente previstos nos arts. 240, 241, 241-A, 241-B e 241-C da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente); d) crime previsto no art. 2º da Lei nº 12.850, de 2 de agosto de 2013, quando a organização criminosa utilizar ou tiver à sua disposição armas de fogo. Parágrafo único. As cópias dos documentos apresentados deverão ser juntadas aos autos do inquérito, ou outra forma de investigação, ainda que consideradas insuficientes para identificar o indiciado."},
-    {"a": "Art. 4º", "x": "Quando houver necessidade de identificação criminal, a autoridade encarregada tomará as providências necessárias para evitar o constrangimento do identificado."},
-    {"a": "Art. 5º", "x": "A identificação criminal incluirá o processo datiloscópico e o fotográfico, que serão juntados aos autos da comunicação da prisão em flagrante, ou do inquérito policial ou outra forma de investigação. § 1º Nas hipóteses dos incisos IV e VII do caput do art. 3º, a identificação criminal incluirá a coleta de material biológico para a obtenção do perfil genético. § 2º Nos casos de prisão em flagrante em decorrência do cometimento dos crimes referidos no inciso VII do caput do art. 3º, também será realizada a identificação criminal que incluirá a coleta de material biológico para a obtenção do perfil genético."},
-    {"a": "Art. 5º-A", "x": "Os dados relacionados à coleta do perfil genético deverão ser armazenados em banco de dados de perfis genéticos, gerenciado por unidade oficial de perícia criminal. § 1º As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, exceto determinação genética de gênero, consoante as normas constitucionais e internacionais sobre direitos humanos, genoma humano e dados genéticos. § 2º Os dados constantes dos bancos de dados de perfis genéticos terão caráter sigiloso, respondendo civil, penal e administrativamente aquele que permitir ou promover sua utilização para fins diversos dos previstos nesta Lei ou em decisão judicial. § 3º As informações obtidas a partir da coincidência de perfis genéticos deverão ser consignadas em laudo pericial firmado por perito oficial devidamente habilitado."},
-    {"a": "Art. 6º", "x": "É vedado mencionar a identificação criminal do indiciado em atestados de antecedentes ou em informações não destinadas ao juízo criminal, antes do trânsito em julgado da sentença condenatória."},
-    {"a": "Art. 7º", "x": "No caso de não oferecimento da denúncia, ou sua rejeição, ou absolvição, é facultado ao indiciado ou ao réu, após o arquivamento definitivo do inquérito, ou trânsito em julgado da sentença, requerer a retirada da identificação fotográfica do inquérito ou processo, desde que apresente provas de sua identificação civil."},
-    {"a": "Art. 7º-A", "x": "A exclusão dos perfis genéticos dos bancos de dados ocorrerá: I – no caso de absolvição do acusado; ou II – no caso de condenação do acusado, mediante requerimento, após decorridos 20 (vinte) anos do cumprimento da pena."},
-    {"a": "Art. 7º-B", "x": "A identificação do perfil genético será armazenada em banco de dados sigiloso, conforme regulamento a ser expedido pelo Poder Executivo."}
+    {
+      "a": "Art. 1º",
+      "x": "O civilmente identificado não será submetido a identificação criminal, salvo nos casos previstos nesta Lei."
+    },
+    {
+      "a": "Art. 2º",
+      "x": "A identificação civil é atestada por qualquer dos seguintes documentos: I – carteira de identidade; II – carteira de trabalho; III – carteira profissional; IV – passaporte; V – carteira de identificação funcional; VI – outro documento público que permita a identificação do indiciado. Parágrafo único. Para as finalidades desta Lei, equiparam-se aos documentos de identificação civis os documentos de identificação militares."
+    },
+    {
+      "a": "Art. 3º",
+      "x": "Embora apresentado documento de identificação, poderá ocorrer identificação criminal quando: I – o documento apresentar rasura ou tiver indício de falsificação; II – o documento apresentado for insuficiente para identificar cabalmente o indiciado; III – o indiciado portar documentos de identidade distintos, com informações conflitantes entre si; IV – a identificação criminal for essencial às investigações policiais, segundo despacho da autoridade judiciária competente, que decidirá de ofício ou mediante representação da autoridade policial, do Ministério Público ou da defesa; V – constar de registros policiais o uso de outros nomes ou diferentes qualificações; VI – o estado de conservação ou a distância temporal ou da localidade da expedição do documento apresentado impossibilite a completa identificação dos caracteres essenciais; VII – houver recebimento da denúncia pelo juiz por: a) crime praticado com grave violência contra a pessoa; b) crime contra a liberdade sexual ou crime sexual contra vulnerável; c) crimes contra criança ou adolescente previstos nos arts. 240, 241, 241-A, 241-B e 241-C da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente); d) crime previsto no art. 2º da Lei nº 12.850, de 2 de agosto de 2013, quando a organização criminosa utilizar ou tiver à sua disposição armas de fogo. Parágrafo único. As cópias dos documentos apresentados deverão ser juntadas aos autos do inquérito, ou outra forma de investigação, ainda que consideradas insuficientes para identificar o indiciado."
+    },
+    {
+      "a": "Art. 4º",
+      "x": "Quando houver necessidade de identificação criminal, a autoridade encarregada tomará as providências necessárias para evitar o constrangimento do identificado."
+    },
+    {
+      "a": "Art. 5º",
+      "x": "A identificação criminal incluirá o processo datiloscópico e o fotográfico, que serão juntados aos autos da comunicação da prisão em flagrante, ou do inquérito policial ou outra forma de investigação. § 1º Nas hipóteses dos incisos IV e VII do caput do art. 3º, a identificação criminal incluirá a coleta de material biológico para a obtenção do perfil genético. § 2º Nos casos de prisão em flagrante em decorrência do cometimento dos crimes referidos no inciso VII do caput do art. 3º, também será realizada a identificação criminal que incluirá a coleta de material biológico para a obtenção do perfil genético."
+    },
+    {
+      "a": "Art. 5º-A",
+      "x": "Os dados relacionados à coleta do perfil genético deverão ser armazenados em banco de dados de perfis genéticos, gerenciado por unidade oficial de perícia criminal. § 1º As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, exceto determinação genética de gênero, consoante as normas constitucionais e internacionais sobre direitos humanos, genoma humano e dados genéticos. § 2º Os dados constantes dos bancos de dados de perfis genéticos terão caráter sigiloso, respondendo civil, penal e administrativamente aquele que permitir ou promover sua utilização para fins diversos dos previstos nesta Lei ou em decisão judicial. § 3º As informações obtidas a partir da coincidência de perfis genéticos deverão ser consignadas em laudo pericial firmado por perito oficial devidamente habilitado."
+    },
+    {
+      "a": "Art. 6º",
+      "x": "É vedado mencionar a identificação criminal do indiciado em atestados de antecedentes ou em informações não destinadas ao juízo criminal, antes do trânsito em julgado da sentença condenatória."
+    },
+    {
+      "a": "Art. 7º",
+      "x": "No caso de não oferecimento da denúncia, ou sua rejeição, ou absolvição, é facultado ao indiciado ou ao réu, após o arquivamento definitivo do inquérito, ou trânsito em julgado da sentença, requerer a retirada da identificação fotográfica do inquérito ou processo, desde que apresente provas de sua identificação civil."
+    },
+    {
+      "a": "Art. 7º-A",
+      "x": "A exclusão dos perfis genéticos dos bancos de dados ocorrerá: I – no caso de absolvição do acusado; ou II – no caso de condenação do acusado, mediante requerimento, após decorridos 20 (vinte) anos do cumprimento da pena."
+    },
+    {
+      "a": "Art. 7º-B",
+      "x": "A identificação do perfil genético será armazenada em banco de dados sigiloso, conforme regulamento a ser expedido pelo Poder Executivo."
+    }
   ]
 }

@@ -134,6 +134,18 @@
       "exemplo": "Um candidato bacharel em Direito, sem inscrição na OAB, atende ao requisito do art. 3º da Lei 12.830. Mas a lei orgânica da carreira pode exigir mais.",
       "juris": [],
       "atencao": "O requisito de três anos vem de outra lei e é citado no material; não o transfira para a Lei 12.830 sem conferir."
+    },
+    {
+      "titulo": "O. Lei 12.830/2013: função do delegado e exemplos",
+      "texto": [
+        "A Lei 12.830/2013 define a função do delegado de polícia como jurídica e de natureza essencial, exercida por bacharel em Direito. Atribui ao delegado a condução do inquérito e o ato privativo de indiciamento (art. 2º)."
+      ],
+      "itens": [
+        "Delegado que conduz inquérito e decide pelo indiciamento, de forma fundamentada.",
+        "Investigação criminal pelo delegado, com autonomia técnica."
+      ],
+      "exemplo": "Delegado que indicia alguém por ato fundamentado exerce atribuição privativa, prevista no art. 2º, § 6º.",
+      "atencao": "Pegadinha: indiciamento é privativo do delegado, mas a decisão de denunciar é do MP. Não confunda as duas fases."
     }
   ],
   "mnem": [],
@@ -231,76 +243,424 @@
     }
   ],
   "prova": [
-    {"ponto": "Natureza jurídica e exclusividade de Estado da função (art. 2º, caput)", "banca": "Cebraspe", "como": "O item diz que a função pode ser delegada a particular por ato administrativo; errado, por ser exclusiva de Estado."},
-    {"ponto": "Condução da investigação pelo delegado (§1º)", "banca": "Cebraspe", "como": "A banca troca 'delegado' por outra autoridade ou por decreto de secretário."},
-    {"ponto": "Requisição direta de perícia e dados (§2º)", "banca": "Cebraspe", "como": "O item exige autorização judicial prévia para a requisição comum; errado."},
-    {"ponto": "Indiciamento privativo e fundamentado (§6º)", "banca": "Ambas", "como": "A alternativa que dispensa fundamentação diante de prova robusta é errada."},
-    {"ponto": "Avocação: superior hierárquico, despacho fundamentado e motivos alternativos (§4º)", "banca": "Cebraspe", "como": "Ligar os motivos por 'e' em vez de 'ou' ou acrescentar motivo de conveniência é o erro típico."},
-    {"ponto": "Remoção por ato fundamentado (§5º)", "banca": "Cebraspe", "como": "O item atribui a remoção a autoridade específica ou fala em inamovibilidade; a lei não diz isso."},
-    {"ponto": "Bacharelado em Direito e inscrição na OAB (art. 3º)", "banca": "Ambas", "como": "Afirmar que é preciso estar inscrito na OAB é errado; o bacharelado basta pela Lei 12.830."},
-    {"ponto": "Tratamento protocolar do delegado (art. 3º)", "banca": "AOCP", "como": "A alternativa troca a comparação por outra categoria, como servidores administrativos."},
-    {"ponto": "Requisito de três anos da Lei 14.735/2023 (confira)", "banca": "AOCP", "como": "A banca cobra o requisito adicional de outra lei e mistura com a Lei 12.830; confira a redação."},
-    {"ponto": "PM e polícia judiciária", "banca": "Cebraspe", "como": "O item atribui à Polícia Militar as funções de polícia judiciária; errado, pois são das polícias civis e da PF."},
-    {"ponto": "Investigação criminal não exclusiva da polícia judiciária", "banca": "Cebraspe", "como": "O item afirma que só a polícia pode investigar; a banca cobra a posição sobre investigação pelo MP (confira o precedente)."},
-    {"ponto": "Avocação sem justificativa pelo delegado-geral", "banca": "AOCP", "como": "O enunciado descreve redistribuição por ser chefe; errado, exige despacho fundamentado e um dos dois motivos."},
-    {"ponto": "Indiciamento: não é condenação nem acusação", "banca": "Ambas", "como": "A alternativa que chama o indiciamento de denúncia ou de declaração de culpa é errada."},
-    {"ponto": "Lei 12.830: parágrafos com 'ou' e 'e'", "banca": "Cebraspe", "como": "Trocar 'ou' por 'e' nos motivos de avocação é a pegadinha que a banca mais repete."}
+    {
+      "ponto": "Natureza jurídica e exclusividade de Estado da função (art. 2º, caput)",
+      "banca": "Cebraspe",
+      "como": "O item diz que a função pode ser delegada a particular por ato administrativo; errado, por ser exclusiva de Estado."
+    },
+    {
+      "ponto": "Condução da investigação pelo delegado (§1º)",
+      "banca": "Cebraspe",
+      "como": "A banca troca 'delegado' por outra autoridade ou por decreto de secretário."
+    },
+    {
+      "ponto": "Requisição direta de perícia e dados (§2º)",
+      "banca": "Cebraspe",
+      "como": "O item exige autorização judicial prévia para a requisição comum; errado."
+    },
+    {
+      "ponto": "Indiciamento privativo e fundamentado (§6º)",
+      "banca": "Ambas",
+      "como": "A alternativa que dispensa fundamentação diante de prova robusta é errada."
+    },
+    {
+      "ponto": "Avocação: superior hierárquico, despacho fundamentado e motivos alternativos (§4º)",
+      "banca": "Cebraspe",
+      "como": "Ligar os motivos por 'e' em vez de 'ou' ou acrescentar motivo de conveniência é o erro típico."
+    },
+    {
+      "ponto": "Remoção por ato fundamentado (§5º)",
+      "banca": "Cebraspe",
+      "como": "O item atribui a remoção a autoridade específica ou fala em inamovibilidade; a lei não diz isso."
+    },
+    {
+      "ponto": "Bacharelado em Direito e inscrição na OAB (art. 3º)",
+      "banca": "Ambas",
+      "como": "Afirmar que é preciso estar inscrito na OAB é errado; o bacharelado basta pela Lei 12.830."
+    },
+    {
+      "ponto": "Tratamento protocolar do delegado (art. 3º)",
+      "banca": "AOCP",
+      "como": "A alternativa troca a comparação por outra categoria, como servidores administrativos."
+    },
+    {
+      "ponto": "Requisito de três anos da Lei 14.735/2023 (confira)",
+      "banca": "AOCP",
+      "como": "A banca cobra o requisito adicional de outra lei e mistura com a Lei 12.830; confira a redação."
+    },
+    {
+      "ponto": "PM e polícia judiciária",
+      "banca": "Cebraspe",
+      "como": "O item atribui à Polícia Militar as funções de polícia judiciária; errado, pois são das polícias civis e da PF."
+    },
+    {
+      "ponto": "Investigação criminal não exclusiva da polícia judiciária",
+      "banca": "Cebraspe",
+      "como": "O item afirma que só a polícia pode investigar; a banca cobra a posição sobre investigação pelo MP (confira o precedente)."
+    },
+    {
+      "ponto": "Avocação sem justificativa pelo delegado-geral",
+      "banca": "AOCP",
+      "como": "O enunciado descreve redistribuição por ser chefe; errado, exige despacho fundamentado e um dos dois motivos."
+    },
+    {
+      "ponto": "Indiciamento: não é condenação nem acusação",
+      "banca": "Ambas",
+      "como": "A alternativa que chama o indiciamento de denúncia ou de declaração de culpa é errada."
+    },
+    {
+      "ponto": "Lei 12.830: parágrafos com 'ou' e 'e'",
+      "banca": "Cebraspe",
+      "como": "Trocar 'ou' por 'e' nos motivos de avocação é a pegadinha que a banca mais repete."
+    }
   ],
   "flash": [
-    {"f": "Natureza das funções de polícia judiciária do delegado (art. 2º)", "v": "Jurídica, essencial e exclusiva de Estado."},
-    {"f": "Quem conduz a investigação criminal (§1º)?", "v": "O delegado de polícia, por inquérito ou outro procedimento previsto em lei."},
-    {"f": "Objeto da investigação criminal (§1º)", "v": "Apurar circunstâncias, materialidade e autoria."},
-    {"f": "Perícias, informações, documentos e dados: o delegado ___ (§2º).", "v": "Requisita."},
-    {"f": "Para requisitar perícia, o delegado precisa de autorização judicial prévia?", "v": "Não, a requisição é ato do próprio delegado (§2º)."},
-    {"f": "Indiciamento é privativo de quem?", "v": "Do delegado de polícia (§6º)."},
-    {"f": "Forma do indiciamento", "v": "Ato fundamentado, com análise técnico-jurídica do fato."},
-    {"f": "O que o indiciamento deve indicar?", "v": "Autoria, materialidade e suas circunstâncias."},
-    {"f": "Indiciar é condenar?", "v": "Não. É apontar formalmente o provável autor."},
-    {"f": "Quem avoca ou redistribui o inquérito em curso (§4º)?", "v": "Superior hierárquico."},
-    {"f": "Avocação ou redistribuição exige qual forma?", "v": "Despacho fundamentado."},
-    {"f": "Motivos de avocação (§4º)", "v": "Interesse público, ou inobservância de procedimentos que prejudique a eficácia da investigação; são alternativos."},
-    {"f": "Remoção do delegado: exige o quê? (§5º)", "v": "Ato fundamentado."},
-    {"f": "A lei garante inamovibilidade ao delegado?", "v": "Não."},
-    {"f": "Qual formação o cargo de delegado exige? (art. 3º)", "v": "Bacharelado em Direito."},
-    {"f": "O delegado precisa estar inscrito na OAB?", "v": "Não (art. 3º)."},
-    {"f": "Tratamento protocolar do delegado", "v": "O mesmo dos magistrados, membros da Defensoria e do MP e advogados."},
-    {"f": "Requisito adicional da Lei Orgânica das Polícias Civis (Lei 14.735/2023)", "v": "Três anos de atividade jurídica ou policial (confira)."},
-    {"f": "A função de polícia judiciária pode ser delegada a particular?", "v": "Não, é exclusiva de Estado."},
-    {"f": "A Polícia Militar exerce polícia judiciária?", "v": "Não; essa função é das polícias civis e da Polícia Federal."},
-    {"f": "Indiciamento sem fundamentação, mesmo com prova robusta", "v": "Irregular: o ato exige fundamentação."},
-    {"f": "Avocação por conveniência pessoal do superior", "v": "Não se admite: só por interesse público ou inobservância de procedimentos."},
-    {"f": "Inquérito concluído com indícios: para onde segue?", "v": "Ao Ministério Público."},
-    {"f": "A investigação criminal é exclusiva da polícia?", "v": "A banca cobra o entendimento de que o MP também pode investigar (confira o precedente)."},
-    {"f": "Quem pode indiciar por despacho próprio?", "v": "Juiz não indicia por despacho: o indiciamento é privativo do delegado."},
-    {"f": "Remoção do delegado: autoridade competente", "v": "A lei não diz; exige apenas ato fundamentado."},
-    {"f": "Avocação: quem fundamenta o despacho?", "v": "O superior hierárquico que avoca ou redistribui."},
-    {"f": "Função de polícia judiciária: quem exerce?", "v": "As polícias civis e a Polícia Federal, por meio do delegado."},
-    {"f": "Indiciamento aponta quem?", "v": "O provável autor do fato, com base técnico-jurídica."},
-    {"f": "Requisitos do art. 3º: basta o quê?", "v": "O bacharelado em Direito."}
+    {
+      "f": "Natureza das funções de polícia judiciária do delegado (art. 2º)",
+      "v": "Jurídica, essencial e exclusiva de Estado."
+    },
+    {
+      "f": "Quem conduz a investigação criminal (§1º)?",
+      "v": "O delegado de polícia, por inquérito ou outro procedimento previsto em lei."
+    },
+    {
+      "f": "Objeto da investigação criminal (§1º)",
+      "v": "Apurar circunstâncias, materialidade e autoria."
+    },
+    {
+      "f": "Perícias, informações, documentos e dados: o delegado ___ (§2º).",
+      "v": "Requisita."
+    },
+    {
+      "f": "Para requisitar perícia, o delegado precisa de autorização judicial prévia?",
+      "v": "Não, a requisição é ato do próprio delegado (§2º)."
+    },
+    {
+      "f": "Indiciamento é privativo de quem?",
+      "v": "Do delegado de polícia (§6º)."
+    },
+    {
+      "f": "Forma do indiciamento",
+      "v": "Ato fundamentado, com análise técnico-jurídica do fato."
+    },
+    {
+      "f": "O que o indiciamento deve indicar?",
+      "v": "Autoria, materialidade e suas circunstâncias."
+    },
+    {
+      "f": "Indiciar é condenar?",
+      "v": "Não. É apontar formalmente o provável autor."
+    },
+    {
+      "f": "Quem avoca ou redistribui o inquérito em curso (§4º)?",
+      "v": "Superior hierárquico."
+    },
+    {
+      "f": "Avocação ou redistribuição exige qual forma?",
+      "v": "Despacho fundamentado."
+    },
+    {
+      "f": "Motivos de avocação (§4º)",
+      "v": "Interesse público, ou inobservância de procedimentos que prejudique a eficácia da investigação; são alternativos."
+    },
+    {
+      "f": "Remoção do delegado: exige o quê? (§5º)",
+      "v": "Ato fundamentado."
+    },
+    {
+      "f": "A lei garante inamovibilidade ao delegado?",
+      "v": "Não."
+    },
+    {
+      "f": "Qual formação o cargo de delegado exige? (art. 3º)",
+      "v": "Bacharelado em Direito."
+    },
+    {
+      "f": "O delegado precisa estar inscrito na OAB?",
+      "v": "Não (art. 3º)."
+    },
+    {
+      "f": "Tratamento protocolar do delegado",
+      "v": "O mesmo dos magistrados, membros da Defensoria e do MP e advogados."
+    },
+    {
+      "f": "Requisito adicional da Lei Orgânica das Polícias Civis (Lei 14.735/2023)",
+      "v": "Três anos de atividade jurídica ou policial (confira)."
+    },
+    {
+      "f": "A função de polícia judiciária pode ser delegada a particular?",
+      "v": "Não, é exclusiva de Estado."
+    },
+    {
+      "f": "A Polícia Militar exerce polícia judiciária?",
+      "v": "Não; essa função é das polícias civis e da Polícia Federal."
+    },
+    {
+      "f": "Indiciamento sem fundamentação, mesmo com prova robusta",
+      "v": "Irregular: o ato exige fundamentação."
+    },
+    {
+      "f": "Avocação por conveniência pessoal do superior",
+      "v": "Não se admite: só por interesse público ou inobservância de procedimentos."
+    },
+    {
+      "f": "Inquérito concluído com indícios: para onde segue?",
+      "v": "Ao Ministério Público."
+    },
+    {
+      "f": "A investigação criminal é exclusiva da polícia?",
+      "v": "A banca cobra o entendimento de que o MP também pode investigar (confira o precedente)."
+    },
+    {
+      "f": "Quem pode indiciar por despacho próprio?",
+      "v": "Juiz não indicia por despacho: o indiciamento é privativo do delegado."
+    },
+    {
+      "f": "Remoção do delegado: autoridade competente",
+      "v": "A lei não diz; exige apenas ato fundamentado."
+    },
+    {
+      "f": "Avocação: quem fundamenta o despacho?",
+      "v": "O superior hierárquico que avoca ou redistribui."
+    },
+    {
+      "f": "Função de polícia judiciária: quem exerce?",
+      "v": "As polícias civis e a Polícia Federal, por meio do delegado."
+    },
+    {
+      "f": "Indiciamento aponta quem?",
+      "v": "O provável autor do fato, com base técnico-jurídica."
+    },
+    {
+      "f": "Requisitos do art. 3º: basta o quê?",
+      "v": "O bacharelado em Direito."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A função de polícia judiciária exercida pelo delegado de polícia é de natureza jurídica, essencial e exclusiva de Estado, não podendo ser delegada a particulares.", "alternativas": [], "gabarito": "C", "comentario": "É a redação do art. 2º, caput. A exclusividade de Estado é o que impede a delegação a particulares."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um decreto do Secretário de Segurança Pública pode transferir a condução de um inquérito policial a outra autoridade policial.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A condução da investigação é do delegado de polícia (art. 2º, §1º), e a função é exclusiva de Estado, o que impede a transferência por decreto."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante a investigação criminal, o delegado de polícia pode requisitar diretamente perícias, informações, documentos e dados que interessem à apuração dos fatos.", "alternativas": [], "gabarito": "C", "comentario": "É o §2º do art. 2º. A requisição é ato do próprio delegado, sem necessidade de pedido prévio ao juiz para a medida comum."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para requisitar perícia de interesse da investigação, o delegado de polícia precisa representar previamente ao juiz.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A requisição de perícia está no poder do delegado (art. 2º, §2º). A representação ao juiz é exigida só nas medidas sob reserva de jurisdição."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O indiciamento é ato privativo do delegado de polícia e deve ser realizado por ato fundamentado.", "alternativas": [], "gabarito": "C", "comentario": "É o §6º do art. 2º, que combina privatividade e fundamentação, com análise técnico-jurídica do fato."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um juiz de direito pode determinar, por despacho, o indiciamento de investigado que o delegado de polícia deixou de indiciar.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O indiciamento é privativo do delegado, por ato fundamentado (art. 2º, §6º). Nenhuma outra autoridade o pratica por despacho próprio."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O inquérito policial em curso só pode ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado.", "alternativas": [], "gabarito": "C", "comentario": "É a regra do art. 2º, §4º, que exige superior hierárquico e despacho fundamentado para avocação ou redistribuição."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A remoção do delegado de polícia depende de ato fundamentado.", "alternativas": [], "gabarito": "C", "comentario": "É o §5º do art. 2º. A lei exige motivação, mas não diz qual autoridade pratica o ato."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para ser delegado de polícia, é necessário ser bacharel em Direito e estar inscrito na Ordem dos Advogados do Brasil.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 3º exige apenas o bacharelado em Direito. A inscrição na OAB não é requisito da Lei 12.830."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O cargo de delegado de polícia recebe o mesmo tratamento protocolar que a lei dá aos magistrados, aos membros da Defensoria Pública e do Ministério Público e aos advogados.", "alternativas": [], "gabarito": "C", "comentario": "É a regra do art. 3º, que trata da equiparação protocolar do delegado às demais carreiras jurídicas."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "As polícias militares exercem as funções de polícia judiciária descritas na Lei 12.830/2013.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A polícia judiciária é função das polícias civis e da Polícia Federal. A Polícia Militar atua no policiamento ostensivo, sem essa função."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os motivos que autorizam a avocação de inquérito são alternativos: interesse público ou inobservância de procedimentos regulamentares que prejudique a eficácia da investigação.", "alternativas": [], "gabarito": "C", "comentario": "É o conteúdo do §4º do art. 2º, em que os motivos são ligados por 'ou'. Trocar o conectivo por 'e' é a pegadinha usual."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A remoção do delegado de polícia garante a ele inamovibilidade equivalente à da magistratura.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A lei exige motivação para a remoção, mas não garante inamovibilidade equivalente à da magistratura."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O delegado de polícia pode avocar inquérito policial instaurado por outro delegado, por ato próprio, desde que o faça no interesse da investigação.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A avocação é prerrogativa de superior hierárquico, mediante despacho fundamentado (art. 2º, §4º). Um delegado de mesmo nível não avoca por ato próprio, ainda que alegue interesse da investigação."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Segundo a Lei 12.830/2013, o indiciamento:", "alternativas": ["A) pode ser feito pelo promotor de justiça.", "B) é privativo do delegado de polícia, por ato fundamentado.", "C) dispensa análise técnico-jurídica do fato.", "D) cabe ao juiz, por despacho.", "E) é ato de comissão parlamentar de inquérito."], "gabarito": "B", "comentario": "É o §6º do art. 2º: privativo do delegado, por ato fundamentado, com análise técnico-jurídica. As demais alternativas atribuem o ato a outra autoridade ou dispensam exigências legais."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Para o cargo de delegado de polícia, a Lei 12.830/2013 exige:", "alternativas": ["A) inscrição na OAB.", "B) pós-graduação em Direito Penal.", "C) ser policial civil de carreira.", "D) bacharelado em Direito.", "E) aprovação no exame de ordem."], "gabarito": "D", "comentario": "O art. 3º exige bacharel em Direito. A inscrição na OAB e o exame de ordem não são requisitos da lei, e a pós-graduação também não."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A avocação de inquérito policial em curso:", "alternativas": ["A) pode ser feita por qualquer delegado.", "B) dispensa despacho.", "C) só pode ser feita por superior hierárquico, mediante despacho fundamentado.", "D) depende de requerimento do investigado.", "E) é ato exclusivo do juiz."], "gabarito": "C", "comentario": "O §4º do art. 2º exige superior hierárquico e despacho fundamentado. As demais alternativas criam requisitos ou autoridades que a lei não prevê."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos da Lei 12.830/2013, a avocação ou a redistribuição de inquérito policial pode ocorrer por motivo de:", "alternativas": ["A) interesse público.", "B) conveniência pessoal do delegado.", "C) pedido do investigado.", "D) determinação da imprensa.", "E) decisão do Ministério Público, sem motivação."], "gabarito": "A", "comentario": "Um dos motivos do §4º é o interesse público. As demais alternativas não aparecem na lei, e a E ainda dispensa motivação, o que a lei proíbe."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a requisição de perícia, informações, documentos e dados pelo delegado de polícia, é correto afirmar que:", "alternativas": ["A) depende de ordem judicial prévia.", "B) depende de requisição do Ministério Público.", "C) cabe apenas à Polícia Federal.", "D) é vedada na fase de investigação.", "E) pode ser feita diretamente pelo delegado, no curso da investigação."], "gabarito": "E", "comentario": "É o §2º do art. 2º, que atribui ao delegado a requisição durante a investigação. As alternativas A e B exigem autorização que a lei não impõe, e a C e a D restringem ou vedam a atribuição sem base legal."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à remoção do delegado de polícia, assinale a alternativa correta.", "alternativas": ["A) É feita por decreto do governador, sem motivação.", "B) Exige ato fundamentado.", "C) Independe de qualquer motivação.", "D) É competência exclusiva do secretário, sem exigência legal.", "E) É vedada pela lei."], "gabarito": "B", "comentario": "O §5º do art. 2º exige ato fundamentado. A lei não diz quem pratica o ato, o que torna A e D afirmações sem base, e a E contraria o próprio texto."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a natureza das funções de polícia judiciária exercidas pelo delegado de polícia, é correto afirmar que são:", "alternativas": ["A) delegáveis a particulares.", "B) acessórias e facultativas.", "C) exercidas pelas Forças Armadas.", "D) de natureza jurídica, essenciais e exclusivas de Estado.", "E) de natureza meramente administrativa."], "gabarito": "D", "comentario": "É a redação do art. 2º, caput. As demais alternativas contradizem a exclusividade de Estado e a natureza jurídica da função."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Não é atribuição do delegado de polícia, segundo a Lei 12.830/2013:", "alternativas": ["A) conduzir a investigação criminal.", "B) requisitar perícias, informações e dados.", "C) indiciar, por ato fundamentado.", "D) apurar as circunstâncias, a materialidade e a autoria.", "E) oferecer denúncia ao juízo criminal."], "gabarito": "E", "comentario": "A denúncia é função do Ministério Público. As demais alternativas são atribuições do delegado previstas no art. 2º, §§1º, 2º e 6º."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A função de polícia judiciária exercida pelo delegado de polícia é de natureza jurídica, essencial e exclusiva de Estado, não podendo ser delegada a particulares.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a redação do art. 2º, caput. A exclusividade de Estado é o que impede a delegação a particulares."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um decreto do Secretário de Segurança Pública pode transferir a condução de um inquérito policial a outra autoridade policial.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A condução da investigação é do delegado de polícia (art. 2º, §1º), e a função é exclusiva de Estado, o que impede a transferência por decreto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante a investigação criminal, o delegado de polícia pode requisitar diretamente perícias, informações, documentos e dados que interessem à apuração dos fatos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o §2º do art. 2º. A requisição é ato do próprio delegado, sem necessidade de pedido prévio ao juiz para a medida comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para requisitar perícia de interesse da investigação, o delegado de polícia precisa representar previamente ao juiz.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A requisição de perícia está no poder do delegado (art. 2º, §2º). A representação ao juiz é exigida só nas medidas sob reserva de jurisdição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O indiciamento é ato privativo do delegado de polícia e deve ser realizado por ato fundamentado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o §6º do art. 2º, que combina privatividade e fundamentação, com análise técnico-jurídica do fato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um juiz de direito pode determinar, por despacho, o indiciamento de investigado que o delegado de polícia deixou de indiciar.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O indiciamento é privativo do delegado, por ato fundamentado (art. 2º, §6º). Nenhuma outra autoridade o pratica por despacho próprio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O inquérito policial em curso só pode ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a regra do art. 2º, §4º, que exige superior hierárquico e despacho fundamentado para avocação ou redistribuição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A remoção do delegado de polícia depende de ato fundamentado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o §5º do art. 2º. A lei exige motivação, mas não diz qual autoridade pratica o ato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para ser delegado de polícia, é necessário ser bacharel em Direito e estar inscrito na Ordem dos Advogados do Brasil.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O art. 3º exige apenas o bacharelado em Direito. A inscrição na OAB não é requisito da Lei 12.830."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O cargo de delegado de polícia recebe o mesmo tratamento protocolar que a lei dá aos magistrados, aos membros da Defensoria Pública e do Ministério Público e aos advogados.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a regra do art. 3º, que trata da equiparação protocolar do delegado às demais carreiras jurídicas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "As polícias militares exercem as funções de polícia judiciária descritas na Lei 12.830/2013.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A polícia judiciária é função das polícias civis e da Polícia Federal. A Polícia Militar atua no policiamento ostensivo, sem essa função."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os motivos que autorizam a avocação de inquérito são alternativos: interesse público ou inobservância de procedimentos regulamentares que prejudique a eficácia da investigação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o conteúdo do §4º do art. 2º, em que os motivos são ligados por 'ou'. Trocar o conectivo por 'e' é a pegadinha usual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A remoção do delegado de polícia garante a ele inamovibilidade equivalente à da magistratura.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A lei exige motivação para a remoção, mas não garante inamovibilidade equivalente à da magistratura."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O delegado de polícia pode avocar inquérito policial instaurado por outro delegado, por ato próprio, desde que o faça no interesse da investigação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A avocação é prerrogativa de superior hierárquico, mediante despacho fundamentado (art. 2º, §4º). Um delegado de mesmo nível não avoca por ato próprio, ainda que alegue interesse da investigação."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Segundo a Lei 12.830/2013, o indiciamento:",
+      "alternativas": [
+        "A) pode ser feito pelo promotor de justiça.",
+        "B) é privativo do delegado de polícia, por ato fundamentado.",
+        "C) dispensa análise técnico-jurídica do fato.",
+        "D) cabe ao juiz, por despacho.",
+        "E) é ato de comissão parlamentar de inquérito."
+      ],
+      "gabarito": "B",
+      "comentario": "É o §6º do art. 2º: privativo do delegado, por ato fundamentado, com análise técnico-jurídica. As demais alternativas atribuem o ato a outra autoridade ou dispensam exigências legais."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Para o cargo de delegado de polícia, a Lei 12.830/2013 exige:",
+      "alternativas": [
+        "A) inscrição na OAB.",
+        "B) pós-graduação em Direito Penal.",
+        "C) ser policial civil de carreira.",
+        "D) bacharelado em Direito.",
+        "E) aprovação no exame de ordem."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 3º exige bacharel em Direito. A inscrição na OAB e o exame de ordem não são requisitos da lei, e a pós-graduação também não."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A avocação de inquérito policial em curso:",
+      "alternativas": [
+        "A) pode ser feita por qualquer delegado.",
+        "B) dispensa despacho.",
+        "C) só pode ser feita por superior hierárquico, mediante despacho fundamentado.",
+        "D) depende de requerimento do investigado.",
+        "E) é ato exclusivo do juiz."
+      ],
+      "gabarito": "C",
+      "comentario": "O §4º do art. 2º exige superior hierárquico e despacho fundamentado. As demais alternativas criam requisitos ou autoridades que a lei não prevê."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos da Lei 12.830/2013, a avocação ou a redistribuição de inquérito policial pode ocorrer por motivo de:",
+      "alternativas": [
+        "A) interesse público.",
+        "B) conveniência pessoal do delegado.",
+        "C) pedido do investigado.",
+        "D) determinação da imprensa.",
+        "E) decisão do Ministério Público, sem motivação."
+      ],
+      "gabarito": "A",
+      "comentario": "Um dos motivos do §4º é o interesse público. As demais alternativas não aparecem na lei, e a E ainda dispensa motivação, o que a lei proíbe."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a requisição de perícia, informações, documentos e dados pelo delegado de polícia, é correto afirmar que:",
+      "alternativas": [
+        "A) depende de ordem judicial prévia.",
+        "B) depende de requisição do Ministério Público.",
+        "C) cabe apenas à Polícia Federal.",
+        "D) é vedada na fase de investigação.",
+        "E) pode ser feita diretamente pelo delegado, no curso da investigação."
+      ],
+      "gabarito": "E",
+      "comentario": "É o §2º do art. 2º, que atribui ao delegado a requisição durante a investigação. As alternativas A e B exigem autorização que a lei não impõe, e a C e a D restringem ou vedam a atribuição sem base legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à remoção do delegado de polícia, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É feita por decreto do governador, sem motivação.",
+        "B) Exige ato fundamentado.",
+        "C) Independe de qualquer motivação.",
+        "D) É competência exclusiva do secretário, sem exigência legal.",
+        "E) É vedada pela lei."
+      ],
+      "gabarito": "B",
+      "comentario": "O §5º do art. 2º exige ato fundamentado. A lei não diz quem pratica o ato, o que torna A e D afirmações sem base, e a E contraria o próprio texto."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a natureza das funções de polícia judiciária exercidas pelo delegado de polícia, é correto afirmar que são:",
+      "alternativas": [
+        "A) delegáveis a particulares.",
+        "B) acessórias e facultativas.",
+        "C) exercidas pelas Forças Armadas.",
+        "D) de natureza jurídica, essenciais e exclusivas de Estado.",
+        "E) de natureza meramente administrativa."
+      ],
+      "gabarito": "D",
+      "comentario": "É a redação do art. 2º, caput. As demais alternativas contradizem a exclusividade de Estado e a natureza jurídica da função."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Não é atribuição do delegado de polícia, segundo a Lei 12.830/2013:",
+      "alternativas": [
+        "A) conduzir a investigação criminal.",
+        "B) requisitar perícias, informações e dados.",
+        "C) indiciar, por ato fundamentado.",
+        "D) apurar as circunstâncias, a materialidade e a autoria.",
+        "E) oferecer denúncia ao juízo criminal."
+      ],
+      "gabarito": "E",
+      "comentario": "A denúncia é função do Ministério Público. As demais alternativas são atribuições do delegado previstas no art. 2º, §§1º, 2º e 6º."
+    }
   ],
   "ofic": [
     {
@@ -353,9 +713,21 @@
     }
   ],
   "lei": [
-    {"a": "Lei 12.830/2013, art. 2º, caput e §§ 1º e 2º", "x": "Art. 2º As funções de polícia judiciária e a apuração de infrações penais exercidas pelo delegado de polícia são de natureza jurídica, essenciais e exclusivas de Estado. § 1º Ao delegado de polícia, na qualidade de autoridade policial, cabe a condução da investigação criminal por meio de inquérito policial ou outro procedimento previsto em lei, que tem como objetivo a apuração das circunstâncias, da materialidade e da autoria das infrações penais. § 2º Durante a investigação criminal, cabe ao delegado de polícia a requisição de perícia, informações, documentos e dados que interessem à apuração dos fatos."},
-    {"a": "Lei 12.830/2013, art. 2º, § 6º", "x": "Art. 2º, § 6º O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias."},
-    {"a": "Lei 12.830/2013, art. 3º", "x": "Art. 3º O cargo de delegado de polícia é privativo de bacharel em Direito, devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados."},
-    {"a": "Lei 12.830/2013, art. 2º, §§ 4º e 5º", "x": "Art. 2º, § 4º O inquérito policial ou outro procedimento previsto em lei em curso somente poderá ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado, por motivo de interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação. § 5º A remoção do delegado de polícia dar-se-á somente por ato fundamentado."}
+    {
+      "a": "Lei 12.830/2013, art. 2º, caput e §§ 1º e 2º",
+      "x": "Art. 2º As funções de polícia judiciária e a apuração de infrações penais exercidas pelo delegado de polícia são de natureza jurídica, essenciais e exclusivas de Estado. § 1º Ao delegado de polícia, na qualidade de autoridade policial, cabe a condução da investigação criminal por meio de inquérito policial ou outro procedimento previsto em lei, que tem como objetivo a apuração das circunstâncias, da materialidade e da autoria das infrações penais. § 2º Durante a investigação criminal, cabe ao delegado de polícia a requisição de perícia, informações, documentos e dados que interessem à apuração dos fatos."
+    },
+    {
+      "a": "Lei 12.830/2013, art. 2º, § 6º",
+      "x": "Art. 2º, § 6º O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias."
+    },
+    {
+      "a": "Lei 12.830/2013, art. 3º",
+      "x": "Art. 3º O cargo de delegado de polícia é privativo de bacharel em Direito, devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados."
+    },
+    {
+      "a": "Lei 12.830/2013, art. 2º, §§ 4º e 5º",
+      "x": "Art. 2º, § 4º O inquérito policial ou outro procedimento previsto em lei em curso somente poderá ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado, por motivo de interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação. § 5º A remoção do delegado de polícia dar-se-á somente por ato fundamentado."
+    }
   ]
 }
