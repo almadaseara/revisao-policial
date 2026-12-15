@@ -22,7 +22,11 @@
       ],
       "exemplo": "Em 10/04/2026, Lúcio abordou Rita com uma faca e levou a bolsa dela. Em 10/05/2026, Caio fez o mesmo com outra vítima. Os dois praticaram roubo, mas Lúcio responde com a pena de 4 a 10 anos (fato anterior à Lei 15.397/2026) e Caio com a de 6 a 10 (fato posterior).",
       "juris": [
-        {"t": "STJ, Tema repetitivo 1171: a utilização de simulacro de arma configura a elementar grave ameaça do roubo e impede a substituição da pena por restritiva de direitos.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1171&cod_tema_final=1171", "status": "vigente"}
+        {
+          "t": "STJ, Tema repetitivo 1171: a utilização de simulacro de arma configura a elementar grave ameaça do roubo e impede a substituição da pena por restritiva de direitos.",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1171&cod_tema_final=1171",
+          "status": "vigente"
+        }
       ],
       "atencao": "Se a prova trouxer um roubo simples sem data, a pena a considerar é a vigente (6 a 10). Se trouxer data anterior a 04/05/2026, a pena do fato é a antiga (4 a 10). A banca gosta de testar a irretroatividade da lei nova."
     },
@@ -45,7 +49,11 @@
       ],
       "exemplo": "Renato, com uma faca, deu voz de assalto, mas a vítima só tinha o documento de identidade e ele foi embora sem levar nada. Houve roubo tentado, majorado pelo emprego de arma branca, e não crime impossível.",
       "juris": [
-        {"t": "STJ, Tema 1227 (afetado): se a violência do roubo pode ser dirigida contra um objeto, como no puxão da bolsa. Ainda sem tese; confira o andamento.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1227&cod_tema_final=1227", "status": "pendente"}
+        {
+          "t": "STJ, Tema 1227 (afetado): se a violência do roubo pode ser dirigida contra um objeto, como no puxão da bolsa. Ainda sem tese; confira o andamento.",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1227&cod_tema_final=1227",
+          "status": "pendente"
+        }
       ],
       "atencao": "‘Violência contra coisa que não atinge pessoa configura roubo’ é item errado clássico do Cebraspe (PRF 2021). Mas atenção: o puxão que fere a vítima, ou a arrancada de bolsa que a derruba, já é violência contra pessoa."
     },
@@ -68,8 +76,16 @@
       ],
       "exemplo": "João entra em um ônibus e, com arma de fogo, subtrai os celulares de cinco passageiros. Responde por cinco roubos em concurso formal, todos majorados pelo emprego de arma de fogo.",
       "juris": [
-        {"t": "STJ, Súmula 582 (Tema 916): consuma-se o roubo com a inversão da posse do bem mediante violência ou grave ameaça, ainda que por breve tempo e em seguida à perseguição imediata e recuperação da coisa, sendo prescindível a posse mansa e pacífica ou desvigiada.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
-        {"t": "STJ, Tema repetitivo 1192: roubos com uma única conduta, sem desígnios autônomos, contra patrimônios de vítimas diferentes, ainda que da mesma família, configuram concurso formal (art. 70 do CP).", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1192&cod_tema_final=1192", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 582 (Tema 916): consuma-se o roubo com a inversão da posse do bem mediante violência ou grave ameaça, ainda que por breve tempo e em seguida à perseguição imediata e recuperação da coisa, sendo prescindível a posse mansa e pacífica ou desvigiada.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Tema repetitivo 1192: roubos com uma única conduta, sem desígnios autônomos, contra patrimônios de vítimas diferentes, ainda que da mesma família, configuram concurso formal (art. 70 do CP).",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1192&cod_tema_final=1192",
+          "status": "vigente"
+        }
       ],
       "atencao": "Item que diga que a recuperação imediata do bem pela polícia transforma o roubo em tentado está errado (Súmula 582). Já a tentativa existe quando o agente não chegou a ter a posse."
     },
@@ -135,7 +151,11 @@
       ],
       "exemplo": "José e Pedro, armados com facas, rendem o motorista de um caminhão-tanque que levava gasolina da base de distribuição aos postos e fogem com o veículo e a carga. Incidem o concurso de pessoas (II), a arma branca (VII) e o combustível retirado de unidade de transporte (XI), sempre de 1/3 até metade.",
       "juris": [
-        {"t": "STJ, Súmula 443: o aumento na terceira fase da pena do roubo circunstanciado exige fundamentação concreta, não bastando a mera indicação do número de majorantes.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 443: o aumento na terceira fase da pena do roubo circunstanciado exige fundamentação concreta, não bastando a mera indicação do número de majorantes.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
       ],
       "atencao": "O inciso X (subtração de arma de fogo) é diferente do § 2º-A, I (emprego de arma de fogo). No X, a arma de fogo é o objeto roubado; no § 2º-A, I, é o instrumento da ameaça. O inciso XI não incide sobre o combustível que está no tanque do carro particular: a lei fala em carga e instalações de armazenamento ou transporte de combustível."
     },
@@ -162,9 +182,21 @@
       ],
       "exemplo": "Em uma lanchonete, o assaltante exibe uma bomba caseira e ameaça explodir o local se não receber o caixa. Não incide o § 2º-A, II, porque não houve destruição ou rompimento de obstáculo por explosão. Já no assalto ao banco em que o cofre é arrombado com explosivo, a majorante incide.",
       "juris": [
-        {"t": "STJ, Jurisprudência em Teses 51: é prescindível a apreensão e perícia da arma de fogo quando evidenciado o seu emprego por outros meios; cabe à defesa provar que a arma não tinha potencial lesivo; arma sem potencial lesivo atestado por perícia configura grave ameaça, mas não a majorante.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "atencao"},
-        {"t": "STJ, Tema 1407 (afetado): se é exigível apreensão e/ou perícia da arma de fogo para a majorante do art. 157, § 2º-A, I. Ainda sem tese; confira.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1407&cod_tema_final=1407", "status": "pendente"},
-        {"t": "STJ, Tema repetitivo 1110: em razão da novatio legis in mellius da Lei 13.654/2018, o emprego de arma branca, embora não configurasse causa de aumento, pode fundamentar a elevação da pena-base quando as circunstâncias justificarem (vale para fatos anteriores a 23/01/2020).", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1110&cod_tema_final=1110", "status": "vigente"}
+        {
+          "t": "STJ, Jurisprudência em Teses 51: é prescindível a apreensão e perícia da arma de fogo quando evidenciado o seu emprego por outros meios; cabe à defesa provar que a arma não tinha potencial lesivo; arma sem potencial lesivo atestado por perícia configura grave ameaça, mas não a majorante.",
+          "fonte": "https://scon.stj.jus.br/SCON/jt/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, Tema 1407 (afetado): se é exigível apreensão e/ou perícia da arma de fogo para a majorante do art. 157, § 2º-A, I. Ainda sem tese; confira.",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1407&cod_tema_final=1407",
+          "status": "pendente"
+        },
+        {
+          "t": "STJ, Tema repetitivo 1110: em razão da novatio legis in mellius da Lei 13.654/2018, o emprego de arma branca, embora não configurasse causa de aumento, pode fundamentar a elevação da pena-base quando as circunstâncias justificarem (vale para fatos anteriores a 23/01/2020).",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1110&cod_tema_final=1110",
+          "status": "vigente"
+        }
       ],
       "atencao": "‘O emprego de arma de fogo qualifica o roubo’ está errado: arma é majorante, não qualificadora. E ‘arma de brinquedo gera a majorante do § 2º-A’ também está errado (gera só a grave ameaça)."
     },
@@ -187,7 +219,11 @@
       ],
       "exemplo": "Ao tentar arrancar o celular, o assaltante empurra a vítima, que cai e fratura a coluna, ficando paraplégica. Há roubo qualificado pela lesão grave (§ 3º, I), ainda que o agente não quisesse esse resultado.",
       "juris": [
-        {"t": "STJ, HC 554.155/SP (6ª Turma, 2021): as majorantes do roubo aplicam-se somente aos roubos próprios e impróprios; os roubos qualificados pelo resultado (§ 3º) são tipos derivados com penas próprias.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "STJ, HC 554.155/SP (6ª Turma, 2021): as majorantes do roubo aplicam-se somente aos roubos próprios e impróprios; os roubos qualificados pelo resultado (§ 3º) são tipos derivados com penas próprias.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "Como o resultado pode ser culposo, a vítima precisa ter sofrido violência real. A banca costuma perguntar se o § 3º se aplica ao roubo por ‘mera ameaça’: não."
     },
@@ -214,9 +250,21 @@
       ],
       "exemplo": "Dois assaltantes abordam Porfírio em um ponto de ônibus, armados. Ao anunciar o assalto, Porfírio reage, e um deles o mata com um disparo. Fogem sem levar nada. É latrocínio consumado (Súmula 610 do STF), ainda que nenhum bem tenha sido subtraído.",
       "juris": [
-        {"t": "STF, Súmula 610: há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"},
-        {"t": "STF, Súmula 603: a competência para o processo e julgamento de latrocínio é do juiz singular e não do Tribunal do Júri.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"},
-        {"t": "STJ e STF, várias mortes com um só patrimônio: divergência entre crime único de latrocínio (STF; STJ em 2023, AgRg no AREsp 2.119.185/RS) e concurso formal impróprio (STJ, AgRg no HC 940.579/SP, 2024). Confira.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "divergencia"}
+        {
+          "t": "STF, Súmula 610: há crime de latrocínio quando o homicídio se consuma, ainda que não realize o agente a subtração de bens da vítima.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Súmula 603: a competência para o processo e julgamento de latrocínio é do juiz singular e não do Tribunal do Júri.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ e STF, várias mortes com um só patrimônio: divergência entre crime único de latrocínio (STF; STJ em 2023, AgRg no AREsp 2.119.185/RS) e concurso formal impróprio (STJ, AgRg no HC 940.579/SP, 2024). Confira.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "divergencia"
+        }
       ],
       "atencao": "Latrocínio tentado existe: subtração consumada com morte apenas tentada. Também existe tentativa de latrocínio quando há animus necandi e a morte não ocorre por circunstâncias alheias. Já ‘subtração tentada e morte consumada’ nunca é tentado: é consumado."
     },
@@ -257,122 +305,857 @@
         "Não é hediondo: roubo simples e roubo com [[arma branca]]."
       ],
       "atencao": "Cuidado com ‘roubo com concurso de pessoas é hediondo’: errado. A hediondez do roubo é seletiva (restrição de liberdade, arma de fogo, resultado)."
+    },
+    {
+      "titulo": "N. Roubo: definição, majorantes e exemplos",
+      "texto": [
+        "Roubo é subtrair coisa alheia móvel mediante grave ameaça ou violência à pessoa, ou por qualquer meio que reduza a capacidade de resistência (CP, art. 157). A pena base é de quatro a dez anos e multa."
+      ],
+      "itens": [
+        "Roubo com violência: empurrar a vítima e tomar a bolsa.",
+        "Roubo com grave ameaça: apontar arma simulada para obter o celular.",
+        "Majorante (§ 2º): emprego de arma, concurso de agentes, restrição da liberdade, transporte de valores.",
+        "Arma de fogo (§ 2º-A): aumento de dois terços.",
+        "Latrocínio (§ 3º): roubo com morte. Lesão grave também qualifica."
+      ],
+      "exemplo": "Roubo que resulta em morte da vítima é latrocínio, crime hediondo, que o STF julga pelo juízo singular, e não pelo júri (Súmula 603).",
+      "atencao": "Pegadinha: furto x roubo: no furto não há violência nem grave ameaça; no roubo, há. Sem violência, é furto, ainda que a vítima perceba."
     }
   ],
   "mnem": [],
   "quadros": [
-    {"titulo": "Penas do art. 157 (vigentes)", "cor": "azul", "linhas": ["Caput e § 1º (impróprio): [[6 a 10 anos]] e multa", "§ 1º-A (bens essenciais ao serviço público): [[6 a 12 anos]] e multa", "§ 3º, I (lesão grave): [[7 a 18 anos]] e multa", "§ 3º, II (latrocínio): [[24 a 30 anos]] e multa", "§ 5º (latrocínio por facção): [[20 a 40 anos]] e multa", "§ 2º-B (arma de fogo restrita ou proibida): pena do caput em [[dobro]]"], "caiEmProva": "Pena do roubo simples subiu para 6 a 10 em 04/05/2026 e não retroage."},
-    {"titulo": "Frações das majorantes", "cor": "vermelho", "linhas": ["§ 2º (II a XI): [[1/3 até metade]]", "§ 2º-A (arma de fogo, explosivo em obstáculo, resultados do combustível): [[2/3]]", "§ 2º-B (arma de fogo de uso restrito ou proibido): pena [[em dobro]]", "§ 4º (facção, milícia, paramilitar): pena do caput em [[triplo]]", "Súmula 443: contar majorantes [[não basta]] para passar de 1/3"], "caiEmProva": "Arma de fogo é 2/3; arma branca é 1/3 até metade; a de uso restrito é pena em dobro."},
-    {"titulo": "Roubo próprio × impróprio", "cor": "verde", "linhas": ["Próprio: violência ou ameaça [[antes ou durante]] a subtração, para subtrair", "Impróprio: violência ou ameaça [[logo depois]] da subtração", "Impróprio: finalidade de garantir a [[coisa ou a impunidade]]", "Violência imprópria: só no [[próprio]]", "Tentativa: cabe no próprio; no impróprio prevalece [[não cabe]]", "Pena: [[a mesma]] nos dois"], "caiEmProva": "Subtrair e depois drogar a vítima para fugir é furto, não roubo impróprio."},
-    {"titulo": "Roubo × extorsão", "cor": "roxo", "linhas": ["Roubo: colaboração da vítima é [[dispensável]]", "Extorsão: colaboração da vítima é [[indispensável]]", "Roubo: objeto é coisa alheia [[móvel]]", "Extorsão: qualquer indevida vantagem [[econômica]] (até imóvel)", "Entre os dois: [[sem]] continuidade delitiva", "Roubo do bem e depois senha do cartão: [[concurso material]]"], "caiEmProva": "Teste: a vítima poderia ser dispensada sem que o agente alcançasse a vantagem? Se sim, roubo."},
-    {"titulo": "Latrocínio: subtração × morte", "cor": "laranja", "linhas": ["Subtração consumada + morte consumada: [[consumado]]", "Subtração tentada + morte consumada: [[consumado]] (Súmula 610 STF)", "Subtração consumada + morte tentada: [[tentado]]", "Subtração tentada + morte tentada: [[tentado]]", "Competência: [[juiz singular]] (Súmula 603 STF)", "Comparsa morto pela vítima: [[não é]] latrocínio"], "caiEmProva": "Basta a morte consumada para o latrocínio se consumar."},
-    {"titulo": "Arma no roubo: linha do tempo", "cor": "azul", "linhas": ["Até abril/2018: arma (qualquer) majora de [[1/3 até metade]]", "Lei 13.654/2018: arma branca [[deixa]] de majorar; arma de fogo passa a 2/3", "Lei 13.964/2019 (23/01/2020): arma branca [[volta]] a majorar", "Mesma lei: arma de fogo restrita ou proibida: pena em [[dobro]]", "Entre 2018 e 2020, arma branca: sem majorante, mas serve de [[circunstância judicial]] (Tema 1110)"], "caiEmProva": "Lei mais gravosa não retroage: a data do fato decide a majorante."},
-    {"titulo": "Novas majorantes do § 2º", "cor": "vermelho", "linhas": ["VIII: fios, cabos, equipamentos de energia, telefonia ou dados; material ferroviário ou [[metroviário]] (Lei 15.181/2025)", "IX: [[celular]], computador, tablet e dispositivos semelhantes (Lei 15.397/2026)", "X: subtração de [[arma de fogo]] (Lei 15.397/2026)", "XI: [[combustíveis]] de produção, armazenamento ou transporte (Lei 15.517/2026)", "Todas: 1/3 até metade, [[sem retroação]]"], "caiEmProva": "No roubo, fios e combustíveis são majorantes; no furto, são qualificadoras."},
-    {"titulo": "Hediondos no roubo", "cor": "verde", "linhas": ["Com restrição da liberdade da vítima (§ 2º, V): [[hediondo]]", "Com arma de fogo (§ 2º-A, I): [[hediondo]]", "Com arma de fogo restrita ou proibida (§ 2º-B): [[hediondo]]", "Qualificado por lesão grave ou morte (§ 3º): [[hediondo]]", "Simples, concurso de pessoas, arma branca, celular: [[não]] hediondo"], "caiEmProva": "Roubo com arma branca não é hediondo; com arma de fogo é."},
-    {"titulo": "Arma de fogo: prova e simulacro", "cor": "roxo", "linhas": ["Apreensão e perícia: [[dispensáveis]] se provado por outros meios", "Quem diz que a arma era inapta tem o [[ônus]] de provar", "Arma desmuniciada ou quebrada: não majora, mas é [[roubo]]", "Simulacro: grave ameaça, [[sem]] a majorante da arma de fogo", "Roubo com simulacro: [[sem]] substituição por restritiva (Tema 1171)"], "caiEmProva": "Simulacro de arma: é roubo sem a majorante, e sem pena restritiva."},
-    {"titulo": "Quando não vale a escusa absolutória", "cor": "laranja", "linhas": ["Crime de [[roubo ou extorsão]]", "Crime com [[violência ou grave ameaça]] à pessoa", "Estranho que [[participa]] do crime", "Vítima com [[60 anos ou mais]]", "Art. 183-A: contra instituições financeiras e segurança privada, pena de [[1/3 até o dobro]]"], "caiEmProva": "Filho que rouba o pai responde normalmente: o art. 183, I, afasta a escusa."}
+    {
+      "titulo": "Penas do art. 157 (vigentes)",
+      "cor": "azul",
+      "linhas": [
+        "Caput e § 1º (impróprio): [[6 a 10 anos]] e multa",
+        "§ 1º-A (bens essenciais ao serviço público): [[6 a 12 anos]] e multa",
+        "§ 3º, I (lesão grave): [[7 a 18 anos]] e multa",
+        "§ 3º, II (latrocínio): [[24 a 30 anos]] e multa",
+        "§ 5º (latrocínio por facção): [[20 a 40 anos]] e multa",
+        "§ 2º-B (arma de fogo restrita ou proibida): pena do caput em [[dobro]]"
+      ],
+      "caiEmProva": "Pena do roubo simples subiu para 6 a 10 em 04/05/2026 e não retroage."
+    },
+    {
+      "titulo": "Frações das majorantes",
+      "cor": "vermelho",
+      "linhas": [
+        "§ 2º (II a XI): [[1/3 até metade]]",
+        "§ 2º-A (arma de fogo, explosivo em obstáculo, resultados do combustível): [[2/3]]",
+        "§ 2º-B (arma de fogo de uso restrito ou proibido): pena [[em dobro]]",
+        "§ 4º (facção, milícia, paramilitar): pena do caput em [[triplo]]",
+        "Súmula 443: contar majorantes [[não basta]] para passar de 1/3"
+      ],
+      "caiEmProva": "Arma de fogo é 2/3; arma branca é 1/3 até metade; a de uso restrito é pena em dobro."
+    },
+    {
+      "titulo": "Roubo próprio × impróprio",
+      "cor": "verde",
+      "linhas": [
+        "Próprio: violência ou ameaça [[antes ou durante]] a subtração, para subtrair",
+        "Impróprio: violência ou ameaça [[logo depois]] da subtração",
+        "Impróprio: finalidade de garantir a [[coisa ou a impunidade]]",
+        "Violência imprópria: só no [[próprio]]",
+        "Tentativa: cabe no próprio; no impróprio prevalece [[não cabe]]",
+        "Pena: [[a mesma]] nos dois"
+      ],
+      "caiEmProva": "Subtrair e depois drogar a vítima para fugir é furto, não roubo impróprio."
+    },
+    {
+      "titulo": "Roubo × extorsão",
+      "cor": "roxo",
+      "linhas": [
+        "Roubo: colaboração da vítima é [[dispensável]]",
+        "Extorsão: colaboração da vítima é [[indispensável]]",
+        "Roubo: objeto é coisa alheia [[móvel]]",
+        "Extorsão: qualquer indevida vantagem [[econômica]] (até imóvel)",
+        "Entre os dois: [[sem]] continuidade delitiva",
+        "Roubo do bem e depois senha do cartão: [[concurso material]]"
+      ],
+      "caiEmProva": "Teste: a vítima poderia ser dispensada sem que o agente alcançasse a vantagem? Se sim, roubo."
+    },
+    {
+      "titulo": "Latrocínio: subtração × morte",
+      "cor": "laranja",
+      "linhas": [
+        "Subtração consumada + morte consumada: [[consumado]]",
+        "Subtração tentada + morte consumada: [[consumado]] (Súmula 610 STF)",
+        "Subtração consumada + morte tentada: [[tentado]]",
+        "Subtração tentada + morte tentada: [[tentado]]",
+        "Competência: [[juiz singular]] (Súmula 603 STF)",
+        "Comparsa morto pela vítima: [[não é]] latrocínio"
+      ],
+      "caiEmProva": "Basta a morte consumada para o latrocínio se consumar."
+    },
+    {
+      "titulo": "Arma no roubo: linha do tempo",
+      "cor": "azul",
+      "linhas": [
+        "Até abril/2018: arma (qualquer) majora de [[1/3 até metade]]",
+        "Lei 13.654/2018: arma branca [[deixa]] de majorar; arma de fogo passa a 2/3",
+        "Lei 13.964/2019 (23/01/2020): arma branca [[volta]] a majorar",
+        "Mesma lei: arma de fogo restrita ou proibida: pena em [[dobro]]",
+        "Entre 2018 e 2020, arma branca: sem majorante, mas serve de [[circunstância judicial]] (Tema 1110)"
+      ],
+      "caiEmProva": "Lei mais gravosa não retroage: a data do fato decide a majorante."
+    },
+    {
+      "titulo": "Novas majorantes do § 2º",
+      "cor": "vermelho",
+      "linhas": [
+        "VIII: fios, cabos, equipamentos de energia, telefonia ou dados; material ferroviário ou [[metroviário]] (Lei 15.181/2025)",
+        "IX: [[celular]], computador, tablet e dispositivos semelhantes (Lei 15.397/2026)",
+        "X: subtração de [[arma de fogo]] (Lei 15.397/2026)",
+        "XI: [[combustíveis]] de produção, armazenamento ou transporte (Lei 15.517/2026)",
+        "Todas: 1/3 até metade, [[sem retroação]]"
+      ],
+      "caiEmProva": "No roubo, fios e combustíveis são majorantes; no furto, são qualificadoras."
+    },
+    {
+      "titulo": "Hediondos no roubo",
+      "cor": "verde",
+      "linhas": [
+        "Com restrição da liberdade da vítima (§ 2º, V): [[hediondo]]",
+        "Com arma de fogo (§ 2º-A, I): [[hediondo]]",
+        "Com arma de fogo restrita ou proibida (§ 2º-B): [[hediondo]]",
+        "Qualificado por lesão grave ou morte (§ 3º): [[hediondo]]",
+        "Simples, concurso de pessoas, arma branca, celular: [[não]] hediondo"
+      ],
+      "caiEmProva": "Roubo com arma branca não é hediondo; com arma de fogo é."
+    },
+    {
+      "titulo": "Arma de fogo: prova e simulacro",
+      "cor": "roxo",
+      "linhas": [
+        "Apreensão e perícia: [[dispensáveis]] se provado por outros meios",
+        "Quem diz que a arma era inapta tem o [[ônus]] de provar",
+        "Arma desmuniciada ou quebrada: não majora, mas é [[roubo]]",
+        "Simulacro: grave ameaça, [[sem]] a majorante da arma de fogo",
+        "Roubo com simulacro: [[sem]] substituição por restritiva (Tema 1171)"
+      ],
+      "caiEmProva": "Simulacro de arma: é roubo sem a majorante, e sem pena restritiva."
+    },
+    {
+      "titulo": "Quando não vale a escusa absolutória",
+      "cor": "laranja",
+      "linhas": [
+        "Crime de [[roubo ou extorsão]]",
+        "Crime com [[violência ou grave ameaça]] à pessoa",
+        "Estranho que [[participa]] do crime",
+        "Vítima com [[60 anos ou mais]]",
+        "Art. 183-A: contra instituições financeiras e segurança privada, pena de [[1/3 até o dobro]]"
+      ],
+      "caiEmProva": "Filho que rouba o pai responde normalmente: o art. 183, I, afasta a escusa."
+    }
   ],
   "prova": [
-    {"ponto": "Pena atual do roubo simples e irretroatividade (6 a 10 desde 04/05/2026)", "banca": "Ambas", "como": "Dá a data do fato e pergunta a pena. Fato anterior a 04/05/2026 segue 4 a 10; a banca troca os números ou diz que a lei retroage."},
-    {"ponto": "Consumação do roubo: Súmula 582 do STJ (inversão da posse)", "banca": "Ambas", "como": "Agente preso logo após a fuga com o bem recuperado: o roubo está consumado. Pegadinha: afirmar tentativa por causa da perseguição."},
-    {"ponto": "Roubo impróprio: violência depois da subtração e não cabe tentativa", "banca": "Cebraspe", "como": "Descreve violência imprópria após a subtração (droga na vítima) e pede o crime: é furto. Também cobra tentativa de roubo impróprio: não cabe."},
-    {"ponto": "Roubo × extorsão: colaboração da vítima", "banca": "Ambas", "como": "Caso em que a vítima entrega o bem sob ameaça: se a colaboração era dispensável, é roubo. A banca tenta induzir a extorsão porque ‘a vítima entregou’."},
-    {"ponto": "Arma branca (§ 2º, VII) × arma de fogo (§ 2º-A, I): frações", "banca": "Ambas", "como": "Pergunta a fração: arma branca, 1/3 até metade; arma de fogo, 2/3; restrita ou proibida, pena em dobro. Cebraspe cobra casos com faca e celular (roubo majorado, não simples)."},
-    {"ponto": "Simulacro de arma: gera grave ameaça, não gera a majorante", "banca": "Ambas", "como": "Vedação de pena restritiva e ausência da majorante (Tema 1171). Pegadinha: ‘arma de brinquedo gera a majorante de arma de fogo’."},
-    {"ponto": "Apreensão e perícia da arma de fogo desnecessárias", "banca": "Cebraspe", "como": "Arma não apreendida: não afasta a majorante se o emprego for provado por outros meios. Cobrado pelo MPU em 2018."},
-    {"ponto": "Qualificadora do § 1º-A e majorantes novas (VIII a XI)", "banca": "AOCP", "como": "Cobra a diferença entre qualificadora (altera limites) e majorante (fração), e quais leis criaram cada inciso, com data."},
-    {"ponto": "Restrição da liberdade da vítima como majorante (§ 2º, V) × extorsão com restrição (art. 158, § 3º)", "banca": "Cebraspe", "como": "Caso do agente que mantém a vítima no porta-malas: se a restrição era necessária para a vantagem econômica e a vítima colabora, extorsão do § 3º; se a vítima é só mantida para facilitar a subtração, roubo majorado."},
-    {"ponto": "Latrocínio: Súmula 610 do STF e combinações", "banca": "Ambas", "como": "Subtração tentada e morte consumada: latrocínio consumado. Cebraspe usa assertivas diretas sobre a súmula."},
-    {"ponto": "Latrocínio: competência do juiz singular (Súmula 603 do STF)", "banca": "Ambas", "como": "Pergunta se o latrocínio vai ao júri. Pegadinha: ‘crime doloso contra a vida’."},
-    {"ponto": "Morte do comparsa: não é latrocínio", "banca": "Cebraspe", "como": "A vítima reage e mata um dos criminosos: não há latrocínio. Se o agente mata o comparsa para ficar com tudo, roubo mais homicídio."},
-    {"ponto": "Roubo qualificado pelo resultado (§ 3º) e majorantes", "banca": "AOCP", "como": "Afirma que roubo com arma de fogo e morte recebe a majorante de 2/3: o STJ entende que o § 3º não recebe as majorantes."},
-    {"ponto": "Concurso formal em roubo com várias vítimas", "banca": "Ambas", "como": "Uma ação, três celulares de três pessoas: três roubos em concurso formal. Pegadinha: crime único ou continuidade delitiva."},
-    {"ponto": "Facção, milícia e grupo paramilitar (§§ 4º e 5º)", "banca": "AOCP", "como": "Cobra pena em triplo, desprezo das majorantes, 20 a 40 no latrocínio e a exigência do contexto da atuação do grupo."},
-    {"ponto": "Hediondez do roubo e escusa absolutória", "banca": "Ambas", "como": "Lista quais roubos são hediondos (restrição de liberdade, arma de fogo, resultado) e afasta a escusa nos crimes com violência (art. 183, I)."}
+    {
+      "ponto": "Pena atual do roubo simples e irretroatividade (6 a 10 desde 04/05/2026)",
+      "banca": "Ambas",
+      "como": "Dá a data do fato e pergunta a pena. Fato anterior a 04/05/2026 segue 4 a 10; a banca troca os números ou diz que a lei retroage."
+    },
+    {
+      "ponto": "Consumação do roubo: Súmula 582 do STJ (inversão da posse)",
+      "banca": "Ambas",
+      "como": "Agente preso logo após a fuga com o bem recuperado: o roubo está consumado. Pegadinha: afirmar tentativa por causa da perseguição."
+    },
+    {
+      "ponto": "Roubo impróprio: violência depois da subtração e não cabe tentativa",
+      "banca": "Cebraspe",
+      "como": "Descreve violência imprópria após a subtração (droga na vítima) e pede o crime: é furto. Também cobra tentativa de roubo impróprio: não cabe."
+    },
+    {
+      "ponto": "Roubo × extorsão: colaboração da vítima",
+      "banca": "Ambas",
+      "como": "Caso em que a vítima entrega o bem sob ameaça: se a colaboração era dispensável, é roubo. A banca tenta induzir a extorsão porque ‘a vítima entregou’."
+    },
+    {
+      "ponto": "Arma branca (§ 2º, VII) × arma de fogo (§ 2º-A, I): frações",
+      "banca": "Ambas",
+      "como": "Pergunta a fração: arma branca, 1/3 até metade; arma de fogo, 2/3; restrita ou proibida, pena em dobro. Cebraspe cobra casos com faca e celular (roubo majorado, não simples)."
+    },
+    {
+      "ponto": "Simulacro de arma: gera grave ameaça, não gera a majorante",
+      "banca": "Ambas",
+      "como": "Vedação de pena restritiva e ausência da majorante (Tema 1171). Pegadinha: ‘arma de brinquedo gera a majorante de arma de fogo’."
+    },
+    {
+      "ponto": "Apreensão e perícia da arma de fogo desnecessárias",
+      "banca": "Cebraspe",
+      "como": "Arma não apreendida: não afasta a majorante se o emprego for provado por outros meios. Cobrado pelo MPU em 2018."
+    },
+    {
+      "ponto": "Qualificadora do § 1º-A e majorantes novas (VIII a XI)",
+      "banca": "AOCP",
+      "como": "Cobra a diferença entre qualificadora (altera limites) e majorante (fração), e quais leis criaram cada inciso, com data."
+    },
+    {
+      "ponto": "Restrição da liberdade da vítima como majorante (§ 2º, V) × extorsão com restrição (art. 158, § 3º)",
+      "banca": "Cebraspe",
+      "como": "Caso do agente que mantém a vítima no porta-malas: se a restrição era necessária para a vantagem econômica e a vítima colabora, extorsão do § 3º; se a vítima é só mantida para facilitar a subtração, roubo majorado."
+    },
+    {
+      "ponto": "Latrocínio: Súmula 610 do STF e combinações",
+      "banca": "Ambas",
+      "como": "Subtração tentada e morte consumada: latrocínio consumado. Cebraspe usa assertivas diretas sobre a súmula."
+    },
+    {
+      "ponto": "Latrocínio: competência do juiz singular (Súmula 603 do STF)",
+      "banca": "Ambas",
+      "como": "Pergunta se o latrocínio vai ao júri. Pegadinha: ‘crime doloso contra a vida’."
+    },
+    {
+      "ponto": "Morte do comparsa: não é latrocínio",
+      "banca": "Cebraspe",
+      "como": "A vítima reage e mata um dos criminosos: não há latrocínio. Se o agente mata o comparsa para ficar com tudo, roubo mais homicídio."
+    },
+    {
+      "ponto": "Roubo qualificado pelo resultado (§ 3º) e majorantes",
+      "banca": "AOCP",
+      "como": "Afirma que roubo com arma de fogo e morte recebe a majorante de 2/3: o STJ entende que o § 3º não recebe as majorantes."
+    },
+    {
+      "ponto": "Concurso formal em roubo com várias vítimas",
+      "banca": "Ambas",
+      "como": "Uma ação, três celulares de três pessoas: três roubos em concurso formal. Pegadinha: crime único ou continuidade delitiva."
+    },
+    {
+      "ponto": "Facção, milícia e grupo paramilitar (§§ 4º e 5º)",
+      "banca": "AOCP",
+      "como": "Cobra pena em triplo, desprezo das majorantes, 20 a 40 no latrocínio e a exigência do contexto da atuação do grupo."
+    },
+    {
+      "ponto": "Hediondez do roubo e escusa absolutória",
+      "banca": "Ambas",
+      "como": "Lista quais roubos são hediondos (restrição de liberdade, arma de fogo, resultado) e afasta a escusa nos crimes com violência (art. 183, I)."
+    }
   ],
   "flash": [
-    {"f": "Roubo simples: pena vigente e lei que a mudou.", "v": "Reclusão de 6 a 10 anos e multa, Lei 15.397/2026 (04/05/2026). Antes: 4 a 10. Não retroage."},
-    {"f": "Fato em 20/03/2026: roubo simples. Qual pena?", "v": "A antiga, de 4 a 10 anos. A lei mais grave só vale a partir de 04/05/2026."},
-    {"f": "Por que o roubo é crime pluriofensivo?", "v": "Protege o patrimônio e também a integridade física e psíquica e a liberdade da vítima."},
-    {"f": "Roubo de uso é crime?", "v": "Sim, roubo (corrente majoritária). Furto de uso é atípico."},
-    {"f": "Súmula 582 do STJ: o que diz?", "v": "Roubo se consuma com a inversão da posse mediante violência ou grave ameaça, ainda que breve e com recuperação imediata; dispensa posse mansa e pacífica."},
-    {"f": "Ladrão abordou a vítima, que não tinha nada. Que crime?", "v": "Roubo tentado (impropriedade relativa do objeto), e não crime impossível."},
-    {"f": "Roubo impróprio: quando vem a violência e para quê?", "v": "Logo depois da subtração, para assegurar a impunidade ou a detenção da coisa. Pena do caput."},
-    {"f": "Subtrai e depois droga a vítima para fugir. Roubo impróprio?", "v": "Não. Violência imprópria não serve ao roubo impróprio; é furto."},
-    {"f": "Cabe tentativa de roubo impróprio?", "v": "Prevalece que não: ou emprega a violência e consuma, ou há só furto."},
-    {"f": "§ 1º-A do art. 157: pena e natureza.", "v": "6 a 12 anos e multa; qualificadora para subtração de bens que comprometam órgãos públicos ou serviços essenciais (Lei 15.181/2025; DF incluído pela 15.397/2026)."},
-    {"f": "Fração das majorantes do § 2º do art. 157.", "v": "De 1/3 até metade."},
-    {"f": "Arma branca no roubo: majorante?", "v": "Sim, § 2º, VII, desde a Lei 13.964/2019 (23/01/2020). Entre 2018 e 2020 não era."},
-    {"f": "Roubo com arma de fogo: aumento.", "v": "2/3 (§ 2º-A, I). Se de uso restrito ou proibido, pena em dobro (§ 2º-B)."},
-    {"f": "Simulacro de arma de fogo no roubo: efeitos.", "v": "É grave ameaça (há roubo), não gera a majorante e impede restritiva de direitos (Tema 1171)."},
-    {"f": "A arma não foi apreendida. Afasta a majorante?", "v": "Não, se o emprego foi provado por outros meios. A defesa é que deve provar, por perícia, que a arma era inapta."},
-    {"f": "Roubo majorado por concurso de pessoas: o outro agente é inimputável. A majorante incide?", "v": "Sim, o concurso de pessoas se configura mesmo com agente inimputável."},
-    {"f": "Inciso IV do § 2º: o que exige?", "v": "Veículo automotor efetivamente transportado para outro Estado ou para o exterior; só a intenção não basta."},
-    {"f": "Inciso V do § 2º: restrição da liberdade da vítima.", "v": "Mantê-la em poder do agente por tempo relevante, além do necessário para subtrair. Roubo com restrição de liberdade é hediondo."},
-    {"f": "Inciso IX do § 2º: o que é?", "v": "Subtração de celular, computador (inclusive tablet) ou dispositivo eletrônico semelhante (Lei 15.397/2026)."},
-    {"f": "Inciso X do § 2º × § 2º-A, I.", "v": "X: a arma de fogo é a coisa roubada (1/3 a 1/2). § 2º-A, I: a arma de fogo é o instrumento da ameaça (2/3)."},
-    {"f": "Inciso XI do § 2º: o que é e de quando é a lei?", "v": "Subtração de combustíveis retirados de produção, armazenamento ou transporte. Lei 15.517/2026 (23/09/2026)."},
-    {"f": "Roubo de combustível com paralisação, desabastecimento, incêndio ou poluição. Aumento?", "v": "2/3, § 2º-A, III."},
-    {"f": "Súmula 443 do STJ: tema.", "v": "Fração acima de 1/3 nas majorantes do roubo exige fundamentação concreta; não basta contar majorantes."},
-    {"f": "Roubo com lesão corporal grave: pena.", "v": "Reclusão de 7 a 18 anos e multa (§ 3º, I)."},
-    {"f": "Latrocínio: pena atual.", "v": "24 a 30 anos e multa (Lei 15.397/2026; antes 20 a 30)."},
-    {"f": "Latrocínio: competência.", "v": "Juiz singular, e não júri (Súmula 603 do STF)."},
-    {"f": "Subtração tentada, mas a vítima morreu. Crime?", "v": "Latrocínio consumado (Súmula 610 do STF)."},
-    {"f": "Subtração consumada, morte tentada. Crime?", "v": "Latrocínio tentado."},
-    {"f": "A vítima reage e mata um dos assaltantes. Há latrocínio?", "v": "Não. A morte do comparsa não resulta da violência do roubo contra a vítima."},
-    {"f": "O agente mira a vítima e atinge o comparsa. Crime?", "v": "Latrocínio, por erro na execução (art. 73): responde como se tivesse atingido a vítima."},
-    {"f": "Roubo com lesão grave e arma de fogo: soma-se a majorante de 2/3?", "v": "Não. O § 3º é tipo derivado e não recebe as majorantes (STJ, HC 554.155/SP)."},
-    {"f": "§ 4º do art. 157: efeito da facção, milícia ou grupo paramilitar.", "v": "Pena do caput em triplo, desprezadas as demais causas de aumento (Lei 15.358/2026)."},
-    {"f": "§ 5º do art. 157: pena.", "v": "Latrocínio por integrante de facção, milícia ou grupo paramilitar: 20 a 40 anos e multa."},
-    {"f": "Assalto a ônibus: uma ação, cinco celulares de cinco passageiros. Concurso?", "v": "Cinco roubos em concurso formal (Tema 1192; JT 51)."},
-    {"f": "Roubou o celular e exigiu a senha do cartão para sacar. Concurso?", "v": "Roubo e extorsão em concurso material, sem continuidade delitiva."},
-    {"f": "Escusa absolutória no roubo contra o pai.", "v": "Não vale: art. 183, I, afasta a escusa no roubo e na extorsão."},
-    {"f": "Art. 183-A: o que faz?", "v": "Aumenta de 1/3 até o dobro as penas dos crimes patrimoniais contra instituições financeiras e segurança privada (Lei 14.967/2024)."},
-    {"f": "Roubo com arma branca é hediondo?", "v": "Não. Hediondo: restrição de liberdade, arma de fogo (inclusive restrita) e resultado lesão grave ou morte."},
-    {"f": "Roubo contra agência própria dos Correios: competência.", "v": "Justiça Federal. Franqueada: Justiça Estadual."}
+    {
+      "f": "Roubo simples: pena vigente e lei que a mudou.",
+      "v": "Reclusão de 6 a 10 anos e multa, Lei 15.397/2026 (04/05/2026). Antes: 4 a 10. Não retroage."
+    },
+    {
+      "f": "Fato em 20/03/2026: roubo simples. Qual pena?",
+      "v": "A antiga, de 4 a 10 anos. A lei mais grave só vale a partir de 04/05/2026."
+    },
+    {
+      "f": "Por que o roubo é crime pluriofensivo?",
+      "v": "Protege o patrimônio e também a integridade física e psíquica e a liberdade da vítima."
+    },
+    {
+      "f": "Roubo de uso é crime?",
+      "v": "Sim, roubo (corrente majoritária). Furto de uso é atípico."
+    },
+    {
+      "f": "Súmula 582 do STJ: o que diz?",
+      "v": "Roubo se consuma com a inversão da posse mediante violência ou grave ameaça, ainda que breve e com recuperação imediata; dispensa posse mansa e pacífica."
+    },
+    {
+      "f": "Ladrão abordou a vítima, que não tinha nada. Que crime?",
+      "v": "Roubo tentado (impropriedade relativa do objeto), e não crime impossível."
+    },
+    {
+      "f": "Roubo impróprio: quando vem a violência e para quê?",
+      "v": "Logo depois da subtração, para assegurar a impunidade ou a detenção da coisa. Pena do caput."
+    },
+    {
+      "f": "Subtrai e depois droga a vítima para fugir. Roubo impróprio?",
+      "v": "Não. Violência imprópria não serve ao roubo impróprio; é furto."
+    },
+    {
+      "f": "Cabe tentativa de roubo impróprio?",
+      "v": "Prevalece que não: ou emprega a violência e consuma, ou há só furto."
+    },
+    {
+      "f": "§ 1º-A do art. 157: pena e natureza.",
+      "v": "6 a 12 anos e multa; qualificadora para subtração de bens que comprometam órgãos públicos ou serviços essenciais (Lei 15.181/2025; DF incluído pela 15.397/2026)."
+    },
+    {
+      "f": "Fração das majorantes do § 2º do art. 157.",
+      "v": "De 1/3 até metade."
+    },
+    {
+      "f": "Arma branca no roubo: majorante?",
+      "v": "Sim, § 2º, VII, desde a Lei 13.964/2019 (23/01/2020). Entre 2018 e 2020 não era."
+    },
+    {
+      "f": "Roubo com arma de fogo: aumento.",
+      "v": "2/3 (§ 2º-A, I). Se de uso restrito ou proibido, pena em dobro (§ 2º-B)."
+    },
+    {
+      "f": "Simulacro de arma de fogo no roubo: efeitos.",
+      "v": "É grave ameaça (há roubo), não gera a majorante e impede restritiva de direitos (Tema 1171)."
+    },
+    {
+      "f": "A arma não foi apreendida. Afasta a majorante?",
+      "v": "Não, se o emprego foi provado por outros meios. A defesa é que deve provar, por perícia, que a arma era inapta."
+    },
+    {
+      "f": "Roubo majorado por concurso de pessoas: o outro agente é inimputável. A majorante incide?",
+      "v": "Sim, o concurso de pessoas se configura mesmo com agente inimputável."
+    },
+    {
+      "f": "Inciso IV do § 2º: o que exige?",
+      "v": "Veículo automotor efetivamente transportado para outro Estado ou para o exterior; só a intenção não basta."
+    },
+    {
+      "f": "Inciso V do § 2º: restrição da liberdade da vítima.",
+      "v": "Mantê-la em poder do agente por tempo relevante, além do necessário para subtrair. Roubo com restrição de liberdade é hediondo."
+    },
+    {
+      "f": "Inciso IX do § 2º: o que é?",
+      "v": "Subtração de celular, computador (inclusive tablet) ou dispositivo eletrônico semelhante (Lei 15.397/2026)."
+    },
+    {
+      "f": "Inciso X do § 2º × § 2º-A, I.",
+      "v": "X: a arma de fogo é a coisa roubada (1/3 a 1/2). § 2º-A, I: a arma de fogo é o instrumento da ameaça (2/3)."
+    },
+    {
+      "f": "Inciso XI do § 2º: o que é e de quando é a lei?",
+      "v": "Subtração de combustíveis retirados de produção, armazenamento ou transporte. Lei 15.517/2026 (23/09/2026)."
+    },
+    {
+      "f": "Roubo de combustível com paralisação, desabastecimento, incêndio ou poluição. Aumento?",
+      "v": "2/3, § 2º-A, III."
+    },
+    {
+      "f": "Súmula 443 do STJ: tema.",
+      "v": "Fração acima de 1/3 nas majorantes do roubo exige fundamentação concreta; não basta contar majorantes."
+    },
+    {
+      "f": "Roubo com lesão corporal grave: pena.",
+      "v": "Reclusão de 7 a 18 anos e multa (§ 3º, I)."
+    },
+    {
+      "f": "Latrocínio: pena atual.",
+      "v": "24 a 30 anos e multa (Lei 15.397/2026; antes 20 a 30)."
+    },
+    {
+      "f": "Latrocínio: competência.",
+      "v": "Juiz singular, e não júri (Súmula 603 do STF)."
+    },
+    {
+      "f": "Subtração tentada, mas a vítima morreu. Crime?",
+      "v": "Latrocínio consumado (Súmula 610 do STF)."
+    },
+    {
+      "f": "Subtração consumada, morte tentada. Crime?",
+      "v": "Latrocínio tentado."
+    },
+    {
+      "f": "A vítima reage e mata um dos assaltantes. Há latrocínio?",
+      "v": "Não. A morte do comparsa não resulta da violência do roubo contra a vítima."
+    },
+    {
+      "f": "O agente mira a vítima e atinge o comparsa. Crime?",
+      "v": "Latrocínio, por erro na execução (art. 73): responde como se tivesse atingido a vítima."
+    },
+    {
+      "f": "Roubo com lesão grave e arma de fogo: soma-se a majorante de 2/3?",
+      "v": "Não. O § 3º é tipo derivado e não recebe as majorantes (STJ, HC 554.155/SP)."
+    },
+    {
+      "f": "§ 4º do art. 157: efeito da facção, milícia ou grupo paramilitar.",
+      "v": "Pena do caput em triplo, desprezadas as demais causas de aumento (Lei 15.358/2026)."
+    },
+    {
+      "f": "§ 5º do art. 157: pena.",
+      "v": "Latrocínio por integrante de facção, milícia ou grupo paramilitar: 20 a 40 anos e multa."
+    },
+    {
+      "f": "Assalto a ônibus: uma ação, cinco celulares de cinco passageiros. Concurso?",
+      "v": "Cinco roubos em concurso formal (Tema 1192; JT 51)."
+    },
+    {
+      "f": "Roubou o celular e exigiu a senha do cartão para sacar. Concurso?",
+      "v": "Roubo e extorsão em concurso material, sem continuidade delitiva."
+    },
+    {
+      "f": "Escusa absolutória no roubo contra o pai.",
+      "v": "Não vale: art. 183, I, afasta a escusa no roubo e na extorsão."
+    },
+    {
+      "f": "Art. 183-A: o que faz?",
+      "v": "Aumenta de 1/3 até o dobro as penas dos crimes patrimoniais contra instituições financeiras e segurança privada (Lei 14.967/2024)."
+    },
+    {
+      "f": "Roubo com arma branca é hediondo?",
+      "v": "Não. Hediondo: restrição de liberdade, arma de fogo (inclusive restrita) e resultado lesão grave ou morte."
+    },
+    {
+      "f": "Roubo contra agência própria dos Correios: competência.",
+      "v": "Justiça Federal. Franqueada: Justiça Estadual."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Com a Lei 15.397/2026, a pena do roubo simples passou a ser de reclusão de 6 a 10 anos e multa, de modo que quem o praticou em março de 2026 deve ser punido com essa nova pena, por se tratar de norma de caráter penal.", "alternativas": [], "gabarito": "E", "comentario": "A lei elevou o mínimo, portanto é mais gravosa e não retroage. O fato de março de 2026 é anterior a 04/05/2026 e segue a pena de 4 a 10 anos (art. 5º, XL, da CF e art. 2º do CP)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao fugir com o celular subtraído mediante grave ameaça, Paulo foi perseguido e preso minutos depois, tendo o aparelho sido recuperado pela polícia. Nessa situação, o crime de roubo se consumou.", "alternativas": [], "gabarito": "C", "comentario": "Pela Súmula 582 do STJ, o roubo se consuma com a inversão da posse, ainda que breve e seguida de perseguição e recuperação do bem. Adota-se a teoria da amotio."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se, depois de subtrair bens de uma casa sem violência, o agente droga a vítima que acorda para garantir a fuga, ele responde por roubo impróprio, pois houve violência imprópria destinada a assegurar a detenção da coisa.", "alternativas": [], "gabarito": "E", "comentario": "O roubo impróprio (art. 157, § 1º) só admite violência própria ou grave ameaça depois da subtração. A violência imprópria não foi prevista. Haverá furto, em concurso com o outro crime eventualmente configurado."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O emprego de faca para ameaçar a vítima em um roubo, ocorrido em 2025, configura causa de aumento de pena de 1/3 até a metade.", "alternativas": [], "gabarito": "C", "comentario": "A arma branca é majorante do art. 157, § 2º, VII, desde a Lei 13.964/2019, em vigor desde 23/01/2020. Fato de 2025 é posterior; a fração é de 1/3 até metade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em assalto em que o criminoso, com arma de fogo de uso permitido, subtrai o celular da vítima, a pena do roubo será aumentada de 2/3 pela arma de fogo, sem outra causa de aumento por subtração do celular, pois o mesmo fato não pode gerar dois aumentos.", "alternativas": [], "gabarito": "E", "comentario": "Os fundamentos são distintos: o § 2º-A, I (emprego de arma de fogo), e o § 2º, IX (subtração de celular, desde 04/05/2026). Para fatos a partir da Lei 15.397/2026, ambas as majorantes podem incidir; a fração, porém, depende de fundamentação concreta (Súmula 443)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Apreensão e perícia da arma de fogo são indispensáveis para a incidência da majorante do emprego de arma no roubo, mesmo que o emprego seja demonstrado por testemunhos e imagens.", "alternativas": [], "gabarito": "E", "comentario": "Segundo a Jurisprudência em Teses 51 do STJ, é prescindível a apreensão e perícia quando o emprego é provado por outros meios. A defesa é que deve provar a inaptidão da arma."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O uso de simulacro de arma de fogo em roubo configura a grave ameaça, mas não permite a incidência da majorante do emprego de arma de fogo.", "alternativas": [], "gabarito": "C", "comentario": "É o entendimento do Tema 1171 do STJ: o simulacro gera grave ameaça (há roubo, sem substituição por restritiva), mas não a majorante, que exige arma de fogo real com potencial lesivo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em um único contexto, o agente subtrai, mediante grave ameaça, os pertences de quatro vítimas em uma só ação. Nesse caso, há crime único de roubo, uma vez que a ação foi única e no mesmo contexto.", "alternativas": [], "gabarito": "E", "comentario": "Uma só ação contra patrimônios distintos gera concurso formal de crimes (art. 70 do CP). Cada vítima é um roubo, com aumento de 1/6 até metade (Tema 1192 do STJ)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante um assalto, a vítima reage e mata um dos comparsas do assaltante, que fugiu sem levar nada. Nessa situação, o assaltante sobrevivente responde por latrocínio consumado, pois houve morte decorrente do roubo.", "alternativas": [], "gabarito": "E", "comentario": "A morte do latrocínio deve decorrer da violência empregada pelos agentes. Aqui a vítima, ao reagir, mata um dos agentes, e não há latrocínio. A vítima pode estar em legítima defesa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com a Súmula 610 do STF, o crime de latrocínio se consuma com a morte da vítima, ainda que o agente não consiga subtrair os bens dela.", "alternativas": [], "gabarito": "C", "comentario": "É a literalidade da súmula: há latrocínio consumado quando o homicídio se consuma, ainda que não se realize a subtração. Subtração tentada e morte consumada resultam em latrocínio consumado."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao tentar subtrair a mochila de uma vítima, o agente foi surpreendido e disparou uma arma de fogo contra ela, errando o alvo e atingindo mortalmente um transeunte. Considerando o erro na execução, o agente responde por latrocínio, observadas as consequências para a vítima visada.", "alternativas": [], "gabarito": "C", "comentario": "Na aberratio ictus com unidade de desígnios (art. 73 do CP), o agente responde como se tivesse atingido a vítima que pretendia atingir, mantendo-se o contexto do roubo. A morte resultou da violência do roubo, o que configura latrocínio."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A competência para julgar o latrocínio é do Tribunal do Júri, por se tratar de crime em que ocorre a morte da vítima.", "alternativas": [], "gabarito": "E", "comentario": "O latrocínio é crime contra o patrimônio, e não doloso contra a vida. A competência é do juiz singular, conforme a Súmula 603 do STF."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A subtração de bens que comprometam o funcionamento de órgão municipal, mediante grave ameaça, configura forma qualificada do roubo, com pena de 6 a 12 anos, e a qualificadora pode concorrer com majorantes do § 2º.", "alternativas": [], "gabarito": "C", "comentario": "O § 1º-A, criado pela Lei 15.181/2025, eleva os limites da pena (qualificadora). Nada impede a incidência das majorantes do § 2º sobre a pena da forma qualificada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem pratica roubo contra o próprio pai, mesmo com violência, está isento de pena, por força da escusa absolutória dos crimes patrimoniais entre ascendentes e descendentes.", "alternativas": [], "gabarito": "E", "comentario": "O art. 183, I, afasta a imunidade absoluta do art. 181 no roubo e na extorsão e, em geral, quando houver grave ameaça ou violência à pessoa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em 12/06/2026, Rafael, em concurso com Bruno, abordou Camila em uma praça e, mediante grave ameaça exercida com uma faca, subtraiu o celular dela. Nesse cenário, é correto afirmar que os agentes praticaram", "alternativas": ["A) furto qualificado pelo concurso de pessoas, pois a faca não é arma de fogo.", "B) roubo simples, pois o concurso de pessoas e a arma branca não aumentam a pena do roubo.", "C) roubo majorado pelo concurso de pessoas, pela arma branca e pela subtração de celular, com aumento de 1/3 até metade, observada a Súmula 443 do STJ.", "D) roubo majorado pela arma de fogo, com aumento de 2/3.", "E) roubo qualificado, com pena de 6 a 12 anos, por ter sido subtraído aparelho celular."], "gabarito": "C", "comentario": "O fato é posterior a 04/05/2026, de modo que incidem o concurso de pessoas (II), a arma branca (VII) e o celular (IX), todos de 1/3 até metade, com fundamentação concreta para ir além do mínimo (Súmula 443). A) Há grave ameaça, logo é roubo. B) Há majorantes. D) Faca é arma branca. E) O celular é majorante, não qualificadora; o § 1º-A trata de bens que comprometem serviços públicos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à consumação e à tentativa no roubo, assinale a alternativa correta.", "alternativas": ["A) O roubo só se consuma com a posse mansa e pacífica da coisa.", "B) A recuperação imediata da coisa pela polícia após perseguição transforma o roubo em tentado.", "C) O roubo próprio consuma-se com a inversão da posse, ainda que breve (Súmula 582 do STJ).", "D) Não cabe tentativa de roubo próprio, por ser crime formal.", "E) O roubo impróprio admite tentativa de forma pacífica."], "gabarito": "C", "comentario": "A Súmula 582 do STJ adota a amotio: consuma-se com a inversão da posse. A) e B) contrariam a súmula. D) O roubo próprio é plurissubsistente e admite tentativa; não é formal. E) Prevalece que não cabe tentativa no roubo impróprio."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o roubo impróprio, previsto no art. 157, § 1º, do Código Penal, é correto afirmar que", "alternativas": ["A) a violência ou grave ameaça é empregada antes da subtração, para a facilitar.", "B) admite a violência imprópria, desde que logo depois da subtração.", "C) a finalidade da violência é assegurar a impunidade do crime ou a detenção da coisa.", "D) tem pena menor que a do roubo próprio.", "E) exige que a violência cause lesão corporal grave."], "gabarito": "C", "comentario": "O roubo impróprio tem como finalidade garantir a coisa ou a impunidade. A) Isso descreve o roubo próprio. B) Só vale violência própria ou grave ameaça. D) A pena é a mesma. E) Não exige lesão grave."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto às majorantes e qualificadoras do roubo, assinale a alternativa correta.", "alternativas": ["A) O emprego de arma de fogo de uso permitido aumenta a pena em 1/3 até metade.", "B) O emprego de arma de fogo de uso restrito ou proibido aumenta a pena do caput em 2/3.", "C) O § 1º-A do art. 157 é causa de aumento que incide sobre a pena do caput na fração de 1/3.", "D) A subtração de arma de fogo é majorante do § 2º, X, com aumento de 1/3 até metade.", "E) O roubo de combustíveis do inciso XI do § 2º é qualificado pelo resultado."], "gabarito": "D", "comentario": "O inciso X do § 2º, incluído pela Lei 15.397/2026, é majorante de 1/3 até metade. A) Arma de fogo permitida é 2/3. B) A de uso restrito ou proibido leva a pena em dobro. C) O § 1º-A é qualificadora (6 a 12). E) O inciso XI é majorante; o § 2º-A, III, prevê 2/3 em certos resultados."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o latrocínio, assinale a alternativa correta.", "alternativas": ["A) É crime contra a vida, julgado pelo Tribunal do Júri.", "B) Consuma-se com a morte, ainda que não se realize a subtração (Súmula 610 do STF).", "C) A pena atual é de 20 a 30 anos de reclusão e multa.", "D) Não admite tentativa.", "E) A morte deve ser sempre dolosa."], "gabarito": "B", "comentario": "A Súmula 610 do STF consagra a consumação pela morte. A) A competência é do juiz singular (Súmula 603). C) Com a Lei 15.397/2026, a pena é de 24 a 30 anos. D) Admite tentativa (por exemplo, subtração consumada e morte tentada). E) A morte pode ser dolosa ou culposa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao roubo com arma de fogo, é correto afirmar que, segundo a Jurisprudência em Teses do STJ,", "alternativas": ["A) é indispensável a apreensão e perícia da arma para a incidência da majorante.", "B) a arma sem potencial lesivo, atestado por perícia, gera a majorante e afasta a grave ameaça.", "C) cabe à acusação provar que a arma tinha potencial lesivo, em qualquer hipótese.", "D) é prescindível a apreensão e perícia quando o emprego é provado por outros meios, e a defesa deve provar a ausência de potencial lesivo.", "E) o simulacro de arma gera a majorante, mas não a grave ameaça."], "gabarito": "D", "comentario": "Teses 6 e 7 da JT 51: prescindível apreensão e perícia quando o emprego é provado por outros meios; ônus da defesa de demonstrar a ausência de potencial lesivo. A) Contraria a tese. B) A arma inapta ainda configura grave ameaça, mas não a majorante. C) O ônus é da defesa. E) O simulacro gera grave ameaça, mas não a majorante. O tema segue afetado (Tema 1407): confira."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre concurso de crimes e continuidade delitiva no roubo, segundo o STJ, assinale a alternativa correta.", "alternativas": ["A) Há continuidade delitiva entre roubo e extorsão, por serem crimes patrimoniais.", "B) Subtrair os bens de várias vítimas em uma só ação gera crime único.", "C) Não há continuidade delitiva entre roubo e latrocínio, porque são de espécies diferentes.", "D) O roubo e o furto cometidos em dias seguidos configuram sempre crime continuado.", "E) O porte ilegal de arma não é absorvido pelo roubo, mesmo no mesmo contexto."], "gabarito": "C", "comentario": "Roubo e latrocínio são do mesmo gênero, mas de espécies diferentes, o que impede a continuidade (JT 20 e 51). A) Roubo e extorsão também não admitem continuidade. B) A hipótese é de concurso formal. D) Roubo e furto não têm continuidade. E) O porte é absorvido quando há nexo de dependência no mesmo contexto."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à hediondez dos crimes de roubo, previstos na Lei 8.072/1990, assinale a alternativa correta.", "alternativas": ["A) O roubo com emprego de arma branca é hediondo.", "B) O roubo simples é hediondo.", "C) O roubo com restrição da liberdade da vítima (§ 2º, V) é hediondo.", "D) O roubo majorado pelo concurso de pessoas é hediondo.", "E) O roubo de celular é hediondo."], "gabarito": "C", "comentario": "O roubo circunstanciado pela restrição da liberdade da vítima é hediondo (art. 1º, II, da Lei 8.072/1990), assim como o com arma de fogo e o qualificado pelo resultado. A), B), D) e E) tratam de formas não hediondas: simples, com arma branca, com concurso de pessoas ou com subtração de celular."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Com a Lei 15.397/2026, a pena do roubo simples passou a ser de reclusão de 6 a 10 anos e multa, de modo que quem o praticou em março de 2026 deve ser punido com essa nova pena, por se tratar de norma de caráter penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A lei elevou o mínimo, portanto é mais gravosa e não retroage. O fato de março de 2026 é anterior a 04/05/2026 e segue a pena de 4 a 10 anos (art. 5º, XL, da CF e art. 2º do CP)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao fugir com o celular subtraído mediante grave ameaça, Paulo foi perseguido e preso minutos depois, tendo o aparelho sido recuperado pela polícia. Nessa situação, o crime de roubo se consumou.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Pela Súmula 582 do STJ, o roubo se consuma com a inversão da posse, ainda que breve e seguida de perseguição e recuperação do bem. Adota-se a teoria da amotio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se, depois de subtrair bens de uma casa sem violência, o agente droga a vítima que acorda para garantir a fuga, ele responde por roubo impróprio, pois houve violência imprópria destinada a assegurar a detenção da coisa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O roubo impróprio (art. 157, § 1º) só admite violência própria ou grave ameaça depois da subtração. A violência imprópria não foi prevista. Haverá furto, em concurso com o outro crime eventualmente configurado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O emprego de faca para ameaçar a vítima em um roubo, ocorrido em 2025, configura causa de aumento de pena de 1/3 até a metade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A arma branca é majorante do art. 157, § 2º, VII, desde a Lei 13.964/2019, em vigor desde 23/01/2020. Fato de 2025 é posterior; a fração é de 1/3 até metade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em assalto em que o criminoso, com arma de fogo de uso permitido, subtrai o celular da vítima, a pena do roubo será aumentada de 2/3 pela arma de fogo, sem outra causa de aumento por subtração do celular, pois o mesmo fato não pode gerar dois aumentos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Os fundamentos são distintos: o § 2º-A, I (emprego de arma de fogo), e o § 2º, IX (subtração de celular, desde 04/05/2026). Para fatos a partir da Lei 15.397/2026, ambas as majorantes podem incidir; a fração, porém, depende de fundamentação concreta (Súmula 443)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Apreensão e perícia da arma de fogo são indispensáveis para a incidência da majorante do emprego de arma no roubo, mesmo que o emprego seja demonstrado por testemunhos e imagens.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Segundo a Jurisprudência em Teses 51 do STJ, é prescindível a apreensão e perícia quando o emprego é provado por outros meios. A defesa é que deve provar a inaptidão da arma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O uso de simulacro de arma de fogo em roubo configura a grave ameaça, mas não permite a incidência da majorante do emprego de arma de fogo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o entendimento do Tema 1171 do STJ: o simulacro gera grave ameaça (há roubo, sem substituição por restritiva), mas não a majorante, que exige arma de fogo real com potencial lesivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em um único contexto, o agente subtrai, mediante grave ameaça, os pertences de quatro vítimas em uma só ação. Nesse caso, há crime único de roubo, uma vez que a ação foi única e no mesmo contexto.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Uma só ação contra patrimônios distintos gera concurso formal de crimes (art. 70 do CP). Cada vítima é um roubo, com aumento de 1/6 até metade (Tema 1192 do STJ)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante um assalto, a vítima reage e mata um dos comparsas do assaltante, que fugiu sem levar nada. Nessa situação, o assaltante sobrevivente responde por latrocínio consumado, pois houve morte decorrente do roubo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A morte do latrocínio deve decorrer da violência empregada pelos agentes. Aqui a vítima, ao reagir, mata um dos agentes, e não há latrocínio. A vítima pode estar em legítima defesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "De acordo com a Súmula 610 do STF, o crime de latrocínio se consuma com a morte da vítima, ainda que o agente não consiga subtrair os bens dela.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade da súmula: há latrocínio consumado quando o homicídio se consuma, ainda que não se realize a subtração. Subtração tentada e morte consumada resultam em latrocínio consumado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao tentar subtrair a mochila de uma vítima, o agente foi surpreendido e disparou uma arma de fogo contra ela, errando o alvo e atingindo mortalmente um transeunte. Considerando o erro na execução, o agente responde por latrocínio, observadas as consequências para a vítima visada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Na aberratio ictus com unidade de desígnios (art. 73 do CP), o agente responde como se tivesse atingido a vítima que pretendia atingir, mantendo-se o contexto do roubo. A morte resultou da violência do roubo, o que configura latrocínio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A competência para julgar o latrocínio é do Tribunal do Júri, por se tratar de crime em que ocorre a morte da vítima.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O latrocínio é crime contra o patrimônio, e não doloso contra a vida. A competência é do juiz singular, conforme a Súmula 603 do STF."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A subtração de bens que comprometam o funcionamento de órgão municipal, mediante grave ameaça, configura forma qualificada do roubo, com pena de 6 a 12 anos, e a qualificadora pode concorrer com majorantes do § 2º.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O § 1º-A, criado pela Lei 15.181/2025, eleva os limites da pena (qualificadora). Nada impede a incidência das majorantes do § 2º sobre a pena da forma qualificada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem pratica roubo contra o próprio pai, mesmo com violência, está isento de pena, por força da escusa absolutória dos crimes patrimoniais entre ascendentes e descendentes.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 183, I, afasta a imunidade absoluta do art. 181 no roubo e na extorsão e, em geral, quando houver grave ameaça ou violência à pessoa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em 12/06/2026, Rafael, em concurso com Bruno, abordou Camila em uma praça e, mediante grave ameaça exercida com uma faca, subtraiu o celular dela. Nesse cenário, é correto afirmar que os agentes praticaram",
+      "alternativas": [
+        "A) furto qualificado pelo concurso de pessoas, pois a faca não é arma de fogo.",
+        "B) roubo simples, pois o concurso de pessoas e a arma branca não aumentam a pena do roubo.",
+        "C) roubo majorado pelo concurso de pessoas, pela arma branca e pela subtração de celular, com aumento de 1/3 até metade, observada a Súmula 443 do STJ.",
+        "D) roubo majorado pela arma de fogo, com aumento de 2/3.",
+        "E) roubo qualificado, com pena de 6 a 12 anos, por ter sido subtraído aparelho celular."
+      ],
+      "gabarito": "C",
+      "comentario": "O fato é posterior a 04/05/2026, de modo que incidem o concurso de pessoas (II), a arma branca (VII) e o celular (IX), todos de 1/3 até metade, com fundamentação concreta para ir além do mínimo (Súmula 443). A) Há grave ameaça, logo é roubo. B) Há majorantes. D) Faca é arma branca. E) O celular é majorante, não qualificadora; o § 1º-A trata de bens que comprometem serviços públicos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à consumação e à tentativa no roubo, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O roubo só se consuma com a posse mansa e pacífica da coisa.",
+        "B) A recuperação imediata da coisa pela polícia após perseguição transforma o roubo em tentado.",
+        "C) O roubo próprio consuma-se com a inversão da posse, ainda que breve (Súmula 582 do STJ).",
+        "D) Não cabe tentativa de roubo próprio, por ser crime formal.",
+        "E) O roubo impróprio admite tentativa de forma pacífica."
+      ],
+      "gabarito": "C",
+      "comentario": "A Súmula 582 do STJ adota a amotio: consuma-se com a inversão da posse. A) e B) contrariam a súmula. D) O roubo próprio é plurissubsistente e admite tentativa; não é formal. E) Prevalece que não cabe tentativa no roubo impróprio."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o roubo impróprio, previsto no art. 157, § 1º, do Código Penal, é correto afirmar que",
+      "alternativas": [
+        "A) a violência ou grave ameaça é empregada antes da subtração, para a facilitar.",
+        "B) admite a violência imprópria, desde que logo depois da subtração.",
+        "C) a finalidade da violência é assegurar a impunidade do crime ou a detenção da coisa.",
+        "D) tem pena menor que a do roubo próprio.",
+        "E) exige que a violência cause lesão corporal grave."
+      ],
+      "gabarito": "C",
+      "comentario": "O roubo impróprio tem como finalidade garantir a coisa ou a impunidade. A) Isso descreve o roubo próprio. B) Só vale violência própria ou grave ameaça. D) A pena é a mesma. E) Não exige lesão grave."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto às majorantes e qualificadoras do roubo, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O emprego de arma de fogo de uso permitido aumenta a pena em 1/3 até metade.",
+        "B) O emprego de arma de fogo de uso restrito ou proibido aumenta a pena do caput em 2/3.",
+        "C) O § 1º-A do art. 157 é causa de aumento que incide sobre a pena do caput na fração de 1/3.",
+        "D) A subtração de arma de fogo é majorante do § 2º, X, com aumento de 1/3 até metade.",
+        "E) O roubo de combustíveis do inciso XI do § 2º é qualificado pelo resultado."
+      ],
+      "gabarito": "D",
+      "comentario": "O inciso X do § 2º, incluído pela Lei 15.397/2026, é majorante de 1/3 até metade. A) Arma de fogo permitida é 2/3. B) A de uso restrito ou proibido leva a pena em dobro. C) O § 1º-A é qualificadora (6 a 12). E) O inciso XI é majorante; o § 2º-A, III, prevê 2/3 em certos resultados."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o latrocínio, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É crime contra a vida, julgado pelo Tribunal do Júri.",
+        "B) Consuma-se com a morte, ainda que não se realize a subtração (Súmula 610 do STF).",
+        "C) A pena atual é de 20 a 30 anos de reclusão e multa.",
+        "D) Não admite tentativa.",
+        "E) A morte deve ser sempre dolosa."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 610 do STF consagra a consumação pela morte. A) A competência é do juiz singular (Súmula 603). C) Com a Lei 15.397/2026, a pena é de 24 a 30 anos. D) Admite tentativa (por exemplo, subtração consumada e morte tentada). E) A morte pode ser dolosa ou culposa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao roubo com arma de fogo, é correto afirmar que, segundo a Jurisprudência em Teses do STJ,",
+      "alternativas": [
+        "A) é indispensável a apreensão e perícia da arma para a incidência da majorante.",
+        "B) a arma sem potencial lesivo, atestado por perícia, gera a majorante e afasta a grave ameaça.",
+        "C) cabe à acusação provar que a arma tinha potencial lesivo, em qualquer hipótese.",
+        "D) é prescindível a apreensão e perícia quando o emprego é provado por outros meios, e a defesa deve provar a ausência de potencial lesivo.",
+        "E) o simulacro de arma gera a majorante, mas não a grave ameaça."
+      ],
+      "gabarito": "D",
+      "comentario": "Teses 6 e 7 da JT 51: prescindível apreensão e perícia quando o emprego é provado por outros meios; ônus da defesa de demonstrar a ausência de potencial lesivo. A) Contraria a tese. B) A arma inapta ainda configura grave ameaça, mas não a majorante. C) O ônus é da defesa. E) O simulacro gera grave ameaça, mas não a majorante. O tema segue afetado (Tema 1407): confira."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre concurso de crimes e continuidade delitiva no roubo, segundo o STJ, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Há continuidade delitiva entre roubo e extorsão, por serem crimes patrimoniais.",
+        "B) Subtrair os bens de várias vítimas em uma só ação gera crime único.",
+        "C) Não há continuidade delitiva entre roubo e latrocínio, porque são de espécies diferentes.",
+        "D) O roubo e o furto cometidos em dias seguidos configuram sempre crime continuado.",
+        "E) O porte ilegal de arma não é absorvido pelo roubo, mesmo no mesmo contexto."
+      ],
+      "gabarito": "C",
+      "comentario": "Roubo e latrocínio são do mesmo gênero, mas de espécies diferentes, o que impede a continuidade (JT 20 e 51). A) Roubo e extorsão também não admitem continuidade. B) A hipótese é de concurso formal. D) Roubo e furto não têm continuidade. E) O porte é absorvido quando há nexo de dependência no mesmo contexto."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à hediondez dos crimes de roubo, previstos na Lei 8.072/1990, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O roubo com emprego de arma branca é hediondo.",
+        "B) O roubo simples é hediondo.",
+        "C) O roubo com restrição da liberdade da vítima (§ 2º, V) é hediondo.",
+        "D) O roubo majorado pelo concurso de pessoas é hediondo.",
+        "E) O roubo de celular é hediondo."
+      ],
+      "gabarito": "C",
+      "comentario": "O roubo circunstanciado pela restrição da liberdade da vítima é hediondo (art. 1º, II, da Lei 8.072/1990), assim como o com arma de fogo e o qualificado pelo resultado. A), B), D) e E) tratam de formas não hediondas: simples, com arma branca, com concurso de pessoas ou com subtração de celular."
+    }
   ],
   "ofic": [
-    {"banca": "Cebraspe", "ano": "2024", "cargo": "Delegado de Polícia (PC-PE)", "tipo": "me", "enunciado": "De acordo com o entendimento do STJ, ainda que o agente não seja reincidente em crime doloso e as circunstâncias judiciais lhes sejam favoráveis, é vedada a substituição da pena privativa de liberdade por outra pena restritiva de direitos na hipótese de condenação por", "alternativas": ["A) furto qualificado.", "B) roubo tentado praticado com simulacro de arma de fogo.", "C) homicídio culposo.", "D) peculato doloso.", "E) corrupção ativa."], "gabarito": "B", "comentario": "O roubo, consumado ou tentado, tem violência ou grave ameaça, o que veda a substituição (art. 44, I). O simulacro não gera a majorante, mas configura a grave ameaça, conforme o Tema 1171 do STJ."},
-    {"banca": "Cebraspe", "ano": "2022", "cargo": "Promotor de Justiça (MP-PA)", "tipo": "me", "enunciado": "Renato, munido de uma faca, deu voz de assalto a Carolina, que informou não ter nenhum bem de valor. Ele, como não acreditou em Carolina, exigiu que esta esvaziasse os bolsos, momento em que Renato percebeu que ela realmente só trazia consigo o documento de identificação, o que o levou a sair do local sem levar nada. Nessa situação, a conduta de Renato, conforme o Superior Tribunal de Justiça (STJ), caracteriza-se como", "alternativas": ["A) roubo simples consumado.", "B) atípica, já que houve crime impossível.", "C) roubo simples tentado.", "D) roubo tentado com causa de aumento de pena.", "E) roubo com causa de aumento de pena consumado."], "gabarito": "D", "comentario": "Nada foi subtraído, então o roubo é tentado, e a ausência de valores é impropriedade relativa do objeto (tentativa idônea). A faca é arma branca e incide a majorante do art. 157, § 2º, VII."},
-    {"banca": "Cebraspe", "ano": "2021", "cargo": "Policial Rodoviário Federal (PRF)", "tipo": "ce", "enunciado": "Violência contra coisa com o objetivo de subtrair coisa móvel alheia e que não atinja pessoa humana configura crime de roubo.", "alternativas": [], "gabarito": "E", "comentario": "O roubo exige violência ou grave ameaça contra a pessoa. A violência dirigida só à coisa (quebrar uma janela para levar a TV) caracteriza furto, em regra qualificado pelo rompimento de obstáculo."},
-    {"banca": "Cebraspe", "ano": "2021", "cargo": "Agente Penitenciário (SERIS-AL)", "tipo": "ce", "enunciado": "Em relação às alterações promovidas pela Lei n.º 13.964/2019, que modificou, entre outros normativos, o Código Penal e o Código de Processo Penal, julgue o item a seguir. Cidadão que, mediante o uso de uma faca de cozinha, ameaçar uma vítima, subtraindo-lhe um aparelho celular, sem, no entanto, provocar qualquer dano corporal na vítima, responderá pelo crime de roubo simples, em razão da ausência de lesão à integridade corporal da vítima.", "alternativas": [], "gabarito": "E", "comentario": "A Lei 13.964/2019 reinseriu o emprego de arma branca como majorante (art. 157, § 2º, VII). Não é preciso lesão: a faca usada como meio de ameaça já majora o roubo, que não é simples."},
-    {"banca": "Cebraspe", "ano": "2021", "cargo": "Agente de Polícia (PC-AL)", "tipo": "ce", "enunciado": "Acerca dos crimes patrimoniais, julgue o item seguinte. Não há crime de latrocínio quando a vítima reage ao roubo e mata um dos comparsas do crime.", "alternativas": [], "gabarito": "C", "comentario": "Para haver latrocínio, a morte tem de decorrer da violência empregada pelos agentes. Se a vítima reage e mata um dos criminosos, ela, em tese, pratica um fato típico de homicídio, mas em geral ampara-se em legítima defesa."},
-    {"banca": "Cebraspe", "ano": "2018", "cargo": "Juiz Substituto (TJ-PR)", "tipo": "me", "enunciado": "Múcio, com o objetivo de ter a posse de um carro, abordou Cláudia, que dirigia devagar na saída de um estacionamento. Ao surpreendê-la, ele fez sinal para que ela parasse e, após Cláudia sair do veículo, Múcio a colocou, com violência, dentro do porta-malas, para impedir que ela se comunicasse com policiais que estavam próximos ao local. Horas depois do crime, Múcio liberou a vítima em local ermo. Nessa situação hipotética, a conduta de Múcio o sujeita a responder pelo crime de", "alternativas": ["A) extorsão mediante sequestro.", "B) roubo em concurso material com sequestro.", "C) extorsão qualificada mediante a restrição da liberdade da vítima.", "D) roubo qualificado, pelo agente ter mantido a vítima em seu poder, restringindo-lhe a liberdade."], "gabarito": "D", "comentario": "O agente queria o carro e usou violência para subtrair. A privação de liberdade foi só para garantir a subtração, sem que a vítima precisasse colaborar. Isso é roubo majorado pela restrição da liberdade (art. 157, § 2º, V). Não houve resgate, nem vantagem exigida da vítima."},
-    {"banca": "Cebraspe", "ano": "2018", "cargo": "Analista (MPU)", "tipo": "ce", "enunciado": "Situação hipotética: Um indivíduo, penalmente imputável, ameaçou com arma de fogo um adolescente e subtraiu-lhe todos os pertences, incluindo-se valores e objetos pessoais. O autor foi preso logo depois, em flagrante delito, todavia, quando da abordagem policial, já não mais portava a arma utilizada no roubo. Assertiva: Nessa situação, o agente responderá pelo roubo na forma simples, sendo indispensável a apreensão da arma de fogo pela autoridade policial para a caracterização da correspondente majorante do crime.", "alternativas": [], "gabarito": "E", "comentario": "O STJ entende que a apreensão e a perícia da arma são desnecessárias quando o emprego é comprovado por outros meios, como o depoimento da vítima e de testemunhas. Há, portanto, roubo majorado."},
-    {"banca": "Cebraspe", "ano": "2018 (adaptada)", "cargo": "Defensor Público (DPE-PE)", "tipo": "ce", "enunciado": "A inversão da posse do bem mediante o emprego de violência não configura o crime de roubo, mas sua tentativa, se a coisa roubada for recuperada brevemente após perseguição imediata ao agente.", "alternativas": [], "gabarito": "E", "comentario": "Pela Súmula 582 do STJ, o roubo está consumado com a inversão da posse, ainda que breve, mesmo que a coisa seja recuperada logo depois, após perseguição imediata."},
-    {"banca": "FGV", "ano": "2025", "cargo": "Magistratura (ENAM)", "tipo": "me", "enunciado": "Em uma rua erma e durante a madrugada, Fábio foi abordado por Ricardo, que, portando um pequeno pedaço de pau, determinou ao primeiro, sob ameaça de injúria física, que repassasse todo o dinheiro em espécie que possuía. Diante da grave ameaça, Fábio retirou de seu bolso frontal os R$ 400,00 que dispunha e estendeu uma de suas mãos para entregar a quantia reclamada por Ricardo. Este, quando estava prestes a tomar para si o dinheiro, ouviu o barulho de uma sirene nas proximidades. Julgando ser oriundo de uma viatura policial, Ricardo ficou temeroso, determinou que a vítima guardasse, novamente, o dinheiro, abandonou no chão o pedaço de madeira que portava e deixou o local. Durante a fuga, já na esquina da rua, Ricardo constatou que aquele som escutado por ele era proveniente de uma ambulância que transitava pela localidade. Acerca dos fatos acima relatados, assinale a afirmativa correta.", "alternativas": ["A) Ricardo deve ser responsabilizado por crime de tentativa de roubo próprio.", "B) Ricardo deve ser responsabilizado por crime de roubo impróprio consumado.", "C) Ricardo deve ser responsabilizado por crime de extorsão, na modalidade tentada.", "D) Há arrependimento eficaz, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo.", "E) Há desistência voluntária, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo."], "gabarito": "A", "comentario": "Ricardo iniciou a execução do roubo, mas não houve inversão da posse e ele parou por temer a polícia, motivo externo e não voluntário. Isso é tentativa (art. 14, II). A desistência voluntária exige que o agente pare por vontade própria, sem ser compelido por circunstância externa."},
-    {"banca": "FGV", "ano": "2025", "cargo": "Oficial de Justiça (TRT-24)", "tipo": "me", "enunciado": "Matheus e Mário, agindo com dolo, subtraíram, mediante grave ameaça, consubstanciada na utilização de simulacro de arma de fogo, a quantia de dez mil reais que estava sendo transportada por João. Registre-se que a vítima se encontrava em serviço de transporte de valores, o que era de conhecimento dos agentes. Nesse cenário, considerando as disposições do Código Penal, assinale a opção que apresenta o crime pelo qual Matheus e Mário responderão.", "alternativas": ["A) Extorsão simples, com a incidência de duas causas de aumento de pena, em razão do concurso de pessoas e considerando que a vítima estava em serviço de transporte de valores, circunstância conhecida pelos agentes.", "B) Extorsão qualificada, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes, e com a incidência de uma causa de aumento de pena, em razão do concurso de pessoas.", "C) Roubo simples, com a incidência de duas causas de aumento de pena, em razão do concurso de pessoas e considerando que a vítima estava em serviço de transporte de valores, circunstância conhecida pelos agentes.", "D) Extorsão simples, com a incidência de uma causa de aumento de pena, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes.", "E) Roubo simples, com a incidência de uma causa de aumento de pena, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes."], "gabarito": "C", "comentario": "Há roubo (a subtração foi feita pelos agentes). Incidem o concurso de pessoas (§ 2º, II) e o transporte de valores com conhecimento (§ 2º, III). O simulacro não gera a majorante da arma de fogo, e o roubo não é ‘qualificado’ nem extorsão."},
-    {"banca": "FGV", "ano": "2025", "cargo": "Investigador de Polícia (PC-MG)", "tipo": "me", "enunciado": "Em janeiro de 2025, no Município de Viçosa/MG, Jonas se aproximou de um transeunte e, mediante grave ameaça, consubstanciada no emprego de uma faca, determinou a entrega do seu telefone celular, sendo atendido. Em seguida, Jonas, na posse da res furtiva, correu, mas acabou sendo capturado em flagrante por um policial civil à paisana, três quarteirões depois. Sendo assim, a vítima logrou recuperar o bem móvel que havia sido levado. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Jonas responderá pelo crime de", "alternativas": ["A) extorsão tentada, sem a incidência de causas de aumento de pena, pois o emprego de arma branca deixou de ser majorante no referido delito.", "B) roubo tentado, sem a incidência de causas de aumento de pena, pois o emprego de arma branca deixou de ser majorante no referido delito.", "C) extorsão consumada, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca.", "D) roubo tentado, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca.", "E) roubo consumado, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca."], "gabarito": "E", "comentario": "A posse, ainda que breve, consumou o roubo (Súmula 582 do STJ), e a faca é majorante desde 2020. Como o fato é de janeiro de 2025, o celular ainda não era majorante (isso só vale a partir de 04/05/2026)."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Analista Jurídico (TJ-SC)", "tipo": "me", "enunciado": "João, portando arma de fogo de uso permitido, ingressou em um estabelecimento comercial e, mediante uma única ação, determinou que três consumidores lhe entregassem os seus telefones celulares. Na sequência, o criminoso se evadiu, na posse dos bens subtraídos. Nesse cenário, considerando as disposições do Código Penal, João responderá pelos crimes de:", "alternativas": ["A) roubo, com a causa de aumento de pena atinente ao emprego de arma de fogo, três vezes, em continuidade delitiva;", "B) roubo, com a causa de aumento de pena atinente ao emprego de arma de fogo, três vezes, em concurso formal;", "C) extorsão qualificada pelo emprego de arma de fogo, três vezes, em continuidade delitiva;", "D) extorsão qualificada pelo emprego de arma de fogo, três vezes, em concurso material;", "E) extorsão qualificada pelo emprego de arma de fogo, três vezes, em concurso formal."], "gabarito": "B", "comentario": "A subtração foi feita pelo agente, o que é roubo, e a arma de fogo é majorante (não qualifica). Uma só ação contra patrimônios diferentes gera concurso formal (art. 70 do CP), e não continuidade delitiva."},
-    {"banca": "FCC", "ano": "2022", "cargo": "Técnico Judiciário, Agente da Polícia Judicial (TRT-5)", "tipo": "me", "enunciado": "Porfírio encontrava-se em um ponto de ônibus aguardando a condução para retornar à sua residência, quando foi abordado por Flávio e Eduardo que, armados, anunciaram o assalto. No momento em que Flávio começa a subtrair os pertences de Porfírio, este reage, entrando em luta corporal com os criminosos, ocasião em que é alvejado por um disparo de arma de fogo disparado por Eduardo, morrendo no local. Flávio e Eduardo fogem na sequência sem nada subtraírem da vítima. Diante do caso hipotético acima mencionado, Flávio e Eduardo praticaram, em tese, o(s) crime(s) de:", "alternativas": ["A) latrocínio.", "B) roubo tentado e homicídio consumado.", "C) homicídio consumado.", "D) roubo tentado e extorsão seguida de morte.", "E) roubo tentado e lesão corporal seguida de morte."], "gabarito": "A", "comentario": "A morte decorreu da violência empregada no contexto do roubo. Pela Súmula 610 do STF, há latrocínio consumado, ainda que não tenha havido subtração. Os dois respondem, pois agiram em concurso."},
-    {"banca": "VUNESP", "ano": "2023", "cargo": "Oficial de Justiça (TRF-3)", "tipo": "me", "enunciado": "Julius está sendo processado pelo crime de latrocínio circunstanciado pelo resultado morte (CP, art. 157, §3º, II). Em sua defesa, alega que o falecimento da vítima ocorreu sem dolo de sua parte, confessando, contudo, que o resultado morte adveio de sua conduta culposa, pois, durante a ação de subtração, o projétil de arma de fogo que matou a vítima fora por si disparado, imprudentemente. Nesse caso, é correto afirmar:", "alternativas": ["A) na ausência de dolo, não se pode aplicar a causa de aumento, pois houve concurso formal de crimes, quais sejam, furto, ameaça e homicídio culposo.", "B) aplica-se aumento de pena pelo resultado, pois também é criminalmente típica a conduta preterdolosa.", "C) aplica-se a figura qualificada pela ocorrência do resultado, ainda que este decorra de culpa.", "D) não havendo previsão culposa para o latrocínio, não se pode aplicar a causa de aumento.", "E) na ausência de dolo, não se pode aplicar a qualificadora, pois houve concurso formal de crimes, quais sejam, roubo simples e homicídio culposo."], "gabarito": "C", "comentario": "O § 3º, II, fala em ‘se da violência resulta morte’. Basta que a violência seja intencional, e o resultado pode ser doloso ou culposo (preterdolo). É qualificadora, não causa de aumento, e a conduta é roubo qualificado pelo resultado, e não concurso com homicídio culposo."},
-    {"banca": "VUNESP", "ano": "2023", "cargo": "Tribunal de Justiça de São Paulo (TJ-SP)", "tipo": "me", "enunciado": "Para caracterizar o crime de roubo impróprio, a grave ameaça ou a violência deve ocorrer", "alternativas": ["A) antes e depois da subtração da coisa móvel.", "B) antes da subtração da coisa móvel.", "C) antes e durante a subtração da coisa móvel.", "D) depois da subtração da coisa móvel."], "gabarito": "D", "comentario": "No roubo impróprio (art. 157, § 1º), o agente primeiro subtrai e só depois, logo em seguida, usa violência ou grave ameaça para assegurar a detenção da coisa ou a impunidade. Se a violência vem antes ou durante, o roubo é próprio."},
-    {"banca": "FCC", "ano": "2022", "cargo": "Analista Judiciário (TJ-CE)", "tipo": "me", "enunciado": "Considera-se o crime como consumado ‘quando nele se reúnem todos os elementos de sua definição legal’ (art. 14, I do CP). Com base no texto legal e na tipicidade do crime de roubo que exige a subtração da coisa móvel ‘para si ou para outrem’, o crime de roubo:", "alternativas": ["A) consuma-se apenas quando o roubador possui a posse mansa e pacífica, porquanto somente neste momento estará presente o elemento do tipo ‘para si’.", "B) consuma-se já no momento em que a coisa é retirada da vítima, mesmo que o roubador não tenha tido tempo de utilizar a coisa como se fosse sua.", "C) não se consuma no momento da retirada, mas em momento seguinte no qual a vítima não mais mantém a vigilância sobre a coisa.", "D) tem sua consumação antecipada e se consuma quando a ameaça é praticada, por ter elementos como violência e grave ameaça.", "E) consuma-se quando o roubador tenha praticado algum ato que demonstre indubitavelmente que exerce a posse e a propriedade da coisa."], "gabarito": "B", "comentario": "A Súmula 582 do STJ adota a teoria da amotio: basta a inversão da posse, ainda que por breve tempo, dispensada a posse mansa, pacífica e desvigiada. Não é crime formal que se consuma com a ameaça."},
-    {"banca": "FCC", "ano": "2025", "cargo": "Analista Ministerial, Área Processual (MPE-PI)", "tipo": "me", "enunciado": "Brutus, mediante violência e grave ameaça exercida com emprego de arma de fogo, tentou subtrair para si o veículo da vítima César, bem como seus bens pessoais e de sua esposa, Agripina. Na data dos fatos, Brutus efetuou disparo com sua arma de fogo em direção ao veículo das vítimas quando estas escapavam da ação criminosa, apontando em direção à cabeça da vítima Agripina que ficou ferida com estilhaços de vidro da janela do automóvel e foi atingida de raspão em seu queixo pelo projétil. Diante do caso hipotético acima narrado, levando em consideração tão somente as informações apresentadas, Brutus praticou, em tese, o crime de:", "alternativas": ["A) latrocínio tentado.", "B) tentativa de homicídio.", "C) tentativa de roubo e disparo de arma de fogo em via pública.", "D) tentativa de roubo qualificado pelo uso de arma de fogo.", "E) latrocínio consumado."], "gabarito": "A", "comentario": "Pela jurisprudência, se o agente atua com animus necandi para viabilizar o roubo ou assegurar a impunidade e a morte não ocorre por circunstâncias alheias à sua vontade, há latrocínio tentado. O disparo em direção à cabeça de Agripina, com violência real, caracteriza essa tentativa."}
+    {
+      "banca": "Cebraspe",
+      "ano": "2024",
+      "cargo": "Delegado de Polícia (PC-PE)",
+      "tipo": "me",
+      "enunciado": "De acordo com o entendimento do STJ, ainda que o agente não seja reincidente em crime doloso e as circunstâncias judiciais lhes sejam favoráveis, é vedada a substituição da pena privativa de liberdade por outra pena restritiva de direitos na hipótese de condenação por",
+      "alternativas": [
+        "A) furto qualificado.",
+        "B) roubo tentado praticado com simulacro de arma de fogo.",
+        "C) homicídio culposo.",
+        "D) peculato doloso.",
+        "E) corrupção ativa."
+      ],
+      "gabarito": "B",
+      "comentario": "O roubo, consumado ou tentado, tem violência ou grave ameaça, o que veda a substituição (art. 44, I). O simulacro não gera a majorante, mas configura a grave ameaça, conforme o Tema 1171 do STJ."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2022",
+      "cargo": "Promotor de Justiça (MP-PA)",
+      "tipo": "me",
+      "enunciado": "Renato, munido de uma faca, deu voz de assalto a Carolina, que informou não ter nenhum bem de valor. Ele, como não acreditou em Carolina, exigiu que esta esvaziasse os bolsos, momento em que Renato percebeu que ela realmente só trazia consigo o documento de identificação, o que o levou a sair do local sem levar nada. Nessa situação, a conduta de Renato, conforme o Superior Tribunal de Justiça (STJ), caracteriza-se como",
+      "alternativas": [
+        "A) roubo simples consumado.",
+        "B) atípica, já que houve crime impossível.",
+        "C) roubo simples tentado.",
+        "D) roubo tentado com causa de aumento de pena.",
+        "E) roubo com causa de aumento de pena consumado."
+      ],
+      "gabarito": "D",
+      "comentario": "Nada foi subtraído, então o roubo é tentado, e a ausência de valores é impropriedade relativa do objeto (tentativa idônea). A faca é arma branca e incide a majorante do art. 157, § 2º, VII."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2021",
+      "cargo": "Policial Rodoviário Federal (PRF)",
+      "tipo": "ce",
+      "enunciado": "Violência contra coisa com o objetivo de subtrair coisa móvel alheia e que não atinja pessoa humana configura crime de roubo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O roubo exige violência ou grave ameaça contra a pessoa. A violência dirigida só à coisa (quebrar uma janela para levar a TV) caracteriza furto, em regra qualificado pelo rompimento de obstáculo."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2021",
+      "cargo": "Agente Penitenciário (SERIS-AL)",
+      "tipo": "ce",
+      "enunciado": "Em relação às alterações promovidas pela Lei n.º 13.964/2019, que modificou, entre outros normativos, o Código Penal e o Código de Processo Penal, julgue o item a seguir. Cidadão que, mediante o uso de uma faca de cozinha, ameaçar uma vítima, subtraindo-lhe um aparelho celular, sem, no entanto, provocar qualquer dano corporal na vítima, responderá pelo crime de roubo simples, em razão da ausência de lesão à integridade corporal da vítima.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Lei 13.964/2019 reinseriu o emprego de arma branca como majorante (art. 157, § 2º, VII). Não é preciso lesão: a faca usada como meio de ameaça já majora o roubo, que não é simples."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2021",
+      "cargo": "Agente de Polícia (PC-AL)",
+      "tipo": "ce",
+      "enunciado": "Acerca dos crimes patrimoniais, julgue o item seguinte. Não há crime de latrocínio quando a vítima reage ao roubo e mata um dos comparsas do crime.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Para haver latrocínio, a morte tem de decorrer da violência empregada pelos agentes. Se a vítima reage e mata um dos criminosos, ela, em tese, pratica um fato típico de homicídio, mas em geral ampara-se em legítima defesa."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2018",
+      "cargo": "Juiz Substituto (TJ-PR)",
+      "tipo": "me",
+      "enunciado": "Múcio, com o objetivo de ter a posse de um carro, abordou Cláudia, que dirigia devagar na saída de um estacionamento. Ao surpreendê-la, ele fez sinal para que ela parasse e, após Cláudia sair do veículo, Múcio a colocou, com violência, dentro do porta-malas, para impedir que ela se comunicasse com policiais que estavam próximos ao local. Horas depois do crime, Múcio liberou a vítima em local ermo. Nessa situação hipotética, a conduta de Múcio o sujeita a responder pelo crime de",
+      "alternativas": [
+        "A) extorsão mediante sequestro.",
+        "B) roubo em concurso material com sequestro.",
+        "C) extorsão qualificada mediante a restrição da liberdade da vítima.",
+        "D) roubo qualificado, pelo agente ter mantido a vítima em seu poder, restringindo-lhe a liberdade."
+      ],
+      "gabarito": "D",
+      "comentario": "O agente queria o carro e usou violência para subtrair. A privação de liberdade foi só para garantir a subtração, sem que a vítima precisasse colaborar. Isso é roubo majorado pela restrição da liberdade (art. 157, § 2º, V). Não houve resgate, nem vantagem exigida da vítima."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2018",
+      "cargo": "Analista (MPU)",
+      "tipo": "ce",
+      "enunciado": "Situação hipotética: Um indivíduo, penalmente imputável, ameaçou com arma de fogo um adolescente e subtraiu-lhe todos os pertences, incluindo-se valores e objetos pessoais. O autor foi preso logo depois, em flagrante delito, todavia, quando da abordagem policial, já não mais portava a arma utilizada no roubo. Assertiva: Nessa situação, o agente responderá pelo roubo na forma simples, sendo indispensável a apreensão da arma de fogo pela autoridade policial para a caracterização da correspondente majorante do crime.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que a apreensão e a perícia da arma são desnecessárias quando o emprego é comprovado por outros meios, como o depoimento da vítima e de testemunhas. Há, portanto, roubo majorado."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2018 (adaptada)",
+      "cargo": "Defensor Público (DPE-PE)",
+      "tipo": "ce",
+      "enunciado": "A inversão da posse do bem mediante o emprego de violência não configura o crime de roubo, mas sua tentativa, se a coisa roubada for recuperada brevemente após perseguição imediata ao agente.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Pela Súmula 582 do STJ, o roubo está consumado com a inversão da posse, ainda que breve, mesmo que a coisa seja recuperada logo depois, após perseguição imediata."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Magistratura (ENAM)",
+      "tipo": "me",
+      "enunciado": "Em uma rua erma e durante a madrugada, Fábio foi abordado por Ricardo, que, portando um pequeno pedaço de pau, determinou ao primeiro, sob ameaça de injúria física, que repassasse todo o dinheiro em espécie que possuía. Diante da grave ameaça, Fábio retirou de seu bolso frontal os R$ 400,00 que dispunha e estendeu uma de suas mãos para entregar a quantia reclamada por Ricardo. Este, quando estava prestes a tomar para si o dinheiro, ouviu o barulho de uma sirene nas proximidades. Julgando ser oriundo de uma viatura policial, Ricardo ficou temeroso, determinou que a vítima guardasse, novamente, o dinheiro, abandonou no chão o pedaço de madeira que portava e deixou o local. Durante a fuga, já na esquina da rua, Ricardo constatou que aquele som escutado por ele era proveniente de uma ambulância que transitava pela localidade. Acerca dos fatos acima relatados, assinale a afirmativa correta.",
+      "alternativas": [
+        "A) Ricardo deve ser responsabilizado por crime de tentativa de roubo próprio.",
+        "B) Ricardo deve ser responsabilizado por crime de roubo impróprio consumado.",
+        "C) Ricardo deve ser responsabilizado por crime de extorsão, na modalidade tentada.",
+        "D) Há arrependimento eficaz, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo.",
+        "E) Há desistência voluntária, demandando-se a aplicação do Art. 15 do CP, com consequente afastamento da tentativa do crime de roubo."
+      ],
+      "gabarito": "A",
+      "comentario": "Ricardo iniciou a execução do roubo, mas não houve inversão da posse e ele parou por temer a polícia, motivo externo e não voluntário. Isso é tentativa (art. 14, II). A desistência voluntária exige que o agente pare por vontade própria, sem ser compelido por circunstância externa."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Oficial de Justiça (TRT-24)",
+      "tipo": "me",
+      "enunciado": "Matheus e Mário, agindo com dolo, subtraíram, mediante grave ameaça, consubstanciada na utilização de simulacro de arma de fogo, a quantia de dez mil reais que estava sendo transportada por João. Registre-se que a vítima se encontrava em serviço de transporte de valores, o que era de conhecimento dos agentes. Nesse cenário, considerando as disposições do Código Penal, assinale a opção que apresenta o crime pelo qual Matheus e Mário responderão.",
+      "alternativas": [
+        "A) Extorsão simples, com a incidência de duas causas de aumento de pena, em razão do concurso de pessoas e considerando que a vítima estava em serviço de transporte de valores, circunstância conhecida pelos agentes.",
+        "B) Extorsão qualificada, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes, e com a incidência de uma causa de aumento de pena, em razão do concurso de pessoas.",
+        "C) Roubo simples, com a incidência de duas causas de aumento de pena, em razão do concurso de pessoas e considerando que a vítima estava em serviço de transporte de valores, circunstância conhecida pelos agentes.",
+        "D) Extorsão simples, com a incidência de uma causa de aumento de pena, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes.",
+        "E) Roubo simples, com a incidência de uma causa de aumento de pena, pois a vítima se encontrava em serviço de transporte de valores, circunstância conhecida pelos agentes."
+      ],
+      "gabarito": "C",
+      "comentario": "Há roubo (a subtração foi feita pelos agentes). Incidem o concurso de pessoas (§ 2º, II) e o transporte de valores com conhecimento (§ 2º, III). O simulacro não gera a majorante da arma de fogo, e o roubo não é ‘qualificado’ nem extorsão."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Investigador de Polícia (PC-MG)",
+      "tipo": "me",
+      "enunciado": "Em janeiro de 2025, no Município de Viçosa/MG, Jonas se aproximou de um transeunte e, mediante grave ameaça, consubstanciada no emprego de uma faca, determinou a entrega do seu telefone celular, sendo atendido. Em seguida, Jonas, na posse da res furtiva, correu, mas acabou sendo capturado em flagrante por um policial civil à paisana, três quarteirões depois. Sendo assim, a vítima logrou recuperar o bem móvel que havia sido levado. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Jonas responderá pelo crime de",
+      "alternativas": [
+        "A) extorsão tentada, sem a incidência de causas de aumento de pena, pois o emprego de arma branca deixou de ser majorante no referido delito.",
+        "B) roubo tentado, sem a incidência de causas de aumento de pena, pois o emprego de arma branca deixou de ser majorante no referido delito.",
+        "C) extorsão consumada, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca.",
+        "D) roubo tentado, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca.",
+        "E) roubo consumado, com a incidência da causa de aumento de pena atrelada ao emprego de arma branca."
+      ],
+      "gabarito": "E",
+      "comentario": "A posse, ainda que breve, consumou o roubo (Súmula 582 do STJ), e a faca é majorante desde 2020. Como o fato é de janeiro de 2025, o celular ainda não era majorante (isso só vale a partir de 04/05/2026)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Analista Jurídico (TJ-SC)",
+      "tipo": "me",
+      "enunciado": "João, portando arma de fogo de uso permitido, ingressou em um estabelecimento comercial e, mediante uma única ação, determinou que três consumidores lhe entregassem os seus telefones celulares. Na sequência, o criminoso se evadiu, na posse dos bens subtraídos. Nesse cenário, considerando as disposições do Código Penal, João responderá pelos crimes de:",
+      "alternativas": [
+        "A) roubo, com a causa de aumento de pena atinente ao emprego de arma de fogo, três vezes, em continuidade delitiva;",
+        "B) roubo, com a causa de aumento de pena atinente ao emprego de arma de fogo, três vezes, em concurso formal;",
+        "C) extorsão qualificada pelo emprego de arma de fogo, três vezes, em continuidade delitiva;",
+        "D) extorsão qualificada pelo emprego de arma de fogo, três vezes, em concurso material;",
+        "E) extorsão qualificada pelo emprego de arma de fogo, três vezes, em concurso formal."
+      ],
+      "gabarito": "B",
+      "comentario": "A subtração foi feita pelo agente, o que é roubo, e a arma de fogo é majorante (não qualifica). Uma só ação contra patrimônios diferentes gera concurso formal (art. 70 do CP), e não continuidade delitiva."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2022",
+      "cargo": "Técnico Judiciário, Agente da Polícia Judicial (TRT-5)",
+      "tipo": "me",
+      "enunciado": "Porfírio encontrava-se em um ponto de ônibus aguardando a condução para retornar à sua residência, quando foi abordado por Flávio e Eduardo que, armados, anunciaram o assalto. No momento em que Flávio começa a subtrair os pertences de Porfírio, este reage, entrando em luta corporal com os criminosos, ocasião em que é alvejado por um disparo de arma de fogo disparado por Eduardo, morrendo no local. Flávio e Eduardo fogem na sequência sem nada subtraírem da vítima. Diante do caso hipotético acima mencionado, Flávio e Eduardo praticaram, em tese, o(s) crime(s) de:",
+      "alternativas": [
+        "A) latrocínio.",
+        "B) roubo tentado e homicídio consumado.",
+        "C) homicídio consumado.",
+        "D) roubo tentado e extorsão seguida de morte.",
+        "E) roubo tentado e lesão corporal seguida de morte."
+      ],
+      "gabarito": "A",
+      "comentario": "A morte decorreu da violência empregada no contexto do roubo. Pela Súmula 610 do STF, há latrocínio consumado, ainda que não tenha havido subtração. Os dois respondem, pois agiram em concurso."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2023",
+      "cargo": "Oficial de Justiça (TRF-3)",
+      "tipo": "me",
+      "enunciado": "Julius está sendo processado pelo crime de latrocínio circunstanciado pelo resultado morte (CP, art. 157, §3º, II). Em sua defesa, alega que o falecimento da vítima ocorreu sem dolo de sua parte, confessando, contudo, que o resultado morte adveio de sua conduta culposa, pois, durante a ação de subtração, o projétil de arma de fogo que matou a vítima fora por si disparado, imprudentemente. Nesse caso, é correto afirmar:",
+      "alternativas": [
+        "A) na ausência de dolo, não se pode aplicar a causa de aumento, pois houve concurso formal de crimes, quais sejam, furto, ameaça e homicídio culposo.",
+        "B) aplica-se aumento de pena pelo resultado, pois também é criminalmente típica a conduta preterdolosa.",
+        "C) aplica-se a figura qualificada pela ocorrência do resultado, ainda que este decorra de culpa.",
+        "D) não havendo previsão culposa para o latrocínio, não se pode aplicar a causa de aumento.",
+        "E) na ausência de dolo, não se pode aplicar a qualificadora, pois houve concurso formal de crimes, quais sejam, roubo simples e homicídio culposo."
+      ],
+      "gabarito": "C",
+      "comentario": "O § 3º, II, fala em ‘se da violência resulta morte’. Basta que a violência seja intencional, e o resultado pode ser doloso ou culposo (preterdolo). É qualificadora, não causa de aumento, e a conduta é roubo qualificado pelo resultado, e não concurso com homicídio culposo."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2023",
+      "cargo": "Tribunal de Justiça de São Paulo (TJ-SP)",
+      "tipo": "me",
+      "enunciado": "Para caracterizar o crime de roubo impróprio, a grave ameaça ou a violência deve ocorrer",
+      "alternativas": [
+        "A) antes e depois da subtração da coisa móvel.",
+        "B) antes da subtração da coisa móvel.",
+        "C) antes e durante a subtração da coisa móvel.",
+        "D) depois da subtração da coisa móvel."
+      ],
+      "gabarito": "D",
+      "comentario": "No roubo impróprio (art. 157, § 1º), o agente primeiro subtrai e só depois, logo em seguida, usa violência ou grave ameaça para assegurar a detenção da coisa ou a impunidade. Se a violência vem antes ou durante, o roubo é próprio."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2022",
+      "cargo": "Analista Judiciário (TJ-CE)",
+      "tipo": "me",
+      "enunciado": "Considera-se o crime como consumado ‘quando nele se reúnem todos os elementos de sua definição legal’ (art. 14, I do CP). Com base no texto legal e na tipicidade do crime de roubo que exige a subtração da coisa móvel ‘para si ou para outrem’, o crime de roubo:",
+      "alternativas": [
+        "A) consuma-se apenas quando o roubador possui a posse mansa e pacífica, porquanto somente neste momento estará presente o elemento do tipo ‘para si’.",
+        "B) consuma-se já no momento em que a coisa é retirada da vítima, mesmo que o roubador não tenha tido tempo de utilizar a coisa como se fosse sua.",
+        "C) não se consuma no momento da retirada, mas em momento seguinte no qual a vítima não mais mantém a vigilância sobre a coisa.",
+        "D) tem sua consumação antecipada e se consuma quando a ameaça é praticada, por ter elementos como violência e grave ameaça.",
+        "E) consuma-se quando o roubador tenha praticado algum ato que demonstre indubitavelmente que exerce a posse e a propriedade da coisa."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 582 do STJ adota a teoria da amotio: basta a inversão da posse, ainda que por breve tempo, dispensada a posse mansa, pacífica e desvigiada. Não é crime formal que se consuma com a ameaça."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2025",
+      "cargo": "Analista Ministerial, Área Processual (MPE-PI)",
+      "tipo": "me",
+      "enunciado": "Brutus, mediante violência e grave ameaça exercida com emprego de arma de fogo, tentou subtrair para si o veículo da vítima César, bem como seus bens pessoais e de sua esposa, Agripina. Na data dos fatos, Brutus efetuou disparo com sua arma de fogo em direção ao veículo das vítimas quando estas escapavam da ação criminosa, apontando em direção à cabeça da vítima Agripina que ficou ferida com estilhaços de vidro da janela do automóvel e foi atingida de raspão em seu queixo pelo projétil. Diante do caso hipotético acima narrado, levando em consideração tão somente as informações apresentadas, Brutus praticou, em tese, o crime de:",
+      "alternativas": [
+        "A) latrocínio tentado.",
+        "B) tentativa de homicídio.",
+        "C) tentativa de roubo e disparo de arma de fogo em via pública.",
+        "D) tentativa de roubo qualificado pelo uso de arma de fogo.",
+        "E) latrocínio consumado."
+      ],
+      "gabarito": "A",
+      "comentario": "Pela jurisprudência, se o agente atua com animus necandi para viabilizar o roubo ou assegurar a impunidade e a morte não ocorre por circunstâncias alheias à sua vontade, há latrocínio tentado. O disparo em direção à cabeça de Agripina, com violência real, caracteriza essa tentativa."
+    }
   ],
   "lei": []
 }
