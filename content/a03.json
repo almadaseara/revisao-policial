@@ -81,7 +81,11 @@
       ],
       "exemplo": "Ato ilegal é anulado; ato legal que se tornou inconveniente pode ser revogado, desde que o ato não gere direito adquirido.",
       "juris": [
-        {"t": "STF, Súmula 346: a administração pública pode declarar a nulidade dos seus próprios atos. Súmula 473: pode anulá-los quando ilegais e revogá-los por conveniência, ressalvada a apreciação judicial.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp", "status": "vigente"}
+        {
+          "t": "STF, Súmula 346: a administração pública pode declarar a nulidade dos seus próprios atos. Súmula 473: pode anulá-los quando ilegais e revogá-los por conveniência, ressalvada a apreciação judicial.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp",
+          "status": "vigente"
+        }
       ],
       "atencao": "Anular é dever; revogar é faculdade. A banca inverte isso com frequência."
     },
@@ -130,77 +134,377 @@
       ],
       "exemplo": "Gratificação paga desde março de 2020 pode ser anulada até março de 2025, se o servidor estiver de boa-fé.",
       "juris": [
-        {"t": "STF, Tema 138 (RE 594.296): se o ato já produziu efeitos concretos, o desfazimento deve ser precedido de regular processo administrativo.", "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp", "status": "vigente"}
+        {
+          "t": "STF, Tema 138 (RE 594.296): se o ato já produziu efeitos concretos, o desfazimento deve ser precedido de regular processo administrativo.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
       ],
       "atencao": "O prazo de cinco anos não se aplica a atos em que há comprovada má-fé do beneficiário."
+    },
+    {
+      "titulo": "H. Definições: mérito, discricionariedade e vinculação",
+      "texto": [
+        "Mérito é a avaliação de conveniência e oportunidade do ato administrativo. A discricionariedade existe quando a lei deixa margem de escolha ao agente.",
+        "Vinculação é a situação em que a lei define todos os elementos do ato, sem margem de escolha."
+      ],
+      "itens": [
+        "Mérito: conveniência e oportunidade.",
+        "Vinculado: a lei define tudo; o agente só verifica se a hipótese ocorreu.",
+        "Discricionário: a lei deixa margem de escolha, mas o ato continua submetido à legalidade e à finalidade."
+      ],
+      "exemplo": "Concessão de licença para construir, quando cumpridos todos os requisitos, é ato vinculado.",
+      "atencao": "Discricionariedade não é arbítrio: o ato discricionário também pode ser anulado por ilegalidade e por desvio de finalidade."
+    },
+    {
+      "titulo": "I. Exceções: autoexecutoriedade e convalidação",
+      "texto": [
+        "A autoexecutoriedade é a possibilidade de a Administração executar o ato sem ordem judicial. Como regra, precisa de previsão legal ou de urgência, para que o administrado não seja prejudicado sem controle.",
+        "Convalidação é o aproveitamento de ato com vício sanável, desde que não haja lesão ao interesse público nem prejuízo a terceiros (Lei 9.784, art. 55)."
+      ],
+      "itens": [
+        "Autoexecutoriedade: exige previsão legal ou urgência.",
+        "Convalidação: aplica-se a vício de competência não exclusiva e de forma, em regra.",
+        "Ato nulo, com vício que não se sana, não pode ser convalidado."
+      ],
+      "exemplo": "Multa de trânsito não exige ordem judicial para ser aplicada, mas a cobrança forçada depende de execução fiscal, e não é autoexecutória.",
+      "atencao": "Pegadinha: convalidação não vale para vício de objeto ou de finalidade. Esses vícios levam à anulação."
+    },
+    {
+      "titulo": "J. Anulação, revogação e as exceções da Súmula 473",
+      "texto": [
+        "A Administração anula ato ilegal (Súmula 473 do STF) e revoga ato legal por conveniência ou oportunidade. A anulação tem efeitos ex tunc, e a revogação, ex nunc.",
+        "Os direitos adquiridos devem ser respeitados na revogação, e a apreciação judicial sempre é garantida."
+      ],
+      "itens": [
+        "Anulação: ilegalidade; é dever; efeitos retroagem.",
+        "Revogação: conveniência; é faculdade; efeitos a partir de então.",
+        "Decadência: 5 anos para anular ato favorável ao administrado (Lei 9.784, art. 54), salvo má-fé."
+      ],
+      "exemplo": "Ato administrativo favorável ao administrado, anulado depois de cinco anos, sem má-fé, não pode ser desfeito.",
+      "atencao": "Não confunda cassação (descumprimento de condição pelo beneficiário) com caducidade (superveniência de norma incompatível)."
     }
   ],
   "mnem": [
-    {"sigla": "COFIFOMOB", "significado": "competência, finalidade, forma, motivo e objeto (elementos do ato)"},
-    {"sigla": "PATI", "significado": "presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade (atributos do ato)"},
-    {"sigla": "FOCO", "significado": "vícios sanáveis: forma e competência (convalidação, art. 55 da Lei 9.784)"}
+    {
+      "sigla": "COFIFOMOB",
+      "significado": "competência, finalidade, forma, motivo e objeto (elementos do ato)"
+    },
+    {
+      "sigla": "PATI",
+      "significado": "presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade (atributos do ato)"
+    },
+    {
+      "sigla": "FOCO",
+      "significado": "vícios sanáveis: forma e competência (convalidação, art. 55 da Lei 9.784)"
+    }
   ],
   "quadros": [
-    {"titulo": "Elementos do ato", "cor": "azul", "linhas": ["Vinculados: [[competência]], finalidade e forma", "Discricionários: [[motivo]] e objeto", "Mérito: escolha de motivo e objeto", "Motivo é elemento; motivação integra a forma"], "caiEmProva": "A banca troca motivo por motivação."},
-    {"titulo": "Vícios do art. 2º da Lei 4.717", "cor": "vermelho", "linhas": ["Incompetência", "Vício de [[forma]]", "Ilegalidade do objeto", "Inexistência dos [[motivos]]", "Desvio de finalidade"], "caiEmProva": "Desvio de finalidade não é vício de forma."},
-    {"titulo": "Atributos (PATI)", "cor": "roxo", "linhas": ["Presunção de legitimidade: [[relativa]]", "Autoexecutoriedade: nem todos os atos", "Tipicidade", "Imperatividade: nem todos os atos"], "caiEmProva": "Presunção absoluta é item errado."},
-    {"titulo": "Espécies do ato (Hely Lopes Meirelles)", "cor": "verde", "linhas": ["Normativos: decretos, regulamentos, instruções", "Ordinatórios: portarias, circulares, ordens de serviço", "Negociais: licença, autorização, permissão", "Enunciativos: certidões, atestados, pareceres", "Punitivos: multas, interdições"], "caiEmProva": "Certidão é enunciativa, não negocial."},
-    {"titulo": "Complexo × composto", "cor": "laranja", "linhas": ["Complexo: um só ato, vontades fundidas", "Composto: dois atos, um principal e um acessório", "Exemplo de composto: ato que depende de visto"], "caiEmProva": "A banca troca um ato por dois."},
-    {"titulo": "Anulação × revogação", "cor": "azul", "linhas": ["Anulação: ilegalidade; dever; ex tunc", "Revogação: conveniência; faculdade; ex nunc", "Quem anula: Administração ou Judiciário", "Quem revoga: só a Administração"], "caiEmProva": "Judiciário não revoga ato do Executivo."},
-    {"titulo": "Outras formas de extinção", "cor": "vermelho", "linhas": ["Cassação: beneficiário descumpre condições", "Caducidade: lei nova incompatível", "Contraposição: ato posterior de efeito oposto"], "caiEmProva": "Cassação decorre da conduta do beneficiário."},
-    {"titulo": "Convalidação (FOCO)", "cor": "verde", "linhas": ["Sanáveis: [[competência]] (salvo exclusiva)", "Sanáveis: forma (salvo essencial)", "Insanáveis: motivo, objeto e finalidade", "Exige ausência de lesão e de prejuízo a terceiros"], "caiEmProva": "Vício de objeto nunca é convalidado."},
-    {"titulo": "Prazos e processo para anular", "cor": "roxo", "linhas": ["Atos favoráveis: decadência de [[cinco anos]]", "Má-fé comprovada afasta a decadência", "Efeitos concretos: exige processo (Tema 138)", "Efeitos patrimoniais contínuos: do primeiro pagamento"], "caiEmProva": "O Tema 138 é cobrado com a anulação de atos concedidos."}
+    {
+      "titulo": "Elementos do ato",
+      "cor": "azul",
+      "linhas": [
+        "Vinculados: [[competência]], finalidade e forma",
+        "Discricionários: [[motivo]] e objeto",
+        "Mérito: escolha de motivo e objeto",
+        "Motivo é elemento; motivação integra a forma"
+      ],
+      "caiEmProva": "A banca troca motivo por motivação."
+    },
+    {
+      "titulo": "Vícios do art. 2º da Lei 4.717",
+      "cor": "vermelho",
+      "linhas": [
+        "Incompetência",
+        "Vício de [[forma]]",
+        "Ilegalidade do objeto",
+        "Inexistência dos [[motivos]]",
+        "Desvio de finalidade"
+      ],
+      "caiEmProva": "Desvio de finalidade não é vício de forma."
+    },
+    {
+      "titulo": "Atributos (PATI)",
+      "cor": "roxo",
+      "linhas": [
+        "Presunção de legitimidade: [[relativa]]",
+        "Autoexecutoriedade: nem todos os atos",
+        "Tipicidade",
+        "Imperatividade: nem todos os atos"
+      ],
+      "caiEmProva": "Presunção absoluta é item errado."
+    },
+    {
+      "titulo": "Espécies do ato (Hely Lopes Meirelles)",
+      "cor": "verde",
+      "linhas": [
+        "Normativos: decretos, regulamentos, instruções",
+        "Ordinatórios: portarias, circulares, ordens de serviço",
+        "Negociais: licença, autorização, permissão",
+        "Enunciativos: certidões, atestados, pareceres",
+        "Punitivos: multas, interdições"
+      ],
+      "caiEmProva": "Certidão é enunciativa, não negocial."
+    },
+    {
+      "titulo": "Complexo × composto",
+      "cor": "laranja",
+      "linhas": [
+        "Complexo: um só ato, vontades fundidas",
+        "Composto: dois atos, um principal e um acessório",
+        "Exemplo de composto: ato que depende de visto"
+      ],
+      "caiEmProva": "A banca troca um ato por dois."
+    },
+    {
+      "titulo": "Anulação × revogação",
+      "cor": "azul",
+      "linhas": [
+        "Anulação: ilegalidade; dever; ex tunc",
+        "Revogação: conveniência; faculdade; ex nunc",
+        "Quem anula: Administração ou Judiciário",
+        "Quem revoga: só a Administração"
+      ],
+      "caiEmProva": "Judiciário não revoga ato do Executivo."
+    },
+    {
+      "titulo": "Outras formas de extinção",
+      "cor": "vermelho",
+      "linhas": [
+        "Cassação: beneficiário descumpre condições",
+        "Caducidade: lei nova incompatível",
+        "Contraposição: ato posterior de efeito oposto"
+      ],
+      "caiEmProva": "Cassação decorre da conduta do beneficiário."
+    },
+    {
+      "titulo": "Convalidação (FOCO)",
+      "cor": "verde",
+      "linhas": [
+        "Sanáveis: [[competência]] (salvo exclusiva)",
+        "Sanáveis: forma (salvo essencial)",
+        "Insanáveis: motivo, objeto e finalidade",
+        "Exige ausência de lesão e de prejuízo a terceiros"
+      ],
+      "caiEmProva": "Vício de objeto nunca é convalidado."
+    },
+    {
+      "titulo": "Prazos e processo para anular",
+      "cor": "roxo",
+      "linhas": [
+        "Atos favoráveis: decadência de [[cinco anos]]",
+        "Má-fé comprovada afasta a decadência",
+        "Efeitos concretos: exige processo (Tema 138)",
+        "Efeitos patrimoniais contínuos: do primeiro pagamento"
+      ],
+      "caiEmProva": "O Tema 138 é cobrado com a anulação de atos concedidos."
+    }
   ],
   "prova": [
-    {"ponto": "Elementos do ato (COFIFOMOB)", "banca": "Cebraspe", "como": "Troca um elemento por outro, como fundamento por motivo. Decore a lista."},
-    {"ponto": "Elementos vinculados × discricionários", "banca": "Cebraspe", "como": "Afirma que a forma pode ser discricionária. Forma, competência e finalidade são sempre vinculados."},
-    {"ponto": "Vícios do art. 2º da Lei 4.717", "banca": "Cebraspe", "como": "Traz um vício que não está na lista, como excesso de poder ou abuso de direito."},
-    {"ponto": "Presunção de legitimidade", "banca": "Cebraspe", "como": "Diz que a presunção é absoluta. A correta é relativa, admitindo prova em contrário."},
-    {"ponto": "Atributos que nem todo ato possui", "banca": "Cebraspe", "como": "Inclui a autoexecutoriedade como se fosse de todo ato. Confira quais atos não a têm."},
-    {"ponto": "Ato complexo × ato composto", "banca": "Cebraspe", "como": "Chama de complexo um ato que depende de visto. O visto caracteriza ato composto."},
-    {"ponto": "Espécies do ato", "banca": "Cebraspe", "como": "Troca certidão (enunciativa) por ato negocial, ou portaria por ato normativo."},
-    {"ponto": "Anulação × revogação", "banca": "Cebraspe", "como": "Diz que a revogação é dever da Administração. A correta é que anulação é dever e revogação é faculdade."},
-    {"ponto": "Cassação, caducidade e contraposição", "banca": "Cebraspe", "como": "Troca o motivo da extinção: conduta do beneficiário (cassação) ou lei nova (caducidade)."},
-    {"ponto": "Convalidação e vícios sanáveis (FOCO)", "banca": "Cebraspe", "como": "Afirma que vício de objeto pode ser convalidado sem prejuízo a terceiros. É insanável."},
-    {"ponto": "Decadência de cinco anos (art. 54)", "banca": "Cebraspe", "como": "Cobra o termo inicial e a exceção de má-fé, além dos efeitos patrimoniais contínuos."},
-    {"ponto": "Tema 138 do STF", "banca": "Cebraspe", "como": "Afirma que a Administração pode cortar efeitos concretos sem processo. O STF exige contraditório."},
-    {"ponto": "Revogação e Judiciário", "banca": "Cebraspe", "como": "Atribui ao Judiciário a revogação de atos do Executivo. Somente a Administração revoga."},
-    {"ponto": "Ato vinculado e revogação", "banca": "Cebraspe", "como": "Admite a revogação de ato vinculado. Atos vinculados não se revogam."}
+    {
+      "ponto": "Elementos do ato (COFIFOMOB)",
+      "banca": "Cebraspe",
+      "como": "Troca um elemento por outro, como fundamento por motivo. Decore a lista."
+    },
+    {
+      "ponto": "Elementos vinculados × discricionários",
+      "banca": "Cebraspe",
+      "como": "Afirma que a forma pode ser discricionária. Forma, competência e finalidade são sempre vinculados."
+    },
+    {
+      "ponto": "Vícios do art. 2º da Lei 4.717",
+      "banca": "Cebraspe",
+      "como": "Traz um vício que não está na lista, como excesso de poder ou abuso de direito."
+    },
+    {
+      "ponto": "Presunção de legitimidade",
+      "banca": "Cebraspe",
+      "como": "Diz que a presunção é absoluta. A correta é relativa, admitindo prova em contrário."
+    },
+    {
+      "ponto": "Atributos que nem todo ato possui",
+      "banca": "Cebraspe",
+      "como": "Inclui a autoexecutoriedade como se fosse de todo ato. Confira quais atos não a têm."
+    },
+    {
+      "ponto": "Ato complexo × ato composto",
+      "banca": "Cebraspe",
+      "como": "Chama de complexo um ato que depende de visto. O visto caracteriza ato composto."
+    },
+    {
+      "ponto": "Espécies do ato",
+      "banca": "Cebraspe",
+      "como": "Troca certidão (enunciativa) por ato negocial, ou portaria por ato normativo."
+    },
+    {
+      "ponto": "Anulação × revogação",
+      "banca": "Cebraspe",
+      "como": "Diz que a revogação é dever da Administração. A correta é que anulação é dever e revogação é faculdade."
+    },
+    {
+      "ponto": "Cassação, caducidade e contraposição",
+      "banca": "Cebraspe",
+      "como": "Troca o motivo da extinção: conduta do beneficiário (cassação) ou lei nova (caducidade)."
+    },
+    {
+      "ponto": "Convalidação e vícios sanáveis (FOCO)",
+      "banca": "Cebraspe",
+      "como": "Afirma que vício de objeto pode ser convalidado sem prejuízo a terceiros. É insanável."
+    },
+    {
+      "ponto": "Decadência de cinco anos (art. 54)",
+      "banca": "Cebraspe",
+      "como": "Cobra o termo inicial e a exceção de má-fé, além dos efeitos patrimoniais contínuos."
+    },
+    {
+      "ponto": "Tema 138 do STF",
+      "banca": "Cebraspe",
+      "como": "Afirma que a Administração pode cortar efeitos concretos sem processo. O STF exige contraditório."
+    },
+    {
+      "ponto": "Revogação e Judiciário",
+      "banca": "Cebraspe",
+      "como": "Atribui ao Judiciário a revogação de atos do Executivo. Somente a Administração revoga."
+    },
+    {
+      "ponto": "Ato vinculado e revogação",
+      "banca": "Cebraspe",
+      "como": "Admite a revogação de ato vinculado. Atos vinculados não se revogam."
+    }
   ],
   "flash": [
-    {"f": "Quais são os cinco elementos do ato?", "v": "Competência, finalidade, forma, motivo e objeto (COFIFOMOB)."},
-    {"f": "Elementos sempre vinculados", "v": "Competência, finalidade e forma."},
-    {"f": "Onde se localiza o mérito administrativo?", "v": "Na escolha de motivo e objeto, nos atos discricionários."},
-    {"f": "Motivo × motivação", "v": "Motivo é elemento (pressuposto); motivação é a exposição, e integra a forma."},
-    {"f": "Vício do art. 2º da Lei 4.717: quais são?", "v": "Incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade."},
-    {"f": "Remoção de servidor como castigo por críticas", "v": "Desvio de finalidade."},
-    {"f": "Atributos do ato (PATI)", "v": "Presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade."},
-    {"f": "Presunção de legitimidade é absoluta ou relativa?", "v": "Relativa (juris tantum)."},
-    {"f": "Atos enunciativos têm imperatividade?", "v": "Não. Certidões, atestados e pareceres apenas declaram."},
-    {"f": "Ato complexo", "v": "Vontades de órgãos diferentes se fundem em um só ato."},
-    {"f": "Ato composto", "v": "Um ato principal e um acessório, como o visto de outro órgão."},
-    {"f": "Aposentadoria registrada pelo Tribunal de Contas", "v": "Exemplo de ato complexo, segundo o entendimento do STF."},
-    {"f": "Portarias e ordens de serviço", "v": "Atos ordinatórios."},
-    {"f": "Licença e autorização", "v": "Atos negociais."},
-    {"f": "Certidões e pareceres", "v": "Atos enunciativos."},
-    {"f": "Multas e interdições", "v": "Atos punitivos."},
-    {"f": "Decretos, regulamentos e instruções", "v": "Atos normativos."},
-    {"f": "Anulação: fundamento e natureza", "v": "Ilegalidade; é dever da Administração."},
-    {"f": "Revogação: fundamento, natureza e efeitos", "v": "Conveniência e oportunidade; faculdade; efeitos ex nunc."},
-    {"f": "Efeitos da anulação", "v": "Ex tunc, ressalvados terceiros de boa-fé."},
-    {"f": "Quem pode revogar um ato?", "v": "Só a Administração que o editou."},
-    {"f": "Atos que não podem ser revogados", "v": "Vinculados, consumados, que geraram direitos adquiridos, enunciativos e de procedimento superado."},
-    {"f": "Cassação", "v": "Extinção por descumprimento de condições pelo beneficiário."},
-    {"f": "Caducidade", "v": "Extinção porque lei nova torna o ato incompatível."},
-    {"f": "Contraposição", "v": "Ato posterior com efeitos opostos ao anterior, como exoneração de quem foi nomeado."},
-    {"f": "Vícios sanáveis (FOCO)", "v": "Forma e competência, quando não essencial nem exclusiva."},
-    {"f": "Vícios insanáveis", "v": "Motivo, objeto e finalidade."},
-    {"f": "Requisitos da convalidação (art. 55)", "v": "Não haver lesão ao interesse público nem prejuízo a terceiros."},
-    {"f": "Prazo para anular ato favorável", "v": "Cinco anos da prática do ato, salvo comprovada má-fé."},
-    {"f": "Efeitos patrimoniais contínuos: termo inicial", "v": "Primeiro pagamento (art. 54, § 1º)."},
-    {"f": "Ato com efeitos concretos: como desfazer?", "v": "Com processo administrativo com contraditório (Tema 138)."},
-    {"f": "Inconstitucionalidade flagrante e o tempo", "v": "Não se convalida pelo tempo, segundo o STF."},
-    {"f": "Súmula 346 do STF", "v": "A Administração pode declarar a nulidade dos seus próprios atos."}
+    {
+      "f": "Quais são os cinco elementos do ato?",
+      "v": "Competência, finalidade, forma, motivo e objeto (COFIFOMOB)."
+    },
+    {
+      "f": "Elementos sempre vinculados",
+      "v": "Competência, finalidade e forma."
+    },
+    {
+      "f": "Onde se localiza o mérito administrativo?",
+      "v": "Na escolha de motivo e objeto, nos atos discricionários."
+    },
+    {
+      "f": "Motivo × motivação",
+      "v": "Motivo é elemento (pressuposto); motivação é a exposição, e integra a forma."
+    },
+    {
+      "f": "Vício do art. 2º da Lei 4.717: quais são?",
+      "v": "Incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade."
+    },
+    {
+      "f": "Remoção de servidor como castigo por críticas",
+      "v": "Desvio de finalidade."
+    },
+    {
+      "f": "Atributos do ato (PATI)",
+      "v": "Presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade."
+    },
+    {
+      "f": "Presunção de legitimidade é absoluta ou relativa?",
+      "v": "Relativa (juris tantum)."
+    },
+    {
+      "f": "Atos enunciativos têm imperatividade?",
+      "v": "Não. Certidões, atestados e pareceres apenas declaram."
+    },
+    {
+      "f": "Ato complexo",
+      "v": "Vontades de órgãos diferentes se fundem em um só ato."
+    },
+    {
+      "f": "Ato composto",
+      "v": "Um ato principal e um acessório, como o visto de outro órgão."
+    },
+    {
+      "f": "Aposentadoria registrada pelo Tribunal de Contas",
+      "v": "Exemplo de ato complexo, segundo o entendimento do STF."
+    },
+    {
+      "f": "Portarias e ordens de serviço",
+      "v": "Atos ordinatórios."
+    },
+    {
+      "f": "Licença e autorização",
+      "v": "Atos negociais."
+    },
+    {
+      "f": "Certidões e pareceres",
+      "v": "Atos enunciativos."
+    },
+    {
+      "f": "Multas e interdições",
+      "v": "Atos punitivos."
+    },
+    {
+      "f": "Decretos, regulamentos e instruções",
+      "v": "Atos normativos."
+    },
+    {
+      "f": "Anulação: fundamento e natureza",
+      "v": "Ilegalidade; é dever da Administração."
+    },
+    {
+      "f": "Revogação: fundamento, natureza e efeitos",
+      "v": "Conveniência e oportunidade; faculdade; efeitos ex nunc."
+    },
+    {
+      "f": "Efeitos da anulação",
+      "v": "Ex tunc, ressalvados terceiros de boa-fé."
+    },
+    {
+      "f": "Quem pode revogar um ato?",
+      "v": "Só a Administração que o editou."
+    },
+    {
+      "f": "Atos que não podem ser revogados",
+      "v": "Vinculados, consumados, que geraram direitos adquiridos, enunciativos e de procedimento superado."
+    },
+    {
+      "f": "Cassação",
+      "v": "Extinção por descumprimento de condições pelo beneficiário."
+    },
+    {
+      "f": "Caducidade",
+      "v": "Extinção porque lei nova torna o ato incompatível."
+    },
+    {
+      "f": "Contraposição",
+      "v": "Ato posterior com efeitos opostos ao anterior, como exoneração de quem foi nomeado."
+    },
+    {
+      "f": "Vícios sanáveis (FOCO)",
+      "v": "Forma e competência, quando não essencial nem exclusiva."
+    },
+    {
+      "f": "Vícios insanáveis",
+      "v": "Motivo, objeto e finalidade."
+    },
+    {
+      "f": "Requisitos da convalidação (art. 55)",
+      "v": "Não haver lesão ao interesse público nem prejuízo a terceiros."
+    },
+    {
+      "f": "Prazo para anular ato favorável",
+      "v": "Cinco anos da prática do ato, salvo comprovada má-fé."
+    },
+    {
+      "f": "Efeitos patrimoniais contínuos: termo inicial",
+      "v": "Primeiro pagamento (art. 54, § 1º)."
+    },
+    {
+      "f": "Ato com efeitos concretos: como desfazer?",
+      "v": "Com processo administrativo com contraditório (Tema 138)."
+    },
+    {
+      "f": "Inconstitucionalidade flagrante e o tempo",
+      "v": "Não se convalida pelo tempo, segundo o STF."
+    },
+    {
+      "f": "Súmula 346 do STF",
+      "v": "A Administração pode declarar a nulidade dos seus próprios atos."
+    }
   ],
   "ofic": [
     {
@@ -237,33 +541,331 @@
     }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens a seguir, relativos aos elementos do ato administrativo.\nI. Competência, finalidade e forma são elementos vinculados.\nII. Motivo e objeto podem ser discricionários, compondo o mérito administrativo.\nIII. Motivação e motivo são sinônimos.\nAssinale a opção correta.", "alternativas": ["A) Apenas o item I está certo.", "B) Apenas os itens I e II estão certos.", "C) Apenas os itens I e III estão certos.", "D) Apenas os itens II e III estão certos.", "E) Os três itens estão certos."], "gabarito": "B", "comentario": "Os itens I e II refletem a doutrina sobre elementos vinculados e mérito. O item III é errado: motivo é elemento do ato, e motivação é a exposição dos motivos, que integra a forma."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que apresenta os cinco elementos do ato administrativo.", "alternativas": ["A) Competência, fundamento, forma, mérito e objeto.", "B) Competência, finalidade, formalização, motivação e objetivo.", "C) Competência, finalidade, forma, motivo e objeto.", "D) Capacidade, finalidade, forma, motivo e objeto.", "E) Competência, finalidade, forma, mérito e objeto."], "gabarito": "C", "comentario": "Os cinco elementos são competência, finalidade, forma, motivo e objeto (COFIFOMOB). Mérito não é elemento, e a capacidade não substitui a competência como elemento."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica vício do ato administrativo previsto no art. 2º da Lei 4.717/1965.", "alternativas": ["A) Abuso de direito.", "B) Excesso de poder.", "C) Inexistência do fato.", "D) Desvio de finalidade.", "E) Ausência de publicação."], "gabarito": "D", "comentario": "O desvio de finalidade está expressamente no art. 2º, e), da Lei 4.717. Abuso de direito e excesso de poder não constam da lista, e a publicação não é vício de validade do art. 2º."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica atributo que nem todos os atos administrativos possuem.", "alternativas": ["A) Autoexecutoriedade.", "B) Presunção de legitimidade.", "C) Tipicidade.", "D) Presunção de veracidade.", "E) Retroatividade."], "gabarito": "A", "comentario": "A autoexecutoriedade não se aplica a todos os atos, por exemplo aos atos que dependem de decisão judicial para execução. A presunção de legitimidade, a veracidade e a tipicidade são atributos gerais, e a retroatividade não é atributo do ato."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a presunção de legitimidade e de veracidade dos atos administrativos.", "alternativas": ["A) É absoluta, não admitindo prova em contrário.", "B) Impede o questionamento judicial do ato.", "C) Inverte o ônus da prova em qualquer caso.", "D) Aplica-se somente aos atos vinculados.", "E) É relativa, admitindo prova em contrário."], "gabarito": "E", "comentario": "A presunção é relativa, por isso admite prova em contrário. Ela não impede o controle judicial, e não se restringe aos atos vinculados."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um ato de exoneração foi motivado com a indicação dos fatos e dos fundamentos jurídicos. Assinale a opção correta.", "alternativas": ["A) Motivo e motivação são idênticos.", "B) Motivo é o pressuposto de fato e de direito do ato; motivação é a exposição desses motivos, que integra a forma.", "C) Motivação é elemento do ato, e motivo é atributo.", "D) O motivo é sempre facultativo.", "E) A motivação é o próprio ato administrativo."], "gabarito": "B", "comentario": "O motivo é elemento do ato, o pressuposto que o autoriza. A motivação é a sua exposição, e integra a forma. Confundir os dois é o erro mais comum nesse tema."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em um ato administrativo discricionário, o mérito administrativo consiste em:", "alternativas": ["A) escolher a competência e a forma do ato.", "B) fixar a finalidade do ato.", "C) cumprir as formalidades do ato.", "D) escolher o motivo e o objeto, dentro dos limites da lei.", "E) presumir a legitimidade do ato."], "gabarito": "D", "comentario": "O mérito está na escolha de motivo e objeto, dentro dos limites legais, pois são os elementos discricionários. A finalidade é sempre vinculada, e competência e forma também."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um ato só se aperfeiçoa quando as vontades de órgãos diferentes se fundem em um único ato. Esse ato é classificado como:", "alternativas": ["A) complexo.", "B) composto.", "C) simples.", "D) enunciativo.", "E) negocial."], "gabarito": "A", "comentario": "No ato complexo, as vontades de órgãos diferentes formam um só ato. No composto, há dois atos, um principal e um acessório. O simples decorre de uma só vontade."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um ato principal de um órgão só produz efeitos após o visto de outro órgão, que é ato acessório. Esse ato é classificado como:", "alternativas": ["A) complexo.", "B) simples.", "C) composto.", "D) enunciativo.", "E) punitivo."], "gabarito": "C", "comentario": "A estrutura de ato principal com ato acessório, como o visto, caracteriza o ato composto. O ato complexo seria um único ato formado pela fusão das vontades."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Certidões, atestados e pareceres são, em regra, classificados como atos:", "alternativas": ["A) normativos.", "B) enunciativos, pois declaram e não criam direitos.", "C) negociais.", "D) ordinatórios.", "E) punitivos."], "gabarito": "B", "comentario": "Os atos enunciativos apenas atestam ou declaram situações existentes. Não criam direitos nem impõem obrigações, por isso não têm imperatividade."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Licença e autorização são classificadas como atos:", "alternativas": ["A) normativos.", "B) ordinatórios.", "C) enunciativos.", "D) negociais, em que a Administração manifesta concordância com a pretensão do particular.", "E) punitivos."], "gabarito": "D", "comentario": "Os atos negociais exprimem a vontade da Administração em concordar com a pretensão do particular, como nas licenças e autorizações. Os demais grupos têm finalidades diferentes."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens a seguir, relativos aos vícios sanáveis do ato administrativo.\nI. O vício de competência é sanável, salvo quando a competência for exclusiva.\nII. O vício de objeto é sanável por convalidação.\nIII. O vício de forma é sanável, salvo quando a forma for essencial.\nAssinale a opção correta.", "alternativas": ["A) Apenas o item I está certo.", "B) Apenas o item II está certo.", "C) Apenas os itens I e II estão certos.", "D) Apenas os itens II e III estão certos.", "E) Apenas os itens I e III estão certos."], "gabarito": "E", "comentario": "Os itens I e III reproduzem o art. 55 da Lei 9.784, com as exceções da competência exclusiva e da forma essencial. O item II é errado, porque vício de objeto é insanável."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um ato foi praticado com motivo inexistente. Quanto à convalidação, assinale a opção correta.", "alternativas": ["A) É convalidável pela própria Administração, se não houver prejuízo a terceiros.", "B) É insanável, pois o vício de motivo não se convalida.", "C) É convalidável apenas pelo Poder Judiciário.", "D) É convalidável por ratificação da autoridade competente.", "E) É convalidável, desde que o servidor tenha agido de boa-fé."], "gabarito": "B", "comentario": "Motivo, objeto e finalidade são vícios insanáveis, por isso a convalidação não é possível, ainda que não haja prejuízo a terceiros. A ratificação só se aplica a vícios sanáveis, como o de competência."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um beneficiário de alvará descumpre as condições impostas pela Administração, que então retira o ato. Trata-se de extinção por:", "alternativas": ["A) anulação.", "B) revogação.", "C) cassação.", "D) caducidade.", "E) contraposição."], "gabarito": "C", "comentario": "A cassação decorre do descumprimento de condições pelo beneficiário. A caducidade decorre de lei nova, e a contraposição, de ato posterior de efeito oposto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Uma lei nova torna incompatível com o ordenamento um ato anteriormente válido, que deixa de produzir efeitos. Trata-se de extinção por:", "alternativas": ["A) cassação.", "B) contraposição.", "C) anulação.", "D) caducidade.", "E) revogação."], "gabarito": "D", "comentario": "A caducidade ocorre quando a superveniência de lei torna o ato incompatível. Não há ilegalidade originária, o que afasta a anulação, e não há juízo de conveniência, o que afasta a revogação."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "A exoneração de um servidor que havia sido nomeado, produzindo efeito oposto ao da nomeação, é exemplo de extinção do ato por:", "alternativas": ["A) contraposição.", "B) cassação.", "C) caducidade.", "D) anulação.", "E) revogação."], "gabarito": "A", "comentario": "Na contraposição, um ato posterior produz efeitos opostos aos do anterior. A exoneração em relação à nomeação é o exemplo clássico dessa forma de extinção."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica atos que não podem ser revogados pela Administração.", "alternativas": ["A) Atos vinculados.", "B) Atos consumados.", "C) Atos que geraram direitos adquiridos.", "D) Atos enunciativos.", "E) Todas as alternativas anteriores estão corretas."], "gabarito": "E", "comentario": "Atos vinculados, consumados, que geraram direitos adquiridos e enunciativos não se revogam, por isso todas as alternativas anteriores estão corretas. Atos de procedimento já superado também não se revogam."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Quanto à anulação e à revogação de atos administrativos, assinale a opção correta.", "alternativas": ["A) A anulação pode ser feita pela Administração ou pelo Judiciário; a revogação, apenas pela Administração.", "B) A revogação pode ser feita pelo Judiciário, quando houver conveniência.", "C) Ambas são feitas exclusivamente pelo Judiciário.", "D) A revogação tem efeitos ex tunc.", "E) A anulação é faculdade da Administração."], "gabarito": "A", "comentario": "A anulação pode vir da Administração, de ofício, ou do Judiciário, quando provocado. A revogação é privativa da Administração e produz efeitos ex nunc. A anulação é dever, e não faculdade."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "A Administração pretende desfazer um ato favorável que já produziu efeitos concretos, cortando o adicional de um servidor sem ouvi-lo. Segundo o STF (Tema 138), assinale a opção correta.", "alternativas": ["A) Pode cortar imediatamente, por ser o ato ilegal.", "B) Pode revogar o ato, sem processo, por conveniência.", "C) Deve instaurar processo administrativo com contraditório e ampla defesa.", "D) Deve convalidar o ato, sem outra providência.", "E) Deve aguardar cinco anos para qualquer providência."], "gabarito": "C", "comentario": "Pelo Tema 138, o desfazimento de ato com efeitos concretos exige processo administrativo com contraditório e ampla defesa. A ilegalidade não dispensa esse processo, e a convalidação não se aplica a esse caso."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Uma gratificação é paga mensalmente desde março de 2020, em virtude de ato ilegal favorável a servidor de boa-fé. Considerando o prazo de cinco anos previsto no art. 54, § 1º, da Lei 9.784/1999, até quando a Administração pode anulá-la?", "alternativas": ["A) Março de 2023.", "B) Março de 2025.", "C) Março de 2026.", "D) Março de 2030.", "E) Não há prazo, pois o ato é ilegal."], "gabarito": "B", "comentario": "Nos efeitos patrimoniais contínuos, o prazo conta do primeiro pagamento. Cinco anos a partir de março de 2020 levam a março de 2025. A ilegalidade não afasta a decadência."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Para que um defeito sanável seja convalidado pela própria Administração, segundo a Lei 9.784/1999, é necessário que:", "alternativas": ["A) haja prejuízo a terceiros.", "B) a convalidação seja feita pelo Poder Judiciário.", "C) o ato tenha mais de cinco anos.", "D) o vício seja de objeto.", "E) não haja lesão ao interesse público nem prejuízo a terceiros."], "gabarito": "E", "comentario": "O art. 55 exige que não haja lesão ao interesse público nem prejuízo a terceiros. A convalidação é feita pela própria Administração, e o vício de objeto é insanável."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Portarias e ordens de serviço são, em regra, atos administrativos:", "alternativas": ["A) negociais.", "B) enunciativos.", "C) punitivos.", "D) ordinatórios.", "E) normativos, de efeitos externos."], "gabarito": "D", "comentario": "Portarias e ordens de serviço são atos ordinatórios, que organizam o funcionamento interno da Administração. Os atos normativos são decretos, regulamentos e instruções."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos aos elementos do ato administrativo.\nI. Competência, finalidade e forma são elementos vinculados.\nII. Motivo e objeto podem ser discricionários, compondo o mérito administrativo.\nIII. Motivação e motivo são sinônimos.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II refletem a doutrina sobre elementos vinculados e mérito. O item III é errado: motivo é elemento do ato, e motivação é a exposição dos motivos, que integra a forma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta os cinco elementos do ato administrativo.",
+      "alternativas": [
+        "A) Competência, fundamento, forma, mérito e objeto.",
+        "B) Competência, finalidade, formalização, motivação e objetivo.",
+        "C) Competência, finalidade, forma, motivo e objeto.",
+        "D) Capacidade, finalidade, forma, motivo e objeto.",
+        "E) Competência, finalidade, forma, mérito e objeto."
+      ],
+      "gabarito": "C",
+      "comentario": "Os cinco elementos são competência, finalidade, forma, motivo e objeto (COFIFOMOB). Mérito não é elemento, e a capacidade não substitui a competência como elemento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica vício do ato administrativo previsto no art. 2º da Lei 4.717/1965.",
+      "alternativas": [
+        "A) Abuso de direito.",
+        "B) Excesso de poder.",
+        "C) Inexistência do fato.",
+        "D) Desvio de finalidade.",
+        "E) Ausência de publicação."
+      ],
+      "gabarito": "D",
+      "comentario": "O desvio de finalidade está expressamente no art. 2º, e), da Lei 4.717. Abuso de direito e excesso de poder não constam da lista, e a publicação não é vício de validade do art. 2º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica atributo que nem todos os atos administrativos possuem.",
+      "alternativas": [
+        "A) Autoexecutoriedade.",
+        "B) Presunção de legitimidade.",
+        "C) Tipicidade.",
+        "D) Presunção de veracidade.",
+        "E) Retroatividade."
+      ],
+      "gabarito": "A",
+      "comentario": "A autoexecutoriedade não se aplica a todos os atos, por exemplo aos atos que dependem de decisão judicial para execução. A presunção de legitimidade, a veracidade e a tipicidade são atributos gerais, e a retroatividade não é atributo do ato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a presunção de legitimidade e de veracidade dos atos administrativos.",
+      "alternativas": [
+        "A) É absoluta, não admitindo prova em contrário.",
+        "B) Impede o questionamento judicial do ato.",
+        "C) Inverte o ônus da prova em qualquer caso.",
+        "D) Aplica-se somente aos atos vinculados.",
+        "E) É relativa, admitindo prova em contrário."
+      ],
+      "gabarito": "E",
+      "comentario": "A presunção é relativa, por isso admite prova em contrário. Ela não impede o controle judicial, e não se restringe aos atos vinculados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um ato de exoneração foi motivado com a indicação dos fatos e dos fundamentos jurídicos. Assinale a opção correta.",
+      "alternativas": [
+        "A) Motivo e motivação são idênticos.",
+        "B) Motivo é o pressuposto de fato e de direito do ato; motivação é a exposição desses motivos, que integra a forma.",
+        "C) Motivação é elemento do ato, e motivo é atributo.",
+        "D) O motivo é sempre facultativo.",
+        "E) A motivação é o próprio ato administrativo."
+      ],
+      "gabarito": "B",
+      "comentario": "O motivo é elemento do ato, o pressuposto que o autoriza. A motivação é a sua exposição, e integra a forma. Confundir os dois é o erro mais comum nesse tema."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um ato administrativo discricionário, o mérito administrativo consiste em:",
+      "alternativas": [
+        "A) escolher a competência e a forma do ato.",
+        "B) fixar a finalidade do ato.",
+        "C) cumprir as formalidades do ato.",
+        "D) escolher o motivo e o objeto, dentro dos limites da lei.",
+        "E) presumir a legitimidade do ato."
+      ],
+      "gabarito": "D",
+      "comentario": "O mérito está na escolha de motivo e objeto, dentro dos limites legais, pois são os elementos discricionários. A finalidade é sempre vinculada, e competência e forma também."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um ato só se aperfeiçoa quando as vontades de órgãos diferentes se fundem em um único ato. Esse ato é classificado como:",
+      "alternativas": [
+        "A) complexo.",
+        "B) composto.",
+        "C) simples.",
+        "D) enunciativo.",
+        "E) negocial."
+      ],
+      "gabarito": "A",
+      "comentario": "No ato complexo, as vontades de órgãos diferentes formam um só ato. No composto, há dois atos, um principal e um acessório. O simples decorre de uma só vontade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um ato principal de um órgão só produz efeitos após o visto de outro órgão, que é ato acessório. Esse ato é classificado como:",
+      "alternativas": [
+        "A) complexo.",
+        "B) simples.",
+        "C) composto.",
+        "D) enunciativo.",
+        "E) punitivo."
+      ],
+      "gabarito": "C",
+      "comentario": "A estrutura de ato principal com ato acessório, como o visto, caracteriza o ato composto. O ato complexo seria um único ato formado pela fusão das vontades."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Certidões, atestados e pareceres são, em regra, classificados como atos:",
+      "alternativas": [
+        "A) normativos.",
+        "B) enunciativos, pois declaram e não criam direitos.",
+        "C) negociais.",
+        "D) ordinatórios.",
+        "E) punitivos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os atos enunciativos apenas atestam ou declaram situações existentes. Não criam direitos nem impõem obrigações, por isso não têm imperatividade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Licença e autorização são classificadas como atos:",
+      "alternativas": [
+        "A) normativos.",
+        "B) ordinatórios.",
+        "C) enunciativos.",
+        "D) negociais, em que a Administração manifesta concordância com a pretensão do particular.",
+        "E) punitivos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os atos negociais exprimem a vontade da Administração em concordar com a pretensão do particular, como nas licenças e autorizações. Os demais grupos têm finalidades diferentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos aos vícios sanáveis do ato administrativo.\nI. O vício de competência é sanável, salvo quando a competência for exclusiva.\nII. O vício de objeto é sanável por convalidação.\nIII. O vício de forma é sanável, salvo quando a forma for essencial.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Apenas os itens I e III estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e III reproduzem o art. 55 da Lei 9.784, com as exceções da competência exclusiva e da forma essencial. O item II é errado, porque vício de objeto é insanável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um ato foi praticado com motivo inexistente. Quanto à convalidação, assinale a opção correta.",
+      "alternativas": [
+        "A) É convalidável pela própria Administração, se não houver prejuízo a terceiros.",
+        "B) É insanável, pois o vício de motivo não se convalida.",
+        "C) É convalidável apenas pelo Poder Judiciário.",
+        "D) É convalidável por ratificação da autoridade competente.",
+        "E) É convalidável, desde que o servidor tenha agido de boa-fé."
+      ],
+      "gabarito": "B",
+      "comentario": "Motivo, objeto e finalidade são vícios insanáveis, por isso a convalidação não é possível, ainda que não haja prejuízo a terceiros. A ratificação só se aplica a vícios sanáveis, como o de competência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um beneficiário de alvará descumpre as condições impostas pela Administração, que então retira o ato. Trata-se de extinção por:",
+      "alternativas": [
+        "A) anulação.",
+        "B) revogação.",
+        "C) cassação.",
+        "D) caducidade.",
+        "E) contraposição."
+      ],
+      "gabarito": "C",
+      "comentario": "A cassação decorre do descumprimento de condições pelo beneficiário. A caducidade decorre de lei nova, e a contraposição, de ato posterior de efeito oposto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma lei nova torna incompatível com o ordenamento um ato anteriormente válido, que deixa de produzir efeitos. Trata-se de extinção por:",
+      "alternativas": [
+        "A) cassação.",
+        "B) contraposição.",
+        "C) anulação.",
+        "D) caducidade.",
+        "E) revogação."
+      ],
+      "gabarito": "D",
+      "comentario": "A caducidade ocorre quando a superveniência de lei torna o ato incompatível. Não há ilegalidade originária, o que afasta a anulação, e não há juízo de conveniência, o que afasta a revogação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A exoneração de um servidor que havia sido nomeado, produzindo efeito oposto ao da nomeação, é exemplo de extinção do ato por:",
+      "alternativas": [
+        "A) contraposição.",
+        "B) cassação.",
+        "C) caducidade.",
+        "D) anulação.",
+        "E) revogação."
+      ],
+      "gabarito": "A",
+      "comentario": "Na contraposição, um ato posterior produz efeitos opostos aos do anterior. A exoneração em relação à nomeação é o exemplo clássico dessa forma de extinção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica atos que não podem ser revogados pela Administração.",
+      "alternativas": [
+        "A) Atos vinculados.",
+        "B) Atos consumados.",
+        "C) Atos que geraram direitos adquiridos.",
+        "D) Atos enunciativos.",
+        "E) Todas as alternativas anteriores estão corretas."
+      ],
+      "gabarito": "E",
+      "comentario": "Atos vinculados, consumados, que geraram direitos adquiridos e enunciativos não se revogam, por isso todas as alternativas anteriores estão corretas. Atos de procedimento já superado também não se revogam."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto à anulação e à revogação de atos administrativos, assinale a opção correta.",
+      "alternativas": [
+        "A) A anulação pode ser feita pela Administração ou pelo Judiciário; a revogação, apenas pela Administração.",
+        "B) A revogação pode ser feita pelo Judiciário, quando houver conveniência.",
+        "C) Ambas são feitas exclusivamente pelo Judiciário.",
+        "D) A revogação tem efeitos ex tunc.",
+        "E) A anulação é faculdade da Administração."
+      ],
+      "gabarito": "A",
+      "comentario": "A anulação pode vir da Administração, de ofício, ou do Judiciário, quando provocado. A revogação é privativa da Administração e produz efeitos ex nunc. A anulação é dever, e não faculdade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A Administração pretende desfazer um ato favorável que já produziu efeitos concretos, cortando o adicional de um servidor sem ouvi-lo. Segundo o STF (Tema 138), assinale a opção correta.",
+      "alternativas": [
+        "A) Pode cortar imediatamente, por ser o ato ilegal.",
+        "B) Pode revogar o ato, sem processo, por conveniência.",
+        "C) Deve instaurar processo administrativo com contraditório e ampla defesa.",
+        "D) Deve convalidar o ato, sem outra providência.",
+        "E) Deve aguardar cinco anos para qualquer providência."
+      ],
+      "gabarito": "C",
+      "comentario": "Pelo Tema 138, o desfazimento de ato com efeitos concretos exige processo administrativo com contraditório e ampla defesa. A ilegalidade não dispensa esse processo, e a convalidação não se aplica a esse caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma gratificação é paga mensalmente desde março de 2020, em virtude de ato ilegal favorável a servidor de boa-fé. Considerando o prazo de cinco anos previsto no art. 54, § 1º, da Lei 9.784/1999, até quando a Administração pode anulá-la?",
+      "alternativas": [
+        "A) Março de 2023.",
+        "B) Março de 2025.",
+        "C) Março de 2026.",
+        "D) Março de 2030.",
+        "E) Não há prazo, pois o ato é ilegal."
+      ],
+      "gabarito": "B",
+      "comentario": "Nos efeitos patrimoniais contínuos, o prazo conta do primeiro pagamento. Cinco anos a partir de março de 2020 levam a março de 2025. A ilegalidade não afasta a decadência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para que um defeito sanável seja convalidado pela própria Administração, segundo a Lei 9.784/1999, é necessário que:",
+      "alternativas": [
+        "A) haja prejuízo a terceiros.",
+        "B) a convalidação seja feita pelo Poder Judiciário.",
+        "C) o ato tenha mais de cinco anos.",
+        "D) o vício seja de objeto.",
+        "E) não haja lesão ao interesse público nem prejuízo a terceiros."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 55 exige que não haja lesão ao interesse público nem prejuízo a terceiros. A convalidação é feita pela própria Administração, e o vício de objeto é insanável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Portarias e ordens de serviço são, em regra, atos administrativos:",
+      "alternativas": [
+        "A) negociais.",
+        "B) enunciativos.",
+        "C) punitivos.",
+        "D) ordinatórios.",
+        "E) normativos, de efeitos externos."
+      ],
+      "gabarito": "D",
+      "comentario": "Portarias e ordens de serviço são atos ordinatórios, que organizam o funcionamento interno da Administração. Os atos normativos são decretos, regulamentos e instruções."
+    }
   ],
   "lei": [
-    {"a": "Lei 4.717/1965, art. 2º", "x": "São nulos os atos lesivos ao patrimônio das entidades mencionadas no artigo anterior, nos casos de: a) incompetência; b) vício de forma; c) ilegalidade do objeto; d) inexistência dos motivos; e) desvio de finalidade. Parágrafo único. (...) e) o desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência."},
-    {"a": "Lei 9.784/1999, art. 53", "x": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."},
-    {"a": "Lei 9.784/1999, art. 54, caput e § 1º", "x": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. § 1º No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento."},
-    {"a": "Lei 9.784/1999, art. 55", "x": "Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração."}
+    {
+      "a": "Lei 4.717/1965, art. 2º",
+      "x": "São nulos os atos lesivos ao patrimônio das entidades mencionadas no artigo anterior, nos casos de: a) incompetência; b) vício de forma; c) ilegalidade do objeto; d) inexistência dos motivos; e) desvio de finalidade. Parágrafo único. (...) e) o desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 53",
+      "x": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 54, caput e § 1º",
+      "x": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. § 1º No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 55",
+      "x": "Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração."
+    }
   ]
 }
