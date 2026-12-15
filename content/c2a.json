@@ -44,7 +44,11 @@
       ],
       "exemplo": "PMs que prenderam o réu depõem só na delegacia e não comparecem em juízo. O MP dispensa a oitiva e pede a condenação com base nesses depoimentos. O juiz não pode condenar: são elementos informativos, e não provas cautelares, não repetíveis ou antecipadas.",
       "juris": [
-        {"t": "STJ, Súmula 74: para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 74: para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "\"O juiz não pode, em nenhuma hipótese, fundamentar a decisão exclusivamente em elementos da investigação\": errado, por causa da ressalva das provas cautelares, não repetíveis e antecipadas. E \"o CPP não admite, nem excepcionalmente, a prova tarifada\" também está errado."
     },
@@ -89,7 +93,11 @@
       ],
       "exemplo": "A defesa arrola testemunha esperando álibi, mas ela afirma ter visto o réu atirar. Pela comunhão da prova, o depoimento pode fundamentar a condenação.",
       "juris": [
-        {"t": "STJ, REsp 1.111.566/DF (Terceira Seção, 2012): o indivíduo não pode ser compelido a colaborar com o teste do bafômetro ou o exame de sangue, em respeito ao nemo tenetur se detegere.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, REsp 1.111.566/DF (Terceira Seção, 2012): o indivíduo não pode ser compelido a colaborar com o teste do bafômetro ou o exame de sangue, em respeito ao nemo tenetur se detegere.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "O direito de não produzir prova contra si não autoriza recusar a qualificação nem impede provas que não exigem colaboração ativa do acusado. O que ele pode recusar é a participação ativa."
     },
@@ -152,8 +160,16 @@
       ],
       "exemplo": "Antes da pronúncia, o juiz determina, sem pedido do MP, a juntada do exame de confronto balístico para esclarecer ponto relevante. É válido: art. 156, II, atuação suplementar.",
       "juris": [
-        {"t": "STJ, Súmula 455: a decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STF, ADIs 6.298, 6.299, 6.300 e 6.305: interpretação conforme ao art. 3º-A (o juiz pode, pontualmente, determinar diligências suplementares para dirimir dúvida relevante) e ao art. 3º-B, VII (a audiência pode ser dispensada se houver risco ao processo, ou diferida).", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 455: a decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, ADIs 6.298, 6.299, 6.300 e 6.305: interpretação conforme ao art. 3º-A (o juiz pode, pontualmente, determinar diligências suplementares para dirimir dúvida relevante) e ao art. 3º-B, VII (a audiência pode ser dispensada se houver risco ao processo, ou diferida).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "Questões literais do CPP ainda cobram o art. 156, I, como está escrito (\"facultado ao juiz de ofício\"). Leia o comando: se pede \"de acordo com o CPP\", vale a letra; se pede a sistemática acusatória ou a posição do STF, vale a leitura restritiva."
     },
@@ -174,7 +190,11 @@
       ],
       "exemplo": "Não há testemunha ocular, mas há laudo de lesões e vídeo de José entrando transtornado na casa da vítima. Não há certeza absoluta, mas pode haver certeza além de dúvida razoável, suficiente para condenar.",
       "juris": [
-        {"t": "STJ, HC 734.709/RJ (Sexta Turma, 2022): o standard para condenar é a certeza que exclua dúvida razoável; para iniciar investigação, mera possibilidade; a justa causa para a denúncia exige probabilidade.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, HC 734.709/RJ (Sexta Turma, 2022): o standard para condenar é a certeza que exclua dúvida razoável; para iniciar investigação, mera possibilidade; a justa causa para a denúncia exige probabilidade.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "\"O CPP adotou expressamente o standard além da dúvida razoável\" é afirmação arriscada: o que existe é a construção doutrinária e jurisprudencial a partir do art. 386."
     },
@@ -218,7 +238,11 @@
       ],
       "exemplo": "Carlos, torturado, indica Paulo como testemunha. Mas Ricardo, ouvido livremente, também apontou Paulo. O depoimento de Paulo vale: há fonte independente. Outro caso: PMs entram sem mandado e acham o facão, mas a Polícia Civil chegava com mandado judicial já expedido para aquela casa. Aplica-se a descoberta inevitável.",
       "juris": [
-        {"t": "STF, HC 116.931/RJ (rel. Min. Teori Zavascki, 2015): reconhecida a ilicitude de parte das provas, a ação penal não é trancada se remanescem provas lícitas, sem nexo causal com as ilícitas, suficientes para a justa causa e para a condenação.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STF, HC 116.931/RJ (rel. Min. Teori Zavascki, 2015): reconhecida a ilicitude de parte das provas, a ação penal não é trancada se remanescem provas lícitas, sem nexo causal com as ilícitas, suficientes para a justa causa e para a condenação.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "\"Salvo, apenas e tão somente, quando puderem ser obtidas por fonte independente\" está errado: há também a ausência de nexo causal. E a fonte independente segue trâmites típicos, não atípicos."
     },
@@ -259,7 +283,11 @@
       ],
       "exemplo": "O juiz declara ilícita uma interceptação sem ordem judicial e manda desentranhá-la. O MP pode interpor RESE. Se não recorrer, a decisão preclui e a mídia é inutilizada, com possibilidade de as partes acompanharem.",
       "juris": [
-        {"t": "STF, ADIs 6.298, 6.299, 6.300 e 6.305 (2023): declarado inconstitucional o § 5º do art. 157 do CPP (impedimento do juiz que conheceu da prova inadmissível).", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STF, ADIs 6.298, 6.299, 6.300 e 6.305 (2023): declarado inconstitucional o § 5º do art. 157 do CPP (impedimento do juiz que conheceu da prova inadmissível).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "\"Não se permite a presença das partes no incidente de inutilização\" e \"contra a decisão que não reconhece a ilicitude cabe RESE\" são erros recorrentes em provas da FCC."
     },
@@ -280,132 +308,900 @@
       ],
       "exemplo": "José é acusado de roubo no metrô. A vítima hesita e a testemunha não tem certeza. Ninguém pediu as imagens das câmeras. Há perda de uma chance probatória, que pesa a favor da defesa.",
       "juris": [
-        {"t": "STJ, HC 829.723/PR (Sexta Turma, 12/12/2023): aplica-se a teoria da perda de uma chance probatória quando, injustificadamente, a acusação deixa de produzir prova que poderia comprovar a tese defensiva.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STF, HC 222.141 AgR/PR (Informativo 1.123): são nulas as provas obtidas a partir de dados de internet preservados a requerimento do MP sem prévia autorização judicial. Confira.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "atencao"},
-        {"t": "STJ, HC 1.000.918/SP (Informativo 887/2026, segundo o curso): comunicação de fato protegido por sigilo médico à polícia constitui prova ilícita e contamina as derivadas. Confira.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"},
-        {"t": "STF, HC 209.854 AgR/PR (Segunda Turma, 17/6/2025, segundo o curso): é lícito usar prova de cooperação internacional em ação penal conexa indicada genericamente no pedido, demonstrada a conexão. Confira.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "atencao"},
-        {"t": "STJ, HC 720.605/PR (Quinta Turma, 2022): o acesso a chip telefônico descartado pelo acusado em via pública não se qualifica como quebra de sigilo telefônico.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, HC 829.723/PR (Sexta Turma, 12/12/2023): aplica-se a teoria da perda de uma chance probatória quando, injustificadamente, a acusação deixa de produzir prova que poderia comprovar a tese defensiva.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, HC 222.141 AgR/PR (Informativo 1.123): são nulas as provas obtidas a partir de dados de internet preservados a requerimento do MP sem prévia autorização judicial. Confira.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, HC 1.000.918/SP (Informativo 887/2026, segundo o curso): comunicação de fato protegido por sigilo médico à polícia constitui prova ilícita e contamina as derivadas. Confira.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STF, HC 209.854 AgR/PR (Segunda Turma, 17/6/2025, segundo o curso): é lícito usar prova de cooperação internacional em ação penal conexa indicada genericamente no pedido, demonstrada a conexão. Confira.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, HC 720.605/PR (Quinta Turma, 2022): o acesso a chip telefônico descartado pelo acusado em via pública não se qualifica como quebra de sigilo telefônico.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "Julgados de 2025 e 2026 são cobrados pela tese, não pelo número. Memorize a ideia central e desconfie de alternativas que generalizem (\"qualquer comunicação do médico é ilícita\")."
+    },
+    {
+      "titulo": "K. Prova: conceito, sistema de apreciação e provas ilícitas com exemplos",
+      "texto": [
+        "Prova é o meio pelo qual se demonstra a verdade de um fato. O sistema é o do livre convencimento motivado (CPP, art. 155). O ônus da prova é da acusação (art. 156). Prova ilícita viola norma material ou constitucional, e é inadmissível (CF, art. 5º, LVI; CPP, art. 157)."
+      ],
+      "itens": [
+        "Prova ilícita: interceptação telefônica sem ordem judicial.",
+        "Prova ilícita por derivação: a partir de confissão obtida mediante tortura, a prova encontrada também é inadmissível.",
+        "Exceção: fonte independente, quando a prova seria obtida de qualquer forma, por outra via."
+      ],
+      "exemplo": "Confissão extraída mediante tortura é prova ilícita, e os objetos encontrados a partir dela também são, salvo fonte independente.",
+      "atencao": "Pegadinha: prova ilegítima viola norma processual; prova ilícita viola norma material ou constitucional. A banca troca os termos."
     }
   ],
   "mnem": [
-    {"sigla": "ILÍCITAS (8 letras) = MATERIAL (8 letras)", "significado": "Prova ilícita viola norma de direito material."},
-    {"sigla": "ILEGÍTIMAS (10 letras) = PROCESSUAL (10 letras)", "significado": "Prova ilegítima viola norma de direito processual."}
+    {
+      "sigla": "ILÍCITAS (8 letras) = MATERIAL (8 letras)",
+      "significado": "Prova ilícita viola norma de direito material."
+    },
+    {
+      "sigla": "ILEGÍTIMAS (10 letras) = PROCESSUAL (10 letras)",
+      "significado": "Prova ilegítima viola norma de direito processual."
+    }
   ],
   "quadros": [
-    {"titulo": "Sistemas de valoração", "cor": "azul", "linhas": ["Livre convencimento motivado: [[regra]] (art. 155)", "Íntima convicção: exceção no [[Tribunal do Júri]]", "Prova tarifada absoluta: certidão de óbito (art. 62)", "Prova tarifada relativa: art. 158 suprido pelo art. 167", "Estado das pessoas: restrições da lei civil", "Taxatividade não existe: provas atípicas são admitidas"], "caiEmProva": "A banca diz que o CPP não admite prova tarifada nem excepcionalmente: errado."},
-    {"titulo": "Art. 155: o que pode fundamentar a condenação", "cor": "verde", "linhas": ["Prova produzida em [[contraditório judicial]]: sim", "Elementos do inquérito como reforço: sim", "Elementos do inquérito exclusivamente: não", "Provas cautelares: sim", "Provas não repetíveis: sim", "Provas antecipadas: sim"], "caiEmProva": "A FGV troca a lista de ressalvas, tirando uma delas (\"apenas cautelares e antecipadas\")."},
-    {"titulo": "Fatos que independem de prova", "cor": "roxo", "linhas": ["[[Evidentes]] (axiomáticos, intuitivos)", "[[Notórios]]", "Presumidos por lei (relativa ou absoluta)", "Inúteis", "O fato gerador da presunção precisa ser provado"], "caiEmProva": "\"Intuitivos, notórios e inúteis\" é resposta correta em questões de doutrina."},
-    {"titulo": "Classificações", "cor": "laranja", "linhas": ["Objeto: direta × [[indireta]]", "Valor: plena × não plena (indício)", "Sujeito: real (coisa) × pessoal (pessoa)", "Procedimento: típica × atípica", "Irritual: procedimento legal descumprido", "Anômala: típica usada para outro fim", "Fora da terra: colhida em outro juízo"], "caiEmProva": "Indício é prova indireta e não plena."},
-    {"titulo": "Princípios", "cor": "azul", "linhas": ["Contraditório: contraprova", "[[Comunhão]] ou aquisição: a prova é do processo", "Oralidade: concentração, publicidade, [[imediação]]", "Autorresponsabilidade das partes", "Nemo tenetur se detegere"], "caiEmProva": "\"A prova não pertence à parte, mas ao processo\" identifica a comunhão da prova."},
-    {"titulo": "Iniciativa do juiz", "cor": "vermelho", "linhas": ["Art. 156, I: antecipação de provas urgentes e relevantes", "Critérios: necessidade, adequação, proporcionalidade", "Art. 156, II: dúvida sobre [[ponto relevante]]", "Art. 3º-A: vedada iniciativa na investigação", "Art. 3º-B, VII: antecipação mediante [[requerimento]]", "STF: diligências suplementares, pontuais"], "caiEmProva": "O juiz pode ouvir testemunhas referidas e requisitar perícia para dirimir dúvida relevante."},
-    {"titulo": "Standards probatórios", "cor": "verde", "linhas": ["Investigação: [[possibilidade]]", "Denúncia: materialidade e probabilidade de autoria", "Condenação: além de dúvida razoável", "Fundada dúvida sobre excludente: absolvição (art. 386, VI)"], "caiEmProva": "A jurisprudência aplica standards mesmo sem previsão expressa no CPP."},
-    {"titulo": "Ilícita × ilegítima", "cor": "vermelho", "linhas": ["Ilícita: norma [[material]]", "Ilegítima: norma [[processual]]", "Ilícita: desentranhamento e inutilização", "Ilegítima: regime de nulidades", "Ilícita pro reo: admitida", "Ilícita pro societate: nunca"], "caiEmProva": "A OAB inverteu os conceitos na alternativa errada."},
-    {"titulo": "Derivadas: regra e exceções", "cor": "roxo", "linhas": ["Regra: inadmissíveis (art. 157, § 1º)", "Exceção: sem [[nexo de causalidade]]", "Exceção: fonte independente (trâmites típicos e de praxe)", "Exceção doutrinária: [[descoberta inevitável]]", "Outras provas lícitas: ação não é trancada"], "caiEmProva": "A FCC escreve \"trâmites atípicos\" ou \"apenas e tão somente\" para tornar a alternativa errada."},
-    {"titulo": "Incidente e recursos", "cor": "laranja", "linhas": ["Desentranhamento, preclusão, inutilização", "Partes podem acompanhar o incidente", "§ 5º do art. 157: inconstitucional", "Reconhece ilicitude: [[RESE]] (581, XIII)", "Não reconhece: HC ou MS", "Na sentença: apelação"], "caiEmProva": "\"Cabe RESE contra a decisão que não reconhece a ilicitude\" é a alternativa incorreta clássica."}
+    {
+      "titulo": "Sistemas de valoração",
+      "cor": "azul",
+      "linhas": [
+        "Livre convencimento motivado: [[regra]] (art. 155)",
+        "Íntima convicção: exceção no [[Tribunal do Júri]]",
+        "Prova tarifada absoluta: certidão de óbito (art. 62)",
+        "Prova tarifada relativa: art. 158 suprido pelo art. 167",
+        "Estado das pessoas: restrições da lei civil",
+        "Taxatividade não existe: provas atípicas são admitidas"
+      ],
+      "caiEmProva": "A banca diz que o CPP não admite prova tarifada nem excepcionalmente: errado."
+    },
+    {
+      "titulo": "Art. 155: o que pode fundamentar a condenação",
+      "cor": "verde",
+      "linhas": [
+        "Prova produzida em [[contraditório judicial]]: sim",
+        "Elementos do inquérito como reforço: sim",
+        "Elementos do inquérito exclusivamente: não",
+        "Provas cautelares: sim",
+        "Provas não repetíveis: sim",
+        "Provas antecipadas: sim"
+      ],
+      "caiEmProva": "A FGV troca a lista de ressalvas, tirando uma delas (\"apenas cautelares e antecipadas\")."
+    },
+    {
+      "titulo": "Fatos que independem de prova",
+      "cor": "roxo",
+      "linhas": [
+        "[[Evidentes]] (axiomáticos, intuitivos)",
+        "[[Notórios]]",
+        "Presumidos por lei (relativa ou absoluta)",
+        "Inúteis",
+        "O fato gerador da presunção precisa ser provado"
+      ],
+      "caiEmProva": "\"Intuitivos, notórios e inúteis\" é resposta correta em questões de doutrina."
+    },
+    {
+      "titulo": "Classificações",
+      "cor": "laranja",
+      "linhas": [
+        "Objeto: direta × [[indireta]]",
+        "Valor: plena × não plena (indício)",
+        "Sujeito: real (coisa) × pessoal (pessoa)",
+        "Procedimento: típica × atípica",
+        "Irritual: procedimento legal descumprido",
+        "Anômala: típica usada para outro fim",
+        "Fora da terra: colhida em outro juízo"
+      ],
+      "caiEmProva": "Indício é prova indireta e não plena."
+    },
+    {
+      "titulo": "Princípios",
+      "cor": "azul",
+      "linhas": [
+        "Contraditório: contraprova",
+        "[[Comunhão]] ou aquisição: a prova é do processo",
+        "Oralidade: concentração, publicidade, [[imediação]]",
+        "Autorresponsabilidade das partes",
+        "Nemo tenetur se detegere"
+      ],
+      "caiEmProva": "\"A prova não pertence à parte, mas ao processo\" identifica a comunhão da prova."
+    },
+    {
+      "titulo": "Iniciativa do juiz",
+      "cor": "vermelho",
+      "linhas": [
+        "Art. 156, I: antecipação de provas urgentes e relevantes",
+        "Critérios: necessidade, adequação, proporcionalidade",
+        "Art. 156, II: dúvida sobre [[ponto relevante]]",
+        "Art. 3º-A: vedada iniciativa na investigação",
+        "Art. 3º-B, VII: antecipação mediante [[requerimento]]",
+        "STF: diligências suplementares, pontuais"
+      ],
+      "caiEmProva": "O juiz pode ouvir testemunhas referidas e requisitar perícia para dirimir dúvida relevante."
+    },
+    {
+      "titulo": "Standards probatórios",
+      "cor": "verde",
+      "linhas": [
+        "Investigação: [[possibilidade]]",
+        "Denúncia: materialidade e probabilidade de autoria",
+        "Condenação: além de dúvida razoável",
+        "Fundada dúvida sobre excludente: absolvição (art. 386, VI)"
+      ],
+      "caiEmProva": "A jurisprudência aplica standards mesmo sem previsão expressa no CPP."
+    },
+    {
+      "titulo": "Ilícita × ilegítima",
+      "cor": "vermelho",
+      "linhas": [
+        "Ilícita: norma [[material]]",
+        "Ilegítima: norma [[processual]]",
+        "Ilícita: desentranhamento e inutilização",
+        "Ilegítima: regime de nulidades",
+        "Ilícita pro reo: admitida",
+        "Ilícita pro societate: nunca"
+      ],
+      "caiEmProva": "A OAB inverteu os conceitos na alternativa errada."
+    },
+    {
+      "titulo": "Derivadas: regra e exceções",
+      "cor": "roxo",
+      "linhas": [
+        "Regra: inadmissíveis (art. 157, § 1º)",
+        "Exceção: sem [[nexo de causalidade]]",
+        "Exceção: fonte independente (trâmites típicos e de praxe)",
+        "Exceção doutrinária: [[descoberta inevitável]]",
+        "Outras provas lícitas: ação não é trancada"
+      ],
+      "caiEmProva": "A FCC escreve \"trâmites atípicos\" ou \"apenas e tão somente\" para tornar a alternativa errada."
+    },
+    {
+      "titulo": "Incidente e recursos",
+      "cor": "laranja",
+      "linhas": [
+        "Desentranhamento, preclusão, inutilização",
+        "Partes podem acompanhar o incidente",
+        "§ 5º do art. 157: inconstitucional",
+        "Reconhece ilicitude: [[RESE]] (581, XIII)",
+        "Não reconhece: HC ou MS",
+        "Na sentença: apelação"
+      ],
+      "caiEmProva": "\"Cabe RESE contra a decisão que não reconhece a ilicitude\" é a alternativa incorreta clássica."
+    }
   ],
   "prova": [
-    {"ponto": "Art. 155 e as três ressalvas", "banca": "Ambas", "como": "Pede a letra do artigo; a pegadinha retira uma das ressalvas (cautelares, não repetíveis, antecipadas) ou diz \"em nenhuma hipótese\"."},
-    {"ponto": "Condenação com depoimentos só do inquérito", "banca": "Ambas", "como": "Caso de PMs que não depõem em juízo: o juiz não pode condenar só com o que disseram na delegacia."},
-    {"ponto": "Inquérito como argumento de reforço", "banca": "Cebraspe", "como": "Usar elementos do inquérito ao lado da prova judicial é válido; a vedação é a fundamentação exclusiva."},
-    {"ponto": "Sistemas de valoração", "banca": "Ambas", "como": "Afirmar que vigora a prova tarifada ou que a íntima convicção não existe; ela vale no júri."},
-    {"ponto": "Provas atípicas", "banca": "Cebraspe", "como": "Item dizendo que o rol de provas do CPP é taxativo: errado."},
-    {"ponto": "Ônus da prova", "banca": "AOCP", "como": "Alternativas falando em repartição ou inversão do ônus em certa fase; o correto é ônus da acusação durante toda a persecução."},
-    {"ponto": "Iniciativa probatória do juiz", "banca": "Ambas", "como": "Caso concreto em que o juiz determina perícia ou ouve testemunha referida: é possível, para dirimir dúvida relevante."},
-    {"ponto": "Ilícita × ilegítima", "banca": "Ambas", "como": "Inverte os conceitos de direito material e processual."},
-    {"ponto": "Frutos da árvore envenenada e exceções", "banca": "Ambas", "como": "Cobra a positivação no art. 157, § 1º, e o conceito de fonte independente com a expressão \"trâmites típicos e de praxe\"."},
-    {"ponto": "Descoberta inevitável", "banca": "Cebraspe", "como": "Caso concreto em que equipe com mandado chegaria ao objeto de qualquer forma."},
-    {"ponto": "Prova ilícita pro reo", "banca": "Ambas", "como": "Item dizendo que a vedação é absoluta ou que vale para crimes hediondos contra o réu."},
-    {"ponto": "Inutilização e § 5º do art. 157", "banca": "Ambas", "como": "Presença das partes no incidente e a inconstitucionalidade do § 5º."},
-    {"ponto": "Recurso contra decisão sobre ilicitude", "banca": "Cebraspe", "como": "RESE só quando se reconhece a ilicitude; quando não se reconhece, não há recurso próprio."},
-    {"ponto": "Nemo tenetur se detegere", "banca": "Ambas", "como": "Bafômetro, padrões vocais e reconstituição: o acusado pode recusar sem consequência penal."},
-    {"ponto": "Celular do preso", "banca": "Ambas", "como": "Policial que acessa mensagens sem ordem judicial produz prova ilícita."},
-    {"ponto": "Comunhão da prova", "banca": "AOCP", "como": "Princípio pelo qual a prova pertence ao processo, não à parte."}
+    {
+      "ponto": "Art. 155 e as três ressalvas",
+      "banca": "Ambas",
+      "como": "Pede a letra do artigo; a pegadinha retira uma das ressalvas (cautelares, não repetíveis, antecipadas) ou diz \"em nenhuma hipótese\"."
+    },
+    {
+      "ponto": "Condenação com depoimentos só do inquérito",
+      "banca": "Ambas",
+      "como": "Caso de PMs que não depõem em juízo: o juiz não pode condenar só com o que disseram na delegacia."
+    },
+    {
+      "ponto": "Inquérito como argumento de reforço",
+      "banca": "Cebraspe",
+      "como": "Usar elementos do inquérito ao lado da prova judicial é válido; a vedação é a fundamentação exclusiva."
+    },
+    {
+      "ponto": "Sistemas de valoração",
+      "banca": "Ambas",
+      "como": "Afirmar que vigora a prova tarifada ou que a íntima convicção não existe; ela vale no júri."
+    },
+    {
+      "ponto": "Provas atípicas",
+      "banca": "Cebraspe",
+      "como": "Item dizendo que o rol de provas do CPP é taxativo: errado."
+    },
+    {
+      "ponto": "Ônus da prova",
+      "banca": "AOCP",
+      "como": "Alternativas falando em repartição ou inversão do ônus em certa fase; o correto é ônus da acusação durante toda a persecução."
+    },
+    {
+      "ponto": "Iniciativa probatória do juiz",
+      "banca": "Ambas",
+      "como": "Caso concreto em que o juiz determina perícia ou ouve testemunha referida: é possível, para dirimir dúvida relevante."
+    },
+    {
+      "ponto": "Ilícita × ilegítima",
+      "banca": "Ambas",
+      "como": "Inverte os conceitos de direito material e processual."
+    },
+    {
+      "ponto": "Frutos da árvore envenenada e exceções",
+      "banca": "Ambas",
+      "como": "Cobra a positivação no art. 157, § 1º, e o conceito de fonte independente com a expressão \"trâmites típicos e de praxe\"."
+    },
+    {
+      "ponto": "Descoberta inevitável",
+      "banca": "Cebraspe",
+      "como": "Caso concreto em que equipe com mandado chegaria ao objeto de qualquer forma."
+    },
+    {
+      "ponto": "Prova ilícita pro reo",
+      "banca": "Ambas",
+      "como": "Item dizendo que a vedação é absoluta ou que vale para crimes hediondos contra o réu."
+    },
+    {
+      "ponto": "Inutilização e § 5º do art. 157",
+      "banca": "Ambas",
+      "como": "Presença das partes no incidente e a inconstitucionalidade do § 5º."
+    },
+    {
+      "ponto": "Recurso contra decisão sobre ilicitude",
+      "banca": "Cebraspe",
+      "como": "RESE só quando se reconhece a ilicitude; quando não se reconhece, não há recurso próprio."
+    },
+    {
+      "ponto": "Nemo tenetur se detegere",
+      "banca": "Ambas",
+      "como": "Bafômetro, padrões vocais e reconstituição: o acusado pode recusar sem consequência penal."
+    },
+    {
+      "ponto": "Celular do preso",
+      "banca": "Ambas",
+      "como": "Policial que acessa mensagens sem ordem judicial produz prova ilícita."
+    },
+    {
+      "ponto": "Comunhão da prova",
+      "banca": "AOCP",
+      "como": "Princípio pelo qual a prova pertence ao processo, não à parte."
+    }
   ],
   "flash": [
-    {"f": "O juiz pode condenar com base exclusiva no inquérito?", "v": "Não, salvo provas cautelares, não repetíveis e antecipadas (art. 155)."},
-    {"f": "Juiz condena com base na prova judicial e cita o inquérito como reforço. Válido?", "v": "Sim. A vedação é a fundamentação exclusiva nos elementos informativos."},
-    {"f": "Sistema de valoração adotado como regra no CPP.", "v": "Livre convencimento motivado (persuasão racional), art. 155 e CF, art. 93, IX."},
-    {"f": "Onde ainda vigora a íntima convicção?", "v": "No Tribunal do Júri, nas respostas dos jurados aos quesitos."},
-    {"f": "Exemplo de prova tarifada absoluta no CPP.", "v": "Certidão de óbito para extinguir a punibilidade pela morte do acusado (art. 62)."},
-    {"f": "Prova tarifada × sistema taxativo.", "v": "Tarifada: a lei fixa o peso da prova. Taxativo: só provas previstas em lei, o que o Brasil não adota (admite atípicas)."},
-    {"f": "Súmula 74 do STJ.", "v": "A menoridade do réu, para efeitos penais, exige prova por documento hábil."},
-    {"f": "Fatos que dispensam prova.", "v": "Evidentes (axiomáticos), notórios, presumidos por lei e inúteis."},
-    {"f": "Na presunção legal, o que ainda precisa ser provado?", "v": "O fato que gera a presunção (ex.: a idade inferior a 14 anos da vítima)."},
-    {"f": "Prova emprestada: requisito central segundo o STJ (conforme o curso).", "v": "Contraditório no processo de destino; não se exige identidade de partes."},
-    {"f": "Prova irritual × prova atípica.", "v": "Irritual: procedimento legal existe e foi descumprido. Atípica: sem previsão legal (da prova ou do procedimento)."},
-    {"f": "Testemunha da defesa incrimina o réu. O juiz pode usar o depoimento?", "v": "Sim: comunhão ou aquisição da prova."},
-    {"f": "Subprincípios da oralidade.", "v": "Concentração, publicidade e imediação."},
-    {"f": "Quatro etapas da prova.", "v": "Proposição, admissão, produção e valoração."},
-    {"f": "Momento ordinário de proposição de provas.", "v": "Denúncia (MP) e resposta à acusação (defesa)."},
-    {"f": "Ônus × obrigação.", "v": "Obrigação descumprida é ato contrário ao direito; ônus descumprido é perda de oportunidade."},
-    {"f": "Art. 156, I: requisitos da antecipação de ofício.", "v": "Provas urgentes e relevantes; necessidade, adequação e proporcionalidade."},
-    {"f": "Art. 156, II: quando o juiz age de ofício?", "v": "No curso da instrução ou antes da sentença, para dirimir dúvida sobre ponto relevante."},
-    {"f": "Art. 3º-A do CPP.", "v": "Estrutura acusatória; vedadas a iniciativa do juiz na investigação e a substituição da atuação probatória da acusação."},
-    {"f": "STF sobre o art. 3º-A.", "v": "Interpretação conforme: o juiz pode, pontualmente, determinar diligências suplementares para dirimir dúvida relevante."},
-    {"f": "Súmula 455 do STJ.", "v": "Antecipação de provas no art. 366 exige fundamentação concreta; o mero decurso do tempo não basta."},
-    {"f": "Standards: investigar, denunciar, condenar.", "v": "Possibilidade, probabilidade, certeza além de dúvida razoável."},
-    {"f": "Prova ilícita × ilegítima (macete).", "v": "ILÍCITAS (8) = MATERIAL (8); ILEGÍTIMAS (10) = PROCESSUAL (10)."},
-    {"f": "Exceções legais à contaminação da derivada.", "v": "Ausência de nexo causal e fonte independente (art. 157, §§ 1º e 2º)."},
-    {"f": "Fonte independente segue trâmites ___ e de praxe.", "v": "Típicos (art. 157, § 2º)."},
-    {"f": "PMs acham o facão sem mandado; a Polícia Civil chegava com mandado. A prova vale?", "v": "Sim: descoberta inevitável e fonte independente."},
-    {"f": "Prova ilícita pode ser usada para absolver?", "v": "Sim, pro reo, pela proporcionalidade, mas continua ilícita e não incrimina terceiro."},
-    {"f": "Destino da prova ilícita reconhecida.", "v": "Desentranhada; preclusa a decisão, inutilizada por decisão judicial, com as partes podendo acompanhar."},
-    {"f": "Art. 157, § 5º (juiz contaminado).", "v": "Declarado inconstitucional pelo STF (ADIs 6.298 e outras)."},
-    {"f": "Recurso contra a decisão que reconhece a ilicitude da prova.", "v": "RESE (art. 581, XIII)."},
-    {"f": "Recurso contra a decisão que não reconhece a ilicitude.", "v": "Não há recurso próprio; cabe HC ou MS."},
-    {"f": "Reconhecida a ilicitude de uma prova, a ação é trancada?", "v": "Não, se houver outras provas lícitas e independentes (STF, HC 116.931)."},
-    {"f": "Recusa ao bafômetro gera consequência penal?", "v": "Não: nemo tenetur se detegere (STJ, REsp 1.111.566)."},
-    {"f": "Polícia acessa mensagens do celular do preso sem ordem judicial.", "v": "Prova ilícita."},
-    {"f": "Réu junta carta confidencial recebida da vítima que prova sua inocência.", "v": "Prova lícita: não viola norma constitucional ou legal."},
-    {"f": "Perda de uma chance probatória.", "v": "A acusação deixa, sem justificativa, de produzir prova ao seu alcance que poderia favorecer a defesa (STJ, HC 829.723)."}
+    {
+      "f": "O juiz pode condenar com base exclusiva no inquérito?",
+      "v": "Não, salvo provas cautelares, não repetíveis e antecipadas (art. 155)."
+    },
+    {
+      "f": "Juiz condena com base na prova judicial e cita o inquérito como reforço. Válido?",
+      "v": "Sim. A vedação é a fundamentação exclusiva nos elementos informativos."
+    },
+    {
+      "f": "Sistema de valoração adotado como regra no CPP.",
+      "v": "Livre convencimento motivado (persuasão racional), art. 155 e CF, art. 93, IX."
+    },
+    {
+      "f": "Onde ainda vigora a íntima convicção?",
+      "v": "No Tribunal do Júri, nas respostas dos jurados aos quesitos."
+    },
+    {
+      "f": "Exemplo de prova tarifada absoluta no CPP.",
+      "v": "Certidão de óbito para extinguir a punibilidade pela morte do acusado (art. 62)."
+    },
+    {
+      "f": "Prova tarifada × sistema taxativo.",
+      "v": "Tarifada: a lei fixa o peso da prova. Taxativo: só provas previstas em lei, o que o Brasil não adota (admite atípicas)."
+    },
+    {
+      "f": "Súmula 74 do STJ.",
+      "v": "A menoridade do réu, para efeitos penais, exige prova por documento hábil."
+    },
+    {
+      "f": "Fatos que dispensam prova.",
+      "v": "Evidentes (axiomáticos), notórios, presumidos por lei e inúteis."
+    },
+    {
+      "f": "Na presunção legal, o que ainda precisa ser provado?",
+      "v": "O fato que gera a presunção (ex.: a idade inferior a 14 anos da vítima)."
+    },
+    {
+      "f": "Prova emprestada: requisito central segundo o STJ (conforme o curso).",
+      "v": "Contraditório no processo de destino; não se exige identidade de partes."
+    },
+    {
+      "f": "Prova irritual × prova atípica.",
+      "v": "Irritual: procedimento legal existe e foi descumprido. Atípica: sem previsão legal (da prova ou do procedimento)."
+    },
+    {
+      "f": "Testemunha da defesa incrimina o réu. O juiz pode usar o depoimento?",
+      "v": "Sim: comunhão ou aquisição da prova."
+    },
+    {
+      "f": "Subprincípios da oralidade.",
+      "v": "Concentração, publicidade e imediação."
+    },
+    {
+      "f": "Quatro etapas da prova.",
+      "v": "Proposição, admissão, produção e valoração."
+    },
+    {
+      "f": "Momento ordinário de proposição de provas.",
+      "v": "Denúncia (MP) e resposta à acusação (defesa)."
+    },
+    {
+      "f": "Ônus × obrigação.",
+      "v": "Obrigação descumprida é ato contrário ao direito; ônus descumprido é perda de oportunidade."
+    },
+    {
+      "f": "Art. 156, I: requisitos da antecipação de ofício.",
+      "v": "Provas urgentes e relevantes; necessidade, adequação e proporcionalidade."
+    },
+    {
+      "f": "Art. 156, II: quando o juiz age de ofício?",
+      "v": "No curso da instrução ou antes da sentença, para dirimir dúvida sobre ponto relevante."
+    },
+    {
+      "f": "Art. 3º-A do CPP.",
+      "v": "Estrutura acusatória; vedadas a iniciativa do juiz na investigação e a substituição da atuação probatória da acusação."
+    },
+    {
+      "f": "STF sobre o art. 3º-A.",
+      "v": "Interpretação conforme: o juiz pode, pontualmente, determinar diligências suplementares para dirimir dúvida relevante."
+    },
+    {
+      "f": "Súmula 455 do STJ.",
+      "v": "Antecipação de provas no art. 366 exige fundamentação concreta; o mero decurso do tempo não basta."
+    },
+    {
+      "f": "Standards: investigar, denunciar, condenar.",
+      "v": "Possibilidade, probabilidade, certeza além de dúvida razoável."
+    },
+    {
+      "f": "Prova ilícita × ilegítima (macete).",
+      "v": "ILÍCITAS (8) = MATERIAL (8); ILEGÍTIMAS (10) = PROCESSUAL (10)."
+    },
+    {
+      "f": "Exceções legais à contaminação da derivada.",
+      "v": "Ausência de nexo causal e fonte independente (art. 157, §§ 1º e 2º)."
+    },
+    {
+      "f": "Fonte independente segue trâmites ___ e de praxe.",
+      "v": "Típicos (art. 157, § 2º)."
+    },
+    {
+      "f": "PMs acham o facão sem mandado; a Polícia Civil chegava com mandado. A prova vale?",
+      "v": "Sim: descoberta inevitável e fonte independente."
+    },
+    {
+      "f": "Prova ilícita pode ser usada para absolver?",
+      "v": "Sim, pro reo, pela proporcionalidade, mas continua ilícita e não incrimina terceiro."
+    },
+    {
+      "f": "Destino da prova ilícita reconhecida.",
+      "v": "Desentranhada; preclusa a decisão, inutilizada por decisão judicial, com as partes podendo acompanhar."
+    },
+    {
+      "f": "Art. 157, § 5º (juiz contaminado).",
+      "v": "Declarado inconstitucional pelo STF (ADIs 6.298 e outras)."
+    },
+    {
+      "f": "Recurso contra a decisão que reconhece a ilicitude da prova.",
+      "v": "RESE (art. 581, XIII)."
+    },
+    {
+      "f": "Recurso contra a decisão que não reconhece a ilicitude.",
+      "v": "Não há recurso próprio; cabe HC ou MS."
+    },
+    {
+      "f": "Reconhecida a ilicitude de uma prova, a ação é trancada?",
+      "v": "Não, se houver outras provas lícitas e independentes (STF, HC 116.931)."
+    },
+    {
+      "f": "Recusa ao bafômetro gera consequência penal?",
+      "v": "Não: nemo tenetur se detegere (STJ, REsp 1.111.566)."
+    },
+    {
+      "f": "Polícia acessa mensagens do celular do preso sem ordem judicial.",
+      "v": "Prova ilícita."
+    },
+    {
+      "f": "Réu junta carta confidencial recebida da vítima que prova sua inocência.",
+      "v": "Prova lícita: não viola norma constitucional ou legal."
+    },
+    {
+      "f": "Perda de uma chance probatória.",
+      "v": "A acusação deixa, sem justificativa, de produzir prova ao seu alcance que poderia favorecer a defesa (STJ, HC 829.723)."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em processo por furto, o juiz condenou o réu com fundamento na confissão em juízo, corroborada por testemunhas ouvidas em audiência, mencionando, como reforço, o depoimento de uma testemunha ouvida apenas no inquérito. Nessa situação, a sentença não viola o art. 155 do CPP.", "alternativas": [], "gabarito": "C", "comentario": "O art. 155 veda a fundamentação exclusiva nos elementos informativos da investigação. Usá-los como reforço, ao lado de prova produzida em contraditório, é permitido."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O sistema da íntima convicção foi abolido do processo penal brasileiro pela exigência constitucional de fundamentação das decisões judiciais.", "alternativas": [], "gabarito": "E", "comentario": "A íntima convicção continua a existir, como exceção, no Tribunal do Júri: os jurados respondem aos quesitos sem fundamentar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A exigência de certidão de óbito para a extinção da punibilidade pela morte do agente é exemplo de resquício do sistema da prova tarifada no CPP.", "alternativas": [], "gabarito": "C", "comentario": "O art. 62 do CPP só admite a certidão de óbito para esse fim. É tarifação absoluta, exceção ao livre convencimento motivado."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Como o CPP enumera os meios de prova de forma taxativa, a prova não prevista expressamente em lei é inadmissível no processo penal.", "alternativas": [], "gabarito": "E", "comentario": "O Brasil não adota o sistema taxativo. Provas atípicas ou inominadas são admitidas, desde que lícitas e submetidas ao contraditório."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Fatos axiomáticos, por decorrerem de raciocínio lógico evidente, independem de prova.", "alternativas": [], "gabarito": "C", "comentario": "Axiomático é sinônimo de evidente ou intuitivo. Junto com notórios, presumidos e inúteis, compõe o grupo de fatos que dispensam prova."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A testemunha arrolada pela defesa que, em juízo, incrimina o acusado não pode ter seu depoimento valorado contra o réu, pois a prova pertence à parte que a produziu.", "alternativas": [], "gabarito": "E", "comentario": "Pelo princípio da comunhão ou aquisição da prova, uma vez produzida ela pertence ao processo e pode beneficiar ou prejudicar qualquer das partes."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Antes de proferir sentença, o juiz pode, de ofício, determinar a oitiva de pessoa referida por testemunha para dirimir dúvida sobre ponto relevante.", "alternativas": [], "gabarito": "C", "comentario": "Art. 156, II, e art. 209 do CPP. O STF admite essa atuação pontual e suplementar, compatível com o art. 3º-A."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o CPP, as provas derivadas das ilícitas são inadmissíveis em qualquer hipótese, por força da teoria dos frutos da árvore envenenada.", "alternativas": [], "gabarito": "E", "comentario": "O art. 157, § 1º, ressalva a ausência de nexo de causalidade e a fonte independente. A doutrina acrescenta a descoberta inevitável."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considera-se fonte independente aquela que, por si só, seguindo os trâmites típicos e de praxe da investigação ou da instrução criminal, seria capaz de conduzir ao fato objeto da prova.", "alternativas": [], "gabarito": "C", "comentario": "É a literalidade do art. 157, § 2º, do CPP."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Perícia realizada por um único perito não oficial, na falta de perito oficial, configura prova ilícita, devendo ser desentranhada nos termos do art. 157 do CPP.", "alternativas": [], "gabarito": "E", "comentario": "Viola norma processual (art. 159, § 1º, que exige duas pessoas idôneas). É prova ilegítima, sujeita ao regime das nulidades, e não ilícita."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Acusado de homicídio que obtém, por gravação clandestina na casa de terceiro, a confissão do verdadeiro autor pode utilizá-la para provar sua inocência, mas a gravação não poderá fundamentar a condenação do terceiro.", "alternativas": [], "gabarito": "C", "comentario": "A prova ilícita pro reo é admitida pela proporcionalidade, mas continua ilícita; por isso não pode ser usada pro societate contra o verdadeiro autor."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Reconhecida a ilicitude da prova e preclusa a decisão de desentranhamento, a prova será inutilizada por decisão judicial, em incidente sigiloso do qual as partes não participam.", "alternativas": [], "gabarito": "E", "comentario": "O art. 157, § 3º, faculta às partes acompanhar o incidente de inutilização."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Contra a decisão que rejeita a alegação de ilicitude de prova cabe recurso em sentido estrito.", "alternativas": [], "gabarito": "E", "comentario": "O RESE do art. 581, XIII, cabe quando a decisão reconhece a ilicitude e manda desentranhar. Contra a decisão que não a reconhece não há recurso próprio; restam HC ou MS."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para o recebimento da denúncia, exige-se prova da materialidade e juízo de probabilidade quanto à autoria, standard inferior ao exigido para a condenação.", "alternativas": [], "gabarito": "C", "comentario": "Justa causa se apoia em probabilidade; a condenação exige certeza além de dúvida razoável (STJ, HC 734.709)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o ônus da prova no processo penal, assinale a alternativa correta.", "alternativas": ["A) Desde o CPC de 2015, o ônus da prova é repartido igualmente entre acusação e defesa.", "B) Cabe à acusação provar materialidade e autoria, e à defesa provar os fatos que alegar, como um álibi.", "C) O juiz pode inverter o ônus da prova quando o crime for hediondo.", "D) O ônus da acusação cessa com o recebimento da denúncia.", "E) Por ser obrigação, o descumprimento do ônus configura ato ilícito processual."], "gabarito": "B", "comentario": "Art. 156: a prova incumbe a quem alega. A) e D) inventam repartição e marco temporal. C) não há inversão por gravidade do crime. E) ônus não é obrigação: seu descumprimento é perda de oportunidade."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos do art. 155 do CPP, o juiz não pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas:", "alternativas": ["A) cautelares, apenas.", "B) cautelares e antecipadas, apenas.", "C) não repetíveis e antecipadas, apenas.", "D) cautelares, não repetíveis e antecipadas.", "E) documentais e periciais."], "gabarito": "D", "comentario": "A ressalva legal compreende as três categorias juntas. As demais alternativas omitem alguma delas ou inventam categorias (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que traz um exemplo de prova ilegítima.", "alternativas": ["A) Interceptação telefônica sem ordem judicial.", "B) Busca domiciliar noturna sem mandado e sem flagrante.", "C) Laudo elaborado por um único perito não oficial, quando a lei exige dois.", "D) Confissão obtida mediante tortura.", "E) Leitura de mensagens de aplicativo no celular do preso sem autorização judicial."], "gabarito": "C", "comentario": "Ilegítima é a que viola norma processual (art. 159, § 1º). As demais violam normas constitucionais ou materiais (sigilo, domicílio, integridade física, intimidade) e são ilícitas."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "O princípio segundo o qual a prova, uma vez produzida, pertence ao processo e pode ser aproveitada por qualquer das partes denomina-se:", "alternativas": ["A) princípio da oralidade.", "B) princípio da imediação.", "C) princípio da comunhão ou aquisição da prova.", "D) princípio da autorresponsabilidade das partes.", "E) princípio da concentração."], "gabarito": "C", "comentario": "É a definição da comunhão da prova. Oralidade, imediação e concentração tratam da forma de produção; autorresponsabilidade trata das consequências de não provar."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Policiais entram sem mandado e sem situação de flagrante em uma casa e ali apreendem um caderno de anotações do tráfico. As anotações levam a um depósito, onde mais drogas são apreendidas. Não havia outra investigação em curso sobre o depósito. Sobre a segunda apreensão, é correto afirmar que é:", "alternativas": ["A) válida, porque a droga do depósito foi apreendida de forma lícita.", "B) válida, porque o tráfico é crime permanente.", "C) inadmissível, por ser prova ilícita por derivação, sem exceção aplicável.", "D) válida, pela teoria da fonte independente.", "E) ilegítima, sujeita apenas a nulidade relativa."], "gabarito": "C", "comentario": "A prova derivada só foi obtida a partir da ilícita, sem fonte independente nem descoberta inevitável (art. 157, § 1º). A) ignora a derivação. B) a permanência não legitima a primeira entrada sem fundadas razões. D) não havia fonte autônoma. E) é ilícita, não ilegítima."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao art. 157 do CPP e à jurisprudência do STF, assinale a alternativa correta.", "alternativas": ["A) O juiz que conhecer de prova declarada inadmissível está impedido de sentenciar, regra plenamente válida.", "B) A prova ilícita, uma vez desentranhada, deve ser inutilizada antes da preclusão da decisão.", "C) Foi declarado inconstitucional o dispositivo que impedia o juiz que conhecesse da prova inadmissível de proferir sentença.", "D) A ilicitude da prova só pode ser alegada até a resposta à acusação.", "E) As provas ilegítimas também devem ser desentranhadas e inutilizadas automaticamente."], "gabarito": "C", "comentario": "O STF declarou inconstitucional o § 5º do art. 157 (ADIs 6.298 e outras), o que torna A errada. B) a inutilização ocorre depois da preclusão. D) a ilicitude pode ser arguida a qualquer tempo. E) as ilegítimas seguem o regime das nulidades."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre os standards probatórios, assinale a alternativa correta.", "alternativas": ["A) A condenação exige certeza absoluta, livre de qualquer dúvida.", "B) A instauração de investigação exige juízo de probabilidade de autoria.", "C) O recebimento da denúncia dispensa prova da materialidade.", "D) A condenação exige certeza além de dúvida razoável; a justa causa, probabilidade de autoria.", "E) O standard é o mesmo em todas as fases, inclusive no recebimento da denúncia e na pronúncia."], "gabarito": "D", "comentario": "É a escala usada pelo STJ (HC 734.709). A) a certeza absoluta é praticamente inatingível. B) para investigar basta possibilidade. C) a denúncia exige prova da materialidade. E) os standards variam conforme a fase."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acusado de roubo ocorrido em estação de metrô com várias câmeras é processado apenas com base em reconhecimento hesitante da vítima, sem que acusação ou polícia tenham requisitado as imagens. A defesa pode sustentar, conforme o STJ:", "alternativas": ["A) inversão do ônus da prova em favor do réu.", "B) aplicação da teoria da perda de uma chance probatória.", "C) nulidade absoluta por ausência de perícia nas câmeras.", "D) ilicitude das provas produzidas, por derivação.", "E) aplicação da teoria da descoberta inevitável."], "gabarito": "B", "comentario": "O STJ (HC 829.723) aplica a perda de uma chance probatória quando o Estado deixa, sem justificativa, de produzir prova ao seu alcance que poderia favorecer a defesa. Não há inversão do ônus (A), nem nulidade ou ilicitude (C e D). E) a descoberta inevitável salva prova derivada; não se aplica aqui."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em processo por furto, o juiz condenou o réu com fundamento na confissão em juízo, corroborada por testemunhas ouvidas em audiência, mencionando, como reforço, o depoimento de uma testemunha ouvida apenas no inquérito. Nessa situação, a sentença não viola o art. 155 do CPP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 155 veda a fundamentação exclusiva nos elementos informativos da investigação. Usá-los como reforço, ao lado de prova produzida em contraditório, é permitido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O sistema da íntima convicção foi abolido do processo penal brasileiro pela exigência constitucional de fundamentação das decisões judiciais.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A íntima convicção continua a existir, como exceção, no Tribunal do Júri: os jurados respondem aos quesitos sem fundamentar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A exigência de certidão de óbito para a extinção da punibilidade pela morte do agente é exemplo de resquício do sistema da prova tarifada no CPP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 62 do CPP só admite a certidão de óbito para esse fim. É tarifação absoluta, exceção ao livre convencimento motivado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Como o CPP enumera os meios de prova de forma taxativa, a prova não prevista expressamente em lei é inadmissível no processo penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O Brasil não adota o sistema taxativo. Provas atípicas ou inominadas são admitidas, desde que lícitas e submetidas ao contraditório."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Fatos axiomáticos, por decorrerem de raciocínio lógico evidente, independem de prova.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Axiomático é sinônimo de evidente ou intuitivo. Junto com notórios, presumidos e inúteis, compõe o grupo de fatos que dispensam prova."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A testemunha arrolada pela defesa que, em juízo, incrimina o acusado não pode ter seu depoimento valorado contra o réu, pois a prova pertence à parte que a produziu.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Pelo princípio da comunhão ou aquisição da prova, uma vez produzida ela pertence ao processo e pode beneficiar ou prejudicar qualquer das partes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Antes de proferir sentença, o juiz pode, de ofício, determinar a oitiva de pessoa referida por testemunha para dirimir dúvida sobre ponto relevante.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 156, II, e art. 209 do CPP. O STF admite essa atuação pontual e suplementar, compatível com o art. 3º-A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o CPP, as provas derivadas das ilícitas são inadmissíveis em qualquer hipótese, por força da teoria dos frutos da árvore envenenada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 157, § 1º, ressalva a ausência de nexo de causalidade e a fonte independente. A doutrina acrescenta a descoberta inevitável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Considera-se fonte independente aquela que, por si só, seguindo os trâmites típicos e de praxe da investigação ou da instrução criminal, seria capaz de conduzir ao fato objeto da prova.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 157, § 2º, do CPP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Perícia realizada por um único perito não oficial, na falta de perito oficial, configura prova ilícita, devendo ser desentranhada nos termos do art. 157 do CPP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Viola norma processual (art. 159, § 1º, que exige duas pessoas idôneas). É prova ilegítima, sujeita ao regime das nulidades, e não ilícita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Acusado de homicídio que obtém, por gravação clandestina na casa de terceiro, a confissão do verdadeiro autor pode utilizá-la para provar sua inocência, mas a gravação não poderá fundamentar a condenação do terceiro.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A prova ilícita pro reo é admitida pela proporcionalidade, mas continua ilícita; por isso não pode ser usada pro societate contra o verdadeiro autor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Reconhecida a ilicitude da prova e preclusa a decisão de desentranhamento, a prova será inutilizada por decisão judicial, em incidente sigiloso do qual as partes não participam.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 157, § 3º, faculta às partes acompanhar o incidente de inutilização."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Contra a decisão que rejeita a alegação de ilicitude de prova cabe recurso em sentido estrito.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O RESE do art. 581, XIII, cabe quando a decisão reconhece a ilicitude e manda desentranhar. Contra a decisão que não a reconhece não há recurso próprio; restam HC ou MS."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para o recebimento da denúncia, exige-se prova da materialidade e juízo de probabilidade quanto à autoria, standard inferior ao exigido para a condenação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Justa causa se apoia em probabilidade; a condenação exige certeza além de dúvida razoável (STJ, HC 734.709)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o ônus da prova no processo penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Desde o CPC de 2015, o ônus da prova é repartido igualmente entre acusação e defesa.",
+        "B) Cabe à acusação provar materialidade e autoria, e à defesa provar os fatos que alegar, como um álibi.",
+        "C) O juiz pode inverter o ônus da prova quando o crime for hediondo.",
+        "D) O ônus da acusação cessa com o recebimento da denúncia.",
+        "E) Por ser obrigação, o descumprimento do ônus configura ato ilícito processual."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 156: a prova incumbe a quem alega. A) e D) inventam repartição e marco temporal. C) não há inversão por gravidade do crime. E) ônus não é obrigação: seu descumprimento é perda de oportunidade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos do art. 155 do CPP, o juiz não pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas:",
+      "alternativas": [
+        "A) cautelares, apenas.",
+        "B) cautelares e antecipadas, apenas.",
+        "C) não repetíveis e antecipadas, apenas.",
+        "D) cautelares, não repetíveis e antecipadas.",
+        "E) documentais e periciais."
+      ],
+      "gabarito": "D",
+      "comentario": "A ressalva legal compreende as três categorias juntas. As demais alternativas omitem alguma delas ou inventam categorias (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que traz um exemplo de prova ilegítima.",
+      "alternativas": [
+        "A) Interceptação telefônica sem ordem judicial.",
+        "B) Busca domiciliar noturna sem mandado e sem flagrante.",
+        "C) Laudo elaborado por um único perito não oficial, quando a lei exige dois.",
+        "D) Confissão obtida mediante tortura.",
+        "E) Leitura de mensagens de aplicativo no celular do preso sem autorização judicial."
+      ],
+      "gabarito": "C",
+      "comentario": "Ilegítima é a que viola norma processual (art. 159, § 1º). As demais violam normas constitucionais ou materiais (sigilo, domicílio, integridade física, intimidade) e são ilícitas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O princípio segundo o qual a prova, uma vez produzida, pertence ao processo e pode ser aproveitada por qualquer das partes denomina-se:",
+      "alternativas": [
+        "A) princípio da oralidade.",
+        "B) princípio da imediação.",
+        "C) princípio da comunhão ou aquisição da prova.",
+        "D) princípio da autorresponsabilidade das partes.",
+        "E) princípio da concentração."
+      ],
+      "gabarito": "C",
+      "comentario": "É a definição da comunhão da prova. Oralidade, imediação e concentração tratam da forma de produção; autorresponsabilidade trata das consequências de não provar."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Policiais entram sem mandado e sem situação de flagrante em uma casa e ali apreendem um caderno de anotações do tráfico. As anotações levam a um depósito, onde mais drogas são apreendidas. Não havia outra investigação em curso sobre o depósito. Sobre a segunda apreensão, é correto afirmar que é:",
+      "alternativas": [
+        "A) válida, porque a droga do depósito foi apreendida de forma lícita.",
+        "B) válida, porque o tráfico é crime permanente.",
+        "C) inadmissível, por ser prova ilícita por derivação, sem exceção aplicável.",
+        "D) válida, pela teoria da fonte independente.",
+        "E) ilegítima, sujeita apenas a nulidade relativa."
+      ],
+      "gabarito": "C",
+      "comentario": "A prova derivada só foi obtida a partir da ilícita, sem fonte independente nem descoberta inevitável (art. 157, § 1º). A) ignora a derivação. B) a permanência não legitima a primeira entrada sem fundadas razões. D) não havia fonte autônoma. E) é ilícita, não ilegítima."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao art. 157 do CPP e à jurisprudência do STF, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O juiz que conhecer de prova declarada inadmissível está impedido de sentenciar, regra plenamente válida.",
+        "B) A prova ilícita, uma vez desentranhada, deve ser inutilizada antes da preclusão da decisão.",
+        "C) Foi declarado inconstitucional o dispositivo que impedia o juiz que conhecesse da prova inadmissível de proferir sentença.",
+        "D) A ilicitude da prova só pode ser alegada até a resposta à acusação.",
+        "E) As provas ilegítimas também devem ser desentranhadas e inutilizadas automaticamente."
+      ],
+      "gabarito": "C",
+      "comentario": "O STF declarou inconstitucional o § 5º do art. 157 (ADIs 6.298 e outras), o que torna A errada. B) a inutilização ocorre depois da preclusão. D) a ilicitude pode ser arguida a qualquer tempo. E) as ilegítimas seguem o regime das nulidades."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre os standards probatórios, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A condenação exige certeza absoluta, livre de qualquer dúvida.",
+        "B) A instauração de investigação exige juízo de probabilidade de autoria.",
+        "C) O recebimento da denúncia dispensa prova da materialidade.",
+        "D) A condenação exige certeza além de dúvida razoável; a justa causa, probabilidade de autoria.",
+        "E) O standard é o mesmo em todas as fases, inclusive no recebimento da denúncia e na pronúncia."
+      ],
+      "gabarito": "D",
+      "comentario": "É a escala usada pelo STJ (HC 734.709). A) a certeza absoluta é praticamente inatingível. B) para investigar basta possibilidade. C) a denúncia exige prova da materialidade. E) os standards variam conforme a fase."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Acusado de roubo ocorrido em estação de metrô com várias câmeras é processado apenas com base em reconhecimento hesitante da vítima, sem que acusação ou polícia tenham requisitado as imagens. A defesa pode sustentar, conforme o STJ:",
+      "alternativas": [
+        "A) inversão do ônus da prova em favor do réu.",
+        "B) aplicação da teoria da perda de uma chance probatória.",
+        "C) nulidade absoluta por ausência de perícia nas câmeras.",
+        "D) ilicitude das provas produzidas, por derivação.",
+        "E) aplicação da teoria da descoberta inevitável."
+      ],
+      "gabarito": "B",
+      "comentario": "O STJ (HC 829.723) aplica a perda de uma chance probatória quando o Estado deixa, sem justificativa, de produzir prova ao seu alcance que poderia favorecer a defesa. Não há inversão do ônus (A), nem nulidade ou ilicitude (C e D). E) a descoberta inevitável salva prova derivada; não se aplica aqui."
+    }
   ],
   "ofic": [
-    {"banca": "Cebraspe", "ano": "2009", "cargo": "Procurador (BACEN)", "tipo": "me", "enunciado": "Com relação à prova, assinale a opção correta.", "alternativas": ["A) O direito processual regula os meios de prova, que são os instrumentos que trazem os elementos de convicção aos autos. A finalidade da prova é o convencimento do juiz, que é seu destinatário.", "B) A materialidade da prova pode ser direta ou indireta, sendo a primeira colhida na flagrância da conduta delituosa, enquanto a última deriva do testemunho e da perícia.", "C) Na instrução processual, todos os fatos relevantes devem ser submetidos à atividade probatória.", "D) O direito também é objeto de prova, pois os juízes estaduais não são obrigados a conhecer o direito federal em caráter absoluto.", "E) A prova do direito estrangeiro só pode ser aceita quando submetida à apreciação do Tribunal Penal Internacional."], "gabarito": "A", "comentario": "Os meios de prova levam elementos de convicção aos autos e o destinatário é o juiz. C erra porque fatos notórios, evidentes e presumidos dispensam prova, ainda que relevantes. D inverte a regra (iura novit curia), e E inventa exigência inexistente."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Consultor Legislativo (Câmara dos Deputados)", "tipo": "me", "enunciado": "Sobre a disciplina legal da prova no âmbito processual penal, assinale a afirmativa correta.", "alternativas": ["a) O juiz formará sua convicção pela tarifada apreciação da prova produzida em contraditório judicial.", "b) O juiz não poderá fundamentar a decisão com base exclusiva nos elementos informativos colhidos na investigação, ainda que se trate de provas cautelares, não repetíveis e antecipadas.", "c) Com base no princípio da imparcialidade, o juiz não poderá, em qualquer hipótese, determinar produção probatória sem a concordância expressa das partes.", "d) São inadmissíveis as provas ilícitas obtidas em violação a normas constitucionais ou legais, devendo ser desentranhadas dos autos do processo.", "e) A prova da alegação incumbirá a quem a fizer, podendo o juiz redistribuir o ônus probatório com base na gravidade do fato imputado."], "gabarito": "D", "comentario": "A alternativa D reproduz o art. 157. A troca livre por tarifada; B ignora a ressalva das provas cautelares, não repetíveis e antecipadas; C contraria o art. 156; E inventa redistribuição do ônus."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Consultor Legislativo (Câmara dos Deputados)", "tipo": "me", "enunciado": "Segundo o vigente Código de Processo Penal, no que diz respeito às provas, avalie as seguintes disposições.\nI. São inadmissíveis as provas derivadas de provas ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por fonte independente.\nII. Somente mediante requerimento das partes e observado o contraditório, o juiz poderá ordenar a produção antecipada de provas.\nIII. O juiz que conhecer do conteúdo da prova declarada inadmissível poderá proferir a sentença.\nEstá correto o que se afirma em", "alternativas": ["a) I, II e III.", "b) I, apenas.", "c) II, apenas.", "d) I e III, apenas.", "e) II e III, apenas."], "gabarito": "D", "comentario": "I reproduz o art. 157, § 1º. II erra porque o art. 156, I, fala em atuação de ofício. III está correta porque o § 5º do art. 157, que impedia o juiz, foi declarado inconstitucional pelo STF."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Guarda Municipal (Pref. Vitória)", "tipo": "me", "enunciado": "Hermes responde, em juízo, pela suposta prática do crime de roubo circunstanciado. Finda a instrução processual, o Ministério Público apresentou alegações finais, requerendo a condenação do acusado. Por sua vez, a defesa técnica postulou a absolvição do réu, por insuficiência probatória. Ao analisar o feito, o juízo verificou que consta do processo, apenas, os elementos informativos colhidos na investigação, além de provas cautelares, não repetíveis e antecipadas, todas produzidas durante a etapa do inquérito policial.\nNesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que o juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial,", "alternativas": ["a) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas antecipadas. Por outro lado, a decisão judicial pode estar fundamentada em provas cautelares e não repetíveis.", "b) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas cautelares. Por outro lado, a decisão judicial pode estar fundamentada em provas não repetíveis e antecipadas.", "c) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas cautelares, não repetíveis e antecipadas.", "d) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.", "e) podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, bem como nas provas cautelares, não repetíveis e antecipadas."], "gabarito": "D", "comentario": "A letra do art. 155 ressalva as três categorias juntas. As alternativas A e B separam artificialmente as ressalvas; C as exclui; E permite a fundamentação exclusiva no inquérito."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Soldado (PM RJ)", "tipo": "me", "enunciado": "Caio e João, policiais militares, prenderam Tício em flagrante, pela suposta prática do crime de furto qualificado, encaminhando-o à Delegacia de Polícia, onde prestaram depoimento na qualidade de testemunha. Na data designada para a instrução processual, na persecução penal em juízo, os policiais militares não puderam ser ouvidos, por estarem em uma complexa operação policial em andamento. O Ministério Público, então, dispensou a oitiva dos agentes da lei e pediu a condenação do acusado Tício, exclusivamente, com base nos depoimentos prestados, em sede policial, por Caio e João.\nConsiderando as disposições do Código de Processo Penal, é correto afirmar que o juiz:", "alternativas": ["A) não poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, pois o magistrado deve formar a sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas;", "B) não poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, pois o magistrado deve formar a sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação ou em provas cautelares, não repetíveis e antecipadas;", "C) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema do livre convencimento motivado;", "D) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema da íntima convicção;", "E) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema da prova tarifada."], "gabarito": "A", "comentario": "Depoimentos na delegacia são elementos informativos repetíveis, e não provas cautelares ou antecipadas. Por isso não sustentam sozinhos a condenação (art. 155). B erra ao incluir as ressalvas na vedação."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Juiz Substituto (TJ MT)", "tipo": "me", "enunciado": "Em processo por crime de homicídio, o juiz, antes de proferir a decisão de pronúncia, determinou diligência para dirimir dúvida sobre ponto relevante, qual seja, a vinda aos autos do exame de confronto balístico, considerando que o Ministério Público não havia requerido esse exame.\nDiante de tal cenário, é correto afirmar que o juiz:", "alternativas": ["A) poderá requisitar o exame, se com isso concordar previamente o Ministério Público;", "B) não poderá requisitar o exame de ofício, pois houve preclusão no tocante à produção da prova;", "C) poderá requisitar o exame de ofício, pois a diligência se destina a esclarecer aspecto relevante;", "D) não poderá requisitar o exame, pois isso implica quebra de sua imparcialidade;", "E) poderá requisitar o exame, se com isso concordar previamente a defesa técnica do acusado."], "gabarito": "C", "comentario": "O art. 156, II, autoriza diligências de ofício para dirimir dúvida sobre ponto relevante, sem depender da concordância das partes. O STF considera essa atuação pontual compatível com o art. 3º-A."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Advogado (Câmara Municipal de Fortaleza)", "tipo": "me", "enunciado": "Avalie se as disposições a seguir são verdadeiras (V) ou falsas (F).\n( ) Segundo o princípio da íntima convicção, adotado pela legislação processual penal brasileira, o juiz formará seu convencimento pela livre e motivada apreciação da prova produzida nos autos.\n( ) Por força do princípio do contraditório, o juiz pode fundamentar suas decisões exclusivamente com base em provas produzidas durante o curso da ação penal, após oitiva de ambas as partes.\n( ) O juiz não pode fundamentar sua decisão exclusivamente com base em elementos informativos colhidos no curso do inquérito policial, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nAs disposições são, respectivamente,", "alternativas": ["A) V – V – F.", "B) V – V – V.", "C) F – F – F.", "D) F – V – V.", "E) F – F – V."], "gabarito": "E", "comentario": "A primeira confunde íntima convicção com livre convencimento motivado. A segunda erra porque o juiz pode usar provas cautelares, não repetíveis e antecipadas e elementos de reforço. A terceira é a letra do art. 155."},
-    {"banca": "FGV", "ano": "2016", "cargo": "Analista Processual (MP RJ)", "tipo": "me", "enunciado": "Chega ao conhecimento do Ministério Público e da Polícia Civil que na casa de Tício estava escondido um facão que seria instrumento de crime de homicídio ocorrido no dia anterior, ainda sujo com sangue do autor e da vítima. O Ministério Público entra com pedido de busca e apreensão domiciliar, sendo deferido pelo juiz. Com base nisso, monta operação com a Chefia da Polícia Civil para cumprimento do mandado. Lá chegando, porém, deparam-se com policiais militares, que, sem mandado, aproveitaram que a residência estava vazia e encontraram o facão, que estava em cima da mesa da sala. A Polícia Civil formaliza o cumprimento do mandado e a apreensão do instrumento, oferecendo o Ministério Público denúncia em face de Tício. Em defesa prévia, o acusado alega a ilicitude da prova no que tange ao facão. No caso, é correto afirmar que:", "alternativas": ["A) deve ser reconhecida a ilicitude da prova, já que os policiais ingressaram sem mandado na residência do réu, de modo que deve ser desentranhada dos autos;", "B) a prova é válida, tendo em vista que havia flagrante delito quando os policiais ingressaram na residência de Tício;", "C) deve ser reconhecida a ilicitude da prova, em razão da aplicação da teoria do “Fruto da Árvore Envenenada”;", "D) deve a prova ser mantida nos autos, pois a legislação apenas proíbe que constem dos autos a prova ilícita, mas não a ilegítima;", "E) a prova é válida, aplicando-se a ideia da descoberta inevitável e fonte independente."], "gabarito": "E", "comentario": "Já havia mandado judicial válido para aquela casa e a equipe da Polícia Civil chegaria ao facão de qualquer forma. Por isso aplicam-se a descoberta inevitável e a fonte independente (art. 157, § 2º)."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Juiz Substituto (TJ RJ)", "tipo": "me", "enunciado": "Assinale a alternativa correta a respeito das provas processuais penais.", "alternativas": ["A) A regulamentação dos meios de prova feita pelo Código de Processo Penal é taxativa, não sendo admitidas provas atípicas ou inominadas.", "B) O Código de Processo Penal não admite, nem mesmo excepcionalmente, a “prova tarifada” como sistema de apreciação da prova.", "C) A teoria dos “frutos da árvore envenenada” está positivada em nossa legislação infraconstitucional.", "D) Fatos axiomáticos são os que dependem de prova."], "gabarito": "C", "comentario": "A teoria está no art. 157, § 1º, do CPP desde a Lei 11.690/2008. A erra porque o rol é exemplificativo; B porque há resquícios de tarifação (art. 62); D porque fatos axiomáticos dispensam prova."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Promotor (MP ES)", "tipo": "me", "enunciado": "X, funcionário público, foi denunciado por prevaricação. Durante o curso da instrução processual, recebe uma carta confidencial de Y, suposta vítima do crime, que comprova sua inocência. X junta aos autos o referido documento, que deverá ser considerado:", "alternativas": ["A) prova ilícita, tendo em vista que o sigilo de correspondência é inviolável nos termos da Constituição Federal.", "B) prova ilícita, porque fere o princípio do contraditório.", "C) prova lícita, apesar de violar o princípio do contraditório.", "D) prova lícita, tendo em vista que não viola normas constitucionais ou legais.", "E) prova ilícita porque sua utilização fere o princípio constitucional que garante privacidade à vida privada da vítima do crime de prevaricação"], "gabarito": "D", "comentario": "Quem junta a carta é o próprio destinatário, que a recebeu licitamente. Não há violação de sigilo de correspondência, e o art. 233, parágrafo único, permite ao destinatário exibi-la em defesa de seu direito."},
-    {"banca": "VUNESP (adaptada)", "ano": "2023", "cargo": "Juiz Substituto (TJ RJ)", "tipo": "ce", "enunciado": "A ilicitude da prova pode ser relativizada e o elemento probatório admitido e valorado se a sua falta comprometer a busca da verdade real, tanto em prol da defesa quanto da acusação.", "alternativas": [], "gabarito": "E", "comentario": "A relativização só é admitida pro reo, pela proporcionalidade. Não se aceita prova ilícita em favor da acusação a pretexto de buscar a verdade real."},
-    {"banca": "VUNESP (adaptada)", "ano": "2023", "cargo": "Juiz Substituto (TJ RJ)", "tipo": "ce", "enunciado": "Ainda que não haja autorização judicial, a autoridade policial, ao efetuar a prisão em flagrante, poderá acessar os dados de agendas, contatos, fotos, bem como o inteiro teor de mensagens de texto e áudios do celular do preso, mesmo que relacionada à esfera de sua intimidade.", "alternativas": [], "gabarito": "E", "comentario": "O acesso ao conteúdo de mensagens e arquivos do celular sem autorização judicial viola a intimidade e gera prova ilícita, segundo a jurisprudência do STJ citada no curso."},
-    {"banca": "VUNESP (adaptada)", "ano": "2016", "cargo": "Juiz (TJM SP)", "tipo": "ce", "enunciado": "O catálogo de produção de provas no processo penal é taxativo, não se admitindo as provas atípicas.", "alternativas": [], "gabarito": "E", "comentario": "O Brasil não adota o sistema taxativo; provas atípicas são admitidas se lícitas e submetidas ao contraditório."},
-    {"banca": "FCC (adaptada)", "ano": "2021", "cargo": "Defensor Público (DPE GO)", "tipo": "ce", "enunciado": "Inexiste o sistema da íntima convicção do julgador na valoração das provas, em respeito ao princípio constitucional da motivação das decisões.", "alternativas": [], "gabarito": "E", "comentario": "A íntima convicção existe como exceção no Tribunal do Júri, em que os jurados votam os quesitos sem fundamentar."},
-    {"banca": "FCC (adaptada)", "ano": "2021", "cargo": "Defensor Público (DPE GO)", "tipo": "ce", "enunciado": "O juiz poderá fundamentar sentença condenatória em elementos de prova ilícitos colhidos durante o inquérito policial, desde que corroborados por outras provas.", "alternativas": [], "gabarito": "E", "comentario": "Prova ilícita é inadmissível e deve ser desentranhada (art. 157). Não serve para fundamentar decisão, mesmo corroborada."},
-    {"banca": "FCC (adaptada)", "ano": "2018", "cargo": "Defensor Público (DPE MA)", "tipo": "ce", "enunciado": "A proibição das provas ilícitas é absoluta em nosso ordenamento processual penal.", "alternativas": [], "gabarito": "E", "comentario": "Doutrina e jurisprudência admitem, excepcionalmente, a prova ilícita pro reo quando for o único meio de demonstrar a inocência."},
-    {"banca": "FGV (adaptada)", "ano": "2008", "cargo": "Juiz (TJ MS)", "tipo": "ce", "enunciado": "O princípio da vedação de provas ilícitas não é absoluto, sendo admissível que uma prova ilícita seja utilizada quando é a única disponível para a acusação e o crime imputado seja considerado hediondo.", "alternativas": [], "gabarito": "E", "comentario": "A gravidade do crime não autoriza o uso de prova ilícita pela acusação. A única exceção aceita é a utilização em favor do réu."},
-    {"banca": "FGV (adaptada)", "ano": "2008", "cargo": "Oficial de Cartório (TJ RJ)", "tipo": "ce", "enunciado": "São consideradas ilícitas as provas obtidas em violação a normas constitucionais ou legais, devendo ser desentranhadas do processo, mas a ilegalidade não se estende às provas derivadas daquelas, qualquer que seja a hipótese.", "alternativas": [], "gabarito": "E", "comentario": "Pelo art. 157, § 1º, as derivadas também são inadmissíveis, salvo ausência de nexo causal ou fonte independente."},
-    {"banca": "FGV (adaptada)", "ano": "2008", "cargo": "Oficial de Cartório (TJ RJ)", "tipo": "ce", "enunciado": "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.", "alternativas": [], "gabarito": "C", "comentario": "É a reprodução literal do art. 155 do CPP."},
-    {"banca": "FGV (adaptada)", "ano": "2012", "cargo": "Delegado de Polícia (PC MA)", "tipo": "ce", "enunciado": "Conferindo efetividade ao princípio de que ninguém é obrigado a produzir prova contra si e ao direito ao silêncio, o Superior Tribunal de Justiça decidiu que o condutor de veículo automotor não é obrigado a se submeter ao teste do bafômetro e que tal recusa não pode implicar consequências penais.", "alternativas": [], "gabarito": "C", "comentario": "O STJ (REsp 1.111.566, Terceira Seção) aplicou o nemo tenetur se detegere: ninguém é compelido a soprar o bafômetro, e a recusa não gera consequência penal."}
+    {
+      "banca": "Cebraspe",
+      "ano": "2009",
+      "cargo": "Procurador (BACEN)",
+      "tipo": "me",
+      "enunciado": "Com relação à prova, assinale a opção correta.",
+      "alternativas": [
+        "A) O direito processual regula os meios de prova, que são os instrumentos que trazem os elementos de convicção aos autos. A finalidade da prova é o convencimento do juiz, que é seu destinatário.",
+        "B) A materialidade da prova pode ser direta ou indireta, sendo a primeira colhida na flagrância da conduta delituosa, enquanto a última deriva do testemunho e da perícia.",
+        "C) Na instrução processual, todos os fatos relevantes devem ser submetidos à atividade probatória.",
+        "D) O direito também é objeto de prova, pois os juízes estaduais não são obrigados a conhecer o direito federal em caráter absoluto.",
+        "E) A prova do direito estrangeiro só pode ser aceita quando submetida à apreciação do Tribunal Penal Internacional."
+      ],
+      "gabarito": "A",
+      "comentario": "Os meios de prova levam elementos de convicção aos autos e o destinatário é o juiz. C erra porque fatos notórios, evidentes e presumidos dispensam prova, ainda que relevantes. D inverte a regra (iura novit curia), e E inventa exigência inexistente."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Consultor Legislativo (Câmara dos Deputados)",
+      "tipo": "me",
+      "enunciado": "Sobre a disciplina legal da prova no âmbito processual penal, assinale a afirmativa correta.",
+      "alternativas": [
+        "a) O juiz formará sua convicção pela tarifada apreciação da prova produzida em contraditório judicial.",
+        "b) O juiz não poderá fundamentar a decisão com base exclusiva nos elementos informativos colhidos na investigação, ainda que se trate de provas cautelares, não repetíveis e antecipadas.",
+        "c) Com base no princípio da imparcialidade, o juiz não poderá, em qualquer hipótese, determinar produção probatória sem a concordância expressa das partes.",
+        "d) São inadmissíveis as provas ilícitas obtidas em violação a normas constitucionais ou legais, devendo ser desentranhadas dos autos do processo.",
+        "e) A prova da alegação incumbirá a quem a fizer, podendo o juiz redistribuir o ônus probatório com base na gravidade do fato imputado."
+      ],
+      "gabarito": "D",
+      "comentario": "A alternativa D reproduz o art. 157. A troca livre por tarifada; B ignora a ressalva das provas cautelares, não repetíveis e antecipadas; C contraria o art. 156; E inventa redistribuição do ônus."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Consultor Legislativo (Câmara dos Deputados)",
+      "tipo": "me",
+      "enunciado": "Segundo o vigente Código de Processo Penal, no que diz respeito às provas, avalie as seguintes disposições.\nI. São inadmissíveis as provas derivadas de provas ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por fonte independente.\nII. Somente mediante requerimento das partes e observado o contraditório, o juiz poderá ordenar a produção antecipada de provas.\nIII. O juiz que conhecer do conteúdo da prova declarada inadmissível poderá proferir a sentença.\nEstá correto o que se afirma em",
+      "alternativas": [
+        "a) I, II e III.",
+        "b) I, apenas.",
+        "c) II, apenas.",
+        "d) I e III, apenas.",
+        "e) II e III, apenas."
+      ],
+      "gabarito": "D",
+      "comentario": "I reproduz o art. 157, § 1º. II erra porque o art. 156, I, fala em atuação de ofício. III está correta porque o § 5º do art. 157, que impedia o juiz, foi declarado inconstitucional pelo STF."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Guarda Municipal (Pref. Vitória)",
+      "tipo": "me",
+      "enunciado": "Hermes responde, em juízo, pela suposta prática do crime de roubo circunstanciado. Finda a instrução processual, o Ministério Público apresentou alegações finais, requerendo a condenação do acusado. Por sua vez, a defesa técnica postulou a absolvição do réu, por insuficiência probatória. Ao analisar o feito, o juízo verificou que consta do processo, apenas, os elementos informativos colhidos na investigação, além de provas cautelares, não repetíveis e antecipadas, todas produzidas durante a etapa do inquérito policial.\nNesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que o juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial,",
+      "alternativas": [
+        "a) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas antecipadas. Por outro lado, a decisão judicial pode estar fundamentada em provas cautelares e não repetíveis.",
+        "b) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas cautelares. Por outro lado, a decisão judicial pode estar fundamentada em provas não repetíveis e antecipadas.",
+        "c) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, nem tampouco nas provas cautelares, não repetíveis e antecipadas.",
+        "d) não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+        "e) podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, bem como nas provas cautelares, não repetíveis e antecipadas."
+      ],
+      "gabarito": "D",
+      "comentario": "A letra do art. 155 ressalva as três categorias juntas. As alternativas A e B separam artificialmente as ressalvas; C as exclui; E permite a fundamentação exclusiva no inquérito."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Soldado (PM RJ)",
+      "tipo": "me",
+      "enunciado": "Caio e João, policiais militares, prenderam Tício em flagrante, pela suposta prática do crime de furto qualificado, encaminhando-o à Delegacia de Polícia, onde prestaram depoimento na qualidade de testemunha. Na data designada para a instrução processual, na persecução penal em juízo, os policiais militares não puderam ser ouvidos, por estarem em uma complexa operação policial em andamento. O Ministério Público, então, dispensou a oitiva dos agentes da lei e pediu a condenação do acusado Tício, exclusivamente, com base nos depoimentos prestados, em sede policial, por Caio e João.\nConsiderando as disposições do Código de Processo Penal, é correto afirmar que o juiz:",
+      "alternativas": [
+        "A) não poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, pois o magistrado deve formar a sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas;",
+        "B) não poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, pois o magistrado deve formar a sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação ou em provas cautelares, não repetíveis e antecipadas;",
+        "C) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema do livre convencimento motivado;",
+        "D) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema da íntima convicção;",
+        "E) poderá condenar Tício com base nos depoimentos prestados por Caio e João em sede policial, em razão do sistema da prova tarifada."
+      ],
+      "gabarito": "A",
+      "comentario": "Depoimentos na delegacia são elementos informativos repetíveis, e não provas cautelares ou antecipadas. Por isso não sustentam sozinhos a condenação (art. 155). B erra ao incluir as ressalvas na vedação."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Juiz Substituto (TJ MT)",
+      "tipo": "me",
+      "enunciado": "Em processo por crime de homicídio, o juiz, antes de proferir a decisão de pronúncia, determinou diligência para dirimir dúvida sobre ponto relevante, qual seja, a vinda aos autos do exame de confronto balístico, considerando que o Ministério Público não havia requerido esse exame.\nDiante de tal cenário, é correto afirmar que o juiz:",
+      "alternativas": [
+        "A) poderá requisitar o exame, se com isso concordar previamente o Ministério Público;",
+        "B) não poderá requisitar o exame de ofício, pois houve preclusão no tocante à produção da prova;",
+        "C) poderá requisitar o exame de ofício, pois a diligência se destina a esclarecer aspecto relevante;",
+        "D) não poderá requisitar o exame, pois isso implica quebra de sua imparcialidade;",
+        "E) poderá requisitar o exame, se com isso concordar previamente a defesa técnica do acusado."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 156, II, autoriza diligências de ofício para dirimir dúvida sobre ponto relevante, sem depender da concordância das partes. O STF considera essa atuação pontual compatível com o art. 3º-A."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Advogado (Câmara Municipal de Fortaleza)",
+      "tipo": "me",
+      "enunciado": "Avalie se as disposições a seguir são verdadeiras (V) ou falsas (F).\n( ) Segundo o princípio da íntima convicção, adotado pela legislação processual penal brasileira, o juiz formará seu convencimento pela livre e motivada apreciação da prova produzida nos autos.\n( ) Por força do princípio do contraditório, o juiz pode fundamentar suas decisões exclusivamente com base em provas produzidas durante o curso da ação penal, após oitiva de ambas as partes.\n( ) O juiz não pode fundamentar sua decisão exclusivamente com base em elementos informativos colhidos no curso do inquérito policial, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nAs disposições são, respectivamente,",
+      "alternativas": [
+        "A) V – V – F.",
+        "B) V – V – V.",
+        "C) F – F – F.",
+        "D) F – V – V.",
+        "E) F – F – V."
+      ],
+      "gabarito": "E",
+      "comentario": "A primeira confunde íntima convicção com livre convencimento motivado. A segunda erra porque o juiz pode usar provas cautelares, não repetíveis e antecipadas e elementos de reforço. A terceira é a letra do art. 155."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2016",
+      "cargo": "Analista Processual (MP RJ)",
+      "tipo": "me",
+      "enunciado": "Chega ao conhecimento do Ministério Público e da Polícia Civil que na casa de Tício estava escondido um facão que seria instrumento de crime de homicídio ocorrido no dia anterior, ainda sujo com sangue do autor e da vítima. O Ministério Público entra com pedido de busca e apreensão domiciliar, sendo deferido pelo juiz. Com base nisso, monta operação com a Chefia da Polícia Civil para cumprimento do mandado. Lá chegando, porém, deparam-se com policiais militares, que, sem mandado, aproveitaram que a residência estava vazia e encontraram o facão, que estava em cima da mesa da sala. A Polícia Civil formaliza o cumprimento do mandado e a apreensão do instrumento, oferecendo o Ministério Público denúncia em face de Tício. Em defesa prévia, o acusado alega a ilicitude da prova no que tange ao facão. No caso, é correto afirmar que:",
+      "alternativas": [
+        "A) deve ser reconhecida a ilicitude da prova, já que os policiais ingressaram sem mandado na residência do réu, de modo que deve ser desentranhada dos autos;",
+        "B) a prova é válida, tendo em vista que havia flagrante delito quando os policiais ingressaram na residência de Tício;",
+        "C) deve ser reconhecida a ilicitude da prova, em razão da aplicação da teoria do “Fruto da Árvore Envenenada”;",
+        "D) deve a prova ser mantida nos autos, pois a legislação apenas proíbe que constem dos autos a prova ilícita, mas não a ilegítima;",
+        "E) a prova é válida, aplicando-se a ideia da descoberta inevitável e fonte independente."
+      ],
+      "gabarito": "E",
+      "comentario": "Já havia mandado judicial válido para aquela casa e a equipe da Polícia Civil chegaria ao facão de qualquer forma. Por isso aplicam-se a descoberta inevitável e a fonte independente (art. 157, § 2º)."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Juiz Substituto (TJ RJ)",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta a respeito das provas processuais penais.",
+      "alternativas": [
+        "A) A regulamentação dos meios de prova feita pelo Código de Processo Penal é taxativa, não sendo admitidas provas atípicas ou inominadas.",
+        "B) O Código de Processo Penal não admite, nem mesmo excepcionalmente, a “prova tarifada” como sistema de apreciação da prova.",
+        "C) A teoria dos “frutos da árvore envenenada” está positivada em nossa legislação infraconstitucional.",
+        "D) Fatos axiomáticos são os que dependem de prova."
+      ],
+      "gabarito": "C",
+      "comentario": "A teoria está no art. 157, § 1º, do CPP desde a Lei 11.690/2008. A erra porque o rol é exemplificativo; B porque há resquícios de tarifação (art. 62); D porque fatos axiomáticos dispensam prova."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Promotor (MP ES)",
+      "tipo": "me",
+      "enunciado": "X, funcionário público, foi denunciado por prevaricação. Durante o curso da instrução processual, recebe uma carta confidencial de Y, suposta vítima do crime, que comprova sua inocência. X junta aos autos o referido documento, que deverá ser considerado:",
+      "alternativas": [
+        "A) prova ilícita, tendo em vista que o sigilo de correspondência é inviolável nos termos da Constituição Federal.",
+        "B) prova ilícita, porque fere o princípio do contraditório.",
+        "C) prova lícita, apesar de violar o princípio do contraditório.",
+        "D) prova lícita, tendo em vista que não viola normas constitucionais ou legais.",
+        "E) prova ilícita porque sua utilização fere o princípio constitucional que garante privacidade à vida privada da vítima do crime de prevaricação"
+      ],
+      "gabarito": "D",
+      "comentario": "Quem junta a carta é o próprio destinatário, que a recebeu licitamente. Não há violação de sigilo de correspondência, e o art. 233, parágrafo único, permite ao destinatário exibi-la em defesa de seu direito."
+    },
+    {
+      "banca": "VUNESP (adaptada)",
+      "ano": "2023",
+      "cargo": "Juiz Substituto (TJ RJ)",
+      "tipo": "ce",
+      "enunciado": "A ilicitude da prova pode ser relativizada e o elemento probatório admitido e valorado se a sua falta comprometer a busca da verdade real, tanto em prol da defesa quanto da acusação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A relativização só é admitida pro reo, pela proporcionalidade. Não se aceita prova ilícita em favor da acusação a pretexto de buscar a verdade real."
+    },
+    {
+      "banca": "VUNESP (adaptada)",
+      "ano": "2023",
+      "cargo": "Juiz Substituto (TJ RJ)",
+      "tipo": "ce",
+      "enunciado": "Ainda que não haja autorização judicial, a autoridade policial, ao efetuar a prisão em flagrante, poderá acessar os dados de agendas, contatos, fotos, bem como o inteiro teor de mensagens de texto e áudios do celular do preso, mesmo que relacionada à esfera de sua intimidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O acesso ao conteúdo de mensagens e arquivos do celular sem autorização judicial viola a intimidade e gera prova ilícita, segundo a jurisprudência do STJ citada no curso."
+    },
+    {
+      "banca": "VUNESP (adaptada)",
+      "ano": "2016",
+      "cargo": "Juiz (TJM SP)",
+      "tipo": "ce",
+      "enunciado": "O catálogo de produção de provas no processo penal é taxativo, não se admitindo as provas atípicas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O Brasil não adota o sistema taxativo; provas atípicas são admitidas se lícitas e submetidas ao contraditório."
+    },
+    {
+      "banca": "FCC (adaptada)",
+      "ano": "2021",
+      "cargo": "Defensor Público (DPE GO)",
+      "tipo": "ce",
+      "enunciado": "Inexiste o sistema da íntima convicção do julgador na valoração das provas, em respeito ao princípio constitucional da motivação das decisões.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A íntima convicção existe como exceção no Tribunal do Júri, em que os jurados votam os quesitos sem fundamentar."
+    },
+    {
+      "banca": "FCC (adaptada)",
+      "ano": "2021",
+      "cargo": "Defensor Público (DPE GO)",
+      "tipo": "ce",
+      "enunciado": "O juiz poderá fundamentar sentença condenatória em elementos de prova ilícitos colhidos durante o inquérito policial, desde que corroborados por outras provas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Prova ilícita é inadmissível e deve ser desentranhada (art. 157). Não serve para fundamentar decisão, mesmo corroborada."
+    },
+    {
+      "banca": "FCC (adaptada)",
+      "ano": "2018",
+      "cargo": "Defensor Público (DPE MA)",
+      "tipo": "ce",
+      "enunciado": "A proibição das provas ilícitas é absoluta em nosso ordenamento processual penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Doutrina e jurisprudência admitem, excepcionalmente, a prova ilícita pro reo quando for o único meio de demonstrar a inocência."
+    },
+    {
+      "banca": "FGV (adaptada)",
+      "ano": "2008",
+      "cargo": "Juiz (TJ MS)",
+      "tipo": "ce",
+      "enunciado": "O princípio da vedação de provas ilícitas não é absoluto, sendo admissível que uma prova ilícita seja utilizada quando é a única disponível para a acusação e o crime imputado seja considerado hediondo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A gravidade do crime não autoriza o uso de prova ilícita pela acusação. A única exceção aceita é a utilização em favor do réu."
+    },
+    {
+      "banca": "FGV (adaptada)",
+      "ano": "2008",
+      "cargo": "Oficial de Cartório (TJ RJ)",
+      "tipo": "ce",
+      "enunciado": "São consideradas ilícitas as provas obtidas em violação a normas constitucionais ou legais, devendo ser desentranhadas do processo, mas a ilegalidade não se estende às provas derivadas daquelas, qualquer que seja a hipótese.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Pelo art. 157, § 1º, as derivadas também são inadmissíveis, salvo ausência de nexo causal ou fonte independente."
+    },
+    {
+      "banca": "FGV (adaptada)",
+      "ano": "2008",
+      "cargo": "Oficial de Cartório (TJ RJ)",
+      "tipo": "ce",
+      "enunciado": "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a reprodução literal do art. 155 do CPP."
+    },
+    {
+      "banca": "FGV (adaptada)",
+      "ano": "2012",
+      "cargo": "Delegado de Polícia (PC MA)",
+      "tipo": "ce",
+      "enunciado": "Conferindo efetividade ao princípio de que ninguém é obrigado a produzir prova contra si e ao direito ao silêncio, o Superior Tribunal de Justiça decidiu que o condutor de veículo automotor não é obrigado a se submeter ao teste do bafômetro e que tal recusa não pode implicar consequências penais.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O STJ (REsp 1.111.566, Terceira Seção) aplicou o nemo tenetur se detegere: ninguém é compelido a soprar o bafômetro, e a recusa não gera consequência penal."
+    }
   ],
   "lei": []
 }

@@ -22,8 +22,16 @@
       ],
       "exemplo": "José furtou uma loja arrombando a porta, que foi consertada no dia seguinte. A vítima tinha fotos e um vídeo do arrombamento e duas testemunhas o descreveram. O perito pode elaborar laudo indireto com esse material, e a materialidade da qualificadora fica provada.",
       "juris": [
-        {"t": "STJ, Jurisprudência em Teses, ed. 111, tese 9: a perícia é necessária quando a conduta deixa vestígios, mas o laudo pode ser substituído por outras provas se as evidências desapareceram, o local se tornou impróprio ou as circunstâncias do crime não permitiram a análise técnica.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, AgRg no AREsp 2.350.577/ES (Quinta Turma, 2023): é possível dispensar o exame de corpo de delito quando outros elementos demonstrarem, de forma inequívoca, a materialidade.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 111, tese 9: a perícia é necessária quando a conduta deixa vestígios, mas o laudo pode ser substituído por outras provas se as evidências desapareceram, o local se tornou impróprio ou as circunstâncias do crime não permitiram a análise técnica.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, AgRg no AREsp 2.350.577/ES (Quinta Turma, 2023): é possível dispensar o exame de corpo de delito quando outros elementos demonstrarem, de forma inequívoca, a materialidade.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "Pegadinha clássica: 'a confissão supre o exame'. Só a prova testemunhal (ou outro meio) supre, e apenas quando os vestígios desapareceram. Outra: o delegado pode negar perícia requerida pela vítima? Em regra sim (art. 184), mas nunca o exame de corpo de delito."
     },
@@ -46,7 +54,11 @@
       ],
       "exemplo": "Em comarca sem perito oficial, o juiz nomeia dois engenheiros idôneos, diplomados, para periciar um incêndio. Os dois assinam o laudo e prestam compromisso. Se só um fosse nomeado, o exame seria nulo.",
       "juris": [
-        {"t": "STF, Súmula 361: no processo penal, é nulo o exame realizado por um só perito, considerando-se impedido o que tiver funcionado, anteriormente, na diligência de apreensão. (Aplicação restrita aos peritos não oficiais.)", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "divergencia"}
+        {
+          "t": "STF, Súmula 361: no processo penal, é nulo o exame realizado por um só perito, considerando-se impedido o que tiver funcionado, anteriormente, na diligência de apreensão. (Aplicação restrita aos peritos não oficiais.)",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "divergencia"
+        }
       ],
       "atencao": "A banca costuma dizer que 'o exame exige dois peritos' (errado se oficial) ou que 'o perito oficial deve ter formação na área' (errado: basta o diploma superior). Dois peritos só na falta do oficial."
     },
@@ -115,7 +127,11 @@
       ],
       "exemplo": "A vítima de agressão foi examinada logo após o fato e o laudo foi inconclusivo sobre o tempo de incapacidade. A autoridade determina exame complementar a partir do 31º dia; se a vítima não comparecer, o MP pode provar a incapacidade por testemunhas e, se não houver prova, a lesão será desclassificada para leve.",
       "juris": [
-        {"t": "Entendimento do material do curso: a falta de perícia para a lesão grave por incapacidade acima de 30 dias leva, em regra, à desclassificação para lesão leve, salvo se a prova testemunhal supri-la.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "Entendimento do material do curso: a falta de perícia para a lesão grave por incapacidade acima de 30 dias leva, em regra, à desclassificação para lesão leve, salvo se a prova testemunhal supri-la.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "Pegadinha: 'autópsia só até 6 horas após o óbito' (errado, é pelo menos 6 horas depois). Outra: a exumação sem ordem e sem as formalidades legais gera prova ilegal."
     },
@@ -140,13 +156,41 @@
       ],
       "exemplo": "A vítima de um roubo narra a arma de fogo e duas testemunhas confirmam; a arma nunca foi encontrada. A majorante pode ser reconhecida mesmo sem perícia. Se o réu afirmar que a arma era de brinquedo, ele deverá provar essa alegação.",
       "juris": [
-        {"t": "STJ, Jurisprudência em Teses, ed. 111, tese 12: é prescindível a apreensão e a perícia de arma de fogo para a majorante do art. 157, § 2º-A, I, do CP, quando evidenciado o emprego por outros meios de prova.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Jurisprudência em Teses, ed. 111, tese 7: cabe à defesa o ônus de demonstrar que a arma usada para intimidar a vítima é desprovida de potencial lesivo.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Jurisprudência em Teses, ed. 111, teses 10 e 11: laudo toxicológico definitivo é imprescindível ao tráfico; excepcionalmente, o laudo de constatação provisório comprova a materialidade se tiver certeza idêntica e for de perito oficial.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Jurisprudência em Teses, ed. 47, tese 12: o reconhecimento das qualificadoras de escalada e rompimento de obstáculo (CP, art. 155, § 4º, I e II) exige exame pericial, salvo inexistência ou desaparecimento de vestígios ou circunstâncias que impeçam o laudo.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Jurisprudência em Teses, ed. 151, tese 10: na vulnerabilidade por enfermidade ou deficiência mental (CP, art. 217-A, § 1º), o juiz não está vinculado a laudo pericial, desde que fundamente.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Jurisprudência em Teses, ed. 111, tese 8: é desnecessária perícia para identificar voz captada em interceptação telefônica, salvo dúvida plausível.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, Informativo 896 (2026): admite-se mitigar a exigência de perícia, além do desaparecimento dos vestígios, quando o conjunto probatório, confiável e convergente, demonstrar de forma cabal a materialidade, e a perícia seria meramente confirmatória. Tese noticiada no material de estudo; confira o acórdão.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 111, tese 12: é prescindível a apreensão e a perícia de arma de fogo para a majorante do art. 157, § 2º-A, I, do CP, quando evidenciado o emprego por outros meios de prova.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 111, tese 7: cabe à defesa o ônus de demonstrar que a arma usada para intimidar a vítima é desprovida de potencial lesivo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 111, teses 10 e 11: laudo toxicológico definitivo é imprescindível ao tráfico; excepcionalmente, o laudo de constatação provisório comprova a materialidade se tiver certeza idêntica e for de perito oficial.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 47, tese 12: o reconhecimento das qualificadoras de escalada e rompimento de obstáculo (CP, art. 155, § 4º, I e II) exige exame pericial, salvo inexistência ou desaparecimento de vestígios ou circunstâncias que impeçam o laudo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 151, tese 10: na vulnerabilidade por enfermidade ou deficiência mental (CP, art. 217-A, § 1º), o juiz não está vinculado a laudo pericial, desde que fundamente.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses, ed. 111, tese 8: é desnecessária perícia para identificar voz captada em interceptação telefônica, salvo dúvida plausível.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Informativo 896 (2026): admite-se mitigar a exigência de perícia, além do desaparecimento dos vestígios, quando o conjunto probatório, confiável e convergente, demonstrar de forma cabal a materialidade, e a perícia seria meramente confirmatória. Tese noticiada no material de estudo; confira o acórdão.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "'A perícia na arma é sempre indispensável no roubo majorado' é errado. E 'o laudo provisório nunca serve no tráfico' também é errado (exceção de certeza idêntica e perito oficial)."
     },
@@ -236,9 +280,21 @@
       ],
       "exemplo": "A polícia apreende um celular e o agente faz, na hora, a cópia espelhada com cálculo do hash, registrando tudo. A defesa alega quebra da cadeia de custódia porque não havia perito. O argumento tende a ser rejeitado, pois a integridade é auditável pelo hash.",
       "juris": [
-        {"t": "STJ, AgRg no HC 818.830/PE (Sexta Turma, j. 23/10/2023): a quebra da cadeia de custódia não gera nulidade do processo por si só, mas pode levar à imprestabilidade da prova; cabe ao juiz avaliar a confiabilidade.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"},
-        {"t": "STJ, Inq 1.674/DF (Informativo 891, 2026): o espelhamento com função hash garante integridade e auditabilidade da prova digital, e o agente policial pode fazer verificação e coleta preliminar de dados em celular no cumprimento de mandado, sem perito imediato. Tese noticiada no material de estudo; confira.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"},
-        {"t": "STJ, AgRg no HC 1.014.212/ES (Informativo 878, 2026): havendo dúvida razoável sobre a integridade e a autenticidade da prova digital, é necessária perícia. Tese noticiada no material de estudo; confira.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "STJ, AgRg no HC 818.830/PE (Sexta Turma, j. 23/10/2023): a quebra da cadeia de custódia não gera nulidade do processo por si só, mas pode levar à imprestabilidade da prova; cabe ao juiz avaliar a confiabilidade.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, Inq 1.674/DF (Informativo 891, 2026): o espelhamento com função hash garante integridade e auditabilidade da prova digital, e o agente policial pode fazer verificação e coleta preliminar de dados em celular no cumprimento de mandado, sem perito imediato. Tese noticiada no material de estudo; confira.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, AgRg no HC 1.014.212/ES (Informativo 878, 2026): havendo dúvida razoável sobre a integridade e a autenticidade da prova digital, é necessária perícia. Tese noticiada no material de estudo; confira.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "'A quebra da cadeia de custódia anula o processo' é errado. A resposta correta é: não há nulidade automática, o juiz avalia a confiabilidade e a prova pode ser considerada imprestável ou ter menos peso."
     },
@@ -259,131 +315,907 @@
       ],
       "exemplo": "Em um júri por morte em queda de apartamento, a acusação junta laudo de autópsia psicológica. A defesa pode contestar a cientificidade por meio de assistente técnico, e os jurados decidem quanto ao valor.",
       "juris": [
-        {"t": "STJ, HC 740.431/DF (Sexta Turma, j. 13/9/2022, Min. Rogerio Schietti): admitiu a autópsia psicológica como prova atípica no caso, ressaltando a ausência de padronização científica e a necessidade de contraditório sobre o laudo.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, HC 740.431/DF (Sexta Turma, j. 13/9/2022, Min. Rogerio Schietti): admitiu a autópsia psicológica como prova atípica no caso, ressaltando a ausência de padronização científica e a necessidade de contraditório sobre o laudo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "Se a banca disser que 'o acusado deve fornecer padrão gráfico sob pena de desobediência', está errado: o réu não é obrigado a escrever nada."
+    },
+    {
+      "titulo": "K. Corpo de delito e cadeia de custódia: exemplos",
+      "texto": [
+        "O exame de corpo de delito é obrigatório nas infrações que deixam vestígios (CPP, art. 158). A cadeia de custódia é o conjunto de procedimentos para garantir a idoneidade do vestígio, do local à análise (arts. 158-A a 158-F, incluídos pela Lei 13.964/2019)."
+      ],
+      "itens": [
+        "Exame de corpo de delito em lesão corporal: laudo do IML.",
+        "Cadeia de custódia: registro de cada pessoa que manuseou um celular apreendido.",
+        "Quebra da cadeia: o vestígio foi manuseado sem registro, comprometendo a prova."
+      ],
+      "exemplo": "Arma apreendida sem registro de quem a manuseou pode ter a prova questionada por quebra da cadeia de custódia.",
+      "atencao": "Pegadinha: a confissão não supre o exame de corpo de delito (CPP, art. 158)."
     }
   ],
   "mnem": [
-    {"sigla": "REI FICA TREPAD O", "significado": "As dez etapas da cadeia de custódia (art. 158-B), na ordem: REconhecimento, Isolamento, FIxação, Coleta, Acondicionamento, TRansporte, REcebimento, Processamento, Armazenamento, Descarte."},
-    {"sigla": "Confissão não supre perícia", "significado": "Se o crime deixa vestígios, o exame é indispensável; sumindo os vestígios, a prova testemunhal pode suprir (macete do NEXO)."},
-    {"sigla": "Local isolado", "significado": "Entrar em local isolado e remover vestígio sem liberação do perito é fraude processual (macete do NEXO)."}
+    {
+      "sigla": "REI FICA TREPAD O",
+      "significado": "As dez etapas da cadeia de custódia (art. 158-B), na ordem: REconhecimento, Isolamento, FIxação, Coleta, Acondicionamento, TRansporte, REcebimento, Processamento, Armazenamento, Descarte."
+    },
+    {
+      "sigla": "Confissão não supre perícia",
+      "significado": "Se o crime deixa vestígios, o exame é indispensável; sumindo os vestígios, a prova testemunhal pode suprir (macete do NEXO)."
+    },
+    {
+      "sigla": "Local isolado",
+      "significado": "Entrar em local isolado e remover vestígio sem liberação do perito é fraude processual (macete do NEXO)."
+    }
   ],
   "quadros": [
-    {"titulo": "Exame direto × indireto", "cor": "azul", "linhas": ["Direto: o perito examina o [[vestígio]] diretamente", "Indireto: conclusão com base em informações [[verossímeis]]", "Cabe o indireto quando o vestígio [[desapareceu]]", "Fontes do indireto: fotos, vídeos, prontuários, relatos", "A confissão do acusado [[não supre]] nenhum dos dois"], "caiEmProva": "A banca diz que a confissão supre o exame de corpo de delito: errado (art. 158)."},
-    {"titulo": "Quem periciar (art. 159)", "cor": "verde", "linhas": ["Perito oficial: [[um só]], com diploma superior", "Na falta: [[dois]] não oficiais idôneos, com diploma superior", "Não oficiais prestam [[compromisso]]", "Diploma na área específica: [[preferencialmente]]", "Partes não intervêm na [[nomeação]] (art. 276)", "Súmula 361 do STF: só para os [[não oficiais]]"], "caiEmProva": "Dizer que o exame exige dois peritos oficiais ou formação na área específica é erro."},
-    {"titulo": "Prazos e números", "cor": "laranja", "linhas": ["Laudo: [[10 dias]], prorrogável (art. 160)", "Quesitos e esclarecimentos: antecedência mínima de [[10 dias]]", "Autópsia: pelo menos [[6 horas]] após o óbito", "Lesão grave por afastamento: complementar após [[30 dias]]", "Perito dissidente: terceiro; se divergir de ambos, [[novo exame]]"], "caiEmProva": "A banca troca 10 dias por 5 ou 15, ou diz 'até 6 horas' para a autópsia."},
-    {"titulo": "As dez etapas da cadeia de custódia", "cor": "vermelho", "linhas": ["1 [[Reconhecimento]] e 2 [[Isolamento]]", "3 [[Fixação]] (descrição, foto, croqui)", "4 [[Coleta]] e 5 [[Acondicionamento]]", "6 [[Transporte]] e 7 [[Recebimento]]", "8 [[Processamento]] (exame pericial)", "9 [[Armazenamento]] e 10 [[Descarte]]", "Mnemônico: REI FICA TREPAD O"], "caiEmProva": "A banca descreve um ato e pede o nome da etapa: fixação é descrição, processamento é o exame."},
-    {"titulo": "Perícia exigida × dispensável", "cor": "roxo", "linhas": ["Roubo com arma: perícia da arma [[dispensável]]", "Alegação de simulacro: ônus da [[defesa]]", "Tráfico: laudo [[definitivo]] em regra imprescindível", "Furto com rompimento: perícia em regra [[exigida]]", "Estupro de vulnerável (doença mental): [[sem]] laudo, com fundamentação", "Violência doméstica: exame [[dispensável]] com outras provas"], "caiEmProva": "A pergunta é crime a crime: arma no roubo não exige perícia; rompimento no furto, a princípio, exige."},
-    {"titulo": "Perito × assistente técnico", "cor": "azul", "linhas": ["Perito: nomeado pela [[autoridade]]", "Perito: [[imparcial]]", "Assistente técnico: indicado pela [[parte]]", "Assistente: [[parcial]], defende quem o indicou", "Atua após a [[admissão pelo juiz]] e após o laudo", "Pode dar parecer ou ser inquirido em [[audiência]]"], "caiEmProva": "O assistente técnico atua antes do laudo ou é nomeado pelo juiz: errado."},
-    {"titulo": "Local de crime", "cor": "vermelho", "linhas": ["Autoridade: evitar alteração do [[estado das coisas]]", "Base legal: art. 6º, I e art. [[169]]", "Alterações são registradas no [[laudo]]", "Início da cadeia: [[preservação do local]]", "Entrar em local isolado e remover vestígio: [[fraude processual]]", "CP, art. 347: pena em [[dobro]] se processo penal, ainda que não iniciado"], "caiEmProva": "A remoção de vestígio em local isolado é fraude processual, e a cadeia começa na preservação."},
-    {"titulo": "Acondicionamento e central de custódia", "cor": "laranja", "linhas": ["Recipiente selado com [[lacre numerado]]", "Abre o recipiente: perito da análise ou pessoa [[autorizada]], motivadamente", "Lacre rompido vai dentro do [[novo recipiente]]", "Registro na [[ficha de acompanhamento]]", "Todo Instituto de Criminalística tem [[central de custódia]]", "Após a perícia, material [[volta]] e permanece lá"], "caiEmProva": "A banca diz que o lacre rompido é descartado ou que o recipiente é aberto por qualquer agente."},
-    {"titulo": "Quebra da cadeia de custódia", "cor": "roxo", "linhas": ["Nulidade automática do processo? [[Não]]", "Pode gerar [[imprestabilidade]] da prova", "Quem avalia: o [[juiz]], no caso concreto", "Prova digital: espelhamento e [[hash]]", "Dúvida razoável: [[perícia]] complementar", "Sem registro documental: prova digital [[inadmissível]]"], "caiEmProva": "A banca afirma que toda quebra anula o processo: errado, o juiz avalia a confiabilidade."},
-    {"titulo": "Exame complementar e regras de lesão corporal", "cor": "verde", "linhas": ["Primeiro exame incompleto: [[exame complementar]]", "Determinado de ofício ou a requerimento de MP, ofendido, acusado ou [[defensor]]", "Peritos têm o [[auto anterior]] em mãos", "Para lesão grave (mais de 30 dias): feito logo após os [[30 dias]]", "Falta do complementar: suprida por [[prova testemunhal]]"], "caiEmProva": "A banca diz que a falta do complementar não pode ser suprida: errado (art. 168, § 3º)."}
+    {
+      "titulo": "Exame direto × indireto",
+      "cor": "azul",
+      "linhas": [
+        "Direto: o perito examina o [[vestígio]] diretamente",
+        "Indireto: conclusão com base em informações [[verossímeis]]",
+        "Cabe o indireto quando o vestígio [[desapareceu]]",
+        "Fontes do indireto: fotos, vídeos, prontuários, relatos",
+        "A confissão do acusado [[não supre]] nenhum dos dois"
+      ],
+      "caiEmProva": "A banca diz que a confissão supre o exame de corpo de delito: errado (art. 158)."
+    },
+    {
+      "titulo": "Quem periciar (art. 159)",
+      "cor": "verde",
+      "linhas": [
+        "Perito oficial: [[um só]], com diploma superior",
+        "Na falta: [[dois]] não oficiais idôneos, com diploma superior",
+        "Não oficiais prestam [[compromisso]]",
+        "Diploma na área específica: [[preferencialmente]]",
+        "Partes não intervêm na [[nomeação]] (art. 276)",
+        "Súmula 361 do STF: só para os [[não oficiais]]"
+      ],
+      "caiEmProva": "Dizer que o exame exige dois peritos oficiais ou formação na área específica é erro."
+    },
+    {
+      "titulo": "Prazos e números",
+      "cor": "laranja",
+      "linhas": [
+        "Laudo: [[10 dias]], prorrogável (art. 160)",
+        "Quesitos e esclarecimentos: antecedência mínima de [[10 dias]]",
+        "Autópsia: pelo menos [[6 horas]] após o óbito",
+        "Lesão grave por afastamento: complementar após [[30 dias]]",
+        "Perito dissidente: terceiro; se divergir de ambos, [[novo exame]]"
+      ],
+      "caiEmProva": "A banca troca 10 dias por 5 ou 15, ou diz 'até 6 horas' para a autópsia."
+    },
+    {
+      "titulo": "As dez etapas da cadeia de custódia",
+      "cor": "vermelho",
+      "linhas": [
+        "1 [[Reconhecimento]] e 2 [[Isolamento]]",
+        "3 [[Fixação]] (descrição, foto, croqui)",
+        "4 [[Coleta]] e 5 [[Acondicionamento]]",
+        "6 [[Transporte]] e 7 [[Recebimento]]",
+        "8 [[Processamento]] (exame pericial)",
+        "9 [[Armazenamento]] e 10 [[Descarte]]",
+        "Mnemônico: REI FICA TREPAD O"
+      ],
+      "caiEmProva": "A banca descreve um ato e pede o nome da etapa: fixação é descrição, processamento é o exame."
+    },
+    {
+      "titulo": "Perícia exigida × dispensável",
+      "cor": "roxo",
+      "linhas": [
+        "Roubo com arma: perícia da arma [[dispensável]]",
+        "Alegação de simulacro: ônus da [[defesa]]",
+        "Tráfico: laudo [[definitivo]] em regra imprescindível",
+        "Furto com rompimento: perícia em regra [[exigida]]",
+        "Estupro de vulnerável (doença mental): [[sem]] laudo, com fundamentação",
+        "Violência doméstica: exame [[dispensável]] com outras provas"
+      ],
+      "caiEmProva": "A pergunta é crime a crime: arma no roubo não exige perícia; rompimento no furto, a princípio, exige."
+    },
+    {
+      "titulo": "Perito × assistente técnico",
+      "cor": "azul",
+      "linhas": [
+        "Perito: nomeado pela [[autoridade]]",
+        "Perito: [[imparcial]]",
+        "Assistente técnico: indicado pela [[parte]]",
+        "Assistente: [[parcial]], defende quem o indicou",
+        "Atua após a [[admissão pelo juiz]] e após o laudo",
+        "Pode dar parecer ou ser inquirido em [[audiência]]"
+      ],
+      "caiEmProva": "O assistente técnico atua antes do laudo ou é nomeado pelo juiz: errado."
+    },
+    {
+      "titulo": "Local de crime",
+      "cor": "vermelho",
+      "linhas": [
+        "Autoridade: evitar alteração do [[estado das coisas]]",
+        "Base legal: art. 6º, I e art. [[169]]",
+        "Alterações são registradas no [[laudo]]",
+        "Início da cadeia: [[preservação do local]]",
+        "Entrar em local isolado e remover vestígio: [[fraude processual]]",
+        "CP, art. 347: pena em [[dobro]] se processo penal, ainda que não iniciado"
+      ],
+      "caiEmProva": "A remoção de vestígio em local isolado é fraude processual, e a cadeia começa na preservação."
+    },
+    {
+      "titulo": "Acondicionamento e central de custódia",
+      "cor": "laranja",
+      "linhas": [
+        "Recipiente selado com [[lacre numerado]]",
+        "Abre o recipiente: perito da análise ou pessoa [[autorizada]], motivadamente",
+        "Lacre rompido vai dentro do [[novo recipiente]]",
+        "Registro na [[ficha de acompanhamento]]",
+        "Todo Instituto de Criminalística tem [[central de custódia]]",
+        "Após a perícia, material [[volta]] e permanece lá"
+      ],
+      "caiEmProva": "A banca diz que o lacre rompido é descartado ou que o recipiente é aberto por qualquer agente."
+    },
+    {
+      "titulo": "Quebra da cadeia de custódia",
+      "cor": "roxo",
+      "linhas": [
+        "Nulidade automática do processo? [[Não]]",
+        "Pode gerar [[imprestabilidade]] da prova",
+        "Quem avalia: o [[juiz]], no caso concreto",
+        "Prova digital: espelhamento e [[hash]]",
+        "Dúvida razoável: [[perícia]] complementar",
+        "Sem registro documental: prova digital [[inadmissível]]"
+      ],
+      "caiEmProva": "A banca afirma que toda quebra anula o processo: errado, o juiz avalia a confiabilidade."
+    },
+    {
+      "titulo": "Exame complementar e regras de lesão corporal",
+      "cor": "verde",
+      "linhas": [
+        "Primeiro exame incompleto: [[exame complementar]]",
+        "Determinado de ofício ou a requerimento de MP, ofendido, acusado ou [[defensor]]",
+        "Peritos têm o [[auto anterior]] em mãos",
+        "Para lesão grave (mais de 30 dias): feito logo após os [[30 dias]]",
+        "Falta do complementar: suprida por [[prova testemunhal]]"
+      ],
+      "caiEmProva": "A banca diz que a falta do complementar não pode ser suprida: errado (art. 168, § 3º)."
+    }
   ],
   "prova": [
-    {"ponto": "Art. 158: indispensabilidade e confissão", "banca": "Ambas", "como": "Dá um caso de crime com vestígios e confissão do réu sem perícia; a resposta é que a confissão não supre, salvo desaparecimento dos vestígios (art. 167)."},
-    {"ponto": "Exame direto × indireto", "banca": "Cebraspe", "como": "Descreve o perito analisando fotos e relatos e pergunta qual a espécie; a pegadinha é dizer que é exame inválido."},
-    {"ponto": "Quem realiza a perícia (art. 159)", "banca": "Ambas", "como": "Troca o número de peritos (dois oficiais) ou exige diploma na área; certo: um oficial com diploma superior, ou dois não oficiais na falta."},
-    {"ponto": "Assistente técnico e quesitos", "banca": "AOCP", "como": "Pergunta quando o assistente técnico atua e quem pode indicá-lo; pegadinha: antes do laudo ou nomeado pelo juiz."},
-    {"ponto": "Prazo do laudo e prazo de 10 dias para quesitos", "banca": "AOCP", "como": "Troca 10 dias por 5 ou 15 e esquece a prorrogação excepcional."},
-    {"ponto": "Valoração do laudo (art. 182)", "banca": "Ambas", "como": "Afirma que o juiz está vinculado ao laudo oficial; certo é o sistema liberatório."},
-    {"ponto": "Divergência entre peritos (art. 180)", "banca": "AOCP", "como": "Pede a sequência: consignar, terceiro perito, novo exame; erra ao dizer que prevalece o oficial."},
-    {"ponto": "Autópsia e regras especiais", "banca": "AOCP", "como": "Troca 'pelo menos 6 horas' por 'até 6 horas' ou diz que sempre exige exame interno."},
-    {"ponto": "Exame complementar na lesão grave", "banca": "Cebraspe", "como": "Prazo de 30 dias e possibilidade de suprir por testemunha."},
-    {"ponto": "Perícia dispensável por crime (arma, drogas, rompimento)", "banca": "Cebraspe", "como": "Caso concreto em que a arma não foi apreendida ou o laudo definitivo falta; avalia a posição do STJ para cada tipo."},
-    {"ponto": "Definição de cadeia de custódia e início", "banca": "Ambas", "como": "Pede o conceito literal do art. 158-A ou o marco inicial: preservação do local ou detecção do vestígio."},
-    {"ponto": "As dez etapas (art. 158-B)", "banca": "Ambas", "como": "Descreve um ato e pede o nome da etapa (reconhecimento, fixação, acondicionamento); às vezes inclui etapa inexistente."},
-    {"ponto": "Agente que reconhece o vestígio", "banca": "Cebraspe", "como": "Afirma que só o perito responde pela preservação; a lei atribui ao agente que reconheceu o elemento."},
-    {"ponto": "Local isolado e fraude processual", "banca": "Ambas", "como": "Policial remove objeto antes da liberação do perito; resposta: art. 158-C, § 2º e fraude processual."},
-    {"ponto": "Quebra da cadeia de custódia", "banca": "Cebraspe", "como": "Diz que a quebra anula o processo automaticamente; certo é a análise de confiabilidade pelo juiz."},
-    {"ponto": "Acondicionamento e central de custódia", "banca": "AOCP", "como": "Detalhes do lacre numerado, abertura pelo perito e retorno do material à central."},
-    {"ponto": "Prova digital, espelhamento e hash", "banca": "Cebraspe", "como": "Pergunta se é válida a coleta no celular sem perito imediato; atenção à exigência de registro e de perícia em caso de dúvida."}
+    {
+      "ponto": "Art. 158: indispensabilidade e confissão",
+      "banca": "Ambas",
+      "como": "Dá um caso de crime com vestígios e confissão do réu sem perícia; a resposta é que a confissão não supre, salvo desaparecimento dos vestígios (art. 167)."
+    },
+    {
+      "ponto": "Exame direto × indireto",
+      "banca": "Cebraspe",
+      "como": "Descreve o perito analisando fotos e relatos e pergunta qual a espécie; a pegadinha é dizer que é exame inválido."
+    },
+    {
+      "ponto": "Quem realiza a perícia (art. 159)",
+      "banca": "Ambas",
+      "como": "Troca o número de peritos (dois oficiais) ou exige diploma na área; certo: um oficial com diploma superior, ou dois não oficiais na falta."
+    },
+    {
+      "ponto": "Assistente técnico e quesitos",
+      "banca": "AOCP",
+      "como": "Pergunta quando o assistente técnico atua e quem pode indicá-lo; pegadinha: antes do laudo ou nomeado pelo juiz."
+    },
+    {
+      "ponto": "Prazo do laudo e prazo de 10 dias para quesitos",
+      "banca": "AOCP",
+      "como": "Troca 10 dias por 5 ou 15 e esquece a prorrogação excepcional."
+    },
+    {
+      "ponto": "Valoração do laudo (art. 182)",
+      "banca": "Ambas",
+      "como": "Afirma que o juiz está vinculado ao laudo oficial; certo é o sistema liberatório."
+    },
+    {
+      "ponto": "Divergência entre peritos (art. 180)",
+      "banca": "AOCP",
+      "como": "Pede a sequência: consignar, terceiro perito, novo exame; erra ao dizer que prevalece o oficial."
+    },
+    {
+      "ponto": "Autópsia e regras especiais",
+      "banca": "AOCP",
+      "como": "Troca 'pelo menos 6 horas' por 'até 6 horas' ou diz que sempre exige exame interno."
+    },
+    {
+      "ponto": "Exame complementar na lesão grave",
+      "banca": "Cebraspe",
+      "como": "Prazo de 30 dias e possibilidade de suprir por testemunha."
+    },
+    {
+      "ponto": "Perícia dispensável por crime (arma, drogas, rompimento)",
+      "banca": "Cebraspe",
+      "como": "Caso concreto em que a arma não foi apreendida ou o laudo definitivo falta; avalia a posição do STJ para cada tipo."
+    },
+    {
+      "ponto": "Definição de cadeia de custódia e início",
+      "banca": "Ambas",
+      "como": "Pede o conceito literal do art. 158-A ou o marco inicial: preservação do local ou detecção do vestígio."
+    },
+    {
+      "ponto": "As dez etapas (art. 158-B)",
+      "banca": "Ambas",
+      "como": "Descreve um ato e pede o nome da etapa (reconhecimento, fixação, acondicionamento); às vezes inclui etapa inexistente."
+    },
+    {
+      "ponto": "Agente que reconhece o vestígio",
+      "banca": "Cebraspe",
+      "como": "Afirma que só o perito responde pela preservação; a lei atribui ao agente que reconheceu o elemento."
+    },
+    {
+      "ponto": "Local isolado e fraude processual",
+      "banca": "Ambas",
+      "como": "Policial remove objeto antes da liberação do perito; resposta: art. 158-C, § 2º e fraude processual."
+    },
+    {
+      "ponto": "Quebra da cadeia de custódia",
+      "banca": "Cebraspe",
+      "como": "Diz que a quebra anula o processo automaticamente; certo é a análise de confiabilidade pelo juiz."
+    },
+    {
+      "ponto": "Acondicionamento e central de custódia",
+      "banca": "AOCP",
+      "como": "Detalhes do lacre numerado, abertura pelo perito e retorno do material à central."
+    },
+    {
+      "ponto": "Prova digital, espelhamento e hash",
+      "banca": "Cebraspe",
+      "como": "Pergunta se é válida a coleta no celular sem perito imediato; atenção à exigência de registro e de perícia em caso de dúvida."
+    }
   ],
   "flash": [
-    {"f": "Exame de corpo de delito é feito sobre o quê e para provar o quê?", "v": "Sobre os vestígios deixados pela infração, para provar a materialidade."},
-    {"f": "Diferença entre exame de corpo de delito direto e indireto.", "v": "Direto: o perito examina o vestígio. Indireto: conclui com base em informações verossímeis (fotos, vídeos, relatos), quando o vestígio não existe mais."},
-    {"f": "O réu confessa um furto qualificado por arrombamento, os vestígios existem e não houve perícia. Pode haver condenação?", "v": "Não pela qualificadora. A confissão não supre o exame de corpo de delito (art. 158)."},
-    {"f": "Os vestígios do arrombamento sumiram. Como provar a materialidade?", "v": "A prova testemunhal pode suprir a falta (art. 167), assim como outros meios idôneos, como fotos e vídeos."},
-    {"f": "Art. 184: a autoridade pode negar perícia requerida pelas partes?", "v": "Sim, se desnecessária, salvo o exame de corpo de delito, que não pode ser indeferido."},
-    {"f": "Quem determina o exame de corpo de delito no inquérito e quem determina no processo?", "v": "No inquérito, o delegado (art. 6º, VII). No processo, o juiz."},
-    {"f": "Prioridade na realização do exame (art. 158, parágrafo único): para quais crimes?", "v": "Violência doméstica e familiar contra a mulher; violência contra criança, adolescente, idoso ou pessoa com deficiência (Lei 13.721/2018)."},
-    {"f": "Violência contra idoso precisa ser doméstica para ter prioridade no exame?", "v": "Não. Só a violência contra a mulher precisa ser doméstica e familiar para a prioridade."},
-    {"f": "Lesão leve em juizado: o exame é indispensável?", "v": "Pode ser dispensado se a denúncia vier com boletim médico ou prova equivalente (Lei 9.099/95, art. 77, § 1º)."},
-    {"f": "Quantos peritos oficiais são necessários para o exame?", "v": "Um, com diploma de curso superior (art. 159, caput)."},
-    {"f": "Na falta de perito oficial, quem faz o exame?", "v": "Duas pessoas idôneas com diploma superior, preferencialmente na área, com compromisso (art. 159, §§ 1º e 2º)."},
-    {"f": "Perito oficial presta compromisso? E o não oficial?", "v": "O não oficial presta compromisso de bem e fielmente desempenhar o encargo; o oficial não precisa."},
-    {"f": "As partes podem escolher o perito oficial?", "v": "Não. As partes não intervêm na nomeação (art. 276)."},
-    {"f": "Súmula 361 do STF exige dois peritos. Ainda se aplica?", "v": "Perdeu aplicação: hoje basta um perito oficial; só vale para os peritos não oficiais."},
-    {"f": "Perito do laudo de constatação de droga pode fazer o laudo definitivo?", "v": "Sim. Lei 11.343/2006, art. 50, § 2º: ele não fica impedido."},
-    {"f": "Quem pode formular quesitos e indicar assistente técnico?", "v": "MP, assistente de acusação, ofendido, querelante e acusado (art. 159, § 3º)."},
-    {"f": "Quando o assistente técnico passa a atuar?", "v": "A partir da admissão pelo juiz e após a conclusão do laudo pelos peritos oficiais (art. 159, § 4º)."},
-    {"f": "Antecedência mínima para a intimação do perito com quesitos e esclarecimentos?", "v": "10 dias (art. 159, § 5º, I)."},
-    {"f": "Perícia complexa em duas áreas: quantos peritos e assistentes?", "v": "Pode haver mais de um perito oficial, e cada parte pode indicar mais de um assistente técnico (art. 159, § 7º)."},
-    {"f": "Prazo do laudo pericial e prorrogação.", "v": "10 dias, prorrogável em casos excepcionais, a requerimento dos peritos (art. 160, parágrafo único)."},
-    {"f": "Os peritos divergem entre si. O que faz a autoridade?", "v": "Consigna as respostas ou recebe laudos separados, nomeia um terceiro; se ele divergir de ambos, pode mandar fazer novo exame por outros peritos (art. 180)."},
-    {"f": "O perito concluiu pelo arrombamento, mas as testemunhas desmentem. O juiz pode afastar a qualificadora?", "v": "Sim. O juiz não fica adstrito ao laudo (art. 182): sistema liberatório."},
-    {"f": "Autópsia: quando pode ser feita?", "v": "Pelo menos 6 horas depois do óbito, salvo evidência dos sinais de morte, declarada no auto (art. 162)."},
-    {"f": "Lesão corporal grave por afastamento por mais de 30 dias: quando é feito o exame complementar?", "v": "Logo que decorra o prazo de 30 dias, contado da data do crime (art. 168, § 2º)."},
-    {"f": "A falta do exame complementar pode ser suprida por testemunhas?", "v": "Sim (art. 168, § 3º)."},
-    {"f": "O roubo foi praticado com arma que não foi apreendida. A majorante cai por falta de perícia?", "v": "Não. A perícia é prescindível se o emprego da arma for provado por outros meios (STJ, JT 111, tese 12)."},
-    {"f": "O réu diz que a arma era de brinquedo. Quem prova?", "v": "A defesa. Cabe a ela o ônus de demonstrar que a arma era desprovida de potencial lesivo (STJ, JT 111, tese 7)."},
-    {"f": "Laudo provisório de droga basta para provar a materialidade do tráfico?", "v": "Em regra não, é necessário o definitivo. Excepcionalmente basta o provisório de perito oficial com certeza idêntica (STJ, JT 111, teses 10 e 11)."},
-    {"f": "Furto com rompimento de obstáculo: a perícia é exigida?", "v": "A princípio sim, salvo desaparecimento dos vestígios ou circunstâncias que impeçam o laudo (STJ, JT 47, tese 12)."},
-    {"f": "Estupro de vulnerável por doença mental da vítima exige laudo?", "v": "Não necessariamente: o juiz pode reconhecer a vulnerabilidade com decisão fundamentada (STJ, JT 151, tese 10)."},
-    {"f": "O acusado precisa escrever para o exame de escritos (art. 174)?", "v": "Não. Pelo nemo tenetur se detegere, ele não é obrigado a fornecer padrões gráficos."},
-    {"f": "Cadeia de custódia: conceito e período abrangido.", "v": "Procedimentos para manter e documentar a história cronológica do vestígio, do reconhecimento até o descarte (art. 158-A)."},
-    {"f": "Quando se inicia a cadeia de custódia?", "v": "Com a preservação do local de crime ou com procedimentos policiais ou periciais em que seja detectado o vestígio (art. 158-A, § 1º)."},
-    {"f": "Um policial vê uma cápsula na cena e reconhece seu potencial para a perícia. Quem responde pela preservação?", "v": "O próprio agente que reconheceu o elemento (art. 158-A, § 2º)."},
-    {"f": "Qual etapa é o ato de evitar que se altere o estado das coisas, isolando o ambiente imediato, mediato e relacionado?", "v": "Isolamento (art. 158-B, II)."},
-    {"f": "O perito descreve o vestígio como se encontra, com fotos e croqui. Qual etapa?", "v": "Fixação. A descrição é indispensável no laudo do perito responsável pelo atendimento."},
-    {"f": "Lacre rompido: o que se faz com ele (art. 158-D)?", "v": "Registra-se na ficha de acompanhamento e o lacre rompido é guardado dentro do novo recipiente."},
-    {"f": "Após a perícia, onde o material deve ficar?", "v": "Retorna à central de custódia e nela permanece (art. 158-F)."},
-    {"f": "Qual a consequência de remover vestígios de local isolado antes da liberação do perito?", "v": "É tipificada como fraude processual (art. 158-C, § 2º; CP, art. 347)."},
-    {"f": "Houve quebra da cadeia de custódia. A prova é automaticamente nula?", "v": "Não. O juiz avalia no caso concreto se a confiabilidade foi comprometida; pode considerar a prova imprestável."}
+    {
+      "f": "Exame de corpo de delito é feito sobre o quê e para provar o quê?",
+      "v": "Sobre os vestígios deixados pela infração, para provar a materialidade."
+    },
+    {
+      "f": "Diferença entre exame de corpo de delito direto e indireto.",
+      "v": "Direto: o perito examina o vestígio. Indireto: conclui com base em informações verossímeis (fotos, vídeos, relatos), quando o vestígio não existe mais."
+    },
+    {
+      "f": "O réu confessa um furto qualificado por arrombamento, os vestígios existem e não houve perícia. Pode haver condenação?",
+      "v": "Não pela qualificadora. A confissão não supre o exame de corpo de delito (art. 158)."
+    },
+    {
+      "f": "Os vestígios do arrombamento sumiram. Como provar a materialidade?",
+      "v": "A prova testemunhal pode suprir a falta (art. 167), assim como outros meios idôneos, como fotos e vídeos."
+    },
+    {
+      "f": "Art. 184: a autoridade pode negar perícia requerida pelas partes?",
+      "v": "Sim, se desnecessária, salvo o exame de corpo de delito, que não pode ser indeferido."
+    },
+    {
+      "f": "Quem determina o exame de corpo de delito no inquérito e quem determina no processo?",
+      "v": "No inquérito, o delegado (art. 6º, VII). No processo, o juiz."
+    },
+    {
+      "f": "Prioridade na realização do exame (art. 158, parágrafo único): para quais crimes?",
+      "v": "Violência doméstica e familiar contra a mulher; violência contra criança, adolescente, idoso ou pessoa com deficiência (Lei 13.721/2018)."
+    },
+    {
+      "f": "Violência contra idoso precisa ser doméstica para ter prioridade no exame?",
+      "v": "Não. Só a violência contra a mulher precisa ser doméstica e familiar para a prioridade."
+    },
+    {
+      "f": "Lesão leve em juizado: o exame é indispensável?",
+      "v": "Pode ser dispensado se a denúncia vier com boletim médico ou prova equivalente (Lei 9.099/95, art. 77, § 1º)."
+    },
+    {
+      "f": "Quantos peritos oficiais são necessários para o exame?",
+      "v": "Um, com diploma de curso superior (art. 159, caput)."
+    },
+    {
+      "f": "Na falta de perito oficial, quem faz o exame?",
+      "v": "Duas pessoas idôneas com diploma superior, preferencialmente na área, com compromisso (art. 159, §§ 1º e 2º)."
+    },
+    {
+      "f": "Perito oficial presta compromisso? E o não oficial?",
+      "v": "O não oficial presta compromisso de bem e fielmente desempenhar o encargo; o oficial não precisa."
+    },
+    {
+      "f": "As partes podem escolher o perito oficial?",
+      "v": "Não. As partes não intervêm na nomeação (art. 276)."
+    },
+    {
+      "f": "Súmula 361 do STF exige dois peritos. Ainda se aplica?",
+      "v": "Perdeu aplicação: hoje basta um perito oficial; só vale para os peritos não oficiais."
+    },
+    {
+      "f": "Perito do laudo de constatação de droga pode fazer o laudo definitivo?",
+      "v": "Sim. Lei 11.343/2006, art. 50, § 2º: ele não fica impedido."
+    },
+    {
+      "f": "Quem pode formular quesitos e indicar assistente técnico?",
+      "v": "MP, assistente de acusação, ofendido, querelante e acusado (art. 159, § 3º)."
+    },
+    {
+      "f": "Quando o assistente técnico passa a atuar?",
+      "v": "A partir da admissão pelo juiz e após a conclusão do laudo pelos peritos oficiais (art. 159, § 4º)."
+    },
+    {
+      "f": "Antecedência mínima para a intimação do perito com quesitos e esclarecimentos?",
+      "v": "10 dias (art. 159, § 5º, I)."
+    },
+    {
+      "f": "Perícia complexa em duas áreas: quantos peritos e assistentes?",
+      "v": "Pode haver mais de um perito oficial, e cada parte pode indicar mais de um assistente técnico (art. 159, § 7º)."
+    },
+    {
+      "f": "Prazo do laudo pericial e prorrogação.",
+      "v": "10 dias, prorrogável em casos excepcionais, a requerimento dos peritos (art. 160, parágrafo único)."
+    },
+    {
+      "f": "Os peritos divergem entre si. O que faz a autoridade?",
+      "v": "Consigna as respostas ou recebe laudos separados, nomeia um terceiro; se ele divergir de ambos, pode mandar fazer novo exame por outros peritos (art. 180)."
+    },
+    {
+      "f": "O perito concluiu pelo arrombamento, mas as testemunhas desmentem. O juiz pode afastar a qualificadora?",
+      "v": "Sim. O juiz não fica adstrito ao laudo (art. 182): sistema liberatório."
+    },
+    {
+      "f": "Autópsia: quando pode ser feita?",
+      "v": "Pelo menos 6 horas depois do óbito, salvo evidência dos sinais de morte, declarada no auto (art. 162)."
+    },
+    {
+      "f": "Lesão corporal grave por afastamento por mais de 30 dias: quando é feito o exame complementar?",
+      "v": "Logo que decorra o prazo de 30 dias, contado da data do crime (art. 168, § 2º)."
+    },
+    {
+      "f": "A falta do exame complementar pode ser suprida por testemunhas?",
+      "v": "Sim (art. 168, § 3º)."
+    },
+    {
+      "f": "O roubo foi praticado com arma que não foi apreendida. A majorante cai por falta de perícia?",
+      "v": "Não. A perícia é prescindível se o emprego da arma for provado por outros meios (STJ, JT 111, tese 12)."
+    },
+    {
+      "f": "O réu diz que a arma era de brinquedo. Quem prova?",
+      "v": "A defesa. Cabe a ela o ônus de demonstrar que a arma era desprovida de potencial lesivo (STJ, JT 111, tese 7)."
+    },
+    {
+      "f": "Laudo provisório de droga basta para provar a materialidade do tráfico?",
+      "v": "Em regra não, é necessário o definitivo. Excepcionalmente basta o provisório de perito oficial com certeza idêntica (STJ, JT 111, teses 10 e 11)."
+    },
+    {
+      "f": "Furto com rompimento de obstáculo: a perícia é exigida?",
+      "v": "A princípio sim, salvo desaparecimento dos vestígios ou circunstâncias que impeçam o laudo (STJ, JT 47, tese 12)."
+    },
+    {
+      "f": "Estupro de vulnerável por doença mental da vítima exige laudo?",
+      "v": "Não necessariamente: o juiz pode reconhecer a vulnerabilidade com decisão fundamentada (STJ, JT 151, tese 10)."
+    },
+    {
+      "f": "O acusado precisa escrever para o exame de escritos (art. 174)?",
+      "v": "Não. Pelo nemo tenetur se detegere, ele não é obrigado a fornecer padrões gráficos."
+    },
+    {
+      "f": "Cadeia de custódia: conceito e período abrangido.",
+      "v": "Procedimentos para manter e documentar a história cronológica do vestígio, do reconhecimento até o descarte (art. 158-A)."
+    },
+    {
+      "f": "Quando se inicia a cadeia de custódia?",
+      "v": "Com a preservação do local de crime ou com procedimentos policiais ou periciais em que seja detectado o vestígio (art. 158-A, § 1º)."
+    },
+    {
+      "f": "Um policial vê uma cápsula na cena e reconhece seu potencial para a perícia. Quem responde pela preservação?",
+      "v": "O próprio agente que reconheceu o elemento (art. 158-A, § 2º)."
+    },
+    {
+      "f": "Qual etapa é o ato de evitar que se altere o estado das coisas, isolando o ambiente imediato, mediato e relacionado?",
+      "v": "Isolamento (art. 158-B, II)."
+    },
+    {
+      "f": "O perito descreve o vestígio como se encontra, com fotos e croqui. Qual etapa?",
+      "v": "Fixação. A descrição é indispensável no laudo do perito responsável pelo atendimento."
+    },
+    {
+      "f": "Lacre rompido: o que se faz com ele (art. 158-D)?",
+      "v": "Registra-se na ficha de acompanhamento e o lacre rompido é guardado dentro do novo recipiente."
+    },
+    {
+      "f": "Após a perícia, onde o material deve ficar?",
+      "v": "Retorna à central de custódia e nela permanece (art. 158-F)."
+    },
+    {
+      "f": "Qual a consequência de remover vestígios de local isolado antes da liberação do perito?",
+      "v": "É tipificada como fraude processual (art. 158-C, § 2º; CP, art. 347)."
+    },
+    {
+      "f": "Houve quebra da cadeia de custódia. A prova é automaticamente nula?",
+      "v": "Não. O juiz avalia no caso concreto se a confiabilidade foi comprometida; pode considerar a prova imprestável."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em processo por furto qualificado pelo rompimento de obstáculo, os vestígios do arrombamento desapareceram antes de qualquer perícia, mas fotografias da vítima e depoimentos de duas testemunhas demonstram inequivocamente o rompimento. Nessa situação, é possível reconhecer a qualificadora sem laudo pericial.", "alternativas": [], "gabarito": "C", "comentario": "Desaparecidos os vestígios, o art. 167 do CPP permite suprir o exame por prova testemunhal e, segundo o STJ, por outros elementos inequívocos. Há exceção à exigência de perícia justamente quando o vestígio não existe mais."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em crime que deixou vestígios ainda existentes, a confissão judicial do réu, corroborada por testemunhas, dispensa o exame de corpo de delito.", "alternativas": [], "gabarito": "E", "comentario": "O art. 158 é expresso: o exame é indispensável e não pode ser suprido pela confissão do acusado. A substituição só ocorre quando os vestígios desaparecem (art. 167)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O exame de corpo de delito será realizado, em regra, por um único perito oficial portador de diploma de curso superior; apenas na falta de perito oficial exigem-se duas pessoas idôneas, também com diploma superior.", "alternativas": [], "gabarito": "C", "comentario": "É a literalidade do art. 159, caput e § 1º, do CPP. A Súmula 361 do STF, que exigia dois peritos, só se aplica hoje aos peritos não oficiais."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O assistente técnico indicado pela defesa atua desde a fase de elaboração do laudo, acompanhando os peritos oficiais no exame, independentemente de admissão judicial.", "alternativas": [], "gabarito": "E", "comentario": "O art. 159, § 4º, diz que o assistente técnico atua a partir de sua admissão pelo juiz e após a conclusão do laudo pelos peritos oficiais."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No curso do inquérito policial, o delegado de polícia pode indeferir o requerimento de exame de corpo de delito feito pelo ofendido, por considerá-lo desnecessário, pois a autoridade policial tem discricionariedade quanto às diligências.", "alternativas": [], "gabarito": "E", "comentario": "Embora a autoridade possa negar perícias requeridas que sejam desnecessárias, o art. 184 ressalva o exame de corpo de delito, que não pode ser indeferido. O erro está em estender a discricionariedade a esse exame."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Mesmo diante de laudo conclusivo elaborado por perito oficial, o juiz pode, motivadamente, rejeitá-lo no todo ou em parte, com base nas demais provas dos autos.", "alternativas": [], "gabarito": "C", "comentario": "O art. 182 do CPP adota o sistema liberatório: o juiz não fica adstrito ao laudo e decide pelo livre convencimento motivado (art. 155)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STJ, a quebra da cadeia de custódia de um vestígio acarreta, necessariamente, a nulidade de todo o processo penal.", "alternativas": [], "gabarito": "E", "comentario": "A quebra pode tornar a prova imprestável, mas não gera nulidade automática do processo. O juiz verifica, no caso concreto, se a idoneidade do vestígio foi comprometida."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um policial militar, ao chegar à cena de um homicídio, notou uma cápsula deflagrada e a deixou onde estava, comunicando o fato ao perito. Nessa situação, o policial, ao reconhecer o elemento como de potencial interesse pericial, tornou-se responsável por sua preservação até a chegada do perito.", "alternativas": [], "gabarito": "C", "comentario": "Art. 158-A, § 2º: o agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial fica responsável por sua preservação. Preservá-lo e comunicar o perito cumpre o dever."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No roubo majorado pelo emprego de arma de fogo, a ausência de apreensão e de perícia da arma impede, em qualquer hipótese, o reconhecimento da causa de aumento de pena.", "alternativas": [], "gabarito": "E", "comentario": "O STJ entende que a apreensão e a perícia da arma são prescindíveis quando seu emprego é demonstrado por outros meios, como a palavra da vítima e testemunhas (JT 111, tese 12)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se, em roubo praticado mediante emprego de arma de fogo narrada pela vítima, a defesa sustentar que o instrumento era um simulacro, caberá à defesa comprovar a alegação.", "alternativas": [], "gabarito": "C", "comentario": "A vítima noticiou o emprego de arma; quem alega que o artefato era simulacro ou não tinha potencial lesivo precisa provar isso (art. 156 do CPP; STJ, JT 111, tese 7)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O laudo pericial deve ser elaborado no prazo improrrogável de 10 dias, vedada qualquer dilação, ainda que a pedido dos peritos e em caso excepcional.", "alternativas": [], "gabarito": "E", "comentario": "O art. 160, parágrafo único, fixa 10 dias, mas admite prorrogação em casos excepcionais, a requerimento dos peritos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A autópsia deve ser realizada pelo menos seis horas após o óbito, salvo se os peritos, pela evidência dos sinais de morte, entenderem que pode ser feita antes, o que declararão no auto.", "alternativas": [], "gabarito": "C", "comentario": "É o texto do art. 162 do CPP. Cuidado com a troca por 'até seis horas', que inverte o sentido."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em local de crime já isolado, um agente de polícia, sem autorização do perito responsável, move um objeto para melhor visualizar o corpo. Segundo o CPP, essa conduta configura apenas infração administrativa, sem qualquer reflexo penal.", "alternativas": [], "gabarito": "E", "comentario": "O art. 158-C, § 2º, proíbe a remoção de vestígios de local isolado antes da liberação pelo perito e tipifica a conduta como fraude processual (CP, art. 347)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com a jurisprudência do STJ, havendo dúvida razoável sobre a integridade e autenticidade de prova digital, torna-se necessária a realização de exame pericial para assegurar a confiabilidade do material e o contraditório.", "alternativas": [], "gabarito": "C", "comentario": "A tese consta do Informativo 878 do STJ (AgRg no HC 1.014.212/ES), noticiada no material de estudo; confira o acórdão. A ideia central é que a dúvida sobre integridade exige perícia, e não nulidade automática."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a cadeia de custódia dos vestígios, regulada nos arts. 158-A a 158-F do CPP, é correto afirmar que o ato de evitar que se altere o estado das coisas, isolando e preservando o ambiente imediato, mediato e relacionado aos vestígios e ao local de crime, corresponde à etapa de", "alternativas": ["A) fixação.", "B) isolamento.", "C) reconhecimento.", "D) acondicionamento.", "E) processamento."], "gabarito": "B", "comentario": "Art. 158-B, II: isolamento. A fixação (A) é a descrição detalhada do vestígio; o reconhecimento (C) distingue o elemento de interesse pericial; o acondicionamento (D) é a embalagem individualizada; o processamento (E) é o exame pericial."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto às partes e à perícia, segundo o CPP, é correto afirmar que, durante o curso do processo judicial, as partes podem requerer a oitiva dos peritos para esclarecimentos ou respostas a quesitos, desde que o mandado de intimação e os quesitos sejam encaminhados com antecedência mínima de", "alternativas": ["A) 3 dias.", "B) 5 dias.", "C) 15 dias.", "D) 10 dias.", "E) 30 dias."], "gabarito": "D", "comentario": "Art. 159, § 5º, I: antecedência mínima de 10 dias, podendo as respostas vir em laudo complementar. Os demais prazos são distratores, inclusive o de 30 dias, que se refere ao exame complementar de lesão grave."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos crimes de tráfico de drogas, de acordo com a jurisprudência do STJ sobre a prova da materialidade, é correto afirmar que", "alternativas": ["A) o laudo toxicológico definitivo é, em regra, imprescindível, admitindo-se excepcionalmente o laudo de constatação provisório elaborado por perito oficial com certeza idêntica à do definitivo.", "B) o laudo de constatação provisório sempre substitui o definitivo.", "C) a confissão do acusado dispensa qualquer laudo.", "D) o perito do laudo provisório fica impedido de elaborar o definitivo.", "E) a materialidade pode ser provada apenas por laudo produzido por assistente técnico da acusação."], "gabarito": "A", "comentario": "Corresponde às teses 10 e 11 da edição 111 de Jurisprudência em Teses do STJ. B erra por generalizar; C contraria o art. 158; D contraria o art. 50, § 2º, da Lei 11.343/2006; E não tem base legal."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao acondicionamento dos vestígios, segundo o CPP, assinale a alternativa correta.", "alternativas": ["A) O recipiente pode ser aberto por qualquer agente policial que tenha acesso à central de custódia.", "B) O lacre rompido deve ser descartado imediatamente, anotando-se apenas a data.", "C) Os recipientes dispensam numeração quando o vestígio for único.", "D) Vestígios de mesma natureza devem ser embalados juntos para facilitar o transporte.", "E) O lacre rompido deve ser acondicionado no interior do novo recipiente, com registro do responsável, da data, do local e da finalidade na ficha de acompanhamento."], "gabarito": "E", "comentario": "Art. 158-D, §§ 4º e 5º. A está errada porque só o perito da análise e, motivadamente, pessoa autorizada abrem o recipiente. B inverte a regra do lacre. C contraria a exigência de numeração individualizada. D viola a individualização do vestígio."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Se houver divergência entre os peritos na elaboração do laudo, de acordo com o CPP,", "alternativas": ["A) prevalecerá a opinião do perito mais antigo.", "B) o juiz arquivará o exame.", "C) a autoridade nomeará um terceiro perito, e, se este divergir de ambos, poderá mandar proceder a novo exame por outros peritos.", "D) o laudo será anulado automaticamente.", "E) prevalecerá a conclusão do perito oficial sobre a do não oficial."], "gabarito": "C", "comentario": "Art. 180 do CPP. As demais alternativas não têm previsão legal; o juiz, ao final, ainda decide livremente, sem ficar adstrito ao laudo (art. 182)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "No caso de lesão corporal em que se pretenda precisar a classificação do crime como lesão corporal grave por incapacidade para as ocupações habituais por mais de 30 dias, o exame complementar", "alternativas": ["A) deve ser feito imediatamente após o fato, no primeiro atendimento.", "B) deve ser feito logo que decorra o prazo de 30 dias, contado da data do crime.", "C) só pode ser determinado a requerimento do Ministério Público.", "D) não pode ser suprido por nenhum outro meio de prova.", "E) é dispensado, bastando o primeiro exame."], "gabarito": "B", "comentario": "Art. 168, § 2º. C está errada porque pode ser de ofício ou a requerimento do MP, do ofendido, do acusado ou do defensor; D contraria o § 3º (prova testemunhal pode suprir)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Segundo o art. 158 do CPP, dar-se-á prioridade à realização do exame de corpo de delito quando se tratar de crime que envolva", "alternativas": ["A) crimes patrimoniais com violência.", "B) crimes contra a administração pública.", "C) violência doméstica e familiar contra a mulher ou violência contra criança, adolescente, idoso ou pessoa com deficiência.", "D) qualquer violência contra pessoa maior de 18 anos.", "E) somente crimes cometidos com arma de fogo."], "gabarito": "C", "comentario": "Parágrafo único do art. 158, incluído pela Lei 13.721/2018. As demais hipóteses não geram prioridade legal."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito do início da cadeia de custódia e da responsabilidade pelo vestígio, o CPP dispõe que", "alternativas": ["A) a cadeia se inicia somente com a coleta pelo perito oficial.", "B) o agente público que reconhecer um elemento como de potencial interesse para a prova pericial fica responsável por sua preservação.", "C) apenas o perito é responsável pela preservação do vestígio desde a chegada ao local.", "D) a cadeia se inicia com o laudo pericial.", "E) o vestígio, para fins legais, é somente o material visível a olho nu."], "gabarito": "B", "comentario": "Art. 158-A, §§ 1º e 2º. A cadeia se inicia com a preservação do local ou com procedimento em que seja detectado o vestígio (A e D erradas). Vestígio inclui o material latente (E). A responsabilidade é do agente que o reconheceu (C errada)."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em processo por furto qualificado pelo rompimento de obstáculo, os vestígios do arrombamento desapareceram antes de qualquer perícia, mas fotografias da vítima e depoimentos de duas testemunhas demonstram inequivocamente o rompimento. Nessa situação, é possível reconhecer a qualificadora sem laudo pericial.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Desaparecidos os vestígios, o art. 167 do CPP permite suprir o exame por prova testemunhal e, segundo o STJ, por outros elementos inequívocos. Há exceção à exigência de perícia justamente quando o vestígio não existe mais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crime que deixou vestígios ainda existentes, a confissão judicial do réu, corroborada por testemunhas, dispensa o exame de corpo de delito.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 158 é expresso: o exame é indispensável e não pode ser suprido pela confissão do acusado. A substituição só ocorre quando os vestígios desaparecem (art. 167)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O exame de corpo de delito será realizado, em regra, por um único perito oficial portador de diploma de curso superior; apenas na falta de perito oficial exigem-se duas pessoas idôneas, também com diploma superior.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 159, caput e § 1º, do CPP. A Súmula 361 do STF, que exigia dois peritos, só se aplica hoje aos peritos não oficiais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O assistente técnico indicado pela defesa atua desde a fase de elaboração do laudo, acompanhando os peritos oficiais no exame, independentemente de admissão judicial.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 159, § 4º, diz que o assistente técnico atua a partir de sua admissão pelo juiz e após a conclusão do laudo pelos peritos oficiais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No curso do inquérito policial, o delegado de polícia pode indeferir o requerimento de exame de corpo de delito feito pelo ofendido, por considerá-lo desnecessário, pois a autoridade policial tem discricionariedade quanto às diligências.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Embora a autoridade possa negar perícias requeridas que sejam desnecessárias, o art. 184 ressalva o exame de corpo de delito, que não pode ser indeferido. O erro está em estender a discricionariedade a esse exame."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Mesmo diante de laudo conclusivo elaborado por perito oficial, o juiz pode, motivadamente, rejeitá-lo no todo ou em parte, com base nas demais provas dos autos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 182 do CPP adota o sistema liberatório: o juiz não fica adstrito ao laudo e decide pelo livre convencimento motivado (art. 155)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o STJ, a quebra da cadeia de custódia de um vestígio acarreta, necessariamente, a nulidade de todo o processo penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A quebra pode tornar a prova imprestável, mas não gera nulidade automática do processo. O juiz verifica, no caso concreto, se a idoneidade do vestígio foi comprometida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um policial militar, ao chegar à cena de um homicídio, notou uma cápsula deflagrada e a deixou onde estava, comunicando o fato ao perito. Nessa situação, o policial, ao reconhecer o elemento como de potencial interesse pericial, tornou-se responsável por sua preservação até a chegada do perito.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 158-A, § 2º: o agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial fica responsável por sua preservação. Preservá-lo e comunicar o perito cumpre o dever."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No roubo majorado pelo emprego de arma de fogo, a ausência de apreensão e de perícia da arma impede, em qualquer hipótese, o reconhecimento da causa de aumento de pena.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que a apreensão e a perícia da arma são prescindíveis quando seu emprego é demonstrado por outros meios, como a palavra da vítima e testemunhas (JT 111, tese 12)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se, em roubo praticado mediante emprego de arma de fogo narrada pela vítima, a defesa sustentar que o instrumento era um simulacro, caberá à defesa comprovar a alegação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A vítima noticiou o emprego de arma; quem alega que o artefato era simulacro ou não tinha potencial lesivo precisa provar isso (art. 156 do CPP; STJ, JT 111, tese 7)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O laudo pericial deve ser elaborado no prazo improrrogável de 10 dias, vedada qualquer dilação, ainda que a pedido dos peritos e em caso excepcional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 160, parágrafo único, fixa 10 dias, mas admite prorrogação em casos excepcionais, a requerimento dos peritos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A autópsia deve ser realizada pelo menos seis horas após o óbito, salvo se os peritos, pela evidência dos sinais de morte, entenderem que pode ser feita antes, o que declararão no auto.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o texto do art. 162 do CPP. Cuidado com a troca por 'até seis horas', que inverte o sentido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em local de crime já isolado, um agente de polícia, sem autorização do perito responsável, move um objeto para melhor visualizar o corpo. Segundo o CPP, essa conduta configura apenas infração administrativa, sem qualquer reflexo penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 158-C, § 2º, proíbe a remoção de vestígios de local isolado antes da liberação pelo perito e tipifica a conduta como fraude processual (CP, art. 347)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "De acordo com a jurisprudência do STJ, havendo dúvida razoável sobre a integridade e autenticidade de prova digital, torna-se necessária a realização de exame pericial para assegurar a confiabilidade do material e o contraditório.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A tese consta do Informativo 878 do STJ (AgRg no HC 1.014.212/ES), noticiada no material de estudo; confira o acórdão. A ideia central é que a dúvida sobre integridade exige perícia, e não nulidade automática."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a cadeia de custódia dos vestígios, regulada nos arts. 158-A a 158-F do CPP, é correto afirmar que o ato de evitar que se altere o estado das coisas, isolando e preservando o ambiente imediato, mediato e relacionado aos vestígios e ao local de crime, corresponde à etapa de",
+      "alternativas": [
+        "A) fixação.",
+        "B) isolamento.",
+        "C) reconhecimento.",
+        "D) acondicionamento.",
+        "E) processamento."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 158-B, II: isolamento. A fixação (A) é a descrição detalhada do vestígio; o reconhecimento (C) distingue o elemento de interesse pericial; o acondicionamento (D) é a embalagem individualizada; o processamento (E) é o exame pericial."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto às partes e à perícia, segundo o CPP, é correto afirmar que, durante o curso do processo judicial, as partes podem requerer a oitiva dos peritos para esclarecimentos ou respostas a quesitos, desde que o mandado de intimação e os quesitos sejam encaminhados com antecedência mínima de",
+      "alternativas": [
+        "A) 3 dias.",
+        "B) 5 dias.",
+        "C) 15 dias.",
+        "D) 10 dias.",
+        "E) 30 dias."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 159, § 5º, I: antecedência mínima de 10 dias, podendo as respostas vir em laudo complementar. Os demais prazos são distratores, inclusive o de 30 dias, que se refere ao exame complementar de lesão grave."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos crimes de tráfico de drogas, de acordo com a jurisprudência do STJ sobre a prova da materialidade, é correto afirmar que",
+      "alternativas": [
+        "A) o laudo toxicológico definitivo é, em regra, imprescindível, admitindo-se excepcionalmente o laudo de constatação provisório elaborado por perito oficial com certeza idêntica à do definitivo.",
+        "B) o laudo de constatação provisório sempre substitui o definitivo.",
+        "C) a confissão do acusado dispensa qualquer laudo.",
+        "D) o perito do laudo provisório fica impedido de elaborar o definitivo.",
+        "E) a materialidade pode ser provada apenas por laudo produzido por assistente técnico da acusação."
+      ],
+      "gabarito": "A",
+      "comentario": "Corresponde às teses 10 e 11 da edição 111 de Jurisprudência em Teses do STJ. B erra por generalizar; C contraria o art. 158; D contraria o art. 50, § 2º, da Lei 11.343/2006; E não tem base legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao acondicionamento dos vestígios, segundo o CPP, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O recipiente pode ser aberto por qualquer agente policial que tenha acesso à central de custódia.",
+        "B) O lacre rompido deve ser descartado imediatamente, anotando-se apenas a data.",
+        "C) Os recipientes dispensam numeração quando o vestígio for único.",
+        "D) Vestígios de mesma natureza devem ser embalados juntos para facilitar o transporte.",
+        "E) O lacre rompido deve ser acondicionado no interior do novo recipiente, com registro do responsável, da data, do local e da finalidade na ficha de acompanhamento."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 158-D, §§ 4º e 5º. A está errada porque só o perito da análise e, motivadamente, pessoa autorizada abrem o recipiente. B inverte a regra do lacre. C contraria a exigência de numeração individualizada. D viola a individualização do vestígio."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Se houver divergência entre os peritos na elaboração do laudo, de acordo com o CPP,",
+      "alternativas": [
+        "A) prevalecerá a opinião do perito mais antigo.",
+        "B) o juiz arquivará o exame.",
+        "C) a autoridade nomeará um terceiro perito, e, se este divergir de ambos, poderá mandar proceder a novo exame por outros peritos.",
+        "D) o laudo será anulado automaticamente.",
+        "E) prevalecerá a conclusão do perito oficial sobre a do não oficial."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 180 do CPP. As demais alternativas não têm previsão legal; o juiz, ao final, ainda decide livremente, sem ficar adstrito ao laudo (art. 182)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "No caso de lesão corporal em que se pretenda precisar a classificação do crime como lesão corporal grave por incapacidade para as ocupações habituais por mais de 30 dias, o exame complementar",
+      "alternativas": [
+        "A) deve ser feito imediatamente após o fato, no primeiro atendimento.",
+        "B) deve ser feito logo que decorra o prazo de 30 dias, contado da data do crime.",
+        "C) só pode ser determinado a requerimento do Ministério Público.",
+        "D) não pode ser suprido por nenhum outro meio de prova.",
+        "E) é dispensado, bastando o primeiro exame."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 168, § 2º. C está errada porque pode ser de ofício ou a requerimento do MP, do ofendido, do acusado ou do defensor; D contraria o § 3º (prova testemunhal pode suprir)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Segundo o art. 158 do CPP, dar-se-á prioridade à realização do exame de corpo de delito quando se tratar de crime que envolva",
+      "alternativas": [
+        "A) crimes patrimoniais com violência.",
+        "B) crimes contra a administração pública.",
+        "C) violência doméstica e familiar contra a mulher ou violência contra criança, adolescente, idoso ou pessoa com deficiência.",
+        "D) qualquer violência contra pessoa maior de 18 anos.",
+        "E) somente crimes cometidos com arma de fogo."
+      ],
+      "gabarito": "C",
+      "comentario": "Parágrafo único do art. 158, incluído pela Lei 13.721/2018. As demais hipóteses não geram prioridade legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A respeito do início da cadeia de custódia e da responsabilidade pelo vestígio, o CPP dispõe que",
+      "alternativas": [
+        "A) a cadeia se inicia somente com a coleta pelo perito oficial.",
+        "B) o agente público que reconhecer um elemento como de potencial interesse para a prova pericial fica responsável por sua preservação.",
+        "C) apenas o perito é responsável pela preservação do vestígio desde a chegada ao local.",
+        "D) a cadeia se inicia com o laudo pericial.",
+        "E) o vestígio, para fins legais, é somente o material visível a olho nu."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 158-A, §§ 1º e 2º. A cadeia se inicia com a preservação do local ou com procedimento em que seja detectado o vestígio (A e D erradas). Vestígio inclui o material latente (E). A responsabilidade é do agente que o reconheceu (C errada)."
+    }
   ],
   "ofic": [
-    {"banca": "FCC", "ano": "2009", "cargo": "Juiz Estadual (TJ-GO)", "tipo": "me", "enunciado": "O exame de corpo de delito e outras perícias serão realizados por", "alternativas": ["A) perito oficial e, na sua falta, por duas pessoas idôneas, ainda que não portadoras de diploma de curso superior.", "B) perito oficial portador de diploma de curso superior.", "C) dois peritos oficiais.", "D) perito oficial, ainda que não portador de diploma de curso superior.", "E) perito oficial e, na sua falta, por pessoa idônea portadora de diploma de curso superior."], "gabarito": "B", "comentario": "Pelo art. 159, caput, o exame é feito por perito oficial com diploma superior; um basta. Na falta dele, exigem-se duas pessoas idôneas, também diplomadas, o que torna erradas A e E."},
-    {"banca": "VUNESP", "ano": "2017", "cargo": "Juiz Substituto (TJ-SP)", "tipo": "me", "enunciado": "No que diz respeito ao exame de corpo de delito e às perícias em geral, é correto afirmar que", "alternativas": ["A) será facultada ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a indicação de assistente técnico, vedada, porém, a formulação de quesitos.", "B) é permitido às partes, durante o curso do processo, requerer a oitiva dos peritos para esclarecerem a prova, desde que o mandado de intimação e as questões a serem esclarecidas sejam encaminhados com antecedência mínima de 10 (dez) dias, podendo apresentar as respostas em laudo complementar.", "C) é nulo o exame realizado por um só perito, considerando-se impedido o que tiver funcionado, anteriormente, na diligência de apreensão.", "D) o assistente técnico atuará a partir de sua admissão pelo juiz, sempre antes da conclusão dos exames e elaboração do laudo pelo perito oficial, sendo as partes intimadas desta decisão."], "gabarito": "B", "comentario": "O art. 159, § 5º, I, traz o prazo de 10 dias e o laudo complementar. A erra ao vedar quesitos (§ 3º); C reproduz a Súmula 361, superada para peritos oficiais; D inverte o § 4º, pois o assistente atua após o laudo."},
-    {"banca": "VUNESP", "ano": "2017", "cargo": "Defensor Público (DPE-RO)", "tipo": "me", "enunciado": "É correto afirmar sobre o exame de corpo de delito e das perícias em geral:", "alternativas": ["A) o exame de corpo de delito e outras perícias serão realizados por dois peritos oficiais, portadores de diploma de curso superior.", "B) não há previsão legal no Código de Processo Penal acerca da formulação de quesitos e indicação de assistente técnico.", "C) quando a infração deixar vestígios, é possível dispensar o exame de corpo de delito.", "D) em caso de lesões corporais, a falta de exame complementar não pode ser suprida pela prova testemunhal.", "E) se desaparecerem os vestígios, é possível que a prova testemunhal supra a ausência de exame de corpo de delito."], "gabarito": "E", "comentario": "É o art. 167 do CPP. A erra no número de peritos; B ignora o art. 159, § 3º; C contraria o art. 158 (a regra é a indispensabilidade); D contraria o art. 168, § 3º."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Auxiliar de Necropsia (PC-SP)", "tipo": "me", "enunciado": "De acordo com o Código de Processo Penal, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes, quantas horas é necessário aguardar como regra geral após o óbito para a realização da autópsia?", "alternativas": ["A) Quatro.", "B) Três.", "C) Cinco.", "D) Duas.", "E) Seis."], "gabarito": "E", "comentario": "O art. 162 do CPP exige que a autópsia seja feita pelo menos seis horas depois do óbito, com a exceção dos sinais evidentes de morte, que deve constar do auto."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Desenhista Técnico Pericial (PC-SP)", "tipo": "me", "enunciado": "A respeito do exame do corpo de delito, dispõe o Código de Processo Penal que, para representar as lesões encontradas no cadáver, os peritos, quando possível, juntarão ao laudo de exame", "alternativas": ["A) provas fotográficas, esquemas ou desenhos, devidamente rubricados.", "B) provas de que não houve alteração do estado das coisas até sua chegada.", "C) declarações das testemunhas que presenciaram o fato.", "D) material suficiente para a eventualidade de nova perícia.", "E) declarações dos familiares da vítima, devidamente assinadas."], "gabarito": "A", "comentario": "O art. 165 prevê fotografias, esquemas ou desenhos rubricados para representar as lesões do cadáver. O material para nova perícia (D) é do art. 170, relativo às perícias de laboratório."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Delegado de Polícia (PC-SP)", "tipo": "me", "enunciado": "No delito de homicídio, o exame de corpo de delito:", "alternativas": ["A) é prova pericial fundamental, sem a qual não pode haver o oferecimento da denúncia.", "B) deve, em regra, ser realizado por perito oficial, portador de diploma de curso superior.", "C) é dispensável, no caso de confissão do crime.", "D) é dispensável, caso existam outras provas da prática delituosa.", "E) deve ser realizado por dois peritos médicos pertencentes ao Instituto Médico Legal."], "gabarito": "B", "comentario": "Art. 159, caput. C contraria o art. 158. D é equivocada como regra, pois só se dispensa quando os vestígios desaparecem ou há exceção jurisprudencial. A e E são afirmações sem base legal."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Perito Criminal (PC-SP)", "tipo": "me", "enunciado": "A questão refere-se às normas do Código de Processo Penal. Consoante o tema 'Exame do corpo de delito e perícias em geral', assinale a alternativa correta.", "alternativas": ["A) Na falta de peritos oficiais, o exame será realizado por duas pessoas idôneas, portadoras ou não de diploma de curso superior, obrigatoriamente com habilitação técnica relacionada com a natureza do exame.", "B) A decisão do juiz ficará adstrita ao laudo, não podendo rejeitá-lo, no todo ou em parte.", "C) Não sendo possível o exame de corpo de delito, por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta.", "D) Tanto os peritos oficiais quanto os peritos não oficiais devem prestar o compromisso de bem e fielmente desempenhar o encargo.", "E) O exame de corpo de delito deverá ser feito das seis horas às vinte horas de qualquer dia da semana."], "gabarito": "C", "comentario": "É a literalidade do art. 167. A erra ao dispensar o diploma (art. 159, § 1º). B contraria o art. 182. D erra porque o compromisso é dos não oficiais (§ 2º). E contraria o art. 161 (qualquer dia e hora)."},
-    {"banca": "VUNESP", "ano": "2012", "cargo": "Escrivão de Polícia (PC-SP)", "tipo": "me", "enunciado": "Nos termos do art. 184 do CPP, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade, salvo quando se tratar de", "alternativas": ["A) pedido do acusado.", "B) vistoria judicial.", "C) pedido do Ministério Público.", "D) exame de corpo de delito.", "E) perícia contábil."], "gabarito": "D", "comentario": "O art. 184 ressalva expressamente o exame de corpo de delito, que não pode ser indeferido. A origem do pedido (acusado ou MP) não altera a regra."},
-    {"banca": "VUNESP", "ano": "2012", "cargo": "Perito Criminal (PC-SP)", "tipo": "me", "enunciado": "Sobre o exame de corpo de delito e outras perícias, assinale a alternativa correta.", "alternativas": ["A) Tratando-se de perícia complexa que abranja mais de uma área de conhecimento especializado, impor-se-á a atuação de mais de dois peritos oficiais, sendo vedado à parte indicar mais de um assistente técnico.", "B) Na falta de perito oficial, o exame será realizado por 2 (duas) pessoas idôneas, portadoras de diploma de curso superior, necessariamente na área específica, dentre as que tiverem habilitação técnica relacionada com a natureza do exame.", "C) Serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos e indicação de assistente técnico.", "D) O exame de corpo de delito será realizado por perito oficial, obrigatoriamente portador de diploma do curso superior em Medicina.", "E) Quando a infração deixar vestígios, será facultada ao juiz a determinação da realização do exame de corpo de delito, direto ou indireto, podendo tal exame ser suprido pela confissão do acusado."], "gabarito": "C", "comentario": "Art. 159, § 3º. A erra, pois a perícia complexa permite, não impõe, mais de um perito e mais de um assistente. B erra em 'necessariamente' (a lei diz preferencialmente). D exige Medicina sem base legal. E contraria o art. 158."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Médico Legista (PC-SP)", "tipo": "me", "enunciado": "Tendo em vista o que dispõe o Código de Processo Penal no tocante ao exame de corpo de delito e das perícias em geral, é correto afirmar que", "alternativas": ["A) o laudo pericial será elaborado no prazo máximo de 10 dias, podendo esse prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos.", "B) o exame de corpo de delito será realizado por perito oficial, portador de diploma de curso de medicina ou, na falta deste, por um médico de confiança da autoridade policial.", "C) todos os peritos, oficiais e não oficiais, prestarão o compromisso de bem e fielmente desempenhar o encargo assim que forem nomeados para realizar a perícia.", "D) serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos, sendo, porém, vedada às partes a indicação de assistente técnico.", "E) os cadáveres não poderão ser fotografados no local em que forem encontrados, devendo ser levados imediatamente ao Instituto Médico Legal para o exame pericial."], "gabarito": "A", "comentario": "Art. 160, parágrafo único. B e C contrariam o art. 159 (o compromisso é dos não oficiais). D ignora a indicação de assistente técnico (§ 3º). E contraria o art. 164, que manda fotografar o cadáver na posição em que for encontrado."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Psicólogo Policial Civil (PC-SC)", "tipo": "me", "enunciado": "Após ser cientificado sobre a ocorrência de um crime de homicídio, João, perito da Polícia Civil, compareceu ao local dos fatos e, de plano, distinguiu um elemento como de potencial interesse para a produção da prova pericial. Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que a atuação de João caracteriza a seguinte etapa na cadeia de custódia das provas:", "alternativas": ["A) acondicionamento.", "B) reconhecimento.", "C) processamento.", "D) isolamento.", "E) fixação."], "gabarito": "B", "comentario": "Distinguir um elemento como de potencial interesse para a prova pericial é o reconhecimento (art. 158-B, I). Isolamento, fixação, acondicionamento e processamento são etapas posteriores com outros conceitos."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Delegado de Polícia Substituto (PC-SC)", "tipo": "me", "enunciado": "Com relação aos vestígios, exames e perícias, analise as afirmativas a seguir. I. Quando o mecanismo de prospecção e preservação das provas não é quebrado, mantendo íntegra a história cronológica do vestígio, o juiz não poderá rejeitar o laudo pericial no todo ou em parte. II. No caso de lesão corporal, quando desaparecem os vestígios, a elaboração dos laudos poderá ser realizada por outros meios, como a apresentação de fotos que tenham sido tiradas à época da agressão, prontuários médicos fornecidos por postos de saúde e hospitais, entre outros elementos que tenham condições de formar um acervo probatório capaz de demonstrar a materialidade delitiva. III. Quanto à guarda do vestígio, o lacre rompido do recipiente deverá ser acondicionado no interior do novo recipiente, de acordo com a literalidade do Código de Processo Penal. Está correto o que se afirma em", "alternativas": ["A) I, II e III.", "B) I, apenas.", "C) II, apenas.", "D) II, III, apenas.", "E) I e III, apenas."], "gabarito": "D", "comentario": "I é falsa: o juiz sempre pode rejeitar o laudo (art. 182), mesmo com a cadeia íntegra. II é verdadeira (art. 167 e jurisprudência do STJ). III reproduz o art. 158-D, § 5º."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Analista Jurídico (TJ-SC)", "tipo": "me", "enunciado": "No curso de uma ação penal em que se apura a prática de um homicídio triplamente qualificado, verifica-se a necessidade de realização de perícia complexa, que abrange mais de uma área de conhecimento especializado. Ademais, em razão da complexidade da matéria, o Ministério Público e a defesa técnica demonstram interesse em indicar assistentes técnicos. Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que:", "alternativas": ["A) havendo requerimento de qualquer das partes, o material probatório que servirá de base à perícia será disponibilizado no ambiente do órgão oficial, que manterá a sua guarda, para exame pelos assistentes técnicos, na presença dos peritos oficiais, do juiz, da acusação e da defesa;", "B) o laudo pericial será elaborado no prazo máximo de quinze dias, podendo esse prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos;", "C) será possível a atuação de mais de um perito oficial, e as partes podem indicar mais de um assistente técnico;", "D) os peritos oficiais prestarão o compromisso de bem e fielmente desempenhar o encargo;", "E) os assistentes técnicos atuarão a partir de sua indicação pelas respectivas partes."], "gabarito": "C", "comentario": "Art. 159, § 7º. A erra ao exigir a presença de juiz, acusação e defesa (a lei fala em perito oficial). B troca 10 por 15 dias. D vale apenas para os não oficiais. E ignora a necessidade de admissão pelo juiz."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Oficial (PM-RJ)", "tipo": "me", "enunciado": "Após a prática de uma grave infração penal, Caio, perito da Polícia Civil, compareceu ao local dos fatos, dando início ao trabalho investigativo. Dessa forma, o agente público descreveu, de forma detalhada, os vestígios, conforme se encontravam no local do crime, e sua posição na área de exames, inclusive por meio de fotografias e filmagens. Em observância à legislação processual, Caio retratou os eventos em laudo pericial por ele produzido. Com base nas disposições do Código de Processo Penal, é correto afirmar que se está diante da seguinte etapa na cadeia de custódia das provas:", "alternativas": ["A) armazenamento;", "B) reconhecimento;", "C) recebimento;", "D) fixação;", "E) coleta."], "gabarito": "D", "comentario": "A descrição detalhada do vestígio como se encontra, com fotos ou filmagens, e sua inclusão no laudo é a fixação (art. 158-B, III). Coleta seria recolher o vestígio, e reconhecimento seria apenas distingui-lo."},
-    {"banca": "FGV", "ano": "2010", "cargo": "Delegado de Polícia (PC-AP)", "tipo": "me", "enunciado": "Relativamente ao tema prova, analise as afirmativas a seguir: I. Em caso de lesões corporais, se o primeiro exame pericial tiver sido incompleto, proceder-se-á a exame complementar por determinação da autoridade policial ou judiciária, de ofício, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor. II. No exame para o reconhecimento de escritos, por comparação de letra, quando não houver escritos para a comparação ou forem insuficientes os exibidos, a autoridade mandará que a pessoa escreva o que lhe for ditado, não podendo o indiciado recusar-se sob pena de crime de desobediência. III. O juiz ficará adstrito ao laudo, não podendo aceitá-lo ou rejeitá-lo apenas em parte. Assinale:", "alternativas": ["A) se somente a afirmativa I estiver correta.", "B) se somente a afirmativa II estiver correta.", "C) se somente a afirmativa III estiver correta.", "D) se somente as afirmativas II e III estiverem corretas.", "E) se todas as afirmativas estiverem corretas."], "gabarito": "A", "comentario": "I reproduz o art. 168. II erra, pois o acusado não é obrigado a fornecer padrões gráficos (nemo tenetur se detegere). III contraria o art. 182, que permite aceitar ou rejeitar o laudo no todo ou em parte."},
-    {"banca": "FCC (questão adaptada)", "ano": "2018", "cargo": "Defensor Público (DPE-AM)", "tipo": "ce", "enunciado": "O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior, havendo necessidade, segundo o Código de Processo Penal, de que sua formação técnica seja a mesma do exame a ser realizado.", "alternativas": [], "gabarito": "E", "comentario": "O art. 159, caput, exige apenas o diploma de curso superior do perito oficial. A preferência pela área específica aparece só para os peritos não oficiais (§ 1º), e mesmo assim como preferência."},
-    {"banca": "VUNESP (questão adaptada)", "ano": "2016", "cargo": "Juiz (TJM-SP)", "tipo": "ce", "enunciado": "O exame de corpo e delito, por expressa determinação legal, exige a assinatura de dois peritos.", "alternativas": [], "gabarito": "E", "comentario": "Como regra, um único perito oficial realiza o exame (art. 159, caput). Dois peritos só são exigidos na falta de perito oficial, quando o exame é feito por duas pessoas idôneas."}
+    {
+      "banca": "FCC",
+      "ano": "2009",
+      "cargo": "Juiz Estadual (TJ-GO)",
+      "tipo": "me",
+      "enunciado": "O exame de corpo de delito e outras perícias serão realizados por",
+      "alternativas": [
+        "A) perito oficial e, na sua falta, por duas pessoas idôneas, ainda que não portadoras de diploma de curso superior.",
+        "B) perito oficial portador de diploma de curso superior.",
+        "C) dois peritos oficiais.",
+        "D) perito oficial, ainda que não portador de diploma de curso superior.",
+        "E) perito oficial e, na sua falta, por pessoa idônea portadora de diploma de curso superior."
+      ],
+      "gabarito": "B",
+      "comentario": "Pelo art. 159, caput, o exame é feito por perito oficial com diploma superior; um basta. Na falta dele, exigem-se duas pessoas idôneas, também diplomadas, o que torna erradas A e E."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2017",
+      "cargo": "Juiz Substituto (TJ-SP)",
+      "tipo": "me",
+      "enunciado": "No que diz respeito ao exame de corpo de delito e às perícias em geral, é correto afirmar que",
+      "alternativas": [
+        "A) será facultada ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a indicação de assistente técnico, vedada, porém, a formulação de quesitos.",
+        "B) é permitido às partes, durante o curso do processo, requerer a oitiva dos peritos para esclarecerem a prova, desde que o mandado de intimação e as questões a serem esclarecidas sejam encaminhados com antecedência mínima de 10 (dez) dias, podendo apresentar as respostas em laudo complementar.",
+        "C) é nulo o exame realizado por um só perito, considerando-se impedido o que tiver funcionado, anteriormente, na diligência de apreensão.",
+        "D) o assistente técnico atuará a partir de sua admissão pelo juiz, sempre antes da conclusão dos exames e elaboração do laudo pelo perito oficial, sendo as partes intimadas desta decisão."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 159, § 5º, I, traz o prazo de 10 dias e o laudo complementar. A erra ao vedar quesitos (§ 3º); C reproduz a Súmula 361, superada para peritos oficiais; D inverte o § 4º, pois o assistente atua após o laudo."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2017",
+      "cargo": "Defensor Público (DPE-RO)",
+      "tipo": "me",
+      "enunciado": "É correto afirmar sobre o exame de corpo de delito e das perícias em geral:",
+      "alternativas": [
+        "A) o exame de corpo de delito e outras perícias serão realizados por dois peritos oficiais, portadores de diploma de curso superior.",
+        "B) não há previsão legal no Código de Processo Penal acerca da formulação de quesitos e indicação de assistente técnico.",
+        "C) quando a infração deixar vestígios, é possível dispensar o exame de corpo de delito.",
+        "D) em caso de lesões corporais, a falta de exame complementar não pode ser suprida pela prova testemunhal.",
+        "E) se desaparecerem os vestígios, é possível que a prova testemunhal supra a ausência de exame de corpo de delito."
+      ],
+      "gabarito": "E",
+      "comentario": "É o art. 167 do CPP. A erra no número de peritos; B ignora o art. 159, § 3º; C contraria o art. 158 (a regra é a indispensabilidade); D contraria o art. 168, § 3º."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Auxiliar de Necropsia (PC-SP)",
+      "tipo": "me",
+      "enunciado": "De acordo com o Código de Processo Penal, salvo se os peritos, pela evidência dos sinais de morte, julgarem que possa ser feita antes, quantas horas é necessário aguardar como regra geral após o óbito para a realização da autópsia?",
+      "alternativas": [
+        "A) Quatro.",
+        "B) Três.",
+        "C) Cinco.",
+        "D) Duas.",
+        "E) Seis."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 162 do CPP exige que a autópsia seja feita pelo menos seis horas depois do óbito, com a exceção dos sinais evidentes de morte, que deve constar do auto."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Desenhista Técnico Pericial (PC-SP)",
+      "tipo": "me",
+      "enunciado": "A respeito do exame do corpo de delito, dispõe o Código de Processo Penal que, para representar as lesões encontradas no cadáver, os peritos, quando possível, juntarão ao laudo de exame",
+      "alternativas": [
+        "A) provas fotográficas, esquemas ou desenhos, devidamente rubricados.",
+        "B) provas de que não houve alteração do estado das coisas até sua chegada.",
+        "C) declarações das testemunhas que presenciaram o fato.",
+        "D) material suficiente para a eventualidade de nova perícia.",
+        "E) declarações dos familiares da vítima, devidamente assinadas."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 165 prevê fotografias, esquemas ou desenhos rubricados para representar as lesões do cadáver. O material para nova perícia (D) é do art. 170, relativo às perícias de laboratório."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Delegado de Polícia (PC-SP)",
+      "tipo": "me",
+      "enunciado": "No delito de homicídio, o exame de corpo de delito:",
+      "alternativas": [
+        "A) é prova pericial fundamental, sem a qual não pode haver o oferecimento da denúncia.",
+        "B) deve, em regra, ser realizado por perito oficial, portador de diploma de curso superior.",
+        "C) é dispensável, no caso de confissão do crime.",
+        "D) é dispensável, caso existam outras provas da prática delituosa.",
+        "E) deve ser realizado por dois peritos médicos pertencentes ao Instituto Médico Legal."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 159, caput. C contraria o art. 158. D é equivocada como regra, pois só se dispensa quando os vestígios desaparecem ou há exceção jurisprudencial. A e E são afirmações sem base legal."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Perito Criminal (PC-SP)",
+      "tipo": "me",
+      "enunciado": "A questão refere-se às normas do Código de Processo Penal. Consoante o tema 'Exame do corpo de delito e perícias em geral', assinale a alternativa correta.",
+      "alternativas": [
+        "A) Na falta de peritos oficiais, o exame será realizado por duas pessoas idôneas, portadoras ou não de diploma de curso superior, obrigatoriamente com habilitação técnica relacionada com a natureza do exame.",
+        "B) A decisão do juiz ficará adstrita ao laudo, não podendo rejeitá-lo, no todo ou em parte.",
+        "C) Não sendo possível o exame de corpo de delito, por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta.",
+        "D) Tanto os peritos oficiais quanto os peritos não oficiais devem prestar o compromisso de bem e fielmente desempenhar o encargo.",
+        "E) O exame de corpo de delito deverá ser feito das seis horas às vinte horas de qualquer dia da semana."
+      ],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 167. A erra ao dispensar o diploma (art. 159, § 1º). B contraria o art. 182. D erra porque o compromisso é dos não oficiais (§ 2º). E contraria o art. 161 (qualquer dia e hora)."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2012",
+      "cargo": "Escrivão de Polícia (PC-SP)",
+      "tipo": "me",
+      "enunciado": "Nos termos do art. 184 do CPP, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade, salvo quando se tratar de",
+      "alternativas": [
+        "A) pedido do acusado.",
+        "B) vistoria judicial.",
+        "C) pedido do Ministério Público.",
+        "D) exame de corpo de delito.",
+        "E) perícia contábil."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 184 ressalva expressamente o exame de corpo de delito, que não pode ser indeferido. A origem do pedido (acusado ou MP) não altera a regra."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2012",
+      "cargo": "Perito Criminal (PC-SP)",
+      "tipo": "me",
+      "enunciado": "Sobre o exame de corpo de delito e outras perícias, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Tratando-se de perícia complexa que abranja mais de uma área de conhecimento especializado, impor-se-á a atuação de mais de dois peritos oficiais, sendo vedado à parte indicar mais de um assistente técnico.",
+        "B) Na falta de perito oficial, o exame será realizado por 2 (duas) pessoas idôneas, portadoras de diploma de curso superior, necessariamente na área específica, dentre as que tiverem habilitação técnica relacionada com a natureza do exame.",
+        "C) Serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos e indicação de assistente técnico.",
+        "D) O exame de corpo de delito será realizado por perito oficial, obrigatoriamente portador de diploma do curso superior em Medicina.",
+        "E) Quando a infração deixar vestígios, será facultada ao juiz a determinação da realização do exame de corpo de delito, direto ou indireto, podendo tal exame ser suprido pela confissão do acusado."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 159, § 3º. A erra, pois a perícia complexa permite, não impõe, mais de um perito e mais de um assistente. B erra em 'necessariamente' (a lei diz preferencialmente). D exige Medicina sem base legal. E contraria o art. 158."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Médico Legista (PC-SP)",
+      "tipo": "me",
+      "enunciado": "Tendo em vista o que dispõe o Código de Processo Penal no tocante ao exame de corpo de delito e das perícias em geral, é correto afirmar que",
+      "alternativas": [
+        "A) o laudo pericial será elaborado no prazo máximo de 10 dias, podendo esse prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos.",
+        "B) o exame de corpo de delito será realizado por perito oficial, portador de diploma de curso de medicina ou, na falta deste, por um médico de confiança da autoridade policial.",
+        "C) todos os peritos, oficiais e não oficiais, prestarão o compromisso de bem e fielmente desempenhar o encargo assim que forem nomeados para realizar a perícia.",
+        "D) serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos, sendo, porém, vedada às partes a indicação de assistente técnico.",
+        "E) os cadáveres não poderão ser fotografados no local em que forem encontrados, devendo ser levados imediatamente ao Instituto Médico Legal para o exame pericial."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 160, parágrafo único. B e C contrariam o art. 159 (o compromisso é dos não oficiais). D ignora a indicação de assistente técnico (§ 3º). E contraria o art. 164, que manda fotografar o cadáver na posição em que for encontrado."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Psicólogo Policial Civil (PC-SC)",
+      "tipo": "me",
+      "enunciado": "Após ser cientificado sobre a ocorrência de um crime de homicídio, João, perito da Polícia Civil, compareceu ao local dos fatos e, de plano, distinguiu um elemento como de potencial interesse para a produção da prova pericial. Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que a atuação de João caracteriza a seguinte etapa na cadeia de custódia das provas:",
+      "alternativas": [
+        "A) acondicionamento.",
+        "B) reconhecimento.",
+        "C) processamento.",
+        "D) isolamento.",
+        "E) fixação."
+      ],
+      "gabarito": "B",
+      "comentario": "Distinguir um elemento como de potencial interesse para a prova pericial é o reconhecimento (art. 158-B, I). Isolamento, fixação, acondicionamento e processamento são etapas posteriores com outros conceitos."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Delegado de Polícia Substituto (PC-SC)",
+      "tipo": "me",
+      "enunciado": "Com relação aos vestígios, exames e perícias, analise as afirmativas a seguir. I. Quando o mecanismo de prospecção e preservação das provas não é quebrado, mantendo íntegra a história cronológica do vestígio, o juiz não poderá rejeitar o laudo pericial no todo ou em parte. II. No caso de lesão corporal, quando desaparecem os vestígios, a elaboração dos laudos poderá ser realizada por outros meios, como a apresentação de fotos que tenham sido tiradas à época da agressão, prontuários médicos fornecidos por postos de saúde e hospitais, entre outros elementos que tenham condições de formar um acervo probatório capaz de demonstrar a materialidade delitiva. III. Quanto à guarda do vestígio, o lacre rompido do recipiente deverá ser acondicionado no interior do novo recipiente, de acordo com a literalidade do Código de Processo Penal. Está correto o que se afirma em",
+      "alternativas": [
+        "A) I, II e III.",
+        "B) I, apenas.",
+        "C) II, apenas.",
+        "D) II, III, apenas.",
+        "E) I e III, apenas."
+      ],
+      "gabarito": "D",
+      "comentario": "I é falsa: o juiz sempre pode rejeitar o laudo (art. 182), mesmo com a cadeia íntegra. II é verdadeira (art. 167 e jurisprudência do STJ). III reproduz o art. 158-D, § 5º."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Analista Jurídico (TJ-SC)",
+      "tipo": "me",
+      "enunciado": "No curso de uma ação penal em que se apura a prática de um homicídio triplamente qualificado, verifica-se a necessidade de realização de perícia complexa, que abrange mais de uma área de conhecimento especializado. Ademais, em razão da complexidade da matéria, o Ministério Público e a defesa técnica demonstram interesse em indicar assistentes técnicos. Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que:",
+      "alternativas": [
+        "A) havendo requerimento de qualquer das partes, o material probatório que servirá de base à perícia será disponibilizado no ambiente do órgão oficial, que manterá a sua guarda, para exame pelos assistentes técnicos, na presença dos peritos oficiais, do juiz, da acusação e da defesa;",
+        "B) o laudo pericial será elaborado no prazo máximo de quinze dias, podendo esse prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos;",
+        "C) será possível a atuação de mais de um perito oficial, e as partes podem indicar mais de um assistente técnico;",
+        "D) os peritos oficiais prestarão o compromisso de bem e fielmente desempenhar o encargo;",
+        "E) os assistentes técnicos atuarão a partir de sua indicação pelas respectivas partes."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 159, § 7º. A erra ao exigir a presença de juiz, acusação e defesa (a lei fala em perito oficial). B troca 10 por 15 dias. D vale apenas para os não oficiais. E ignora a necessidade de admissão pelo juiz."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Oficial (PM-RJ)",
+      "tipo": "me",
+      "enunciado": "Após a prática de uma grave infração penal, Caio, perito da Polícia Civil, compareceu ao local dos fatos, dando início ao trabalho investigativo. Dessa forma, o agente público descreveu, de forma detalhada, os vestígios, conforme se encontravam no local do crime, e sua posição na área de exames, inclusive por meio de fotografias e filmagens. Em observância à legislação processual, Caio retratou os eventos em laudo pericial por ele produzido. Com base nas disposições do Código de Processo Penal, é correto afirmar que se está diante da seguinte etapa na cadeia de custódia das provas:",
+      "alternativas": [
+        "A) armazenamento;",
+        "B) reconhecimento;",
+        "C) recebimento;",
+        "D) fixação;",
+        "E) coleta."
+      ],
+      "gabarito": "D",
+      "comentario": "A descrição detalhada do vestígio como se encontra, com fotos ou filmagens, e sua inclusão no laudo é a fixação (art. 158-B, III). Coleta seria recolher o vestígio, e reconhecimento seria apenas distingui-lo."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2010",
+      "cargo": "Delegado de Polícia (PC-AP)",
+      "tipo": "me",
+      "enunciado": "Relativamente ao tema prova, analise as afirmativas a seguir: I. Em caso de lesões corporais, se o primeiro exame pericial tiver sido incompleto, proceder-se-á a exame complementar por determinação da autoridade policial ou judiciária, de ofício, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor. II. No exame para o reconhecimento de escritos, por comparação de letra, quando não houver escritos para a comparação ou forem insuficientes os exibidos, a autoridade mandará que a pessoa escreva o que lhe for ditado, não podendo o indiciado recusar-se sob pena de crime de desobediência. III. O juiz ficará adstrito ao laudo, não podendo aceitá-lo ou rejeitá-lo apenas em parte. Assinale:",
+      "alternativas": [
+        "A) se somente a afirmativa I estiver correta.",
+        "B) se somente a afirmativa II estiver correta.",
+        "C) se somente a afirmativa III estiver correta.",
+        "D) se somente as afirmativas II e III estiverem corretas.",
+        "E) se todas as afirmativas estiverem corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "I reproduz o art. 168. II erra, pois o acusado não é obrigado a fornecer padrões gráficos (nemo tenetur se detegere). III contraria o art. 182, que permite aceitar ou rejeitar o laudo no todo ou em parte."
+    },
+    {
+      "banca": "FCC (questão adaptada)",
+      "ano": "2018",
+      "cargo": "Defensor Público (DPE-AM)",
+      "tipo": "ce",
+      "enunciado": "O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior, havendo necessidade, segundo o Código de Processo Penal, de que sua formação técnica seja a mesma do exame a ser realizado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 159, caput, exige apenas o diploma de curso superior do perito oficial. A preferência pela área específica aparece só para os peritos não oficiais (§ 1º), e mesmo assim como preferência."
+    },
+    {
+      "banca": "VUNESP (questão adaptada)",
+      "ano": "2016",
+      "cargo": "Juiz (TJM-SP)",
+      "tipo": "ce",
+      "enunciado": "O exame de corpo e delito, por expressa determinação legal, exige a assinatura de dois peritos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Como regra, um único perito oficial realiza o exame (art. 159, caput). Dois peritos só são exigidos na falta de perito oficial, quando o exame é feito por duas pessoas idôneas."
+    }
   ],
   "lei": []
 }
