@@ -296,10 +296,15 @@ function drawSim(){const Q=SIM.Q;
 
 /* ---------- leitura em voz (funciona offline no aparelho) ---------- */
 const ttsOK='speechSynthesis' in window;
-function stopTTS(){if(ttsOK)speechSynthesis.cancel()}
-function speak(parts){if(!ttsOK)return;stopTTS();const vs=speechSynthesis.getVoices();const v=vs.find(x=>/pt-BR/i.test(x.lang))||vs.find(x=>/^pt/i.test(x.lang));
+let VOZES=[];const FALAS=[];
+if(ttsOK){const carregaVozes=()=>{VOZES=speechSynthesis.getVoices()};carregaVozes();speechSynthesis.addEventListener('voiceschanged',carregaVozes)}
+function stopTTS(){if(ttsOK){speechSynthesis.cancel();FALAS.length=0}}
+function speak(parts){if(!ttsOK)return;stopTTS();
+  const vs=VOZES.length?VOZES:speechSynthesis.getVoices();const v=vs.find(x=>/pt-BR/i.test(x.lang))||vs.find(x=>/^pt/i.test(x.lang));
   const text=parts.join('. ');const chunks=text.match(/[^.!?]{1,220}[.!?]?/g)||[text];
-  chunks.forEach(c=>{const u=new SpeechSynthesisUtterance(c);u.lang='pt-BR';if(v)u.voice=v;u.rate=1.05;speechSynthesis.speak(u)})}
+  chunks.forEach(c=>{const u=new SpeechSynthesisUtterance(c);u.lang='pt-BR';if(v)u.voice=v;u.rate=1.05;
+    const solta=()=>{const i=FALAS.indexOf(u);if(i>-1)FALAS.splice(i,1)};u.onend=solta;u.onerror=solta;
+    FALAS.push(u);speechSynthesis.speak(u)})}
 
 /* ---------- início ---------- */
 const net=()=>{$('#net').textContent=navigator.onLine?'':'sem internet · funcionando offline'};window.addEventListener('online',net);window.addEventListener('offline',net);net();

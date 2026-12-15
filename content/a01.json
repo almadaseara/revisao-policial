@@ -53,7 +53,7 @@
       "atencao": "Interesse secundário não é um interesse ilegítimo em si. Ele só não prevalece sobre o primário."
     },
     {
-      "titulo": "D. Princípios expressos do art. 37, caput",
+      "titulo": "D. Princípios expressos do art. 37, caput: visão geral",
       "texto": [
         "A Constituição enumera cinco princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência, reunidos na sigla LIMPE. A eficiência foi incluída pela EC 19/1998 e exige resultados, economicidade e avaliação de desempenho.",
         "A impessoalidade veda a promoção pessoal na publicidade oficial: não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores (art. 37, § 1º). A moralidade é a base da vedação ao nepotismo, que o STF reconheceu pela Súmula Vinculante 13 sem exigir lei."
@@ -79,6 +79,81 @@
         }
       ],
       "atencao": "A publicidade é requisito de eficácia do ato, não de existência. Cuidado com o item que inverte isso."
+    },
+    {
+      "titulo": "D.1 Legalidade (art. 37, caput)",
+      "texto": [
+        "Na Administração Pública, a legalidade significa que o agente só pode fazer o que a lei autoriza. Para o particular vale a regra inversa: pode fazer tudo o que a lei não proíbe.",
+        "A doutrina atual fala em juridicidade: a atuação administrativa deve respeitar a lei, a Constituição e os princípios, o que amplia o conceito de legalidade."
+      ],
+      "lei": "CF, art. 37, caput: a administração pública obedece, entre outros, ao princípio da legalidade.",
+      "itens": [
+        "Particular: pode tudo o que a lei não proíbe. Administração: só o que a lei autoriza.",
+        "Ato ilegal deve ser anulado pela própria Administração (Súmula 473 do STF).",
+        "Exceções ao sentido estrito: medidas provisórias e decreto autônomo (CF, art. 84, VI)."
+      ],
+      "exemplo": "Servidor que concede gratificação sem previsão em lei viola a legalidade, ainda que tenha boa intenção.",
+      "atencao": "Não confunda a legalidade do administrador com a do particular, que é a mais ampla."
+    },
+    {
+      "titulo": "D.2 Impessoalidade (art. 37, caput e § 1º)",
+      "texto": [
+        "A impessoalidade tem dois sentidos: a atuação pública deve buscar o interesse público, e não o interesse pessoal de quem governa ou de um grupo; e os administrados devem ser tratados com igualdade, sem favoritismo nem perseguição.",
+        "Na publicidade oficial, a Constituição veda a promoção pessoal: nomes, símbolos ou imagens de autoridades ou servidores não podem constar dela."
+      ],
+      "lei": "CF, art. 37, caput e § 1º: publicidade oficial não poderá conter nomes, símbolos ou imagens que caracterizem promoção pessoal.",
+      "itens": [
+        "Dois sentidos: finalidade pública e igualdade no tratamento dos administrados.",
+        "A vedação de promoção pessoal concretiza a impessoalidade.",
+        "A impessoalidade fundamenta também a vedação ao nepotismo, reconhecida pelo STF (SV 13)."
+      ],
+      "exemplo": "Obra pública com a foto e o nome do prefeito em placa viola a impessoalidade.",
+      "atencao": "Quando a banca traz nome ou imagem de autoridade em publicidade, a resposta costuma ser impessoalidade."
+    },
+    {
+      "titulo": "D.3 Moralidade (art. 37, caput e § 4º)",
+      "texto": [
+        "A moralidade exige que o agente público atue com honestidade, boa-fé e lealdade às instituições, mesmo quando o ato é formalmente legal.",
+        "Ela sustenta instrumentos de controle como a ação de improbidade administrativa, regulada pela Lei 8.429/1992, com as alterações da Lei 14.230/2021."
+      ],
+      "lei": "CF, art. 37, § 4º: os atos de improbidade importarão suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento ao erário, na forma da lei.",
+      "itens": [
+        "Moralidade vai além da legalidade: um ato pode ser legal e ainda assim ofender a moralidade.",
+        "Improbidade administrativa é a forma qualificada de violação da moralidade.",
+        "O STF aplicou a moralidade e a impessoalidade para vedar o nepotismo (ADC 12 e SV 13)."
+      ],
+      "exemplo": "Servidor que usa o cargo para favorecer um amigo em licitação, mesmo com procedimento formalmente correto, ofende a moralidade.",
+      "atencao": "Moralidade administrativa não é moral comum: o parâmetro é a probidade e a boa-fé no exercício da função."
+    },
+    {
+      "titulo": "D.4 Publicidade (art. 37, caput; art. 5º, XXXIII)",
+      "texto": [
+        "A publicidade dá conhecimento à sociedade dos atos da Administração e permite o controle social. Em regra, atos e informações públicos são acessíveis a todos.",
+        "Há exceções: o sigilo é admitido quando imprescindível à segurança da sociedade e do Estado, nos termos da lei."
+      ],
+      "lei": "CF, art. 5º, XXXIII: direito de receber informações dos órgãos públicos, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado.",
+      "itens": [
+        "Publicidade é requisito de eficácia do ato, não de existência.",
+        "O acesso à informação é regulado pela Lei 12.527/2011 (Lei de Acesso à Informação).",
+        "Publicidade oficial informa o cidadão; promoção pessoal exalta a autoridade e é vedada."
+      ],
+      "exemplo": "Nomeação publicada no Diário Oficial passa a produzir efeitos a partir dessa publicação.",
+      "atencao": "Cuidado com o item que diz que a publicidade é condição de existência do ato: a banca costuma usar essa inversão."
+    },
+    {
+      "titulo": "D.5 Eficiência (art. 37, caput)",
+      "texto": [
+        "A eficiência foi incluída no art. 37 pela EC 19/1998. Exige que a Administração atue com presteza, qualidade e bons resultados, com economicidade e uso racional dos recursos.",
+        "É um princípio de resultado aplicado dentro da lei: não autoriza descumprir a legalidade para ser mais rápido."
+      ],
+      "lei": "CF, art. 41, § 1º, III: perda do cargo do servidor estável mediante procedimento de avaliação periódica de desempenho, assegurada ampla defesa.",
+      "itens": [
+        "Eficiência está ligada a resultados, economicidade e qualidade do serviço.",
+        "A avaliação periódica de desempenho pode levar à perda do cargo do servidor estável (CF, art. 41, § 1º, III), na forma de lei complementar.",
+        "Eficiência não justifica violar a legalidade."
+      ],
+      "exemplo": "Órgão que compra material por preço muito acima do mercado, sem justificativa, afronta a economicidade, componente da eficiência.",
+      "atencao": "A banca gosta de perguntar quando a eficiência entrou no art. 37: foi pela EC 19/1998."
     },
     {
       "titulo": "E. Princípios legais e implícitos (Lei 9.784, art. 2º)",
