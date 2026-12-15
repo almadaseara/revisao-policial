@@ -121,6 +121,20 @@
       ],
       "exemplo": "«O projeto foi aprovado, embora tenha recebido críticas.» Trocar «embora» por «ainda que» mantém a concessão. Trocar por «porque» cria uma causa falsa.",
       "atencao": "O erro mais comum é aceitar o sinônimo que parece próximo sem testar a relação que o conector estabelece no período."
+    },
+    {
+      "titulo": "I. Compreensão, interpretação e extrapolação: definições e exemplos",
+      "texto": [
+        "Compreender é entender o que o texto diz de forma explícita. Interpretar é chegar ao que está implícito, a partir de pistas do próprio texto. Extrapolar é ir além do texto, acrescentando informações que ele não traz. Só a compreensão e a interpretação são corretas; a extrapolação costuma ser o erro da questão.",
+        "Os tipos textuais são modos de organizar o discurso: narração, descrição, dissertação, exposição e injunção. Já os gêneros são formas concretas de texto, como notícia, carta ou receita. Um mesmo gênero pode conter sequências de tipos diferentes."
+      ],
+      "itens": [
+        "Texto que diz que o réu foi preso em flagrante: compreensão.",
+        "Texto que sugere, pelo tom, que o autor está irritado: interpretação.",
+        "Afirmar que o réu confessou o crime, sem o texto dizer isso: extrapolação."
+      ],
+      "exemplo": "Uma notícia pode conter trechos narrativos e descritivos. Identificar o gênero não exige que todo o texto seja de um só tipo.",
+      "atencao": "Pegadinha: a banca marca como errada a alternativa que afirma algo que o texto não diz, mesmo que pareça lógico. Não use conhecimento externo para completar o texto."
     }
   ],
   "mnem": [],
@@ -298,65 +312,456 @@
     }
   ],
   "flash": [
-    {"f": "Compreensão × interpretação", "v": "Compreender é entender o que está escrito; interpretar é concluir o que o texto permite, com pistas do próprio texto."},
-    {"f": "Tema × ideia central", "v": "Tema é o assunto amplo; ideia central é o que o autor afirma sobre esse assunto."},
-    {"f": "Tópico frasal", "v": "Frase que sintetiza a ideia de um parágrafo. Costuma vir no início, mas pode estar no meio ou no fim."},
-    {"f": "Inferência válida", "v": "Conclusão sustentada pelo texto, mesmo sem estar escrita literalmente."},
-    {"f": "Extrapolação", "v": "Afirmativa que vai além do que o texto sustenta. É o erro típico em itens de inferência."},
-    {"f": "Palavras absolutas", "v": "«Sempre», «todos», «nenhum», «somente» tornam a afirmativa mais forte que o texto, quase sempre errada."},
-    {"f": "Pressuposto", "v": "Informação implícita que precisa ser verdadeira para a frase fazer sentido. Ex.: «voltou a» pressupõe situação anterior."},
-    {"f": "Pressuposto × subentendido", "v": "Pressuposto é imposto pela estrutura da frase; subentendido é recuperado pelo contexto e pela intenção do autor."},
-    {"f": "Tipo textual", "v": "Forma predominante de organizar o texto: narração, descrição, dissertação ou injunção."},
-    {"f": "Narração", "v": "Sequência de fatos com personagens, tempo e espaço, organizada em enredo."},
-    {"f": "Descrição", "v": "Caracterização de seres, lugares ou objetos, em geral sem sequência de ações."},
-    {"f": "Dissertação", "v": "Exposição de ideias. Pode ser argumentativa (defende uma tese) ou expositiva (informa)."},
-    {"f": "Injunção", "v": "Texto que orienta o leitor a fazer algo: instruções, receitas, regulamentos."},
-    {"f": "Gênero textual", "v": "Forma social reconhecida, definida por função e circulação: notícia, carta, e-mail, editorial, bula."},
-    {"f": "Tipo × gênero", "v": "Tipo é estrutura linguística; gênero é forma social. Um gênero pode combinar vários tipos."},
-    {"f": "Notícia", "v": "Relata um fato atual com informações objetivas e atribuição de fonte."},
-    {"f": "Editorial × artigo de opinião", "v": "Ambos argumentam. O editorial expressa a posição do veículo; o artigo traz a assinatura do autor."},
-    {"f": "Substituição de conector", "v": "Teste: a relação de sentido (oposição, causa, condição, concessão) permanece após a troca?"},
-    {"f": "«Embora» × «porque»", "v": "«Embora» é concessão; «porque» é causa. A troca altera o sentido do período."},
-    {"f": "«Mas» × «porém»", "v": "Ambos expressam oposição e costumam ser intercambiáveis, com ajuste da pontuação."},
-    {"f": "«Se» × «caso»", "v": "Ambos expressam condição e costumam ser intercambiáveis sem alterar o sentido."},
-    {"f": "Ironia", "v": "Dizer o contrário do que se pensa para criticar. A leitura exige o contexto, não só o sentido literal."},
-    {"f": "Anáfora", "v": "Termo que retoma outro já citado. Ao substituí-lo, mantenha a mesma referência."},
-    {"f": "«Pelo menos um»", "v": "Garante a existência de ao menos um elemento; não autoriza concluir que são todos."},
-    {"f": "«Alguns» × «todos»", "v": "«Todos» autoriza «alguns»; «alguns» não autoriza «todos»."},
-    {"f": "Alternativa com «exceto»", "v": "Procure a única alternativa que contraria o texto. Leia o enunciado antes das alternativas."},
-    {"f": "Conclusão não fundada", "v": "Se a informação não aparece e não pode ser deduzida, a afirmativa é errada, mesmo que verdadeira no mundo real."},
-    {"f": "Futuro do pretérito", "v": "«Faria», «seria» em período hipotético indicam fato não confirmado."},
-    {"f": "«Afirmar» × «sugerir»", "v": "Afirmar é dizer de forma explícita; sugerir é deixar implícito. Itens sobre o que o autor afirma exigem texto literal."},
-    {"f": "Título × tema", "v": "O título pode antecipar o tema, mas a ideia central precisa ser confirmada no corpo do texto."},
-    {"f": "Coesão e interpretação", "v": "Conectores e pronomes mostram a relação entre as partes. Ler essa relação evita erro de interpretação."},
-    {"f": "Caso prático: quantificador", "v": "Texto com «muitos» não autoriza «todos». Compare sempre o quantificador do texto com o da afirmativa."},
-    {"f": "Caso prático: conector", "v": "Texto com «embora» não pode virar «porque» sem mudar o sentido. Teste a relação de sentido antes de aceitar a troca."},
-    {"f": "Caso prático: pressuposto", "v": "«Deixou de fumar» pressupõe que fumava. Não pressupõe o motivo de ter parado."},
-    {"f": "Caso prático: tipo", "v": "Texto com sequência de instruções e verbos no imperativo é, predominantemente, injuntivo."}
+    {
+      "f": "Compreensão × interpretação",
+      "v": "Compreender é entender o que está escrito; interpretar é concluir o que o texto permite, com pistas do próprio texto."
+    },
+    {
+      "f": "Tema × ideia central",
+      "v": "Tema é o assunto amplo; ideia central é o que o autor afirma sobre esse assunto."
+    },
+    {
+      "f": "Tópico frasal",
+      "v": "Frase que sintetiza a ideia de um parágrafo. Costuma vir no início, mas pode estar no meio ou no fim."
+    },
+    {
+      "f": "Inferência válida",
+      "v": "Conclusão sustentada pelo texto, mesmo sem estar escrita literalmente."
+    },
+    {
+      "f": "Extrapolação",
+      "v": "Afirmativa que vai além do que o texto sustenta. É o erro típico em itens de inferência."
+    },
+    {
+      "f": "Palavras absolutas",
+      "v": "«Sempre», «todos», «nenhum», «somente» tornam a afirmativa mais forte que o texto, quase sempre errada."
+    },
+    {
+      "f": "Pressuposto",
+      "v": "Informação implícita que precisa ser verdadeira para a frase fazer sentido. Ex.: «voltou a» pressupõe situação anterior."
+    },
+    {
+      "f": "Pressuposto × subentendido",
+      "v": "Pressuposto é imposto pela estrutura da frase; subentendido é recuperado pelo contexto e pela intenção do autor."
+    },
+    {
+      "f": "Tipo textual",
+      "v": "Forma predominante de organizar o texto: narração, descrição, dissertação ou injunção."
+    },
+    {
+      "f": "Narração",
+      "v": "Sequência de fatos com personagens, tempo e espaço, organizada em enredo."
+    },
+    {
+      "f": "Descrição",
+      "v": "Caracterização de seres, lugares ou objetos, em geral sem sequência de ações."
+    },
+    {
+      "f": "Dissertação",
+      "v": "Exposição de ideias. Pode ser argumentativa (defende uma tese) ou expositiva (informa)."
+    },
+    {
+      "f": "Injunção",
+      "v": "Texto que orienta o leitor a fazer algo: instruções, receitas, regulamentos."
+    },
+    {
+      "f": "Gênero textual",
+      "v": "Forma social reconhecida, definida por função e circulação: notícia, carta, e-mail, editorial, bula."
+    },
+    {
+      "f": "Tipo × gênero",
+      "v": "Tipo é estrutura linguística; gênero é forma social. Um gênero pode combinar vários tipos."
+    },
+    {
+      "f": "Notícia",
+      "v": "Relata um fato atual com informações objetivas e atribuição de fonte."
+    },
+    {
+      "f": "Editorial × artigo de opinião",
+      "v": "Ambos argumentam. O editorial expressa a posição do veículo; o artigo traz a assinatura do autor."
+    },
+    {
+      "f": "Substituição de conector",
+      "v": "Teste: a relação de sentido (oposição, causa, condição, concessão) permanece após a troca?"
+    },
+    {
+      "f": "«Embora» × «porque»",
+      "v": "«Embora» é concessão; «porque» é causa. A troca altera o sentido do período."
+    },
+    {
+      "f": "«Mas» × «porém»",
+      "v": "Ambos expressam oposição e costumam ser intercambiáveis, com ajuste da pontuação."
+    },
+    {
+      "f": "«Se» × «caso»",
+      "v": "Ambos expressam condição e costumam ser intercambiáveis sem alterar o sentido."
+    },
+    {
+      "f": "Ironia",
+      "v": "Dizer o contrário do que se pensa para criticar. A leitura exige o contexto, não só o sentido literal."
+    },
+    {
+      "f": "Anáfora",
+      "v": "Termo que retoma outro já citado. Ao substituí-lo, mantenha a mesma referência."
+    },
+    {
+      "f": "«Pelo menos um»",
+      "v": "Garante a existência de ao menos um elemento; não autoriza concluir que são todos."
+    },
+    {
+      "f": "«Alguns» × «todos»",
+      "v": "«Todos» autoriza «alguns»; «alguns» não autoriza «todos»."
+    },
+    {
+      "f": "Alternativa com «exceto»",
+      "v": "Procure a única alternativa que contraria o texto. Leia o enunciado antes das alternativas."
+    },
+    {
+      "f": "Conclusão não fundada",
+      "v": "Se a informação não aparece e não pode ser deduzida, a afirmativa é errada, mesmo que verdadeira no mundo real."
+    },
+    {
+      "f": "Futuro do pretérito",
+      "v": "«Faria», «seria» em período hipotético indicam fato não confirmado."
+    },
+    {
+      "f": "«Afirmar» × «sugerir»",
+      "v": "Afirmar é dizer de forma explícita; sugerir é deixar implícito. Itens sobre o que o autor afirma exigem texto literal."
+    },
+    {
+      "f": "Título × tema",
+      "v": "O título pode antecipar o tema, mas a ideia central precisa ser confirmada no corpo do texto."
+    },
+    {
+      "f": "Coesão e interpretação",
+      "v": "Conectores e pronomes mostram a relação entre as partes. Ler essa relação evita erro de interpretação."
+    },
+    {
+      "f": "Caso prático: quantificador",
+      "v": "Texto com «muitos» não autoriza «todos». Compare sempre o quantificador do texto com o da afirmativa."
+    },
+    {
+      "f": "Caso prático: conector",
+      "v": "Texto com «embora» não pode virar «porque» sem mudar o sentido. Teste a relação de sentido antes de aceitar a troca."
+    },
+    {
+      "f": "Caso prático: pressuposto",
+      "v": "«Deixou de fumar» pressupõe que fumava. Não pressupõe o motivo de ter parado."
+    },
+    {
+      "f": "Caso prático: tipo",
+      "v": "Texto com sequência de instruções e verbos no imperativo é, predominantemente, injuntivo."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A promessa da prefeitura era consertar a iluminação da praça até o fim do mês. Como nenhuma equipe foi enviada ao local, os moradores continuam caminhando no escuro.» Assinale a opção que apresenta a ideia central do texto.", "alternativas": ["A) A praça precisa de uma reforma completa, e a iluminação é apenas um dos problemas.", "B) A chuva forte danificou diversos equipamentos públicos da cidade.", "C) Os moradores reclamam da praça porque ela é escura e perigosa à noite.", "D) A prefeitura resolveu o problema da iluminação, mas os moradores continuam insatisfeitos.", "E) A promessa da prefeitura de consertar a iluminação da praça não foi cumprida."], "gabarito": "E", "comentario": "A ideia central é que a promessa não se cumpriu, já que nenhuma equipe foi enviada. A alternativa A extrapola, pois fala em reforma completa, que o texto não menciona. B e D não aparecem no texto, e C tira como causa principal algo que é só consequência da falta de conserto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Ana chegava ao trabalho às sete horas todas as manhãs desde que assumiu o setor. Hoje, porém, o portão estava fechado, e ela esperou quase uma hora pela chegada do vigia.» Julgue os itens. I. Ana costuma chegar antes das oito horas. II. Ana trabalha no setor há algum tempo. III. O vigia costuma se atrasar todos os dias. Assinale a opção correta.", "alternativas": ["A) Apenas os itens I e II estão certos.", "B) Apenas o item I está certo.", "C) Apenas os itens II e III estão certos.", "D) Os itens I, II e III estão certos.", "E) Nenhum dos itens está certo."], "gabarito": "A", "comentario": "O item I é inferência válida, pois sete horas é antes de oito. O item II se sustenta na expressão «todas as manhãs desde que assumiu o setor». O item III é extrapolação, porque o texto relata um único dia de atraso, uma exceção, e não um hábito."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «O projeto foi aprovado, embora tenha recebido críticas de técnicos da área.» Assinale a opção em que a substituição de «embora» preserva o sentido e a correção do período.", "alternativas": ["A) porque", "B) ainda que", "C) portanto", "D) desde que", "E) já que"], "gabarito": "B", "comentario": "«Embora» e «ainda que» expressam concessão, a mesma relação do período, e a forma verbal «tenha recebido» continua adequada ao subjuntivo. «Porque» e «já que» criam causa falsa, «portanto» cria conclusão e «desde que» expressa condição."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Carlos voltou a estudar pela manhã, depois de um período dedicado apenas ao trabalho.» Assinale a opção que indica um pressuposto do texto.", "alternativas": ["A) Carlos trabalha em período integral desde o início do ano.", "B) Carlos abandonou os estudos porque não conseguia conciliar trabalho e estudo.", "C) Carlos já estudou pela manhã em algum momento anterior.", "D) Carlos prefere estudar à noite.", "E) Carlos pretende concluir um curso superior."], "gabarito": "C", "comentario": "«Voltou a» pressupõe que Carlos já estudava pela manhã antes. A alternativa B afirma uma causa que o texto não informa, e A, D e E são extrapolações que não decorrem da estrutura da frase."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Primeiro, abra o painel lateral. Depois, selecione a opção Configurações e marque o campo desejado. Por fim, clique em salvar.» Assinale a opção que indica o tipo textual predominante.", "alternativas": ["A) narrativo", "B) descritivo", "C) dissertativo-argumentativo", "D) injuntivo", "E) dissertativo-expositivo"], "gabarito": "D", "comentario": "O texto orienta o leitor, por etapas, sobre o que fazer, o que caracteriza o tipo injuntivo. Não há fatos com personagens (narração), nem caracterização (descrição), nem defesa de tese (argumentação)."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere a afirmativa: «A bula de um medicamento traz orientações sobre como tomar o remédio e advertências sobre riscos.» Assinale a opção correta a respeito do texto e de sua classificação.", "alternativas": ["A) A bula é um gênero textual que pode combinar tipos injuntivos e expositivos.", "B) A bula é um tipo textual, por ser curta e objetiva.", "C) A bula é narrativa, pois relata o uso do medicamento.", "D) A bula pertence ao tipo dissertativo, por apresentar argumentos a favor do remédio.", "E) Gênero e tipo textual são sinônimos, e a bula é apenas um tipo injuntivo."], "gabarito": "A", "comentario": "Bula é gênero, forma social definida pela função e circulação, e combina trechos injuntivos (como tomar) e expositivos (o que é o remédio e seus riscos). B confunde gênero com tipo, C e D atribuem tipos que o texto não apresenta, e E trata os dois conceitos como sinônimos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Nenhum candidato que chegou atrasado pôde entrar na sala.» Julgue os itens. I. Os candidatos que chegaram atrasados não entraram na sala. II. Todos os candidatos da sala chegaram no horário. III. Quem chegou no horário entrou na sala. Assinale a opção correta.", "alternativas": ["A) Os itens I, II e III estão certos.", "B) Apenas o item I está certo.", "C) Apenas o item II está certo.", "D) Apenas os itens I e II estão certos.", "E) Nenhum dos itens está certo."], "gabarito": "B", "comentario": "O item I reformula corretamente a informação do texto. O item II é extrapolação com palavra absoluta, pois o texto não fala de quem chegou no horário. O item III também não se sustenta, já que o texto não diz nada sobre quem chegou no horário."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A equipe reviu o cronograma; contudo, o prazo final não mudou.» Assinale a opção em que o conector substituto preserva a relação de sentido do período.", "alternativas": ["A) portanto", "B) porque", "C) consequentemente", "D) por isso", "E) entretanto"], "gabarito": "E", "comentario": "«Contudo» expressa oposição entre rever o cronograma e manter o prazo, e «entretanto» tem o mesmo valor. «Portanto», «porque», «consequentemente» e «por isso» expressam conclusão, causa ou consequência, e alteram a relação de sentido."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A coleta seletiva depende da participação da população. Quando os moradores separam o lixo orgânico do reciclável, a usina reduz o desperdício e o custo de processamento. Por isso, a educação ambiental nas escolas é tão importante quanto a própria estrutura de coleta.» Assinale a opção que apresenta a ideia central do texto.", "alternativas": ["A) As escolas devem ser responsáveis pela coleta seletiva.", "B) As usinas de reciclagem têm um custo elevado de operação.", "C) A eficácia da coleta seletiva depende da participação da população, reforçada pela educação ambiental.", "D) O lixo orgânico é mais difícil de processar que o reciclável.", "E) A estrutura de coleta é mais importante que a educação ambiental."], "gabarito": "C", "comentario": "A ideia central está na relação entre a participação da população e o sucesso da coleta, com destaque para a educação ambiental. A alternativa E inverte a comparação do último período, e A, B e D são detalhes ou afirmações que o texto não faz."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «O aumento de casos de dengue no verão está ligado ao acúmulo de água parada em recipientes domésticos. Por isso, campanhas de eliminação de criadouros são a forma mais eficaz de prevenção, segundo especialistas.» Assinale a opção correta.", "alternativas": ["A) A dengue é uma doença exclusiva do verão.", "B) Os especialistas recomendam que a população evite o uso de recipientes.", "C) Segundo o texto, a prevenção mais eficaz da dengue é a eliminação de criadouros.", "D) As campanhas de prevenção são caras e pouco eficientes.", "E) A água parada é a única causa da dengue."], "gabarito": "C", "comentario": "O texto atribui aos especialistas a afirmação de que a eliminação de criadouros é a prevenção mais eficaz, o que sustenta a alternativa C. A, D e E generalizam ou inventam informações, e B altera a recomendação do texto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A cidade perdeu, em dez anos, a maior parte de suas feiras livres. Hoje, os comerciantes que ainda resistem dependem quase inteiramente de clientes antigos.» Assinale a opção correta.", "alternativas": ["A) As feiras livres desapareceram completamente da cidade.", "B) Os comerciantes novos atraem mais clientes que os antigos.", "C) A clientela nova é a principal responsável pela sobrevivência das feiras.", "D) Infere-se que restam feiras cujos comerciantes dependem de clientes antigos.", "E) A cidade ampliou o número de feiras livres nos últimos dez anos."], "gabarito": "D", "comentario": "A expressão «os comerciantes que ainda resistem» indica que há feiras remanescentes, e «dependem quase inteiramente de clientes antigos» sustenta a conclusão da alternativa D. A diz «completamente», que o texto contraria com «a maior parte»."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Um e-mail corporativo solicita a assinatura de um documento até sexta-feira e informa o procedimento para o envio.» Assinale a opção correta a respeito de gênero e tipo textual.", "alternativas": ["A) O e-mail é um tipo textual narrativo, pois relata uma solicitação.", "B) O gênero e-mail é definido pela forma de organização do conteúdo, e não pela sua finalidade.", "C) Textos injuntivos não podem circular em comunicações oficiais.", "D) Um mesmo gênero textual pode combinar diferentes tipos textuais.", "E) Tipo e gênero textual são termos sinônimos."], "gabarito": "D", "comentario": "Gênero é forma social definida por função e circulação, e pode combinar vários tipos, como o injuntivo de pedir a assinatura e o expositivo de informar o prazo. B inverte o critério, já que o gênero depende da função, e A, C e E trazem erros conceituais."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Ao amanhecer, o velho pescador saiu da casa de madeira, caminhou até o cais e lançou a rede pela primeira vez naquele dia.» Assinale a opção que indica o tipo textual predominante do trecho.", "alternativas": ["A) narrativo", "B) descritivo", "C) injuntivo", "D) dissertativo-argumentativo", "E) expositivo"], "gabarito": "A", "comentario": "O trecho apresenta uma sequência de ações de um personagem em tempo e espaço, que é o traço do tipo narrativo. A descrição aparece apenas de forma discreta, e o trecho não orienta o leitor nem defende tese."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Que belo serviço: a internet caiu justamente na hora da entrega do trabalho.» Assinale a opção que descreve corretamente o sentido do trecho.", "alternativas": ["A) Elogio ao serviço de internet.", "B) Informação literal de que a internet é excelente.", "C) Agradecimento pela entrega do trabalho.", "D) Posição neutra sobre a qualidade do serviço.", "E) Crítica irônica ao serviço de internet, que falhou no pior momento."], "gabarito": "E", "comentario": "A expressão «que belo serviço» diz o contrário do que se quer dizer, o que caracteriza a ironia. A leitura literal (A e B) ignora o contexto da queda no momento da entrega, e C e D não correspondem ao sentido do trecho."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Se o governo aprovasse a proposta, a economia se recuperaria mais rapidamente.» Assinale a opção que indica uma inferência correta.", "alternativas": ["A) O governo aprovou a proposta.", "B) A proposta ainda não foi aprovada.", "C) A economia já está em recuperação rápida.", "D) A aprovação da proposta é certa.", "E) O governo rejeitou a proposta."], "gabarito": "B", "comentario": "O período é hipotético: o futuro do pretérito e o pretérito do subjuntivo indicam que a aprovação não ocorreu. A alternativa A e D tratam a hipótese como fato, C contraria o texto e E afirma uma rejeição que o texto não relata."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Ana perdeu o ônibus e chegou atrasada, mas ajudou o colega que tinha esquecido o crachá.» Assinale a opção que apresenta a ideia central do texto.", "alternativas": ["A) A solidariedade de Ana se manifesta mesmo quando ela enfrenta um contratempo.", "B) Ana costuma chegar atrasada ao trabalho.", "C) O colega de Ana esqueceu o crachá por descuido.", "D) Perder o ônibus é a principal causa de atrasos.", "E) Ana não gostou de ajudar o colega."], "gabarito": "A", "comentario": "O texto une o contratempo de Ana, o atraso, e o gesto de ajudar o colega, o que sustenta a ideia de solidariedade mesmo em dificuldade. B generaliza um fato isolado, C e E contrariam ou inventam informações e D tira uma generalização que o texto não faz."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Em grande parte dos municípios, a coleta de lixo ocorre três vezes por semana.» Assinale a opção correta.", "alternativas": ["A) Em todos os municípios, a coleta ocorre três vezes por semana.", "B) Há municípios em que a coleta de lixo ocorre três vezes por semana.", "C) A coleta de lixo é feita diariamente na maior parte do país.", "D) Nenhum município faz coleta de lixo três vezes por semana.", "E) A coleta de lixo é um serviço exclusivo das grandes cidades."], "gabarito": "B", "comentario": "«Grande parte» garante a existência de municípios com essa frequência, o que sustenta a alternativa B. A diz «todos» e D diz «nenhum», ambos absolutos que o texto não autoriza, e C e E inventam informações."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «A empresa anunciou a fusão. Essa decisão preocupou os funcionários.» Assinale a opção que classifica corretamente o termo «Essa decisão».", "alternativas": ["A) elipse, pois omite um termo já citado", "B) catáfora, pois antecipa o conteúdo do anúncio", "C) conjunção explicativa, que introduz uma causa", "D) expressão de tempo, que indica simultaneidade", "E) anáfora nominal, que retoma o anúncio e resume o seu sentido"], "gabarito": "E", "comentario": "«Essa decisão» retoma o que foi anunciado e encapsula o sentido da fusão, o que caracteriza anáfora nominal. A catáfora aponta para algo que vem depois, e a elipse seria a omissão do termo, o que não ocorre aqui."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Os técnicos concordam que o novo sistema é mais rápido; alguns deles, porém, consideram que ele ainda precisa de ajustes.» Assinale a opção correta.", "alternativas": ["A) Todos os técnicos consideram o sistema perfeito.", "B) Nenhum técnico tem dúvidas sobre o sistema.", "C) O sistema é mais lento que o anterior.", "D) Infere-se que pelo menos um técnico vê necessidade de ajustes no sistema.", "E) Os técnicos discordam totalmente entre si."], "gabarito": "D", "comentario": "A expressão «alguns deles» garante que ao menos um técnico considera necessários os ajustes, o que sustenta a alternativa D. A, B e E usam palavras absolutas que o texto contraria, e C inverte a comparação do texto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «O diretor, que chegou cedo, decidiu adiar a reunião, pois muitos colegas ainda não haviam chegado.» Assinale a opção em que a substituição de «pois» preserva o sentido do período.", "alternativas": ["A) porque", "B) embora", "C) portanto", "D) mas", "E) ainda que"], "gabarito": "A", "comentario": "«Pois» iniciando a oração, antes do verbo (conjunção explicativa), expressa causa, e «porque» tem a mesma relação. Atenção: «pois» posposto ao verbo («Estudou muito; passou, pois, na prova») é conclusivo. «Embora» e «ainda que» expressam concessão, «portanto» expressa conclusão e «mas» expressa oposição, todas alterando a relação de sentido."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «João já não viaja de avião desde o acidente.» Assinale a opção que indica um pressuposto do texto.", "alternativas": ["A) João tem medo de avião porque sofreu um acidente.", "B) João viajava de avião antes do acidente.", "C) João nunca mais viajará de avião.", "D) O acidente foi de grande gravidade.", "E) João pretende viajar em breve."], "gabarito": "B", "comentario": "«Já não» pressupõe que João viajava de avião antes, o que é a informação implícita da frase. A informa uma causa e um sentimento que o texto não traz, C e E são extrapolações, e D não consta do texto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «Prefeitura inaugura creche com 120 vagas no bairro, segundo informou a secretaria de educação.» Assinale a opção correta a respeito do texto, que tem características de notícia.", "alternativas": ["A) É um texto injuntivo, pois orienta o leitor a procurar a creche.", "B) Predomina a opinião pessoal do autor sobre a administração municipal.", "C) Apresenta o fato com informação objetiva e atribui a fonte da informação, traço do gênero notícia.", "D) É necessariamente narrativo, pois relata um fato.", "E) Não pode conter dados numéricos, como o número de vagas."], "gabarito": "C", "comentario": "A notícia relata um fato com informações objetivas e indica a fonte, aqui a secretaria de educação. A alternativa D confunde o relato de um fato com o tipo narrativo, que é apenas um dos tipos possíveis, e A, B e E atribuem ao texto características que ele não tem."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A promessa da prefeitura era consertar a iluminação da praça até o fim do mês. Como nenhuma equipe foi enviada ao local, os moradores continuam caminhando no escuro.» Assinale a opção que apresenta a ideia central do texto.",
+      "alternativas": [
+        "A) A praça precisa de uma reforma completa, e a iluminação é apenas um dos problemas.",
+        "B) A chuva forte danificou diversos equipamentos públicos da cidade.",
+        "C) Os moradores reclamam da praça porque ela é escura e perigosa à noite.",
+        "D) A prefeitura resolveu o problema da iluminação, mas os moradores continuam insatisfeitos.",
+        "E) A promessa da prefeitura de consertar a iluminação da praça não foi cumprida."
+      ],
+      "gabarito": "E",
+      "comentario": "A ideia central é que a promessa não se cumpriu, já que nenhuma equipe foi enviada. A alternativa A extrapola, pois fala em reforma completa, que o texto não menciona. B e D não aparecem no texto, e C tira como causa principal algo que é só consequência da falta de conserto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Ana chegava ao trabalho às sete horas todas as manhãs desde que assumiu o setor. Hoje, porém, o portão estava fechado, e ela esperou quase uma hora pela chegada do vigia.» Julgue os itens. I. Ana costuma chegar antes das oito horas. II. Ana trabalha no setor há algum tempo. III. O vigia costuma se atrasar todos os dias. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Os itens I, II e III estão certos.",
+        "E) Nenhum dos itens está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item I é inferência válida, pois sete horas é antes de oito. O item II se sustenta na expressão «todas as manhãs desde que assumiu o setor». O item III é extrapolação, porque o texto relata um único dia de atraso, uma exceção, e não um hábito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «O projeto foi aprovado, embora tenha recebido críticas de técnicos da área.» Assinale a opção em que a substituição de «embora» preserva o sentido e a correção do período.",
+      "alternativas": [
+        "A) porque",
+        "B) ainda que",
+        "C) portanto",
+        "D) desde que",
+        "E) já que"
+      ],
+      "gabarito": "B",
+      "comentario": "«Embora» e «ainda que» expressam concessão, a mesma relação do período, e a forma verbal «tenha recebido» continua adequada ao subjuntivo. «Porque» e «já que» criam causa falsa, «portanto» cria conclusão e «desde que» expressa condição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Carlos voltou a estudar pela manhã, depois de um período dedicado apenas ao trabalho.» Assinale a opção que indica um pressuposto do texto.",
+      "alternativas": [
+        "A) Carlos trabalha em período integral desde o início do ano.",
+        "B) Carlos abandonou os estudos porque não conseguia conciliar trabalho e estudo.",
+        "C) Carlos já estudou pela manhã em algum momento anterior.",
+        "D) Carlos prefere estudar à noite.",
+        "E) Carlos pretende concluir um curso superior."
+      ],
+      "gabarito": "C",
+      "comentario": "«Voltou a» pressupõe que Carlos já estudava pela manhã antes. A alternativa B afirma uma causa que o texto não informa, e A, D e E são extrapolações que não decorrem da estrutura da frase."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Primeiro, abra o painel lateral. Depois, selecione a opção Configurações e marque o campo desejado. Por fim, clique em salvar.» Assinale a opção que indica o tipo textual predominante.",
+      "alternativas": [
+        "A) narrativo",
+        "B) descritivo",
+        "C) dissertativo-argumentativo",
+        "D) injuntivo",
+        "E) dissertativo-expositivo"
+      ],
+      "gabarito": "D",
+      "comentario": "O texto orienta o leitor, por etapas, sobre o que fazer, o que caracteriza o tipo injuntivo. Não há fatos com personagens (narração), nem caracterização (descrição), nem defesa de tese (argumentação)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a afirmativa: «A bula de um medicamento traz orientações sobre como tomar o remédio e advertências sobre riscos.» Assinale a opção correta a respeito do texto e de sua classificação.",
+      "alternativas": [
+        "A) A bula é um gênero textual que pode combinar tipos injuntivos e expositivos.",
+        "B) A bula é um tipo textual, por ser curta e objetiva.",
+        "C) A bula é narrativa, pois relata o uso do medicamento.",
+        "D) A bula pertence ao tipo dissertativo, por apresentar argumentos a favor do remédio.",
+        "E) Gênero e tipo textual são sinônimos, e a bula é apenas um tipo injuntivo."
+      ],
+      "gabarito": "A",
+      "comentario": "Bula é gênero, forma social definida pela função e circulação, e combina trechos injuntivos (como tomar) e expositivos (o que é o remédio e seus riscos). B confunde gênero com tipo, C e D atribuem tipos que o texto não apresenta, e E trata os dois conceitos como sinônimos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Nenhum candidato que chegou atrasado pôde entrar na sala.» Julgue os itens. I. Os candidatos que chegaram atrasados não entraram na sala. II. Todos os candidatos da sala chegaram no horário. III. Quem chegou no horário entrou na sala. Assinale a opção correta.",
+      "alternativas": [
+        "A) Os itens I, II e III estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas o item II está certo.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum dos itens está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item I reformula corretamente a informação do texto. O item II é extrapolação com palavra absoluta, pois o texto não fala de quem chegou no horário. O item III também não se sustenta, já que o texto não diz nada sobre quem chegou no horário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A equipe reviu o cronograma; contudo, o prazo final não mudou.» Assinale a opção em que o conector substituto preserva a relação de sentido do período.",
+      "alternativas": [
+        "A) portanto",
+        "B) porque",
+        "C) consequentemente",
+        "D) por isso",
+        "E) entretanto"
+      ],
+      "gabarito": "E",
+      "comentario": "«Contudo» expressa oposição entre rever o cronograma e manter o prazo, e «entretanto» tem o mesmo valor. «Portanto», «porque», «consequentemente» e «por isso» expressam conclusão, causa ou consequência, e alteram a relação de sentido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A coleta seletiva depende da participação da população. Quando os moradores separam o lixo orgânico do reciclável, a usina reduz o desperdício e o custo de processamento. Por isso, a educação ambiental nas escolas é tão importante quanto a própria estrutura de coleta.» Assinale a opção que apresenta a ideia central do texto.",
+      "alternativas": [
+        "A) As escolas devem ser responsáveis pela coleta seletiva.",
+        "B) As usinas de reciclagem têm um custo elevado de operação.",
+        "C) A eficácia da coleta seletiva depende da participação da população, reforçada pela educação ambiental.",
+        "D) O lixo orgânico é mais difícil de processar que o reciclável.",
+        "E) A estrutura de coleta é mais importante que a educação ambiental."
+      ],
+      "gabarito": "C",
+      "comentario": "A ideia central está na relação entre a participação da população e o sucesso da coleta, com destaque para a educação ambiental. A alternativa E inverte a comparação do último período, e A, B e D são detalhes ou afirmações que o texto não faz."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «O aumento de casos de dengue no verão está ligado ao acúmulo de água parada em recipientes domésticos. Por isso, campanhas de eliminação de criadouros são a forma mais eficaz de prevenção, segundo especialistas.» Assinale a opção correta.",
+      "alternativas": [
+        "A) A dengue é uma doença exclusiva do verão.",
+        "B) Os especialistas recomendam que a população evite o uso de recipientes.",
+        "C) Segundo o texto, a prevenção mais eficaz da dengue é a eliminação de criadouros.",
+        "D) As campanhas de prevenção são caras e pouco eficientes.",
+        "E) A água parada é a única causa da dengue."
+      ],
+      "gabarito": "C",
+      "comentario": "O texto atribui aos especialistas a afirmação de que a eliminação de criadouros é a prevenção mais eficaz, o que sustenta a alternativa C. A, D e E generalizam ou inventam informações, e B altera a recomendação do texto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A cidade perdeu, em dez anos, a maior parte de suas feiras livres. Hoje, os comerciantes que ainda resistem dependem quase inteiramente de clientes antigos.» Assinale a opção correta.",
+      "alternativas": [
+        "A) As feiras livres desapareceram completamente da cidade.",
+        "B) Os comerciantes novos atraem mais clientes que os antigos.",
+        "C) A clientela nova é a principal responsável pela sobrevivência das feiras.",
+        "D) Infere-se que restam feiras cujos comerciantes dependem de clientes antigos.",
+        "E) A cidade ampliou o número de feiras livres nos últimos dez anos."
+      ],
+      "gabarito": "D",
+      "comentario": "A expressão «os comerciantes que ainda resistem» indica que há feiras remanescentes, e «dependem quase inteiramente de clientes antigos» sustenta a conclusão da alternativa D. A diz «completamente», que o texto contraria com «a maior parte»."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Um e-mail corporativo solicita a assinatura de um documento até sexta-feira e informa o procedimento para o envio.» Assinale a opção correta a respeito de gênero e tipo textual.",
+      "alternativas": [
+        "A) O e-mail é um tipo textual narrativo, pois relata uma solicitação.",
+        "B) O gênero e-mail é definido pela forma de organização do conteúdo, e não pela sua finalidade.",
+        "C) Textos injuntivos não podem circular em comunicações oficiais.",
+        "D) Um mesmo gênero textual pode combinar diferentes tipos textuais.",
+        "E) Tipo e gênero textual são termos sinônimos."
+      ],
+      "gabarito": "D",
+      "comentario": "Gênero é forma social definida por função e circulação, e pode combinar vários tipos, como o injuntivo de pedir a assinatura e o expositivo de informar o prazo. B inverte o critério, já que o gênero depende da função, e A, C e E trazem erros conceituais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Ao amanhecer, o velho pescador saiu da casa de madeira, caminhou até o cais e lançou a rede pela primeira vez naquele dia.» Assinale a opção que indica o tipo textual predominante do trecho.",
+      "alternativas": [
+        "A) narrativo",
+        "B) descritivo",
+        "C) injuntivo",
+        "D) dissertativo-argumentativo",
+        "E) expositivo"
+      ],
+      "gabarito": "A",
+      "comentario": "O trecho apresenta uma sequência de ações de um personagem em tempo e espaço, que é o traço do tipo narrativo. A descrição aparece apenas de forma discreta, e o trecho não orienta o leitor nem defende tese."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Que belo serviço: a internet caiu justamente na hora da entrega do trabalho.» Assinale a opção que descreve corretamente o sentido do trecho.",
+      "alternativas": [
+        "A) Elogio ao serviço de internet.",
+        "B) Informação literal de que a internet é excelente.",
+        "C) Agradecimento pela entrega do trabalho.",
+        "D) Posição neutra sobre a qualidade do serviço.",
+        "E) Crítica irônica ao serviço de internet, que falhou no pior momento."
+      ],
+      "gabarito": "E",
+      "comentario": "A expressão «que belo serviço» diz o contrário do que se quer dizer, o que caracteriza a ironia. A leitura literal (A e B) ignora o contexto da queda no momento da entrega, e C e D não correspondem ao sentido do trecho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Se o governo aprovasse a proposta, a economia se recuperaria mais rapidamente.» Assinale a opção que indica uma inferência correta.",
+      "alternativas": [
+        "A) O governo aprovou a proposta.",
+        "B) A proposta ainda não foi aprovada.",
+        "C) A economia já está em recuperação rápida.",
+        "D) A aprovação da proposta é certa.",
+        "E) O governo rejeitou a proposta."
+      ],
+      "gabarito": "B",
+      "comentario": "O período é hipotético: o futuro do pretérito e o pretérito do subjuntivo indicam que a aprovação não ocorreu. A alternativa A e D tratam a hipótese como fato, C contraria o texto e E afirma uma rejeição que o texto não relata."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Ana perdeu o ônibus e chegou atrasada, mas ajudou o colega que tinha esquecido o crachá.» Assinale a opção que apresenta a ideia central do texto.",
+      "alternativas": [
+        "A) A solidariedade de Ana se manifesta mesmo quando ela enfrenta um contratempo.",
+        "B) Ana costuma chegar atrasada ao trabalho.",
+        "C) O colega de Ana esqueceu o crachá por descuido.",
+        "D) Perder o ônibus é a principal causa de atrasos.",
+        "E) Ana não gostou de ajudar o colega."
+      ],
+      "gabarito": "A",
+      "comentario": "O texto une o contratempo de Ana, o atraso, e o gesto de ajudar o colega, o que sustenta a ideia de solidariedade mesmo em dificuldade. B generaliza um fato isolado, C e E contrariam ou inventam informações e D tira uma generalização que o texto não faz."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Em grande parte dos municípios, a coleta de lixo ocorre três vezes por semana.» Assinale a opção correta.",
+      "alternativas": [
+        "A) Em todos os municípios, a coleta ocorre três vezes por semana.",
+        "B) Há municípios em que a coleta de lixo ocorre três vezes por semana.",
+        "C) A coleta de lixo é feita diariamente na maior parte do país.",
+        "D) Nenhum município faz coleta de lixo três vezes por semana.",
+        "E) A coleta de lixo é um serviço exclusivo das grandes cidades."
+      ],
+      "gabarito": "B",
+      "comentario": "«Grande parte» garante a existência de municípios com essa frequência, o que sustenta a alternativa B. A diz «todos» e D diz «nenhum», ambos absolutos que o texto não autoriza, e C e E inventam informações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «A empresa anunciou a fusão. Essa decisão preocupou os funcionários.» Assinale a opção que classifica corretamente o termo «Essa decisão».",
+      "alternativas": [
+        "A) elipse, pois omite um termo já citado",
+        "B) catáfora, pois antecipa o conteúdo do anúncio",
+        "C) conjunção explicativa, que introduz uma causa",
+        "D) expressão de tempo, que indica simultaneidade",
+        "E) anáfora nominal, que retoma o anúncio e resume o seu sentido"
+      ],
+      "gabarito": "E",
+      "comentario": "«Essa decisão» retoma o que foi anunciado e encapsula o sentido da fusão, o que caracteriza anáfora nominal. A catáfora aponta para algo que vem depois, e a elipse seria a omissão do termo, o que não ocorre aqui."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Os técnicos concordam que o novo sistema é mais rápido; alguns deles, porém, consideram que ele ainda precisa de ajustes.» Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os técnicos consideram o sistema perfeito.",
+        "B) Nenhum técnico tem dúvidas sobre o sistema.",
+        "C) O sistema é mais lento que o anterior.",
+        "D) Infere-se que pelo menos um técnico vê necessidade de ajustes no sistema.",
+        "E) Os técnicos discordam totalmente entre si."
+      ],
+      "gabarito": "D",
+      "comentario": "A expressão «alguns deles» garante que ao menos um técnico considera necessários os ajustes, o que sustenta a alternativa D. A, B e E usam palavras absolutas que o texto contraria, e C inverte a comparação do texto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «O diretor, que chegou cedo, decidiu adiar a reunião, pois muitos colegas ainda não haviam chegado.» Assinale a opção em que a substituição de «pois» preserva o sentido do período.",
+      "alternativas": [
+        "A) porque",
+        "B) embora",
+        "C) portanto",
+        "D) mas",
+        "E) ainda que"
+      ],
+      "gabarito": "A",
+      "comentario": "«Pois» iniciando a oração, antes do verbo (conjunção explicativa), expressa causa, e «porque» tem a mesma relação. Atenção: «pois» posposto ao verbo («Estudou muito; passou, pois, na prova») é conclusivo. «Embora» e «ainda que» expressam concessão, «portanto» expressa conclusão e «mas» expressa oposição, todas alterando a relação de sentido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «João já não viaja de avião desde o acidente.» Assinale a opção que indica um pressuposto do texto.",
+      "alternativas": [
+        "A) João tem medo de avião porque sofreu um acidente.",
+        "B) João viajava de avião antes do acidente.",
+        "C) João nunca mais viajará de avião.",
+        "D) O acidente foi de grande gravidade.",
+        "E) João pretende viajar em breve."
+      ],
+      "gabarito": "B",
+      "comentario": "«Já não» pressupõe que João viajava de avião antes, o que é a informação implícita da frase. A informa uma causa e um sentimento que o texto não traz, C e E são extrapolações, e D não consta do texto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «Prefeitura inaugura creche com 120 vagas no bairro, segundo informou a secretaria de educação.» Assinale a opção correta a respeito do texto, que tem características de notícia.",
+      "alternativas": [
+        "A) É um texto injuntivo, pois orienta o leitor a procurar a creche.",
+        "B) Predomina a opinião pessoal do autor sobre a administração municipal.",
+        "C) Apresenta o fato com informação objetiva e atribui a fonte da informação, traço do gênero notícia.",
+        "D) É necessariamente narrativo, pois relata um fato.",
+        "E) Não pode conter dados numéricos, como o número de vagas."
+      ],
+      "gabarito": "C",
+      "comentario": "A notícia relata um fato com informações objetivas e indica a fonte, aqui a secretaria de educação. A alternativa D confunde o relato de um fato com o tipo narrativo, que é apenas um dos tipos possíveis, e A, B e E atribuem ao texto características que ele não tem."
+    }
   ],
   "ofic": [],
   "lei": []

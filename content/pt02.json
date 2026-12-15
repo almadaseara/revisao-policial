@@ -121,6 +121,20 @@
       ],
       "exemplo": "«Há dois anos que ela se mudou» (correto) e «Haviam muitos alunos» (errado, porque haver impessoal não pluraliza).",
       "atencao": "Verbo impessoal não tem sujeito e não vai para o plural. «Devem haver problemas» está errado; o correto é «deve haver problemas»."
+    },
+    {
+      "titulo": "I. Acordo ortográfico e acentuação: regras atuais e exemplos",
+      "texto": [
+        "O Acordo Ortográfico de 2009, em vigor no Brasil, eliminou o trema, exceto em nomes próprios e seus derivados de origem estrangeira. Também eliminou o acento diferencial de palavras como «pára» (verbo parar) e «fôrma», que passaram a ser grafadas «para» e «forma».",
+        "Manteve-se o acento circunflexo em formas verbais como «pôde» (pretérito perfeito, 3ª pessoa do singular), que se diferencia de «pode» (presente). A banca costuma explorar essa diferença."
+      ],
+      "itens": [
+        "Ele não pôde sair ontem (pretérito): com acento.",
+        "Ele não pode sair hoje (presente): sem acento.",
+        "Linguiça e frequente: grafadas sem trema, conforme o acordo."
+      ],
+      "exemplo": "Na sentença «Ele pôde ir», o acento circunflexo é mantido. A forma «pode» é a do presente, e o acento não cabe ali.",
+      "atencao": "Pegadinha: alternativas que usam o trema em palavras comuns estão erradas. Atenção também a «para» sem acento, que é a grafia correta do verbo parar."
     }
   ],
   "mnem": [],
@@ -314,64 +328,452 @@
     }
   ],
   "flash": [
-    {"f": "Acordo de 2009 × 1990", "v": "O Acordo de 1990 entrou em vigor com transição; desde 2016 a nova grafia é a única oficial."},
-    {"f": "O acordo mudou a pronúncia?", "v": "Não. Ele simplificou a escrita, eliminando acentos e trema que não mudavam a leitura."},
-    {"f": "Trema", "v": "Foi eliminado de palavras portuguesas: frequente, tranquilo, linguiça, delinquente."},
-    {"f": "Trema que permanece", "v": "Só em nomes próprios e derivados de nomes estrangeiros: mülleriano."},
-    {"f": "Acento diferencial: pára", "v": "Passou a ser «para» (verbo parar). Sem acento."},
-    {"f": "Acento diferencial: pêlo", "v": "Passou a ser «pelo» (verbo pelar). Sem acento."},
-    {"f": "Vôo, enjôo, pólo", "v": "Passaram a ser voo, enjoo, polo. Sem acento. (Em fôrma/forma o acento é facultativo.)"},
-    {"f": "Ideia e assembleia", "v": "Ditongo aberto ei em paroxítona perdeu o acento: ideia, assembleia."},
-    {"f": "Heroico e jiboia", "v": "Também perderam o acento em paroxítonas: heroico, jiboia."},
-    {"f": "Creem, leem, veem", "v": "Perderam o circunflexo. A grafia correta é sem acento."},
-    {"f": "Tem / têm", "v": "Singular sem acento, plural com acento circunflexo: ele tem, eles têm."},
-    {"f": "Pode / pôde", "v": "«Pôde» (passado de poder) mantém o acento para se distinguir de «pode»."},
-    {"f": "Pôr × por", "v": "«Pôr» é verbo e mantém o acento; «por» é preposição e não tem acento."},
-    {"f": "Hífen antes de h", "v": "Mantém o hífen: anti-higiênico, super-homem."},
-    {"f": "Hífen com mesma vogal", "v": "Mantém o hífen: micro-ondas, auto-observação, contra-ataque."},
-    {"f": "Hífen com vogais diferentes", "v": "Não tem hífen: autoescola, coautor, extraescolar."},
-    {"f": "Consoante dobrada com r ou s", "v": "Dobra e não tem hífen: antirracismo, ultrassom, minissaia."},
-    {"f": "Anáfora", "v": "Retoma algo já citado, por pronome, sinônimo ou expressão que resume um trecho."},
-    {"f": "Catáfora", "v": "Antecipa algo que vem depois, como em «isto» ou «veja o que»."},
-    {"f": "Elipse", "v": "Omissão de termo recuperável pelo contexto. É coesiva, não erro."},
-    {"f": "Anáfora de encapsulamento", "v": "Expressão como «essa medida» que resume duas ou mais ações anteriores."},
-    {"f": "Anáfora lexical", "v": "Retomada por termo mais específico ou mais geral: «o animal» e depois «o cão»."},
-    {"f": "«Contudo» e «entretanto»", "v": "Expressam oposição. Podem substituir «mas» sem mudar a relação."},
-    {"f": "«Embora» × «porque»", "v": "«Embora» é concessão; «porque» é causa. A troca altera o sentido."},
-    {"f": "«Para que» e «a fim de que»", "v": "Expressam finalidade e pedem subjuntivo no verbo seguinte."},
-    {"f": "«Por isso» e «logo»", "v": "Expressam conclusão ou consequência, e podem ser trocados entre si."},
-    {"f": "Indicativo", "v": "Expressa fato certo ou habitual: «ele lê o texto»."},
-    {"f": "Subjuntivo", "v": "Expressa hipótese, dúvida ou desejo. Pedido por conectores de concessão, condição e finalidade."},
-    {"f": "Imperativo de você", "v": "Usa a forma do presente do subjuntivo: «leia», não «lê»."},
-    {"f": "Futuro do pretérito", "v": "Indica fato hipotético ou não confirmado: «anunciaria» segundo a fonte."},
-    {"f": "Período hipotético", "v": "«Se ele tivesse estudado, teria passado.» Mais-que-perfeito do subjuntivo + futuro do pretérito composto."},
-    {"f": "Futuro do subjuntivo", "v": "Aparece em condições futuras: «se ele apresentar», «quando eu chegar»."},
-    {"f": "Haver impessoal", "v": "Com sentido de existir, não vai para o plural: houve, havia, deve haver."},
-    {"f": "Fazer impessoal", "v": "Indicando tempo decorrido, fica no singular: faz dois anos."}
+    {
+      "f": "Acordo de 2009 × 1990",
+      "v": "O Acordo de 1990 entrou em vigor com transição; desde 2016 a nova grafia é a única oficial."
+    },
+    {
+      "f": "O acordo mudou a pronúncia?",
+      "v": "Não. Ele simplificou a escrita, eliminando acentos e trema que não mudavam a leitura."
+    },
+    {
+      "f": "Trema",
+      "v": "Foi eliminado de palavras portuguesas: frequente, tranquilo, linguiça, delinquente."
+    },
+    {
+      "f": "Trema que permanece",
+      "v": "Só em nomes próprios e derivados de nomes estrangeiros: mülleriano."
+    },
+    {
+      "f": "Acento diferencial: pára",
+      "v": "Passou a ser «para» (verbo parar). Sem acento."
+    },
+    {
+      "f": "Acento diferencial: pêlo",
+      "v": "Passou a ser «pelo» (verbo pelar). Sem acento."
+    },
+    {
+      "f": "Vôo, enjôo, pólo",
+      "v": "Passaram a ser voo, enjoo, polo. Sem acento. (Em fôrma/forma o acento é facultativo.)"
+    },
+    {
+      "f": "Ideia e assembleia",
+      "v": "Ditongo aberto ei em paroxítona perdeu o acento: ideia, assembleia."
+    },
+    {
+      "f": "Heroico e jiboia",
+      "v": "Também perderam o acento em paroxítonas: heroico, jiboia."
+    },
+    {
+      "f": "Creem, leem, veem",
+      "v": "Perderam o circunflexo. A grafia correta é sem acento."
+    },
+    {
+      "f": "Tem / têm",
+      "v": "Singular sem acento, plural com acento circunflexo: ele tem, eles têm."
+    },
+    {
+      "f": "Pode / pôde",
+      "v": "«Pôde» (passado de poder) mantém o acento para se distinguir de «pode»."
+    },
+    {
+      "f": "Pôr × por",
+      "v": "«Pôr» é verbo e mantém o acento; «por» é preposição e não tem acento."
+    },
+    {
+      "f": "Hífen antes de h",
+      "v": "Mantém o hífen: anti-higiênico, super-homem."
+    },
+    {
+      "f": "Hífen com mesma vogal",
+      "v": "Mantém o hífen: micro-ondas, auto-observação, contra-ataque."
+    },
+    {
+      "f": "Hífen com vogais diferentes",
+      "v": "Não tem hífen: autoescola, coautor, extraescolar."
+    },
+    {
+      "f": "Consoante dobrada com r ou s",
+      "v": "Dobra e não tem hífen: antirracismo, ultrassom, minissaia."
+    },
+    {
+      "f": "Anáfora",
+      "v": "Retoma algo já citado, por pronome, sinônimo ou expressão que resume um trecho."
+    },
+    {
+      "f": "Catáfora",
+      "v": "Antecipa algo que vem depois, como em «isto» ou «veja o que»."
+    },
+    {
+      "f": "Elipse",
+      "v": "Omissão de termo recuperável pelo contexto. É coesiva, não erro."
+    },
+    {
+      "f": "Anáfora de encapsulamento",
+      "v": "Expressão como «essa medida» que resume duas ou mais ações anteriores."
+    },
+    {
+      "f": "Anáfora lexical",
+      "v": "Retomada por termo mais específico ou mais geral: «o animal» e depois «o cão»."
+    },
+    {
+      "f": "«Contudo» e «entretanto»",
+      "v": "Expressam oposição. Podem substituir «mas» sem mudar a relação."
+    },
+    {
+      "f": "«Embora» × «porque»",
+      "v": "«Embora» é concessão; «porque» é causa. A troca altera o sentido."
+    },
+    {
+      "f": "«Para que» e «a fim de que»",
+      "v": "Expressam finalidade e pedem subjuntivo no verbo seguinte."
+    },
+    {
+      "f": "«Por isso» e «logo»",
+      "v": "Expressam conclusão ou consequência, e podem ser trocados entre si."
+    },
+    {
+      "f": "Indicativo",
+      "v": "Expressa fato certo ou habitual: «ele lê o texto»."
+    },
+    {
+      "f": "Subjuntivo",
+      "v": "Expressa hipótese, dúvida ou desejo. Pedido por conectores de concessão, condição e finalidade."
+    },
+    {
+      "f": "Imperativo de você",
+      "v": "Usa a forma do presente do subjuntivo: «leia», não «lê»."
+    },
+    {
+      "f": "Futuro do pretérito",
+      "v": "Indica fato hipotético ou não confirmado: «anunciaria» segundo a fonte."
+    },
+    {
+      "f": "Período hipotético",
+      "v": "«Se ele tivesse estudado, teria passado.» Mais-que-perfeito do subjuntivo + futuro do pretérito composto."
+    },
+    {
+      "f": "Futuro do subjuntivo",
+      "v": "Aparece em condições futuras: «se ele apresentar», «quando eu chegar»."
+    },
+    {
+      "f": "Haver impessoal",
+      "v": "Com sentido de existir, não vai para o plural: houve, havia, deve haver."
+    },
+    {
+      "f": "Fazer impessoal",
+      "v": "Indicando tempo decorrido, fica no singular: faz dois anos."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que todas as palavras estão grafadas de acordo com o Acordo Ortográfico de 2009.", "alternativas": ["A) linguiça, tranquilo, frequente", "B) lingüiça, tranquilo, frequente", "C) linguiça, tranqüilo, frequente", "D) linguiça, tranquilo, freqüente", "E) lingüiça, tranqüilo, freqüente"], "gabarito": "A", "comentario": "O trema foi eliminado das palavras portuguesas, e por isso «linguiça», «tranquilo» e «frequente» são as grafias corretas. As demais alternativas mantêm pelo menos um trema, que a nova grafia não aceita em palavras portuguesas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o acento diferencial foi mantido, conforme o Acordo Ortográfico de 2009.", "alternativas": ["A) para (verbo parar)", "B) pôde (passado de poder)", "C) pára (verbo parar)", "D) vôo (de avião)", "E) pêlo (do animal)"], "gabarito": "B", "comentario": "«Pôde» mantém o acento para se distinguir de «pode», forma do presente. As demais não mantêm o acento diferencial: «para» e «pelo» são as grafias atuais, e «pára», «vôo» e «pêlo» são grafias antigas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Quando os candidatos chegam cedo, eles ____ o local com antecedência.»", "alternativas": ["A) tem", "B) tém", "C) têm", "D) têem", "E) teem"], "gabarito": "C", "comentario": "O verbo ter no plural com sujeito plural recebe o acento circunflexo, conforme a regra que distingue singular e plural: «ele tem» e «eles têm». As demais grafias não seguem a regra vigente."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a palavra com prefixo está escrita corretamente conforme o Acordo Ortográfico de 2009.", "alternativas": ["A) antihigiênico", "B) super homem", "C) co-autor", "D) anti-higiênico", "E) microondas"], "gabarito": "D", "comentario": "Prefixo seguido de h leva hífen, por isso «anti-higiênico» é a grafia correta. «Antihigiênico» perde o hífen, «super homem» separa o prefixo, «co-autor» usa hífen onde a regra pede junção, e «microondas» perde o hífen do prefixo com a mesma vogal."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a palavra está grafada corretamente quanto ao emprego do hífen e da consoante dobrada.", "alternativas": ["A) antirracismo", "B) anti-racismo", "C) antiracismo", "D) anti-rracismo", "E) anti racismo"], "gabarito": "A", "comentario": "Prefixo terminado em vogal, diante de palavra iniciada por r, não leva hífen e o r se dobra. Por isso, «antirracismo» é a grafia correta. As demais trazem hífen indevido, r simples ou separação do prefixo."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A diretoria aprovou o novo plano em março. Ele prevê a contratação de dez funcionários.» Assinale a opção que classifica corretamente o pronome «Ele».", "alternativas": ["A) catáfora, pois antecipa o conteúdo do plano", "B) anáfora, pois retoma o novo plano já citado", "C) elipse, pois omite o sujeito da segunda frase", "D) conjunção explicativa, que introduz uma causa", "E) catáfora que retoma o sujeito da primeira frase"], "gabarito": "B", "comentario": "O pronome «Ele» retoma «o novo plano», já citado na frase anterior, o que caracteriza anáfora. A catáfora aponta para o que vem depois, e a elipse seria a omissão do termo, o que não ocorre aqui."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «Veja o que ficou decidido: a reunião será adiada para a próxima semana.» Assinale a opção que classifica corretamente a expressão «o que ficou decidido».", "alternativas": ["A) anáfora, pois retoma uma reunião já citada", "B) elipse, pois omite o sujeito da oração", "C) referência a pessoa, por ser um pronome relativo", "D) conector de causa, que introduz uma explicação", "E) catáfora, pois antecipa o conteúdo da decisão"], "gabarito": "E", "comentario": "A expressão aponta para algo que vem depois, o conteúdo da decisão, o que caracteriza catáfora. Nenhum termo anterior foi retomado, e a expressão não funciona como conector nem como pronome de pessoa."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «Maria comprou o livro, e Pedro, o caderno.» Assinale a opção que indica o termo omitido por elipse na segunda oração.", "alternativas": ["A) o sujeito Maria", "B) o complemento o livro", "C) o verbo comprou", "D) um conector de adição", "E) uma expressão de tempo"], "gabarito": "C", "comentario": "Na segunda oração, o verbo «comprou» é omitido, mas pode ser recuperado pelo contexto: «Pedro comprou o caderno». Trata-se de elipse coesiva, e não de erro. As demais alternativas não correspondem ao termo omitido."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «O animal dormia sob a árvore. O cão acordou com o barulho.» Assinale a opção que classifica corretamente a expressão «O cão».", "alternativas": ["A) elipse, pois omite o sujeito", "B) catáfora, pois antecipa o barulho", "C) conjunção, que liga as duas orações", "D) anáfora lexical, que retoma o animal por termo mais específico", "E) expressão de tempo, que indica simultaneidade"], "gabarito": "D", "comentario": "«O cão» retoma «o animal» por um termo mais específico, o que caracteriza anáfora lexical. A elipse seria a omissão do sujeito, e a catáfora aponta para o que vem depois, o que não ocorre no trecho."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «Embora o treino tenha sido cansativo, a equipe chegou ao fim com ânimo.» Assinale a opção que indica a relação de sentido expressa por «Embora».", "alternativas": ["A) causa", "B) finalidade", "C) condição", "D) conclusão", "E) concessão"], "gabarito": "E", "comentario": "«Embora» introduz uma ideia que não impede o fato principal, o que é relação de concessão. A causa seria «porque», a finalidade «para que» e a conclusão «portanto», todos com relações diferentes."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «O prazo era curto; por isso, a equipe trabalhou no fim de semana.» Assinale a opção em que a substituição de «por isso» preserva a relação de sentido do período.", "alternativas": ["A) logo", "B) embora", "C) mas", "D) para que", "E) se"], "gabarito": "A", "comentario": "«Logo» expressa conclusão ou consequência, a mesma relação de «por isso». «Embora» e «mas» expressam concessão e oposição, e «para que» e «se» expressam finalidade e condição, alterando a relação entre as partes."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Para que os resultados ____ divulgados mais cedo, a equipe precisa concluir a análise.»", "alternativas": ["A) são", "B) sejam", "C) serão", "D) foram", "E) estão"], "gabarito": "B", "comentario": "«Para que» expressa finalidade e pede o subjuntivo no verbo seguinte, por isso «sejam» é a forma correta. As demais formas são do indicativo, e a frase exige o modo subjuntivo."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Nos últimos anos, ____ muitos problemas na rede de comunicação.»", "alternativas": ["A) houveram", "B) haviam", "C) houve", "D) houveram-se", "E) haviam-se"], "gabarito": "C", "comentario": "O verbo haver, no sentido de existir, é impessoal e fica no singular. Por isso, a forma correta é «houve». As formas com plural, como «houveram» e «haviam», são erros típicos da concordância com verbo impessoal."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Se eu ____ rico, viajaria pelo mundo.»", "alternativas": ["A) for", "B) sou", "C) serei", "D) fosse", "E) seria"], "gabarito": "D", "comentario": "A oração condicional com «se» em hipótese pede o imperfeito do subjuntivo, «fosse», e o futuro do pretérito «viajaria» na consequência. As demais formas não correspondem à coerência do período hipotético."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Se o candidato ____ a documentação completa, será atendido.»", "alternativas": ["A) apresentar", "B) apresenta", "C) apresentou", "D) apresentasse", "E) apresentará"], "gabarito": "A", "comentario": "Em condição futura, usa-se o futuro do subjuntivo, cuja forma de terceira pessoa do singular em verbos regulares de primeira conjugação coincide com o infinitivo, por isso «apresentar». As demais formas não são o futuro do subjuntivo."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase: «Se ele ____ estudado mais, teria passado na prova.»", "alternativas": ["A) tinha", "B) tivesse", "C) teve", "D) tenha", "E) tem"], "gabarito": "B", "comentario": "O período hipotético no passado pede o pretérito mais-que-perfeito do subjuntivo na condição: «tivesse estudado», seguido de «teria passado», no futuro do pretérito. A forma «tinha» é do indicativo e não cabe na condição hipotética."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «Segundo a notícia, o governo anunciaria novas medidas amanhã.» Assinale a opção que indica o valor do futuro do pretérito «anunciaria».", "alternativas": ["A) certeza sobre o fato", "B) ordem dada ao leitor", "C) ação já concluída", "D) instrução de procedimento", "E) fato apresentado como não confirmado e atribuído à fonte"], "gabarito": "E", "comentario": "O futuro do pretérito indica que a informação não é garantida pelo autor, que a atribui à fonte. A alternativa A trata como certo o que o texto não garante, e as demais atribuem ao verbo valores que ele não tem no trecho."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que completa corretamente a frase, em que o verbo está no imperativo afirmativo tratando o interlocutor por você: «____ o texto com atenção antes da prova.»", "alternativas": ["A) Lê", "B) Lia", "C) Leia", "D) Lerá", "E) Lendo"], "gabarito": "C", "comentario": "O imperativo de você usa a forma do presente do subjuntivo, por isso «leia». «Lê» é a forma do indicativo, «lia» é pretérito, «lerá» é futuro e «lendo» é gerúndio."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica a relação de sentido expressa pelo conector «contudo».", "alternativas": ["A) oposição", "B) causa", "C) finalidade", "D) explicação", "E) comparação"], "gabarito": "A", "comentario": "«Contudo» expressa oposição entre o que se afirmou antes e o que se diz depois. Causa, finalidade, explicação e comparação são relações de outros conectores, e não se aplicam a «contudo»."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o texto. «A prefeitura reduziu o horário do transporte e cancelou duas linhas. Essa medida gerou protestos.» Assinale a opção que classifica corretamente a expressão «Essa medida».", "alternativas": ["A) catáfora, pois antecipa o conteúdo do protesto", "B) anáfora de encapsulamento, que resume as ações anteriores", "C) elipse do sujeito da segunda frase", "D) conjunção que introduz uma causa", "E) pronome demonstrativo que aponta para a fala do leitor"], "gabarito": "B", "comentario": "«Essa medida» retoma e resume as duas ações anteriores, o que é anáfora de encapsulamento. A catáfora aponta para o que vem depois, a elipse seria omissão de termo, e a alternativa D confunde o papel do termo, que não é conector."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a frase está gramaticalmente correta.", "alternativas": ["A) Haviam muitos alunos na sala.", "B) Fazem dois anos que estudo aqui.", "C) Devem haver problemas no sistema.", "D) Há dois anos que ela se mudou da cidade.", "E) Houveram protestos na semana passada."], "gabarito": "D", "comentario": "Com sentido de tempo decorrido, o verbo haver é impessoal e fica no singular: «Há dois anos». As demais frases pluralizam verbos impessoais, como «haviam», «fazem», «devem» e «houveram», o que é erro típico de concordância."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Leia o trecho. «Anote isto: a reunião foi transferida para quinta-feira.» Assinale a opção que classifica corretamente o pronome «isto».", "alternativas": ["A) elipse, pois omite um termo já citado", "B) conjunção, que liga as duas partes do trecho", "C) pronome pessoal que se refere ao leitor", "D) anáfora, pois retoma a frase anterior", "E) catáfora, pois antecipa o conteúdo da frase seguinte"], "gabarito": "E", "comentario": "«Isto» aponta para o conteúdo que vem depois, a transferência da reunião, o que caracteriza catáfora. Não há termo anterior retomado, e a alternativa D inverte a direção da referência."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que todas as palavras estão grafadas de acordo com o Acordo Ortográfico de 2009.",
+      "alternativas": [
+        "A) linguiça, tranquilo, frequente",
+        "B) lingüiça, tranquilo, frequente",
+        "C) linguiça, tranqüilo, frequente",
+        "D) linguiça, tranquilo, freqüente",
+        "E) lingüiça, tranqüilo, freqüente"
+      ],
+      "gabarito": "A",
+      "comentario": "O trema foi eliminado das palavras portuguesas, e por isso «linguiça», «tranquilo» e «frequente» são as grafias corretas. As demais alternativas mantêm pelo menos um trema, que a nova grafia não aceita em palavras portuguesas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que o acento diferencial foi mantido, conforme o Acordo Ortográfico de 2009.",
+      "alternativas": [
+        "A) para (verbo parar)",
+        "B) pôde (passado de poder)",
+        "C) pára (verbo parar)",
+        "D) vôo (de avião)",
+        "E) pêlo (do animal)"
+      ],
+      "gabarito": "B",
+      "comentario": "«Pôde» mantém o acento para se distinguir de «pode», forma do presente. As demais não mantêm o acento diferencial: «para» e «pelo» são as grafias atuais, e «pára», «vôo» e «pêlo» são grafias antigas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Quando os candidatos chegam cedo, eles ____ o local com antecedência.»",
+      "alternativas": [
+        "A) tem",
+        "B) tém",
+        "C) têm",
+        "D) têem",
+        "E) teem"
+      ],
+      "gabarito": "C",
+      "comentario": "O verbo ter no plural com sujeito plural recebe o acento circunflexo, conforme a regra que distingue singular e plural: «ele tem» e «eles têm». As demais grafias não seguem a regra vigente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a palavra com prefixo está escrita corretamente conforme o Acordo Ortográfico de 2009.",
+      "alternativas": [
+        "A) antihigiênico",
+        "B) super homem",
+        "C) co-autor",
+        "D) anti-higiênico",
+        "E) microondas"
+      ],
+      "gabarito": "D",
+      "comentario": "Prefixo seguido de h leva hífen, por isso «anti-higiênico» é a grafia correta. «Antihigiênico» perde o hífen, «super homem» separa o prefixo, «co-autor» usa hífen onde a regra pede junção, e «microondas» perde o hífen do prefixo com a mesma vogal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a palavra está grafada corretamente quanto ao emprego do hífen e da consoante dobrada.",
+      "alternativas": [
+        "A) antirracismo",
+        "B) anti-racismo",
+        "C) antiracismo",
+        "D) anti-rracismo",
+        "E) anti racismo"
+      ],
+      "gabarito": "A",
+      "comentario": "Prefixo terminado em vogal, diante de palavra iniciada por r, não leva hífen e o r se dobra. Por isso, «antirracismo» é a grafia correta. As demais trazem hífen indevido, r simples ou separação do prefixo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A diretoria aprovou o novo plano em março. Ele prevê a contratação de dez funcionários.» Assinale a opção que classifica corretamente o pronome «Ele».",
+      "alternativas": [
+        "A) catáfora, pois antecipa o conteúdo do plano",
+        "B) anáfora, pois retoma o novo plano já citado",
+        "C) elipse, pois omite o sujeito da segunda frase",
+        "D) conjunção explicativa, que introduz uma causa",
+        "E) catáfora que retoma o sujeito da primeira frase"
+      ],
+      "gabarito": "B",
+      "comentario": "O pronome «Ele» retoma «o novo plano», já citado na frase anterior, o que caracteriza anáfora. A catáfora aponta para o que vem depois, e a elipse seria a omissão do termo, o que não ocorre aqui."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Veja o que ficou decidido: a reunião será adiada para a próxima semana.» Assinale a opção que classifica corretamente a expressão «o que ficou decidido».",
+      "alternativas": [
+        "A) anáfora, pois retoma uma reunião já citada",
+        "B) elipse, pois omite o sujeito da oração",
+        "C) referência a pessoa, por ser um pronome relativo",
+        "D) conector de causa, que introduz uma explicação",
+        "E) catáfora, pois antecipa o conteúdo da decisão"
+      ],
+      "gabarito": "E",
+      "comentario": "A expressão aponta para algo que vem depois, o conteúdo da decisão, o que caracteriza catáfora. Nenhum termo anterior foi retomado, e a expressão não funciona como conector nem como pronome de pessoa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Maria comprou o livro, e Pedro, o caderno.» Assinale a opção que indica o termo omitido por elipse na segunda oração.",
+      "alternativas": [
+        "A) o sujeito Maria",
+        "B) o complemento o livro",
+        "C) o verbo comprou",
+        "D) um conector de adição",
+        "E) uma expressão de tempo"
+      ],
+      "gabarito": "C",
+      "comentario": "Na segunda oração, o verbo «comprou» é omitido, mas pode ser recuperado pelo contexto: «Pedro comprou o caderno». Trata-se de elipse coesiva, e não de erro. As demais alternativas não correspondem ao termo omitido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «O animal dormia sob a árvore. O cão acordou com o barulho.» Assinale a opção que classifica corretamente a expressão «O cão».",
+      "alternativas": [
+        "A) elipse, pois omite o sujeito",
+        "B) catáfora, pois antecipa o barulho",
+        "C) conjunção, que liga as duas orações",
+        "D) anáfora lexical, que retoma o animal por termo mais específico",
+        "E) expressão de tempo, que indica simultaneidade"
+      ],
+      "gabarito": "D",
+      "comentario": "«O cão» retoma «o animal» por um termo mais específico, o que caracteriza anáfora lexical. A elipse seria a omissão do sujeito, e a catáfora aponta para o que vem depois, o que não ocorre no trecho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Embora o treino tenha sido cansativo, a equipe chegou ao fim com ânimo.» Assinale a opção que indica a relação de sentido expressa por «Embora».",
+      "alternativas": [
+        "A) causa",
+        "B) finalidade",
+        "C) condição",
+        "D) conclusão",
+        "E) concessão"
+      ],
+      "gabarito": "E",
+      "comentario": "«Embora» introduz uma ideia que não impede o fato principal, o que é relação de concessão. A causa seria «porque», a finalidade «para que» e a conclusão «portanto», todos com relações diferentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «O prazo era curto; por isso, a equipe trabalhou no fim de semana.» Assinale a opção em que a substituição de «por isso» preserva a relação de sentido do período.",
+      "alternativas": [
+        "A) logo",
+        "B) embora",
+        "C) mas",
+        "D) para que",
+        "E) se"
+      ],
+      "gabarito": "A",
+      "comentario": "«Logo» expressa conclusão ou consequência, a mesma relação de «por isso». «Embora» e «mas» expressam concessão e oposição, e «para que» e «se» expressam finalidade e condição, alterando a relação entre as partes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Para que os resultados ____ divulgados mais cedo, a equipe precisa concluir a análise.»",
+      "alternativas": [
+        "A) são",
+        "B) sejam",
+        "C) serão",
+        "D) foram",
+        "E) estão"
+      ],
+      "gabarito": "B",
+      "comentario": "«Para que» expressa finalidade e pede o subjuntivo no verbo seguinte, por isso «sejam» é a forma correta. As demais formas são do indicativo, e a frase exige o modo subjuntivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Nos últimos anos, ____ muitos problemas na rede de comunicação.»",
+      "alternativas": [
+        "A) houveram",
+        "B) haviam",
+        "C) houve",
+        "D) houveram-se",
+        "E) haviam-se"
+      ],
+      "gabarito": "C",
+      "comentario": "O verbo haver, no sentido de existir, é impessoal e fica no singular. Por isso, a forma correta é «houve». As formas com plural, como «houveram» e «haviam», são erros típicos da concordância com verbo impessoal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Se eu ____ rico, viajaria pelo mundo.»",
+      "alternativas": [
+        "A) for",
+        "B) sou",
+        "C) serei",
+        "D) fosse",
+        "E) seria"
+      ],
+      "gabarito": "D",
+      "comentario": "A oração condicional com «se» em hipótese pede o imperfeito do subjuntivo, «fosse», e o futuro do pretérito «viajaria» na consequência. As demais formas não correspondem à coerência do período hipotético."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Se o candidato ____ a documentação completa, será atendido.»",
+      "alternativas": [
+        "A) apresentar",
+        "B) apresenta",
+        "C) apresentou",
+        "D) apresentasse",
+        "E) apresentará"
+      ],
+      "gabarito": "A",
+      "comentario": "Em condição futura, usa-se o futuro do subjuntivo, cuja forma de terceira pessoa do singular em verbos regulares de primeira conjugação coincide com o infinitivo, por isso «apresentar». As demais formas não são o futuro do subjuntivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase: «Se ele ____ estudado mais, teria passado na prova.»",
+      "alternativas": [
+        "A) tinha",
+        "B) tivesse",
+        "C) teve",
+        "D) tenha",
+        "E) tem"
+      ],
+      "gabarito": "B",
+      "comentario": "O período hipotético no passado pede o pretérito mais-que-perfeito do subjuntivo na condição: «tivesse estudado», seguido de «teria passado», no futuro do pretérito. A forma «tinha» é do indicativo e não cabe na condição hipotética."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Segundo a notícia, o governo anunciaria novas medidas amanhã.» Assinale a opção que indica o valor do futuro do pretérito «anunciaria».",
+      "alternativas": [
+        "A) certeza sobre o fato",
+        "B) ordem dada ao leitor",
+        "C) ação já concluída",
+        "D) instrução de procedimento",
+        "E) fato apresentado como não confirmado e atribuído à fonte"
+      ],
+      "gabarito": "E",
+      "comentario": "O futuro do pretérito indica que a informação não é garantida pelo autor, que a atribui à fonte. A alternativa A trata como certo o que o texto não garante, e as demais atribuem ao verbo valores que ele não tem no trecho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que completa corretamente a frase, em que o verbo está no imperativo afirmativo tratando o interlocutor por você: «____ o texto com atenção antes da prova.»",
+      "alternativas": [
+        "A) Lê",
+        "B) Lia",
+        "C) Leia",
+        "D) Lerá",
+        "E) Lendo"
+      ],
+      "gabarito": "C",
+      "comentario": "O imperativo de você usa a forma do presente do subjuntivo, por isso «leia». «Lê» é a forma do indicativo, «lia» é pretérito, «lerá» é futuro e «lendo» é gerúndio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a relação de sentido expressa pelo conector «contudo».",
+      "alternativas": [
+        "A) oposição",
+        "B) causa",
+        "C) finalidade",
+        "D) explicação",
+        "E) comparação"
+      ],
+      "gabarito": "A",
+      "comentario": "«Contudo» expressa oposição entre o que se afirmou antes e o que se diz depois. Causa, finalidade, explicação e comparação são relações de outros conectores, e não se aplicam a «contudo»."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o texto. «A prefeitura reduziu o horário do transporte e cancelou duas linhas. Essa medida gerou protestos.» Assinale a opção que classifica corretamente a expressão «Essa medida».",
+      "alternativas": [
+        "A) catáfora, pois antecipa o conteúdo do protesto",
+        "B) anáfora de encapsulamento, que resume as ações anteriores",
+        "C) elipse do sujeito da segunda frase",
+        "D) conjunção que introduz uma causa",
+        "E) pronome demonstrativo que aponta para a fala do leitor"
+      ],
+      "gabarito": "B",
+      "comentario": "«Essa medida» retoma e resume as duas ações anteriores, o que é anáfora de encapsulamento. A catáfora aponta para o que vem depois, a elipse seria omissão de termo, e a alternativa D confunde o papel do termo, que não é conector."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a frase está gramaticalmente correta.",
+      "alternativas": [
+        "A) Haviam muitos alunos na sala.",
+        "B) Fazem dois anos que estudo aqui.",
+        "C) Devem haver problemas no sistema.",
+        "D) Há dois anos que ela se mudou da cidade.",
+        "E) Houveram protestos na semana passada."
+      ],
+      "gabarito": "D",
+      "comentario": "Com sentido de tempo decorrido, o verbo haver é impessoal e fica no singular: «Há dois anos». As demais frases pluralizam verbos impessoais, como «haviam», «fazem», «devem» e «houveram», o que é erro típico de concordância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Anote isto: a reunião foi transferida para quinta-feira.» Assinale a opção que classifica corretamente o pronome «isto».",
+      "alternativas": [
+        "A) elipse, pois omite um termo já citado",
+        "B) conjunção, que liga as duas partes do trecho",
+        "C) pronome pessoal que se refere ao leitor",
+        "D) anáfora, pois retoma a frase anterior",
+        "E) catáfora, pois antecipa o conteúdo da frase seguinte"
+      ],
+      "gabarito": "E",
+      "comentario": "«Isto» aponta para o conteúdo que vem depois, a transferência da reunião, o que caracteriza catáfora. Não há termo anterior retomado, e a alternativa D inverte a direção da referência."
+    }
   ],
   "ofic": [],
   "lei": []

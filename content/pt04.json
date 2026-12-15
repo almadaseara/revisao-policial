@@ -4,59 +4,129 @@
   "resumo": [
     {
       "titulo": "A. Pontuação e sentido",
-      "texto": ["A pontuação organiza a leitura e, em muitos casos, decide o sentido da frase. Trocar uma vírgula de lugar pode mudar o alcance do que se afirma.", "Por isso, em questão de interpretação, a pontuação faz parte do texto: leia a frase inteira antes de aceitar ou recusar uma alternativa."],
-      "itens": ["A pontuação organiza a [[leitura do texto]].", "Uma vírgula mal colocada pode alterar o [[sentido]] da frase.", "Antes de julgar uma alternativa, confira se cada sinal [[separa ou une]] os termos certos."],
+      "texto": [
+        "A pontuação organiza a leitura e, em muitos casos, decide o sentido da frase. Trocar uma vírgula de lugar pode mudar o alcance do que se afirma.",
+        "Por isso, em questão de interpretação, a pontuação faz parte do texto: leia a frase inteira antes de aceitar ou recusar uma alternativa."
+      ],
+      "itens": [
+        "A pontuação organiza a [[leitura do texto]].",
+        "Uma vírgula mal colocada pode alterar o [[sentido]] da frase.",
+        "Antes de julgar uma alternativa, confira se cada sinal [[separa ou une]] os termos certos."
+      ],
       "exemplo": "Os réus que confessaram foram condenados. Os réus, que confessaram, foram condenados. A primeira frase fala de alguns; a segunda, de todos.",
       "atencao": "Não decida pela aparência. Identifique a relação entre os termos e só depois veja se o sinal está adequado."
     },
     {
       "titulo": "B. Vírgula: separa elementos que podem ser isolados",
-      "texto": ["A vírgula marca pausa e isola elementos que podem ser retirados sem quebrar a estrutura: vocativo, aposto, adjunto adverbial deslocado, expressão intercalada, itens de uma enumeração e orações coordenadas sem conjunção.", "Quando o termo não pode ser retirado sem quebrar a frase, como o sujeito ou o complemento do verbo, a vírgula está errada."],
-      "itens": ["Vocativo, aposto e adjunto deslocado são isolados por [[vírgulas]].", "Itens de uma enumeração são separados por [[vírgulas]], e a pausa entre eles é curta.", "Se o termo não pode ser retirado sem quebrar a frase, a vírgula é [[erro]]."],
+      "texto": [
+        "A vírgula marca pausa e isola elementos que podem ser retirados sem quebrar a estrutura: vocativo, aposto, adjunto adverbial deslocado, expressão intercalada, itens de uma enumeração e orações coordenadas sem conjunção.",
+        "Quando o termo não pode ser retirado sem quebrar a frase, como o sujeito ou o complemento do verbo, a vírgula está errada."
+      ],
+      "itens": [
+        "Vocativo, aposto e adjunto deslocado são isolados por [[vírgulas]].",
+        "Itens de uma enumeração são separados por [[vírgulas]], e a pausa entre eles é curta.",
+        "Se o termo não pode ser retirado sem quebrar a frase, a vírgula é [[erro]]."
+      ],
       "exemplo": "Venha cá, Júlia. Ontem, choveu muito. Chegou, sorriu, sentou. Todas as vírgulas isolam um elemento que pode sair sem quebrar a frase.",
       "atencao": "Frase longa não justifica vírgula. Um sujeito extenso continua sendo sujeito, e a vírgula não entra entre ele e o verbo."
     },
     {
       "titulo": "C. Oração explicativa e oração restritiva",
-      "texto": ["A oração adjetiva explicativa acrescenta uma informação a um termo já completo e vem entre vírgulas. A oração restritiva delimita o termo e não recebe vírgula, porque é parte essencial da identificação.", "Na restritiva, retirar o trecho altera quem ou o que está sendo falado. Na explicativa, o termo já está identificado, e o trecho só acrescenta um dado."],
-      "itens": ["Explicativa: [[entre vírgulas]], sem restringir o termo.", "Restritiva: [[sem vírgula]], delimitando o grupo.", "Se retirar o trecho muda o alcance do termo, a oração é [[restritiva]]."],
+      "texto": [
+        "A oração adjetiva explicativa acrescenta uma informação a um termo já completo e vem entre vírgulas. A oração restritiva delimita o termo e não recebe vírgula, porque é parte essencial da identificação.",
+        "Na restritiva, retirar o trecho altera quem ou o que está sendo falado. Na explicativa, o termo já está identificado, e o trecho só acrescenta um dado."
+      ],
+      "itens": [
+        "Explicativa: [[entre vírgulas]], sem restringir o termo.",
+        "Restritiva: [[sem vírgula]], delimitando o grupo.",
+        "Se retirar o trecho muda o alcance do termo, a oração é [[restritiva]]."
+      ],
       "exemplo": "Os policiais, que estavam de plantão, foram elogiados (todos estavam). Os policiais que estavam de plantão foram elogiados (só parte deles).",
       "atencao": "Na prova, a alternativa que troca a vírgula de lugar costuma inverter a leitura. Verifique se o trecho limita ou apenas acrescenta."
     },
     {
       "titulo": "D. Vírgula antes de e, mas e pois",
-      "texto": ["Antes de 'e' que liga termos simples, como em 'pão e leite', não se usa vírgula. Antes de 'e' que liga orações com sujeitos diferentes, a vírgula é facultativa.", "Antes de 'mas' entre orações coordenadas, a vírgula é obrigatória. Quando 'pois' tem valor explicativo e vem depois da oração, a vírgula vem antes dele."],
-      "itens": ["Antes de 'e' ligando termos simples, [[não se usa vírgula]].", "Antes de 'mas' entre orações, a vírgula é [[obrigatória]].", "Antes de 'pois' explicativo, a vírgula [[vem antes]] da conjunção."],
+      "texto": [
+        "Antes de 'e' que liga termos simples, como em 'pão e leite', não se usa vírgula. Antes de 'e' que liga orações com sujeitos diferentes, a vírgula é facultativa.",
+        "Antes de 'mas' entre orações coordenadas, a vírgula é obrigatória. Quando 'pois' tem valor explicativo e vem depois da oração, a vírgula vem antes dele."
+      ],
+      "itens": [
+        "Antes de 'e' ligando termos simples, [[não se usa vírgula]].",
+        "Antes de 'mas' entre orações, a vírgula é [[obrigatória]].",
+        "Antes de 'pois' explicativo, a vírgula [[vem antes]] da conjunção."
+      ],
       "exemplo": "Estudou muito, mas não foi aprovado. Não saí, pois estava chovendo.",
       "atencao": "Palavras como 'sempre' e 'nunca' costumam indicar pegadinha. Não existe regra absoluta para o 'e': depende do que ele liga."
     },
     {
       "titulo": "E. Ponto e vírgula",
-      "texto": ["O ponto e vírgula marca pausa maior que a vírgula e menor que o ponto. Seu uso típico é separar itens de uma enumeração que já têm vírgulas internas, e orações coordenadas longas quando a vírgula não basta para mostrar a divisão.", "Nos incisos e alíneas de dispositivos e nos itens de uma lista formal, cada item termina em ponto e vírgula, e o último, em ponto final."],
-      "itens": ["Separa itens que já contêm [[vírgulas internas]].", "Marca uma pausa [[maior que a vírgula]] e menor que o ponto.", "Em listas formais, cada item termina em [[ponto e vírgula]], e o último, em ponto final."],
+      "texto": [
+        "O ponto e vírgula marca pausa maior que a vírgula e menor que o ponto. Seu uso típico é separar itens de uma enumeração que já têm vírgulas internas, e orações coordenadas longas quando a vírgula não basta para mostrar a divisão.",
+        "Nos incisos e alíneas de dispositivos e nos itens de uma lista formal, cada item termina em ponto e vírgula, e o último, em ponto final."
+      ],
+      "itens": [
+        "Separa itens que já contêm [[vírgulas internas]].",
+        "Marca uma pausa [[maior que a vírgula]] e menor que o ponto.",
+        "Em listas formais, cada item termina em [[ponto e vírgula]], e o último, em ponto final."
+      ],
       "exemplo": "A pauta inclui: revisão do edital, com prazos; análise dos recursos, com pareceres; e votação final.",
       "atencao": "Não use ponto e vírgula para ligar o sujeito ao verbo nem para separar o verbo do complemento."
     },
     {
       "titulo": "F. Dois-pontos",
-      "texto": ["Os dois-pontos anunciam o que vem depois: uma enumeração, uma citação, uma explicação ou uma consequência. Sem eles, a relação entre as partes fica implícita e o leitor precisa adivinhá-la.", "Depois de dois-pontos, a letra costuma ser minúscula. A maiúscula aparece em nome próprio ou quando se cita uma fala completa."],
-      "itens": ["Anunciam [[enumeração]], citação, explicação ou consequência.", "Depois dos dois-pontos, costuma-se usar [[letra minúscula]], salvo nome próprio ou citação completa.", "Não se usa dois-pontos entre verbo e complemento: escreva 'Preciso de documentos'."],
+      "texto": [
+        "Os dois-pontos anunciam o que vem depois: uma enumeração, uma citação, uma explicação ou uma consequência. Sem eles, a relação entre as partes fica implícita e o leitor precisa adivinhá-la.",
+        "Depois de dois-pontos, a letra costuma ser minúscula. A maiúscula aparece em nome próprio ou quando se cita uma fala completa."
+      ],
+      "itens": [
+        "Anunciam [[enumeração]], citação, explicação ou consequência.",
+        "Depois dos dois-pontos, costuma-se usar [[letra minúscula]], salvo nome próprio ou citação completa.",
+        "Não se usa dois-pontos entre verbo e complemento: escreva 'Preciso de documentos'."
+      ],
       "exemplo": "Trouxe três itens: caneta, lápis e borracha. O resultado foi claro: todos foram aprovados.",
       "atencao": "Dois-pontos depois de verbo é erro frequente, mesmo quando a lista parece natural."
     },
     {
       "titulo": "G. Parênteses, travessões e intercalação",
-      "texto": ["Vírgulas, travessões e parênteses podem isolar uma intercalação, mas com efeitos diferentes. A vírgula é neutra e faz parte do fluxo. O par de travessões dá realce. O parêntese traz informação acessória, como data, sigla ou remissão.", "No diálogo, o travessão marca a fala de cada interlocutor. Em qualquer intercalação, o sinal que abre precisa ser fechado pelo mesmo tipo de sinal."],
-      "itens": ["Parênteses: informação [[acessória e neutra]].", "Travessões: intercalação com [[realce]] e ritmo mais marcado.", "Em diálogo, o travessão marca [[a fala]] de cada interlocutor."],
+      "texto": [
+        "Vírgulas, travessões e parênteses podem isolar uma intercalação, mas com efeitos diferentes. A vírgula é neutra e faz parte do fluxo. O par de travessões dá realce. O parêntese traz informação acessória, como data, sigla ou remissão.",
+        "No diálogo, o travessão marca a fala de cada interlocutor. Em qualquer intercalação, o sinal que abre precisa ser fechado pelo mesmo tipo de sinal."
+      ],
+      "itens": [
+        "Parênteses: informação [[acessória e neutra]].",
+        "Travessões: intercalação com [[realce]] e ritmo mais marcado.",
+        "Em diálogo, o travessão marca [[a fala]] de cada interlocutor."
+      ],
       "exemplo": "O relatório (concluído em março) foi aprovado. O relatório, concluído em março, foi aprovado. O relatório — concluído em março — foi aprovado com elogios.",
       "atencao": "Abrir com parêntese e fechar com travessão, ou abrir com travessão e não fechar, são erros típicos de questão."
     },
     {
       "titulo": "H. Fim de frase: ponto, interrogação, exclamação e reticências",
-      "texto": ["O ponto final encerra a frase declarativa. Na interrogação direta, o ponto de interrogação substitui o ponto final. Na exclamação, o ponto de exclamação marca emoção ou ordem.", "As reticências indicam suspensão ou interrupção do pensamento. Não se somam a 'etc.', porque a abreviação já traz ponto."],
-      "itens": ["Interrogação direta: [[ponto de interrogação]] no lugar do ponto final.", "Reticências marcam [[suspensão]] ou interrupção do pensamento.", "Se o parêntese está dentro da frase, o ponto final fica [[depois]] do fechamento."],
+      "texto": [
+        "O ponto final encerra a frase declarativa. Na interrogação direta, o ponto de interrogação substitui o ponto final. Na exclamação, o ponto de exclamação marca emoção ou ordem.",
+        "As reticências indicam suspensão ou interrupção do pensamento. Não se somam a 'etc.', porque a abreviação já traz ponto."
+      ],
+      "itens": [
+        "Interrogação direta: [[ponto de interrogação]] no lugar do ponto final.",
+        "Reticências marcam [[suspensão]] ou interrupção do pensamento.",
+        "Se o parêntese está dentro da frase, o ponto final fica [[depois]] do fechamento."
+      ],
       "exemplo": "Quem chegou primeiro? Foi o candidato da capital.",
       "atencao": "Duas interrogações seguidas ou um ponto antes de uma pergunta indicam erro de fim de frase."
+    },
+    {
+      "titulo": "I. Vírgula, ponto e ponto e vírgula: regras e exceções",
+      "texto": [
+        "A vírgula indica pausa e separa elementos de mesma função, como termos enumerados e orações coordenadas assindéticas. Ela não deve separar o sujeito do verbo nem o verbo do complemento, salvo quando há intercalação ou deslocamento, que são exceções.",
+        "O ponto e vírgula separa itens de uma enumeração complexa ou orações coordenadas que já contêm vírgulas internas. Os dois-pontos introduzem explicação, citação ou enumeração."
+      ],
+      "itens": [
+        "«Os policiais, após a diligência, apresentaram o relatório»: vírgulas para o adjunto deslocado, exceção.",
+        "«Os policiais apresentaram o relatório»: sem vírgula entre sujeito e verbo.",
+        "«Chegou a hora: todos devem sair»: dois-pontos introduzem a explicação."
+      ],
+      "exemplo": "Vírgula entre sujeito e verbo, como em «Os policiais, apresentaram o relatório», está errada, pois separa elementos que devem ficar juntos.",
+      "atencao": "Pegadinha: a banca usa vírgula entre sujeito e verbo como erro clássico. Ela é permitida apenas em intercalação ou deslocamento, o que a alternativa precisa justificar."
     }
   ],
   "mnem": [],
@@ -64,122 +134,596 @@
     {
       "titulo": "Vírgula: quando usar",
       "cor": "azul",
-      "linhas": ["Vocativo → [[vírgulas]] isolando o nome: 'Saia, Júlia, agora.'", "Aposto → [[vírgulas]]: 'Brasília, capital federal, foi planejada.'", "Adjunto deslocado → [[vírgula]]: 'Ontem, choveu.'", "Expressão intercalada → [[par de vírgulas]]: 'O edital, porém, mudou.'", "Itens de enumeração → [[vírgulas]]: 'Papel, caneta e borracha.'", "Oração coordenada sem conjunção → [[vírgula]]: 'Chegou, sorriu, sentou.'"],
+      "linhas": [
+        "Vocativo → [[vírgulas]] isolando o nome: 'Saia, Júlia, agora.'",
+        "Aposto → [[vírgulas]]: 'Brasília, capital federal, foi planejada.'",
+        "Adjunto deslocado → [[vírgula]]: 'Ontem, choveu.'",
+        "Expressão intercalada → [[par de vírgulas]]: 'O edital, porém, mudou.'",
+        "Itens de enumeração → [[vírgulas]]: 'Papel, caneta e borracha.'",
+        "Oração coordenada sem conjunção → [[vírgula]]: 'Chegou, sorriu, sentou.'"
+      ],
       "caiEmProva": "Vírgula isolando aposto e vocativo é o caso mais simples cobrado em questões de pontuação."
     },
     {
       "titulo": "Vírgula nunca separa",
       "cor": "vermelho",
-      "linhas": ["Sujeito e verbo → [[erro]]: 'Os agentes, chegaram cedo.'", "Verbo e complemento → [[erro]]: 'Vi, o sargento.'", "Preposição e seu termo → [[erro]]: 'Viajou para, Recife.'", "Conjunção integrante e verbo → [[erro]]: 'Espero, que venha.'", "Termos simples ligados por 'e' → [[erro]]: 'pão, e leite'."],
+      "linhas": [
+        "Sujeito e verbo → [[erro]]: 'Os agentes, chegaram cedo.'",
+        "Verbo e complemento → [[erro]]: 'Vi, o sargento.'",
+        "Preposição e seu termo → [[erro]]: 'Viajou para, Recife.'",
+        "Conjunção integrante e verbo → [[erro]]: 'Espero, que venha.'",
+        "Termos simples ligados por 'e' → [[erro]]: 'pão, e leite'."
+      ],
       "caiEmProva": "Vírgula entre sujeito longo e verbo é o erro mais cobrado nas alternativas."
     },
     {
       "titulo": "Explicativa x restritiva",
       "cor": "verde",
-      "linhas": ["Explicativa → [[com vírgulas]]: alcança todos os termos citados.", "Restritiva → [[sem vírgula]]: alcança só o grupo delimitado.", "Teste: se retirar o trecho muda o alcance do termo, é [[restritiva]].", "Com 'que' explicativo, a vírgula vem antes do pronome relativo.", "Com 'que' restritivo, não há vírgula antes do pronome."],
+      "linhas": [
+        "Explicativa → [[com vírgulas]]: alcança todos os termos citados.",
+        "Restritiva → [[sem vírgula]]: alcança só o grupo delimitado.",
+        "Teste: se retirar o trecho muda o alcance do termo, é [[restritiva]].",
+        "Com 'que' explicativo, a vírgula vem antes do pronome relativo.",
+        "Com 'que' restritivo, não há vírgula antes do pronome."
+      ],
       "caiEmProva": "Troca de vírgula entre explicativa e restritiva é pegadinha de interpretação."
     },
     {
       "titulo": "Vírgula, ponto e vírgula, dois-pontos",
       "cor": "azul",
-      "linhas": ["Vírgula → [[pausa curta]] entre elementos simples", "Ponto e vírgula → [[pausa intermediária]]: itens com vírgulas internas", "Dois-pontos → [[anúncio]]: enumeração, citação, explicação, consequência", "Ponto final → [[encerra]] a frase declarativa"],
+      "linhas": [
+        "Vírgula → [[pausa curta]] entre elementos simples",
+        "Ponto e vírgula → [[pausa intermediária]]: itens com vírgulas internas",
+        "Dois-pontos → [[anúncio]]: enumeração, citação, explicação, consequência",
+        "Ponto final → [[encerra]] a frase declarativa"
+      ],
       "caiEmProva": "Cobrado em comparação de alternativas com a mesma frase pontuada de formas diferentes."
     },
     {
       "titulo": "Dois-pontos: usos e letra",
       "cor": "roxo",
-      "linhas": ["Enumeração: 'Trouxe três itens: caneta, lápis e borracha.'", "Citação: 'Ele disse: a prova foi difícil.'", "Explicação: 'Não saiu: estava doente.'", "Consequência: 'Choveu forte: o jogo foi adiado.'", "Depois do sinal: [[minúscula]], salvo nome próprio ou citação completa"],
+      "linhas": [
+        "Enumeração: 'Trouxe três itens: caneta, lápis e borracha.'",
+        "Citação: 'Ele disse: a prova foi difícil.'",
+        "Explicação: 'Não saiu: estava doente.'",
+        "Consequência: 'Choveu forte: o jogo foi adiado.'",
+        "Depois do sinal: [[minúscula]], salvo nome próprio ou citação completa"
+      ],
       "caiEmProva": "Dois-pontos antes de complemento do verbo é erro de pontuação recorrente."
     },
     {
       "titulo": "Intercalação: vírgula, travessão, parênteses",
       "cor": "laranja",
-      "linhas": ["Vírgulas → [[intercalação neutra]], parte do fluxo da frase", "Travessões → [[realce]], com ritmo mais marcado", "Parênteses → [[informação acessória]]: data, sigla, remissão", "Em par: quem abre precisa de quem fecha, com o mesmo sinal", "Em diálogo: travessão marca [[a fala]]"],
+      "linhas": [
+        "Vírgulas → [[intercalação neutra]], parte do fluxo da frase",
+        "Travessões → [[realce]], com ritmo mais marcado",
+        "Parênteses → [[informação acessória]]: data, sigla, remissão",
+        "Em par: quem abre precisa de quem fecha, com o mesmo sinal",
+        "Em diálogo: travessão marca [[a fala]]"
+      ],
       "caiEmProva": "Fechar a intercalação com sinal diferente do que abriu é erro comum."
     },
     {
       "titulo": "Vírgula antes de e, mas, pois",
       "cor": "verde",
-      "linhas": ["'e' ligando termos simples → [[sem vírgula]]: 'pão e leite'", "'e' ligando orações com sujeitos diferentes → vírgula [[facultativa]]", "'mas' entre orações coordenadas → vírgula [[obrigatória]]", "'pois' explicativo depois da oração → vírgula [[antes]]"],
+      "linhas": [
+        "'e' ligando termos simples → [[sem vírgula]]: 'pão e leite'",
+        "'e' ligando orações com sujeitos diferentes → vírgula [[facultativa]]",
+        "'mas' entre orações coordenadas → vírgula [[obrigatória]]",
+        "'pois' explicativo depois da oração → vírgula [[antes]]"
+      ],
       "caiEmProva": "Afirmação absoluta sobre a vírgula antes de 'e' costuma estar errada."
     },
     {
       "titulo": "Fim de frase",
       "cor": "azul",
-      "linhas": ["Declarativa → [[ponto final]]", "Interrogativa direta → [[ponto de interrogação]]", "Exclamativa → [[ponto de exclamação]]", "Suspensão do pensamento → [[reticências]]", "Pergunta seguida de frase nova: 'Quem chegou? Foi ele.'"],
+      "linhas": [
+        "Declarativa → [[ponto final]]",
+        "Interrogativa direta → [[ponto de interrogação]]",
+        "Exclamativa → [[ponto de exclamação]]",
+        "Suspensão do pensamento → [[reticências]]",
+        "Pergunta seguida de frase nova: 'Quem chegou? Foi ele.'"
+      ],
       "caiEmProva": "Ponto final no lugar da interrogação altera o tipo da frase e costuma ser erro cobrado."
     }
   ],
   "prova": [
-    {"ponto": "Vírgula entre sujeito e verbo", "banca": "Cebraspe", "como": "Aparece como item errado. A pegadinha é o sujeito longo ou com aposto, que parece pedir vírgula antes do verbo."},
-    {"ponto": "Oração explicativa x restritiva", "banca": "Cebraspe", "como": "A banca troca a vírgula e pede a interpretação. Confira se o trecho limita o termo ou só acrescenta informação."},
-    {"ponto": "Vírgula antes de 'e' aditivo", "banca": "Cebraspe", "como": "Cobra que não se usa vírgula antes de 'e' ligando termos simples. Afirmações absolutas sobre o 'e' costumam ser erradas."},
-    {"ponto": "Vírgula antes de 'mas'", "banca": "Cebraspe", "como": "Obrigatória entre orações coordenadas adversativas. A pegadinha é omitir a vírgula em frase longa."},
-    {"ponto": "Vírgula entre verbo e complemento", "banca": "Cebraspe", "como": "Erro frequente em alternativas que separam o verbo do objeto direto ou indireto."},
-    {"ponto": "Ponto e vírgula em enumeração complexa", "banca": "Cebraspe", "como": "Cobrado quando os itens já têm vírgulas internas. Sem o ponto e vírgula, a leitura fica confusa."},
-    {"ponto": "Dois-pontos antes de enumeração ou citação", "banca": "Cebraspe", "como": "A banca pergunta se o sinal anuncia algo. Dois-pontos depois de verbo é a pegadinha mais comum."},
-    {"ponto": "Letra após dois-pontos", "banca": "Cebraspe", "como": "Minúscula em regra; maiúscula em nome próprio ou citação completa. Cuidado com a alternativa que coloca maiúscula sem motivo."},
-    {"ponto": "Pares de intercalação", "banca": "Cebraspe", "como": "Parêntese aberto e travessão fechando, ou travessão sem fechamento, são erros típicos."},
-    {"ponto": "Conjunção integrante 'que' e 'se'", "banca": "Cebraspe", "como": "Vírgula entre o verbo e a oração subordinada integrante é erro. Confira se o trecho é complemento do verbo."},
-    {"ponto": "Vocativo e aposto", "banca": "Cebraspe", "como": "Cobra o isolamento por vírgulas. A pegadinha é o vocativo sem vírgula, que muda o sentido da frase."},
-    {"ponto": "Palavras absolutas na pontuação", "banca": "Cebraspe", "como": "Termos como 'sempre', 'nunca' e 'só' em afirmações sobre pontuação quase sempre tornam o item errado."}
+    {
+      "ponto": "Vírgula entre sujeito e verbo",
+      "banca": "Cebraspe",
+      "como": "Aparece como item errado. A pegadinha é o sujeito longo ou com aposto, que parece pedir vírgula antes do verbo."
+    },
+    {
+      "ponto": "Oração explicativa x restritiva",
+      "banca": "Cebraspe",
+      "como": "A banca troca a vírgula e pede a interpretação. Confira se o trecho limita o termo ou só acrescenta informação."
+    },
+    {
+      "ponto": "Vírgula antes de 'e' aditivo",
+      "banca": "Cebraspe",
+      "como": "Cobra que não se usa vírgula antes de 'e' ligando termos simples. Afirmações absolutas sobre o 'e' costumam ser erradas."
+    },
+    {
+      "ponto": "Vírgula antes de 'mas'",
+      "banca": "Cebraspe",
+      "como": "Obrigatória entre orações coordenadas adversativas. A pegadinha é omitir a vírgula em frase longa."
+    },
+    {
+      "ponto": "Vírgula entre verbo e complemento",
+      "banca": "Cebraspe",
+      "como": "Erro frequente em alternativas que separam o verbo do objeto direto ou indireto."
+    },
+    {
+      "ponto": "Ponto e vírgula em enumeração complexa",
+      "banca": "Cebraspe",
+      "como": "Cobrado quando os itens já têm vírgulas internas. Sem o ponto e vírgula, a leitura fica confusa."
+    },
+    {
+      "ponto": "Dois-pontos antes de enumeração ou citação",
+      "banca": "Cebraspe",
+      "como": "A banca pergunta se o sinal anuncia algo. Dois-pontos depois de verbo é a pegadinha mais comum."
+    },
+    {
+      "ponto": "Letra após dois-pontos",
+      "banca": "Cebraspe",
+      "como": "Minúscula em regra; maiúscula em nome próprio ou citação completa. Cuidado com a alternativa que coloca maiúscula sem motivo."
+    },
+    {
+      "ponto": "Pares de intercalação",
+      "banca": "Cebraspe",
+      "como": "Parêntese aberto e travessão fechando, ou travessão sem fechamento, são erros típicos."
+    },
+    {
+      "ponto": "Conjunção integrante 'que' e 'se'",
+      "banca": "Cebraspe",
+      "como": "Vírgula entre o verbo e a oração subordinada integrante é erro. Confira se o trecho é complemento do verbo."
+    },
+    {
+      "ponto": "Vocativo e aposto",
+      "banca": "Cebraspe",
+      "como": "Cobra o isolamento por vírgulas. A pegadinha é o vocativo sem vírgula, que muda o sentido da frase."
+    },
+    {
+      "ponto": "Palavras absolutas na pontuação",
+      "banca": "Cebraspe",
+      "como": "Termos como 'sempre', 'nunca' e 'só' em afirmações sobre pontuação quase sempre tornam o item errado."
+    }
   ],
   "flash": [
-    {"f": "Em 'Venha cá, Júlia', qual é a função de 'Júlia'?", "v": "Vocativo: nomeia o interlocutor e é isolado por vírgula."},
-    {"f": "Em 'Os réus que confessaram foram condenados', a oração é explicativa ou restritiva?", "v": "Restritiva: sem vírgula, delimita quais réus foram condenados."},
-    {"f": "Por que não se põe vírgula entre sujeito longo e verbo?", "v": "A vírgula separaria o sujeito do predicado, o que é erro, mesmo com sujeito extenso."},
-    {"f": "Antes de 'mas' entre duas orações, a vírgula é obrigatória?", "v": "Sim, nas coordenadas adversativas ela é obrigatória."},
-    {"f": "Antes de 'e' ligando termos simples, como 'pão e leite', há vírgula?", "v": "Não. Nesse caso a vírgula é proibida."},
-    {"f": "Antes de 'e' ligando orações com sujeitos diferentes, a vírgula é obrigatória?", "v": "Não. É facultativa."},
-    {"f": "Para que serve o ponto e vírgula em enumerações?", "v": "Para separar itens que já têm vírgulas internas."},
-    {"f": "Depois de dois-pontos, a letra é maiúscula ou minúscula?", "v": "Em regra minúscula. Maiúscula em nome próprio ou citação completa."},
-    {"f": "'Trouxe: canetas e lápis' está certo?", "v": "Não. Dois-pontos não separam verbo do complemento."},
-    {"f": "Quatro funções típicas do dois-pontos?", "v": "Anunciar enumeração, citação, explicação ou consequência."},
-    {"f": "O que os parênteses isolam, em geral?", "v": "Informação acessória e de tom neutro, como data, sigla ou remissão."},
-    {"f": "O que o par de travessões acrescenta à intercalação?", "v": "Realce e ritmo mais marcado."},
-    {"f": "Em diálogo, o que o travessão marca?", "v": "A fala de cada interlocutor."},
-    {"f": "Se uma intercalação abre com parêntese, com que sinal ela fecha?", "v": "Com parêntese. Abrir e fechar com sinais diferentes é erro."},
-    {"f": "Com que sinal termina uma interrogação direta?", "v": "Ponto de interrogação, no lugar do ponto final."},
-    {"f": "Para que servem as reticências?", "v": "Suspender ou interromper o pensamento. Não se somam a 'etc.'."},
-    {"f": "'Não sei, se ele vem' está pontuado corretamente?", "v": "Não. A vírgula separa a oração subordinada integrante do verbo que a rege."},
-    {"f": "'Espero, que venha' está correto?", "v": "Não. Não se separa o verbo de sua oração completiva."},
-    {"f": "Em 'Os agentes, que estavam de plantão, foram elogiados', qual é o efeito?", "v": "Explicativa: todos os agentes são alcançados pela informação."},
-    {"f": "Qual é o teste para distinguir explicativa de restritiva?", "v": "Retirar o trecho. Se o alcance do termo muda, é restritiva."},
-    {"f": "'Vamos comer, vovô' e 'Vamos comer vovô': o que muda?", "v": "Com vírgula, 'vovô' é vocativo. Sem ela, é complemento do verbo."},
-    {"f": "Exemplo de dois-pontos anunciando enumeração?", "v": "Trouxe três itens: caneta, lápis e borracha."},
-    {"f": "'Os policiais, de plantão, chegaram': a vírgula está certa?", "v": "Sim. O par de vírgulas isola a expressão intercalada e não separa sujeito de verbo."},
-    {"f": "Como se pontua 'pois' explicativo depois da oração?", "v": "Com vírgula antes: 'Não saí, pois chovia.'"},
-    {"f": "Como se separam orações coordenadas sem conjunção?", "v": "Por vírgula: 'Chegou, sorriu, sentou.'"},
-    {"f": "Por que se isola 'Ontem' em 'Ontem, choveu'?", "v": "É adjunto adverbial deslocado e pode sair sem quebrar a frase."},
-    {"f": "Qual é o uso do ponto e vírgula em listas formais e alíneas?", "v": "Encerrar cada item, separando-o do seguinte."},
-    {"f": "Vírgula depois de 'não' em resposta, como em 'Não, obrigado': para que serve?", "v": "Isola a negação usada como resposta."},
-    {"f": "Pegadinha: 'a vírgula é sempre obrigatória antes de e' está certo?", "v": "Não. Não se usa antes de 'e' ligando termos simples."},
-    {"f": "'Vi, o sargento' está correto?", "v": "Não. Nunca se separa verbo de complemento."},
-    {"f": "Vírgula, travessão e parênteses são equivalentes?", "v": "Não. A vírgula é neutra, o travessão dá realce, o parêntese traz informação acessória."}
+    {
+      "f": "Em 'Venha cá, Júlia', qual é a função de 'Júlia'?",
+      "v": "Vocativo: nomeia o interlocutor e é isolado por vírgula."
+    },
+    {
+      "f": "Em 'Os réus que confessaram foram condenados', a oração é explicativa ou restritiva?",
+      "v": "Restritiva: sem vírgula, delimita quais réus foram condenados."
+    },
+    {
+      "f": "Por que não se põe vírgula entre sujeito longo e verbo?",
+      "v": "A vírgula separaria o sujeito do predicado, o que é erro, mesmo com sujeito extenso."
+    },
+    {
+      "f": "Antes de 'mas' entre duas orações, a vírgula é obrigatória?",
+      "v": "Sim, nas coordenadas adversativas ela é obrigatória."
+    },
+    {
+      "f": "Antes de 'e' ligando termos simples, como 'pão e leite', há vírgula?",
+      "v": "Não. Nesse caso a vírgula é proibida."
+    },
+    {
+      "f": "Antes de 'e' ligando orações com sujeitos diferentes, a vírgula é obrigatória?",
+      "v": "Não. É facultativa."
+    },
+    {
+      "f": "Para que serve o ponto e vírgula em enumerações?",
+      "v": "Para separar itens que já têm vírgulas internas."
+    },
+    {
+      "f": "Depois de dois-pontos, a letra é maiúscula ou minúscula?",
+      "v": "Em regra minúscula. Maiúscula em nome próprio ou citação completa."
+    },
+    {
+      "f": "'Trouxe: canetas e lápis' está certo?",
+      "v": "Não. Dois-pontos não separam verbo do complemento."
+    },
+    {
+      "f": "Quatro funções típicas do dois-pontos?",
+      "v": "Anunciar enumeração, citação, explicação ou consequência."
+    },
+    {
+      "f": "O que os parênteses isolam, em geral?",
+      "v": "Informação acessória e de tom neutro, como data, sigla ou remissão."
+    },
+    {
+      "f": "O que o par de travessões acrescenta à intercalação?",
+      "v": "Realce e ritmo mais marcado."
+    },
+    {
+      "f": "Em diálogo, o que o travessão marca?",
+      "v": "A fala de cada interlocutor."
+    },
+    {
+      "f": "Se uma intercalação abre com parêntese, com que sinal ela fecha?",
+      "v": "Com parêntese. Abrir e fechar com sinais diferentes é erro."
+    },
+    {
+      "f": "Com que sinal termina uma interrogação direta?",
+      "v": "Ponto de interrogação, no lugar do ponto final."
+    },
+    {
+      "f": "Para que servem as reticências?",
+      "v": "Suspender ou interromper o pensamento. Não se somam a 'etc.'."
+    },
+    {
+      "f": "'Não sei, se ele vem' está pontuado corretamente?",
+      "v": "Não. A vírgula separa a oração subordinada integrante do verbo que a rege."
+    },
+    {
+      "f": "'Espero, que venha' está correto?",
+      "v": "Não. Não se separa o verbo de sua oração completiva."
+    },
+    {
+      "f": "Em 'Os agentes, que estavam de plantão, foram elogiados', qual é o efeito?",
+      "v": "Explicativa: todos os agentes são alcançados pela informação."
+    },
+    {
+      "f": "Qual é o teste para distinguir explicativa de restritiva?",
+      "v": "Retirar o trecho. Se o alcance do termo muda, é restritiva."
+    },
+    {
+      "f": "'Vamos comer, vovô' e 'Vamos comer vovô': o que muda?",
+      "v": "Com vírgula, 'vovô' é vocativo. Sem ela, é complemento do verbo."
+    },
+    {
+      "f": "Exemplo de dois-pontos anunciando enumeração?",
+      "v": "Trouxe três itens: caneta, lápis e borracha."
+    },
+    {
+      "f": "'Os policiais, de plantão, chegaram': a vírgula está certa?",
+      "v": "Sim. O par de vírgulas isola a expressão intercalada e não separa sujeito de verbo."
+    },
+    {
+      "f": "Como se pontua 'pois' explicativo depois da oração?",
+      "v": "Com vírgula antes: 'Não saí, pois chovia.'"
+    },
+    {
+      "f": "Como se separam orações coordenadas sem conjunção?",
+      "v": "Por vírgula: 'Chegou, sorriu, sentou.'"
+    },
+    {
+      "f": "Por que se isola 'Ontem' em 'Ontem, choveu'?",
+      "v": "É adjunto adverbial deslocado e pode sair sem quebrar a frase."
+    },
+    {
+      "f": "Qual é o uso do ponto e vírgula em listas formais e alíneas?",
+      "v": "Encerrar cada item, separando-o do seguinte."
+    },
+    {
+      "f": "Vírgula depois de 'não' em resposta, como em 'Não, obrigado': para que serve?",
+      "v": "Isola a negação usada como resposta."
+    },
+    {
+      "f": "Pegadinha: 'a vírgula é sempre obrigatória antes de e' está certo?",
+      "v": "Não. Não se usa antes de 'e' ligando termos simples."
+    },
+    {
+      "f": "'Vi, o sargento' está correto?",
+      "v": "Não. Nunca se separa verbo de complemento."
+    },
+    {
+      "f": "Vírgula, travessão e parênteses são equivalentes?",
+      "v": "Não. A vírgula é neutra, o travessão dá realce, o parêntese traz informação acessória."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere as frases. I. Os servidores, que foram aprovados no concurso, tomarão posse na próxima semana. II. Os servidores que foram aprovados no concurso tomarão posse na próxima semana. Assinale a opção correta.", "alternativas": ["A) Em I, todos os servidores foram aprovados; em II, apenas alguns.", "B) Em I, apenas alguns foram aprovados; em II, todos.", "C) As duas frases têm o mesmo sentido.", "D) Em I, a vírgula torna a oração restritiva.", "E) Em II, a oração é explicativa."], "gabarito": "A", "comentario": "Em I, a oração é explicativa e acrescenta um dado sobre todos os servidores. Em II, a oração é restritiva e delimita o grupo. As alternativas B, C, D e E invertem ou desconhecem essa distinção."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre pontuação. I. Em 'Chegamos, finalmente, ao destino', a vírgula isola um advérbio intercalado. II. Em 'O chefe disse: a equipe trabalhou bem', os dois-pontos introduzem uma fala. III. Em 'Os agentes, chegaram cedo', a vírgula está correta. IV. Em 'Não aceito, desculpas', a vírgula separa os termos adequadamente. A quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 3", "C) 0", "D) 2", "E) 4"], "gabarito": "D", "comentario": "Os itens I e II estão certos. O III separa sujeito e verbo, e o IV separa verbo e complemento, o que é erro nos dois casos. Logo, dois itens estão certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a enumeração está corretamente pontuada.", "alternativas": ["A) Levar: documento, com foto, e comprovante, de residência, e caneta.", "B) Levar documento com foto comprovante de residência caneta.", "C) Levar: documento com foto; comprovante de residência; caneta.", "D) Levar documento, com foto; comprovante, de residência; caneta.", "E) Levar documento com foto. Comprovante de residência. Caneta."], "gabarito": "C", "comentario": "Os dois-pontos anunciam a lista e o ponto e vírgula separa os itens. A alternativa A tem vírgulas indevidas, a B não tem separação, a D separa termos internos e a E usa ponto final no lugar da lista."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a vírgula foi empregada corretamente.", "alternativas": ["A) Procurou o delegado, mas não o encontrou.", "B) Procurou o delegado mas, não o encontrou.", "C) Procurou o delegado mas não o encontrou.", "D) Procurou, o delegado mas não o encontrou.", "E) Procurou o delegado, mas, não o encontrou."], "gabarito": "A", "comentario": "A vírgula antes de 'mas' entre orações coordenadas é obrigatória, e não há vírgula depois da conjunção. As demais alternativas colocam a vírgula no lugar errado ou a omitem."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um candidato respondeu a todas as questões de uma prova, mas não atingiu a nota mínima. Assinale a opção que apresenta a pontuação adequada da frase.", "alternativas": ["A) Ele respondeu a todas as questões mas não atingiu a nota mínima.", "B) Ele respondeu a todas as questões, mas não atingiu a nota mínima.", "C) Ele respondeu a todas as questões; mas não atingiu a nota mínima.", "D) Ele respondeu a todas as questões: mas não atingiu a nota mínima.", "E) Ele respondeu, a todas as questões mas não atingiu a nota mínima."], "gabarito": "B", "comentario": "Entre orações coordenadas adversativas, a vírgula antes de 'mas' é obrigatória. A alternativa A a omite, C e D usam sinais sem função e E separa o verbo de seu complemento."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a vírgula isola corretamente a expressão intercalada.", "alternativas": ["A) O edital, porém mudou, na última semana.", "B) O edital, porém, mudou na última semana.", "C) O edital porém, mudou na última semana.", "D) O edital, porém mudou, na última semana.", "E) O edital porém mudou na última semana."], "gabarito": "B", "comentario": "A expressão 'porém' é intercalada e pede duas vírgulas, uma antes e outra depois. As demais alternativas abrem o par, mas não o fecham, ou não isolam a expressão."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a intercalação está pontuada corretamente.", "alternativas": ["A) O relatório — concluído em março) foi aprovado.", "B) O relatório (concluído em março) foi aprovado.", "C) O relatório (concluído em março — foi aprovado.", "D) O relatório, concluído em março — foi aprovado.", "E) O relatório (concluído em março, foi aprovado."], "gabarito": "B", "comentario": "Parênteses abrem e fecham a informação acessória, sem alterar a frase. As demais alternativas misturam sinais ou deixam a intercalação aberta."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere as afirmativas. I. 'Espero, que o candidato compareça.' II. 'Não sei, se ele vem.' III. 'Espero que o candidato compareça.' IV. 'Não sei se ele vem.' A quantidade de afirmativas corretas é igual a:", "alternativas": ["A) 4", "B) 3", "C) 0", "D) 2", "E) 1"], "gabarito": "D", "comentario": "Em I e II, a vírgula separa o verbo de sua oração completiva, o que é erro. Em III e IV, a pontuação está correta. Logo, duas afirmativas estão certas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à oração 'Os agentes, que estavam de plantão, receberam elogio'.", "alternativas": ["A) A oração é restritiva e delimita o grupo de agentes.", "B) A vírgula é desnecessária, pois a oração é essencial.", "C) Apenas alguns agentes estavam de plantão.", "D) A oração é restritiva, pois vem entre vírgulas.", "E) Todos os agentes estavam de plantão, e a oração apenas acrescenta essa informação."], "gabarito": "E", "comentario": "A oração entre vírgulas é explicativa: o termo já está identificado e o trecho acrescenta um dado. As alternativas A, B, C e D confundem explicativa com restritiva."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a pontuação do vocativo ou da frase está adequada.", "alternativas": ["A) Júlia venha cá.", "B) Júlia, venha cá.", "C) Júlia venha, cá.", "D) Júlia, venha, cá.", "E) Júlia; venha cá."], "gabarito": "B", "comentario": "O vocativo 'Júlia' é isolado por uma vírgula. As demais alternativas omitem a vírgula, a colocam no lugar errado ou usam ponto e vírgula sem função."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao emprego da vírgula antes da conjunção 'e'.", "alternativas": ["A) Antes de 'e' que liga termos simples, a vírgula é obrigatória.", "B) Antes de 'e', a vírgula é sempre obrigatória.", "C) Antes de 'e' que liga orações com sujeitos diferentes, a vírgula é proibida.", "D) Antes de 'e', nunca se usa vírgula.", "E) Antes de 'e' que liga termos simples, não se usa vírgula; antes de 'e' que liga orações com sujeitos diferentes, a vírgula é facultativa."], "gabarito": "E", "comentario": "Com termos simples, a vírgula é proibida. Com orações de sujeitos diferentes, é facultativa. As demais alternativas usam palavras absolutas, como 'sempre' e 'nunca', e por isso estão erradas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre vocativo e aposto. I. 'Pedro, venha aqui.' II. 'Brasília, capital do país, fica no Centro-Oeste.' III. 'Pedro venha, aqui.' IV. 'Brasília capital do país fica no Centro-Oeste.' A quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 3", "C) 2", "D) 1", "E) 4"], "gabarito": "C", "comentario": "I e II estão corretos: o vocativo e o aposto são isolados por vírgulas. III e IV estão errados, pois o vocativo e o aposto perdem as vírgulas ou a vírgula aparece onde não cabe. Logo, dois itens estão certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a citação foi introduzida adequadamente.", "alternativas": ["A) A servidora afirmou que: o prazo é curto.", "B) A servidora afirmou que: 'o prazo é curto'.", "C) A servidora afirmou: 'O prazo é curto.'", "D) A servidora afirmou; 'o prazo é curto'.", "E) A servidora, afirmou: 'o prazo é curto'."], "gabarito": "C", "comentario": "Os dois-pontos anunciam a fala e a citação começa com letra maiúscula por ser fala completa. As demais alternativas colocam o sinal depois de 'que', separam o verbo do sujeito ou usam ponto e vírgula."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre dois-pontos e explicação. I. 'Ele não compareceu: estava doente.' II. 'Vi: o resultado.' III. 'A regra é clara: todos devem comparecer.' IV. 'Trouxe: documentos e canetas.' A quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "C", "comentario": "I e III estão certos: os dois-pontos explicam o que vem antes. II e IV estão errados, pois os dois-pontos separam verbo e complemento. Logo, dois itens estão certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à pontuação de frases interrogativas.", "alternativas": ["A) Quem chegou primeiro? Foi o candidato da capital.", "B) Quem chegou primeiro. Foi o candidato da capital?", "C) Chegou o candidato da capital??", "D) Quem chegou primeiro, foi o candidato da capital.", "E) Quem chegou primeiro?. Foi o candidato da capital."], "gabarito": "A", "comentario": "A interrogação direta termina com ponto de interrogação, e a frase seguinte começa com letra maiúscula. As demais alternativas trocam o sinal de fim de frase, duplicam a interrogação ou usam vírgula onde deveria haver pausa maior."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a pontuação da lista de pauta está correta.", "alternativas": ["A) A pauta inclui: revisão do edital, com prazos, análise dos recursos, com pareceres, votação final.", "B) A pauta inclui; revisão do edital, com prazos; análise dos recursos, com pareceres; e votação final.", "C) A pauta inclui: revisão do edital; com prazos; análise dos recursos; com pareceres; votação final.", "D) A pauta inclui: revisão do edital, com prazos; análise dos recursos, com pareceres; e votação final.", "E) A pauta inclui revisão do edital com prazos. Análise dos recursos com pareceres. Votação final."], "gabarito": "D", "comentario": "Os itens têm vírgulas internas, então o ponto e vírgula separa cada item e os dois-pontos anunciam a lista. As demais alternativas usam vírgula onde o ponto e vírgula é necessário, separam termos internos ou usam ponto final."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao emprego de travessão e parênteses.", "alternativas": ["A) O travessão duplo só pode ser usado em diálogo.", "B) Os parênteses podem isolar informação acessória, como data ou sigla.", "C) Os travessões devem abrir com sinal diferente do que fecham.", "D) Parênteses servem para marcar a fala do interlocutor.", "E) O travessão nunca dá realce."], "gabarito": "B", "comentario": "Parênteses isolam informação acessória e neutra, como data ou sigla. A alternativa A usa 'só', que torna o item errado, pois o travessão duplo também serve à intercalação. C, D e E trazem erros conceituais."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a letra após dois-pontos está adequada e a pontuação é correta.", "alternativas": ["A) A lista é curta: Papel, caneta e borracha.", "B) A lista é curta; papel, caneta e borracha.", "C) A lista é curta. papel, caneta e borracha.", "D) A lista é curta, papel, caneta e borracha.", "E) A lista é curta: papel, caneta e borracha."], "gabarito": "E", "comentario": "Depois dos dois-pontos, a letra é minúscula, pois não há nome próprio nem fala completa. As demais alternativas usam maiúscula sem motivo, ponto e vírgula, ponto final ou vírgula no lugar errado."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à explicativa e à restritiva em 'Os candidatos que moram em Salvador foram chamados'.", "alternativas": ["A) O trecho 'que moram em Salvador' é restritivo e delimita quais candidatos foram chamados.", "B) O trecho é explicativo, pois o termo já está completo.", "C) O trecho é explicativo, pois não tem vírgula.", "D) O trecho é restritivo, e a vírgula deveria vir antes de 'que'.", "E) O trecho é aposto, pois explica o sujeito."], "gabarito": "A", "comentario": "Sem vírgula, a oração delimita o grupo de candidatos chamados. As demais alternativas confundem a classificação ou afirmam uma vírgula que não cabe nessa construção."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue o par de frases: I. 'Vamos comer, vovô.' II. 'Vamos comer vovô.' Assinale a opção correta.", "alternativas": ["A) Ambas usam vírgula para isolar o vocativo.", "B) Em I, 'vovô' é sujeito, e em II é aposto.", "C) Em II, 'vovô' é aposto.", "D) Em I, 'vovô' é sujeito do verbo 'comer'.", "E) Em I, 'vovô' é vocativo; em II, 'vovô' é complemento do verbo, o que muda o sentido."], "gabarito": "E", "comentario": "A vírgula transforma 'vovô' em vocativo, isolado do verbo. Sem ela, o termo passa a ser complemento de 'comer' e a frase ganha outro sentido. As demais alternativas erram a função do termo."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre vírgula. I. 'Não, obrigado.' II. 'Ele, disse que viria.' III. 'Trouxe pão, leite e café.' IV. 'Os alunos, e os professores chegaram.' A quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 0", "C) 3", "D) 2", "E) 4"], "gabarito": "D", "comentario": "I e III estão certos: a vírgula isola a negação de resposta e separa itens de uma enumeração. II separa o sujeito do verbo e IV separa termos simples ligados por 'e', o que é erro nos dois casos. Logo, dois itens estão certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a pontuação está correta.", "alternativas": ["A) O delegado ao chegar, pediu o relatório.", "B) O delegado, ao chegar pediu o relatório.", "C) O delegado ao chegar pediu, o relatório.", "D) O delegado, ao chegar, pediu, o relatório.", "E) O delegado, ao chegar, pediu o relatório."], "gabarito": "E", "comentario": "A expressão 'ao chegar' é adjunto adverbial intercalado e pede duas vírgulas, uma antes e outra depois. As demais alternativas omitem uma das vírgulas ou separam o verbo de seu complemento."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as frases. I. Os servidores, que foram aprovados no concurso, tomarão posse na próxima semana. II. Os servidores que foram aprovados no concurso tomarão posse na próxima semana. Assinale a opção correta.",
+      "alternativas": [
+        "A) Em I, todos os servidores foram aprovados; em II, apenas alguns.",
+        "B) Em I, apenas alguns foram aprovados; em II, todos.",
+        "C) As duas frases têm o mesmo sentido.",
+        "D) Em I, a vírgula torna a oração restritiva.",
+        "E) Em II, a oração é explicativa."
+      ],
+      "gabarito": "A",
+      "comentario": "Em I, a oração é explicativa e acrescenta um dado sobre todos os servidores. Em II, a oração é restritiva e delimita o grupo. As alternativas B, C, D e E invertem ou desconhecem essa distinção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre pontuação. I. Em 'Chegamos, finalmente, ao destino', a vírgula isola um advérbio intercalado. II. Em 'O chefe disse: a equipe trabalhou bem', os dois-pontos introduzem uma fala. III. Em 'Os agentes, chegaram cedo', a vírgula está correta. IV. Em 'Não aceito, desculpas', a vírgula separa os termos adequadamente. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1",
+        "B) 3",
+        "C) 0",
+        "D) 2",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos. O III separa sujeito e verbo, e o IV separa verbo e complemento, o que é erro nos dois casos. Logo, dois itens estão certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a enumeração está corretamente pontuada.",
+      "alternativas": [
+        "A) Levar: documento, com foto, e comprovante, de residência, e caneta.",
+        "B) Levar documento com foto comprovante de residência caneta.",
+        "C) Levar: documento com foto; comprovante de residência; caneta.",
+        "D) Levar documento, com foto; comprovante, de residência; caneta.",
+        "E) Levar documento com foto. Comprovante de residência. Caneta."
+      ],
+      "gabarito": "C",
+      "comentario": "Os dois-pontos anunciam a lista e o ponto e vírgula separa os itens. A alternativa A tem vírgulas indevidas, a B não tem separação, a D separa termos internos e a E usa ponto final no lugar da lista."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a vírgula foi empregada corretamente.",
+      "alternativas": [
+        "A) Procurou o delegado, mas não o encontrou.",
+        "B) Procurou o delegado mas, não o encontrou.",
+        "C) Procurou o delegado mas não o encontrou.",
+        "D) Procurou, o delegado mas não o encontrou.",
+        "E) Procurou o delegado, mas, não o encontrou."
+      ],
+      "gabarito": "A",
+      "comentario": "A vírgula antes de 'mas' entre orações coordenadas é obrigatória, e não há vírgula depois da conjunção. As demais alternativas colocam a vírgula no lugar errado ou a omitem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um candidato respondeu a todas as questões de uma prova, mas não atingiu a nota mínima. Assinale a opção que apresenta a pontuação adequada da frase.",
+      "alternativas": [
+        "A) Ele respondeu a todas as questões mas não atingiu a nota mínima.",
+        "B) Ele respondeu a todas as questões, mas não atingiu a nota mínima.",
+        "C) Ele respondeu a todas as questões; mas não atingiu a nota mínima.",
+        "D) Ele respondeu a todas as questões: mas não atingiu a nota mínima.",
+        "E) Ele respondeu, a todas as questões mas não atingiu a nota mínima."
+      ],
+      "gabarito": "B",
+      "comentario": "Entre orações coordenadas adversativas, a vírgula antes de 'mas' é obrigatória. A alternativa A a omite, C e D usam sinais sem função e E separa o verbo de seu complemento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a vírgula isola corretamente a expressão intercalada.",
+      "alternativas": [
+        "A) O edital, porém mudou, na última semana.",
+        "B) O edital, porém, mudou na última semana.",
+        "C) O edital porém, mudou na última semana.",
+        "D) O edital, porém mudou, na última semana.",
+        "E) O edital porém mudou na última semana."
+      ],
+      "gabarito": "B",
+      "comentario": "A expressão 'porém' é intercalada e pede duas vírgulas, uma antes e outra depois. As demais alternativas abrem o par, mas não o fecham, ou não isolam a expressão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a intercalação está pontuada corretamente.",
+      "alternativas": [
+        "A) O relatório — concluído em março) foi aprovado.",
+        "B) O relatório (concluído em março) foi aprovado.",
+        "C) O relatório (concluído em março — foi aprovado.",
+        "D) O relatório, concluído em março — foi aprovado.",
+        "E) O relatório (concluído em março, foi aprovado."
+      ],
+      "gabarito": "B",
+      "comentario": "Parênteses abrem e fecham a informação acessória, sem alterar a frase. As demais alternativas misturam sinais ou deixam a intercalação aberta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas. I. 'Espero, que o candidato compareça.' II. 'Não sei, se ele vem.' III. 'Espero que o candidato compareça.' IV. 'Não sei se ele vem.' A quantidade de afirmativas corretas é igual a:",
+      "alternativas": [
+        "A) 4",
+        "B) 3",
+        "C) 0",
+        "D) 2",
+        "E) 1"
+      ],
+      "gabarito": "D",
+      "comentario": "Em I e II, a vírgula separa o verbo de sua oração completiva, o que é erro. Em III e IV, a pontuação está correta. Logo, duas afirmativas estão certas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à oração 'Os agentes, que estavam de plantão, receberam elogio'.",
+      "alternativas": [
+        "A) A oração é restritiva e delimita o grupo de agentes.",
+        "B) A vírgula é desnecessária, pois a oração é essencial.",
+        "C) Apenas alguns agentes estavam de plantão.",
+        "D) A oração é restritiva, pois vem entre vírgulas.",
+        "E) Todos os agentes estavam de plantão, e a oração apenas acrescenta essa informação."
+      ],
+      "gabarito": "E",
+      "comentario": "A oração entre vírgulas é explicativa: o termo já está identificado e o trecho acrescenta um dado. As alternativas A, B, C e D confundem explicativa com restritiva."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a pontuação do vocativo ou da frase está adequada.",
+      "alternativas": [
+        "A) Júlia venha cá.",
+        "B) Júlia, venha cá.",
+        "C) Júlia venha, cá.",
+        "D) Júlia, venha, cá.",
+        "E) Júlia; venha cá."
+      ],
+      "gabarito": "B",
+      "comentario": "O vocativo 'Júlia' é isolado por uma vírgula. As demais alternativas omitem a vírgula, a colocam no lugar errado ou usam ponto e vírgula sem função."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto ao emprego da vírgula antes da conjunção 'e'.",
+      "alternativas": [
+        "A) Antes de 'e' que liga termos simples, a vírgula é obrigatória.",
+        "B) Antes de 'e', a vírgula é sempre obrigatória.",
+        "C) Antes de 'e' que liga orações com sujeitos diferentes, a vírgula é proibida.",
+        "D) Antes de 'e', nunca se usa vírgula.",
+        "E) Antes de 'e' que liga termos simples, não se usa vírgula; antes de 'e' que liga orações com sujeitos diferentes, a vírgula é facultativa."
+      ],
+      "gabarito": "E",
+      "comentario": "Com termos simples, a vírgula é proibida. Com orações de sujeitos diferentes, é facultativa. As demais alternativas usam palavras absolutas, como 'sempre' e 'nunca', e por isso estão erradas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre vocativo e aposto. I. 'Pedro, venha aqui.' II. 'Brasília, capital do país, fica no Centro-Oeste.' III. 'Pedro venha, aqui.' IV. 'Brasília capital do país fica no Centro-Oeste.' A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 3",
+        "C) 2",
+        "D) 1",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "I e II estão corretos: o vocativo e o aposto são isolados por vírgulas. III e IV estão errados, pois o vocativo e o aposto perdem as vírgulas ou a vírgula aparece onde não cabe. Logo, dois itens estão certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a citação foi introduzida adequadamente.",
+      "alternativas": [
+        "A) A servidora afirmou que: o prazo é curto.",
+        "B) A servidora afirmou que: 'o prazo é curto'.",
+        "C) A servidora afirmou: 'O prazo é curto.'",
+        "D) A servidora afirmou; 'o prazo é curto'.",
+        "E) A servidora, afirmou: 'o prazo é curto'."
+      ],
+      "gabarito": "C",
+      "comentario": "Os dois-pontos anunciam a fala e a citação começa com letra maiúscula por ser fala completa. As demais alternativas colocam o sinal depois de 'que', separam o verbo do sujeito ou usam ponto e vírgula."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre dois-pontos e explicação. I. 'Ele não compareceu: estava doente.' II. 'Vi: o resultado.' III. 'A regra é clara: todos devem comparecer.' IV. 'Trouxe: documentos e canetas.' A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "I e III estão certos: os dois-pontos explicam o que vem antes. II e IV estão errados, pois os dois-pontos separam verbo e complemento. Logo, dois itens estão certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à pontuação de frases interrogativas.",
+      "alternativas": [
+        "A) Quem chegou primeiro? Foi o candidato da capital.",
+        "B) Quem chegou primeiro. Foi o candidato da capital?",
+        "C) Chegou o candidato da capital??",
+        "D) Quem chegou primeiro, foi o candidato da capital.",
+        "E) Quem chegou primeiro?. Foi o candidato da capital."
+      ],
+      "gabarito": "A",
+      "comentario": "A interrogação direta termina com ponto de interrogação, e a frase seguinte começa com letra maiúscula. As demais alternativas trocam o sinal de fim de frase, duplicam a interrogação ou usam vírgula onde deveria haver pausa maior."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a pontuação da lista de pauta está correta.",
+      "alternativas": [
+        "A) A pauta inclui: revisão do edital, com prazos, análise dos recursos, com pareceres, votação final.",
+        "B) A pauta inclui; revisão do edital, com prazos; análise dos recursos, com pareceres; e votação final.",
+        "C) A pauta inclui: revisão do edital; com prazos; análise dos recursos; com pareceres; votação final.",
+        "D) A pauta inclui: revisão do edital, com prazos; análise dos recursos, com pareceres; e votação final.",
+        "E) A pauta inclui revisão do edital com prazos. Análise dos recursos com pareceres. Votação final."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens têm vírgulas internas, então o ponto e vírgula separa cada item e os dois-pontos anunciam a lista. As demais alternativas usam vírgula onde o ponto e vírgula é necessário, separam termos internos ou usam ponto final."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto ao emprego de travessão e parênteses.",
+      "alternativas": [
+        "A) O travessão duplo só pode ser usado em diálogo.",
+        "B) Os parênteses podem isolar informação acessória, como data ou sigla.",
+        "C) Os travessões devem abrir com sinal diferente do que fecham.",
+        "D) Parênteses servem para marcar a fala do interlocutor.",
+        "E) O travessão nunca dá realce."
+      ],
+      "gabarito": "B",
+      "comentario": "Parênteses isolam informação acessória e neutra, como data ou sigla. A alternativa A usa 'só', que torna o item errado, pois o travessão duplo também serve à intercalação. C, D e E trazem erros conceituais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a letra após dois-pontos está adequada e a pontuação é correta.",
+      "alternativas": [
+        "A) A lista é curta: Papel, caneta e borracha.",
+        "B) A lista é curta; papel, caneta e borracha.",
+        "C) A lista é curta. papel, caneta e borracha.",
+        "D) A lista é curta, papel, caneta e borracha.",
+        "E) A lista é curta: papel, caneta e borracha."
+      ],
+      "gabarito": "E",
+      "comentario": "Depois dos dois-pontos, a letra é minúscula, pois não há nome próprio nem fala completa. As demais alternativas usam maiúscula sem motivo, ponto e vírgula, ponto final ou vírgula no lugar errado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à explicativa e à restritiva em 'Os candidatos que moram em Salvador foram chamados'.",
+      "alternativas": [
+        "A) O trecho 'que moram em Salvador' é restritivo e delimita quais candidatos foram chamados.",
+        "B) O trecho é explicativo, pois o termo já está completo.",
+        "C) O trecho é explicativo, pois não tem vírgula.",
+        "D) O trecho é restritivo, e a vírgula deveria vir antes de 'que'.",
+        "E) O trecho é aposto, pois explica o sujeito."
+      ],
+      "gabarito": "A",
+      "comentario": "Sem vírgula, a oração delimita o grupo de candidatos chamados. As demais alternativas confundem a classificação ou afirmam uma vírgula que não cabe nessa construção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue o par de frases: I. 'Vamos comer, vovô.' II. 'Vamos comer vovô.' Assinale a opção correta.",
+      "alternativas": [
+        "A) Ambas usam vírgula para isolar o vocativo.",
+        "B) Em I, 'vovô' é sujeito, e em II é aposto.",
+        "C) Em II, 'vovô' é aposto.",
+        "D) Em I, 'vovô' é sujeito do verbo 'comer'.",
+        "E) Em I, 'vovô' é vocativo; em II, 'vovô' é complemento do verbo, o que muda o sentido."
+      ],
+      "gabarito": "E",
+      "comentario": "A vírgula transforma 'vovô' em vocativo, isolado do verbo. Sem ela, o termo passa a ser complemento de 'comer' e a frase ganha outro sentido. As demais alternativas erram a função do termo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre vírgula. I. 'Não, obrigado.' II. 'Ele, disse que viria.' III. 'Trouxe pão, leite e café.' IV. 'Os alunos, e os professores chegaram.' A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1",
+        "B) 0",
+        "C) 3",
+        "D) 2",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "I e III estão certos: a vírgula isola a negação de resposta e separa itens de uma enumeração. II separa o sujeito do verbo e IV separa termos simples ligados por 'e', o que é erro nos dois casos. Logo, dois itens estão certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a pontuação está correta.",
+      "alternativas": [
+        "A) O delegado ao chegar, pediu o relatório.",
+        "B) O delegado, ao chegar pediu o relatório.",
+        "C) O delegado ao chegar pediu, o relatório.",
+        "D) O delegado, ao chegar, pediu, o relatório.",
+        "E) O delegado, ao chegar, pediu o relatório."
+      ],
+      "gabarito": "E",
+      "comentario": "A expressão 'ao chegar' é adjunto adverbial intercalado e pede duas vírgulas, uma antes e outra depois. As demais alternativas omitem uma das vírgulas ou separam o verbo de seu complemento."
+    }
   ],
   "ofic": [],
   "lei": []
