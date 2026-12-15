@@ -105,6 +105,20 @@
       ],
       "exemplo": "Estratificar uma pesquisa de renda por bairro e sortear 20 domicílios em cada bairro é estratificada, e não conglomerados.",
       "atencao": "Pegadinha: 'estratos' e 'conglomerados' são dois conceitos opostos de homogeneidade."
+    },
+    {
+      "titulo": "I. Tipos de amostragem e tamanho amostral: definições e exemplos",
+      "texto": [
+        "Amostragem aleatória simples dá a todos os elementos a mesma chance de seleção. Na estratificada, a população é dividida em estratos e cada estrato é amostrado. Na sistemática, seleciona-se um elemento a cada intervalo fixo. Na por conglomerados, sorteiam-se grupos inteiros.",
+        "Para estimar uma proporção, o tamanho amostral pode ser calculado por n ≈ z²·p·(1 − p) / e², em que z é o valor crítico, p a proporção esperada e e o erro máximo tolerado. Com z = 1,96, p = 0,5 e e = 0,05, obtém-se n ≈ 385."
+      ],
+      "itens": [
+        "Pesquisa com homens e mulheres sorteados em proporção de cada grupo: amostra estratificada.",
+        "Sorteio de escolas inteiras para pesquisa: amostragem por conglomerados.",
+        "Selecionar um elemento a cada 10 da lista: amostragem sistemática."
+      ],
+      "exemplo": "Reduzir o erro máximo pela metade quadruplica o tamanho da amostra, pois o erro entra ao quadrado no denominador.",
+      "atencao": "Pegadinha: a banca confunde estratificada com conglomerados. Na estratificada, todos os estratos são amostrados; na por conglomerados, apenas alguns grupos são sorteados e pesquisados por inteiro."
     }
   ],
   "mnem": [],

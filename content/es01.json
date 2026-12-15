@@ -109,6 +109,20 @@
       ],
       "exemplo": "Para comparar a renda de três bairros, use boxplots lado a lado, que mostram mediana e dispersão de cada um.",
       "atencao": "Pegadinha: o traço central do boxplot é a mediana, não a média."
+    },
+    {
+      "titulo": "I. Média, mediana, moda e desvio padrão: definições e exemplos",
+      "texto": [
+        "A média é a soma dos valores dividida pelo número de valores. A mediana é o valor central de um conjunto ordenado. A moda é o valor mais frequente. A média é sensível a valores extremos (outliers); a mediana não é. Por isso, em salários com um valor muito alto, a mediana costuma representar melhor o típico.",
+        "O desvio padrão mede a dispersão dos dados em torno da média, na mesma unidade dos dados. O coeficiente de variação é o desvio padrão dividido pela média, e permite comparar a dispersão de conjuntos com unidades ou médias diferentes."
+      ],
+      "itens": [
+        "Dados 2, 3, 3 e 10: média 4,5; mediana 3; moda 3.",
+        "Salários de 2.000, 2.000, 2.500 e 50.000: a mediana (2.250) representa melhor que a média (14.125).",
+        "Coeficiente de variação maior indica dados mais dispersos em relação à média."
+      ],
+      "exemplo": "Em um conjunto com um valor muito alto, a média sobe e pode não representar a maioria dos dados. Nesses casos, a mediana é mais informativa.",
+      "atencao": "Pegadinha: a banca confunde desvio padrão com variância. A variância é o quadrado do desvio padrão, e sua unidade é o quadrado da unidade original."
     }
   ],
   "mnem": [],

@@ -93,6 +93,20 @@
       ],
       "exemplo": "Duas moedas: A = cara na primeira, B = cara na segunda. Os eventos são independentes, e P(A ∩ B) = 1/4.",
       "atencao": "Pegadinha: 'nenhum dos dois' é comum. Eventos podem ser dependentes e não disjuntos."
+    },
+    {
+      "titulo": "I. Evento complementar e independência: definições e exemplos",
+      "texto": [
+        "O evento complementar de A, indicado por não A, é o conjunto de resultados em que A não ocorre. Sua probabilidade é P(não A) = 1 − P(A). Em muitas questões, calcular o complementar é mais simples do que contar todos os casos favoráveis.",
+        "Dois eventos são independentes quando a ocorrência de um não altera a probabilidade do outro. Nesse caso, P(A ∩ B) = P(A) · P(B). Eventos independentes não são o mesmo que eventos excludentes."
+      ],
+      "itens": [
+        "P(A) = 0,3: P(não A) = 0,7.",
+        "Probabilidade de pelo menos um sucesso em três tentativas independentes com P = 0,5: 1 − (0,5)³ = 0,875.",
+        "Lançar uma moeda duas vezes: os resultados são independentes."
+      ],
+      "exemplo": "Em um problema de pelo menos um sucesso, calcule 1 menos a probabilidade de nenhum sucesso. Somar as probabilidades de cada sucesso leva a erro, por contar casos mais de uma vez.",
+      "atencao": "Pegadinha: a banca confunde eventos independentes com excludentes. Excludentes não podem ocorrer juntos, e por isso não são independentes em geral."
     }
   ],
   "mnem": [],
