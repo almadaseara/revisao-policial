@@ -1,0 +1,347 @@
+{
+  "id": "p3c",
+  "titulo": "Causas de exclusão do fato típico",
+  "resumo": [
+    {
+      "titulo": "A. Panorama: o que exclui o fato típico",
+      "texto": [
+        "O **fato típico** (na teoria finalista, adotada pelo Código Penal) tem quatro elementos: **conduta** (dolosa ou culposa), **resultado**, **nexo causal** e **tipicidade**. Sempre que **um deles faltar**, o fato típico se exclui, e sem fato típico não há crime, nem se chega a discutir ilicitude ou culpabilidade.",
+        "As principais hipóteses são: **coação física irresistível** (falta conduta), **sonambulismo e atos reflexos** (falta conduta), **força da natureza e caso fortuito** (falta conduta dolosa ou culposa), **erro de tipo inevitável** (falta dolo e culpa), **insignificância e adequação social** (falta tipicidade material) e a **ausência de nexo causal ou de imputação objetiva**.",
+        "A dica de método para resolver casos: percorra os elementos na ordem. Houve conduta voluntária? Houve dolo ou culpa? Houve resultado e nexo? A conduta se encaixa no tipo e ofende de modo relevante o bem jurídico? Onde a resposta for não, está o fundamento da atipicidade."
+      ],
+      "itens": [
+        "Fato típico = [[conduta]], resultado, nexo causal e tipicidade.",
+        "Falta de [[voluntariedade]]: coação física, sonambulismo, atos reflexos, força da natureza.",
+        "Falta de dolo e culpa: [[caso fortuito]] e erro de tipo inevitável.",
+        "Falta de [[tipicidade material]]: insignificância e adequação social.",
+        "Excluído o fato típico, [[não há crime]]."
+      ],
+      "exemplo": "Em uma prova, a primeira pergunta diante de um caso de lesão ou morte deve ser: o agente teve controle voluntário do movimento? Se não teve, o caso nem passa da conduta.",
+      "atencao": "Excludentes de **fato típico** (atipicidade) não se confundem com excludentes de **ilicitude** (legítima defesa) nem de **culpabilidade** (coação moral irresistível). A prova troca as três etiquetas."
+    },
+    {
+      "titulo": "B. Coação física irresistível (vis absoluta) x coação moral",
+      "texto": [
+        "Na **coação física irresistível** (vis absoluta), o coagido é reduzido a mero instrumento: o corpo se move pela força de outro. Falta **voluntariedade**, logo falta **conduta**, e o fato é atípico para o coagido. Só o coator responde, como autor mediato ou direto.",
+        "Exemplo: José segura o braço de Maria e, à força, faz com que ela esfaqueie Joana, que dorme. Maria não escolheu o movimento; não praticou conduta.",
+        "Na **coação moral irresistível** (vis compulsiva), o coagido **quer** agir, embora sua vontade esteja viciada pela ameaça grave: José obriga Maria a matar Pedro, ameaçando matar o filho dela. Há conduta, e o fato é típico e ilícito, mas **não há culpabilidade**, por inexigibilidade de conduta diversa. Só o coator responde pelo crime (art. 22 do CP)."
+      ],
+      "lei": "CP, art. 22: Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.",
+      "itens": [
+        "Coação [[física]] (vis absoluta): exclui a conduta, portanto o [[fato típico]].",
+        "Coação [[moral]] (vis compulsiva): exclui a culpabilidade (inexigibilidade de conduta diversa).",
+        "Na coação moral, o coagido [[quer]] agir, mas sob vontade viciada.",
+        "Em ambas, responde apenas o [[coator]] (art. 22)."
+      ],
+      "exemplo": "Assaltante apoia a arma na cabeça do caixa e o obriga a abrir o cofre, sob ameaça de morte: coação moral. O caixa é isento de pena por inexigibilidade, mas há fato típico.",
+      "atencao": "Se a coação moral é **resistível**, o coagido responde, com atenuante (art. 65, III, c). Só a irresistível isenta."
+    },
+    {
+      "titulo": "C. Erro de tipo inevitável (e o evitável)",
+      "texto": [
+        "No **erro de tipo**, o agente se equivoca sobre uma **elementar do tipo** (art. 20). Ele pratica o fato típico sem saber que realiza os elementos do crime. Como o dolo exige consciência dos elementos do tipo, o erro **exclui o dolo**.",
+        "Se o erro é **inevitável** (escusável), exclui também a culpa, e o agente **não responde por crime algum**. Exemplo: José pega, no balcão, um celular idêntico ao seu, convicto de que é o próprio. Falta a elementar 'coisa alheia' no seu conhecimento, e não há furto.",
+        "Se o erro é **evitável** (inescusável), exclui apenas o dolo; o agente **responde por culpa**, se houver previsão de modalidade culposa. No furto não há, então o fato fica atípico. Se fosse lesão corporal ou homicídio, responderia por tipo culposo.",
+        "Atenção à diferença para o **erro de proibição** (art. 21): nele o agente sabe o que faz, mas ignora que é proibido. Isso afeta a **culpabilidade**, não o fato típico."
+      ],
+      "lei": "CP, art. 20, caput: O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+      "itens": [
+        "Erro de tipo sempre exclui o [[dolo]].",
+        "Erro de tipo [[inevitável]]: exclui dolo e culpa; fato atípico.",
+        "Erro de tipo [[evitável]]: exclui o dolo, mas pune a [[culpa]] se houver tipo culposo.",
+        "Erro de proibição afeta a [[culpabilidade]], não o fato típico."
+      ],
+      "exemplo": "Caçador atira em um vulto que parece animal, com iluminação péssima, e atinge pessoa. Se o erro era inevitável, não há crime; se um cuidado mínimo evitaria, responde por homicídio culposo.",
+      "atencao": "Não confunda com o erro sobre **descriminantes putativas** (art. 20, § 1º), que a doutrina trata na ilicitude e na culpabilidade e que o curso estuda no tema do dolo (culpa imprópria)."
+    },
+    {
+      "titulo": "D. Sonambulismo e atos reflexos",
+      "texto": [
+        "Em ambos, o corpo se move **sem controle da vontade**. O sonâmbulo age em estado de inconsciência; o ato reflexo é uma reação automática do organismo a um estímulo. Em nenhum há **voluntariedade**, requisito da conduta, e por isso o fato é atípico.",
+        "Exemplo clássico: José dá um susto em Ricardo, que, num movimento brusco e involuntário, acerta uma cotovelada em Paula. Ricardo não pratica lesão corporal, porque o movimento não foi querido.",
+        "Ponto de atenção: se o agente **provoca ou se coloca** conscientemente na situação para depois agir, como quem sabe que sofre de crises e dirige mesmo assim, o raciocínio pode mudar (actio libera in causa ou culpa). A prova costuma cobrar só o caso simples."
+      ],
+      "itens": [
+        "Sonambulismo e atos reflexos excluem a [[conduta]] (sem voluntariedade).",
+        "O movimento é [[involuntário]], logo o fato é atípico.",
+        "Ato reflexo ≠ ato [[automático]] habitual: o último é voluntário e pode ser crime.",
+        "Quem se coloca conscientemente na situação de risco pode responder por [[culpa]]."
+      ],
+      "exemplo": "Um sonâmbulo vai até a cozinha e fere o irmão com uma faca. Não houve conduta penalmente relevante.",
+      "atencao": "Não confunda com a inimputabilidade por doença mental, que é causa de exclusão da **culpabilidade**, com possível medida de segurança."
+    },
+    {
+      "titulo": "E. Insignificância e adequação social",
+      "texto": [
+        "Ambas excluem a **tipicidade material**. A tipicidade tem um lado **formal** (a conduta se amolda ao tipo) e um **material** (a conduta lesa ou expõe a perigo de modo relevante o bem jurídico). Se a conduta é formalmente típica mas a lesão é **inexpressiva**, não há tipicidade material, logo não há fato típico.",
+        "O **princípio da insignificância (bagatela)** é critério de interpretação restritiva do tipo. O STF fixou quatro vetores (HC 84.412): **mínima ofensividade da conduta**, **nenhuma periculosidade social da ação**, **reduzidíssimo grau de reprovabilidade do comportamento** e **inexpressividade da lesão jurídica**. Exemplo recorrente: subtração de um pacote de macarrão de R$ 9,00 em um supermercado.",
+        "A **adequação social** diz respeito a condutas toleradas pela sociedade, embora previstas em tipos, como a tatuagem ou o furo de orelha em criança (lesão corporal formal). Ela também afasta a tipicidade material, mas ainda é tese doutrinária, sem lei que a respalde.",
+        "O STJ firmou limites: a insignificância é **inaplicável a crimes contra a administração pública** (Súmula 599) e **a crimes ou contravenções praticados contra a mulher no âmbito das relações domésticas** (Súmula 589)."
+      ],
+      "itens": [
+        "Insignificância e adequação social excluem a tipicidade [[material]].",
+        "Insignificância: quatro vetores do STF, entre eles [[mínima ofensividade]] e inexpressividade da lesão.",
+        "Súmula [[599]] do STJ: inaplicável aos crimes contra a administração pública.",
+        "Súmula [[589]] do STJ: inaplicável nas relações domésticas contra a mulher.",
+        "Com insignificância há tipicidade [[formal]], mas não material."
+      ],
+      "exemplo": "Sandro furta um pacote de macarrão de R$ 9,00 do mercado. O juiz rejeita a denúncia pela bagatela: a conduta é formalmente típica, mas materialmente atípica.",
+      "juris": [
+        {"t": "STF, HC 84.412: fixou os requisitos da insignificância (mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica). Confira o inteiro teor.", "fonte": "https://portal.stf.jus.br/jurisprudencia/", "status": "vigente"},
+        {"t": "STJ, Súmula 599: O princípio da insignificância é inaplicável aos crimes contra a administração pública.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
+        {"t": "STJ, Súmula 589: É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "A insignificância **exclui a tipicidade material**, não a ilicitude nem a culpabilidade. A prova costuma trocar o elemento atingido."
+    },
+    {
+      "titulo": "F. Força da natureza e caso fortuito",
+      "texto": [
+        "Na **força da natureza** (ou força maior), o agente é arrastado por um fato externo irresistível, sem controle do próprio movimento: o vento de um tornado o lança sobre um pedestre. Falta **conduta**.",
+        "No **caso fortuito**, o agente age voluntariamente, mas o resultado decorre de acaso imprevisível e inevitável, sem dolo e sem culpa. Falta o **elemento subjetivo** (dolo ou culpa) e o fato é atípico.",
+        "Exemplo do curso: o motorista sofre parada cardíaca súbita, perde o controle do carro e atropela alguém. Não houve dolo, nem violação de dever de cuidado: é caso fortuito. A mesma ideia vale para o motorista que dirige em velocidade permitida, de forma atenta, e atinge pessoa que se lança na frente do veículo para se matar: sem dolo e sem culpa, não há crime (questão da DPE-RS 2018).",
+        "A **previsibilidade objetiva** é o critério de fronteira: se o homem médio podia prever o resultado, há espaço para culpa; se era imprevisível, é fortuito."
+      ],
+      "itens": [
+        "Força da natureza: falta [[conduta]] (o corpo é levado pela força externa).",
+        "Caso fortuito: falta [[dolo e culpa]].",
+        "Se o resultado era [[objetivamente previsível]], pode haver culpa.",
+        "Resultado imprevisível e inevitável = indiferente penal ([[atípico]])."
+      ],
+      "exemplo": "Motorista atento, em velocidade regulamentar, atinge um suicida que se lança sobre o veículo à noite, em curva. Não há homicídio culposo.",
+      "atencao": "Caso fortuito e força maior excluem o fato típico, não a culpabilidade. Já a embriaguez fortuita completa isenta de pena por **inimputabilidade** (art. 28, § 1º), tema de culpabilidade."
+    },
+    {
+      "titulo": "G. Ausência de nexo causal e imputação objetiva",
+      "texto": [
+        "O art. 13 do CP adota a **teoria da equivalência dos antecedentes** (conditio sine qua non): causa é toda ação ou omissão sem a qual o resultado não teria ocorrido (juízo hipotético de eliminação). Em crime material, sem nexo causal entre a conduta e o resultado, não há fato típico consumado.",
+        "O § 1º do art. 13 trata da **causa superveniente relativamente independente**: ela exclui a imputação **quando, por si só, produziu o resultado**, mas os fatos anteriores são imputados a quem os praticou. Se a causa superveniente apenas **se soma** à conduta (infecção hospitalar que agrava o efeito do veneno), o nexo permanece e o agente responde pelo resultado. Foi o caso da questão FGV/OAB 2025: homicídio doloso consumado.",
+        "O § 2º cuida da **omissão penalmente relevante** (omissão imprópria): o omitente deve e pode agir, e o dever recai sobre quem tem obrigação legal de cuidado, proteção ou vigilância, assumiu a responsabilidade de impedir o resultado ou criou o risco por comportamento anterior. Sem esse dever, a omissão não gera nexo normativo.",
+        "A **teoria da imputação objetiva** acrescenta um filtro normativo: além da causalidade, é preciso que o agente tenha criado ou aumentado um **risco proibido** e que o resultado seja a realização desse risco. O exemplo de prova: quem empurra alguém para salvá-lo de um vaso que cairia lhe fratura o braço, mas **não lhe é imputado** o resultado, pois diminuiu o risco (OAB XIII)."
+      ],
+      "lei": "CP, art. 13, caput: O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.\n§ 1º: A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.\n§ 2º: A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem: a) tenha por lei obrigação de cuidado, proteção ou vigilância; b) de outra forma, assumiu a responsabilidade de impedir o resultado; c) com seu comportamento anterior, criou o risco da ocorrência do resultado.",
+      "itens": [
+        "Causa = ação ou omissão [[sem a qual]] o resultado não teria ocorrido (art. 13).",
+        "Causa superveniente relativamente independente que [[por si só]] produz o resultado exclui a imputação do resultado.",
+        "Se a causa superveniente apenas [[se soma]] à conduta, o nexo permanece.",
+        "Fatos anteriores são imputados [[a quem os praticou]] (§ 1º, parte final).",
+        "Garantidor: lei, assunção da responsabilidade ou [[comportamento anterior]] criador do risco.",
+        "Imputação objetiva: o agente deve ter criado risco [[proibido]] que se realizou no resultado."
+      ],
+      "exemplo": "A atira em B, que é levado ao hospital e morre no incêndio do prédio. Incêndio é causa superveniente relativamente independente que, por si só, produziu a morte: A responde por tentativa de homicídio.",
+      "atencao": "Causas **preexistentes** e **concomitantes** relativamente independentes não rompem o nexo; só a superveniente que por si só produz o resultado o rompe. Já a causa **absolutamente independente** exclui o nexo em qualquer momento."
+    },
+    {
+      "titulo": "H. Outras hipóteses de atipicidade que aparecem junto",
+      "texto": [
+        "Algumas figuras estudadas no tema de consumação e tentativa também geram atipicidade em relação ao crime pretendido: a **desistência voluntária** e o **arrependimento eficaz** (art. 15), para a doutrina majoritária, excluem a tipicidade da tentativa; o agente responde só pelos atos já praticados. O **crime impossível** (art. 17), por ineficácia absoluta do meio ou absoluta impropriedade do objeto, afasta a punição da tentativa.",
+        "Também geram atipicidade os casos de **ausência de dolo e culpa** por falta de previsibilidade, o **consentimento do ofendido** quando o dissenso é elementar do tipo (invasão de domicílio com autorização do morador, que afasta a tipicidade da violação) e a **atipicidade por falta de elemento subjetivo especial**.",
+        "Em concursos, a pergunta costuma ser 'qual elemento do fato típico foi excluído?'. Resposta rápida: coação física, sonambulismo, ato reflexo e força maior excluem a **conduta**; erro de tipo inevitável e caso fortuito excluem **dolo e culpa**; insignificância e adequação social excluem a **tipicidade material**; causa superveniente que por si só produz o resultado exclui o **nexo**."
+      ],
+      "itens": [
+        "Desistência voluntária e arrependimento eficaz: tipicidade da [[tentativa]] afastada.",
+        "Crime impossível: meio [[absolutamente]] ineficaz ou objeto absolutamente impróprio.",
+        "Consentimento que afasta a tipicidade: quando o [[dissenso]] é elementar do tipo.",
+        "Consentimento do ofendido fora do tipo: causa supralegal de exclusão da [[ilicitude]]."
+      ],
+      "exemplo": "Morador autoriza a entrada do visitante: não há violação de domicílio, pois o tipo exige ingresso contra a vontade de quem de direito (dissenso elementar).",
+      "atencao": "O consentimento do ofendido fora do tipo exclui a **ilicitude** (supralegal); dentro do tipo (dissenso elementar), exclui a **tipicidade**. A banca FCC 2014 explorou essa dupla localização."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Elemento excluído x hipótese",
+      "cor": "azul",
+      "linhas": [
+        "Falta [[conduta]]: coação física, sonambulismo, ato reflexo, força da natureza",
+        "Falta [[dolo e culpa]]: caso fortuito, erro de tipo inevitável",
+        "Falta [[nexo causal]]: causa superveniente que por si só produz o resultado",
+        "Falta [[tipicidade material]]: insignificância, adequação social"
+      ],
+      "caiEmProva": "Associe cada hipótese ao elemento do fato típico que ela elimina."
+    },
+    {
+      "titulo": "Coação física x coação moral",
+      "cor": "vermelho",
+      "linhas": [
+        "Física (vis absoluta): sem vontade, exclui a [[conduta]]",
+        "Moral (vis compulsiva): vontade viciada, exclui a [[culpabilidade]]",
+        "Física: fato atípico para o coagido",
+        "Moral: fato típico e ilícito, mas sem culpabilidade",
+        "Em ambas, responde só o [[coator]] (art. 22)"
+      ],
+      "caiEmProva": "Coação física = atipicidade; coação moral = inexigibilidade de conduta diversa."
+    },
+    {
+      "titulo": "Erro de tipo",
+      "cor": "verde",
+      "linhas": [
+        "Recai sobre [[elementar]] do tipo (art. 20)",
+        "Sempre exclui o [[dolo]]",
+        "Inevitável: exclui dolo e culpa, sem crime",
+        "Evitável: responde por [[culpa]] se houver tipo culposo",
+        "Diferente do erro de proibição, que afeta a culpabilidade"
+      ],
+      "caiEmProva": "Furto não tem forma culposa: erro de tipo, mesmo evitável, torna o fato atípico."
+    },
+    {
+      "titulo": "Tipicidade formal x material",
+      "cor": "laranja",
+      "linhas": [
+        "Formal: a conduta se amolda ao [[tipo]]",
+        "Material: a conduta lesa de forma [[relevante]] o bem jurídico",
+        "Insignificância: há formal, falta [[material]]",
+        "Adequação social: tolerância social afasta a material"
+      ],
+      "caiEmProva": "Insignificância não exclui a ilicitude: exclui a tipicidade material."
+    },
+    {
+      "titulo": "Insignificância: vetores do STF",
+      "cor": "roxo",
+      "linhas": [
+        "[[Mínima ofensividade]] da conduta",
+        "Nenhuma [[periculosidade social]] da ação",
+        "Reduzidíssimo grau de [[reprovabilidade]]",
+        "Inexpressividade da [[lesão jurídica]] (HC 84.412)"
+      ],
+      "caiEmProva": "Decore os quatro vetores; a banca costuma trocar um deles."
+    },
+    {
+      "titulo": "Limites da insignificância no STJ",
+      "cor": "vermelho",
+      "linhas": [
+        "Súmula [[599]]: não vale para crimes contra a administração pública",
+        "Súmula [[589]]: não vale em violência doméstica contra a mulher",
+        "A análise é sempre do caso [[concreto]]",
+        "Valor ínfimo não basta isoladamente"
+      ],
+      "caiEmProva": "Súmulas 599 e 589 do STJ são as mais cobradas sobre o tema."
+    },
+    {
+      "titulo": "Caso fortuito x força da natureza",
+      "cor": "azul",
+      "linhas": [
+        "Caso fortuito: o agente [[age]], mas sem dolo nem culpa (parada cardíaca)",
+        "Força da natureza: o agente é [[arrastado]] (vento, tornado)",
+        "Fortuito: falta dolo e culpa",
+        "Natureza: falta conduta",
+        "Critério: [[previsibilidade]] objetiva"
+      ],
+      "caiEmProva": "Resultado imprevisível e inevitável é indiferente penal."
+    },
+    {
+      "titulo": "Causas e nexo (art. 13, § 1º)",
+      "cor": "verde",
+      "linhas": [
+        "Preexistente e concomitante: não rompem o [[nexo]]",
+        "Superveniente que [[por si só]] produz o resultado: rompe",
+        "Superveniente que se soma: nexo [[mantido]]",
+        "Fatos anteriores imputam-se a quem os praticou"
+      ],
+      "caiEmProva": "Infecção hospitalar que agrava o ferimento não rompe o nexo."
+    },
+    {
+      "titulo": "Garantidor (art. 13, § 2º)",
+      "cor": "laranja",
+      "linhas": [
+        "[[Lei]]: obrigação de cuidado, proteção ou vigilância",
+        "[[Assunção]] da responsabilidade (cuidadora, salva-vidas)",
+        "[[Comportamento anterior]] que criou o risco",
+        "Exige que possa agir (poder de agir)"
+      ],
+      "caiEmProva": "Cuidadora contratada é garantidora; omissão imprópria."
+    },
+    {
+      "titulo": "Excludentes: qual etiqueta?",
+      "cor": "roxo",
+      "linhas": [
+        "Fato típico: coação física, erro de tipo, [[insignificância]], caso fortuito",
+        "Ilicitude: legítima defesa, estado de necessidade, [[estrito cumprimento]]",
+        "Culpabilidade: coação moral, erro de proibição, [[inimputabilidade]]",
+        "Consentimento do ofendido: tipicidade ou ilicitude, conforme o caso"
+      ],
+      "caiEmProva": "Decore em qual etapa do crime cada excludente atua."
+    }
+  ],
+  "prova": [
+    {"ponto": "Coação física x coação moral", "banca": "Ambas", "como": "Dizem que a coação moral irresistível exclui a conduta. Errado: exclui a culpabilidade. Física exclui a conduta."},
+    {"ponto": "Erro de tipo inevitável", "banca": "Ambas", "como": "Pedem o efeito: exclui dolo e culpa. Misturam com erro de proibição, que atinge a culpabilidade."},
+    {"ponto": "Erro de tipo evitável", "banca": "Ambas", "como": "Perguntam se há punição. Responde por culpa, se previsto em lei; no furto, a conduta fica atípica."},
+    {"ponto": "Princípio da insignificância: elemento atingido", "banca": "Ambas", "como": "Dão a opção 'exclui a ilicitude' ou 'a culpabilidade'. Correto: tipicidade material."},
+    {"ponto": "Vetores da insignificância (HC 84.412)", "banca": "Cebraspe", "como": "Listam os requisitos e trocam um por critério não exigido, como o valor patrimonial fixo."},
+    {"ponto": "Súmulas 599 e 589 do STJ", "banca": "Ambas", "como": "Pedem aplicação da insignificância a crime contra a administração pública ou violência doméstica: inaplicável."},
+    {"ponto": "Adequação social", "banca": "AOCP", "como": "Pedem em qual elemento atua (tipicidade material) e o exemplo clássico (furo de orelha, tatuagem)."},
+    {"ponto": "Sonambulismo e atos reflexos", "banca": "AOCP", "como": "Pedem a consequência: exclusão da conduta por ausência de voluntariedade, e não da culpabilidade."},
+    {"ponto": "Caso fortuito e força maior", "banca": "Ambas", "como": "Casos de acidente imprevisível (suicida que se joga na frente do carro): sem dolo e sem culpa, não há crime."},
+    {"ponto": "Causa superveniente relativamente independente", "banca": "Ambas", "como": "Casos de infecção hospitalar ou incêndio no hospital. Se por si só produz o resultado: tentativa; se apenas soma: consumado."},
+    {"ponto": "Omissão imprópria e garantidor", "banca": "Ambas", "como": "Casos de cuidador, pai, salva-vidas. Pegadinha: o garantidor responde pelo resultado se podia e devia agir."},
+    {"ponto": "Imputação objetiva", "banca": "Cebraspe", "como": "Caso de quem causa lesão ao tentar salvar a vítima de risco maior. Há causalidade, mas não imputação."},
+    {"ponto": "Consentimento do ofendido", "banca": "Ambas", "como": "Dependendo da posição, exclui tipicidade (dissenso elementar) ou ilicitude (supralegal)."},
+    {"ponto": "Excludentes por etapa do crime", "banca": "AOCP", "como": "Pedem para classificar excludentes em fato típico, ilicitude ou culpabilidade. Atenção a erro de tipo x erro de proibição."}
+  ],
+  "flash": [
+    {"f": "José segura o braço de Maria e a força a esfaquear Joana. Maria responde?", "v": "Não. Coação física irresistível (vis absoluta) exclui a conduta e o fato típico. Responde só José."},
+    {"f": "José ameaça matar o filho de Maria se ela não esfaquear Pedro. Qual a situação de Maria?", "v": "Coação moral irresistível: há conduta, mas não há culpabilidade (inexigibilidade de conduta diversa). Só José responde (art. 22)."},
+    {"f": "Vis absoluta exclui ______; vis compulsiva exclui ______.", "v": "A conduta (fato típico); a culpabilidade."},
+    {"f": "Art. 22 do CP: quem responde na coação irresistível?", "v": "Só o autor da coação ou da ordem."},
+    {"f": "Erro de tipo sempre exclui o quê?", "v": "O dolo. Se inevitável, também a culpa; se evitável, permite punição por crime culposo, se previsto em lei."},
+    {"f": "José leva do balcão um celular idêntico ao seu, achando ser o dele. Responde por furto?", "v": "Não. Erro de tipo inevitável sobre a elementar 'coisa alheia'. E o furto nem tem forma culposa."},
+    {"f": "Erro de tipo x erro de proibição.", "v": "No de tipo, o agente erra sobre elemento do tipo (afasta dolo). No de proibição, sabe o que faz, mas ignora que é proibido (afeta culpabilidade)."},
+    {"f": "Art. 20, caput, do CP.", "v": "O erro sobre elemento constitutivo do tipo legal exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."},
+    {"f": "Ricardo leva um susto, move os braços e atinge Paula. Há lesão corporal?", "v": "Não. Ato reflexo: movimento involuntário, sem conduta penalmente relevante."},
+    {"f": "Sonambulismo: o que se exclui?", "v": "A conduta, por falta de voluntariedade. O fato é atípico."},
+    {"f": "O ladrão furta um pacote de macarrão de R$ 9,00. Como o juiz pode decidir?", "v": "Reconhecer a insignificância: há tipicidade formal, mas não material."},
+    {"f": "Quais são os vetores do STF para a insignificância (HC 84.412)?", "v": "Mínima ofensividade da conduta, nenhuma periculosidade social, reduzidíssimo grau de reprovabilidade e inexpressividade da lesão jurídica."},
+    {"f": "Súmula 599 do STJ.", "v": "O princípio da insignificância é inaplicável aos crimes contra a administração pública."},
+    {"f": "Súmula 589 do STJ.", "v": "É inaplicável a insignificância nos crimes ou contravenções praticados contra a mulher no âmbito das relações domésticas."},
+    {"f": "Adequação social: o que faz e em que elemento atua?", "v": "Afasta a tipicidade material de condutas toleradas pela sociedade, como furar a orelha de uma criança."},
+    {"f": "Insignificância é excludente de ilicitude?", "v": "Não. Exclui a tipicidade material."},
+    {"f": "Motorista sofre parada cardíaca, perde o controle e mata um pedestre. Responde?", "v": "Não. Caso fortuito: sem dolo e sem culpa, sem violação do dever objetivo de cuidado."},
+    {"f": "Ser levado pelo vento de um tornado e atingir um passante: qual elemento falta?", "v": "A conduta. É força da natureza (força maior)."},
+    {"f": "Caso fortuito exclui o quê? Força da natureza exclui o quê?", "v": "Fortuito: dolo e culpa. Força da natureza: a conduta."},
+    {"f": "Motorista prudente atinge suicida que se joga sob o carro, de repente. Qual a solução?", "v": "Não responde por crime: a conduta não foi dolosa nem culposa (resultado objetivamente imprevisível)."},
+    {"f": "Art. 13, § 1º, do CP.", "v": "A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores imputam-se a quem os praticou."},
+    {"f": "A envenena B. No hospital, B contrai infecção que agrava o quadro e morre. A responde por quê?", "v": "Homicídio consumado. A infecção se somou ao veneno, sem produzir sozinha o resultado, então o nexo persiste."},
+    {"f": "A atira em B, que é levado ao hospital e morre no incêndio do prédio. A responde por quê?", "v": "Tentativa de homicídio. O incêndio é causa superveniente relativamente independente que, por si só, produziu a morte."},
+    {"f": "Causas preexistentes e concomitantes relativamente independentes rompem o nexo?", "v": "Não. Só a superveniente que por si só produz o resultado, e a absolutamente independente."},
+    {"f": "Quem tem o dever de agir na omissão imprópria (art. 13, § 2º)?", "v": "Quem tem obrigação legal de cuidado, proteção ou vigilância; quem assumiu a responsabilidade de impedir o resultado; quem criou o risco por comportamento anterior."},
+    {"f": "Cuidadora contratada assiste à queda do idoso sem agir, podendo evitar. Responde?", "v": "Sim, é garantidora (assumiu a responsabilidade) e responde por omissão imprópria."},
+    {"f": "José empurra Antônio para salvá-lo de um vaso que cairia, e ele fratura o braço. Imputação objetiva?", "v": "Não se imputa o resultado a José, ainda que haja nexo causal: ele diminuiu o risco."},
+    {"f": "Teoria adotada no art. 13 para a causalidade.", "v": "Equivalência dos antecedentes (conditio sine qua non), com juízo hipotético de eliminação."},
+    {"f": "Consentimento do ofendido: quando exclui a tipicidade e quando exclui a ilicitude?", "v": "Tipicidade, quando o dissenso é elementar do tipo (violação de domicílio). Ilicitude, como causa supralegal, quando não integra o tipo."},
+    {"f": "Insignificância, adequação social e inexigibilidade de conduta diversa afastam, respectivamente, o quê?", "v": "Tipicidade (material), tipicidade (material) e culpabilidade. Em questão da FCC, o consentimento do ofendido entrou como ilicitude."},
+    {"f": "Coação moral resistível: o coagido é isento?", "v": "Não. Responde pelo crime, com atenuante genérica."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A coação física irresistível exclui a conduta por ausência de vontade do coagido, afastando o fato típico em relação a ele.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Na vis absoluta o coagido é mero instrumento físico; sem voluntariedade não há conduta. Responde somente o coator."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A coação moral irresistível exclui a conduta do coagido, pois sua vontade está viciada pela ameaça.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Na coação moral há vontade, ainda que viciada, e portanto conduta. O que se exclui é a culpabilidade, por inexigibilidade de conduta diversa (art. 22)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro, acreditando ser seu o guarda-chuva deixado em um bar por outro cliente, o levou embora. Descobrindo o equívoco depois, mas sem ter como identificar o dono, Pedro não praticou crime, por ter agido em erro de tipo inevitável.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O erro recaiu sobre a elementar 'coisa alheia', excluindo o dolo. Sendo inevitável, exclui também a culpa. Além disso, não existe furto culposo."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O erro de tipo, mesmo evitável, sempre exclui o dolo e a culpa, tornando o fato atípico.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O erro de tipo sempre exclui o dolo, mas, se evitável, permite a punição por crime culposo, se previsto em lei (art. 20, caput)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em razão de um susto, Ricardo moveu bruscamente o braço e acertou o rosto de Paula, causando-lhe lesão. Ricardo não praticou lesão corporal, pois o movimento reflexo não configura conduta penalmente relevante.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O ato reflexo é movimento involuntário, sem vontade. Sem conduta, o fato é atípico."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O sonambulismo é causa de exclusão da culpabilidade, pois o agente é inimputável durante o episódio.", "alternativas": [], "gabarito": "E", "comentario": "Errado. No sonambulismo falta voluntariedade e, portanto, conduta, o que exclui o fato típico. Não se trata de inimputabilidade por doença mental."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da insignificância exclui a tipicidade material, pois, embora a conduta se amolde formalmente ao tipo, não há lesão relevante ao bem jurídico protegido.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Há tipicidade formal, mas não material, portanto não há fato típico."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a jurisprudência do STJ, o princípio da insignificância é aplicável aos crimes contra a administração pública, desde que o valor do prejuízo seja ínfimo.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A Súmula 599 do STJ afirma ser inaplicável a insignificância aos crimes contra a administração pública."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Fábio ameaçou levemente sua companheira, no âmbito doméstico, e alegou a insignificância da lesão. Conforme a Súmula 589 do STJ, o princípio não se aplica a crimes ou contravenções contra a mulher em relações domésticas.", "alternativas": [], "gabarito": "C", "comentario": "Correto. A Súmula 589 do STJ afasta a insignificância nesse contexto, independentemente do valor ou da gravidade isolada do ato."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao dirigir em velocidade regulamentar e com a atenção devida, Marcos atingiu um pedestre que se lançou intencionalmente sob o veículo para se matar. Marcos responde por homicídio culposo na direção de veículo automotor, em virtude de ter assumido o risco ao dirigir à noite.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Não houve dolo nem violação do dever objetivo de cuidado. O resultado era objetivamente imprevisível e inevitável: caso fortuito, com exclusão do fato típico."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se a causa superveniente relativamente independente, por si só, produz o resultado, o agente responde apenas pelos atos que anteriormente praticou, conforme o art. 13, § 1º, do CP.", "alternativas": [], "gabarito": "C", "comentario": "Correto. A causa superveniente que por si só produz o resultado exclui a imputação deste, e os fatos anteriores são imputados a quem os praticou (por exemplo, tentativa de homicídio)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Sara envenenou Raquel com intenção de matá-la. Raquel foi internada e, na UTI, contraiu infecção hospitalar que, somada aos efeitos do veneno, causou sua morte. A infecção, por ser causa superveniente, afasta a imputação do homicídio consumado a Sara.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A infecção não produziu o resultado por si só: somou-se ao envenenamento. O nexo causal permanece e Sara responde por homicídio doloso consumado."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A cuidadora contratada para acompanhar um idoso, ao presenciar seu tombo na escada rolante sem tentar ampará-lo, ocupa a posição de garantidora e pode responder pelo resultado, se podia e devia agir.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Quem assume a responsabilidade de impedir o resultado é garantidor (art. 13, § 2º, b). A omissão é penalmente relevante quando devia e podia agir."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A adequação social e a insignificância são causas legais de exclusão da tipicidade expressamente previstas no Código Penal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Ambas são construções doutrinárias e jurisprudenciais, sem previsão expressa no Código Penal. A tipicidade material é o elemento que elas afastam."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito da coação irresistível, assinale a alternativa correta.", "alternativas": ["A) A coação física irresistível exclui a culpabilidade, por inexigibilidade de conduta diversa.", "B) A coação moral irresistível exclui a conduta do coagido.", "C) Na coação física irresistível, o coagido não pratica conduta, e só o coator responde.", "D) Na coação moral irresistível, o coagido e o coator respondem em concurso.", "E) A coação moral irresistível não tem efeitos penais."], "gabarito": "C", "comentario": "Na coação física falta vontade, logo falta conduta, e só o coator responde. A inverte os fundamentos. B está errada porque a moral exclui a culpabilidade. D contraria o art. 22. E ignora que o coagido é isento de pena."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O agente subtrai pequeno objeto de valor irrisório, sem violência, de grande estabelecimento comercial. Se o juiz reconhecer a insignificância, estará afastando", "alternativas": ["A) a ilicitude.", "B) a culpabilidade.", "C) a punibilidade.", "D) a tipicidade material.", "E) a pena, mantendo o crime."], "gabarito": "D", "comentario": "A insignificância afasta a tipicidade material, restando a formal. Não afeta a ilicitude (A), a culpabilidade (B) nem a punibilidade (C). E também está errada: sem tipicidade, não há crime."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "João, acreditando estar usando seu guarda-chuva, levou o de outro consumidor de uma loja, sem tomar qualquer cautela distinta das habituais. Sobre a conduta de João, é correto afirmar que", "alternativas": ["A) responde por furto simples.", "B) responde por furto culposo.", "C) não responde por crime, por erro de tipo inevitável.", "D) não responde por crime, por erro de proibição.", "E) responde por apropriação indébita."], "gabarito": "C", "comentario": "O erro recai sobre a elementar 'coisa alheia' (erro de tipo) e era inevitável. Fica excluído o dolo e a culpa. Furto culposo não existe (B), e o erro de proibição (D) não se aplica porque João não errou quanto à ilicitude. Apropriação indébita exige posse lícita prévia (E)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao caso fortuito e à força da natureza, assinale a alternativa correta.", "alternativas": ["A) Ambos excluem a culpabilidade.", "B) O caso fortuito exclui o dolo e a culpa; a força da natureza exclui a conduta.", "C) Ambos são excludentes de ilicitude.", "D) O caso fortuito exclui apenas o dolo, mantendo a culpa.", "E) A força da natureza exclui o nexo causal e a culpa."], "gabarito": "B", "comentario": "O caso fortuito afasta dolo e culpa (resultado imprevisível); a força da natureza afasta a conduta, pois o agente é arrastado. Em ambos, o fato típico é excluído, e não a culpabilidade (A) nem a ilicitude (C)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Cássio dispara arma de fogo contra Fábio com intenção de matá-lo. Ferido, Fábio é levado ao hospital e morre quando o prédio entra em colapso por um incêndio acidental. Cássio deverá responder por", "alternativas": ["A) homicídio doloso consumado.", "B) tentativa de homicídio.", "C) lesão corporal seguida de morte.", "D) homicídio culposo.", "E) nenhum crime."], "gabarito": "B", "comentario": "O incêndio é causa superveniente relativamente independente que, por si só, produziu o resultado, e rompe o nexo (art. 13, § 1º). Os fatos anteriores são imputados: tentativa de homicídio. A está errada por falta de nexo. C e D não se aplicam, e E ignora os atos praticados."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que NÃO constitui hipótese de exclusão do fato típico.", "alternativas": ["A) Coação física irresistível.", "B) Erro de tipo inevitável.", "C) Insignificância da lesão.", "D) Legítima defesa.", "E) Caso fortuito."], "gabarito": "D", "comentario": "A legítima defesa é causa de exclusão da ilicitude (art. 23, II). As demais excluem, respectivamente, a conduta, o dolo e a culpa, a tipicidade material e o elemento subjetivo."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao art. 13, § 2º, do CP, sobre a omissão penalmente relevante, é correto afirmar que o dever de agir incumbe a quem", "alternativas": ["A) tenha por lei obrigação de cuidado, proteção ou vigilância, apenas.", "B) tenha por lei obrigação de cuidado, proteção ou vigilância, ou de outra forma assumiu a responsabilidade de impedir o resultado, ou com seu comportamento anterior criou o risco.", "C) seja funcionário público, apenas.", "D) esteja presente no local e seja maior de idade.", "E) seja parente da vítima até o terceiro grau."], "gabarito": "B", "comentario": "O art. 13, § 2º, enumera as três hipóteses do garantidor: a) obrigação legal de cuidado, proteção ou vigilância; b) assunção da responsabilidade de impedir o resultado; c) comportamento anterior criador do risco. As demais restringem ou inventam requisitos que a lei não prevê."}
+  ],
+  "ofic": [
+    {"banca": "FGV", "ano": "2022", "cargo": "Analista Jurídico (MP GO)", "tipo": "me", "enunciado": "Sandro foi preso em flagrante ao subtrair um pacote de macarrão, cujo valor era R$9,00, de um hipermercado do bairro onde morava. O Ministério Público ofereceu denúncia em face de Sandro, mas o magistrado rejeitou a peça acusatória, reconhecendo a incidência do princípio da bagatela ou insignificância. O referido princípio exclui a:", "alternativas": ["A) ilicitude.", "B) tipicidade formal.", "C) culpabilidade.", "D) tipicidade material.", "E) punibilidade."], "gabarito": "D", "comentario": "A conduta é formalmente típica, mas, pela mínima ofensividade ao patrimônio, falta a tipicidade material. Ilicitude e culpabilidade ficam intactas, e a punibilidade é matéria de extinção posterior."},
+    {"banca": "FCC", "ano": "2014", "cargo": "Defensor Público (DPE CE)", "tipo": "me", "enunciado": "Segundo entendimento doutrinário, o consentimento do ofendido (quando não integra a própria descrição típica), a adequação social e a inexigibilidade de conduta diversa constituem causas supralegais de exclusão, respectivamente, da:", "alternativas": ["A) tipicidade, da culpabilidade e da ilicitude.", "B) culpabilidade, da tipicidade e da ilicitude.", "C) ilicitude, da tipicidade e da culpabilidade.", "D) ilicitude, da culpabilidade e da tipicidade.", "E) culpabilidade, da ilicitude e da tipicidade."], "gabarito": "C", "comentario": "O consentimento do ofendido fora do tipo é causa supralegal de exclusão da ilicitude; a adequação social afasta a tipicidade material; a inexigibilidade de conduta diversa afasta a culpabilidade. A ordem pedida é, portanto, ilicitude, tipicidade e culpabilidade."},
+    {"banca": "FGV", "ano": "2025", "cargo": "Exame de Ordem (OAB)", "tipo": "me", "enunciado": "Após ter seu pedido de aumento salarial negado, Sara, empregada doméstica, adicionou, com intenção de matar, veneno na feijoada que preparou para Raquel, sua patroa.\nRaquel sentiu-se mal, sendo socorrida por terceiros e levada ao hospital, onde contraiu uma infecção. Ela veio a falecer dois meses após ser internada, pois a infecção fora agravada pela ingestão de veneno.\nSobre tal situação hipotética, assinale a opção que indica, corretamente, o delito praticado por Sara.", "alternativas": ["A) Homicídio doloso tentado.", "B) Homicídio culposo tentado.", "C) Homicídio doloso consumado.", "D) Lesão corporal seguida de morte."], "gabarito": "C", "comentario": "A infecção hospitalar é concausa superveniente relativamente independente que não produziu o resultado sozinha: somou-se aos efeitos do veneno. Não há ruptura do nexo (art. 13, § 1º, a contrario), e Sara, que agiu com dolo de matar, responde por homicídio doloso consumado."},
+    {"banca": "FCC", "ano": "2018", "cargo": "Defensor Público (DPE RS)", "tipo": "me", "enunciado": "Arquimedes dirigia seu caminhão à noite, por uma estrada de serra, com muitas curvas, péssima sinalização e sob forte chuva.\nEle estava sonolento e apenas aguardava o próximo posto de combustíveis para estacionar e dormir. Motorista experiente que era, observava as regras de tráfego no local, imprimindo ao veículo a velocidade permitida no trecho.\nEntretanto, a 50 Km do posto de combustíveis mais próximo, após uma curva, Arquimedes assustou-se com um vulto que de súbito adentrou a via, imediatamente acionando os freios, sem, contudo, evitar o choque.\nInicialmente, pensou tratar-se de um animal, mas quando desembarcou do veículo, pôde constatar que se tratava de um homem. Desesperado ao vê-lo perdendo muito sangue, Arquimedes logo acionou o serviço de socorro e emergências médicas, que chegou rapidamente ao local, constatando o óbito do homem em cujo bolso foi encontrado um bilhete de despedida. Era um suicida.\nDa leitura do enunciado, pode-se afirmar que:", "alternativas": ["A) Arquimedes não praticou crime, tendo em vista a incidência na hipótese da inexigibilidade de conduta diversa − excludente de culpabilidade.", "B) a Arquimedes deve ser imputada a prática de homicídio culposo na direção de veículo automotor, em razão de sua conduta negligente.", "C) a conduta de Arquimedes não reúne os elementos necessários à configuração do fato como crime.", "D) Arquimedes não praticou crime, uma vez que agiu em exercício regular de direito − excludente de ilicitude.", "E) a Arquimedes deve ser imputada a prática de homicídio doloso (dolo eventual), tendo em vista que, ao dirigir à noite, sonolento e sob chuva intensa, assumiu o risco de matar alguém."], "gabarito": "C", "comentario": "O motorista cumpria as regras de trânsito e o resultado era imprevisível: não houve dolo nem violação do dever de cuidado. Falta o fato típico, não a culpabilidade nem a ilicitude. A sonolência isolada não demonstra assunção do risco, o que afasta o dolo eventual."},
+    {"banca": "FGV", "ano": "2012", "cargo": "Exame de Ordem (OAB) - Exame VIII", "tipo": "me", "enunciado": "José conversava com Antônio em frente a um prédio. Durante a conversa, José percebe que João, do alto do edifício, jogara um vaso mirando a cabeça de seu interlocutor. Assustado, e com o fim de evitar a possível morte de Antônio, José o empurra com força. Antônio cai e, na queda, fratura o braço. Do alto do prédio, João vê a cena e fica irritado ao perceber que, pela atuação rápida de José, não conseguira acertar o vaso na cabeça de Antônio.\nCom base no caso apresentado, segundo os estudos acerca da teoria da imputação objetiva, assinale a afirmativa correta.", "alternativas": ["A) José praticou lesão corporal culposa.", "B) José praticou lesão corporal dolosa", "C) O resultado não pode ser imputado a José, ainda que entre a lesão e sua conduta exista nexo de causalidade.", "D) O resultado pode ser imputado a José, que agiu com excesso e sem a observância de devido cuidado."], "gabarito": "C", "comentario": "José agiu para reduzir o risco a que Antônio estava exposto. Há nexo causal físico com a fratura, mas não se cria risco proibido; logo, pela imputação objetiva, o resultado não lhe é imputado."},
+    {"banca": "VUNESP", "ano": "2014", "cargo": "Inspetor (PC CE)", "tipo": "me", "enunciado": "Nos termos do Código Penal, considera-se causa do crime:", "alternativas": ["A) a ação ou omissão praticada pelo autor, independentemente de qualquer causa superveniente.", "B) a ação ou omissão sem a qual o resultado não teria ocorrido.", "C) a ação ou omissão praticada pelo autor, independentemente da sua relação com o resultado.", "D) exclusivamente a ação ou omissão que mais contribui para o resultado.", "E) exclusivamente a ação ou omissão que mais se relaciona com a intenção do autor."], "gabarito": "B", "comentario": "O art. 13, caput, adota a equivalência dos antecedentes: causa é a ação ou omissão sem a qual o resultado não teria ocorrido. Não se exige que seja a que mais contribuiu (D) nem a mais ligada à intenção (E), e a causa deve se relacionar ao resultado (C)."}
+  ],
+  "lei": []
+}

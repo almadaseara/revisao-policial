@@ -1,0 +1,845 @@
+{
+  "id": "p9g",
+  "titulo": "Receptação",
+  "resumo": [
+    {
+      "titulo": "A. Fraude à execução (art. 179)",
+      "texto": [
+        "Antes da receptação, o PDF trata de um crime que fecha a parte de fraudes: a **fraude à execução**. O devedor que já está sendo cobrado em uma ação de execução se desfaz dos bens (vende, desvia, destrói, danifica) ou inventa dívidas para que o credor não consiga receber. O bem jurídico é o patrimônio do credor e, de reflexo, a efetividade da justiça.",
+        "O **sujeito ativo** é o devedor executado (crime próprio); o **sujeito passivo** é o credor. Exige **dolo**, com a finalidade de frustrar a satisfação do crédito. Consuma-se com o ato de alienar, desviar, destruir ou danificar, ou com a simulação das dívidas, **sem precisar de prejuízo efetivo** (crime formal).",
+        "A jurisprudência exige que haja **execução em curso e que o devedor já tenha sido citado**. A pena é de **detenção de 6 meses a 2 anos, ou multa**. A ação penal é **privada** (só mediante queixa), mas se a vítima for a União, Estado ou Município (por exemplo, execução fiscal), a ação passa a ser **pública incondicionada**, pelo art. 24, § 2º, do CPP."
+      ],
+      "lei": "Art. 179 - Fraudar execução, alienando, desviando, destruindo ou danificando bens, ou simulando dívidas:\nPena - detenção, de seis meses a dois anos, ou multa.\nParágrafo único - Somente se procede mediante queixa.",
+      "itens": [
+        "Sujeito ativo: o [[devedor executado]]; sujeito passivo: o credor.",
+        "Condutas: alienar, desviar, destruir, danificar bens ou [[simular dívidas]].",
+        "Só há o crime se a execução já está em curso e o devedor foi [[citado]].",
+        "Pena: detenção de 6 meses a 2 anos [[ou multa]] (alternativas, não cumulativas).",
+        "Ação penal [[privada]], salvo se a vítima for União, Estado ou Município (pública incondicionada).",
+        "Crime formal: não precisa de prejuízo efetivo para o credor."
+      ],
+      "exemplo": "José deve R$ 100 mil de imposto de renda à União e responde a execução fiscal. Para evitar a penhora, vende seus dois carros sem reservar valor para pagar a dívida. Há fraude à execução fiscal e, como a vítima é a União, a ação penal é pública incondicionada.",
+      "juris": [],
+      "atencao": "Pegadinha clássica: a banca diz que a fraude à execução é de ação penal pública condicionada. Errado: a regra é a ação **privada**; a exceção é a pública incondicionada quando a vítima é ente público (CPP, art. 24, § 2º). Nunca é condicionada à representação."
+    },
+    {
+      "titulo": "B. Receptação: natureza, sujeitos e objeto material",
+      "texto": [
+        "A receptação é um crime **parasitário** (também chamado derivado ou acessório): só existe se houver um **crime anterior** (o crime pressuposto ou crime *a quo*) que tenha gerado o produto. Sem crime antecedente, não há receptação. O Código a coloca no Título dos crimes contra o patrimônio porque ela perpetua a lesão causada pelo crime anterior e estimula novos crimes (quem compra produto roubado alimenta o roubo).",
+        "O **sujeito ativo** é qualquer pessoa (crime comum), **exceto quem participou do crime anterior**: o coautor ou partícipe que fica com a sua parte do produto não pratica receptação, pois isso é **pós-fato impunível**. O **sujeito passivo** é a vítima do crime anterior e, na hipótese da receptação imprópria, também o terceiro de boa-fé induzido a adquirir.",
+        "O **objeto material** é a **coisa móvel produto de crime** (posição do STF). Imóvel não pode ser receptado. Quanto ao produto de **ato infracional** (praticado por adolescente), a doutrina majoritária admite receptação, embora o tema seja controvertido."
+      ],
+      "lei": "Art. 180 - Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:",
+      "itens": [
+        "Receptação é crime [[parasitário]] (derivado): depende de crime anterior.",
+        "Sujeito ativo: qualquer pessoa, menos quem [[participou do crime anterior]] (pós-fato impunível).",
+        "Objeto material: coisa [[móvel]] produto de crime.",
+        "Produto de ato infracional: a doutrina majoritária admite receptação, mas o tema é [[controvertido]].",
+        "Sujeito passivo: a vítima do crime anterior (e o terceiro de boa-fé na forma imprópria)."
+      ],
+      "exemplo": "Dois amigos furtam um notebook e dividem o lucro da venda. Nenhum responde por receptação em relação ao produto que ficou com ele: ambos respondem só pelo furto, porque a vantagem de quem participou do crime anterior é mero exaurimento.",
+      "juris": [],
+      "atencao": "Se a banca diz que o próprio autor do furto responde também por receptação ao vender ou ficar com o bem, o item está errado (pós-fato impunível). Já quem compra do autor do furto responde."
+    },
+    {
+      "titulo": "C. Receptação simples: própria e imprópria",
+      "texto": [
+        "O caput tem duas partes. Na **receptação própria**, o agente, sabendo que a coisa é produto de crime, **adquire, recebe, transporta, conduz ou oculta** em proveito próprio ou alheio. Não é preciso ajuste nem conluio entre o receptador e o autor do crime anterior: basta o receptador saber da origem criminosa.",
+        "Na **receptação imprópria**, o agente **não adquire o bem**: ele **influi para que um terceiro de boa-fé** o adquira, receba ou oculte. O terceiro não responde por nada, porque ignora a origem do bem. Quem responde é o que o induziu.",
+        "Na consumação, a diferença é decisiva: a receptação **própria é crime material** (consuma-se quando a coisa entra na esfera de posse do agente) e a **imprópria é crime formal** (basta influir, ainda que o terceiro não adquira). A doutrina admite **tentativa só na própria**. Nas modalidades **transportar, conduzir e ocultar**, o crime é **permanente**, e o flagrante perdura enquanto a coisa estiver com o agente."
+      ],
+      "lei": "Art. 180 - Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:\nPena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.",
+      "itens": [
+        "Própria: adquirir, receber, transportar, conduzir ou [[ocultar]].",
+        "Imprópria: [[influir]] para que terceiro de boa-fé adquira, receba ou oculte.",
+        "Própria é crime [[material]]; imprópria é crime [[formal]].",
+        "Tentativa: a doutrina só admite na receptação [[própria]].",
+        "Transportar, conduzir e ocultar: crime [[permanente]] (flagrante perdura).",
+        "Não exige [[ajuste prévio]] entre o receptador e o autor do crime anterior."
+      ],
+      "exemplo": "José furta um celular e oferece a Pedro, que sabe da origem e compra: receptação própria. Em outra versão, Pedro não tem dinheiro, mas convence a vizinha Maria, que ignora tudo, a comprar o aparelho: Pedro pratica receptação imprópria, e Maria não responde.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no HC 516.263/SP (5ª Turma, 2019): a receptação na modalidade ocultar é crime permanente; enquanto o agente guarda ou esconde o objeto que sabe ser produto de crime, a infração se consuma e perdura o flagrante.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca costuma afirmar que a receptação imprópria só se consuma se o terceiro de boa-fé efetivamente adquirir o bem. Errado: é crime formal, basta a influência. Outra troca comum: dizer que ocultar é crime instantâneo."
+    },
+    {
+      "titulo": "D. Elemento subjetivo e pena da receptação simples (Lei 15.397/26)",
+      "texto": [
+        "O caput exige **dolo direto**, porque o texto diz que o agente **sabe** ser a coisa produto de crime, mais o **especial fim de agir**: agir **em proveito próprio ou alheio**. Se não há intenção de lucro ou vantagem, mas só de **ajudar o autor do crime anterior a tornar seguro o proveito**, o crime pode ser **favorecimento real** (art. 349), e não receptação.",
+        "A **Lei 15.397/2026** (publicada em 04.05.2026) elevou a pena do caput: antes era reclusão de **1 a 4 anos**, hoje é reclusão de **2 a 6 anos**, e multa. Duas consequências práticas: a receptação simples **deixou de admitir suspensão condicional do processo** (art. 89 da Lei 9.099/95, que exige pena mínima de até 1 ano) e, por ser lei mais gravosa (*novatio legis in pejus*), **não retroage**: vale só para fatos cometidos a partir de 04.05.2026.",
+        "Para fatos anteriores continua valendo a pena antiga (1 a 4 anos), que ainda admite a suspensão condicional do processo. Em prova atualizada, confira sempre a data do fato."
+      ],
+      "lei": "Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa. (Redação dada pela Lei nº 15.397, de 2026)",
+      "itens": [
+        "Caput: dolo [[direto]] ('sabe') e fim de proveito próprio ou alheio.",
+        "Pena atual do caput: reclusão de [[2 a 6 anos]] e multa (Lei 15.397/26).",
+        "Pena anterior: reclusão de 1 a 4 anos, aplicável aos fatos [[até 03.05.2026]].",
+        "Pena mínima de 2 anos: [[não cabe]] suspensão condicional do processo (art. 89 da Lei 9.099/95).",
+        "Sem intenção de proveito, só de ajudar o autor: pode ser [[favorecimento real]] (art. 349)."
+      ],
+      "exemplo": "Um motociclista é preso em 10.03.2026 por comprar uma moto sabidamente roubada. Responde pela receptação com a pena antiga (1 a 4 anos), pois a Lei 15.397/26 só alcança fatos posteriores a 04.05.2026.",
+      "juris": [],
+      "atencao": "Se a questão for de prova antiga, a resposta 'um a quatro anos' pode ser a esperada. Em prova de 2026, o dado correto para fatos novos é 2 a 6 anos."
+    },
+    {
+      "titulo": "E. Receptação qualificada (art. 180, §§ 1º e 2º)",
+      "texto": [
+        "A qualificadora do § 1º lista mais condutas (adquirir, receber, transportar, conduzir, ocultar, **ter em depósito, desmontar, montar, remontar, vender, expor à venda** ou de qualquer forma **utilizar**) e exige que o fato seja praticado **no exercício de atividade comercial ou industrial**. É **crime próprio**: o autor deve ser comerciante ou industrial. A pena é de **reclusão de 3 a 8 anos, e multa**.",
+        "O que importa é a **habitualidade no comércio ou na indústria**, e não na receptação. O § 2º equipara à atividade comercial **qualquer forma de comércio irregular ou clandestino, inclusive em residência** (camelô, ferro-velho informal, venda em casa). O comerciante que usa a coisa receptada em seu próprio negócio, mesmo que a atividade seja lícita, responde pela forma qualificada.",
+        "No § 1º o tipo diz **'deve saber'**: pune-se o **dolo direto e o dolo eventual**. Isso gera a polêmica de a forma qualificada punir quem só 'deveria saber' com pena maior que a do caput (quem 'sabe'). O STF entende que **não há inconstitucionalidade**: a maior reprovação vem do exercício da atividade comercial. O STJ (EREsp 772.086/RS) rejeita aplicar a pena da receptação simples à qualificada."
+      ],
+      "lei": "§ 1º - Adquirir, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime:\nPena - reclusão, de três a oito anos, e multa.\n§ 2º - Equipara-se à atividade comercial, para efeito do parágrafo anterior, qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência.",
+      "itens": [
+        "Qualificada: exige atividade [[comercial ou industrial]] (crime próprio).",
+        "Pena: reclusão de [[3 a 8 anos]] e multa.",
+        "Equipara-se a comércio: o [[irregular ou clandestino]], inclusive em residência (§ 2º).",
+        "Tipo subjetivo: 'deve saber', admite dolo direto e [[dolo eventual]].",
+        "Habitualidade exigida: no [[comércio]], não na receptação.",
+        "Há mais verbos que no caput: ter em depósito, desmontar, montar, remontar, vender, expor à venda, utilizar."
+      ],
+      "exemplo": "O dono de um ferro-velho compra, por preço muito baixo e sem nota, peças que deveria saber serem furtadas e as revende. Responde por receptação qualificada, mesmo que alegue que não tinha certeza da origem.",
+      "juris": [
+        {
+          "t": "STJ, EREsp 772.086/RS (3ª Seção, 2010): não é prudente aplicar a pena da receptação simples à condenação por receptação qualificada, porque a distinção do legislador reflete a maior reprovação da conduta praticada no exercício de atividade comercial.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Caso do CGE RJ: quem recebe, no exercício de atividade comercial, coisa que deve saber ser produto de crime pratica receptação **qualificada**, não simples. E o comerciante que só utiliza o bem receptado em seu negócio lícito também se enquadra na qualificada."
+    },
+    {
+      "titulo": "F. Suspensão do CNPJ e inidoneidade (art. 92, IV, CP)",
+      "texto": [
+        "A **Lei 15.358/2026** (a chamada 'Lei antifacção') criou um efeito específico da condenação: o estabelecimento comercial ou industrial **constituído ou utilizado** para permitir, facilitar ou ocultar receptação (caput ou § 1º do art. 180) sofre **suspensão da eficácia da inscrição no CNPJ por 180 dias**.",
+        "A medida atinge ferros-velhos, desmanches e lojas de eletrônicos que servem de fachada para escoar produtos de crime. Em caso de **reincidência da conduta**, a empresa é considerada **inidônea** e sua inscrição no CNPJ é considerada **inapta**, com os efeitos da Lei 9.430/1996 (art. 92, §3º). Nessa hipótese, o **administrador direta ou indiretamente responsável** pela infração fica **interditado para o exercício do comércio por 5 anos** (§4º)."
+      ],
+      "lei": "Art. 92 - IV - a suspensão, pelo prazo de 180 (cento e oitenta) dias, da eficácia da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) do estabelecimento que, no exercício de atividade comercial ou industrial, for constituída ou utilizada com o fim de permitir, facilitar ou ocultar a prática dos crimes definidos no caput e no § 1º do art. 180 deste Código. (Incluído pela Lei nº 15.358, de 2026)",
+      "itens": [
+        "Efeito da condenação (art. 92, IV, CP): suspensão do [[CNPJ]] por 180 dias.",
+        "Alcança receptação do [[caput]] e do § 1º do art. 180.",
+        "Reincidência: empresa [[inidônea]] e inscrição inapta.",
+        "Administrador responsável fica interditado do comércio por [[5 anos]].",
+        "Origem: Lei [[15.358/2026]] (Lei antifacção)."
+      ],
+      "exemplo": "Um desmanche de veículos é condenado por receptação qualificada. Além da pena aos responsáveis, o CNPJ do estabelecimento fica suspenso por 180 dias. Se houver reincidência da conduta, a empresa é considerada inidônea, com inscrição inapta, e o administrador responsável fica interditado do comércio por 5 anos.",
+      "juris": [],
+      "atencao": "O prazo de 180 dias é de suspensão da eficácia do CNPJ (não cancelamento). Só na reincidência da conduta vêm a inidoneidade, a inscrição inapta (§3º) e a interdição do administrador por 5 anos (§4º), prazo que costuma ser trocado."
+    },
+    {
+      "titulo": "G. Receptação culposa (§ 3º)",
+      "texto": [
+        "A receptação culposa pune quem **adquire ou recebe** coisa que, **por sua natureza, pela desproporção entre valor e preço ou pela condição de quem a oferece**, deveria presumir ser obtida por meio criminoso. O agente age com imprudência ou negligência: não sabe, mas as circunstâncias eram tão estranhas que ele deveria desconfiar.",
+        "Só há **duas condutas** (adquirir e receber). A pena é **detenção de 1 mês a 1 ano, ou multa, ou ambas**, uma das poucas hipóteses em que a lei permite a aplicação **cumulativa ou isolada** de detenção e multa. Como a pena máxima é de 1 ano, é infração de **menor potencial ofensivo** (Juizado Especial), cabendo transação penal.",
+        "Antes, o § 5º permitia **perdão judicial** ao receptador culposo primário. Esse dispositivo foi **revogado** (veja a seção seguinte)."
+      ],
+      "lei": "§ 3º - Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:\nPena - detenção, de um mês a um ano, ou multa, ou ambas as penas.",
+      "itens": [
+        "Culposa: só [[adquirir]] e receber.",
+        "Indícios: natureza da coisa, [[desproporção entre valor e preço]], condição de quem oferece.",
+        "Pena: detenção de 1 mês a 1 ano, ou multa, [[ou ambas]].",
+        "Pena máxima de 1 ano: infração de [[menor potencial ofensivo]].",
+        "O perdão judicial do antigo § 5º foi [[revogado]]."
+      ],
+      "exemplo": "José oferece a Pedro um celular de R$ 3.000 por R$ 500, sem nota, sem caixa e sem carregador. Pedro desconfia da origem, mas compra. Mesmo sem saber que o bem é furtado, pratica receptação culposa.",
+      "juris": [],
+      "atencao": "Cuidado com a classificação: receptação culposa **só tem o verbo adquirir/receber** e vem do § 3º. Transportar ou ocultar com culpa é fato atípico."
+    },
+    {
+      "titulo": "H. Autonomia (§ 4º) e fim do perdão judicial e do privilégio (§ 5º)",
+      "texto": [
+        "O § 4º consagra a **autonomia da punibilidade da receptação**: ela é punível ainda que o **autor do crime anterior seja desconhecido ou isento de pena** (por exemplo, o adolescente ou o inimputável). Não é preciso condenação do autor do crime anterior, mas é indispensável **prova de que a coisa é produto de crime**.",
+        "Se, porém, o autor do crime anterior for **absolvido por inexistência do fato, por existir causa de exclusão do crime ou por o fato não constituir infração penal**, não há crime antecedente e a receptação **não é punível**. A diferença entre isenção de pena (que não impede a receptação) e inexistência de crime (que impede) é muito cobrada.",
+        "O § 5º previa **perdão judicial** na receptação culposa e **privilégio** (como no furto, primário e coisa de pequeno valor) na receptação dolosa. A **Lei 15.358/26 revogou o § 5º**. Como é mudança prejudicial ao réu, vale **apenas para fatos a partir de 25.03.2026**."
+      ],
+      "lei": "§ 4º - A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.\n§ 5º (Revogado). (Redação dada pela Lei nº 15.358, de 2026)",
+      "itens": [
+        "A receptação é punível mesmo se o autor do crime anterior for [[desconhecido]] ou isento de pena.",
+        "Não exige [[condenação]] do autor do crime anterior.",
+        "Absolvição por [[inexistência do fato]] ou exclusão do crime afasta a receptação.",
+        "§ 5º (perdão judicial e privilégio): [[revogado]] pela Lei 15.358/26.",
+        "A revogação só vale para fatos a partir de [[25.03.2026]]."
+      ],
+      "exemplo": "José é acusado de receber uma moto roubada que comprou de um desconhecido. Embora o roubador nunca tenha sido identificado, provado que a moto era roubada e que José sabia, ele é condenado por receptação. Já se o suposto furto de um celular terminou com sentença definitiva reconhecendo que o bem foi comprado licitamente, quem o recebeu depois não responde por receptação.",
+      "juris": [],
+      "atencao": "'Isento de pena' (inimputável, escusa absolutória) não impede a receptação; 'inexistência de crime' impede. Em provas mais antigas ainda aparece o § 5º; hoje ele não existe mais."
+    },
+    {
+      "titulo": "I. Majorantes: entes públicos (§ 6º), fios e cabos (§ 7º) e facções (§ 8º)",
+      "texto": [
+        "O **§ 6º** manda aplicar **em dobro** a pena do **caput** quando os bens forem do patrimônio da **União, Estado, DF, Município, autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos**. Tecnicamente é causa de aumento (majorante), não agravante.",
+        "O **§ 7º**, incluído pela **Lei 15.181/2025**, aplica **em dobro** a pena do **caput ou do § 1º** quando a receptação for de **fios, cabos ou equipamentos** usados no fornecimento ou transmissão de **energia elétrica ou telefonia**, **transferência de dados** ou de **cargas em modais ferroviário ou metroviário**. Vale só para fatos posteriores à vigência da lei.",
+        "O **§ 8º**, incluído pela **Lei 15.358/2026**, aumenta em **2/3** a pena de **qualquer das receptações do art. 180** quando cometida por **integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada**, no contexto da atuação do grupo ou para a consecução das condutas do art. 2º do marco legal do combate ao crime organizado. Não basta ser membro: o crime deve estar ligado à atuação do grupo."
+      ],
+      "lei": "§ 6º Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.\n§ 7º Se a receptação for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia, transferência de dados, ou de cargas transportadas em modais logísticos ferroviários ou metroviários, aplica-se em dobro a pena prevista no caput ou no § 1º deste artigo, conforme o caso.\n§ 8º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aumenta-se a respectiva pena em 2/3 (dois terços).",
+      "itens": [
+        "§ 6º: bens de ente público ou concessionária: pena [[em dobro]] (do caput).",
+        "§ 7º: fios, cabos e equipamentos de energia, telefonia, dados, ferrovia e metrô: [[em dobro]] (caput ou § 1º).",
+        "§ 8º: organização criminosa ultraviolenta, paramilitar ou milícia: aumento de [[2/3]].",
+        "§ 8º exige que o crime ocorra [[no contexto da atuação]] do grupo.",
+        "§ 7º veio da Lei [[15.181/2025]]; § 8º da Lei 15.358/2026."
+      ],
+      "exemplo": "José, dono de um ferro-velho, compra 150 metros de fio de cobre de transmissão de energia, que sabe terem sido furtados, para revender. Responde por receptação qualificada (art. 180, § 1º), com a pena em dobro pelo § 7º.",
+      "juris": [],
+      "atencao": "O § 6º fala só do **caput**, e o § 7º do caput ou do § 1º. O § 8º alcança todas as formas. Todas as majorantes são leis mais gravosas e não retroagem."
+    },
+    {
+      "titulo": "J. Receptação de animal (art. 180-A)",
+      "texto": [
+        "O art. 180-A pune quem **adquire, recebe, transporta, conduz, oculta, tem em depósito ou vende**, com a **finalidade de produção ou de comercialização**, **semovente domesticável de produção** (ainda que abatido ou dividido em partes) ou, desde a **Lei 15.397/2026**, **animal doméstico**, que **sabe ou deve saber** ser produto de crime. São **sete condutas**: tipo misto alternativo, e praticar várias no mesmo contexto é crime único.",
+        "Só existe a forma **dolosa**, mas com duas nuances. Primeiro, exige o **especial fim de agir**: produzir ou comercializar. Se a finalidade for outra (consumo próprio), cai em outra modalidade de receptação ou até no favorecimento real. Segundo, o 'deve saber' prevê **dolo eventual**: responde quem tinha elementos para desconfiar (preço muito abaixo do mercado, ausência de nota).",
+        "A Lei 15.397/26 mudou três pontos: incluiu a expressão **'sabe ou deve saber'** (sem grande efeito prático), ampliou o objeto para **animal doméstico** e subiu a pena de **2 a 5 anos** para **reclusão de 3 a 8 anos, e multa**, corrigindo a incoerência de que a receptação de animal tinha pena menor que a receptação qualificada. Por ser mais grave, só vale para fatos a partir de **04.05.2026**. A pena mínima superior a 1 ano afasta a suspensão condicional do processo."
+      ],
+      "lei": "Art. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:\nPena - reclusão, de 3 (três) a 8 (oito) anos, e multa.",
+      "itens": [
+        "Art. 180-A: [[sete]] condutas (tipo misto alternativo).",
+        "Especial fim de agir: [[produção ou comercialização]].",
+        "'Sabe ou deve saber': admite [[dolo eventual]].",
+        "Objeto: semovente domesticável de produção e, desde 2026, [[animal doméstico]].",
+        "Pena atual: reclusão de [[3 a 8 anos]] e multa (antes, 2 a 5 anos).",
+        "É crime contra o [[patrimônio]] (não contra a fauna)."
+      ],
+      "exemplo": "José, fazendeiro, compra duas vacas leiteiras por preço muito abaixo do mercado e sem comprovar a procedência. Não sabe que foram furtadas, mas deveria saber, e as quer para produzir leite. Pratica receptação de animal (art. 180-A).",
+      "juris": [],
+      "atencao": "A receptação de semovente é crime patrimonial do CP (art. 180-A), não crime ambiental da Lei 9.605/98. Se o fim for consumo próprio, falta o especial fim de agir do art. 180-A."
+    },
+    {
+      "titulo": "K. Distinções importantes e ônus da prova",
+      "texto": [
+        "**Receptação × favorecimento real (art. 349):** na receptação há **proveito próprio ou alheio** (a ideia de lucro ou vantagem); no favorecimento real o agente presta auxílio **destinado a tornar seguro o proveito do crime**, sem a intenção de se beneficiar, apenas ajudando o criminoso. Em regra o favorecimento real é praticado por quem não tem vantagem pessoal.",
+        "**Receptação × coautoria:** quem concorre antes ou durante o crime anterior responde por ele, e não por receptação. A receptação é crime **posterior**, praticado por quem não participou do primeiro.",
+        "**Receptação × uso de bem de procedência ilícita em outros crimes:** a receptação de arma de fogo, por exemplo, pode concorrer com o porte ilegal de arma. Em prova do PF (2018), quem adquire revólver que sabe ser produto de crime pratica receptação **consumada na aquisição**, e o porte posterior é outro crime.",
+        "**Ônus da prova:** o STJ afetou o **Tema 1434** para definir a quem cabe provar a origem lícita ou ilícita do bem apreendido em poder do acusado de receptação. **Ainda sem tese** (confira o andamento)."
+      ],
+      "lei": "",
+      "itens": [
+        "Receptação: [[proveito]] próprio ou alheio; favorecimento real: ajudar a [[tornar seguro]] o proveito do crime.",
+        "Quem participou do crime anterior não responde por [[receptação]].",
+        "Receptação de arma pode concorrer com [[porte ilegal]] (crimes distintos).",
+        "STJ, Tema 1434: ônus da prova da origem do bem na receptação, [[pendente]] de tese."
+      ],
+      "exemplo": "Maria guarda em casa o carro roubado pelo namorado para que ele escape da polícia, sem querer nenhum benefício. Isso tende ao favorecimento real. Se ela guardasse o carro para depois vendê-lo e ficar com o lucro, seria receptação.",
+      "juris": [
+        {
+          "t": "STJ, Tema repetitivo 1434 (afetado em 18/05/2026): a quem cabe provar a origem lícita ou ilícita do bem apreendido em poder do acusado de receptação. Ainda sem tese firmada.",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1434&cod_tema_final=1434",
+          "status": "pendente"
+        }
+      ],
+      "atencao": "Não afirme em prova uma tese sobre o ônus da prova como pacificada: o Tema 1434 do STJ está pendente. A resposta mais segura segue a regra geral de que a acusação prova o fato típico."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Receptação própria × imprópria",
+      "cor": "azul",
+      "linhas": [
+        "Própria: adquirir, receber, transportar, conduzir, [[ocultar]].",
+        "Imprópria: [[influir]] para terceiro de boa-fé adquirir, receber ou ocultar.",
+        "Própria: crime [[material]]; imprópria: crime [[formal]].",
+        "Tentativa: admitida (doutrina) só na [[própria]].",
+        "Terceiro de boa-fé: não responde; é o próprio [[sujeito passivo]]."
+      ],
+      "caiEmProva": "A banca troca crime formal por material na imprópria e diz que depende de o terceiro comprar."
+    },
+    {
+      "titulo": "Penas da receptação (2026)",
+      "cor": "vermelho",
+      "linhas": [
+        "Caput: reclusão de [[2 a 6 anos]] e multa (Lei 15.397/26).",
+        "Qualificada (§ 1º): reclusão de [[3 a 8 anos]] e multa.",
+        "Culposa (§ 3º): detenção de [[1 mês a 1 ano]], ou multa, ou ambas.",
+        "Animal (art. 180-A): reclusão de [[3 a 8 anos]] e multa.",
+        "§ 6º e § 7º: pena [[em dobro]]; § 8º: aumento de 2/3."
+      ],
+      "caiEmProva": "Pena antiga do caput (1 a 4 anos) aparece como pegadinha, e a data do fato decide."
+    },
+    {
+      "titulo": "Simples × qualificada × culposa",
+      "cor": "verde",
+      "linhas": [
+        "Simples: dolo direto ('[[sabe]]'), qualquer pessoa.",
+        "Qualificada: 'deve saber', dolo direto e [[eventual]], atividade comercial ou industrial.",
+        "Culposa: só adquirir ou receber, por indícios (preço, natureza, condição de quem oferece).",
+        "Qualificada é crime [[próprio]]; simples e culposa são comuns.",
+        "Comércio irregular, clandestino ou em residência: equipara-se ao [[comércio]]."
+      ],
+      "caiEmProva": "Comerciante que 'deve saber' responde pela qualificada, com pena maior que a do caput."
+    },
+    {
+      "titulo": "Leis que mexeram no art. 180",
+      "cor": "roxo",
+      "linhas": [
+        "Lei [[15.181/2025]]: § 7º (fios, cabos e equipamentos).",
+        "Lei [[15.358/2026]]: § 5º revogado, § 8º (facção, milícia) e art. 92, IV (CNPJ).",
+        "Lei [[15.397/2026]]: pena do caput (2 a 6) e nova redação do art. 180-A.",
+        "Fatos a partir de 25.03.2026: sem perdão judicial e sem privilégio.",
+        "Fatos a partir de 04.05.2026: nova pena do caput e do 180-A."
+      ],
+      "caiEmProva": "Qualquer questão com data do fato exige aplicar a lei da época (irretroatividade da lei mais grave)."
+    },
+    {
+      "titulo": "Autonomia da receptação (§ 4º)",
+      "cor": "laranja",
+      "linhas": [
+        "Punível se o autor do crime anterior é [[desconhecido]].",
+        "Punível se o autor do crime anterior é [[isento de pena]].",
+        "Não punível se o crime anterior [[nunca existiu]] (inexistência do fato, exclusão do crime, atipicidade).",
+        "Não exige [[condenação]] do autor do crime anterior.",
+        "Exige prova de que a coisa é produto de crime."
+      ],
+      "caiEmProva": "Isento de pena não impede a receptação; inexistência de crime impede."
+    },
+    {
+      "titulo": "Receptação × favorecimento real × coautoria",
+      "cor": "azul",
+      "linhas": [
+        "Receptação: [[proveito]] próprio ou alheio; crime contra o patrimônio.",
+        "Favorecimento real (art. 349): auxílio para [[tornar seguro]] o proveito, sem lucro.",
+        "Participou do crime anterior: responde por ele, não por [[receptação]].",
+        "Receptador ajuda depois do crime, sem prévio ajuste, e fica com o bem: receptação."
+      ],
+      "caiEmProva": "A pergunta-chave é se havia intenção de lucro (receptação) ou só de ajudar o criminoso (favorecimento real)."
+    },
+    {
+      "titulo": "Art. 180-A em resumo",
+      "cor": "verde",
+      "linhas": [
+        "Objeto: semovente domesticável de produção ou [[animal doméstico]].",
+        "Fim especial: [[produção ou comercialização]].",
+        "'Sabe ou deve saber': inclui dolo [[eventual]].",
+        "Pena: reclusão de 3 a 8 anos e multa; sem [[sursis processual]].",
+        "Sete condutas: crime único se praticar várias no mesmo contexto."
+      ],
+      "caiEmProva": "Consumo próprio de animal furtado fica fora do art. 180-A por falta do fim de produção ou comércio."
+    },
+    {
+      "titulo": "Majorantes do art. 180",
+      "cor": "vermelho",
+      "linhas": [
+        "§ 6º: patrimônio de ente público ou concessionária: [[dobro]] (caput).",
+        "§ 7º: fios, cabos, equipamentos de energia, telefonia, dados, ferrovia, metrô: [[dobro]].",
+        "§ 8º: facção ultraviolenta, paramilitar, milícia: [[2/3]] (todas as formas).",
+        "§ 8º só se o crime for no [[contexto da atuação]] do grupo."
+      ],
+      "caiEmProva": "Os três parágrafos são majorantes, e a banca pode trocar 'dobro' por '1/3 a 1/2'."
+    },
+    {
+      "titulo": "Fraude à execução (art. 179)",
+      "cor": "laranja",
+      "linhas": [
+        "Sujeito ativo: [[devedor executado]]; passivo: credor.",
+        "Pena: detenção de 6 meses a 2 anos [[ou multa]].",
+        "Exige execução em curso e devedor [[citado]].",
+        "Ação penal [[privada]] (queixa).",
+        "Se vítima for União, Estado ou Município: pública [[incondicionada]] (CPP, art. 24, § 2º)."
+      ],
+      "caiEmProva": "A resposta errada oferecida é sempre 'ação penal pública condicionada à representação'."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Receptação é crime parasitário e depende de crime anterior",
+      "banca": "Ambas",
+      "como": "A banca testa o conceito e a autonomia do § 4º: o autor do crime anterior pode ser desconhecido ou isento de pena, mas o crime anterior precisa existir."
+    },
+    {
+      "ponto": "Coautor do crime anterior não responde por receptação",
+      "banca": "Cebraspe",
+      "como": "Caso em que o autor do furto vende o bem; a pegadinha é incluir receptação além do furto. Há pós-fato impunível."
+    },
+    {
+      "ponto": "Receptação própria × imprópria e consumação",
+      "banca": "Ambas",
+      "como": "A imprópria é formal (basta influir) e a própria é material. A banca afirma que a imprópria só se consuma se o terceiro adquirir."
+    },
+    {
+      "ponto": "Qualificada exige atividade comercial ou industrial, incluindo comércio clandestino e em residência",
+      "banca": "Cebraspe",
+      "como": "Comerciante que utiliza o bem em negócio lícito ou camelô que compra produto de crime: qualificada. Item errado quando diz 'receptação simples'."
+    },
+    {
+      "ponto": "Dolo direto no caput e 'deve saber' na qualificada",
+      "banca": "Ambas",
+      "como": "Distinguir 'sabe' (caput) de 'deve saber' (§ 1º). A banca pergunta se a qualificada admite dolo eventual (admite)."
+    },
+    {
+      "ponto": "Receptação culposa (§ 3º) e fim do perdão judicial (§ 5º revogado)",
+      "banca": "Ambas",
+      "como": "Alternativa que permite perdão judicial ao receptador culposo está errada após 2026; a pena é detenção ou multa ou ambas."
+    },
+    {
+      "ponto": "Autonomia da punibilidade (§ 4º)",
+      "banca": "Cebraspe",
+      "como": "Receptação punível ainda que o autor do furto seja desconhecido; mas não se houve absolvição por inexistência do crime anterior."
+    },
+    {
+      "ponto": "Pena do caput após a Lei 15.397/26 e irretroatividade",
+      "banca": "Ambas",
+      "como": "Pena de 2 a 6 anos só para fatos a partir de 04.05.2026; não cabe suspensão condicional do processo. A pegadinha é aplicar a pena nova a fato antigo."
+    },
+    {
+      "ponto": "Majorantes do § 6º, § 7º e § 8º",
+      "banca": "AOCP",
+      "como": "Caso com fios de cobre, bens públicos ou milícia. Observar o fator (dobro ou 2/3) e se a majorante alcança caput, § 1º ou ambos."
+    },
+    {
+      "ponto": "Receptação de animal (art. 180-A) e a Lei 15.397/26",
+      "banca": "AOCP",
+      "como": "Pena de 3 a 8 anos, animal doméstico, 'sabe ou deve saber' e fim de produção ou comercialização; crime patrimonial e não ambiental."
+    },
+    {
+      "ponto": "Receptação × favorecimento real (art. 349)",
+      "banca": "Cebraspe",
+      "como": "Quem ajuda sem objetivo de lucro responde por favorecimento real; com proveito, receptação."
+    },
+    {
+      "ponto": "Receptação na modalidade ocultar é crime permanente",
+      "banca": "Ambas",
+      "como": "Flagrante perdura enquanto o agente tem a coisa; a banca troca por crime instantâneo."
+    },
+    {
+      "ponto": "Tentativa na receptação",
+      "banca": "Cebraspe",
+      "como": "Doutrina admite tentativa só na própria. A imprópria, formal, tende a ficar sem tentativa."
+    },
+    {
+      "ponto": "Fraude à execução: ação penal privada",
+      "banca": "Cebraspe",
+      "como": "Item que afirma ação pública condicionada está errado; a regra é queixa, com exceção da vítima ente público."
+    },
+    {
+      "ponto": "Suspensão do CNPJ e inidoneidade (art. 92, IV, CP)",
+      "banca": "AOCP",
+      "como": "180 dias de suspensão do CNPJ; reincidência leva à inidoneidade e interdição do administrador por 5 anos."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Receptação: crime principal ou parasitário? Explique.",
+      "v": "Parasitário (derivado): depende de crime anterior que tenha gerado o produto."
+    },
+    {
+      "f": "O ladrão que furtou e depois vende o bem responde por furto e receptação?",
+      "v": "Não. Só pelo furto. Quem participou do crime anterior não pratica receptação (pós-fato impunível)."
+    },
+    {
+      "f": "José oferece celular furtado a Pedro, que não compra, mas convence Maria, inocente, a comprar. Que crime pratica Pedro?",
+      "v": "Receptação imprópria (influir para que terceiro de boa-fé adquira). Maria não responde."
+    },
+    {
+      "f": "A receptação imprópria exige que o terceiro efetivamente adquira o bem?",
+      "v": "Não. É crime formal: basta influir."
+    },
+    {
+      "f": "A receptação própria é crime material ou formal? E a imprópria?",
+      "v": "Própria: material (consuma-se com a posse). Imprópria: formal."
+    },
+    {
+      "f": "Pena do caput do art. 180 desde a Lei 15.397/26?",
+      "v": "Reclusão de 2 a 6 anos, e multa (antes, 1 a 4)."
+    },
+    {
+      "f": "Fato de receptação cometido em 20.03.2026. Vale a pena de 2 a 6 anos?",
+      "v": "Não. A lei nova é mais grave e só vale a partir de 04.05.2026; aplica-se a pena antiga (1 a 4 anos)."
+    },
+    {
+      "f": "Por que a receptação simples não admite mais suspensão condicional do processo (fatos novos)?",
+      "v": "Porque a pena mínima passou a 2 anos, e o art. 89 da Lei 9.099/95 exige mínima de até 1 ano."
+    },
+    {
+      "f": "Receptação qualificada: pena e requisito.",
+      "v": "Reclusão de 3 a 8 anos, e multa; exige atividade comercial ou industrial (crime próprio)."
+    },
+    {
+      "f": "Camelô que compra mercadoria que deve saber ser de crime. Receptação simples ou qualificada?",
+      "v": "Qualificada: comércio irregular ou clandestino se equipara a atividade comercial (§ 2º)."
+    },
+    {
+      "f": "Receptação qualificada exige habitualidade em quê?",
+      "v": "Na atividade comercial ou industrial, e não na receptação."
+    },
+    {
+      "f": "Qual a diferença de elemento subjetivo entre o caput e o § 1º?",
+      "v": "Caput: 'sabe' (dolo direto). § 1º: 'deve saber' (dolo direto e eventual)."
+    },
+    {
+      "f": "O STF reconhece inconstitucionalidade da pena da qualificada por punir 'deve saber' mais que 'sabe'?",
+      "v": "Não. A maior reprovação decorre do exercício da atividade comercial."
+    },
+    {
+      "f": "Condutas exclusivas da forma qualificada (além das do caput)?",
+      "v": "Ter em depósito, desmontar, montar, remontar, vender, expor à venda e utilizar."
+    },
+    {
+      "f": "Quais condutas admite a receptação culposa?",
+      "v": "Apenas adquirir e receber (§ 3º)."
+    },
+    {
+      "f": "Pena da receptação culposa?",
+      "v": "Detenção de 1 mês a 1 ano, ou multa, ou ambas."
+    },
+    {
+      "f": "Celular de R$ 3.000 oferecido por R$ 500, sem nota nem caixa; Pedro desconfia e compra. Crime?",
+      "v": "Receptação culposa (§ 3º), pela desproporção entre valor e preço."
+    },
+    {
+      "f": "O perdão judicial do § 5º ainda existe?",
+      "v": "Não. O § 5º foi revogado pela Lei 15.358/26 (fatos a partir de 25.03.2026), e também o privilégio."
+    },
+    {
+      "f": "O autor do furto nunca foi identificado. É possível condenar o receptador?",
+      "v": "Sim (§ 4º), desde que provado que a coisa é produto de crime."
+    },
+    {
+      "f": "O autor do furto foi absolvido por inexistência do fato. O receptador pode ser condenado?",
+      "v": "Não. Sem crime anterior, não há receptação."
+    },
+    {
+      "f": "Dono de ferro-velho compra cobre de transmissão de energia, ciente do furto, para revender. Enquadramento?",
+      "v": "Receptação qualificada (§ 1º) com a pena em dobro (§ 7º)."
+    },
+    {
+      "f": "Majorante do § 6º: o que é e qual o aumento?",
+      "v": "Bens de ente público ou concessionária: pena do caput em dobro."
+    },
+    {
+      "f": "Majorante do § 8º: quem e quanto?",
+      "v": "Integrante de organização ultraviolenta, paramilitar ou milícia, no contexto da atuação: aumento de 2/3."
+    },
+    {
+      "f": "Qual lei criou o § 7º do art. 180 e para quê?",
+      "v": "Lei 15.181/2025: pena em dobro para receptação de fios, cabos e equipamentos de energia, telefonia, dados e cargas ferroviárias ou metroviárias."
+    },
+    {
+      "f": "Art. 180-A: pena atual e objeto?",
+      "v": "Reclusão de 3 a 8 anos e multa; semovente domesticável de produção ou animal doméstico, com fim de produção ou comercialização."
+    },
+    {
+      "f": "Quantas condutas tem o art. 180-A?",
+      "v": "Sete: adquirir, receber, transportar, conduzir, ocultar, ter em depósito e vender (tipo misto alternativo)."
+    },
+    {
+      "f": "Fazendeiro compra vacas muito abaixo do preço de mercado, sem comprovar origem, para produzir leite. Crime?",
+      "v": "Receptação de animal (art. 180-A): 'deve saber' e fim de produção."
+    },
+    {
+      "f": "Comprar animal furtado para consumo próprio configura o art. 180-A?",
+      "v": "Não, falta o fim de produção ou comercialização; pode ser outra receptação ou favorecimento real."
+    },
+    {
+      "f": "O que o art. 92, IV, do CP prevê para estabelecimento usado em receptação?",
+      "v": "Suspensão da eficácia do CNPJ por 180 dias; na reincidência, inidoneidade, e o administrador fica 5 anos interditado do comércio."
+    },
+    {
+      "f": "A receptação de arma de fogo, ciente do crime, consuma-se quando?",
+      "v": "Na aquisição (própria, material). O porte posterior é crime distinto."
+    },
+    {
+      "f": "Receptação na modalidade ocultar é permanente?",
+      "v": "Sim. O flagrante perdura enquanto o agente a mantém escondida."
+    },
+    {
+      "f": "Fraude à execução: ação penal?",
+      "v": "Privada (queixa). Se a vítima for União, Estado ou Município, pública incondicionada (CPP, art. 24, § 2º)."
+    },
+    {
+      "f": "Fraude à execução: pena e pressuposto?",
+      "v": "Detenção de 6 meses a 2 anos, ou multa; execução em curso e devedor citado."
+    },
+    {
+      "f": "Receptação × favorecimento real: critério?",
+      "v": "Receptação: proveito próprio ou alheio. Favorecimento real: auxiliar o criminoso a tornar seguro o proveito, sem lucro."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pedro comprou um aparelho celular de um desconhecido por preço muito inferior ao do mercado, sabendo que era produto de furto. Pedro não combinou nada com o autor do furto. Nessa situação, a ausência de ajuste prévio entre Pedro e o ladrão não afasta a receptação própria.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A receptação própria não exige ajuste, conluio ou prévia combinação com o autor do crime anterior. Basta que o agente adquira, receba, transporte, conduza ou oculte, em proveito próprio ou alheio, coisa que sabe ser produto de crime (art. 180, caput)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Márcio convenceu Joana, que ignorava a origem criminosa de uma bicicleta furtada, a comprá-la de um terceiro. Joana desistiu na hora do pagamento e a compra não se realizou. Nesse caso, Márcio não responde por receptação, pois o crime de receptação imprópria só se consuma se o terceiro de boa-fé adquirir o bem.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A receptação imprópria (influir para que terceiro de boa-fé adquira, receba ou oculte) é crime formal e se consuma com a simples influência, pouco importando se o terceiro adquire o bem. Márcio responde pelo crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A receptação é punível ainda que o autor do crime de que proveio a coisa seja desconhecido, desde que comprovado que a coisa é produto de crime.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a autonomia da punibilidade do art. 180, § 4º: a receptação é punível mesmo que o autor do crime anterior seja desconhecido ou isento de pena. O que não se dispensa é a prova de que a coisa provém de crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Rafael e Tiago furtaram uma moto e a esconderam em um galpão. Rafael ficou com a moto e a manteve oculta. Nesse caso, Rafael responde por furto em concurso material com receptação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quem participou do crime anterior não pratica receptação: o proveito do próprio crime é mero exaurimento (pós-fato impunível). Rafael responde apenas pelo furto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "José, dono de ferro-velho, adquiriu 150 metros de fio de cobre usado na transmissão de energia elétrica, que sabia terem sido furtados, para revendê-los em seu estabelecimento. Nessa situação, José pode responder por receptação qualificada, com a pena aplicada em dobro.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Há atividade comercial (art. 180, § 1º), e o objeto são fios de energia, o que atrai a majorante do § 7º (pena em dobro, aplicável ao caput ou ao § 1º), incluída pela Lei 15.181/2025."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Após a Lei 15.397/2026, a pena do caput do art. 180 do Código Penal é de reclusão de um a quatro anos, e multa, o que permite a suspensão condicional do processo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Essa era a pena anterior. Desde a Lei 15.397/26 a receptação simples tem reclusão de 2 a 6 anos, e multa, e a pena mínima de 2 anos impede a suspensão condicional do processo (art. 89 da Lei 9.099/95), para fatos posteriores à lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um integrante de milícia privada que receba, em razão da atuação do grupo, mercadorias que sabe serem produto de crime responde por receptação com a pena aumentada de dois terços.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O § 8º do art. 180, incluído pela Lei 15.358/2026, aumenta em 2/3 a pena quando os crimes do artigo forem cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia, no contexto da atuação do grupo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em caso de receptação culposa praticada por réu primário, o juiz, conforme as circunstâncias, pode ainda conceder o perdão judicial, nos termos do § 5º do art. 180 do CP, atualmente em vigor.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O § 5º foi revogado pela Lei 15.358/2026, e com isso desapareceram o perdão judicial na receptação culposa e o privilégio na dolosa, para fatos a partir de 25.03.2026."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Fábio adquiriu, para criar em sua chácara e vender os filhotes, cadelas de raça que, pelas circunstâncias (preço baixíssimo, sem documentação), deveria saber serem produto de furto. Após a Lei 15.397/2026, a conduta de Fábio pode configurar receptação de animal (art. 180-A).",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei de 2026 incluiu 'animal doméstico' no art. 180-A, que também pune quem 'deve saber' ser produto de crime e age com finalidade de produção ou comercialização (aqui, criar e vender filhotes)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de fraude à execução, quando o credor é particular, é de ação penal pública condicionada à representação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A ação é privada, só se procedendo mediante queixa (art. 179, parágrafo único). Só será pública incondicionada se a vítima for União, Estado ou Município (CPP, art. 24, § 2º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O comerciante que adquire para seu estabelecimento, que funciona em sua residência de forma clandestina, coisa que deve saber ser produto de crime pratica receptação qualificada, pois o comércio irregular ou clandestino, inclusive em residência, equipara-se à atividade comercial.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 180, § 2º, equipara à atividade comercial qualquer forma de comércio irregular ou clandestino, inclusive o exercício em residência, de modo que se aplica a qualificadora do § 1º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A receptação na modalidade ocultar, por ser praticada em um único momento, é crime instantâneo, cessando o flagrante tão logo o agente esconde o bem.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Transportar, conduzir e ocultar são condutas de crime permanente: enquanto o agente mantém a coisa escondida, o crime se consuma continuamente e perdura o flagrante (STJ, AgRg no HC 516.263/SP)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Hipótese: A foi acusado de furtar um relógio de B e vendê-lo a C. Em sentença transitada em julgado, A foi absolvido porque ficou provado que o relógio lhe fora vendido licitamente por B. Assertiva: nesse caso, C não pode ser condenado por receptação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Absolvido o autor do suposto crime anterior por inexistência do fato, não há crime antecedente, requisito da receptação. A autonomia do § 4º cobre apenas o autor desconhecido ou isento de pena, não a inexistência do crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem presta auxílio ao autor de um furto para tornar seguro o proveito do crime, sem objetivo de lucro, comete receptação própria.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Sem a intenção de obter proveito próprio ou alheio, mas só de auxiliar o criminoso a tornar seguro o proveito do crime, configura-se o favorecimento real (art. 349), e não a receptação."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao crime de receptação (art. 180 do Código Penal), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Só pode ser praticado por quem participou do crime anterior.",
+        "B) É crime parasitário, pois depende da existência de crime anterior.",
+        "C) O objeto material pode ser coisa móvel ou imóvel produto de crime.",
+        "D) A receptação imprópria é crime material.",
+        "E) A receptação culposa admite perdão judicial atualmente."
+      ],
+      "gabarito": "B",
+      "comentario": "A receptação é crime parasitário (derivado), que depende de crime antecedente. A) errada: quem participou do crime anterior não pratica receptação. C) errada: só coisa móvel (posição do STF). D) errada: a imprópria é formal. E) errada: o § 5º foi revogado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Joel, comerciante, comprou de um desconhecido, para revender em sua loja, dez televisores por preço muito abaixo do mercado, sem nota fiscal. Os aparelhos eram produto de furto. Nesse caso, Joel responde por",
+      "alternativas": [
+        "A) receptação simples, por não ter conhecimento certo da origem.",
+        "B) fato atípico, por falta de dolo direto.",
+        "C) favorecimento real, por não ter participado do furto.",
+        "D) receptação qualificada, pois agiu no exercício de atividade comercial e deveria saber da origem criminosa.",
+        "E) receptação culposa, por ter adquirido por preço baixo."
+      ],
+      "gabarito": "D",
+      "comentario": "A qualificadora do § 1º exige atividade comercial ou industrial e se contenta com o 'deve saber' (dolo eventual). A) errada: o agente é comerciante. B) errada: basta o dolo eventual. C) errada: houve intenção de lucro. E) errada: a culposa só alcança quem não se enquadra na qualificada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a pena do art. 180 do CP após as alterações legislativas de 2025 e 2026, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A receptação simples tem pena de reclusão de 2 a 6 anos, e multa, e não admite suspensão condicional do processo.",
+        "B) A receptação qualificada tem pena de reclusão de 1 a 4 anos, e multa.",
+        "C) A receptação culposa tem pena de reclusão de 1 a 3 anos.",
+        "D) O art. 180-A tem pena de 2 a 5 anos, e multa.",
+        "E) O § 8º reduz a pena em 2/3 para integrantes de milícia."
+      ],
+      "gabarito": "A",
+      "comentario": "A pena do caput passou a 2 a 6 anos, e multa (Lei 15.397/26), impedindo a suspensão condicional do processo. B) errada: a qualificada é de 3 a 8 anos. C) errada: a culposa é detenção de 1 mês a 1 ano, ou multa. D) errada: o 180-A hoje tem 3 a 8 anos. E) errada: o § 8º aumenta em 2/3."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Maria sabe que o notebook de seu amigo Paulo foi furtado por ele. Para ajudá-lo a esconder o bem, sem pretender vantagem para si, guarda o notebook em sua casa. A conduta de Maria, em tese, configura",
+      "alternativas": [
+        "A) receptação simples.",
+        "B) receptação qualificada.",
+        "C) favorecimento real.",
+        "D) coautoria no furto.",
+        "E) fato atípico."
+      ],
+      "gabarito": "C",
+      "comentario": "O favorecimento real (art. 349) pune quem presta auxílio destinado a tornar seguro o proveito do crime, sem a finalidade de proveito próprio ou alheio, que seria elemento da receptação."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação à fraude à execução (art. 179), é correto afirmar:",
+      "alternativas": [
+        "A) A ação penal é pública incondicionada em qualquer hipótese.",
+        "B) É crime comum, praticado por qualquer pessoa.",
+        "C) Exige apenas a existência de dívida, ainda que sem ação de execução.",
+        "D) Admite a modalidade culposa.",
+        "E) Em regra a ação é privada, mas é pública incondicionada se a vítima for a União, Estado ou Município."
+      ],
+      "gabarito": "E",
+      "comentario": "A ação é privada (art. 179, parágrafo único), com exceção da vítima ente público (CPP, art. 24, § 2º). A) errada: a regra é queixa. B) errada: o devedor executado é o agente. C) errada: exige execução em curso e citação. D) errada: só há dolo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O § 4º do art. 180 do CP estabelece que a receptação é punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa. Com base nisso, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Se o autor do furto for absolvido por inexistência do fato, o receptador ainda pode ser condenado.",
+        "B) Não é possível condenar o receptador se o autor do crime anterior for menor de 18 anos.",
+        "C) É indispensável a condenação prévia do autor do crime anterior.",
+        "D) O receptador pode ser condenado ainda que o autor do crime anterior não tenha sido identificado, desde que provada a origem criminosa da coisa.",
+        "E) A punibilidade da receptação depende de representação da vítima do crime anterior."
+      ],
+      "gabarito": "D",
+      "comentario": "O § 4º consagra a autonomia da receptação: basta provar que a coisa é produto de crime, ainda que o autor seja desconhecido ou isento de pena. A) errada: sem crime anterior, não há receptação. B) errada: a doutrina majoritária admite receptação de produto de ato infracional. C) errada: não exige condenação. E) errada: a ação é pública incondicionada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a receptação de animal (art. 180-A do CP), na redação dada pela Lei 15.397/2026, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Exige o conhecimento certo da origem criminosa, sendo incompatível com o dolo eventual.",
+        "B) Só protege semoventes de produção, não animais domésticos.",
+        "C) A finalidade de consumo próprio basta para a configuração do crime.",
+        "D) É crime contra a fauna, previsto na Lei 9.605/98.",
+        "E) Exige a finalidade de produção ou comercialização e pune quem sabe ou deve saber da origem criminosa; a pena é de 3 a 8 anos, e multa."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 180-A exige o especial fim de produção ou comercialização e se contenta com o 'sabe ou deve saber', com pena de 3 a 8 anos, e multa. A) errada: o 'deve saber' admite dolo eventual. B) errada: a lei de 2026 incluiu animal doméstico. C) errada: falta o fim especial. D) errada: é crime patrimonial do CP."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto às majorantes da receptação (art. 180, §§ 6º, 7º e 8º, CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) O § 6º aplica a pena em dobro quando os bens forem de ente público ou concessionária.",
+        "B) O § 7º só se aplica à receptação simples.",
+        "C) O § 8º aumenta a pena em 1/3 para integrantes de facção.",
+        "D) O § 8º independe de o crime ter relação com a atuação do grupo.",
+        "E) Nenhuma das majorantes pode ser aplicada à receptação qualificada."
+      ],
+      "gabarito": "A",
+      "comentario": "O § 6º manda aplicar em dobro a pena do caput quando os bens são de entes públicos ou concessionária. B) errada: o § 7º vale para caput e § 1º. C) errada: o § 8º aumenta em 2/3. D) errada: exige contexto da atuação do grupo. E) errada: § 7º e § 8º alcançam a qualificada."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2024",
+      "cargo": "Auditor de Estado - CGE RJ",
+      "tipo": "ce",
+      "enunciado": "Em relação à aplicação da lei penal, ao tempo e lugar do crime, aos crimes contra o patrimônio e aos crimes contra a administração pública, julgue o item seguinte.\nQuem recebe para si, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime pratica o delito de receptação simples.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quem atua no exercício de atividade comercial ou industrial e recebe coisa que deve saber ser produto de crime pratica receptação qualificada (art. 180, § 1º), com pena de 3 a 8 anos. A receptação simples exige que o agente saiba, e não se refere à atividade comercial."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2025",
+      "cargo": "Técnico Judiciário - Agente da Polícia Judicial - STM",
+      "tipo": "ce",
+      "enunciado": "Julgue o item a seguir, referente aos crimes contra a administração pública, contra o patrimônio e contra a fé pública.\nUm comerciante que adquire maquinário proveniente de crime de roubo, estando ciente da origem ilícita do objeto, e o utiliza em seu próprio negócio incorre no crime de receptação qualificada, ainda que a atividade comercial por ele desenvolvida seja lícita e legalmente regulamentada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O § 1º do art. 180 pune quem, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, utiliza coisa que deve saber ser produto de crime. A lei não exige que o comércio seja ilegal: basta o exercício da atividade."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2018",
+      "cargo": "Agente de Polícia Federal - PF",
+      "tipo": "ce",
+      "enunciado": "Depois de adquirir um revólver calibre 38, que sabia ser produto de crime, José passou a portá-lo municiado, sem autorização e em desacordo com determinação legal. O comportamento suspeito de José levou-o a ser abordado em operação policial de rotina. Sem a autorização de porte de arma de fogo, José foi conduzido à delegacia, onde foi instaurado inquérito policial.\nTendo como referência essa situação hipotética, julgue o item seguinte.\nA receptação praticada por José consumou-se a partir do momento em que ele adquiriu o armamento.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A receptação própria é crime material e se consuma quando a coisa entra na esfera de posse do agente, ou seja, na aquisição do revólver. O porte ilegal posterior é crime distinto."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2022",
+      "cargo": "Delegado de Polícia - PC AL",
+      "tipo": "ce",
+      "enunciado": "Pedro ingressou na residência de sua avó Teresa e subtraiu o pequeno cofre do quarto, levando-o para um beco. Sem saber o segredo do cofre, abriu-o com um maçarico e subtraiu as joias de seu interior. Em seguida, levou as peças a uma tradicional joalheria da cidade e vendeu-as a João, comerciante de 20 anos, que comprou os objetos sem se importar em apurar a origem.\nConsiderando essa situação hipotética, julgue o item que se segue.\nO ato praticado por Pedro configura crime de furto qualificado pelo rompimento de obstáculo e o praticado por João, crime de receptação qualificada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O item erra ao tratar Pedro como autor de furto qualificado punível: o fato foi praticado contra ascendente (avó), hipótese de isenção de pena do art. 181, II, do CP, e o rompimento do cofre ocorreu depois da subtração. A parte de João (receptação qualificada, por comerciante que se desinteressou da origem) está correta, mas o conjunto é incorreto."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2021",
+      "cargo": "Defensor Público - DPE GO",
+      "tipo": "me",
+      "enunciado": "O crime de receptação",
+      "alternativas": [
+        "A) é impunível se o autor do crime de que proveio a coisa é isento de pena, conforme jurisprudência do Superior Tribunal de Justiça.",
+        "B) é punível ainda que o agente tenha apenas influído para que terceiro, de boa-fé, oculte coisa que sabe ser produto de crime.",
+        "C) de semovente domesticável de produção, ainda que abatido ou dividido em partes, com finalidade de comercialização, é crime contra a fauna e submetido às causas de aumento de pena da Lei n° 9.605/1998.",
+        "D) tem a pena aumentada por se tratar de circunstância agravante, quando envolver bens do patrimônio do Estado ou Município.",
+        "E) qualificada demanda atividade comercial regular, vedada essa condição em atividade exercida de forma residencial em razão do princípio da legalidade estrita."
+      ],
+      "gabarito": "B",
+      "comentario": "A influência sobre terceiro de boa-fé é a receptação imprópria, parte final do caput. A) errada: o § 4º torna punível a receptação mesmo com autor isento de pena. C) errada: é crime patrimonial do art. 180-A. D) errada: é causa de aumento (§ 6º), e não agravante. E) errada: o § 2º equipara a comércio o irregular ou residencial."
+    }
+  ],
+  "lei": []
+}

@@ -1,0 +1,980 @@
+{
+  "id": "c2e",
+  "titulo": "Reconhecimento, acareação, documentos e indícios",
+  "resumo": [
+    {
+      "titulo": "A. Reconhecimento de pessoas e coisas: conceito e rito do art. 226",
+      "texto": [
+        "O **reconhecimento** é o ato em que alguém (vítima, testemunha, até o investigado) identifica uma pessoa ou uma coisa de relevância para a persecução penal: o autor do crime, a arma usada, o objeto subtraído. É meio de prova **nominado**, regulado nos arts. 226 a 228 do CPP.",
+        "O art. 226 descreve um rito em etapas: (1) quem vai reconhecer **descreve** primeiro a pessoa; (2) a pessoa a ser reconhecida é colocada, **se possível, ao lado de outras semelhantes**, e o reconhecedor é convidado a apontá-la; (3) se houver receio de intimidação, a autoridade providencia para que o reconhecido **não veja** o reconhecedor; (4) lavra-se **auto pormenorizado**, assinado pela autoridade, pelo reconhecedor e por **duas testemunhas presenciais**.",
+        "A razão do rito é a fragilidade da memória humana: mostrar uma pessoa isolada, ou mostrar uma foto só, induz o erro e já produziu condenações injustas. Por isso a jurisprudência atual trata o art. 226 como **garantia obrigatória**, e não como mera recomendação."
+      ],
+      "lei": "Art. 226. Quando houver necessidade de fazer-se o reconhecimento de pessoa, proceder-se-á pela seguinte forma:\nI - a pessoa que tiver de fazer o reconhecimento será convidada a descrever a pessoa que deva ser reconhecida;\nII - a pessoa, cujo reconhecimento se pretender, será colocada, se possível, ao lado de outras que com ela tiverem qualquer semelhança, convidando-se quem tiver de fazer o reconhecimento a apontá-la;\nIII - se houver razão para recear que a pessoa chamada para o reconhecimento, por efeito de intimidação ou outra influência, não diga a verdade em face da pessoa que deve ser reconhecida, a autoridade providenciará para que esta não veja aquela;\nIV - do ato de reconhecimento lavrar-se-á auto pormenorizado, subscrito pela autoridade, pela pessoa chamada para proceder ao reconhecimento e por duas testemunhas presenciais.",
+      "itens": [
+        "Ordem do rito: [[descrever]], depois [[alinhar semelhantes]] e apontar, e por fim lavrar o auto.",
+        "O auto de reconhecimento é assinado pela autoridade, pelo reconhecedor e por [[duas testemunhas presenciais]].",
+        "O alinhamento com pessoas semelhantes vale 'se possível': a mitigação exige [[justificativa]].",
+        "O rito é exigido 'quando houver necessidade', isto é, quando há dúvida sobre quem é o autor.",
+        "Observar o art. 226 não é formalidade vazia: sua violação torna a prova [[imprestável]] para a autoria."
+      ],
+      "exemplo": "Maria, vítima de roubo, descreve o assaltante como homem pardo, careca, barbudo, de uns 40 anos. O delegado coloca o suspeito José ao lado de outros homens fisicamente parecidos, e Maria o aponta. Lavra-se o auto, assinado pela autoridade, por Maria e por duas testemunhas presenciais. O rito foi cumprido.",
+      "atencao": "Pegadinha clássica: dizer que o art. 226 é 'mera recomendação' ou que sua inobservância gera 'simples irregularidade'. A orientação do STJ é a oposta: a inobservância invalida a prova de autoria."
+    },
+    {
+      "titulo": "B. Reconhecimento sigiloso, reconhecimento de coisas e vários reconhecedores",
+      "texto": [
+        "O inciso III do art. 226 prevê o **reconhecimento sigiloso**: quando há razão para temer que a vítima ou a testemunha, por intimidação, não diga a verdade diante do suspeito, a autoridade faz com que o reconhecido **não veja** o reconhecedor (o reconhecimento é feito, por exemplo, atrás de um vidro espelhado). O parágrafo único afasta essa cautela na **instrução criminal e em plenário do júri**, porque ali vigora o contraditório e a presença do réu.",
+        "No **reconhecimento de coisas** (art. 227), aplicam-se as mesmas cautelas, 'no que for aplicável'. Daí não incidir o inciso III: um objeto não intimida ninguém. Pode-se alinhar a arma apreendida entre outras semelhantes, por exemplo.",
+        "Se **várias pessoas** forem reconhecer o mesmo suspeito ou objeto, cada uma faz o ato **em separado**, sem comunicação entre elas (art. 228). É a aplicação do princípio da individualidade, para que uma não contamine a memória da outra."
+      ],
+      "lei": "Art. 226, parágrafo único. O disposto no no III deste artigo não terá aplicação na fase da instrução criminal ou em plenário de julgamento.\nArt. 227. No reconhecimento de objeto, proceder-se-á com as cautelas estabelecidas no artigo anterior, no que for aplicável.\nArt. 228. Se várias forem as pessoas chamadas a efetuar o reconhecimento de pessoa ou de objeto, cada uma fará a prova em separado, evitando-se qualquer comunicação entre elas.",
+      "itens": [
+        "Reconhecimento sigiloso (art. 226, III): o reconhecido [[não vê]] o reconhecedor.",
+        "O sigilo do inciso III [[não vale]] na instrução criminal nem no plenário do júri.",
+        "Reconhecimento de coisa: mesmas cautelas, menos o inciso III, por [[incompatibilidade lógica]].",
+        "Vários reconhecedores: cada um age [[em separado]], sem comunicação (art. 228).",
+        "Reconhecimento fotográfico e fonográfico não estão na lei; vieram da [[doutrina e da jurisprudência]]."
+      ],
+      "exemplo": "Duas vítimas de um mesmo assalto vão à delegacia. A autoridade as chama uma de cada vez para apontar o suspeito, sem que uma ouça a resposta da outra. Se ouvissem, o reconhecimento de uma poderia sugerir a resposta da segunda.",
+      "atencao": "O parágrafo único do art. 226 afasta o inciso III (e só ele) na instrução e no júri. Não confunda com o restante do rito, que continua valendo em juízo."
+    },
+    {
+      "titulo": "C. Reconhecimento fotográfico e reconhecimento fonográfico",
+      "texto": [
+        "Não estão no CPP, mas são admitidos por construção jurisprudencial. No **fotográfico**, o reconhecedor indica se vê na imagem a pessoa ou coisa. No **fonográfico**, indica se reconhece determinada **voz** como a do criminoso (por exemplo, voz de áudios obtidos com autorização judicial). Ambos devem seguir, por analogia, o **mesmo rito** do art. 226, sob pena de imprestabilidade.",
+        "O STJ firmou que o reconhecimento **fotográfico** é mera **etapa antecedente** de um eventual reconhecimento pessoal. Por isso, sozinho, **não pode fundamentar condenação**, ainda que confirmado em juízo. Ele serve para orientar a investigação (apontar um suspeito), não para provar a autoria.",
+        "O reconhecimento fonográfico também exige cautelas: apresentar a voz do suspeito ao lado de outras parecidas, preservar a gravação para o contraditório e, quando possível, confrontá-la com perícia. Não se confunde com a **perícia de verificação de locutor**, em que um perito compara vozes. E o acusado **não é obrigado** a fornecer material de voz (nemo tenetur se detegere)."
+      ],
+      "lei": "",
+      "itens": [
+        "Reconhecimento fotográfico: segue o rito do art. 226 e é [[etapa antecedente]] do pessoal.",
+        "Foto isolada, sem alinhamento, é reconhecimento [[viciado]] e não sustenta condenação.",
+        "Reconhecimento fonográfico: a vítima reconhece a [[voz]] do criminoso.",
+        "Perícia de locutor é feita por [[perito]]; reconhecimento de voz é feito pelo reconhecedor.",
+        "O acusado [[não é obrigado]] a fornecer material de voz (nemo tenetur se detegere)."
+      ],
+      "exemplo": "Roubo praticado por dois encapuzados. A vítima não viu rostos, mas ouviu a voz de quem comandava. Com autorização judicial, a polícia obtém áudios de José e os apresenta à vítima. Se mostra só a voz de José, sem alinhar outras vozes, o ato é frágil e não basta para condenar.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no AREsp 2.393.857/SP (Quinta Turma, 19/9/2023): o reconhecimento por mera exibição de fotografia deve seguir o rito do reconhecimento pessoal, mas é etapa antecedente e não pode servir como prova em ação penal, ainda que confirmado em juízo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, HC 461.709/SP (Sexta Turma, 27/4/2021): o reconhecimento de voz feito na delegacia, sem alinhar outras vozes e sem confronto técnico, não tem valor probatório para sustentar condenação, sobretudo se não confirmado em juízo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Cuidado com a assertiva de que o reconhecimento fotográfico, se confirmado em juízo, sustenta a condenação. Para o STJ, não sustenta."
+    },
+    {
+      "titulo": "D. Tema 1.258 do STJ e as diretrizes do CNJ",
+      "texto": [
+        "Segundo o material do curso, o STJ, no REsp 1.953.602/SP (Tema Repetitivo 1.258, julgado em 11/6/2025), consolidou as teses sobre reconhecimento. Como o julgado é recente, **confira o acórdão** antes de citá-lo em prova discursiva, mas as teses abaixo são o que a banca costuma explorar.",
+        "(1) As regras do art. 226 são de **observância obrigatória**, na fase de inquérito e em juízo, sob pena de invalidade da prova de autoria. O reconhecimento fotográfico ou pessoal inválido não pode servir de base para a condenação **nem** para decisões de menor exigência probatória, como **prisão preventiva, recebimento da denúncia ou pronúncia**. (2) Devem ser alinhadas **pessoas semelhantes**, mitigando-se a semelhança só se, justificadamente, não houver quem tenha o mesmo fenótipo. (3) O reconhecimento é **prova irrepetível**: um ato inicial falho contamina a memória, e a repetição posterior, ainda que correta, não sana o vício.",
+        "(4) O juiz pode formar convicção sobre a autoria a partir de **provas independentes**, sem relação de causa e efeito com o ato viciado. (5) Mesmo o reconhecimento válido deve ser **congruente com as demais provas**: se elementos concretos o contradizem (por exemplo, geolocalização do celular a 40 km do local), ele perde força e prevalece a dúvida. (6) O rito é **desnecessário** quando o depoente já conhecia a pessoa (não se trata de apontar um desconhecido pela memória visual). As diretrizes do CNJ (Resolução 484/2022) vão na mesma direção."
+      ],
+      "lei": "",
+      "itens": [
+        "Art. 226 é de observância [[obrigatória]], no inquérito e em juízo.",
+        "Reconhecimento inválido não sustenta nem [[preventiva]], nem denúncia, nem [[pronúncia]].",
+        "Reconhecimento de pessoas é prova [[irrepetível]]: o primeiro ato falho contamina a memória.",
+        "Provas [[independentes]] ainda podem sustentar a autoria, se não ligadas ao ato viciado.",
+        "O reconhecimento válido precisa ser [[congruente]] com as demais provas.",
+        "Se o depoente já [[conhecia]] a pessoa, o rito do art. 226 é desnecessário."
+      ],
+      "exemplo": "A vítima de um furto vê, na delegacia, uma única foto de Pedro tirada de rede social e diz que foi ele. Semanas depois, em juízo, faz reconhecimento pessoal perfeito do mesmo homem. Pelo Tema 1.258, o primeiro ato viciado contaminou a memória e o segundo não o convalida; sem outras provas independentes, não há condenação possível.",
+      "juris": [
+        {
+          "t": "STJ, REsp 1.953.602/SP, Tema Repetitivo 1.258 (3ª Seção, rel. Min. Reynaldo Soares da Fonseca, 11/6/2025): as regras do art. 226 do CPP são de observância obrigatória; reconhecimento inválido não sustenta condenação nem decisões de menor rigor (preventiva, denúncia, pronúncia); ato irrepetível; o reconhecimento deve ser compatível com as demais provas; o rito é dispensável se a pessoa já era conhecida.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "CNJ, Resolução 484/2022: diretrizes para realização e avaliação do reconhecimento de pessoas em inquéritos e processos criminais.",
+          "fonte": "https://atos.cnj.jus.br/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O vício no reconhecimento não 'se conserta' com repetição em juízo. Se a banca disser que o reconhecimento em juízo sana a falha do inquérito, está errado."
+    },
+    {
+      "titulo": "E. Semelhança física e casos em que o rito é dispensável",
+      "texto": [
+        "O inciso II exige alinhar o suspeito com pessoas que tenham **qualquer semelhança** com ele. O STJ (Informativo 806, abril de 2024) reforçou que a semelhança **física** entre o suspeito e os demais apresentados é requisito de validade, para evitar sugestionar a testemunha. Colocar um suspeito alto, branco e de cabelo longo ao lado de pessoas completamente diferentes direciona a resposta.",
+        "Por outro lado, o próprio caput do art. 226 diz 'quando houver **necessidade**'. Se a vítima conhece o autor ou o individualiza com **riqueza de detalhes**, sem dúvida sobre a identidade, não é preciso instaurar o procedimento. O ato formal existe para dirimir dúvida sobre quem é o autor, não para ratificar o que já se sabe.",
+        "Outro ponto: o reconhecimento pelo **próprio policial** que prendeu o suspeito em flagrante é valorado como depoimento (testemunha), não como reconhecimento formal do art. 226. A discussão aparece mais em prova de segunda fase, mas convém saber distinguir o **ato formal** de reconhecimento do simples **depoimento que identifica o réu**."
+      ],
+      "lei": "",
+      "itens": [
+        "A semelhança exigida pelo art. 226, II, é a [[física]] entre suspeito e demais alinhados.",
+        "Caput do art. 226: o rito é aplicável quando houver [[necessidade]], isto é, dúvida sobre a autoria.",
+        "Vítima que individualiza o agente com [[riqueza de detalhes]] dispensa o procedimento.",
+        "Depoimento que aponta alguém já conhecido não é o [[ato formal]] de reconhecimento."
+      ],
+      "exemplo": "A vítima descreve o assaltante com detalhes e, na delegacia, lhe é apresentado o réu entre quatro ou cinco pessoas semelhantes; ela o aponta sem hesitar. O STJ já considerou regular o procedimento e a individualização detalhada, sem nulidade.",
+      "juris": [
+        {
+          "t": "STJ, Informativo 806 (9/4/2024): para ser válido, o reconhecimento de pessoas deve assegurar a semelhança física entre o suspeito e os demais apresentados (art. 226, II), evitando sugestões. Confira o julgado.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, AgRg no AREsp 2.278.870/AP (Sexta Turma, 7/11/2023): o procedimento do art. 226 só é necessário quando há dúvida sobre a identificação do autor; se a vítima o individualiza com riqueza de detalhes, não é preciso instaurá-lo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Duas pegadinhas opostas: a banca pode afirmar que o rito é sempre obrigatório (ignora o 'quando houver necessidade') ou que é sempre dispensável. A resposta certa é: obrigatório quando se aponta um desconhecido pela memória visual."
+    },
+    {
+      "titulo": "F. Acareação",
+      "texto": [
+        "**Acareação** é colocar frente a frente duas pessoas que prestaram declarações **divergentes** sobre fato ou circunstância **relevante**, para que, pelo constrangimento da presença uma da outra, a verdade apareça e o 'mentiroso' se retrate. Pode ocorrer **na investigação e no processo**; a palavra 'acusados' no art. 229 não limita o ato à fase judicial.",
+        "Admite-se acareação entre: **acusados**; **acusado e testemunha**; **testemunhas**; **acusado ou testemunha e o ofendido**; e **entre ofendidos**. Os acareados são reperguntados sobre os pontos de divergência e o ato é reduzido a termo. Em regra, **peritos não são acareados**: eles não depõem sobre fatos, e sim emitem laudo. O STJ já admitiu a medida quando se suspeita de perícia deliberadamente falsa.",
+        "Se uma das testemunhas divergentes **está ausente**, o art. 230 manda dar à presente ciência dos pontos de divergência, registrando o que ela explicar. Persistindo a discordância, expede-se **carta precatória** ao lugar onde mora a ausente, para completar a diligência, desde que não cause demora prejudicial ao processo e o juiz entenda conveniente. Essa hipótese desnatura a acareação, que pressupõe o confronto direto, mas está na lei."
+      ],
+      "lei": "Art. 229. A acareação será admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas, sempre que divergirem, em suas declarações, sobre fatos ou circunstâncias relevantes.\nParágrafo único. Os acareados serão reperguntados, para que expliquem os pontos de divergências, reduzindo-se a termo o ato de acareação.\nArt. 230. Se ausente alguma testemunha, cujas declarações divirjam das de outra, que esteja presente, a esta se darão a conhecer os pontos da divergência, consignando-se no auto o que explicar ou observar. Se subsistir a discordância, expedir-se-á precatória à autoridade do lugar onde resida a testemunha ausente [...].",
+      "itens": [
+        "Acareação exige divergência sobre fato ou circunstância [[relevante]].",
+        "Cabe entre acusados, acusado e testemunha, testemunhas, acusado ou testemunha e ofendido, e entre [[ofendidos]].",
+        "Os acareados são [[reperguntados]] e o ato é reduzido a termo.",
+        "Pode ocorrer na fase [[policial]] e na judicial.",
+        "Em regra, [[peritos]] não são acareados.",
+        "Testemunha ausente: ciência dos pontos de divergência e, se persistir, carta [[precatória]] (art. 230)."
+      ],
+      "exemplo": "Em um roubo, a vítima João diz que o assaltante usava arma de fogo; a testemunha José afirma que era apenas uma faca. O juiz coloca ambos frente a frente, repergunta os pontos divergentes e consigna o resultado em termo.",
+      "atencao": "O rol do art. 229 é amplo, mas a banca gosta de retirar uma das combinações (por exemplo, dizer que não cabe acareação entre ofendidos, ou 'apenas entre testemunhas'). Cabem todas as cinco."
+    },
+    {
+      "titulo": "G. Prova documental: conceito, momento da juntada e cartas particulares",
+      "texto": [
+        "**Documento**, no CPP, é qualquer escrito, instrumento ou papel, público ou particular (art. 232). A **fotografia** do documento, devidamente autenticada, vale como o original. Em sentido amplo, a doutrina inclui fotos, vídeos e gravações como documentos.",
+        "Regra geral: as partes podem juntar documentos **em qualquer fase do processo** (art. 231), salvo os casos em que a lei veda a juntada em momento específico (no júri, por exemplo, a juntada exige ciência à parte contrária com antecedência, art. 479). O **juiz** também pode, de ofício, providenciar a juntada de documento relevante de que tenha notícia (art. 234), reflexo da iniciativa probatória supletiva.",
+        "As **cartas particulares** interceptadas ou obtidas por meios criminosos **não são admitidas em juízo** (art. 233), porque a obtenção viola o sigilo da correspondência (CF, art. 5º, XII). Mas o **destinatário** pode exibi-las em juízo para defender seu direito, mesmo sem consentimento do signatário (parágrafo único)."
+      ],
+      "lei": "Art. 231. Salvo os casos expressos em lei, as partes poderão apresentar documentos em qualquer fase do processo.\nArt. 232. Consideram-se documentos quaisquer escritos, instrumentos ou papéis, públicos ou particulares.\nParágrafo único. À fotografia do documento, devidamente autenticada, se dará o mesmo valor do original.\nArt. 233. As cartas particulares, interceptadas ou obtidas por meios criminosos, não serão admitidas em juízo.\nParágrafo único. As cartas poderão ser exibidas em juízo pelo respectivo destinatário, para a defesa de seu direito, ainda que não haja consentimento do signatário.\nArt. 234. Se o juiz tiver notícia da existência de documento relativo a ponto relevante da acusação ou da defesa, providenciará, independentemente de requerimento de qualquer das partes, para sua juntada aos autos, se possível.",
+      "itens": [
+        "Documentos podem ser juntados em [[qualquer fase]] do processo, salvo vedação legal (art. 231).",
+        "Fotografia [[autenticada]] do documento tem o mesmo valor do original (art. 232, parágrafo único).",
+        "Cartas obtidas por meio [[criminoso]] ou interceptadas não são admitidas (art. 233).",
+        "O [[destinatário]] pode exibir a carta para defender seu direito, sem consentimento do signatário.",
+        "O juiz pode determinar de ofício a juntada de documento relevante (art. [[234]])."
+      ],
+      "exemplo": "X, denunciado por prevaricação, recebe uma carta de Y, a suposta vítima, que comprova sua inocência, e a junta aos autos. Como X é o destinatário e a exibe para defender seu direito, a carta é lícita (art. 233, parágrafo único).",
+      "atencao": "Cuidado para não generalizar: 'carta particular nunca é admitida' é errado. A vedação é para a carta interceptada ou obtida por meio criminoso. A carta recebida licitamente pode ser exibida pelo destinatário."
+    },
+    {
+      "titulo": "H. Classificação, valor probante, vícios e falsidade dos documentos",
+      "texto": [
+        "A doutrina divide os documentos em **instrumentos**, produzidos com a finalidade específica de servir de prova (um contrato, uma escritura), e **documentos em sentido estrito**, que não nasceram para provar, mas podem eventualmente servir (uma carta, um bilhete). Ambos podem ser **públicos** ou **particulares**.",
+        "Como toda prova, o documento vale o que o juiz lhe atribui (livre convencimento motivado). Mas o **instrumento público** tem força probante reforçada: prova os fatos ocorridos na presença da autoridade que o lavrou, as declarações de vontade feitas diante dela e os atos nele documentados. O **instrumento particular** assinado pelas partes e por duas testemunhas prova as obrigações entre elas, sem alcançar terceiros.",
+        "Distinga **vício** de **falsidade**. O **vício** é uma irregularidade, **sem dolo** (extrínseco, quando falta formalidade; intrínseco, quando atinge o conteúdo do ato). A **falsidade** é a adulteração ou criação **dolosa**: **material** (o documento é fabricado ou alterado) ou **ideológica** (o documento é materialmente verdadeiro, mas seu conteúdo é falso). Arguida a falsidade, instaura-se o **incidente de falsidade documental** (art. 145). Os documentos em língua estrangeira são traduzidos por tradutor público, na falta, por pessoa idônea (art. 236); a autenticidade da letra e firma de documento particular contestado é verificada por perícia (art. 235)."
+      ],
+      "lei": "Art. 235. A letra e firma dos documentos particulares serão submetidas a exame pericial, quando contestada a sua autenticidade.\nArt. 236. Os documentos em língua estrangeira, sem prejuízo de sua juntada imediata, serão, se necessário, traduzidos por tradutor público, ou, na falta, por pessoa idônea nomeada pela autoridade.\nArt. 237. As públicas-formas só terão valor quando conferidas com o original, em presença da autoridade.\nArt. 238. Os documentos originais, juntos a processo findo, quando não exista motivo relevante que justifique a sua conservação nos autos, poderão, mediante requerimento, e ouvido o Ministério Público, ser entregues à parte que os produziu, ficando traslado nos autos.",
+      "itens": [
+        "Instrumento: documento feito para [[provar]]; documento em sentido estrito: pode servir de prova, mas não nasceu para isso.",
+        "Instrumento público prova fatos ocorridos [[na presença]] da autoridade que o lavrou.",
+        "Instrumento particular com duas testemunhas prova as obrigações [[entre as partes]], não contra terceiros.",
+        "Vício: irregularidade [[sem dolo]]; falsidade: adulteração ou criação [[dolosa]].",
+        "Falsidade material atinge a forma do documento; a [[ideológica]] atinge o conteúdo.",
+        "Falsidade arguida: incidente do art. [[145]] do CPP."
+      ],
+      "exemplo": "Uma escritura pública é lavrada com um erro de formalidade, mas sem intenção de enganar: é caso de vício. Já um contrato cuja assinatura foi imitada é falsidade material; uma certidão verdadeira que registra fato inexistente é falsidade ideológica.",
+      "atencao": "A diferença entre vício e falsidade está no dolo. Se a assertiva diz que 'todo documento viciado é falso', está errada."
+    },
+    {
+      "titulo": "I. Súmula 74 do STJ e a prova tarifada documental",
+      "texto": [
+        "O CPP adota, como regra, o livre convencimento motivado (art. 155). Mas há exceções de **prova tarifada**, em que a lei exige determinado meio. Duas ligadas a documentos: a prova do **estado das pessoas** segue as restrições da lei civil (art. 155, parágrafo único), e a **menoridade penal** só se prova por **documento hábil** (Súmula 74 do STJ).",
+        "A Súmula 74 mostra que, para efeitos penais, testemunha, confissão ou presunção não comprovam a idade. Importa para a atenuante da menoridade relativa, para as causas de aumento por idade da vítima, para a imputabilidade e para os crimes que dependem da idade (estupro de vulnerável, por exemplo): o fato que gera a presunção (a idade) precisa ser provado por documento."
+      ],
+      "lei": "",
+      "itens": [
+        "Súmula 74 do STJ: a menoridade do réu requer prova por [[documento hábil]].",
+        "A tarifação por documento é exceção ao [[livre convencimento]] motivado.",
+        "Estado das pessoas: restrições da [[lei civil]] (art. 155, parágrafo único).",
+        "Certidão de óbito prova a morte para extinguir a [[punibilidade]] (art. 62)."
+      ],
+      "exemplo": "O réu diz ter 19 anos e duas testemunhas confirmam. Sem certidão de nascimento ou outro documento hábil, a menoridade não pode ser reconhecida para fins penais.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 74: para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumulas/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A prova documental é a ÚNICA aceita para a menoridade. Se a banca diz que a idade pode ser provada por testemunhas ou pela confissão, está errada."
+    },
+    {
+      "titulo": "J. Indícios (art. 239) e presunções",
+      "texto": [
+        "**Indício** é a circunstância **conhecida e provada** que, tendo relação com o fato, autoriza, **por indução**, concluir a existência de outra circunstância (art. 239). Ele não prova diretamente o fato discutido: prova **outro fato**, de que se extrai, por raciocínio lógico, a conclusão. É a chamada **prova indireta** ou **circunstancial**. Exemplo: seu carro estacionado perto da cena do crime permite concluir que você provavelmente esteve ali.",
+        "Na prática, indícios isolados são prova frágil, mas vários **indícios graves, precisos e concordantes** podem ser considerados **prova indiciária** e, segundo parte da doutrina, sustentar condenação. Não confunda com a palavra 'indícios' usada na lei como **prova semiplena** (indícios suficientes de autoria para a denúncia, a pronúncia ou a preventiva): aí o sentido é de probabilidade, não do art. 239.",
+        "**Presunção legal** é diferente: a lei estabelece que, provado o fato A, considera-se verdadeiro o fato B. Pode ser **relativa** (admite prova em contrário) ou **absoluta** (não admite). A presunção dispensa a prova do fato **presumido**, mas **não** a do fato que **gera** a presunção. Ex.: se se prova que a vítima tinha menos de 14 anos, presume-se sua incapacidade de consentir."
+      ],
+      "lei": "Art. 239. Considera-se indício a circunstância conhecida e provada, que, tendo relação com o fato, autorize, por indução, concluir-se a existência de outra ou outras circunstâncias.",
+      "itens": [
+        "Indício: circunstância [[conhecida e provada]] que leva, por [[indução]], a outra circunstância.",
+        "O indício não prova o fato discutido; prova [[outro fato]] relacionado a ele.",
+        "Vários indícios graves e concordantes formam a prova [[indiciária]].",
+        "Presunção legal pode ser relativa ou [[absoluta]].",
+        "A presunção dispensa provar o fato presumido, mas não o fato [[gerador]] da presunção.",
+        "Indício do art. 239 não se confunde com [[indícios suficientes de autoria]] (prova semiplena)."
+      ],
+      "exemplo": "Pouco depois de um furto, a polícia encontra o suspeito com a ferramenta usada para arrombar a porta. O fato provado (posse da ferramenta, logo depois) autoriza concluir, por indução, que ele participou do furto: é indício.",
+      "atencao": "A banca costuma trocar 'indução' por 'dedução' na transcrição do art. 239, ou dizer que o indício prova diretamente o fato. O verbo do artigo é induzir, e o indício prova outro fato, não o discutido."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Rito do reconhecimento (art. 226)",
+      "cor": "azul",
+      "linhas": [
+        "I: o reconhecedor [[descreve]] a pessoa",
+        "II: pessoa colocada ao lado de [[semelhantes]] e apontada",
+        "III: se houver receio, o reconhecido [[não vê]] o reconhecedor",
+        "IV: [[auto pormenorizado]] assinado por autoridade, reconhecedor e 2 testemunhas",
+        "Parágrafo único: o inciso III não vale na [[instrução e no júri]]"
+      ],
+      "caiEmProva": "Cai o rito: a banca retira o alinhamento de semelhantes ou as duas testemunhas do auto."
+    },
+    {
+      "titulo": "Reconhecimento pessoal x fotográfico x fonográfico",
+      "cor": "verde",
+      "linhas": [
+        "Pessoal: previsto no art. [[226]]",
+        "Fotográfico: sem previsão legal; segue o rito e é [[etapa antecedente]]",
+        "Fonográfico: reconhecimento da [[voz]]; mesmo rito por analogia",
+        "Perícia de locutor: feita por [[perito]], não é reconhecimento",
+        "Acusado não é obrigado a fornecer [[voz]] (nemo tenetur)"
+      ],
+      "caiEmProva": "Reconhecimento fotográfico isolado não sustenta condenação, ainda que repetido em juízo."
+    },
+    {
+      "titulo": "Tema 1.258 do STJ (confira)",
+      "cor": "vermelho",
+      "linhas": [
+        "Art. 226 é [[obrigatório]], no inquérito e em juízo",
+        "Reconhecimento inválido não sustenta [[condenação, preventiva, denúncia ou pronúncia]]",
+        "Alinhar pessoas [[semelhantes]]",
+        "Prova [[irrepetível]]: ato inicial falho contamina a memória",
+        "Provas [[independentes]] podem sustentar a autoria",
+        "Reconhecimento válido deve ser [[congruente]] com as demais provas",
+        "Pessoa já [[conhecida]]: rito dispensável"
+      ],
+      "caiEmProva": "A banca afirma que a repetição em juízo corrige o vício do inquérito: errado."
+    },
+    {
+      "titulo": "Acareação: quem pode ser acareado",
+      "cor": "roxo",
+      "linhas": [
+        "Acusado x [[acusado]]",
+        "Acusado x [[testemunha]]",
+        "Testemunha x [[testemunha]]",
+        "Acusado ou testemunha x [[ofendido]]",
+        "Ofendido x [[ofendido]]",
+        "Condição: divergência sobre fato ou circunstância [[relevante]]"
+      ],
+      "caiEmProva": "O art. 229 traz cinco combinações; a banca costuma suprimir uma delas."
+    },
+    {
+      "titulo": "Acareação: regras complementares",
+      "cor": "laranja",
+      "linhas": [
+        "Cabe na fase [[policial]] e na [[judicial]]",
+        "Acareados são [[reperguntados]]; ato reduzido a termo",
+        "Peritos: em regra [[não]] são acareados",
+        "Testemunha ausente: ciência da divergência e carta [[precatória]] (art. 230)",
+        "Precatória só se não causar [[demora prejudicial]]"
+      ],
+      "caiEmProva": "Acareação não é restrita ao processo: pode ocorrer no inquérito policial."
+    },
+    {
+      "titulo": "Documentos: regras do CPP (arts. 231 a 238)",
+      "cor": "azul",
+      "linhas": [
+        "Juntada em [[qualquer fase]] (art. 231), salvo vedação legal",
+        "Foto [[autenticada]] vale como original (art. 232)",
+        "Cartas obtidas por meio criminoso: [[inadmissíveis]] (art. 233)",
+        "Juiz pode providenciar juntada de ofício (art. [[234]])",
+        "Contestada a letra e firma: [[perícia]] (art. 235)",
+        "Língua estrangeira: [[tradutor]] público ou pessoa idônea (art. 236)"
+      ],
+      "caiEmProva": "Documentos podem ser juntados em qualquer fase: a banca restringe à instrução para induzir ao erro."
+    },
+    {
+      "titulo": "Vício x falsidade",
+      "cor": "vermelho",
+      "linhas": [
+        "Vício: irregularidade [[sem dolo]]",
+        "Vício extrínseco: falta de [[formalidade]]",
+        "Vício intrínseco: problema na [[essência]] do ato",
+        "Falsidade: adulteração ou criação [[dolosa]]",
+        "Material: o documento é [[criado ou alterado]]",
+        "Ideológica: o [[conteúdo]] é falso",
+        "Incidente de falsidade: art. [[145]] do CPP"
+      ],
+      "caiEmProva": "O que separa vício de falsidade é o dolo do agente."
+    },
+    {
+      "titulo": "Instrumento x documento em sentido estrito",
+      "cor": "verde",
+      "linhas": [
+        "Instrumento: feito para [[provar]] (contrato, escritura)",
+        "Documento stricto sensu: pode servir de prova, mas [[não nasceu]] para isso (carta, bilhete)",
+        "Ambos podem ser públicos ou [[particulares]]",
+        "Instrumento público prova fatos na presença da [[autoridade]]",
+        "Particular com 2 testemunhas: obrigações [[entre as partes]]"
+      ],
+      "caiEmProva": "Eficácia do instrumento particular não alcança terceiros."
+    },
+    {
+      "titulo": "Provas tarifadas ligadas a documentos",
+      "cor": "laranja",
+      "linhas": [
+        "Menoridade penal: [[documento hábil]] (Súmula 74, STJ)",
+        "Estado das pessoas: restrições da [[lei civil]] (art. 155, parágrafo único)",
+        "Morte para extinguir punibilidade: [[certidão de óbito]] (art. 62)",
+        "Regra geral: [[livre convencimento]] motivado"
+      ],
+      "caiEmProva": "A idade do réu não se prova por testemunha: só por documento hábil."
+    },
+    {
+      "titulo": "Indício x presunção legal",
+      "cor": "roxo",
+      "linhas": [
+        "Indício: fato [[provado]] que leva, por indução, a outro fato",
+        "Indício é prova [[indireta]] ou circunstancial",
+        "Presunção: a [[lei]] considera verdadeiro um fato se outro for provado",
+        "Presunção relativa admite prova em [[contrário]]",
+        "Presunção absoluta [[não admite]] prova em contrário",
+        "Prova-se o fato [[gerador]]; dispensa-se o presumido"
+      ],
+      "caiEmProva": "Na presunção, o que se dispensa é a prova do fato presumido, nunca a do fato que a gera."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Rito do art. 226",
+      "banca": "Ambas",
+      "como": "Pede a ordem e os requisitos (descrição, alinhamento, auto com duas testemunhas). A pegadinha diz que o rito é mera recomendação ou que basta uma testemunha."
+    },
+    {
+      "ponto": "Reconhecimento fotográfico",
+      "banca": "Ambas",
+      "como": "Afirma que o reconhecimento por foto, confirmado em juízo, sustenta a condenação. O STJ o trata como etapa antecedente, sem valor para condenar."
+    },
+    {
+      "ponto": "Tema 1.258 do STJ",
+      "banca": "Cebraspe",
+      "como": "Cobra a irrepetibilidade do reconhecimento e a invalidade da prova viciada para condenação, preventiva, denúncia e pronúncia. A pegadinha: repetição correta em juízo cura o vício."
+    },
+    {
+      "ponto": "Reconhecimento sigiloso (art. 226, III)",
+      "banca": "Ambas",
+      "como": "Vale na investigação; o parágrafo único o afasta na instrução e no plenário. A banca inverte, dizendo que vale em juízo."
+    },
+    {
+      "ponto": "Reconhecimento de coisas e vários reconhecedores",
+      "banca": "AOCP",
+      "como": "Arts. 227 e 228: mesmas cautelas, cada reconhecedor em separado. A banca troca por 'em conjunto'."
+    },
+    {
+      "ponto": "Dispensa do rito quando a pessoa é conhecida",
+      "banca": "Cebraspe",
+      "como": "O rito se aplica a quem aponta um desconhecido pela memória visual; se já conhecia o autor, é desnecessário."
+    },
+    {
+      "ponto": "Rol de acareação (art. 229)",
+      "banca": "Ambas",
+      "como": "Pede as cinco combinações possíveis. A pegadinha retira ofendido x ofendido ou limita a acareação a testemunhas."
+    },
+    {
+      "ponto": "Acareação na fase policial e peritos",
+      "banca": "Cebraspe",
+      "como": "Afirma que só cabe em juízo ou que peritos podem ser acareados sempre. Cabe também no inquérito; peritos, em regra, não."
+    },
+    {
+      "ponto": "Acareação por precatória (art. 230)",
+      "banca": "AOCP",
+      "como": "Testemunha ausente: dá-se ciência da divergência à presente e, se persistir, expede-se precatória, sem demora prejudicial."
+    },
+    {
+      "ponto": "Juntada de documentos (art. 231)",
+      "banca": "Ambas",
+      "como": "Podem ser juntados em qualquer fase. A banca limita à instrução ou à fase de defesa."
+    },
+    {
+      "ponto": "Cartas particulares (art. 233)",
+      "banca": "Ambas",
+      "como": "Interceptadas ou obtidas por meio criminoso: inadmissíveis. O destinatário pode exibir a carta para defender seu direito."
+    },
+    {
+      "ponto": "Vício x falsidade",
+      "banca": "Cebraspe",
+      "como": "Falsidade exige dolo; vício é irregularidade. Falsidade material x ideológica."
+    },
+    {
+      "ponto": "Súmula 74 do STJ",
+      "banca": "Ambas",
+      "como": "A menoridade penal exige documento hábil. A banca diz que pode ser provada por testemunha."
+    },
+    {
+      "ponto": "Conceito de indício (art. 239)",
+      "banca": "AOCP",
+      "como": "Transcrição do artigo com lacunas: circunstância conhecida e provada, relação com o fato, por indução. A pegadinha troca indução por dedução."
+    },
+    {
+      "ponto": "Indício x presunção legal",
+      "banca": "Cebraspe",
+      "como": "A presunção dispensa a prova do fato presumido, mas não a do fato gerador. A banca diz que a presunção dispensa qualquer prova."
+    },
+    {
+      "ponto": "Foto de documento e prova indiciária",
+      "banca": "AOCP",
+      "como": "Fotografia autenticada vale como original (art. 232). Vários indícios concordantes podem formar prova indiciária."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Vítima de roubo é colocada diante de uma única foto de suspeito e o reconhece. Esse reconhecimento sustenta condenação?",
+      "v": "Não. Reconhecimento fotográfico viciado, sem alinhamento, é inválido e não pode servir de base nem para condenar."
+    },
+    {
+      "f": "Art. 226, I: o que deve fazer, primeiro, quem vai reconhecer?",
+      "v": "[[Descrever]] a pessoa que deve ser reconhecida."
+    },
+    {
+      "f": "Art. 226, II: com quem o suspeito deve ser colocado?",
+      "v": "Ao lado de outras pessoas que tenham qualquer [[semelhança]] com ele, se possível."
+    },
+    {
+      "f": "Quantas testemunhas presenciais assinam o auto de reconhecimento, além da autoridade e do reconhecedor?",
+      "v": "[[Duas]] testemunhas presenciais (art. 226, IV)."
+    },
+    {
+      "f": "Reconhecimento sigiloso (art. 226, III) vale na instrução e no júri?",
+      "v": "Não. O parágrafo único do art. 226 afasta o inciso III na instrução criminal e no plenário."
+    },
+    {
+      "f": "Por que o art. 226, III, não se aplica ao reconhecimento de coisas?",
+      "v": "Incompatibilidade lógica: objeto não intimida ninguém (art. 227, no que for aplicável)."
+    },
+    {
+      "f": "Duas vítimas vão reconhecer o mesmo suspeito. Como deve ser feito?",
+      "v": "Cada uma faz a prova em separado, sem comunicação entre elas (art. 228)."
+    },
+    {
+      "f": "Reconhecimento fotográfico: prova suficiente para condenar se confirmado em juízo?",
+      "v": "Não. É etapa antecedente do reconhecimento pessoal (STJ)."
+    },
+    {
+      "f": "Reconhecimento fonográfico x perícia de locutor?",
+      "v": "Fonográfico: a vítima reconhece a voz. Perícia de locutor: perito compara vozes."
+    },
+    {
+      "f": "O investigado pode ser obrigado a fornecer voz para o reconhecimento fonográfico?",
+      "v": "Não, em respeito ao nemo tenetur se detegere."
+    },
+    {
+      "f": "Tema 1.258/STJ: o reconhecimento pessoal repetido em juízo, com todo o rito, corrige o ato viciado do inquérito?",
+      "v": "Não. O reconhecimento é prova irrepetível; o primeiro ato falho contamina a memória (tese conforme o material; confira)."
+    },
+    {
+      "f": "Tema 1.258/STJ: reconhecimento inválido pode embasar decretação de preventiva ou pronúncia?",
+      "v": "Não. Não serve de lastro nem para condenação nem para decisões de menor rigor, como preventiva, denúncia e pronúncia."
+    },
+    {
+      "f": "Tema 1.258/STJ: reconhecimento válido, mas contradito por geolocalização do celular do acusado a 40 km do local. Basta para condenar?",
+      "v": "Não. O reconhecimento válido precisa ser congruente com as demais provas; havendo contradição, prevalece a dúvida."
+    },
+    {
+      "f": "Tema 1.258/STJ: depoente já conhecia o acusado de vista. O rito do art. 226 é obrigatório?",
+      "v": "Não. É desnecessário quando não se trata de apontar um desconhecido pela memória visual."
+    },
+    {
+      "f": "Reconhecimento pessoal: o suspeito pode ser colocado ao lado de pessoas totalmente diferentes?",
+      "v": "Não. Deve haver semelhança física (STJ, Inf. 806/2024; confira)."
+    },
+    {
+      "f": "A vítima individualiza o assaltante com riqueza de detalhes. O art. 226 precisa ser instaurado?",
+      "v": "Não necessariamente: o rito é para quando houver necessidade (dúvida sobre a identidade)."
+    },
+    {
+      "f": "Acareação: quais as cinco combinações do art. 229?",
+      "v": "Acusado x acusado; acusado x testemunha; testemunha x testemunha; acusado ou testemunha x ofendido; ofendido x ofendido."
+    },
+    {
+      "f": "Acareação é possível na fase de inquérito policial?",
+      "v": "Sim. O CPP fala em 'acusados', mas a acareação pode ocorrer na investigação e no processo."
+    },
+    {
+      "f": "Os peritos podem ser acareados?",
+      "v": "Em regra, não. O STJ já admitiu em caso de suspeita de perícia deliberadamente falsa."
+    },
+    {
+      "f": "Testemunha ausente diverge da presente. Qual o procedimento do art. 230?",
+      "v": "Dá-se ciência dos pontos de divergência à presente, consigna-se o que explicar; persistindo, expede-se precatória, se não houver demora prejudicial."
+    },
+    {
+      "f": "Em que fase as partes podem juntar documentos?",
+      "v": "Em [[qualquer fase]] do processo, salvo os casos expressos em lei (art. 231)."
+    },
+    {
+      "f": "Carta particular furtada pela vítima do acusado é juntada aos autos. É admissível?",
+      "v": "Não. Cartas obtidas por meios criminosos são inadmissíveis (art. 233)."
+    },
+    {
+      "f": "Quem pode exibir a carta em juízo sem consentimento do signatário?",
+      "v": "O destinatário, para a defesa de seu direito (art. 233, parágrafo único)."
+    },
+    {
+      "f": "Fotografia autenticada de documento: qual valor?",
+      "v": "O mesmo do original (art. 232, parágrafo único)."
+    },
+    {
+      "f": "O juiz pode determinar a juntada de documento sem requerimento das partes?",
+      "v": "Sim, se tiver notícia de documento relevante para a acusação ou a defesa (art. 234)."
+    },
+    {
+      "f": "Vício x falsidade do documento?",
+      "v": "Vício é irregularidade sem dolo (extrínseco ou intrínseco); falsidade é adulteração ou criação dolosa (material ou ideológica)."
+    },
+    {
+      "f": "Falsidade material x ideológica?",
+      "v": "Material: documento criado ou alterado. Ideológica: conteúdo falso, em documento materialmente verdadeiro."
+    },
+    {
+      "f": "Qual incidente do CPP trata da arguição de falsidade documental?",
+      "v": "O incidente de falsidade do art. [[145]]."
+    },
+    {
+      "f": "Réu alega ter 19 anos e duas testemunhas confirmam. Basta para reconhecer a menoridade?",
+      "v": "Não. Súmula 74 do STJ: exige documento hábil."
+    },
+    {
+      "f": "Instrumento público prova o quê?",
+      "v": "Os fatos ocorridos na presença da autoridade, as declarações de vontade feitas diante dela e os atos nele documentados."
+    },
+    {
+      "f": "Instrumento particular assinado pelas partes e duas testemunhas: eficácia contra terceiros?",
+      "v": "Prova as obrigações entre as partes, mas a eficácia não alcança terceiros."
+    },
+    {
+      "f": "Art. 239: indício é a circunstância ___ e provada que, por ___, leva a concluir outra circunstância.",
+      "v": "[[Conhecida]]; [[indução]] (não dedução)."
+    },
+    {
+      "f": "O indício prova diretamente o fato discutido?",
+      "v": "Não. Prova outro fato, relacionado, do qual se induz a conclusão."
+    },
+    {
+      "f": "Presunção legal: o que dispensa e o que não dispensa provar?",
+      "v": "Dispensa provar o fato presumido; não dispensa provar o fato que gera a presunção."
+    },
+    {
+      "f": "Vítima de estupro de vulnerável: a idade menor de 14 anos precisa ser provada?",
+      "v": "Sim. A presunção dispensa provar a incapacidade de consentir, mas a idade (fato gerador) deve ser comprovada."
+    },
+    {
+      "f": "Indício do art. 239 x 'indícios suficientes de autoria' na pronúncia e na denúncia?",
+      "v": "O primeiro é prova indireta por indução; o segundo é prova semiplena, juízo de probabilidade."
+    },
+    {
+      "f": "O que o auto de reconhecimento deve ser, quanto ao detalhamento?",
+      "v": "Pormenorizado (art. 226, IV)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em inquérito por roubo, a autoridade policial exibiu à vítima, em seu celular, uma única fotografia do suspeito, colhida de rede social, e perguntou se ele era o assaltante. A vítima confirmou, e o reconhecimento foi reproduzido em juízo, sem alinhamento de pessoas. Nessa situação, o reconhecimento é válido e suficiente, por si só, para fundamentar a condenação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A exibição de foto única viola o art. 226 do CPP e, para o STJ, o reconhecimento fotográfico é mera etapa antecedente do pessoal; mesmo confirmado em juízo, não sustenta condenação. A repetição em juízo não convalida o vício inicial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o art. 226 do CPP, o reconhecimento de pessoa deve ser precedido de descrição, feita por quem vai reconhecer, da pessoa a ser reconhecida.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o inciso I do art. 226: o reconhecedor é convidado a descrever a pessoa que deve ser reconhecida, antes de apontá-la."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O auto de reconhecimento de pessoa deve ser subscrito pela autoridade, pelo reconhecedor e por uma testemunha presencial.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 226, IV, exige duas testemunhas presenciais, e não uma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A providência de impedir que o reconhecido veja o reconhecedor, prevista no art. 226, III, do CPP, aplica-se também à instrução criminal e ao plenário do júri.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O parágrafo único do art. 226 afasta expressamente o inciso III na fase de instrução criminal e em plenário de julgamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se duas vítimas forem chamadas a reconhecer o mesmo suspeito, cada uma deverá fazê-lo em separado, evitando-se qualquer comunicação entre elas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a regra do art. 228, que preserva a independência da memória de cada reconhecedor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo a orientação do STJ sobre o reconhecimento de pessoas (Tema 1.258, conforme o material de estudo), um reconhecimento inicialmente viciado pode ser plenamente sanado se repetido em juízo com observância integral do art. 226 do CPP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A tese é de que o reconhecimento é prova irrepetível: o ato inicial falho contamina a memória do reconhecedor e a repetição posterior, mesmo correta, não sana o vício. Confira o acórdão antes de citar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "João, que conhece Carlos há anos por serem vizinhos, afirma em delegacia que viu Carlos praticar o furto. Para essa identificação ter valor, a autoridade deve necessariamente observar todas as etapas formais do art. 226 do CPP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O rito do art. 226 serve para apontar pessoa desconhecida pela memória visual; quando o depoente já conhecia o autor, é desnecessário (tese 3.6 do Tema 1.258, conforme o material)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "É lícita a realização de acareação entre uma testemunha e a pessoa ofendida, sempre que divergirem em suas declarações sobre fatos ou circunstâncias relevantes.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 229 do CPP admite acareação entre acusado ou testemunha e o ofendido, desde que a divergência recaia em fatos ou circunstâncias relevantes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Por estar prevista no capítulo das provas do processo judicial, a acareação só pode ser realizada depois de recebida a denúncia.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A acareação pode ocorrer também na investigação policial. A referência a 'acusados' no art. 229 não restringe o ato à fase judicial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em regra, os peritos não estão sujeitos à acareação, pois não depõem sobre fatos, mas apresentam laudo técnico.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Os peritos, em regra, não são acareados. O STJ admitiu exceção apenas para casos de suspeita de falsa perícia deliberada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Sendo apresentada carta particular obtida por meio criminoso, o juiz poderá admiti-la como prova se a considerar relevante para a descoberta da verdade real.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 233 do CPP veda a admissão em juízo de cartas particulares interceptadas ou obtidas por meios criminosos. A relevância não afasta a vedação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em processo por estelionato, o réu, destinatário de uma carta particular que comprova sua boa-fé, pode exibi-la em juízo para defesa de seu direito, ainda que sem o consentimento do signatário.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 233, parágrafo único, autoriza o destinatário a exibir a carta em juízo para defender seu direito, independentemente do consentimento de quem a assinou."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para fins penais, a menoridade do réu pode ser comprovada por qualquer meio idôneo de prova, inclusive testemunhal, em razão do princípio do livre convencimento motivado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 74 do STJ exige documento hábil para a prova da menoridade, que constitui exceção ao livre convencimento (prova tarifada)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Indício é a circunstância conhecida e provada que, tendo relação com o fato, autoriza, por indução, concluir a existência de outra circunstância.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 239 do CPP."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o reconhecimento de pessoas e coisas no CPP, é correto afirmar que",
+      "alternativas": [
+        "A) o reconhecimento fotográfico, desde que confirmado em juízo, é prova suficiente e autônoma para a condenação.",
+        "B) a pessoa a ser reconhecida deve ser colocada, se possível, ao lado de outras que tenham qualquer semelhança com ela.",
+        "C) o auto de reconhecimento deve ser subscrito apenas pela autoridade e pelo reconhecedor.",
+        "D) a cautela de impedir que o reconhecido veja o reconhecedor é obrigatória também em plenário do júri.",
+        "E) no reconhecimento de coisas, não se aplica nenhuma das cautelas previstas para o reconhecimento de pessoas."
+      ],
+      "gabarito": "B",
+      "comentario": "A letra B reproduz o art. 226, II. A) errada: foto é etapa antecedente e não sustenta condenação. C) errada: exige duas testemunhas presenciais. D) errada: o parágrafo único do art. 226 afasta o inciso III na instrução e no plenário. E) errada: o art. 227 manda aplicar as cautelas, no que couber."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a acareação, é correto afirmar que",
+      "alternativas": [
+        "A) só pode ser realizada entre testemunhas.",
+        "B) só pode ser realizada na fase judicial.",
+        "C) é admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e o ofendido, e entre ofendidos, quando divergirem sobre fatos relevantes.",
+        "D) os peritos devem sempre ser acareados quando houver divergência entre laudos.",
+        "E) a acareação dispensa que os acareados sejam reperguntados."
+      ],
+      "gabarito": "C",
+      "comentario": "A letra C traz o rol do art. 229. A) errada: o rol é mais amplo. B) errada: cabe também na investigação. D) errada: em regra peritos não são acareados. E) errada: o parágrafo único do art. 229 manda reperguntar os acareados e reduzir o ato a termo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "De acordo com o CPP, quanto à prova documental, assinale a alternativa correta.",
+      "alternativas": [
+        "A) As partes só podem apresentar documentos na fase de instrução.",
+        "B) O juiz não pode determinar, de ofício, a juntada de documento aos autos.",
+        "C) Cartas particulares obtidas por meio criminoso podem ser admitidas se o juiz as considerar relevantes.",
+        "D) Salvo os casos expressos em lei, as partes poderão apresentar documentos em qualquer fase do processo.",
+        "E) A fotografia do documento, ainda que autenticada, nunca tem o mesmo valor do original."
+      ],
+      "gabarito": "D",
+      "comentario": "A letra D é o art. 231. A) errada: não há essa limitação. B) errada: o art. 234 autoriza o juiz a providenciar a juntada de ofício. C) errada: o art. 233 as veda. E) errada: o art. 232, parágrafo único, equipara a fotografia autenticada ao original."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à prova da menoridade do réu no processo penal, é correto afirmar que",
+      "alternativas": [
+        "A) pode ser feita por testemunhas idôneas, quando não houver documento.",
+        "B) requer prova por documento hábil, segundo a Súmula 74 do STJ.",
+        "C) pode ser presumida pela aparência física do réu.",
+        "D) dispensa prova quando o réu a confessa.",
+        "E) é regida pelo livre convencimento motivado, sem restrição de meios."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 74 do STJ exige documento hábil, hipótese de prova tarifada. As demais alternativas admitem outros meios (testemunha, aparência, confissão, livre convencimento), o que a súmula não permite."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a distinção entre vício e falsidade dos documentos, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O vício exige dolo; a falsidade, não.",
+        "B) A falsidade material é a que atinge o conteúdo do documento verdadeiro.",
+        "C) A falsidade ideológica é aquela em que o documento é fabricado ou adulterado materialmente.",
+        "D) O vício pode ser extrínseco ou intrínseco; a falsidade exige alteração ou criação dolosa do documento.",
+        "E) Alegada a falsidade, aplica-se o incidente do art. 530 do CPP."
+      ],
+      "gabarito": "D",
+      "comentario": "D) correta: o vício é irregularidade, sem dolo, e a falsidade é dolosa. A) está invertida. B) e C) trocam os conceitos: material é criação ou alteração; ideológica é falsidade de conteúdo. E) errada: o incidente de falsidade documental está no art. 145 do CPP."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "De acordo com o art. 239 do CPP, considera-se indício",
+      "alternativas": [
+        "A) a circunstância suspeita, ainda que não provada, que leve à ideia de autoria.",
+        "B) a circunstância conhecida e provada que, tendo relação com o fato, autorize, por indução, concluir-se a existência de outra ou outras circunstâncias.",
+        "C) o elemento probatório que prova diretamente o fato discutido.",
+        "D) o testemunho de quem não presenciou o fato.",
+        "E) a confissão extrajudicial não confirmada em juízo."
+      ],
+      "gabarito": "B",
+      "comentario": "A) errada: a circunstância deve ser conhecida e provada. C) errada: o indício prova outro fato, de que se induz o fato discutido. D) e E) não correspondem ao conceito legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre presunções e indícios no processo penal, é correto afirmar que",
+      "alternativas": [
+        "A) a presunção legal dispensa a prova do fato que a gera.",
+        "B) a presunção relativa não admite prova em contrário.",
+        "C) a presunção legal dispensa a prova do fato presumido, mas não a do fato que a gera.",
+        "D) o indício é sempre prova plena, bastante para a condenação.",
+        "E) o indício e a presunção legal são conceitos idênticos."
+      ],
+      "gabarito": "C",
+      "comentario": "A presunção dispensa provar o fato presumido, mas o fato gerador precisa ser comprovado. A) errada, pois o fato gerador deve ser provado. B) errada: é a absoluta que não admite prova em contrário. D) errada: o indício isolado é prova frágil. E) errada: indício decorre de raciocínio lógico; presunção legal decorre da lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao reconhecimento de pessoas, segundo o entendimento do STJ, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A vítima que individualiza o agente com riqueza de detalhes sempre precisa ser submetida ao procedimento do art. 226.",
+        "B) A semelhança física entre o suspeito e os demais apresentados é dispensável, por ser mera formalidade.",
+        "C) O reconhecimento fonográfico é vedado pela jurisprudência, por não constar do CPP.",
+        "D) O reconhecimento por voz, feito em delegacia sem qualquer cautela, tem plena força probatória.",
+        "E) O reconhecimento fotográfico deve seguir o rito do art. 226, mas não pode ser prova na ação penal, funcionando como etapa antecedente do reconhecimento pessoal."
+      ],
+      "gabarito": "E",
+      "comentario": "A) errada: o procedimento só é necessário quando há dúvida sobre o autor. B) errada: o STJ exige semelhança física. C) errada: o reconhecimento fonográfico é admitido, com observância do rito. D) errada: sem cautelas e sem confronto técnico, não tem valor para condenar (HC 461.709/SP). E) correta, conforme AgRg no AREsp 2.393.857/SP."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FCC",
+      "ano": "2011",
+      "cargo": "Promotor de Justiça (MP CE)",
+      "tipo": "me",
+      "enunciado": "A circunstância conhecida e provada, que, tendo relação com o fato, autorize, por indução, concluir-se a existência de outra ou outras circunstâncias, no âmbito do processo penal,",
+      "alternativas": [
+        "A) serve como elemento formador de convicção do Promotor de Justiça em matéria de Tribunal do Júri.",
+        "B) tem expressa disposição no Título II do Código de Processo Penal que trata do inquérito policial e a prevê como consideração à autoridade policial no âmbito meramente investigativo.",
+        "C) não tem qualquer valor legal por vedar a Constituição Federal qualquer espécie de presunção por ofensa ao princípio do contraditório.",
+        "D) considera-se indício e é um dos meios de prova.",
+        "E) é expressão legal do princípio acusatório no processo penal."
+      ],
+      "gabarito": "D",
+      "comentario": "A descrição é o art. 239 do CPP, que define indício, tratado no Título VII (Da Prova), e não no do inquérito. O indício é meio de prova indireto, que também pode formar a convicção do julgador. Por isso a letra D é a que traduz o conceito, e as demais atribuem ao indício natureza ou localização que a lei não lhe dá."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Médico Legista (PC SP)",
+      "tipo": "me",
+      "enunciado": "Segundo o Código de Processo Penal, a circunstância conhecida e provada que, tendo relação com o fato, autorize, por indução, concluir-se a existência de outra ou outras circunstâncias, denomina-se",
+      "alternativas": [
+        "A) elemento probante.",
+        "B) perícia.",
+        "C) laudo.",
+        "D) prova.",
+        "E) indício."
+      ],
+      "gabarito": "E",
+      "comentario": "É a definição literal do art. 239 do CPP. Perícia e laudo são meios técnicos e prova é o gênero; o termo próprio para a circunstância provada de que se induz outra é indício."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Investigador de Polícia (PC SP)",
+      "tipo": "me",
+      "enunciado": "O Código de Processo Penal considera, entre outros, como meios de prova:",
+      "alternativas": [
+        "A) reconhecimento de coisas; investigação policial; inquirição de testemunha; retrato falado.",
+        "B) busca e apreensão; retrato falado; interrogatório do acusado; confissão.",
+        "C) reconhecimento de pessoas; reconhecimento de coisas; confissão; acareação.",
+        "D) interrogatório do acusado; retrato falado; reconhecimento de pessoas; acareação.",
+        "E) investigação policial; interrogatório do acusado; confissão; acareação."
+      ],
+      "gabarito": "C",
+      "comentario": "O Título VII do CPP trata, entre outros, do interrogatório, da confissão, do reconhecimento de pessoas e coisas e da acareação. Investigação policial e retrato falado não são meios de prova nominados nesse título, o que elimina as demais letras."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Agente de Promotoria (MP ES)",
+      "tipo": "me",
+      "enunciado": "A acareação, no CPP, é admitida para resolver divergência entre as versões apresentadas, e pode ser realizada entre",
+      "alternativas": [
+        "A) acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas.",
+        "B) acusado e a pessoa ofendida, e entre testemunhas, apenas.",
+        "C) pessoas ofendidas e testemunhas, apenas.",
+        "D) testemunhas, apenas.",
+        "E) acusados, apenas."
+      ],
+      "gabarito": "A",
+      "comentario": "A letra A reproduz o rol completo do art. 229. As demais restringem as combinações, o que contraria a lei: o dispositivo admite cinco hipóteses, sempre que a divergência recair em fatos ou circunstâncias relevantes."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Policial Legislativo II (AL TO)",
+      "tipo": "me",
+      "enunciado": "No curso de uma persecução penal deflagrada para apurar um suposto crime de roubo circunstanciado pelo emprego de arma de fogo, procedeu-se à oitiva, em juízo, de João e Maria (vítimas), de José (testemunha de acusação), de Joana (testemunha de defesa), passando-se, na sequência, ao interrogatório do acusado Otávio. O juiz verificou, então, que algumas das pessoas ouvidas divergiram, em suas declarações, sobre fatos e circunstâncias relevantes. Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que a acareação poderá ser realizada entre",
+      "alternativas": [
+        "A) acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas, apenas.",
+        "B) testemunhas, entre testemunha e a pessoa ofendida, e entre as pessoas ofendidas, apenas.",
+        "C) acusado e testemunha, entre testemunhas, entre acusado ou testemunha, apenas.",
+        "D) testemunhas, entre testemunha e a pessoa ofendida, apenas.",
+        "E) testemunhas, apenas."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 229 admite acareação entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e ofendido, e entre ofendidos. A letra A é a que reúne essas hipóteses, e as demais suprimem alguma delas. No caso, havia divergência entre vítimas, testemunhas e o acusado, o que permitia todas essas combinações."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Delegado de Polícia Substituto (PC SC)",
+      "tipo": "me",
+      "enunciado": "A estrutura de garantias constitucionais organizada para manter firme o axioma Nulla poena sine probatione exige dos Poderes Públicos, sobretudo do Poder Judiciário, do Ministério Público e dos organismos policiais, a observância na busca, aquisição, proposição e avaliação dos elementos probatórios. Nesse compasso, a fim de evitar erros judiciários que levem à condenação de pessoas inocentes, impedir o incremento da seletividade penal e do racismo estrutural, o Conselho Nacional de Justiça, por meio da Resolução nº 484, de 19 de dezembro de 2022, estabeleceu diretrizes para a realização e avaliação do reconhecimento de pessoas em inquéritos policiais, procedimentos de investigação e processos criminais, nos termos do Art. 226 do Código de Processo Penal. A respeito da prova no Processo Penal, considerando as disposições do Código de Processo Penal, da Constituição Federal de 1988, das leis processuais penais, e da Jurisprudência recente do Superior Tribunal de Justiça e do Supremo Tribunal Federal, analise as afirmativas a seguir e assinale V para a verdadeira e F para a falsa. ( ) O reconhecimento fotográfico pode ser considerado um meio de prova irritual, pois colhida sem a observância dos elementos ou modelos previstos em lei. ( ) A confissão é um meio de prova retratável e divisível. ( ) O reconhecimento de pessoas, por sua natureza, consiste em prova irrepetível. As afirmativas são, respectivamente,",
+      "alternativas": [
+        "A) V – V – V.",
+        "B) F – F – V.",
+        "C) V – F – V.",
+        "D) V – V – F.",
+        "E) F – V – V."
+      ],
+      "gabarito": "E",
+      "comentario": "O primeiro item é falso na visão adotada pela banca, pois o reconhecimento fotográfico não é tratado como prova irritual, e sim como etapa que deve seguir o rito do art. 226. A confissão é, de fato, divisível e retratável (art. 200 do CPP). Já a irrepetibilidade do reconhecimento é a tese do STJ. Logo: F, V, V."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Juiz Substituto (TJ ES)",
+      "tipo": "me",
+      "enunciado": "Relativamente às regras e aos princípios que regem a atividade probatória do juiz no processo penal, é correto afirmar que o juiz:",
+      "alternativas": [
+        "A) poderá, quando julgar necessário, ouvir outras testemunhas, além das indicadas pelas partes, bem como as pessoas a que as testemunhas se referirem;",
+        "B) não poderá determinar o segredo de justiça em relação aos dados e depoimento do ofendido para evitar sua exposição nos meios de comunicação;",
+        "C) não poderá de ofício proceder a novo interrogatório do acusado durante a instrução criminal;",
+        "D) não poderá determinar a acareação entre testemunha e a pessoa ofendida, quando estas divergirem em suas declarações sobre fatos relevantes;",
+        "E) poderá determinar de ofício, após a prolação da sentença, diligência não requerida pelas partes para dirimir dúvida sobre ponto relevante."
+      ],
+      "gabarito": "A",
+      "comentario": "O juiz pode, supletivamente, ouvir testemunhas referidas (art. 209, caput e § 1º). A letra D é falsa: o art. 229 admite acareação entre testemunha e ofendido, e o juiz pode determiná-la. As demais também contrariam o CPP (segredo de justiça e novo interrogatório de ofício são possíveis; a diligência de ofício cabe antes da sentença, não depois)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Conciliador (TJ BA)",
+      "tipo": "me",
+      "enunciado": "João, vítima de extorsão, compareceu à Delegacia de Polícia, objetivando registrar o ocorrido. Em sede policial, o ofendido foi convidado a descrever a pessoa que praticou o crime. Em seguida, o delegado de polícia lhe apresentou, conjuntamente, cinco fotografias de pessoas com semelhanças físicas, tendo a vítima reconhecido Tício, autor do delito. Nesse cenário, considerando as disposições do Código de Processo Penal e a jurisprudência dominante dos Tribunais Superiores, é correto afirmar que o reconhecimento fotográfico:",
+      "alternativas": [
+        "A) poderá ser utilizado como elemento de prova em uma sentença condenatória, considerando que a inobservância das normas legais sobre o reconhecimento de pessoas e coisas gera mera irregularidade;",
+        "B) poderá ser utilizado como elemento de prova em uma sentença condenatória, considerando a observância das normas legais sobre o reconhecimento de pessoas e coisas;",
+        "C) não poderá ser utilizado como elemento de prova em uma sentença condenatória, considerando que este é expressamente proscrito pela legislação processual;",
+        "D) não poderá ser utilizado como elemento de prova em uma sentença condenatória, porquanto este é mera etapa antecedente de um reconhecimento pessoal;",
+        "E) poderá ser utilizado como elemento de prova em uma sentença condenatória, desde que o reconhecimento fotográfico seja repetido em juízo."
+      ],
+      "gabarito": "D",
+      "comentario": "Ainda que o rito tenha sido observado, o STJ entende que o reconhecimento fotográfico é etapa antecedente do pessoal e não pode, sozinho, embasar condenação, mesmo se confirmado em juízo. Não é vedado pela lei (C), e a inobservância do art. 226 não é mera irregularidade (A)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Oficial de Justiça (TJ RN)",
+      "tipo": "me",
+      "enunciado": "Marcos, após ser capturado em flagrante, é denunciado pela suposta prática do crime de roubo. Em juízo, no bojo da audiência de instrução e julgamento, após a vítima prestar as suas declarações – na ausência do réu –, o Ministério Público requereu que se procedesse ao reconhecimento de pessoas. Nesse cenário, considerando as disposições do Código de Processo Penal e a jurisprudência dominante dos Tribunais Superiores, é correto afirmar que a vítima:",
+      "alternativas": [
+        "A) será instada a descrever o acusado. Em seguida, o juiz apresentará o réu presencialmente, ao lado, se possível, de outras pessoas com semelhanças físicas, convidando a ofendida a apontar o responsável pela prática delitiva. A inobservância desse procedimento somente gerará a imprestabilidade da prova se restar demonstrado o prejuízo concreto à defesa;",
+        "B) será instada a descrever o acusado. Em seguida, o juiz apresentará o réu presencialmente, ao lado, se possível, de outras pessoas com semelhanças físicas, convidando a ofendida a apontar o responsável pela prática delitiva. A inobservância desse procedimento gerará a imprestabilidade da prova;",
+        "C) será instada a descrever o acusado. Em seguida, o juiz apresentará o réu presencialmente, ao lado, se possível, de outras pessoas com semelhanças físicas, convidando a ofendida a apontar o responsável pela prática delitiva. A inobservância desse procedimento ensejará a nulidade do processo;",
+        "D) será instada a descrever o acusado. Em seguida, o juiz apresentará um álbum de fotografias à ofendida, para que esta verifique se reconhece ou não o acusado dentre as pessoas cujas fotos estão inseridas no livro fotográfico;",
+        "E) será instada a descrever o acusado. Em seguida, o juiz apresentará o réu presencialmente e perguntará à ofendida se o reconhece."
+      ],
+      "gabarito": "B",
+      "comentario": "O rito do art. 226 vale também em juízo: descrição, alinhamento com semelhantes e indicação. A jurisprudência atual do STJ afirma que a inobservância torna a prova imprestável, sem exigir demonstração de prejuízo (A). Não gera nulidade de todo o processo (C), e álbum de fotos ou apresentação isolada do réu (D e E) são justamente práticas viciadas."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Promotor (MP ES)",
+      "tipo": "me",
+      "enunciado": "X, funcionário público, foi denunciado por prevaricação. Durante o curso da instrução processual, recebe uma carta confidencial de Y, suposta vítima do crime, que comprova sua inocência. X junta aos autos o referido documento, que deverá ser considerado:",
+      "alternativas": [
+        "A) prova ilícita, tendo em vista que o sigilo de correspondência é inviolável nos termos da Constituição Federal.",
+        "B) prova ilícita, porque fere o princípio do contraditório.",
+        "C) prova lícita, apesar de violar o princípio do contraditório.",
+        "D) prova lícita, tendo em vista que não viola normas constitucionais ou legais.",
+        "E) prova ilícita porque sua utilização fere o princípio constitucional que garante privacidade à vida privada da vítima do crime de prevaricação."
+      ],
+      "gabarito": "D",
+      "comentario": "X é o destinatário da carta. O art. 233, parágrafo único, do CPP permite ao destinatário exibi-la em juízo para defender seu direito, sem consentimento do signatário, e a carta não foi obtida por meio criminoso. A prova, portanto, é lícita, e a juntada observa o art. 231."
+    }
+  ],
+  "lei": []
+}

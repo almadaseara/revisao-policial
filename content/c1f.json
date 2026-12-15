@@ -1,0 +1,898 @@
+{
+ "id": "c1f",
+ "titulo": "Arquivamento do inquérito, coisa julgada, valor probatório e poderes investigatórios do MP",
+ "resumo": [
+  {
+   "titulo": "A. Quem arquiva o inquérito e como se controla o arquivamento",
+   "texto": [
+    "O arquivamento do inquérito é pedido e decidido pelo **Ministério Público**. O delegado pode sugerir o arquivamento, mas não pode determiná-lo (art. 17). Essa separação de papéis é a primeira coisa a fixar, porque boa parte das questões testa quem é competente para cada ato.",
+    "Pela redação do art. 28 do CPP, dada pela Lei 13.964/2019, o órgão do Ministério Público, ordenado o arquivamento, comunica a vítima, o investigado e a autoridade policial e encaminha os autos à instância de revisão ministerial para fins de homologação, na forma da lei. A **vítima pode pedir revisão em 30 dias**, contados do recebimento da comunicação (§ 1º). O delegado não tem legitimidade para provocar essa revisão.",
+    "O modelo mudou ao longo do tempo. Antes da reforma, o juiz decidia o pedido e, havendo discordância, remetia ao procurador-geral. Nas ADIs 6.298, 6.299, 6.300 e 6.305, o STF deu interpretação conforme ao art. 28: o membro do MP submete sua manifestação ao juiz competente e comunica vítima, investigado e polícia, podendo encaminhar os autos ao PGJ ou à instância de revisão; além da vítima, o juiz pode provocar a revisão em caso de patente ilegalidade ou teratologia. O juiz não arquiva o inquérito por iniciativa própria."
+   ],
+   "lei": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.\nArt. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial.",
+   "itens": [
+    "Quem arquiva: o [[Ministério Público]], e não o delegado (art. 17).",
+    "Comunicação obrigatória do arquivamento à [[vítima, ao investigado e à autoridade policial]].",
+    "Revisão pela vítima: prazo de [[30 dias]] a contar do recebimento da comunicação.",
+    "O delegado [[não tem legitimidade]] para submeter o arquivamento à revisão.",
+    "STF (ADIs [[6.298, 6.299, 6.300 e 6.305]]): o MP submete a manifestação ao juiz, que pode provocar a revisão só em caso de ilegalidade ou teratologia.",
+    "O juiz [[não arquiva]] o inquérito por iniciativa própria."
+   ],
+   "exemplo": "Promotor pede o arquivamento de um IP por estelionato e comunica a vítima. A vítima tem 30 dias para pedir a revisão à instância superior do MP. Se não o fizer, o arquivamento prevalece.",
+   "juris": [
+    {
+     "t": "STF, Súmula 524: arquivado o inquérito a requerimento do promotor, a ação penal só pode ser iniciada com novas provas.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Não diga que o delegado arquiva. Também não diga que o juiz arquiva sozinho. A vítima não recorre; ela pede revisão ministerial. A pegadinha é trocar ‘revisão’ por ‘recurso’ ou ‘queixa’."
+  },
+  {
+   "titulo": "B. Arquivamento implícito, arquivamento indireto e trancamento",
+   "texto": [
+    "O **arquivamento implícito** ocorre quando o MP deixa de denunciar algum crime ou algum investigado sem justificar. O STF não aceita essa figura. Ele entende que, em ação pública, a decisão de não processar precisa ser expressa, e por isso o MP pode aditar a denúncia depois para incluir quem foi omitido.",
+    "O **arquivamento indireto** acontece quando o promotor se declara sem atribuição para o caso, e o juiz discorda. Nesse caso, a questão sobe ao órgão superior do MP. Já o **trancamento** do inquérito é feito por habeas corpus, quando falta justa causa evidente, há atipicidade, extinção da punibilidade ou ilegalidade flagrante.",
+    "Quando o investigado é indiciado em inquérito sem base, a via é o habeas corpus, e não recurso administrativo. A questão de competência para julgar esse HC depende do tribunal que tem jurisdição sobre a autoridade coatora."
+   ],
+   "lei": "",
+   "itens": [
+    "Arquivamento implícito: [[não aceito pelo STF]].",
+    "Aditamento posterior da denúncia para incluir o investigado omitido: [[possível]].",
+    "Arquivamento indireto: o promotor [[se declara sem atribuição]] e o juiz discorda.",
+    "Trancamento do IP por HC: falta de [[justa causa]], atipicidade, extinção da punibilidade ou ilegalidade flagrante.",
+    "Impetração de HC contra indiciamento sem base: via de [[habeas corpus]], não recurso administrativo.",
+    "Arquivamento implícito de [[investigado]] não justificado não impede nova denúncia."
+   ],
+   "exemplo": "O MP denuncia dois dos três investigados e nada diz sobre o terceiro. Não houve arquivamento implícito aceito: o MP pode aditar a denúncia para incluir o terceiro.",
+   "juris": [
+    {
+     "t": "STF, HC 104.356: é incabível a figura do arquivamento implícito, devendo o pedido de arquivamento ser formulado expressamente.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Arquivamento implícito é um conceito que a banca usa como distrator. Se a alternativa disser que ele é aceito, ela está errada."
+  },
+  {
+   "titulo": "C. Coisa julgada material e reabertura das investigações",
+   "texto": [
+    "Em regra, o arquivamento do inquérito **não faz coisa julgada material**: ele pode ser reaberto se surgirem provas novas, nos termos da Súmula 524 do STF e do art. 18 do CPP. Essa é a regra básica que a banca quer ver aplicada.",
+    "Há exceções. O arquivamento por **atipicidade da conduta** não pode ser reaberto, porque a irrelevância penal do fato é decidida de forma definitiva. O arquivamento que reconhece a **extinção da punibilidade** também não é reaberto, e a doutrina entende que a exceção é a morte do agente comprovada por certidão de óbito falsa, caso em que as investigações podem ser retomadas.",
+    "O tema mais disputado é o arquivamento por **excludente de ilicitude ou de culpabilidade**. O STF já admitiu a reabertura com provas novas. O STJ, em parte relevante de sua jurisprudência, entende que a decisão tem eficácia preclusiva, sem reabertura. Para a maioria das provas de concurso, o entendimento mais seguro é o do STF, salvo se a questão pedir o do STJ."
+   ],
+   "lei": "",
+   "itens": [
+    "Regra: arquivamento por falta de provas [[não faz coisa julgada material]].",
+    "Súmula 524 do STF: reabre-se com [[provas novas]].",
+    "Atipicidade da conduta: [[não reabre]].",
+    "Extinção da punibilidade: [[não reabre]], salvo certidão de óbito falsa.",
+    "Excludente de ilicitude ou culpabilidade: STF [[admite reabertura]]; STJ [[entende de forma diversa]].",
+    "Para prova geral, [[o entendimento do STF]] costuma ser o mais seguro."
+   ],
+   "exemplo": "Arquivado um IP porque o fato é atípico, surge nova prova. A regra é que não há reabertura, porque a atipicidade gera coisa julgada material. Se o arquivamento fosse por falta de provas, a reabertura seria possível.",
+   "juris": [
+    {
+     "t": "STF, Súmula 524: arquivado o inquérito, a ação penal não pode ser iniciada sem novas provas.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A questão mais armadilhosa é a excludente. A resposta depende de a banca pedir o entendimento do STF ou do STJ. Não generalize."
+  },
+  {
+   "titulo": "D. Valor probatório dos elementos do inquérito",
+   "texto": [
+    "O sistema brasileiro é o do **livre convencimento motivado**, ou da persuasão racional. O juiz avalia as provas sem hierarquia prévia, e a confissão não é prova superior às demais. O juiz pode usar elementos do inquérito para fundamentar sua decisão, desde que não os use de forma **exclusiva**.",
+    "O art. 155 do CPP veda a condenação fundada exclusivamente em elementos informativos colhidos na investigação. Há três exceções: as provas **cautelares**, as **não repetíveis** e as **antecipadas**. Elas podem fundamentar a decisão, mesmo produzidas sem contraditório imediato, porque a urgência ou a impossibilidade de repetição justifica a exceção.",
+    "Há uma posição doutrinária, defendida por Pacelli, de que a vedação se aplica apenas à decisão condenatória. Assim, uma sentença absolutória poderia ser fundada apenas em elementos do inquérito. A banca cobra essa distinção quando fala em absolvição."
+   ],
+   "lei": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nParágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil.",
+   "itens": [
+    "Sistema: [[livre convencimento motivado]], sem hierarquia entre as provas.",
+    "Condenação: [[não pode ser exclusivamente]] baseada em elementos do inquérito.",
+    "Exceções: provas [[cautelares, não repetíveis e antecipadas]].",
+    "Posição doutrinária: a vedação atinge apenas a [[condenação]], não a absolvição.",
+    "A confissão [[não é prova superior]] às demais.",
+    "Prova repetível (testemunha, por exemplo) precisa ser [[refeita em juízo]]."
+   ],
+   "exemplo": "Um laudo de exame de local que já não pode ser repetido pode fundamentar a condenação. Já a versão de uma testemunha colhida só no inquérito, sem repetição em juízo, não basta sozinha.",
+   "juris": [],
+   "atencao": "A banca troca ‘não pode fundamentar exclusivamente’ por ‘não pode usar’. A regra é sobre o fundamento exclusivo, e a prova do inquérito pode ser usada junto com outras."
+  },
+  {
+   "titulo": "E. Poder investigatório do Ministério Público",
+   "texto": [
+    "O STF, no Tema 184 da repercussão geral, reconheceu que o **MP pode promover investigação penal** por autoridade própria, por prazo razoável. O fundamento usado foi a teoria dos poderes implícitos: quem tem a titularidade da ação pública tem os meios para prepará-la.",
+    "Os limites são importantes. A investigação deve respeitar os direitos do investigado, as prerrogativas dos advogados (art. 7º do Estatuto da OAB) e as reservas de jurisdição, e os atos devem ser documentados, com controle judicial permanente. Além disso, o MP deve conduzir a investigação por procedimento próprio, o chamado **PIC** (procedimento investigatório criminal).",
+    "O MP **não pode instaurar, conduzir ou presidir o inquérito policial**, que é de competência da autoridade policial. A crítica doutrinária sustenta que quem vai acusar não deveria investigar, por risco à imparcialidade. Mesmo assim, o entendimento do STF é de que a investigação pelo MP é possível, com os limites do tema."
+   ],
+   "lei": "",
+   "itens": [
+    "Tema 184 do STF: o MP tem [[poder de investigação]] penal própria.",
+    "Instrumento do MP: o [[PIC]], procedimento investigatório criminal.",
+    "MP [[não preside]] o inquérito policial.",
+    "Limites: direitos do investigado, prerrogativas dos advogados, [[reservas de jurisdição]] e documentação.",
+    "Fundamento: [[teoria dos poderes implícitos]].",
+    "Crítica: risco à [[imparcialidade]] de quem vai acusar."
+   ],
+   "exemplo": "O MP abre um PIC para apurar desvio de verbas. Ele pode requisitar diligências e colher depoimentos, mas não preside um inquérito policial sobre o mesmo fato sem autorização legal.",
+   "juris": [
+    {
+     "t": "STF, Tema 184 da repercussão geral: o Ministério Público pode promover investigação penal própria, respeitados os direitos e garantias do investigado.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Não confunda ‘pode investigar’ com ‘pode presidir o inquérito’. A banca costuma trocar essas duas ideias."
+  },
+  {
+   "titulo": "F. Medidas cautelares na fase pré-processual",
+   "texto": [
+    "O art. 282, § 2º, do CPP prevê que as medidas cautelares podem ser decretadas pelo juiz a requerimento das partes ou, na investigação criminal, por representação da autoridade policial ou requerimento do MP. Ou seja, o juiz pode agir durante a investigação, não apenas no processo.",
+    "Discute-se se é necessário que já exista investigação em curso para que a cautelar seja decretada. O tema não é pacífico, e a resposta depende da hipótese: cautelares ligadas a uma investigação formal são o caso mais comum. Também vale lembrar que a Lei das Medidas Protetivas de urgência não exige inquérito para ser aplicada, segundo entendimento do STJ (confira o tema).",
+    "A prisão temporária segue a mesma lógica de provocação: ela é decretada pelo juiz em face de representação da autoridade policial ou de requerimento do MP. Não há decretação de ofício pelo juiz na fase de investigação."
+   ],
+   "lei": "§ 2º As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério Público.",
+   "itens": [
+    "Cautelares na investigação: decretadas pelo juiz [[por representação da autoridade ou requerimento do MP]].",
+    "Necessidade de IP em curso para a cautelar: [[tema não pacífico]].",
+    "Prisão temporária: decretada [[em face de representação ou requerimento]], nunca de ofício na investigação.",
+    "Medidas protetivas da Lei Maria da Penha: [[não dependem]] de inquérito (confira o tema).",
+    "Art. 282, § 2º: o juiz pode agir [[durante a investigação]], e não apenas no processo.",
+    "Prisão temporária tem rol fechado de crimes na Lei 7.960/1989 (confira)."
+   ],
+   "exemplo": "A autoridade policial representa pela prisão temporária de um investigado de crime contra o sistema financeiro. O juiz pode decretar, porque o crime está no rol da lei e a provocação foi feita.",
+   "juris": [],
+   "atencao": "Não cobre a regra de que o juiz decreta cautelar de ofício na investigação. A provocação é condição para a medida na fase pré-processual."
+  },
+  {
+   "titulo": "G. Duração da investigação e excesso de prazo",
+   "texto": [
+    "O inquérito não pode durar indefinidamente, mesmo com investigado solto. Se o procedimento se arrasta sem resultado, pode haver **constrangimento ilegal**. A jurisprudência do STJ tem reconhecido, em casos recentes, que a demora injustificada prejudica a justa causa para a denúncia, e que o oferecimento da denúncia não supera automaticamente o excesso de prazo da fase investigativa.",
+    "Quando o investigado está preso, o excesso de prazo é mais grave e pode gerar constrangimento ilegal; mas, na interpretação do STF sobre o art. 3º-B, § 2º (ADI 6.298), o vencimento do prazo não implica revogação automática da prisão, e a análise é concreta. Já com o investigado solto, a regra é que o simples atraso não gera nulidade, mas pode configurar constrangimento ilegal se a investigação não tiver objeto e prazo razoáveis.",
+    "Um caso típico é o trancamento de procedimento investigatório que durou anos sem reunir elementos de materialidade e autoria. O STJ tem decidido que a razoável duração do processo se aplica a toda a persecução penal, e não apenas à fase processual."
+   ],
+   "lei": "",
+   "itens": [
+    "Investigado solto: o simples atraso [[não gera nulidade]], mas pode ser constrangimento ilegal.",
+    "Investigado preso além do prazo sem denúncia: [[constrangimento ilegal]], remediável por HC.",
+    "Razoável duração: aplica-se a [[toda a persecução penal]].",
+    "Denúncia posterior não supera automaticamente o [[excesso de prazo]] da investigação.",
+    "Trancamento de investigação sem objeto e prazo razoável: [[possível]] (confira os precedentes).",
+    "Prazo de conclusão do IP: [[art. 10 do CPP]] (10 dias preso, 30 solto)."
+   ],
+   "exemplo": "Inquérito de baixa complexidade que dura anos sem denúncia. O investigado está solto. A defesa pede o trancamento, alegando constrangimento ilegal pela demora.",
+   "juris": [
+    {
+     "t": "STJ: a demora injustificada e prolongada na conclusão de inquérito policial de baixa complexidade pode afastar a justa causa para o recebimento da denúncia (confira a tese e o precedente).",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "confira"
+    }
+   ],
+   "atencao": "Não diga que preso e solto têm a mesma regra de excesso de prazo. Preso, o prazo é mais rígido. Solto, a análise é de constrangimento ilegal, caso a caso."
+  },
+  {
+   "titulo": "H. Compartilhamento de dados fiscais e financeiros",
+   "texto": [
+    "O STF, no Tema 990 da repercussão geral, entendeu que é constitucional o compartilhamento dos relatórios de inteligência financeira da UIF (antigo COAF) e da íntegra do procedimento fiscal da Receita Federal com órgãos de persecução penal, **sem prévia autorização judicial**, desde que o sigilo seja resguardado e haja controle posterior.",
+    "Esse compartilhamento é um fluxo espontâneo, feito pela Receita ou pela UIF. Ele **não autoriza o MP a requisitar diretamente** os dados à Receita Federal. O STJ, em precedente sobre o tema, entendeu que a requisição direta pelo órgão de acusação, sem intervenção judicial, é ilegal.",
+    "A diferença é o ponto da prova. A Receita pode enviar ao MP, de ofício, dados colhidos na representação fiscal para fins penais. O MP, por sua vez, não pode pedir diretamente esses mesmos dados, sem autorização judicial."
+   ],
+   "lei": "",
+   "itens": [
+    "Tema 990 do STF: compartilhamento de relatórios da UIF e da Receita [[sem prévia autorização judicial]].",
+    "Exigência: sigilo resguardado, comunicações formais e [[controle posterior]].",
+    "Espontâneo (Receita ou UIF): [[permitido]].",
+    "Requisição direta pelo MP à Receita: [[não permitida]] sem autorização judicial.",
+    "Representação fiscal para fins penais: fluxo de [[ofício]] da Receita.",
+    "Julgado do STJ sobre a requisição direta: [[confira]]."
+   ],
+   "exemplo": "A Receita, em procedimento fiscal, identifica indício de crime tributário e envia ao MP os dados coletados. O MP pode usá-los. Mas se o promotor pedir diretamente os dados à Receita, sem decisão judicial, o pedido é irregular.",
+   "juris": [
+    {
+     "t": "STF, Tema 990 (RE 1.055.941): é constitucional o compartilhamento de relatórios de inteligência financeira da UIF e da íntegra do procedimento fiscalizatório da Receita com órgãos de persecução penal, sem prévia autorização judicial, por comunicações formais, com garantia de sigilo e certificação do destinatário.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Tema 990 não autoriza a requisição direta. A banca costuma ler a tese do STF de forma apressada e concluir que o MP pode requisitar. Não pode."
+  },
+  {
+   "titulo": "I. Competência originária, violência doméstica e outros pontos de atenção",
+   "texto": [
+    "Nos casos de competência originária do STF ou do STJ, o pedido de arquivamento formulado pelo Procurador-Geral da República, ou por subprocurador delegado, **vincula o tribunal**. Não cabe ao tribunal rejeitar o arquivamento por entender que há elementos para a denúncia, porque a opinio delicti é do chefe do MP.",
+    "Na violência doméstica, o STJ fixou que a decisão que homologa o arquivamento deve observar a devida diligência e os aspectos básicos do protocolo do CNJ para julgamento com perspectiva de gênero, especialmente quanto à valoração da palavra da vítima (confira a tese e a edição de Jurisprudência em Teses).",
+    "Por fim, o inquérito instaurado ou conduzido por autoridade sem competência, como um corregedor em um inquérito judicial, pode ser nulo desde a origem, porque viola o sistema acusatório. Esse tipo de vício é objeto de julgados recentes do STJ, e exige conferência do texto atual."
+   ],
+   "lei": "",
+   "itens": [
+    "Competência originária do STF/STJ: pedido de arquivamento do PGR [[vincula o tribunal]].",
+    "Violência doméstica: homologação do arquivamento deve observar [[perspectiva de gênero]] e o protocolo do CNJ.",
+    "Inquérito judicial por autoridade administrativa: pode ser [[nulo desde a origem]] (confira).",
+    "Atribuição para a persecução penal: [[MP e autoridade policial]], com vedação da iniciativa do juiz na investigação (art. 3º-A).",
+    "Delegado pode pedir arquivamento ao MP, mas [[não determiná-lo]].",
+    "Tema recente: [[confira]] os julgados de 2026 antes de cobrar."
+   ],
+   "exemplo": "Corregedor-geral de justiça instaura inquérito judicial para apurar crime. Pelo STJ, a instauração por autoridade administrativa viola o princípio acusatório, e o vício atinge a origem.",
+   "juris": [
+    {
+     "t": "STJ: a instauração de inquérito judicial por autoridade administrativa, como corregedor, viola o princípio acusatório (confira o julgado e a tese).",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "confira"
+    }
+   ],
+   "atencao": "Os julgados desta seção são recentes. Antes de cobrar, verifique o número do processo e a tese na fonte oficial."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Quem decide e quem revisa o arquivamento",
+   "cor": "azul",
+   "linhas": [
+    "Arquivamento: [[Ministério Público]]",
+    "Delegado: [[sugere, não arquiva]] (art. 17)",
+    "Comunicação: vítima, investigado e autoridade policial",
+    "Revisão pela vítima: [[30 dias]] do recebimento da comunicação",
+    "Competência originária do STF/STJ: PGR [[vincula o tribunal]]"
+   ],
+   "caiEmProva": "Quem arquiva é o MP e quem revisa é a instância ministerial, em 30 dias."
+  },
+  {
+   "titulo": "Coisa julgada no arquivamento",
+   "cor": "vermelho",
+   "linhas": [
+    "Falta de provas: [[reabre]] com provas novas (Súm. 524 do STF)",
+    "Atipicidade da conduta: [[não reabre]]",
+    "Extinção da punibilidade: [[não reabre]] (salvo certidão de óbito falsa)",
+    "Excludente de ilicitude ou culpabilidade: STF [[admite reabertura]]",
+    "STJ: entendimento [[diverso]] sobre a excludente"
+   ],
+   "caiEmProva": "Falta de provas reabre; atipicidade e extinção da punibilidade não reabrem."
+  },
+  {
+   "titulo": "Arquivamento implícito, indireto e trancamento",
+   "cor": "roxo",
+   "linhas": [
+    "Implícito: MP deixa de denunciar sem justificar; STF [[não aceita]]",
+    "Aditamento: [[possível]] para incluir o investigado omitido",
+    "Indireto: promotor se declara [[sem atribuição]]",
+    "Trancamento: por [[habeas corpus]] em caso de falta de justa causa"
+   ],
+   "caiEmProva": "Implícito não existe para o STF; o aditamento corrige a omissão."
+  },
+  {
+   "titulo": "Valor probatório dos elementos do IP",
+   "cor": "verde",
+   "linhas": [
+    "Sistema: [[livre convencimento motivado]]",
+    "Condenação: [[não exclusiva]] em elementos do inquérito (art. 155)",
+    "Exceções: [[cautelares, não repetíveis e antecipadas]]",
+    "Absolvição: posição doutrinária admite [[fundamento exclusivo]]",
+    "Prova repetível: precisa ser [[refeita em juízo]]"
+   ],
+   "caiEmProva": "A vedação é de fundamento exclusivo para condenar, com três exceções."
+  },
+  {
+   "titulo": "MP investigador × IP",
+   "cor": "laranja",
+   "linhas": [
+    "MP pode investigar: Tema 184 do STF, por [[PIC]]",
+    "MP [[não instaura, conduz nem preside]] o inquérito policial",
+    "Limites: direitos do investigado e [[prerrogativas dos advogados]]",
+    "Controle judicial e documentação [[permanentes]]"
+   ],
+   "caiEmProva": "MP investiga por PIC, mas não preside o inquérito policial."
+  },
+  {
+   "titulo": "Cautelares na investigação",
+   "cor": "azul",
+   "linhas": [
+    "Decretadas pelo juiz, a [[provocação]] da autoridade ou do MP",
+    "Juiz [[não decreta de ofício]] na fase de investigação",
+    "Prisão temporária: representação ou requerimento, rol de crimes da Lei 7.960/1989",
+    "Medidas protetivas da Lei Maria da Penha: [[não dependem]] de inquérito (confira)"
+   ],
+   "caiEmProva": "Na investigação, a cautelar depende de provocação; o juiz não age de ofício."
+  },
+  {
+   "titulo": "Dados fiscais e financeiros: Tema 990",
+   "cor": "vermelho",
+   "linhas": [
+    "Relatórios da UIF e da Receita: [[sem autorização judicial prévia]]",
+    "Exigência: sigilo, comunicação formal e [[controle posterior]]",
+    "MP: [[não pode requisitar diretamente]] dados fiscais à Receita",
+    "Receita pode enviar de [[ofício]] na representação fiscal"
+   ],
+   "caiEmProva": "O compartilhamento espontâneo é permitido; a requisição direta do MP, não."
+  },
+  {
+   "titulo": "Súmulas e tese de ponto de partida",
+   "cor": "verde",
+   "linhas": [
+    "STF, Súmula 524: [[novas provas]] para reabrir",
+    "STJ, Súmula 444: IP e ações em curso [[não agravam]] a pena-base",
+    "STF, Súmula Vinculante 11: algemas só em casos excepcionais",
+    "STJ: excesso de prazo com investigado solto pode gerar [[constrangimento ilegal]]"
+   ],
+   "caiEmProva": "Súmula 524 para reabertura e Súmula 444 para pena-base."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Arquivamento é ato do MP, não do delegado",
+   "banca": "Ambas",
+   "como": "A banca diz que o delegado arquiva o inquérito. Está errado: o delegado pode sugerir, mas o arquivamento é do MP."
+  },
+  {
+   "ponto": "Revisão do arquivamento pela vítima: 30 dias, junto ao órgão ministerial",
+   "banca": "Ambas",
+   "como": "A questão troca a revisão por queixa, recurso ou ação subsidiária. Ação subsidiária só cabe por inércia do MP."
+  },
+  {
+   "ponto": "Arquivamento implícito não aceito pelo STF",
+   "banca": "Ambas",
+   "como": "A pegadinha é dizer que o arquivamento implícito impede o aditamento. O aditamento é possível."
+  },
+  {
+   "ponto": "Súmula 524 do STF: reabertura com provas novas",
+   "banca": "Ambas",
+   "como": "A banca troca a regra por reabertura em qualquer hipótese. Só vale para falta de provas."
+  },
+  {
+   "ponto": "Atipicidade e extinção da punibilidade: coisa julgada material",
+   "banca": "AOCP",
+   "como": "A questão dá o arquivamento por atipicidade e pergunta se pode ser reaberto. A resposta é não."
+  },
+  {
+   "ponto": "Excludente de ilicitude: STF e STJ com entendimentos diferentes",
+   "banca": "Cebraspe",
+   "como": "A banca pede o entendimento de um dos tribunais. Leia o enunciado para saber qual é."
+  },
+  {
+   "ponto": "Art. 155: condenação não pode se basear exclusivamente em elementos do IP",
+   "banca": "Ambas",
+   "como": "A pegadinha é dizer que o juiz não pode usar nenhum elemento do IP. O juiz pode, desde que não seja o único fundamento."
+  },
+  {
+   "ponto": "Exceções ao art. 155: cautelares, não repetíveis e antecipadas",
+   "banca": "AOCP",
+   "como": "A banca cobra as três exceções. Esqueça uma e a alternativa cai."
+  },
+  {
+   "ponto": "MP pode investigar por PIC (Tema 184), mas não preside o IP",
+   "banca": "Cebraspe",
+   "como": "A questão diz que o MP preside o inquérito. Errado. O MP investiga por procedimento próprio."
+  },
+  {
+   "ponto": "Limites da investigação pelo MP: prerrogativas dos advogados e controle",
+   "banca": "Ambas",
+   "como": "A questão diz que o MP não tem limites. Há limites: direitos do investigado, prerrogativas e controle judicial."
+  },
+  {
+   "ponto": "Cautelares na investigação dependem de provocação",
+   "banca": "AOCP",
+   "como": "O juiz não decreta cautelar de ofício na investigação. A autoridade ou o MP precisam provocar."
+  },
+  {
+   "ponto": "Tema 990: compartilhamento sem autorização, mas sem requisição direta do MP",
+   "banca": "Cebraspe",
+   "como": "A banca lê a tese do STF como se o MP pudesse requisitar diretamente. Não pode."
+  },
+  {
+   "ponto": "Competência originária do STF/STJ: PGR vincula o tribunal",
+   "banca": "Ambas",
+   "como": "A questão diz que o tribunal pode rejeitar o pedido de arquivamento do PGR. Como regra, não pode."
+  },
+  {
+   "ponto": "Excesso de prazo com investigado solto: constrangimento ilegal, caso a caso",
+   "banca": "Cebraspe",
+   "como": "A pegadinha é dizer que o investigado solto nunca tem constrangimento. A análise é caso a caso."
+  }
+ ],
+ "flash": [
+  {
+   "f": "O delegado de polícia pode mandar arquivar o inquérito quando não encontrar provas de autoria?",
+   "v": "Não. O arquivamento é ato do MP; o delegado pode apenas sugerir o arquivamento (art. 17)."
+  },
+  {
+   "f": "A vítima discorda do arquivamento de um IP de ação pública. Qual é o prazo para pedir revisão ministerial?",
+   "v": "30 dias, contados do recebimento da comunicação (art. 28, § 1º)."
+  },
+  {
+   "f": "Quem recebe a comunicação de arquivamento do promotor, além da vítima?",
+   "v": "O investigado e a autoridade policial (art. 28, caput)."
+  },
+  {
+   "f": "O MP deixa de denunciar um dos três investigados, sem justificativa. Isso é arquivamento implícito aceito pelo STF?",
+   "v": "Não. O STF não aceita a figura; o MP pode aditar a denúncia para incluir o investigado omitido (HC 104.356)."
+  },
+  {
+   "f": "O promotor se declara sem atribuição para o caso. Como se chama essa situação?",
+   "v": "Arquivamento indireto: o juiz pode discordar e enviar a questão ao órgão superior do MP."
+  },
+  {
+   "f": "Um IP foi arquivado por falta de provas. Surgiu prova nova. A ação penal pode ser iniciada?",
+   "v": "Sim. Pela Súmula 524 do STF e pelo art. 18, o arquivamento por falta de provas não impede a reabertura com provas novas."
+  },
+  {
+   "f": "Arquivamento por atipicidade da conduta pode ser reaberto com provas novas?",
+   "v": "Não. A atipicidade faz coisa julgada material, e a reabertura não é admitida."
+  },
+  {
+   "f": "Arquivamento por extinção da punibilidade, com morte do agente, pode ser reaberto?",
+   "v": "Não, salvo se a morte foi declarada por certidão de óbito falsa, caso em que a investigação pode ser retomada (entendimento doutrinário)."
+  },
+  {
+   "f": "Arquivamento por excludente de ilicitude: qual é o entendimento do STF?",
+   "v": "O STF admite reabertura com provas novas. O STJ, em parte de sua jurisprudência, entende de forma diversa."
+  },
+  {
+   "f": "O juiz pode condenar exclusivamente com base em elementos do inquérito?",
+   "v": "Não. O art. 155 veda a condenação fundada exclusivamente em elementos informativos do inquérito."
+  },
+  {
+   "f": "Quais são as exceções ao art. 155 do CPP?",
+   "v": "Provas cautelares, não repetíveis e antecipadas."
+  },
+  {
+   "f": "Qual a posição doutrinária sobre a vedação do art. 155 na absolvição?",
+   "v": "A vedação atinge a condenação. Parte da doutrina, como Pacelli, admite a absolvição com base apenas em elementos do inquérito."
+  },
+  {
+   "f": "Qual o instrumento pelo qual o MP investiga diretamente?",
+   "v": "O PIC, procedimento investigatório criminal, com base no Tema 184 do STF."
+  },
+  {
+   "f": "O MP pode presidir o inquérito policial?",
+   "v": "Não. O MP pode investigar por procedimento próprio, mas não instaura, conduz nem preside o inquérito policial."
+  },
+  {
+   "f": "Quais são os limites da investigação do MP segundo o Tema 184?",
+   "v": "Direitos e garantias do investigado, prerrogativas dos advogados, reservas de jurisdição e documentação, com controle judicial."
+  },
+  {
+   "f": "Na fase de investigação, o juiz pode decretar cautelar de ofício?",
+   "v": "Não. A medida depende de representação da autoridade policial ou de requerimento do MP (art. 282, § 2º)."
+  },
+  {
+   "f": "A prisão temporária pode ser decretada pelo juiz de ofício na investigação?",
+   "v": "Não. Ela é decretada em face de representação da autoridade policial ou de requerimento do MP (Lei 7.960/1989)."
+  },
+  {
+   "f": "O crime de estelionato está no rol de crimes da prisão temporária da Lei 7.960/1989?",
+   "v": "Não. O rol inclui, por exemplo, os crimes contra o sistema financeiro; estelionato não está no rol."
+  },
+  {
+   "f": "Relatórios da UIF e da Receita podem ser compartilhados com o MP sem autorização judicial prévia?",
+   "v": "Sim, pelo Tema 990 do STF, desde que o sigilo seja resguardado e haja controle posterior."
+  },
+  {
+   "f": "O MP pode requisitar diretamente os dados fiscais à Receita Federal para fins penais?",
+   "v": "Não, sem autorização judicial. A representação fiscal permite o envio de ofício pela Receita, mas não a requisição direta pelo MP."
+  },
+  {
+   "f": "Nos casos de competência originária do STJ, o pedido de arquivamento do PGR vincula o tribunal?",
+   "v": "Sim. O tribunal não reaprecia a opinio delicti do chefe do MP (confira o precedente)."
+  },
+  {
+   "f": "Inquérito com investigado solto e demora injustificada pode gerar constrangimento ilegal?",
+   "v": "Pode. O atraso não gera nulidade automática, mas pode configurar constrangimento ilegal, conforme o caso."
+  },
+  {
+   "f": "O investigado preso, sem denúncia no prazo, sofre constrangimento ilegal?",
+   "v": "Pode haver constrangimento ilegal, remediável por habeas corpus, mas, pela interpretação do STF sobre o art. 3º-B, § 2º (ADI 6.298), o vencimento do prazo do art. 10 não gera relaxamento automático da prisão."
+  },
+  {
+   "f": "Pela Súmula 444 do STJ, inquérito e ações penais em curso podem agravar a pena-base?",
+   "v": "Não. A súmula veda o uso dessas investigações e ações para agravar a pena-base."
+  },
+  {
+   "f": "O arquivamento de IP com base em falta de justa causa pode ser atacado por qual meio?",
+   "v": "Por habeas corpus, quando há falta de justa causa evidente, atipicidade ou extinção da punibilidade."
+  },
+  {
+   "f": "O STF considera o arquivamento por falta de provas capaz de fazer coisa julgada material?",
+   "v": "Não. Ele não faz coisa julgada material e pode ser reaberto com provas novas."
+  },
+  {
+   "f": "Qual a diferença entre ação penal subsidiária e a revisão pela vítima?",
+   "v": "A subsidiária é ação privada por inércia do MP no prazo legal; a revisão é pedido de reexame do arquivamento no próprio MP, em 30 dias."
+  },
+  {
+   "f": "Pode o juiz decidir de ofício o arquivamento do inquérito?",
+   "v": "Não. O arquivamento é ordenado pelo MP (art. 28). Pelo STF (ADIs 6.298 e outras), o MP submete a manifestação ao juiz, mas o juiz não determina o arquivamento por iniciativa própria."
+  },
+  {
+   "f": "Em violência doméstica, o que o STJ exige na homologação do arquivamento?",
+   "v": "Devida diligência na investigação e observância do protocolo do CNJ para julgamento com perspectiva de gênero (confira a tese)."
+  },
+  {
+   "f": "O inquérito pode ser instaurado por autoridade sem competência, como um corregedor?",
+   "v": "Não, pelo entendimento do STJ, a instauração por autoridade administrativa viola o princípio acusatório e pode ser nula desde a origem (confira o julgado)."
+  },
+  {
+   "f": "Qual o alcance do art. 282, § 2º, do CPP sobre as cautelares?",
+   "v": "Permite decretação pelo juiz durante a investigação, por representação da autoridade ou requerimento do MP."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Arquivado o inquérito policial por atipicidade da conduta, o arquivamento não faz coisa julgada material, de modo que as investigações podem ser reabertas quando surgirem provas novas.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O arquivamento por atipicidade produz coisa julgada material, e a reabertura não é admitida. A regra da reabertura com provas novas vale para o arquivamento por falta de provas, na linha da Súmula 524 do STF."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Arquivado o inquérito policial por falta de provas de autoria, a ação penal só poderá ser iniciada se surgirem provas novas, conforme a Súmula 524 do STF.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a regra básica: o arquivamento por falta de provas não impede a reabertura quando há prova nova. A súmula reforça que a ação penal depende dessa novidade probatória."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O Ministério Público não tem poder de investigação penal, pois a atribuição de investigar é exclusiva da polícia judiciária.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O STF reconheceu, no Tema 184, que o MP pode promover investigação penal própria, com limites. A exclusividade da polícia não é a tese do tribunal."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O Ministério Público pode promover investigação penal por autoridade própria, por prazo razoável, desde que respeite os direitos do investigado e as prerrogativas dos advogados e fique sujeito ao controle jurisdicional.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a tese do Tema 184: a investigação pelo MP tem limites e sujeita-se a controle judicial, o que a torna legítima. O item reproduz esses limites de forma correta."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O Ministério Público pode presidir o inquérito policial quando julgar necessário para formar sua opinião sobre a denúncia.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O MP investiga por procedimento próprio, o PIC, mas não instaura, conduz nem preside o inquérito policial. A presidência cabe à autoridade policial."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Inquéritos policiais e ações penais em curso podem ser usados para elevar a pena-base do réu, desde que a circunstância judicial seja desfavorável.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A Súmula 444 do STJ veda justamente esse uso, por respeito à presunção de não culpabilidade. A circunstância desfavorável não autoriza o agravamento com base em investigações e processos em curso."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na fase de investigação criminal, o juiz pode decretar medidas cautelares por representação da autoridade policial ou por requerimento do Ministério Público, nos termos do art. 282, § 2º, do CPP.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O art. 282, § 2º, permite a decretação durante a investigação, desde que haja provocação da autoridade ou do MP. A decretação de ofício, nessa fase, não é a regra."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na fase pré-processual, o juiz não pode decretar qualquer medida cautelar, mesmo que a representação parta da autoridade policial.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 282, § 2º, admite a cautelar na investigação criminal, por representação da autoridade policial. O item nega essa possibilidade, por isso está errado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O arquivamento implícito, em que o Ministério Público deixa de denunciar algum investigado sem justificativa, é admitido pelo STF e impede o posterior aditamento da denúncia.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O STF não admite o arquivamento implícito, e o MP pode aditar a denúncia para incluir o investigado omitido. O item erra nas duas partes."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos casos de competência originária do STF ou do STJ, o pedido de arquivamento formulado pelo Procurador-Geral da República vincula o tribunal, que não pode rejeitá-lo por entender que há elementos para a denúncia.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Esse é o entendimento do STJ, em linha com o do STF, porque o PGR é o chefe do MP e a opinio delicti é dele. O tribunal não reexamina o mérito do pedido."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A Receita Federal pode ser requisitada diretamente pelo Ministério Público a fornecer dados fiscais para fins penais, sem autorização judicial, conforme a tese do Tema 990 do STF.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O Tema 990 permite o compartilhamento espontâneo pela Receita e pela UIF, mas não a requisição direta do MP. O STJ, em precedente sobre o tema, afastou a requisição direta sem autorização judicial."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "É constitucional o compartilhamento, com o Ministério Público, dos relatórios de inteligência financeira da UIF com órgãos de persecução penal para fins criminais, sem prévia autorização judicial, desde que o sigilo seja resguardado e haja controle posterior.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É o conteúdo do Tema 990 do STF, com as condições de sigilo, comunicação formal e controle posterior. O item reproduz a tese de forma correta."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quando o inquérito se arrasta sem razão, mesmo com investigado solto, pode haver constrangimento ilegal, remediável por habeas corpus, e o oferecimento posterior da denúncia não supera automaticamente esse excesso.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A jurisprudência do STJ reconhece que a demora injustificada pode gerar constrangimento ilegal, e que a denúncia posterior não supera o excesso por si só. O item combina essas duas ideias de forma correta."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O trancamento de inquérito por habeas corpus é cabível quando houver falta de justa causa evidente, atipicidade da conduta ou extinção da punibilidade.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Essas são as hipóteses em que o habeas corpus pode trancar o inquérito, por evidente ausência de base. A regra é aplicada de forma restritiva, por isso exige prova clara da situação."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o arquivamento do inquérito policial por falta de provas, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Não pode ser reaberto em nenhuma hipótese, por fazer coisa julgada material.",
+    "B) Pode ser reaberto se surgirem provas novas, nos termos da Súmula 524 do STF.",
+    "C) Pode ser determinado pelo delegado de polícia, sem participação do Ministério Público.",
+    "D) Fica sujeito à revisão de ofício do juiz, que pode determinar a ação penal.",
+    "E) Impede qualquer medida cautelar posterior sobre os mesmos fatos."
+   ],
+   "gabarito": "B",
+   "comentario": "A Súmula 524 do STF permite a reabertura do inquérito arquivado por falta de provas quando surgirem provas novas. A alternativa A confunde esse arquivamento com o de atipicidade; a C e a D atribuem ao delegado e ao juiz um arquivamento que não lhes cabe; e a E inventa um efeito que a lei não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a ação penal privada subsidiária da pública, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Cabe quando o Ministério Público não oferece denúncia no prazo legal, por inércia.",
+    "B) Cabe sempre que a vítima discordar do arquivamento do inquérito.",
+    "C) Pode ser proposta pelo delegado de polícia após o arquivamento.",
+    "D) Substitui a revisão ministerial, sem prazo para o ofendido.",
+    "E) Só é admitida nos crimes de ação penal privada originária."
+   ],
+   "gabarito": "A",
+   "comentario": "A subsidiária da pública está prevista no art. 5º, LIX, da Constituição e no art. 29 do CPP, e exige inércia do MP. A discordância com o arquivamento não a autoriza, pois o caminho é a revisão ministerial em 30 dias. As demais alternativas trazem legitimidade ou cabimento que a lei não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o arquivamento implícito do inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) É admitido pelo STF, desde que o investigado seja indicado na denúncia.",
+    "B) Consiste em o Ministério Público deixar de denunciar algum crime ou investigado sem justificativa, figura que o STF não aceita.",
+    "C) Impede o aditamento posterior da denúncia para incluir o investigado omitido.",
+    "D) É o arquivamento feito pelo delegado de polícia, sem comunicação ao Ministério Público.",
+    "E) Deve ser decretado pelo juiz de ofício para encerrar a investigação."
+   ],
+   "gabarito": "B",
+   "comentario": "O STF não reconhece o arquivamento implícito, e por isso o MP pode aditar a denúncia para incluir o investigado omitido. A alternativa A inverte o entendimento; a C impede o aditamento que a jurisprudência admite; a D atribui ao delegado um arquivamento que não lhe cabe; e a E atribui ao juiz uma iniciativa que a lei não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o valor probatório dos elementos colhidos no inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O juiz pode fundamentar a condenação exclusivamente em elementos do inquérito.",
+    "B) O juiz não pode fundamentar a condenação exclusivamente em elementos informativos do inquérito, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+    "C) A confissão colhida na investigação prevalece sobre todas as demais provas.",
+    "D) As provas do inquérito não podem ser usadas em nenhuma hipótese no processo.",
+    "E) O inquérito tem valor de sentença condenatória, sem necessidade de contraditório."
+   ],
+   "gabarito": "B",
+   "comentario": "É o art. 155 do CPP, que veda a condenação exclusivamente fundada em elementos informativos do inquérito, com as três exceções. A alternativa A contraria a vedação; a C ignora o livre convencimento; a D proíbe um uso que a lei admite; e a E inverte a natureza informativa do inquérito."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a investigação criminal conduzida pelo Ministério Público, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O Ministério Público não pode investigar, por ser atribuição exclusiva da polícia.",
+    "B) O Ministério Público pode investigar por procedimento próprio, o PIC, mas não preside o inquérito policial.",
+    "C) O Ministério Público pode presidir o inquérito policial sem limites.",
+    "D) A investigação do Ministério Público depende sempre de autorização do juiz em todos os casos.",
+    "E) A investigação do Ministério Público é regulada apenas pela Lei Orgânica do próprio órgão."
+   ],
+   "gabarito": "B",
+   "comentario": "O STF reconheceu, no Tema 184, o poder de investigação do MP por procedimento próprio, com limites e controle. O MP não preside o inquérito policial, que é da autoridade policial. As demais alternativas negam o poder, criam exigências gerais que não existem ou ignoram a Constituição e a jurisprudência."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre as medidas cautelares na fase de investigação criminal, nos termos do art. 282, § 2º, do CPP, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Só podem ser decretadas durante o processo, nunca na investigação.",
+    "B) Podem ser decretadas pelo juiz por representação da autoridade policial ou por requerimento do Ministério Público.",
+    "C) Dependem sempre de denúncia previamente recebida.",
+    "D) Só o Ministério Público pode representar pela medida, e a autoridade policial não tem essa legitimidade.",
+    "E) Dependem de trânsito em julgado da sentença que as autorize."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 282, § 2º, permite a decretação durante a investigação, por representação da autoridade policial ou requerimento do MP. A alternativa A contraria o texto, a C e a E condicionam a medida a fatos que a lei não exige, e a D retira da autoridade policial a legitimidade que a lei lhe dá."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto à Súmula 444 do STJ, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Inquéritos policiais e ações penais em curso podem agravar a pena-base.",
+    "B) Ações penais em curso só podem agravar a pena-base se houver trânsito em julgado.",
+    "C) Inquéritos policiais e ações penais em curso não podem ser utilizados para agravar a pena-base.",
+    "D) Somente o inquérito que resultou em denúncia pode agravar a pena-base.",
+    "E) A súmula trata apenas de crimes hediondos, para os quais a pena-base é fixada no máximo."
+   ],
+   "gabarito": "C",
+   "comentario": "A Súmula 444 do STJ veda o uso de inquéritos e ações em curso para agravar a pena-base, em respeito à presunção de não culpabilidade. A alternativa B é a metade da regra, pois não se pode usar a ação em curso nem mesmo com trânsito parcial; a D e a E criam limites que a súmula não traz."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o compartilhamento de dados fiscais e de inteligência financeira com o Ministério Público, conforme o Tema 990 do STF, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O Ministério Público pode requisitar diretamente os dados da Receita Federal, sem autorização judicial.",
+    "B) O compartilhamento só é permitido mediante prévia autorização judicial, em todos os casos.",
+    "C) A UIF não pode compartilhar relatórios com órgãos de persecução penal, por se tratar de informação sigilosa.",
+    "D) O compartilhamento depende de decisão do Procurador-Geral da República, sem controle posterior.",
+    "E) O compartilhamento espontâneo é constitucional, desde que o sigilo seja resguardado e haja controle posterior."
+   ],
+   "gabarito": "E",
+   "comentario": "O Tema 990 admite o compartilhamento espontâneo de relatórios da UIF e da Receita, com sigilo e controle posterior, sem exigir autorização judicial prévia. A alternativa A confunde o compartilhamento com a requisição direta, que o STJ afastou; a B exige autorização que o STF dispensou; a C e a D contrariam a tese."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2026",
+   "cargo": "Cargo não informado no arquivo (TJ RJ)",
+   "tipo": "me",
+   "enunciado": "Texto de apoio: O Ministério Público determinou o arquivamento de inquérito policial que investigava crime de estelionato praticado por Robério em face de Belarmino, notificando a vítima, o indiciado, a autoridade policial e o juízo competente. Enunciado: Diante desse cenário, é correto afirmar que:",
+   "alternativas": [
+    "A) a vítima poderá ajuizar ação penal subsidiária em razão de o Ministério Público não ter exercido a ação penal no prazo legal;",
+    "B) a autoridade policial poderá, no prazo de 30 dias, submeter a matéria à revisão da instância competente do órgão ministerial;",
+    "C) a vítima poderá, no prazo de 30 dias, submeter a matéria à revisão da instância competente do órgão ministerial;",
+    "D) a Defensoria Pública poderá ajuizar ação penal subsidiária em razão de o Ministério Público não ter exercido a ação penal no prazo legal;",
+    "E) o juiz poderá, discordando do arquivamento, mandar desarquivar os autos do inquérito e determinar a produção antecipada de provas."
+   ],
+   "gabarito": "C",
+   "comentario": "A vítima tem 30 dias para submeter o arquivamento à revisão ministerial (art. 28, § 1º). A ação subsidiária só cabe por inércia do MP, e não a partir de um arquivamento formal; a autoridade policial e a Defensoria não têm essa legitimidade; e o juiz não manda desarquivar por conta própria."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ SC)",
+   "tipo": "me",
+   "enunciado": "Texto de apoio: O delegado de polícia relatou inquérito policial sugerindo o arquivamento da investigação, em razão da inexistência de justa causa para o crime de estelionato cometido por Roberto, por se tratar a hipótese de mero ilícito civil. Enunciado: Nesse caso, poderá o Ministério Público:",
+   "alternativas": [
+    "A) requerer ao juiz o arquivamento do inquérito policial, devendo o juiz remetê-lo ao procurador-geral em caso de discordância;",
+    "B) requerer ao juiz a notificação da vítima para que esta se manifeste pela existência, ou não, do crime de estelionato, antes de decidir pelo arquivamento;",
+    "C) promover fundamentadamente o arquivamento do inquérito policial, submetendo sua manifestação ao juiz competente e comunicando à vítima, ao investigado e à autoridade policial;",
+    "D) requerer ao juiz fundamentadamente a declaração de extinção da punibilidade do crime de estelionato em razão da inexistência de ilícito criminal;",
+    "E) promover o arquivamento do inquérito policial, com imediata remessa dos autos ao juízo para homologação."
+   ],
+   "gabarito": "C",
+   "comentario": "O MP promove o arquivamento de forma fundamentada, comunica vítima, investigado e autoridade e submete a manifestação ao juiz, conforme o modelo do art. 28. A alternativa A reproduz o modelo antigo, em que o juiz decidia e remetia ao procurador-geral; a D confunde arquivamento com extinção da punibilidade; e a E ignora a comunicação obrigatória."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2025",
+   "cargo": "Analista Jurídico do MP-SP",
+   "tipo": "me",
+   "enunciado": "De acordo com o CPP, ao término do inquérito policial por crime de ação penal pública, caso a vítima não concorde com seu arquivamento, poderá,",
+   "alternativas": [
+    "A) diante da inércia, mas dentro do prazo prescricional, propor ação penal privada subsidiária da pública.",
+    "B) no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial.",
+    "C) no prazo de 120 (cento e vinte) dias, propor ação autônoma de impugnação, a fim de pleitear o direito líquido e certo de ver o ofensor criminalmente processado.",
+    "D) diante da inércia, mas dentro do prazo prescricional e decadencial, propor queixa-crime.",
+    "E) apenas, valer-se da esfera cível, tendo em vista que tal desfecho não admite qualquer irresignação."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 28, § 1º, dá à vítima 30 dias, contados do recebimento da comunicação, para pedir a revisão ministerial. As alternativas A e D falam em ação subsidiária, que exige inércia do MP; a C inventa um prazo de 120 dias; e a E ignora a possibilidade de revisão."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2021",
+   "cargo": "Oficial de Polícia Civil (PC RJ)",
+   "tipo": "me",
+   "enunciado": "Quanto à investigação preliminar realizada sob a forma de inquérito policial, é correto afirmar que:",
+   "alternativas": [
+    "A) ainda que no curso da investigação policial se realizem atos concretos de perturbação da liberdade jurídica do indivíduo, não há submissão a controle jurisdicional;",
+    "B) gravidade e complexidade do fato investigado não são fatores que legitimam, por si sós, a duração alongada da investigação preliminar, ensejando constrangimento ilegal;",
+    "C) a reforma do Código de Processo Penal pela Lei nº 12.403/2011 passou a prever, em hipóteses urgentes ou com risco de ineficiência da medida, que o juiz da causa poderá estabelecer cautelas, independentemente da oitiva antecipada do interessado, no curso da investigação;",
+    "D) não há nulidade na juntada posterior de provas colhidas durante o inquérito, desde que a defesa seja intimada para se manifestar sobre elas antes da sentença;",
+    "E) a jurisprudência dos Tribunais Superiores entende que é necessária a presença de advogado durante o interrogatório policial do réu."
+   ],
+   "gabarito": "D",
+   "comentario": "A alternativa D explica que a juntada tardia de provas não anula o ato quando a defesa pode se manifestar antes da sentença. A alternativa A é falsa, porque atos que restringem direitos na investigação sofrem controle jurisdicional. A alternativa E exige cautela, porque a presença de advogado no interrogatório policial ainda é tema em debate."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2017",
+   "cargo": "Juiz Estadual (TJ SC)",
+   "tipo": "me",
+   "enunciado": "Recebendo o juiz os autos do inquérito policial com pedido de prazo para conclusão, sem provocação da autoridade policial ou do Ministério Público,",
+   "alternativas": [
+    "A) poderá o juiz decretar a prisão temporária do investigado por cinco dias, ainda que não haja representação da autoridade policial ou requerimento do Ministério Público.",
+    "B) não poderá decretar a prisão temporária do investigado, pois não há previsão legal de prisão temporária decretada de ofício pelo Juiz.",
+    "C) não poderá decretar a prisão temporária do investigado, pois a prisão temporária somente poderá ser decretada após a conclusão do inquérito policial.",
+    "D) poderá decretar a prisão temporária do investigado, desde que tenha por fundamento a garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal e haja prova do crime e indício suficiente de autoria.",
+    "E) poderá o juiz determinar a produção antecipada das provas consideradas urgentes e decretar a prisão do investigado."
+   ],
+   "gabarito": "B",
+   "comentario": "A prisão temporária depende de representação da autoridade policial ou de requerimento do MP (Lei 7.960/1989, art. 2º), e não é decretada de ofício pelo juiz. A alternativa A contraria essa regra; a C cria um momento que a lei não prevê; a D ignora a provocação, e a E confunde a produção antecipada de provas com a prisão."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2014",
+   "cargo": "Escrivão (PC CE)",
+   "tipo": "me",
+   "enunciado": "A Lei nº 7.960/89 estabelece, em seu art. 1º, inciso III, o rol de crimes para os quais é cabível a decretação da prisão temporária quando imprescindível para as investigações do inquérito policial. Esse rol inclui",
+   "alternativas": [
+    "A) o crime de estelionato.",
+    "B) o crime de assédio sexual.",
+    "C) o crime de receptação qualificada.",
+    "D) os crimes contra o sistema financeiro.",
+    "E) o crime de furto qualificado."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 1º, III, da Lei 7.960/1989 traz um rol fechado de crimes, entre eles os crimes contra o sistema financeiro. Estelionato, assédio sexual, receptação qualificada e furto qualificado não estão nesse rol, o que torna as demais alternativas erradas."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2021",
+   "cargo": "Escrivão (PC AM)",
+   "tipo": "me",
+   "enunciado": "Sobre a prisão preventiva, é correto afirmar que",
+   "alternativas": [
+    "A) o juiz pode decretar a prisão preventiva de ofício, desde que a denúncia já tenha sido recebida.",
+    "B) é admitida a decretação da prisão preventiva para os crimes culposos.",
+    "C) a lei exige, para a decretação da prisão preventiva, a existência de perigo gerado pelo estado de liberdade do imputado.",
+    "D) a prisão preventiva pode funcionar como mecanismo de antecipação da pena privativa de liberdade quando houver gravidade em abstrato do crime.",
+    "E) a prisão preventiva não pode ser decretada no curso do inquérito policial."
+   ],
+   "gabarito": "C",
+   "comentario": "A preventiva exige fundamento cautelar concreto, o perigo gerado pelo estado de liberdade do imputado. A alternativa D trata a gravidade abstrata como antecipação de pena, o que a jurisprudência rejeita; a E é errada, porque a preventiva pode ser decretada na investigação, por representação da autoridade policial."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 3º-A",
+   "x": "Art. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação."
+  },
+  {
+   "a": "Art. 10",
+   "x": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+  },
+  {
+   "a": "Art. 12",
+   "x": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+  },
+  {
+   "a": "Art. 17",
+   "x": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "a": "Art. 18",
+   "x": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia."
+  },
+  {
+   "a": "Art. 28",
+   "x": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial."
+  },
+  {
+   "a": "Art. 29",
+   "x": "Art. 29. Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal."
+  },
+  {
+   "a": "Art. 155",
+   "x": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nParágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil."
+  },
+  {
+   "a": "Art. 282",
+   "x": "Art. 282. As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a:\nI - necessidade para aplicação da lei penal, para a investigação ou a instrução criminal e, nos casos expressamente previstos, para evitar a prática de infrações penais;\nII - adequação da medida à gravidade do crime, circunstâncias do fato e condições pessoais do indiciado ou acusado.\n§ 1º As medidas cautelares poderão ser aplicadas isolada ou cumulativamente.\n§ 2º As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério Público.\n§ 3º Ressalvados os casos de urgência ou de perigo de ineficácia da medida, o juiz, ao receber o pedido de medida cautelar, determinará a intimação da parte contrária, para se manifestar no prazo de 5 (cinco) dias, acompanhada de cópia do requerimento e das peças necessárias, permanecendo os autos em juízo, e os casos de urgência ou de perigo deverão ser justificados e fundamentados em decisão que contenha elementos do caso concreto que justifiquem essa medida excepcional.\n§ 4º No caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor outra em cumulação, ou, em último caso, decretar a prisão preventiva, nos termos do parágrafo único do art. 312 deste Código.\n§ 5º O juiz poderá, de ofício ou a pedido das partes, revogar a medida cautelar ou substituí-la quando verificar a falta de motivo para que subsista, bem como voltar a decretá-la, se sobrevierem razões que a justifiquem.\n§ 6º A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, observado o art. 319 deste Código, e o não cabimento da substituição por outra medida cautelar deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, de forma individualizada."
+  }
+ ]
+}

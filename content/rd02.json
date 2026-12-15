@@ -1,0 +1,827 @@
+{
+  "id": "rd02",
+  "titulo": "Atualidades em segurança pública (2025-2026)",
+  "resumo": [
+    {
+      "titulo": "A. Lei 15.358/2026: a lei antifacção",
+      "texto": [
+        "A **Lei 15.358, de 24/03/2026** (Marco Legal do Combate ao Crime Organizado, ou Lei Raul Jungmann), endureceu o combate às facções criminosas. Ela criou o crime de **domínio social estruturado** e o de **favorecimento** a esse domínio, e tratou de bens, prisão e investigação dos grupos.",
+        "A lei define a **facção criminosa** como o agrupamento de **três ou mais pessoas** que usa violência, grave ameaça ou coação para impor **controle territorial ou social**. Essa definição é o ponto de partida para qualquer questão sobre o tema."
+      ],
+      "lei": "",
+      "itens": [
+        "Facção: [[três ou mais pessoas]] que impõem controle territorial ou social pela violência.",
+        "Lei sancionada em [[24/03/2026]] (publicada no DOU em 25/03/2026).",
+        "Vigência: [[na data da publicação]] (art. 44)."
+      ],
+      "exemplo": "Um grupo de quatro pessoas que cobra pedágio de moradores de uma área e impõe regras de convivência enquadra-se na definição de facção.",
+      "juris": [
+        {
+          "t": "Lei 15.358/2026, art. 2º, §2º: definição de organização criminosa ultraviolenta denominada facção criminosa.",
+          "fonte": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+          "status": "vigente"
+        },
+        {
+          "t": "Lei 15.358/2026: notícia com resumo das mudanças, datas e vigência.",
+          "fonte": "https://www.congressoemfoco.com.br/noticia/117528/nova-lei-antifaccao-entra-em-vigor-veja-a-integra-e-o-que-muda",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "A definição usa três ou mais pessoas, e não cinco. A lei entrou em vigor na data da publicação, e não após vacatio legis."
+    },
+    {
+      "titulo": "B. Tipos penais, penas e vedações",
+      "texto": [
+        "O **domínio social estruturado** tem pena de **reclusão de 20 a 40 anos** (art. 2º). O **favorecimento** a esse domínio tem pena de **reclusão de 12 a 20 anos** e multa (art. 3º). São considerados **hediondos** os crimes do **caput e do §1º do art. 2º** e os do **art. 3º** (art. 4º); a lei também os incluiu no parágrafo único do art. 1º da Lei 8.072/1990 (inciso VIII). O §3º do art. 2º foi vetado.",
+        "Nos crimes dos arts. 2º e 3º, não cabem anistia, graça, indulto, fiança nem livramento condicional (art. 2º, §4º, e art. 3º, parágrafo único). Atos preparatórios também são punidos, com a pena do crime consumado reduzida de 1/3 até 1/2 (art. 2º, §5º). O auxílio-reclusão é vedado aos dependentes do segurado que estiver preso cautelarmente ou cumprindo pena em regime fechado ou semiaberto por esses crimes (art. 2º, §6º)."
+      ],
+      "lei": "",
+      "itens": [
+        "Domínio social estruturado: reclusão de [[20 a 40 anos]].",
+        "Favorecimento: reclusão de [[12 a 20 anos]] e multa.",
+        "Aumento de [[2/3 até o dobro]] nas hipóteses do §1º (ex.: liderança, uso de drones, envolvimento de crianças).",
+        "Vedados: [[anistia, graça, indulto, fiança e livramento condicional]].",
+        "Hediondos: caput e §1º do art. 2º e art. 3º ([[art. 4º]])."
+      ],
+      "exemplo": "Um líder que financia a facção e recruta menores responde pelo crime do art. 2º, com aumento de pena pela liderança e pelo envolvimento de crianças.",
+      "juris": [
+        {
+          "t": "Lei 15.358/2026, arts. 2º a 4º e §§ 1º, 4º, 5º e 6º.",
+          "fonte": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Penas conferidas no texto do Planalto: 20 a 40 anos (art. 2º) e 12 a 20 anos e multa (art. 3º). O §3º do art. 2º foi vetado (a mensagem de veto o descreve como pena para quem pratica as condutas sem integrar organização criminosa). Hediondez: caput e §1º do art. 2º e art. 3º, e não a lei inteira."
+    },
+    {
+      "titulo": "C. Bloqueio de bens: antes e depois da condenação",
+      "texto": [
+        "A lei prevê bloqueio cautelar de bens que pode ser decretado no curso da investigação ou da ação penal, com contraditório diferido. O investigado tem prazo para provar a origem lícita dos bens. Para pessoas jurídicas, há intervenção judicial inicial pelo prazo de seis meses, prorrogável.",
+        "Após o trânsito em julgado, as medidas cautelares podem ser convertidas em perda definitiva, com confisco ampliado (art. 11). Há ainda ação civil autônoma de perdimento, imprescritível (art. 12, §3º), cuja declaração independe da aferição de responsabilidade civil ou criminal, ressalvada a sentença penal absolutória que reconheça taxativamente a inexistência do fato (art. 17)."
+      ],
+      "lei": "",
+      "itens": [
+        "Bloqueio cautelar: decretável [[durante a investigação ou a ação penal]].",
+        "Prazo para provar origem lícita: [[10 dias]].",
+        "Ação civil autônoma: pode ser proposta [[independentemente de condenação penal]].",
+        "Ação civil de perdimento: [[imprescritível]]."
+      ],
+      "exemplo": "Ao investigar um comerciante ligado a uma facção, o juiz pode bloquear bens na fase de investigação, e o comerciante tem prazo para comprovar a origem lícita deles.",
+      "juris": [
+        {
+          "t": "Lei 15.358/2026, art. 9º, I e §§ 1º e 6º (cautelar); art. 10 (pessoa jurídica); art. 11 (após trânsito em julgado); art. 12 (ação civil autônoma, imprescritível, §3º) e art. 17.",
+          "fonte": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não confunda bloqueio cautelar, anterior à condenação, com perdimento após o trânsito em julgado. O prazo de 10 dias para provar a origem lícita está no art. 9º, §6º."
+    },
+    {
+      "titulo": "D. Inquérito, custódia e banco de dados",
+      "texto": [
+        "Os prazos do inquérito são de **90 dias** com indiciado preso e de **270 dias** com indiciado solto, prorrogáveis por igual período. Descumprir o prazo não gera automaticamente o relaxamento da prisão.",
+        "A lei cria o **Banco Nacional de Dados de Organizações Criminosas**, que deve ser regulamentado em 180 dias, e manda os estados criarem bancos estaduais. A inclusão de um CPF ou CNPJ presume o vínculo com a organização. A audiência de custódia deve ocorrer em 24 horas, por videoconferência (art. 310 do CPP, alterado pelo art. 38 da lei)."
+      ],
+      "lei": "",
+      "itens": [
+        "Inquérito com indiciado preso: [[90 dias]], prorrogáveis.",
+        "Inquérito com indiciado solto: [[270 dias]], prorrogáveis.",
+        "Descumprir o prazo: [[não gera automaticamente o relaxamento]] da prisão.",
+        "Banco de dados: inclusão de CPF ou CNPJ [[presume o vínculo]]."
+      ],
+      "exemplo": "Preso o investigado em 1º de março, o inquérito tem 90 dias, e a prorrogação deve ser pedida dentro do prazo legal.",
+      "juris": [
+        {
+          "t": "Lei 15.358/2026, art. 5º e §§ 1º, 3º e 4º; art. 29 e § 6º (banco de dados).",
+          "fonte": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15358.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Quem chuta 30 ou 60 dias erra. Os prazos da lei são de 90 e 270 dias."
+    },
+    {
+      "titulo": "E. Lei 15.407/2026: presídios federais e RDD",
+      "texto": [
+        "A **Lei 15.407, de 11/05/2026**, altera a Lei 11.671/2008 e a Lei de Execução Penal. Ela prevê a possibilidade de inclusão, em presídio federal de segurança máxima, de preso acusado ou condenado por homicídio qualificado contra autoridades ou agentes públicos, inclusive policiais no exercício da função.",
+        "A lei diz que o preso será preferencialmente recolhido a estabelecimento federal, e não de forma obrigatória. Audiências devem ocorrer, sempre que possível, por videoconferência. O diretor do estabelecimento, outra autoridade administrativa ou o Ministério Público podem pedir ao juiz a inclusão no RDD desde a chegada do preso."
+      ],
+      "lei": "",
+      "itens": [
+        "Inclusão em presídio federal: [[possibilidade]], e não obrigatoriedade automática.",
+        "Destinatário: homicídio qualificado contra [[autoridades ou agentes públicos]].",
+        "Audiências: [[preferencialmente por videoconferência]].",
+        "RDD: pedido ao juiz [[desde a chegada]] do preso."
+      ],
+      "exemplo": "Um preso que matou um policial civil no exercício da função pode ser enviado a presídio federal, e o juiz decide o pedido em até 15 dias.",
+      "juris": [
+        {
+          "t": "Lei 15.407/2026: altera a Lei 11.671/2008 e a LEP, com inclusão em presídio federal e RDD.",
+          "fonte": "https://agenciagov.ebc.com.br/noticias/202605/lei-preve-presidio-federal-de-seguranca-maxima-para-quem-matar-agente-publico",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não é regra obrigatória, mas possibilidade. A lei é de 11/05/2026, publicada no DOU em 12/05/2026 (retificada em 22/05/2026), e vigora desde a publicação. Houve vetos: confira a mensagem de veto antes de cravar detalhes dos §§ do art. 52 da LEP."
+    },
+    {
+      "titulo": "F. PEC da Segurança Pública",
+      "texto": [
+        "A Câmara aprovou a PEC da Segurança Pública em março de 2026, e o texto seguiu ao Senado. Na sequência, o Senado aprovou a proposta em dois turnos, com 73 votos no primeiro e 75 no segundo, sem nenhum voto contrário (confira a data exata da votação no Senado, que as fontes indicam como novembro de 2026).",
+        "O Congresso promulgou a PEC em sessão solene em **3/12/2026**, como **Emenda Constitucional nº 142** (PEC 18/2025). O texto reforça a Polícia Federal contra milícias e organizações criminosas interestaduais, amplia a atuação da PRF para ferrovias e hidrovias federais e inclui o Susp na Constituição. Protege o FNSP, o Funpen e o Funapol contra bloqueios e desvio de finalidade, autoriza polícias municipais, institui o Sistema de Políticas Penais e não reduz a maioridade penal. Uma Medida Provisória, assinada na mesma ocasião, cria o Ministério da Segurança Pública."
+      ],
+      "lei": "",
+      "itens": [
+        "Polícia Federal: investigar [[milícias e organizações criminosas]] de atuação interestadual ou com conexões internacionais.",
+        "PRF: patrulhar [[ferrovias e hidrovias federais]], além das estradas.",
+        "Susp: passa a integrar a [[Constituição]].",
+        "Fundos: FNSP, Funpen e Funapol ficam [[protegidos]] contra bloqueios e desvio de finalidade."
+      ],
+      "exemplo": "A PRF passa a poder patrulhar uma ferrovia federal, e o governador continua com o comando da polícia militar do estado.",
+      "juris": [
+        {
+          "t": "PEC da Segurança Pública: aprovação no Senado, em dois turnos, sem votos contrários.",
+          "fonte": "https://www.oliberal.com/politica/senado-aprova-pec-da-seguranca-em-dois-turnos-por-unanimidade-1.1190116",
+          "status": "atencao"
+        },
+        {
+          "t": "PEC da Segurança Pública: promulgação e conteúdo do texto.",
+          "fonte": "https://www.band.com.br/politica/congresso-promulga-pec-da-seguranca-publica-veja-o-que-muda",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Número (EC 142) e data (3/12/2026) conferidos em fontes do Ministério da Justiça e de imprensa. Confira ainda a data da votação no Senado e a redação dos artigos alterados no texto da emenda."
+    },
+    {
+      "titulo": "G. Violência contra a mulher: 2026",
+      "texto": [
+        "A **Lei 15.438, de 18/06/2026**, ampliou de seis para **doze meses** o prazo para a vítima exercer o direito de queixa ou representação em crimes de violência doméstica e familiar contra a mulher. A lei altera o Código Penal, o Código de Processo Penal e a Lei Maria da Penha.",
+        "Em 9 de abril de 2026, o presidente sancionou um conjunto de leis. Entre elas: a Lei 15.383 passou a prever a monitoração eletrônica do agressor como medida protetiva autônoma, e a Lei 15.384 incluiu a violência vicária entre as formas de violência doméstica, criou o vicaricídio (homicídio vicário) no Código Penal e o incluiu entre os hediondos (Leis 15.383 e 15.384, de 9/4/2026)."
+      ],
+      "lei": "",
+      "itens": [
+        "Prazo para queixa ou representação: de [[6 para 12 meses]].",
+        "Monitoração eletrônica: [[medida protetiva autônoma]], deixa de ser apenas complementar.",
+        "Violência vicária: [[forma de violência doméstica]] na Lei Maria da Penha.",
+        "Homicídio vicário (vicaricídio, art. 121-B do CP): pena de [[20 a 40 anos]]."
+      ],
+      "exemplo": "Uma vítima de ameaças que teve medo de denunciar agora tem 12 meses para exercer o direito de representação, e não mais seis.",
+      "juris": [
+        {
+          "t": "Lei 15.438/2026: prazo decadencial de 12 meses em crimes de violência doméstica.",
+          "fonte": "https://agenciagov.ebc.com.br/noticias/202606/lei-maria-da-penha-e-fortalecida-com-prazo-ampliado-para-denuncia-de-violencia-domestica",
+          "status": "vigente"
+        },
+        {
+          "t": "Medidas sancionadas em 9/4/2026: monitoração autônoma, violência vicária e homicídio vicário.",
+          "fonte": "https://agenciagov.ebc.com.br/noticias/202604/presidente-lula-sanciona-conjunto-de-medidas-que-ampliam-protecao-as-mulheres-e-modernizam-enfrentamento-a-violencia-de-genero",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não confunda o prazo de 6 meses, que era o antigo, com o de 12 meses. A Lei 15.383/2026 tornou a monitoração medida autônoma (art. 22, VIII, da Lei Maria da Penha). A Lei 15.384/2026 incluiu a violência vicária (art. 7º, VI), criou o vicaricídio (art. 121-B do CP) e o tornou hediondo."
+    },
+    {
+      "titulo": "H. Segurança pública na Constituição e o Susp",
+      "texto": [
+        "O caput do art. 144 da Constituição diz que a segurança pública é dever do Estado, direito e responsabilidade de todos. O rol de órgãos inclui a Polícia Federal, a Polícia Rodoviária Federal, a Polícia Ferroviária Federal, as polícias civis, as polícias militares e os corpos de bombeiros militares (redação anterior à EC 142/2026; confira o texto constitucional atualizado, que a emenda alterou).",
+        "A **Lei 13.675/2018** instituiu a Política Nacional de Segurança Pública e Defesa Social e criou o **Sistema Único de Segurança Pública (Susp)**, que organiza a cooperação entre os órgãos da área. A EC 142/2026 leva o Susp para a Constituição."
+      ],
+      "lei": "",
+      "itens": [
+        "Art. 144, caput: segurança pública é [[dever do Estado, direito e responsabilidade de todos]].",
+        "Lei 13.675/2018: institui a [[PNSPDS]] e cria o [[Susp]].",
+        "PEC de 2026: leva o Susp para a [[Constituição]]."
+      ],
+      "exemplo": "Numa prova dissertativa sobre integração das forças, a Lei 13.675/2018 e o Susp servem de repertório legítimo, desde que explicados.",
+      "juris": [
+        {
+          "t": "Lei 13.675/2018: Política Nacional de Segurança Pública e Defesa Social e Sistema Único de Segurança Pública.",
+          "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13675-11-junho-2018-786843-normaatualizada-pl.html",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não copie de cabeça a lista do art. 144 sem conferir o texto constitucional atualizado."
+    },
+    {
+      "titulo": "I. O que não foi confirmado nesta pesquisa",
+      "texto": [
+        "Em consulta às fontes oficiais, não foi encontrada uma lei federal específica sobre reconhecimento facial em segurança pública em 2025 ou 2026. Também não foram localizados, com fonte oficial, números atualizados do déficit de vagas do sistema prisional.",
+        "Facções, política nacional e tecnologia devem ser estudados a partir da Lei 15.358/2026, da EC 142/2026 e do Susp, sempre conferindo a fonte antes de usar um dado."
+      ],
+      "lei": "",
+      "itens": [
+        "Reconhecimento facial: [[confira]] lei específica antes de citar.",
+        "Déficit prisional: [[confira]] o dado em fonte oficial (Senappen ou Infopen) antes de citar.",
+        "Facções: use a definição do art. 2º, §2º, da Lei 15.358/2026."
+      ],
+      "exemplo": "Se a banca perguntar sobre reconhecimento facial, responda com princípios gerais (proteção de dados e direitos fundamentais) e não invente lei específica.",
+      "juris": [],
+      "atencao": "Ponto de incerteza: não responda com número ou nome de lei sobre esses temas sem conferir."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Lei 15.358/2026: tipos e penas",
+      "cor": "azul",
+      "linhas": [
+        "Domínio social estruturado (art. 2º): reclusão de [[20 a 40 anos]]",
+        "Favorecimento (art. 3º): reclusão de [[12 a 20 anos]] e multa",
+        "Aumento de 2/3 até o dobro (art. 2º, §1º)",
+        "Facção: três ou mais pessoas, controle territorial ou social (§2º)",
+        "Hediondos: caput e §1º do art. 2º e art. 3º (art. 4º)"
+      ],
+      "caiEmProva": "Pegadinha: três ou mais pessoas, e não cinco; hediondez e pena são cobradas juntas (hediondos: caput e §1º do art. 2º e art. 3º)."
+    },
+    {
+      "titulo": "Lei 15.358/2026: vedações",
+      "cor": "vermelho",
+      "linhas": [
+        "Não cabem anistia, graça, indulto [[e fiança]]",
+        "Não cabe [[livramento condicional]]",
+        "Atos preparatórios também são punidos",
+        "Auxílio-reclusão vedado aos dependentes do preso cautelar ou em regime fechado ou semiaberto"
+      ],
+      "caiEmProva": "Anistia, graça, indulto, fiança e livramento condicional são vedados: não confunda com progressão de regime."
+    },
+    {
+      "titulo": "Bens: cautelar x pós-condenação",
+      "cor": "verde",
+      "linhas": [
+        "Cautelar (art. 9º, I): durante a investigação ou a ação penal",
+        "Origem lícita: prazo de [[10 dias]] para provar",
+        "Pessoa jurídica (art. 10): intervenção judicial de 6 meses, prorrogável",
+        "Pós-trânsito (art. 11): perda definitiva e confisco ampliado",
+        "Ação civil: [[independe]] de condenação penal (art. 17)"
+      ],
+      "caiEmProva": "Cautelar é antes da condenação; perda definitiva é depois do trânsito em julgado."
+    },
+    {
+      "titulo": "Prazos e órgãos",
+      "cor": "laranja",
+      "linhas": [
+        "Inquérito com preso: [[90 dias]], prorrogáveis",
+        "Inquérito com solto: [[270 dias]], prorrogáveis",
+        "Descumprir prazo: não relaxa automaticamente a prisão",
+        "Audiência de custódia: [[24 horas]]",
+        "Banco de dados: CPF ou CNPJ presume vínculo"
+      ],
+      "caiEmProva": "Números de prazo são o alvo típico: 90 e 270, e não 30 e 60."
+    },
+    {
+      "titulo": "Lei 15.407/2026: presídios federais",
+      "cor": "roxo",
+      "linhas": [
+        "Altera a Lei 11.671/2008 e a LEP",
+        "Possibilidade de inclusão, [[preferencialmente]] em presídio federal",
+        "Alvo: homicídio qualificado contra [[autoridades ou agentes públicos]]",
+        "Audiências: [[preferencialmente por videoconferência]]",
+        "RDD: pedido ao juiz desde a chegada do preso"
+      ],
+      "caiEmProva": "Possibilidade e preferência não são obrigatoriedade: cuidado com a palavra obrigatório."
+    },
+    {
+      "titulo": "PEC da Segurança Pública",
+      "cor": "azul",
+      "linhas": [
+        "Polícia Federal: milícias e organizações interestaduais",
+        "PRF: ferrovias e hidrovias federais",
+        "Susp: integra a Constituição",
+        "Fundos: FNSP, Funpen e Funapol protegidos contra [[bloqueios]]",
+        "Ouvidorias e corregedorias independentes"
+      ],
+      "caiEmProva": "Emenda Constitucional nº 142, promulgada em 3/12/2026."
+    },
+    {
+      "titulo": "Violência contra a mulher (2026)",
+      "cor": "vermelho",
+      "linhas": [
+        "Lei 15.438/2026: queixa ou representação de [[6 para 12 meses]]",
+        "Monitoração eletrônica: medida protetiva [[autônoma]]",
+        "Violência vicária: forma de violência doméstica",
+        "Vicaricídio (art. 121-B do CP): [[20 a 40 anos]]; Leis 15.383 e 15.384, de 9/4/2026"
+      ],
+      "caiEmProva": "O prazo antigo era de seis meses; o novo, de doze meses."
+    },
+    {
+      "titulo": "Art. 144 da CF e Lei 13.675/2018",
+      "cor": "verde",
+      "linhas": [
+        "Caput: dever do Estado, direito e responsabilidade de todos",
+        "PF, PRF, PFerroviária Federal",
+        "Polícias civis, militares e bombeiros militares",
+        "Lei 13.675/2018: institui a PNSPDS",
+        "Lei 13.675/2018: cria o [[Susp]]"
+      ],
+      "caiEmProva": "O rol do art. 144 foi alterado pela EC 142/2026: confira o texto atualizado."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Definição de facção (três ou mais pessoas)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: trocar três por cinco, ou exigir armamento ou condenação prévia."
+    },
+    {
+      "ponto": "Pena do domínio social estruturado (20 a 40 anos)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: confundir com a pena do favorecimento (12 a 20 anos)."
+    },
+    {
+      "ponto": "Hediondez dos crimes da lei",
+      "banca": "Cebraspe",
+      "como": "Hediondos: caput e §1º do art. 2º e art. 3º (art. 4º). Pegadinha: dizer que a lei não tratou da hediondez, ou que todos os dispositivos da lei são hediondos."
+    },
+    {
+      "ponto": "Vedações: anistia, graça, indulto, fiança e livramento",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: afirmar que fiança é cabível nesses crimes."
+    },
+    {
+      "ponto": "Bloqueio cautelar de bens antes da condenação",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: dizer que o bloqueio só ocorre após o trânsito em julgado."
+    },
+    {
+      "ponto": "Prazos do inquérito (90 e 270 dias)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: confundir preso e solto, ou inverter os números."
+    },
+    {
+      "ponto": "Descumprimento de prazo e relaxamento",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: afirmar que o prazo vencido relaxa a prisão automaticamente."
+    },
+    {
+      "ponto": "Lei 15.407/2026: possibilidade de presídio federal",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: tratar a inclusão como obrigatória, quando é possibilidade e preferência."
+    },
+    {
+      "ponto": "RDD a pedido do MP ou do diretor",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: restringir o pedido ao juiz ou ao diretor, excluindo o Ministério Público."
+    },
+    {
+      "ponto": "PEC da Segurança Pública: conteúdo",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: atribuir à PEC a redução da maioridade penal, que não ocorreu."
+    },
+    {
+      "ponto": "PEC da Segurança Pública: PRF e fundos",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: dizer que a PRF não pode patrulhar ferrovias, ou que o contingenciamento de fundos está liberado."
+    },
+    {
+      "ponto": "Lei 15.438/2026: prazo de 12 meses",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: manter o prazo de seis meses, ou trocar para dezoito."
+    },
+    {
+      "ponto": "Monitoração eletrônica como medida protetiva autônoma",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: afirmar que a monitoração continua apenas complementar."
+    },
+    {
+      "ponto": "Lei 13.675/2018 e o Susp",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: atribuir à lei a criação da Polícia Federal ou o Código Penal."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Lei 15.358/2026: quando foi sancionada?",
+      "v": "24/03/2026 (DOU de 25/03/2026; vigência na publicação)."
+    },
+    {
+      "f": "Quantas pessoas define uma facção?",
+      "v": "Três ou mais, com controle territorial ou social pela violência."
+    },
+    {
+      "f": "Pena do domínio social estruturado",
+      "v": "Reclusão de 20 a 40 anos."
+    },
+    {
+      "f": "Pena do favorecimento ao domínio social",
+      "v": "Reclusão de 12 a 20 anos e multa."
+    },
+    {
+      "f": "Os crimes dos arts. 2º e 3º são o quê?",
+      "v": "Hediondos (caput e §1º do art. 2º e art. 3º; art. 4º)."
+    },
+    {
+      "f": "Aumento de pena pelo §1º",
+      "v": "De dois terços até o dobro."
+    },
+    {
+      "f": "Vedados nos crimes da lei",
+      "v": "Anistia, graça, indulto, fiança e livramento condicional."
+    },
+    {
+      "f": "Auxílio-reclusão",
+      "v": "Vedado aos dependentes do segurado preso cautelarmente ou em regime fechado ou semiaberto por esses crimes."
+    },
+    {
+      "f": "Bloqueio cautelar de bens é decretável quando?",
+      "v": "Durante a investigação ou a ação penal."
+    },
+    {
+      "f": "Prazo para provar origem lícita dos bens",
+      "v": "10 dias."
+    },
+    {
+      "f": "Intervenção judicial em pessoa jurídica",
+      "v": "Seis meses, prorrogável."
+    },
+    {
+      "f": "Ação civil de perdimento é imprescritível?",
+      "v": "Sim (art. 12, §3º)."
+    },
+    {
+      "f": "Inquérito com indiciado preso",
+      "v": "90 dias, prorrogáveis por igual período."
+    },
+    {
+      "f": "Inquérito com indiciado solto",
+      "v": "270 dias, prorrogáveis por igual período."
+    },
+    {
+      "f": "Descumprir o prazo do inquérito relaxa a prisão?",
+      "v": "Não automaticamente."
+    },
+    {
+      "f": "Prazo para regulamentar o Banco Nacional de Dados",
+      "v": "180 dias."
+    },
+    {
+      "f": "Audiência de custódia",
+      "v": "24 horas."
+    },
+    {
+      "f": "Lei 15.407/2026 altera quais leis?",
+      "v": "A Lei 11.671/2008 e a Lei de Execução Penal."
+    },
+    {
+      "f": "Inclusão em presídio federal é obrigatória?",
+      "v": "Não: é possibilidade, com preferência ao preso."
+    },
+    {
+      "f": "Audiências, pela Lei 15.407",
+      "v": "Preferencialmente por videoconferência."
+    },
+    {
+      "f": "RDD pode ser pedido por quem?",
+      "v": "Pelo diretor, outra autoridade administrativa ou o Ministério Público."
+    },
+    {
+      "f": "PEC da Segurança: Polícia Federal",
+      "v": "Investiga milícias e organizações interestaduais ou com conexões internacionais."
+    },
+    {
+      "f": "PEC da Segurança: PRF",
+      "v": "Passa a patrulhar ferrovias e hidrovias federais."
+    },
+    {
+      "f": "PEC da Segurança: Susp",
+      "v": "Passa a integrar a Constituição."
+    },
+    {
+      "f": "PEC da Segurança: maioridade penal",
+      "v": "Não foi reduzida."
+    },
+    {
+      "f": "PEC da Segurança: fundos",
+      "v": "Protegidos contra bloqueios e desvio de finalidade (FNSP, Funpen e Funapol)."
+    },
+    {
+      "f": "Lei 15.438/2026: prazo de queixa ou representação",
+      "v": "De seis para doze meses (violência doméstica)."
+    },
+    {
+      "f": "Monitoração eletrônica do agressor",
+      "v": "Medida protetiva autônoma, e não só complementar (Lei 15.383/2026)."
+    },
+    {
+      "f": "Violência vicária",
+      "v": "Forma de violência doméstica na Lei Maria da Penha (Lei 15.384/2026, art. 7º, VI)."
+    },
+    {
+      "f": "Lei 13.675/2018 institui o quê?",
+      "v": "A PNSPDS e cria o Susp."
+    },
+    {
+      "f": "Art. 144, caput, da CF",
+      "v": "Segurança pública: dever do Estado, direito e responsabilidade de todos."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Segundo a Lei 15.358/2026, considera-se facção criminosa:",
+      "alternativas": [
+        "A) o agrupamento de três ou mais pessoas que usa violência, grave ameaça ou coação para impor controle territorial ou social.",
+        "B) o agrupamento de cinco ou mais pessoas com finalidade lucrativa.",
+        "C) o grupo que possua armas de fogo de uso restrito.",
+        "D) o grupo cuja existência tenha sido reconhecida por sentença condenatória.",
+        "E) o grupo que atue exclusivamente em presídios."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 2º, §2º, define a facção pelo número de três pessoas e pela violência ou coação para impor controle territorial ou social. As demais alternativas acrescentam exigências que o texto não prevê."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para o crime de domínio social estruturado (art. 2º da Lei 15.358/2026), a lei prevê pena de:",
+      "alternativas": [
+        "A) reclusão de 2 a 8 anos.",
+        "B) detenção de 1 a 3 anos.",
+        "C) reclusão de 20 a 40 anos.",
+        "D) reclusão de 12 a 20 anos.",
+        "E) reclusão de 30 a 50 anos."
+      ],
+      "gabarito": "C",
+      "comentario": "A pena de 20 a 40 anos de reclusão é a do art. 2º. A de 12 a 20 anos é a do favorecimento (art. 3º), o que torna a alternativa D uma pegadinha clássica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A Lei 15.358/2026 trata os crimes dos seus arts. 2º e 3º como:",
+      "alternativas": [
+        "A) afiançáveis.",
+        "B) de menor potencial ofensivo.",
+        "C) passíveis de anistia.",
+        "D) suscetíveis de livramento condicional comum.",
+        "E) hediondos."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 4º declara hediondos os crimes do art. 2º (caput e §1º) e do art. 3º. Anistia e fiança são vedadas, e o livramento condicional também não se aplica, conforme o art. 2º, §4º, aplicável ao art. 3º pelo seu parágrafo único."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos vetos à Lei 15.358/2026, assinale a opção correta.",
+      "alternativas": [
+        "A) A lei foi sancionada sem qualquer veto.",
+        "B) Houve vetos, entre eles o dispositivo que punia quem praticava as condutas do art. 2º sem integrar organização criminosa.",
+        "C) O veto atingiu o crime de domínio social estruturado.",
+        "D) O veto atingiu o banco nacional de dados.",
+        "E) O veto atingiu o art. 4º, que trata de crimes hediondos."
+      ],
+      "gabarito": "B",
+      "comentario": "A mensagem de veto confirma vetos, entre eles o do §3º do art. 2º (condutas praticadas sem integrar organização criminosa). O crime principal, o banco de dados e a hediondez não foram vetados. Também foram vetados o inciso II do art. 91 do CP, alterado pelo art. 33, e o art. 43."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o bloqueio de bens previsto na Lei 15.358/2026.",
+      "alternativas": [
+        "A) Só pode ser decretado após o trânsito em julgado da condenação.",
+        "B) É restrito a pessoas jurídicas.",
+        "C) É vedado antes da condenação.",
+        "D) Pode ser decretado no curso da investigação ou da ação penal, com contraditório diferido.",
+        "E) Concede ao investigado prazo de dois dias para provar a origem lícita dos bens."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 9º, I, admite a cautelar durante a investigação ou a ação penal, com contraditório diferido. O prazo para provar origem lícita é de dez dias, e a conversão em perda definitiva é posterior ao trânsito em julgado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Pela Lei 15.358/2026, o prazo do inquérito policial é de:",
+      "alternativas": [
+        "A) 30 dias com indiciado preso e 60 com indiciado solto.",
+        "B) 60 e 120 dias.",
+        "C) 90 dias com indiciado preso e 270 com indiciado solto, prorrogáveis por igual período.",
+        "D) 180 dias com indiciado preso e 360 com indiciado solto.",
+        "E) 120 e 240 dias."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 5º fixa 90 dias para preso e 270 para solto, prorrogáveis. As demais alternativas trocam esses prazos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A Lei 15.407/2026 altera a Lei 11.671/2008 e a Lei de Execução Penal para:",
+      "alternativas": [
+        "A) prever a possibilidade de inclusão, preferencialmente, de preso por homicídio qualificado contra autoridades ou agentes públicos em presídio federal de segurança máxima.",
+        "B) revogar a Lei 11.671/2008.",
+        "C) restringir a inclusão a presos já condenados com trânsito em julgado.",
+        "D) tornar obrigatórias as audiências presenciais.",
+        "E) aplicar-se apenas a policiais federais."
+      ],
+      "gabarito": "A",
+      "comentario": "A lei fala em possibilidade e em preferência, e não em obrigatoriedade. Também alcança preso provisório e não se limita aos policiais federais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a PEC da Segurança Pública promulgada em dezembro de 2026.",
+      "alternativas": [
+        "A) Reduziu a maioridade penal.",
+        "B) Proibiu governadores de comandar as tropas estaduais.",
+        "C) Permitiu o contingenciamento dos fundos nacionais de segurança.",
+        "D) Incluiu o Sistema Único de Segurança Pública (Susp) no texto constitucional.",
+        "E) Reduziu as atribuições da PRF."
+      ],
+      "gabarito": "D",
+      "comentario": "A PEC leva o Susp para a Constituição. A maioridade não foi reduzida, governadores e prefeitos mantêm o comando de suas tropas, os fundos são protegidos do contingenciamento e a PRF ganhou atribuições. A promulgação ocorreu em 3/12/2026 (EC 142)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que descreve corretamente a Lei 15.438/2026.",
+      "alternativas": [
+        "A) O prazo para denúncia passou de doze para seis meses.",
+        "B) O prazo passou a ser de três meses.",
+        "C) A lei restringiu o prazo a crimes contra a honra.",
+        "D) O prazo de seis meses foi mantido, com aumento apenas para crianças.",
+        "E) Ampliou de seis para doze meses o prazo para a vítima exercer queixa ou representação em crimes de violência doméstica e familiar contra a mulher."
+      ],
+      "gabarito": "E",
+      "comentario": "A lei (DOU de 19/06/2026) amplia o prazo decadencial de seis para doze meses, com novo parágrafo único no art. 103 do CP, art. 38, §2º, do CPP e art. 16-A da Lei Maria da Penha. As demais alternativas invertem o prazo ou criam restrições que a lei não prevê."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das medidas sancionadas em abril de 2026 sobre violência contra a mulher, assinale a opção correta.",
+      "alternativas": [
+        "A) A monitoração eletrônica do agressor passou a ser complementar e sem autonomia.",
+        "B) A violência vicária foi incluída entre as formas de violência doméstica da Lei Maria da Penha.",
+        "C) A audiência de retratação passou a ser realizada sem anuência da vítima.",
+        "D) O homicídio vicário tem pena de seis meses a dois anos.",
+        "E) A violência vicária foi excluída do Código Penal."
+      ],
+      "gabarito": "B",
+      "comentario": "Segundo a notícia oficial, a violência vicária entrou na Lei Maria da Penha. A monitoração passou a ser autônoma, e a audiência de retratação depende da anuência da vítima. As leis são a 15.383 (monitoração autônoma) e a 15.384 (violência vicária e vicaricídio), de 9/4/2026."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a Lei 13.675/2018.",
+      "alternativas": [
+        "A) Criou a Polícia Federal.",
+        "B) Disciplinou o estatuto do desarmamento.",
+        "C) Revogou o Código Penal.",
+        "D) Instituiu a Política Nacional de Segurança Pública e Defesa Social e criou o Sistema Único de Segurança Pública (Susp).",
+        "E) Estabeleceu o calendário eleitoral."
+      ],
+      "gabarito": "D",
+      "comentario": "A lei institui a PNSPDS e cria o Susp. A Polícia Federal existe desde antes e é prevista na Constituição, não nessa lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o caput do art. 144 da Constituição Federal.",
+      "alternativas": [
+        "A) A segurança pública é atribuição exclusiva da União.",
+        "B) A segurança pública é responsabilidade exclusiva dos estados e dos municípios.",
+        "C) A segurança pública é dever do Estado, direito e responsabilidade de todos.",
+        "D) A segurança pública cabe apenas às polícias militares.",
+        "E) A segurança pública é competência das Forças Armadas, em tempo integral."
+      ],
+      "gabarito": "C",
+      "comentario": "O caput do art. 144 atribui a segurança a todos, com o Estado como dever principal. As demais alternativas atribuem a segurança a um único ente ou órgão, o que não corresponde ao texto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a audiência de custódia e a Lei 15.358/2026.",
+      "alternativas": [
+        "A) A audiência de custódia deve ocorrer em 48 horas.",
+        "B) A audiência de custódia não é mencionada na lei.",
+        "C) A audiência de custódia deve ocorrer em 24 horas.",
+        "D) A audiência de custódia é facultativa para todos os presos.",
+        "E) A audiência de custódia é realizada apenas após a sentença."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 310 do CPP, na redação do art. 38 da lei, determina audiência de custódia por videoconferência em até 24 horas após a prisão em flagrante. As demais alternativas alteram o prazo ou a natureza do ato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a ação civil de perdimento de bens prevista na Lei 15.358/2026.",
+      "alternativas": [
+        "A) Prescreve em cinco anos.",
+        "B) É restrita a bens de pessoas jurídicas.",
+        "C) Depende de condenação criminal prévia (art. 17).",
+        "D) É imprescritível, conforme o art. 12, §3º.",
+        "E) Só pode ser proposta pelo Ministério Público após o trânsito em julgado."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 12, §3º, declara a ação imprescritível. O art. 17 diz que ela pode ocorrer independentemente de responsabilização penal. O art. 12 cria a ação civil autônoma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da monitoração eletrônica do agressor, segundo a notícia sobre as leis de abril de 2026, assinale a opção correta.",
+      "alternativas": [
+        "A) Passou a poder ser medida protetiva autônoma, e não apenas complementar.",
+        "B) Passou a depender de sentença condenatória.",
+        "C) Foi vedada pela legislação.",
+        "D) Ficou restrita a crimes contra crianças.",
+        "E) Foi criada apenas para vítimas idosas."
+      ],
+      "gabarito": "A",
+      "comentario": "A Lei 15.383/2026 inclui a monitoração como medida protetiva autônoma (art. 22, VIII, da Lei Maria da Penha). As demais alternativas criam restrições que não aparecem no texto. "
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a Lei 15.358/2026 e a prisão preventiva.",
+      "alternativas": [
+        "A) A lei não admite prisão preventiva nesses crimes.",
+        "B) A lei exige reincidência para a prisão preventiva.",
+        "C) A lei prevê prisão preventiva apenas após a sentença.",
+        "D) A lei considera os crimes causa suficiente para a prisão preventiva.",
+        "E) A lei impede a decretação de prisão preventiva por crime de facção."
+      ],
+      "gabarito": "D",
+      "comentario": "O §9º do art. 2º (conferido no Planalto) considera os crimes causa suficiente para a preventiva. A lei também altera o CPP para permitir a preventiva quando o crime é cometido por integrante da organização."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a inclusão no RDD de preso enviado a presídio federal, segundo a Lei 15.407/2026.",
+      "alternativas": [
+        "A) O diretor do estabelecimento, outra autoridade administrativa ou o Ministério Público podem pedir ao juiz a inclusão no RDD desde a chegada do preso.",
+        "B) O RDD é vedado a presos em presídio federal.",
+        "C) O RDD só pode ser decretado pelo STF.",
+        "D) O RDD só pode ser aplicado após dez anos de prisão.",
+        "E) O RDD não pode ser pedido pelo Ministério Público."
+      ],
+      "gabarito": "A",
+      "comentario": "A lei permite o pedido por essas autoridades, e o juiz decide liminarmente, com decisão final em até 15 dias. As demais alternativas criam restrições inexistentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o julgamento dos homicídios cometidos por membros de organização criminosa ultraviolenta, conexos aos crimes do art. 2º da Lei 15.358/2026.",
+      "alternativas": [
+        "A) São julgados pelo júri popular, sem exceção.",
+        "B) São julgados pelas Varas Criminais Colegiadas (art. 1º-A da Lei 12.694/2012).",
+        "C) São sempre julgados pela Justiça Federal.",
+        "D) São julgados pelo Superior Tribunal de Justiça.",
+        "E) São julgados pelos juizados especiais criminais."
+      ],
+      "gabarito": "B",
+      "comentario": "O §8º do art. 2º remete às Varas Criminais Colegiadas. As demais alternativas indicam órgãos que o texto não menciona para esses homicídios."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o banco de dados criado pela Lei 15.358/2026.",
+      "alternativas": [
+        "A) A lei cria apenas bancos estaduais.",
+        "B) A regulamentação deve ocorrer em 30 dias.",
+        "C) Só a Polícia Federal pode acessar as informações.",
+        "D) A inclusão de CPF ou CNPJ significa condenação criminal.",
+        "E) A inclusão de CPF ou CNPJ presume o vínculo com a organização criminosa."
+      ],
+      "gabarito": "E",
+      "comentario": "O §6º do art. 29 presume o vínculo com a inclusão de CPF ou CNPJ. A regulamentação deve ocorrer em 180 dias e os estados devem criar bancos próprios."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a PEC da Segurança Pública e a Polícia Rodoviária Federal.",
+      "alternativas": [
+        "A) A PRF fica proibida de atuar em estradas.",
+        "B) A PRF passa a patrulhar ferrovias e hidrovias federais, além das estradas.",
+        "C) A PRF passa a ser subordinada aos governadores.",
+        "D) A PRF é extinta.",
+        "E) A PRF passa a julgar crimes de facção."
+      ],
+      "gabarito": "B",
+      "comentario": "Segundo a matéria, a PRF passa a atuar em ferrovias e hidrovias federais, além das estradas. As demais alternativas trazem situações que o texto não prevê."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a atuação da Polícia Federal prevista na PEC da Segurança Pública.",
+      "alternativas": [
+        "A) Investiga milícias e organizações criminosas de atuação interestadual ou com conexões internacionais.",
+        "B) Fica proibida de investigar crimes de facção.",
+        "C) Atua apenas em portos e aeroportos.",
+        "D) Substitui as polícias civis em todos os estados.",
+        "E) Não pode atuar com informações de outros órgãos."
+      ],
+      "gabarito": "A",
+      "comentario": "A matéria aponta respaldo direto para investigar milícias e organizações criminosas com essa característica. As demais alternativas criam limitações que não aparecem no texto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o Sistema Único de Segurança Pública (Susp).",
+      "alternativas": [
+        "A) Foi criado pela Constituição de 1988.",
+        "B) É um órgão subordinado ao Ministério da Fazenda.",
+        "C) Foi extinto pela PEC de 2026.",
+        "D) Não tem relação com a integração entre os órgãos.",
+        "E) Foi criado pela Lei 13.675/2018 e a PEC de 2026 o leva para a Constituição."
+      ],
+      "gabarito": "E",
+      "comentario": "A Lei 13.675/2018 criou o Susp, e a PEC de 2026, segundo a matéria, o inclui na Constituição. A EC 142/2026 foi promulgada em 3/12/2026."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

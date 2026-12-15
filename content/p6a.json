@@ -1,0 +1,1050 @@
+{
+ "id": "p6a",
+ "titulo": "Erro de tipo, erro de proibição e descriminantes putativas",
+ "resumo": [
+  {
+   "titulo": "A. Erro de tipo essencial: conceito e efeito",
+   "texto": [
+    "Erro de tipo é a **falsa representação da realidade** sobre um elemento que compõe o tipo penal. O agente pratica, objetivamente, a conduta descrita na lei, mas não sabe disso: quem leva a bolsa alheia pensando que é a sua não sabe que a coisa é \"alheia\"; quem ofende um servidor sem saber que ele é funcionário público não sabe que está \"desacatando funcionário público\".",
+    "Como o dolo é a vontade consciente de realizar **todos** os elementos do tipo, se a consciência falha num deles o dolo desaparece. Por isso o art. 20 diz que o erro sobre elemento constitutivo do tipo **sempre exclui o dolo**. Como o dolo integra o fato típico (teoria finalista), o erro de tipo atua na **tipicidade**, e não na culpabilidade.",
+    "A expressão técnica preferida pela lei e por parte da doutrina é \"erro sobre elemento constitutivo do tipo legal de crime\". Também se fala em erro de tipo **incriminador** ou **essencial**, para diferenciá-lo do erro acidental (que não exclui nada) e do erro de tipo permissivo (que recai sobre uma excludente)."
+   ],
+   "lei": "CP, art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+   "itens": [
+    "Erro de tipo = erro sobre a [[realidade fática]]: \"não sei o que faço\".",
+    "Todo erro de tipo essencial exclui o [[dolo]], seja evitável ou inevitável.",
+    "Atua no [[fato típico]], não na culpabilidade.",
+    "Pode recair sobre elementares, qualificadoras, majorantes e agravantes: o agente só responde pelo que conhecia.",
+    "Exemplos clássicos: caçador que atira num vulto pensando ser animal; quem pega o celular idêntico do colega achando ser o seu.",
+    "Erro sobre a idade da vítima menor de 14 anos, quando ela aparenta claramente ser mais velha, é [[erro de tipo]] no estupro de vulnerável."
+   ],
+   "exemplo": "Caio sai às pressas da repartição levando o celular do órgão, idêntico ao seu, pensando que era o próprio. Errou sobre a elementar \"coisa alheia\" do peculato-furto: sem dolo, e sem forma culposa compatível, não responde por crime.",
+   "juris": [
+    {
+     "t": "STF, RHC 79.788 (2ª Turma, 2000): o erro quanto à idade da ofendida é erro de tipo, e o Tribunal reconhecia a atipicidade quando se demonstra que ela aparenta ter idade superior a 14 anos. Julgado anterior à Lei 12.015/2009 (ainda falava em violência presumida); o raciocínio do erro de tipo continua válido.",
+     "fonte": "https://portal.stf.jus.br/jurisprudencia/",
+     "status": "atencao"
+    }
+   ],
+   "atencao": "Erro de tipo não reduz pena. Quem diz \"erro de tipo evitável diminui a pena de 1/6 a 1/3\" trocou o art. 20 pelo art. 21."
+  },
+  {
+   "titulo": "B. Erro de tipo escusável × inescusável",
+   "texto": [
+    "O erro de tipo é **escusável** (inevitável, invencível, desculpável) quando nem uma pessoa prudente, com esforço razoável de atenção, teria percebido a realidade. Nesse caso exclui-se o dolo **e a culpa**: o fato é atípico.",
+    "É **inescusável** (evitável, vencível, indesculpável) quando um mínimo de cuidado teria revelado a verdade. Exclui-se o dolo, mas o agente responde por **crime culposo, se houver previsão legal** da forma culposa. Se o tipo não admite culpa (furto, dano, desacato, estupro de vulnerável), o fato fica impune mesmo com erro evitável.",
+    "Daí a pergunta em dois passos que resolve qualquer questão: (1) o erro era evitável? (2) existe a forma culposa daquele crime? Só com dois \"sim\" há punição."
+   ],
+   "lei": "CP, art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+   "itens": [
+    "Inevitável: exclui [[dolo e culpa]], fato atípico.",
+    "Evitável: exclui o dolo e permite punir a [[culpa]], se prevista.",
+    "Sem forma culposa, erro evitável também leva à [[impunidade]].",
+    "Furto, dano, desacato e estupro de vulnerável [[não têm forma culposa]].",
+    "Homicídio e lesão corporal têm forma culposa: erro evitável gera homicídio ou lesão culposa.",
+    "Sinônimos de escusável: inevitável, invencível, desculpável."
+   ],
+   "exemplo": "Caçador atira num vulto atrás da moita achando ser um javali, sem verificar; era outro caçador, que morre. Erro de tipo evitável: responde por homicídio culposo (art. 121, §3º).",
+   "atencao": "\"O erro de tipo exclui o dolo e a culpa\" está incompleto: só o inevitável exclui a culpa. A Cebraspe adora a afirmação genérica."
+  },
+  {
+   "titulo": "C. Erro de tipo nos omissivos impróprios e nos elementos normativos",
+   "texto": [
+    "Nos crimes **omissivos impróprios** (comissivos por omissão), a condição de garantidor integra o tipo. Se o agente não percebe que ocupa essa posição, erra sobre um elemento do tipo. A mãe que assiste a uma violência contra uma criança e não age porque não percebe que é a própria filha incorre em erro de tipo.",
+    "Quando o erro recai sobre **elemento normativo** (\"sem justa causa\", \"indevidamente\"), há divergência. Prevalece que é **erro de tipo**; parte da doutrina vê erro de proibição, porque o agente estaria errando sobre a licitude. Ex.: médico revela segredo do paciente a um parente acreditando haver justa causa (art. 154).",
+    "Não confunda com o **erro de subsunção**: o agente sabe que a conduta é ilícita, mas se engana sobre qual tipo penal a descreve. É irrelevante, porque ninguém precisa conhecer a capitulação exata do crime."
+   ],
+   "itens": [
+    "Ignorar a posição de [[garantidor]] por erro fático = erro de tipo.",
+    "Erro sobre elemento normativo: prevalece [[erro de tipo]], com divergência.",
+    "Erro de [[subsunção]]: erro sobre o enquadramento jurídico; não exclui nada.",
+    "O erro sobre o dever de agir em si (a norma mandamental) é erro de proibição mandamental."
+   ],
+   "exemplo": "Pai vê, à noite, uma criança se afogando na piscina do condomínio e não intervém, sem perceber que é seu filho. Erro sobre a condição que gera o dever de agir: erro de tipo.",
+   "atencao": "A FCC já cobrou como errada a frase \"o erro de tipo não ocorre nos crimes omissivos impróprios\". Ocorre, sim."
+  },
+  {
+   "titulo": "D. Erro determinado por terceiro (art. 20, §2º)",
+   "texto": [
+    "No erro de tipo comum, o agente erra sozinho. No erro **determinado (provocado) por terceiro**, alguém induz o agente ao engano para usá-lo como instrumento. A lei manda punir **quem determinou o erro**.",
+    "Trata-se de hipótese de **autoria mediata**: o provocador é o autor mediato (o \"homem de trás\") e o provocado é o autor imediato, mero instrumento. O provocador responde pelo crime a título de dolo (se provocou dolosamente) ou de culpa (se provocou por descuido).",
+    "O provocado, em regra, não responde: se o erro era inevitável, nada; se agiu com negligência (tinha como perceber), pode responder por culpa, se houver forma culposa. Não há concurso de pessoas, pois falta liame subjetivo."
+   ],
+   "lei": "CP, art. 20, § 2º - Responde pelo crime o terceiro que determina o erro.",
+   "itens": [
+    "Responde o [[terceiro que determina]] o erro.",
+    "É hipótese de [[autoria mediata]].",
+    "Provocado só responde se o seu erro for [[evitável]] e houver forma culposa.",
+    "Não há [[concurso de pessoas]] entre provocador e provocado (sem liame subjetivo).",
+    "Princípio da confiança: quem age na legítima expectativa de que o outro cumpriu seu dever não age com culpa."
+   ],
+   "exemplo": "Produtor troca a arma cenográfica por uma verdadeira e municiada e a entrega ao ator, que dispara na cena e mata a colega. O produtor responde por homicídio doloso (autor mediato); o ator, sem dever de checar a arma, não responde (FGV/PCERJ/2022).",
+   "atencao": "A Cebraspe já apresentou a ideia de que o executor induzido responde sozinho e o indutor só como partícipe: está errado. Responde quem provocou o erro, como autor."
+  },
+  {
+   "titulo": "E. Erro de proibição: conceito",
+   "texto": [
+    "No erro de proibição (erro sobre a ilicitude do fato, art. 21) o agente **representa perfeitamente a realidade**: sabe o que faz. O que ele ignora é que aquilo é **proibido**. A fórmula é: \"sei o que faço, mas acho que é permitido\".",
+    "O erro atinge a **potencial consciência da ilicitude**, elemento da culpabilidade. O dolo permanece e o fato continua típico e ilícito; o que se afeta é a reprovabilidade. Por isso a consequência é **isenção ou redução de pena**, nunca atipicidade.",
+    "A potencial consciência da ilicitude se mede **pela pessoa do agente**, e não pelo homem médio: escolaridade, meio social, acesso à informação e experiência de vida importam. Basta que o agente pudesse saber que a conduta é contrária ao Direito; não se exige que conheça o artigo de lei."
+   ],
+   "lei": "CP, art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.",
+   "itens": [
+    "Erro de proibição = erro sobre a [[ilicitude]]: sabe o que faz, acha permitido.",
+    "Afeta a [[potencial consciência da ilicitude]] (culpabilidade).",
+    "O dolo [[permanece]].",
+    "Análise pela [[pessoa concreta]], não pelo homem médio.",
+    "Mesmo fato, erros diferentes: achar que pode ficar com coisa achada = proibição; achar que o relógio achado é o seu = tipo."
+   ],
+   "exemplo": "Morador simples do interior acha um relógio de ouro na rua e fica com ele, sem saber que reter coisa achada é crime (art. 169, parágrafo único, II). Sabe que o relógio é de outra pessoa: erro de proibição. Se achasse que era o relógio que ele mesmo perdera, seria erro de tipo.",
+   "atencao": "Erro de proibição não \"exclui o dolo\" nem permite \"punição por culpa\". Essas são consequências do erro de tipo."
+  },
+  {
+   "titulo": "F. Erro de proibição inevitável × evitável e desconhecimento da lei",
+   "texto": [
+    "Se o erro era **inevitável** (escusável), exclui-se a culpabilidade e o agente é **isento de pena**. Se era **evitável** (inescusável), a culpabilidade permanece e o agente responde pelo crime doloso, com pena **diminuída de 1/6 a 1/3**, conforme o grau de possibilidade de conhecer a ilicitude.",
+    "O parágrafo único do art. 21 define o erro evitável: o agente atua ou se omite sem a consciência da ilicitude, quando **lhe era possível, nas circunstâncias, ter ou atingir essa consciência**.",
+    "Atenção à primeira frase do art. 21: **o desconhecimento da lei é inescusável**. Não confunda: ignorar a existência formal de uma lei não isenta de pena (no máximo, gera a atenuante do art. 65, II); o que isenta é o erro inevitável sobre a **ilicitude do fato**, ou seja, sobre o caráter proibido daquela conduta concreta."
+   ],
+   "lei": "CP, art. 21, parágrafo único - Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.",
+   "itens": [
+    "Inevitável: [[isenta de pena]] (exclui a culpabilidade).",
+    "Evitável: reduz de [[1/6 a 1/3]].",
+    "Desconhecimento da lei é [[inescusável]].",
+    "Desconhecimento da lei pode ser [[atenuante]] (art. 65, II).",
+    "Erro evitável: podia, nas circunstâncias, atingir a consciência da ilicitude.",
+    "Não confundir 1/6 a 1/3 (erro de proibição evitável) com 1/3 a 2/3 (tentativa, arrependimento posterior)."
+   ],
+   "exemplo": "Idoso analfabeto, que sempre viveu da mata em zona rural, corta árvores de área de preservação sem saber que isso é proibido. Pelas condições pessoais, erro de proibição direto inevitável: exclui-se a culpabilidade (FGV/TJRN/2023).",
+   "atencao": "\"O erro sobre a ilicitude do fato, se inevitável, diminui a pena\" está errado: inevitável isenta; evitável é que reduz."
+  },
+  {
+   "titulo": "G. Espécies de erro de proibição: direto, indireto e mandamental",
+   "texto": [
+    "**Direto**: o agente acha que a conduta em si é lícita, porque desconhece a norma proibitiva ou a interpreta mal (o morador que fica com a coisa achada; o turista que acha permitido algo que aqui é crime).",
+    "**Indireto** (erro de permissão): o agente sabe que a conduta é, em regra, proibida, mas acredita que uma **causa de justificação o autoriza**, seja porque imagina uma excludente que **não existe**, seja porque supõe que a excludente real tem **limites maiores** do que tem. É erro sobre a norma, não sobre os fatos.",
+    "**Mandamental**: ocorre nos crimes omissivos, quando o agente erra sobre o dever de agir imposto pela norma (acha que não precisa socorrer, por exemplo). Todas as espécies têm a mesma consequência do art. 21."
+   ],
+   "itens": [
+    "Direto: acha a [[conduta lícita]].",
+    "Indireto: acha que uma [[excludente]] o autoriza (existência ou limites).",
+    "Mandamental: erro sobre o [[dever de agir]] nos omissivos.",
+    "Todas seguem o [[art. 21]]: isenta (inevitável) ou reduz 1/6 a 1/3 (evitável).",
+    "Namorado de 18 anos que sabe da idade (13) da namorada e da proibição, mas acha que o namoro justifica a relação: erro de proibição indireto."
+   ],
+   "exemplo": "Turista com receita estrangeira de canabidiol traz cigarros de maconha ao Brasil sabendo que a droga é proibida, mas crendo que a receita o autoriza: erro de proibição indireto (FCC/TJSE/2015).",
+   "atencao": "No erro de proibição indireto o agente não erra sobre fatos. Se errar sobre os fatos (imaginar agressão que não existe), é erro de tipo permissivo."
+  },
+  {
+   "titulo": "H. Descriminantes putativas e as teorias da culpabilidade",
+   "texto": [
+    "Descriminante putativa é a excludente imaginária: o agente supõe estar amparado por legítima defesa, estado de necessidade, estrito cumprimento do dever legal ou exercício regular de direito que, na realidade, não existe. A doutrina majoritária limita o conceito às **excludentes de ilicitude**.",
+    "A **teoria extremada (estrita) da culpabilidade** trata toda descriminante putativa como erro de proibição. A **teoria limitada da culpabilidade**, adotada pelo CP (item 17 da Exposição de Motivos da Parte Geral), separa: erro sobre os **pressupostos fáticos** da excludente = **erro de tipo permissivo** (art. 20, §1º); erro sobre a **existência ou os limites** da excludente = **erro de proibição indireto** (art. 21).",
+    "A descriminante putativa **nunca exclui a ilicitude**: a situação justificante não existiu. A consequência do erro de tipo permissivo é a do art. 20, §1º: erro plenamente justificado **isenta de pena**; erro derivado de culpa gera punição por **crime culposo**, se previsto."
+   ],
+   "lei": "CP, art. 20, § 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.",
+   "itens": [
+    "CP adotou a teoria [[limitada]] da culpabilidade.",
+    "Erro sobre os fatos da excludente = erro de tipo [[permissivo]].",
+    "Erro sobre existência/limites da excludente = erro de proibição [[indireto]].",
+    "Teoria extremada: toda descriminante putativa é [[erro de proibição]].",
+    "Erro plenamente justificado: [[isento de pena]].",
+    "Erro derivado de culpa: responde por [[crime culposo]], se previsto.",
+    "Descriminante putativa nunca exclui a ilicitude."
+   ],
+   "exemplo": "Policial em operação vê homem saindo de casa com guarda-chuva de ponta metálica, pensa que é arma e atira, matando-o. Legítima defesa putativa por erro de tipo permissivo: se o erro for justificável, isento de pena; se evitável, homicídio culposo.",
+   "atencao": "Há divergência sobre a natureza do erro de tipo permissivo inevitável: parte da doutrina diz que exclui o dolo; outra, que exclui a culpabilidade (\"isento de pena\"). Em prova, a resposta mais segura repete a lei: isenta de pena; se evitável, culpa."
+  },
+  {
+   "titulo": "I. Culpa imprópria",
+   "texto": [
+    "A parte final do art. 20, §1º cria a chamada **culpa imprópria** (culpa por extensão, por assimilação ou por equiparação). O agente **quer** o resultado (atira para matar quem imagina ser um assaltante), mas, como seu erro sobre a situação de fato era evitável, a lei manda puni-lo **como se tivesse agido com culpa**.",
+    "Por ser uma conduta no fundo dolosa tratada como culposa, a culpa imprópria **admite tentativa**, ao contrário da culpa própria. Essa é uma pegadinha clássica de prova.",
+    "A punição por culpa depende, como sempre, de o crime admitir a forma culposa."
+   ],
+   "itens": [
+    "Culpa imprópria: o agente [[quer o resultado]], mas responde por culpa.",
+    "Surge do erro [[evitável]] em descriminante putativa.",
+    "Admite [[tentativa]], exceção à regra dos crimes culposos.",
+    "Também chamada culpa por extensão, assimilação ou equiparação."
+   ],
+   "exemplo": "Pai ouve barulho de madrugada, vê um vulto e atira, achando ser ladrão; era o filho, que sobrevive. Se o erro era evitável (bastava acender a luz), responde por tentativa de homicídio culposo, hipótese aceita na culpa imprópria.",
+   "atencao": "\"Crime culposo não admite tentativa\" é regra; a culpa imprópria é a exceção que a banca gosta de cobrar."
+  },
+  {
+   "titulo": "J. Erro de tipo permissivo × erro de proibição indireto",
+   "texto": [
+    "Os dois recaem sobre uma causa de justificação, por isso se confundem. A diferença está **no objeto do erro**: no permissivo, o agente erra sobre a **realidade** (imagina um fato que, se existisse, autorizaria a reação); no indireto, conhece perfeitamente os fatos e erra sobre o **Direito** (acha que a excludente existe ou permite mais do que permite).",
+    "Exemplo de permissivo: José atira de madrugada no próprio filho achando ser um ladrão. Exemplo de indireto: no naufrágio, José, sabendo exatamente o que acontece, agride Marcelo para impedir que ele use o segundo bote, porque queria usá-lo para salvar seus pertences. O estado de necessidade não autoriza sacrificar uma vida para salvar bens.",
+    "Consequências também diferem: o permissivo segue o art. 20, §1º (isenta ou pune por culpa); o indireto segue o art. 21 (isenta ou reduz de 1/6 a 1/3, sempre como crime doloso)."
+   ],
+   "itens": [
+    "Permissivo: erro sobre os [[fatos]] da excludente.",
+    "Indireto: erro sobre a [[existência ou limites]] da excludente.",
+    "Permissivo evitável: [[crime culposo]].",
+    "Indireto evitável: crime doloso com pena reduzida de [[1/6 a 1/3]].",
+    "Excesso por achar que a excludente permite mais: erro de proibição indireto."
+   ],
+   "exemplo": "Pessoa que, após ser agredida, acha que a legítima defesa permite buscar o agressor em casa no dia seguinte para revidar: sabe de todos os fatos, erra sobre os limites da excludente. Erro de proibição indireto.",
+   "atencao": "\"Todo erro sobre causa de justificação é erro de proibição\" só vale para a teoria extremada. Para o CP (teoria limitada), está errado."
+  },
+  {
+   "titulo": "K. Descriminante putativa × delito putativo",
+   "texto": [
+    "Na **descriminante putativa** o agente acredita estar agindo licitamente, mas pratica fato típico e ilícito. No **delito putativo** (crime imaginário) ocorre o inverso: o agente acredita estar cometendo crime, mas pratica um **indiferente penal**.",
+    "O delito putativo pode decorrer de **erro de proibição às avessas** (acha que é crime o que não é: o motorista que arranha um carro sem querer e foge com medo de responder por \"dano culposo\", que não existe; o pai que mantém relação com filha maior e capaz achando que comete \"incesto\"), de **erro de tipo às avessas** (transporta farinha achando que é cocaína) ou de **obra do agente provocador** (flagrante preparado).",
+    "Em todos os casos não há crime: pune-se o fato, não a intenção."
+   ],
+   "juris": [
+    {
+     "t": "STF, Súmula 145: não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.",
+     "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp",
+     "status": "vigente"
+    }
+   ],
+   "itens": [
+    "Descriminante putativa: pensa agir [[licitamente]], mas o fato é típico e ilícito.",
+    "Delito putativo: pensa cometer crime, mas o fato é [[atípico]].",
+    "Dano culposo [[não existe]] no CP.",
+    "Delito putativo por erro de tipo: transportar [[farinha]] achando ser cocaína.",
+    "Flagrante preparado: Súmula [[145]] do STF."
+   ],
+   "exemplo": "Motorista esbarra sem querer no carro estacionado, amassa a porta e foge achando que cometeu crime de dano. Não há dano culposo: delito putativo, fato atípico (pode haver só responsabilidade civil).",
+   "atencao": "Delito putativo por erro de tipo não é o mesmo que erro de tipo permissivo. A FGV chegou a dar como certa uma alternativa que confundia os dois, e a questão foi criticada."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Erro de tipo essencial (art. 20)",
+   "cor": "azul",
+   "linhas": [
+    "Objeto do erro: [[elemento do tipo]] (a realidade)",
+    "Inevitável: exclui dolo e culpa, fato atípico",
+    "Evitável: exclui o dolo, pune a [[culpa]] se prevista",
+    "Sem forma culposa: impune em qualquer caso",
+    "Atua no fato típico"
+   ],
+   "caiEmProva": "Erro evitável em furto, dano ou desacato não gera punição: não há forma culposa."
+  },
+  {
+   "titulo": "Erro de proibição (art. 21)",
+   "cor": "vermelho",
+   "linhas": [
+    "Objeto do erro: a [[ilicitude]] do fato (a regra)",
+    "Dolo permanece",
+    "Inevitável: isenta de pena (exclui culpabilidade)",
+    "Evitável: reduz de [[1/6 a 1/3]]",
+    "Desconhecimento da lei: inescusável (no máximo atenuante, art. 65, II)"
+   ],
+   "caiEmProva": "Banca troca 1/6 a 1/3 por 1/3 a 2/3 ou diz que o inevitável apenas reduz."
+  },
+  {
+   "titulo": "Erro de tipo × erro de proibição",
+   "cor": "roxo",
+   "linhas": [
+    "Tipo: \"não sei o que faço\"",
+    "Proibição: \"sei o que faço, acho que é permitido\"",
+    "Tipo atinge o [[dolo]] (fato típico)",
+    "Proibição atinge a [[potencial consciência da ilicitude]]",
+    "Tipo evitável: culpa; proibição evitável: redução de pena"
+   ],
+   "caiEmProva": "Caso concreto para classificar: pergunte se o agente conhecia os fatos."
+  },
+  {
+   "titulo": "Teorias da culpabilidade nas descriminantes putativas",
+   "cor": "verde",
+   "linhas": [
+    "Extremada: toda descriminante putativa = [[erro de proibição]]",
+    "Limitada (CP): erro sobre fatos = erro de tipo permissivo",
+    "Limitada (CP): erro sobre existência/limites = erro de proibição indireto",
+    "Fonte da opção: Exposição de Motivos da Parte Geral"
+   ],
+   "caiEmProva": "Cebraspe pergunta \"à luz da teoria extremada\" para ver se você troca as teorias."
+  },
+  {
+   "titulo": "Erro de tipo permissivo × erro de proibição indireto",
+   "cor": "laranja",
+   "linhas": [
+    "Permissivo: imagina [[fato]] que justificaria a ação",
+    "Indireto: conhece os fatos, erra sobre a [[norma]] permissiva",
+    "Permissivo: art. 20, §1º (isenta ou culpa)",
+    "Indireto: art. 21 (isenta ou reduz 1/6 a 1/3)",
+    "Ex. permissivo: atira no filho achando ser ladrão",
+    "Ex. indireto: agride para salvar bens com sacrifício de vida"
+   ],
+   "caiEmProva": "Arma de brinquedo, guarda-chuva, celular: sempre erro de tipo permissivo."
+  },
+  {
+   "titulo": "Art. 20, §1º: consequências",
+   "cor": "azul",
+   "linhas": [
+    "Erro plenamente justificado: [[isento de pena]]",
+    "Erro derivado de culpa: crime culposo, se previsto",
+    "Culpa imprópria: quer o resultado, responde por culpa",
+    "Culpa imprópria admite [[tentativa]]",
+    "Nunca exclui a ilicitude"
+   ],
+   "caiEmProva": "\"Isento de pena\" é a expressão da lei, não \"exclui a ilicitude\"."
+  },
+  {
+   "titulo": "Erro determinado por terceiro (art. 20, §2º)",
+   "cor": "vermelho",
+   "linhas": [
+    "Responde o [[provocador]]",
+    "Provocador = autor mediato",
+    "Provocado: nada, se erro inevitável",
+    "Provocado: culpa, se erro evitável e houver forma culposa",
+    "Sem liame subjetivo: não há concurso de pessoas"
+   ],
+   "caiEmProva": "Médico, enfermeira e veneno; produtor, ator e arma verdadeira."
+  },
+  {
+   "titulo": "Espécies de erro de proibição",
+   "cor": "verde",
+   "linhas": [
+    "Direto: acha a conduta lícita",
+    "Indireto: acha que excludente o autoriza",
+    "Mandamental: erra sobre o [[dever de agir]] (omissivos)",
+    "Todas: mesma consequência do art. 21"
+   ],
+   "caiEmProva": "Turista com receita estrangeira de maconha: proibição indireto."
+  },
+  {
+   "titulo": "Descriminante putativa × delito putativo",
+   "cor": "roxo",
+   "linhas": [
+    "Descriminante: pensa agir licitamente; fato é típico e ilícito",
+    "Delito putativo: pensa cometer crime; fato é [[atípico]]",
+    "Delito putativo por erro de proibição: \"dano culposo\"",
+    "Delito putativo por erro de tipo: farinha como cocaína",
+    "Por obra do agente provocador: Súmula 145 STF"
+   ],
+   "caiEmProva": "Cebraspe (PC-AL/2023) definiu corretamente as duas figuras num único item."
+  },
+  {
+   "titulo": "Escusável ou inescusável: sinônimos",
+   "cor": "laranja",
+   "linhas": [
+    "Escusável = inevitável = invencível = desculpável",
+    "Inescusável = evitável = vencível = indesculpável",
+    "Erro de tipo: mede-se pela diligência razoável",
+    "Erro de proibição: mede-se pela [[pessoa do agente]]"
+   ],
+   "caiEmProva": "A banca troca os sinônimos para confundir: \"erro vencível isenta de pena\" está errado."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Consequências do erro de tipo (art. 20)",
+   "banca": "Ambas",
+   "como": "Afirma que o erro de tipo sempre exclui dolo e culpa, ou que o evitável reduz pena. Certo: exclui o dolo sempre; a culpa, só se inevitável."
+  },
+  {
+   "ponto": "Consequências do erro de proibição (art. 21)",
+   "banca": "Ambas",
+   "como": "Troca \"inevitável isenta / evitável reduz 1/6 a 1/3\" ou diz que o erro de proibição exclui o dolo."
+  },
+  {
+   "ponto": "Desconhecimento da lei",
+   "banca": "Cebraspe",
+   "como": "Diz que o desconhecimento da lei isenta pessoa simples. É inescusável; o que isenta é o erro inevitável sobre a ilicitude do fato."
+  },
+  {
+   "ponto": "Teoria limitada × extremada",
+   "banca": "Cebraspe",
+   "como": "\"Todo erro sobre causa de justificação é erro de proibição\" (errado no CP) ou pergunta pela teoria extremada (aí é certo)."
+  },
+  {
+   "ponto": "Legítima defesa putativa em caso policial",
+   "banca": "Ambas",
+   "como": "Policial atira em quem segura guarda-chuva, celular ou arma de brinquedo. Resposta: erro de tipo permissivo, isenta se justificável; culpa se evitável."
+  },
+  {
+   "ponto": "Bolsa, celular ou bicicleta idênticos",
+   "banca": "Ambas",
+   "como": "Agente leva o objeto alheio achando ser o seu: erro de tipo essencial; furto não tem forma culposa, fato atípico."
+  },
+  {
+   "ponto": "Erro determinado por terceiro",
+   "banca": "Ambas",
+   "como": "Pergunta quem responde: o provocador, como autor mediato; o provocado só por culpa, se evitável."
+  },
+  {
+   "ponto": "Erro de proibição pela pessoa do agente",
+   "banca": "AOCP",
+   "como": "Caso com pessoa humilde, analfabeta, zona rural: erro de proibição direto inevitável, exclui a culpabilidade."
+  },
+  {
+   "ponto": "Erro de proibição indireto",
+   "banca": "AOCP",
+   "como": "Agente sabe que a conduta é proibida, mas acredita numa permissão que não existe (namoro com menor de 14, receita estrangeira)."
+  },
+  {
+   "ponto": "Delito putativo",
+   "banca": "Cebraspe",
+   "como": "Diferenciar do erro de proibição: no putativo o agente acha que é crime o que não é (dano culposo, incesto)."
+  },
+  {
+   "ponto": "Erro sobre idade no estupro de vulnerável",
+   "banca": "Ambas",
+   "como": "Vítima com aparência de maior, festa proibida a menores: erro de tipo, fato atípico (não existe forma culposa)."
+  },
+  {
+   "ponto": "Culpa imprópria",
+   "banca": "Cebraspe",
+   "como": "Afirma que todo crime culposo é incompatível com tentativa. A culpa imprópria admite."
+  },
+  {
+   "ponto": "Erro de tipo em omissivo impróprio",
+   "banca": "AOCP",
+   "como": "Diz que não cabe erro de tipo nos omissivos impróprios. Cabe, quando o agente ignora a condição de garantidor."
+  },
+  {
+   "ponto": "Natureza da descriminante putativa",
+   "banca": "Cebraspe",
+   "como": "Afirma que a descriminante putativa exclui a ilicitude. Nunca exclui: a situação justificante não existia."
+  },
+  {
+   "ponto": "Erro sobre elemento normativo",
+   "banca": "Cebraspe",
+   "como": "Pergunta a natureza do erro sobre \"sem justa causa\": prevalece erro de tipo, com corrente minoritária de erro de proibição."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Erro de tipo evitável: exclui o quê e permite o quê?",
+   "v": "Exclui o dolo e permite punir por crime culposo, se previsto em lei (art. 20)."
+  },
+  {
+   "f": "Erro de tipo inevitável: efeito.",
+   "v": "Exclui dolo e culpa: fato atípico."
+  },
+  {
+   "f": "Erro de proibição evitável: quanto reduz?",
+   "v": "De 1/6 a 1/3 (art. 21)."
+  },
+  {
+   "f": "Erro de proibição inevitável: efeito.",
+   "v": "Isenta de pena (exclui a culpabilidade pela falta de potencial consciência da ilicitude)."
+  },
+  {
+   "f": "Erro de tipo × erro de proibição: fórmula rápida.",
+   "v": "Tipo: \"não sei o que faço\". Proibição: \"sei o que faço, acho que é permitido\"."
+  },
+  {
+   "f": "Art. 21: \"O desconhecimento da lei é ____.\"",
+   "v": "Inescusável. Pode, no máximo, gerar a atenuante do art. 65, II."
+  },
+  {
+   "f": "Caçador atira num vulto achando ser javali; era um homem. Erro evitável. Crime?",
+   "v": "Homicídio culposo: erro de tipo evitável, com forma culposa prevista."
+  },
+  {
+   "f": "Cliente leva bicicleta idêntica à sua, achando que era a dela. Mesmo que o erro fosse evitável, responde?",
+   "v": "Não. Erro de tipo exclui o dolo e não existe furto culposo: fato atípico."
+  },
+  {
+   "f": "Ofende servidor sem perceber que é funcionário público (erro evitável). Desacato?",
+   "v": "Não. Erro de tipo evitável só permite punir a culpa, e não há desacato culposo."
+  },
+  {
+   "f": "Art. 20, §1º: erro plenamente justificado sobre situação de fato que tornaria a ação legítima.",
+   "v": "Isento de pena. Se o erro deriva de culpa e há forma culposa, responde por culpa."
+  },
+  {
+   "f": "Arma de brinquedo apontada; policial atira. Natureza do erro?",
+   "v": "Descriminante putativa por erro de tipo permissivo (legítima defesa putativa)."
+  },
+  {
+   "f": "Teoria da culpabilidade adotada pelo CP.",
+   "v": "Teoria limitada: erro sobre fatos da excludente = tipo permissivo; erro sobre existência/limites = proibição indireto."
+  },
+  {
+   "f": "Teoria extremada da culpabilidade: como trata a descriminante putativa?",
+   "v": "Sempre como erro de proibição (indireto)."
+  },
+  {
+   "f": "Culpa imprópria: o que é?",
+   "v": "O agente quer o resultado, mas, por erro evitável numa descriminante putativa, responde como culposo (art. 20, §1º, parte final)."
+  },
+  {
+   "f": "Culpa imprópria admite tentativa?",
+   "v": "Sim, ao contrário da culpa própria, porque a conduta é no fundo dolosa."
+  },
+  {
+   "f": "Médico entrega veneno à enfermeira dizendo ser sedativo; paciente morre. Quem responde?",
+   "v": "O médico, por homicídio doloso, como autor mediato (art. 20, §2º). A enfermeira só por culpa, se podia perceber."
+  },
+  {
+   "f": "Mulher grita \"roubo\" falsamente; transeunte atira no namorado dela. Situação de quem gritou?",
+   "v": "Autora mediata: terceiro que determinou o erro (art. 20, §2º)."
+  },
+  {
+   "f": "Provocador e provocado estão em concurso de pessoas?",
+   "v": "Não: falta liame subjetivo; o provocado é mero instrumento."
+  },
+  {
+   "f": "Idoso analfabeto da zona rural desmata APP sem saber que é proibido. Erro?",
+   "v": "Erro de proibição direto, provavelmente inevitável: exclui a culpabilidade."
+  },
+  {
+   "f": "Sabe da proibição, mas acha que uma excludente que não existe o autoriza. Erro?",
+   "v": "Erro de proibição indireto (erro de permissão)."
+  },
+  {
+   "f": "Erro de proibição mandamental.",
+   "v": "Erro sobre o dever de agir nos crimes omissivos."
+  },
+  {
+   "f": "Naufrágio: impede outro de usar o bote para salvar suas malas, sabendo de tudo. Erro?",
+   "v": "Proibição indireto: erra sobre os limites do estado de necessidade (não se sacrifica vida por bens)."
+  },
+  {
+   "f": "Erro de tipo permissivo × erro de proibição indireto: diferença central.",
+   "v": "Permissivo: erro sobre os fatos. Indireto: erro sobre a norma (existência ou limites da excludente)."
+  },
+  {
+   "f": "Descriminante putativa × delito putativo.",
+   "v": "Descriminante: pensa agir licitamente, mas o fato é ilícito. Delito putativo: pensa cometer crime, mas o fato é atípico."
+  },
+  {
+   "f": "Bate no carro sem querer e foge, achando que cometeu dano culposo. O que há?",
+   "v": "Delito putativo: dano culposo não existe."
+  },
+  {
+   "f": "Transporta farinha achando que é cocaína.",
+   "v": "Delito putativo por erro de tipo: fato atípico."
+  },
+  {
+   "f": "Súmula 145 do STF.",
+   "v": "Não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação."
+  },
+  {
+   "f": "Rapaz de 19 anos tem relação com menina de 13 que aparentava ser maior, em festa proibida a menores. Solução?",
+   "v": "Erro de tipo sobre a idade: exclui o dolo; sem estupro de vulnerável culposo, o fato é atípico."
+  },
+  {
+   "f": "Mãe não socorre a criança por não perceber que é sua filha. Erro?",
+   "v": "Erro de tipo sobre a condição de garantidor (omissivo impróprio)."
+  },
+  {
+   "f": "Erro sobre elemento normativo (\"sem justa causa\"): natureza.",
+   "v": "Prevalece erro de tipo; parte da doutrina sustenta erro de proibição."
+  },
+  {
+   "f": "Erro de subsunção.",
+   "v": "Erro sobre o enquadramento jurídico da conduta que o agente sabe ser ilícita: irrelevante."
+  },
+  {
+   "f": "Potencial consciência da ilicitude: parâmetro de análise.",
+   "v": "A pessoa concreta do agente (instrução, meio social), não o homem médio."
+  },
+  {
+   "f": "Erro sobre a ilicitude afasta o dolo?",
+   "v": "Não. O dolo permanece; atinge-se a culpabilidade."
+  },
+  {
+   "f": "Descriminante putativa exclui a ilicitude?",
+   "v": "Não. A situação justificante nunca existiu; a consequência é isenção de pena ou punição por culpa."
+  },
+  {
+   "f": "Erro de tipo pode recair sobre qualificadora?",
+   "v": "Sim. O agente não responde pela qualificadora ou agravante que desconhecia."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Lúcia, ao sair de uma academia, pegou do armário coletivo uma mochila idêntica à sua e a levou para casa, só percebendo o engano no dia seguinte. Ainda que se considere que o erro de Lúcia era evitável, ela não responderá por crime.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Erro sobre a elementar \"coisa alheia\": erro de tipo essencial, que exclui o dolo. O evitável só permite punir a culpa se houver forma culposa, e não existe furto culposo (art. 20)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O erro de tipo evitável mantém o dolo do agente, mas permite a redução da pena de um sexto a um terço.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Todo erro de tipo essencial exclui o dolo; o evitável permite apenas a punição culposa, se prevista. A redução de 1/6 a 1/3 é do erro de proibição evitável (art. 21)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um agente de polícia, durante abordagem noturna, vê o suspeito levar rapidamente a mão à cintura e sacar um objeto escuro; acreditando tratar-se de arma, dispara e o fere. O objeto era um celular. Nessa situação, sendo o erro plenamente justificado pelas circunstâncias, o policial é isento de pena.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Legítima defesa putativa por erro sobre a situação de fato (erro de tipo permissivo). O art. 20, §1º isenta de pena quem, por erro plenamente justificado, supõe situação de fato que tornaria a ação legítima."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "As descriminantes putativas, quando reconhecidas, excluem a ilicitude da conduta do agente.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A situação justificante não existiu; por isso a ilicitude permanece. O efeito é isenção de pena (erro inevitável) ou punição por culpa (erro evitável), no erro de tipo permissivo, ou as consequências do art. 21, no erro de proibição indireto."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "De acordo com a teoria limitada da culpabilidade, o agente que conhece perfeitamente a situação fática, mas supõe que a legítima defesa lhe permite revidar uma agressão já encerrada, incorre em erro de proibição indireto.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O agente não erra sobre os fatos, mas sobre os limites da excludente (atualidade da agressão). É erro de proibição indireto, regido pelo art. 21."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O desconhecimento da lei, por ser escusável em relação a pessoas de pouca instrução, isenta de pena o agente analfabeto.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 21 é claro: o desconhecimento da lei é inescusável, podendo no máximo atenuar a pena (art. 65, II). O que isenta é o erro inevitável sobre a ilicitude do fato, avaliado pela pessoa do agente."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Responde pelo crime o terceiro que determina o erro, o qual atua, nessa hipótese, como autor mediato.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É o texto do art. 20, §2º. O provocador usa o provocado como instrumento, caracterizando a autoria mediata."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Pedro, pessoa simples, encontrou na rua um relógio de ouro e ficou com ele, por acreditar que quem acha algo perdido tem direito de ficar com o objeto. Nessa situação, Pedro incorreu em erro de tipo, o que exclui o dolo.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Pedro sabia que o relógio era de outra pessoa (conhecia a realidade); errou sobre a proibição de reter coisa achada (art. 169, parágrafo único, II). É erro de proibição, que não exclui o dolo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na culpa imprópria, decorrente de erro evitável sobre a situação de fato de uma excludente, admite-se a tentativa.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Na culpa imprópria o agente quer o resultado, mas a lei o pune como culposo (art. 20, §1º, parte final). Por ser conduta dolosa na essência, a doutrina admite a tentativa."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O erro de tipo não é possível nos crimes omissivos impróprios, pois o dever de agir decorre diretamente da lei.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Se o agente ignora, por erro sobre os fatos, a situação que o torna garantidor (não percebe que a vítima é seu filho), há erro de tipo. A FCC cobrou exatamente isso."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Caio, acreditando que o crime de dano admite a forma culposa, fugiu após arranhar involuntariamente um veículo estacionado. Nessa situação, há delito putativo.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O agente supõe praticar crime, mas o fato é penalmente indiferente: o dano só é punido na forma dolosa. É delito putativo (por erro de proibição às avessas)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Para o Código Penal, todo erro sobre causa de justificação deve ser tratado como erro de proibição, em razão da teoria extremada da culpabilidade.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O CP adotou a teoria limitada: o erro sobre os pressupostos fáticos é erro de tipo permissivo (art. 20, §1º); só o erro sobre existência ou limites da excludente é erro de proibição."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O erro de proibição evitável não isenta o agente de pena, mas permite a diminuição da pena de um sexto a um terço.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a segunda parte do art. 21: se evitável, o erro sobre a ilicitude do fato poderá diminuir a pena de 1/6 a 1/3."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um médico entregou à enfermeira uma seringa com veneno, dizendo ser medicamento, e ela, sem ter como perceber o engano, aplicou-o no paciente, que morreu. Nessa situação, médico e enfermeira são coautores do homicídio, respondendo o primeiro a título de dolo e a segunda a título de culpa.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Só responde o médico, autor mediato (art. 20, §2º). A enfermeira, sem possibilidade de perceber o engano, incorreu em erro inevitável e não responde. Não há coautoria, por falta de liame subjetivo."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o erro de tipo e o erro de proibição, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O erro de tipo inevitável isenta de pena, mas mantém o dolo.",
+    "B) O erro de proibição evitável exclui o dolo e permite a punição por culpa.",
+    "C) O erro de tipo, evitável ou inevitável, exclui o dolo.",
+    "D) O erro de proibição inevitável reduz a pena de um terço a dois terços.",
+    "E) O desconhecimento da lei, se inevitável, isenta de pena."
+   ],
+   "gabarito": "C",
+   "comentario": "O erro de tipo essencial sempre exclui o dolo (art. 20). A erra: o erro de tipo inevitável exclui dolo e culpa. B mistura as consequências: erro de proibição não exclui o dolo. D erra a consequência e a fração (inevitável isenta). E contraria o art. 21: o desconhecimento da lei é inescusável."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Antônio, morador de área rural e sem instrução formal, sabia que havia ferido seu vizinho durante uma briga encerrada no dia anterior, mas foi à casa dele e o agrediu novamente, acreditando que a legítima defesa lhe permitia revidar a agressão sofrida. Antônio agiu em:",
+   "alternativas": [
+    "A) erro de tipo essencial, que exclui o dolo.",
+    "B) erro de tipo permissivo, que isenta de pena se inevitável.",
+    "C) legítima defesa real, que exclui a ilicitude.",
+    "D) erro de proibição indireto, regido pelo art. 21 do CP.",
+    "E) delito putativo, que torna o fato atípico."
+   ],
+   "gabarito": "D",
+   "comentario": "Antônio conhecia os fatos; errou sobre os limites da legítima defesa, que exige agressão atual ou iminente. É erro de proibição indireto (art. 21). Não há erro sobre os fatos (A, B), a agressão já tinha cessado (C) e o fato é típico (E)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto às descriminantes putativas, segundo o Código Penal, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Excluem a ilicitude sempre que o erro for plenamente justificado.",
+    "B) Quando decorrentes de erro sobre a situação de fato, isentam de pena se o erro for plenamente justificado, e permitem a punição por culpa se o erro derivar de culpa e houver forma culposa.",
+    "C) São sempre tratadas como erro de proibição, pois o CP adotou a teoria extremada da culpabilidade.",
+    "D) Quando o erro for evitável, o agente responde pelo crime doloso com a pena reduzida de um sexto a um terço, em qualquer caso.",
+    "E) Não se aplicam aos agentes de segurança pública no exercício da função."
+   ],
+   "gabarito": "B",
+   "comentario": "É o art. 20, §1º, que trata do erro de tipo permissivo. A erra porque a ilicitude permanece. C erra porque o CP adotou a teoria limitada. D só vale para o erro de proibição indireto. E não tem base legal: policiais podem agir em legítima defesa putativa."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Hugo, gerente de uma loja, querendo prejudicar o patrão, entregou a um cliente um fone de ouvido exposto à venda, dizendo tratar-se de brinde. O cliente saiu com o produto. Diante disso:",
+   "alternativas": [
+    "A) o cliente responde por furto, com pena reduzida pelo erro de proibição.",
+    "B) o cliente responde por furto culposo.",
+    "C) Hugo responde pelo crime, pois determinou o erro, e o cliente, que incorreu em erro de tipo provocado, não pratica crime.",
+    "D) Hugo e o cliente são coautores do furto.",
+    "E) ninguém responde, pois houve erro sobre o objeto."
+   ],
+   "gabarito": "C",
+   "comentario": "O cliente achou que a coisa lhe pertencia legitimamente (brinde): erro de tipo provocado por terceiro. Responde o terceiro que determinou o erro (art. 20, §2º). Não existe furto culposo (B), não houve erro de proibição (A), falta liame subjetivo (D) e não se trata de erro acidental (E)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa que apresenta exemplo de delito putativo.",
+   "alternativas": [
+    "A) Atirar num vulto achando que é um animal, quando era uma pessoa.",
+    "B) Transportar pó de talco acreditando ser cocaína.",
+    "C) Ficar com coisa achada sem saber que isso é crime.",
+    "D) Matar o irmão pensando que era o pai.",
+    "E) Atirar no filho achando ser um ladrão."
+   ],
+   "gabarito": "B",
+   "comentario": "No delito putativo o agente acha que comete crime, mas o fato é atípico: talco não é droga. A é erro de tipo; C, erro de proibição; D, erro sobre a pessoa; E, descriminante putativa (erro de tipo permissivo)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o erro determinado por terceiro, é correto afirmar que:",
+   "alternativas": [
+    "A) o agente provocado sempre responde pelo crime a título de dolo.",
+    "B) o terceiro que determina o erro responde pelo crime.",
+    "C) o terceiro só responde se o agente provocado também for punido.",
+    "D) há sempre concurso de pessoas entre provocador e provocado.",
+    "E) é hipótese de erro de proibição indireto."
+   ],
+   "gabarito": "B",
+   "comentario": "Art. 20, §2º: responde pelo crime o terceiro que determina o erro, como autor mediato. O provocado não responde por dolo (A); a punição do provocador independe da do provocado (C); não há liame subjetivo (D); o erro induzido é, em regra, erro de tipo (E)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Considere o art. 21 do Código Penal. Considera-se evitável o erro sobre a ilicitude do fato quando o agente:",
+   "alternativas": [
+    "A) desconhece a existência formal da lei penal.",
+    "B) atua sem a consciência da ilicitude, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.",
+    "C) erra sobre elemento constitutivo do tipo.",
+    "D) supõe situação de fato que, se existisse, tornaria a ação legítima.",
+    "E) age em obediência a ordem não manifestamente ilegal."
+   ],
+   "gabarito": "B",
+   "comentario": "É a definição do art. 21, parágrafo único. A descreve o desconhecimento da lei, que é inescusável; C é erro de tipo (art. 20); D é descriminante putativa (art. 20, §1º); E é obediência hierárquica (art. 22)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Rafael, policial civil, entra em casa de madrugada e vê um vulto mexendo na gaveta da cozinha. Sem acender a luz ou falar algo, dispara e mata o vulto, que era seu sobrinho hospedado na casa. Se ficar demonstrado que o erro era evitável, Rafael responderá por:",
+   "alternativas": [
+    "A) homicídio doloso, com pena reduzida de um sexto a um terço.",
+    "B) nenhum crime, pois agiu em legítima defesa real.",
+    "C) homicídio culposo, por culpa imprópria.",
+    "D) homicídio doloso, sem qualquer redução.",
+    "E) nenhum crime, pois houve delito putativo."
+   ],
+   "gabarito": "C",
+   "comentario": "Legítima defesa putativa por erro evitável sobre a situação de fato: o art. 20, §1º, parte final, determina a punição por crime culposo (culpa imprópria). A aplica a regra do erro de proibição; B ignora que a agressão não existia; D desconsidera o erro; E confunde com delito putativo."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "Cebraspe",
+   "ano": "2025",
+   "cargo": "Notário TJ-RO",
+   "tipo": "me",
+   "enunciado": "Acerca dos tipos de erro no âmbito do direito penal, assinale a opção correta.",
+   "alternativas": [
+    "A) O erro de tipo acidental exclui a tipicidade do crime.",
+    "B) O erro ocasionado por induzimento de terceiro gera responsabilidade penal exclusiva do agente executor da conduta, admitindo-se a imputação ao instigador apenas a título de participação.",
+    "C) No erro quanto à pessoa, o agente não é punido pelas circunstâncias ou qualidades da pessoa efetivamente atingida, salvo se ostentar condição de especial proteção penal, hipótese na qual tal circunstância deve ser considerada para fins de tipificação e dosimetria.",
+    "D) O erro de tipo sempre exclui a culpabilidade do agente, a menos que recaia sobre elemento acessório do tipo penal, hipótese que enseja apenas a redução da pena em razão da menor reprovabilidade da conduta.",
+    "E) Quando inevitável diante das circunstâncias concretas, o erro de proibição isenta de pena o agente, pois revela impossibilidade de consciência da ilicitude, ainda que o fato se mantenha objetivamente típico e antijurídico."
+   ],
+   "gabarito": "E",
+   "comentario": "O erro de proibição inevitável retira a potencial consciência da ilicitude, que é elemento da culpabilidade: o fato continua típico e ilícito, mas o agente fica isento de pena (art. 21). A está errada porque o erro acidental não exclui a tipicidade; B, porque responde o terceiro que determina o erro (art. 20, §2º); C, porque o §3º não tem exceção; D, porque o erro de tipo atinge o dolo, no fato típico."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2024",
+   "cargo": "Procurador Pref. Mossoró",
+   "tipo": "ce",
+   "enunciado": "Pedro, policial militar, foi convocado para acompanhar uma manifestação ao redor de prédios públicos. Em dado momento, parte dos manifestantes começou a apedrejar tais edifícios públicos, tendo ocasionado a destruição de uma vidraça da fachada de um deles. Em meio aos ataques, acreditando, erroneamente, que um dos manifestantes portava uma arma de fogo e iria disparar tiros contra ele, Pedro rapidamente sacou sua arma de fogo e disparou antecipadamente um tiro de advertência no chão, para tentar dispersar o manifestante. No entanto, o tiro acabou atingindo a perna do manifestante, causando-lhe lesão corporal grave. Em referência à situação hipotética apresentada, julgue o item que se segue. Ainda que tenha agido em estrito cumprimento do dever legal, Pedro não poderá ser isentado de responsabilidade pela sua conduta, haja vista a lesão corporal grave causada em um manifestante.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Pedro supôs uma agressão armada que não existia: é descriminante putativa por erro sobre a situação de fato (art. 20, §1º). Se o erro foi plenamente justificado, ele é isento de pena, mesmo com lesão grave; só responderia por culpa se o erro fosse evitável. A tese adequada, aliás, é legítima defesa putativa."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2024",
+   "cargo": "Procurador Pref. Mossoró",
+   "tipo": "ce",
+   "enunciado": "Pedro, policial militar, foi convocado para acompanhar uma manifestação ao redor de prédios públicos. Em dado momento, parte dos manifestantes começou a apedrejar tais edifícios públicos, tendo ocasionado a destruição de uma vidraça da fachada de um deles. Em meio aos ataques, acreditando, erroneamente, que um dos manifestantes portava uma arma de fogo e iria disparar tiros contra ele, Pedro rapidamente sacou sua arma de fogo e disparou antecipadamente um tiro de advertência no chão, para tentar dispersar o manifestante. No entanto, o tiro acabou atingindo a perna do manifestante, causando-lhe lesão corporal grave. Em referência à situação hipotética apresentada, julgue o item que se segue. Pedro agiu em legítima defesa putativa, pois acreditou, erroneamente, que estivesse sendo atacado por um manifestante armado.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A agressão injusta só existia na cabeça de Pedro, que reagiu para se defender dela: é a legítima defesa putativa. Pela teoria limitada da culpabilidade, trata-se de erro de tipo permissivo (art. 20, §1º): inevitável isenta de pena; evitável gera punição por culpa."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Juiz TJDFT",
+   "tipo": "me",
+   "enunciado": "A respeito do excludente de ilicitude, assinale a opção correta.",
+   "alternativas": [
+    "A) Não é passível de punição a pessoa que agir por erro sobre elemento constitutivo de crime.",
+    "B) O erro quanto à pessoa contra quem o crime foi praticado não isenta de pena o agente da conduta criminosa, embora se desconsiderem, nesse caso, as qualidades da vítima.",
+    "C) Se o fato delituoso for cometido em obediência a ordem de superior hierárquico, só será punível o autor da ordem.",
+    "D) O erro derivado de culpa não permite punição, uma vez que as circunstâncias tornam legítima a ação.",
+    "E) O erro sobre a ilicitude do fato, se inevitável, diminuirá a pena a ser aplicada."
+   ],
+   "gabarito": "B",
+   "comentario": "É a literalidade do art. 20, §3º: o erro sobre a pessoa não isenta de pena e desconsideram-se as qualidades da vítima atingida (valem as da visada). A erra porque o erro de tipo evitável permite punir a culpa; C, porque só o autor da ordem responde se ela não for manifestamente ilegal (art. 22); D, porque o erro culposo permite punição culposa; E, porque o erro de proibição inevitável isenta de pena, não diminui."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Oficial PM-SC (adaptada)",
+   "tipo": "ce",
+   "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo e a culpa.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O erro de tipo sempre exclui o dolo, mas só exclui a culpa quando é inevitável. Sendo evitável, o art. 20 permite a punição por crime culposo, se houver previsão legal."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Oficial PM-SC (adaptada)",
+   "tipo": "ce",
+   "enunciado": "As descriminantes putativas configuram, à luz da teoria extremada da culpabilidade, erro de proibição.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A teoria extremada (ou estrita) da culpabilidade trata toda descriminante putativa como erro de proibição. O CP adotou a teoria limitada, que separa o erro sobre os fatos (erro de tipo permissivo) do erro sobre a existência ou limites da excludente (erro de proibição indireto). O item pediu a visão da teoria extremada, por isso está certo."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Delegado PC-AL",
+   "tipo": "ce",
+   "enunciado": "No que diz respeito ao direito penal, julgue o item a seguir. Caracteriza erro de proibição direto o fato de o agente supor ser lícita uma conduta que é proibida no ordenamento jurídico; diferentemente do delito putativo, que é caracterizado pelo fato de o agente praticar uma conduta que acredita ser proibida, mas que, na verdade, é um indiferente penal.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "No erro de proibição direto o agente acha lícito o que é proibido. O delito putativo é o espelho invertido: ele acha que comete crime, mas o fato é atípico (ex.: o suposto dano culposo). As duas definições do item estão corretas."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2019",
+   "cargo": "Auditor Fiscal SEFAZ-RS",
+   "tipo": "me",
+   "enunciado": "A conduta típica será inteiramente desculpável e será excluída a culpabilidade quando o erro inevitável recair sobre",
+   "alternativas": [
+    "A) a lei.",
+    "B) a pessoa.",
+    "C) a ilicitude do fato.",
+    "D) a eficácia do meio empregado.",
+    "E) as condições pessoais da vítima."
+   ],
+   "gabarito": "C",
+   "comentario": "Só o erro inevitável sobre a ilicitude do fato (erro de proibição) exclui a culpabilidade e isenta de pena (art. 21). O desconhecimento da lei é inescusável (A); o erro sobre a pessoa e sobre as condições da vítima são acidentais e não isentam (B, E); a ineficácia do meio diz respeito ao crime impossível (D)."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2019",
+   "cargo": "Defensor DPE-DF",
+   "tipo": "ce",
+   "enunciado": "Considerando o Código Penal brasileiro, julgue o item a seguir, com relação à aplicação da lei penal, à teoria de delito e ao tratamento conferido ao erro. Para a teoria limitada da culpabilidade, o erro de agente que recaia sobre pressupostos fáticos de uma causa de justificação configura erro de tipo permissivo.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É exatamente a proposta da teoria limitada da culpabilidade, adotada pelo CP: erro sobre os pressupostos fáticos da justificante é erro de tipo permissivo (art. 20, §1º). O erro sobre existência ou limites da justificante é erro de proibição indireto."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2019",
+   "cargo": "Cartórios TJDFT (adaptada)",
+   "tipo": "ce",
+   "enunciado": "O erro sobre a ilicitude do fato exclui o dolo da conduta, visto que permite a punição do fato a título de culpa, quando escusável.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O erro sobre a ilicitude do fato é erro de proibição: não exclui o dolo, atinge a culpabilidade. Se inevitável, isenta de pena; se evitável, reduz de 1/6 a 1/3 (art. 21). Punição por culpa é consequência do erro de tipo evitável."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2019",
+   "cargo": "Juiz TJ-SC (adaptada)",
+   "tipo": "ce",
+   "enunciado": "De acordo com a teoria da culpabilidade adotada pelo Código Penal, todo erro que recai sobre uma causa de justificação configura erro de proibição.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A palavra 'todo' denuncia o erro. Na teoria limitada, adotada pelo CP, o erro sobre a situação de fato da excludente é erro de tipo permissivo; só o erro sobre existência ou limites da excludente é erro de proibição (indireto)."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2019",
+   "cargo": "Juiz TJ-SC (adaptada)",
+   "tipo": "ce",
+   "enunciado": "O erro sobre elemento constitutivo do tipo penal exclui o dolo, se inevitável, ou diminui a pena de um sexto a um terço, se evitável.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O item misturou os arts. 20 e 21. O erro de tipo sempre exclui o dolo; se evitável, permite punir a culpa, se prevista. A redução de 1/6 a 1/3 pertence ao erro de proibição evitável."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "ENAM Magistratura",
+   "tipo": "me",
+   "enunciado": "Assinale a opção que apresenta a principal diferença entre o erro de tipo e o erro de proibição.",
+   "alternativas": [
+    "A) O erro de tipo se refere à falsa noção sobre a realidade fática e os elementos constitutivos do tipo penal, enquanto o erro de proibição se refere à falsa noção quanto à ilicitude da conduta.",
+    "B) O erro de tipo exclui a culpabilidade e, quando invencível, é causa de isenção de pena, enquanto o erro de proibição exclui a tipicidade.",
+    "C) O erro de tipo é sempre invencível, enquanto o erro de proibição pode ser vencível ou invencível.",
+    "D) O erro de tipo se refere à falsa noção sobre a lei penal, enquanto o erro de proibição se refere à falsa noção sobre os fatos.",
+    "E) O erro de tipo é irrelevante para o Direito Penal, enquanto o erro de proibição pode atenuar a pena."
+   ],
+   "gabarito": "A",
+   "comentario": "Erro de tipo é erro sobre a realidade (elementos do tipo); erro de proibição é erro sobre a ilicitude da conduta. B inverte as consequências; C erra porque ambos podem ser evitáveis ou inevitáveis; D troca os conceitos; E ignora que o erro de tipo exclui o dolo."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "Advocacia Pública DPE-RO",
+   "tipo": "me",
+   "enunciado": "Helder, policial civil, entrou no condomínio onde reside, à noite, tendo se deparado com um jovem correndo na direção de seu carro com uma arma na mão. Diante disso, acreditando estar diante de grave ameaça, Helder sacou sua arma de fogo e desferiu um disparo na barriga do jovem, gerando lesão corporal grave. Posteriormente, fora constatado que naquele momento, adolescentes que residem no condomínio estavam brincando de paintball e que a arma na mão da vítima era de brinquedo. Diante do exposto, assinale a alternativa que indica o correto enquadramento da conduta de Helder:",
+   "alternativas": [
+    "A) Erro de Tipo Permissivo.",
+    "B) Legítima Defesa.",
+    "C) Exercício Regular do Direito.",
+    "D) Estrito Cumprimento do Dever Legal.",
+    "E) Resultado Diverso do Pretendido."
+   ],
+   "gabarito": "A",
+   "comentario": "Helder imaginou uma agressão armada real; a arma era de brinquedo. Erro sobre a situação de fato de uma excludente é descriminante putativa por erro de tipo permissivo (art. 20, §1º). Não há legítima defesa real porque a agressão injusta não existia, e não há resultado diverso porque ele atingiu exatamente quem mirou."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "Exame da OAB",
+   "tipo": "me",
+   "enunciado": "João mora em Ipanema e, há dois anos, faz aula de futevôlei na praia do Leblon, três vezes por semana. João sempre realiza tal trajeto em sua bicicleta elétrica, da marca Bike legal, cor preta com banco de couro marrom. No mês passado, ao final do treino, João pegou uma bicicleta elétrica idêntica à sua e voltou para casa. Dias depois, João foi intimado a comparecer à Delegacia de Polícia para prestar declarações sobre um possível crime de furto, uma vez que o circuito de câmeras permitiu identificar que João havia levado a bicicleta de uma moça de nome Fernanda. No caso narrado, é correto afirmar que João agiu diante de",
+   "alternativas": [
+    "A) erro de tipo essencial.",
+    "B) erro de tipo acidental.",
+    "C) estado de necessidade.",
+    "D) erro de proibição direto."
+   ],
+   "gabarito": "A",
+   "comentario": "João levou a bicicleta pensando que era a sua: errou sobre a elementar 'coisa alheia' do furto. É erro de tipo essencial, que exclui o dolo; como não há furto culposo, o fato fica impune mesmo se o erro fosse evitável."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "Advocacia EBSERH",
+   "tipo": "me",
+   "enunciado": "Luana e Davi, namorados, iniciaram em público uma acalorada discussão, sem que houvesse qualquer agressão por parte de Davi. Não obstante, Luana passou a gritar pedindo ajuda aos transeuntes pois estaria sendo vítima de roubo. Induzido pelos gritos de Luana, acreditando que esta estava em risco iminente, Lucas, que passava pelo local, a fim de cessar a suposta injusta agressão, efetuou um disparo de arma de fogo contra Davi, causando-lhe lesões graves. Sobre os fatos relatados, é correto afirmar que",
+   "alternativas": [
+    "A) Lucas agiu em erro de proibição, afastando-se a sua responsabilidade pelo fato.",
+    "B) Luana é autora mediata, valeu-se de terceiro sem responsabilidade para a prática do ilícito penal.",
+    "C) Lucas agiu em erro de tipo essencial, afastando-se a sua responsabilidade penal pelo fato.",
+    "D) Lucas e Luana respondem pelo fato em coautoria.",
+    "E) o erro de Lucas, ainda que invencível, apenas afasta o dolo, permitindo sua condenação por culpa."
+   ],
+   "gabarito": "B",
+   "comentario": "Luana provocou o erro de Lucas para atingir Davi: responde o terceiro que determina o erro (art. 20, §2º), como autora mediata. Lucas agiu em erro de tipo permissivo, não em erro de proibição nem em erro de tipo essencial, e não há coautoria porque faltou liame subjetivo com Luana."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Delegado PC-SC",
+   "tipo": "me",
+   "enunciado": "Adonis, 71 anos, reside sozinho em um bairro violento. Certo dia, percebeu que um homem desconhecido, portando uma arma de fogo na cintura, ingressou em seu terreno na calada da noite. Ao perceber que o indivíduo caminhava desorientado em seu quintal, Adonis, temendo por sua integridade física e sua vida, desferiu um disparo de arma de fogo na perna da vítima. Quando se aproximou da vítima, caída ao chão, constatou que se tratava de seu vizinho Heitor, que havia entrado no seu imóvel por engano, em razão de estar alcoolizado. Heitor foi hospitalizado, porém recebeu alta no mesmo dia. Diante do cenário descrito, é correto afirmar que",
+   "alternativas": [
+    "A) Adonis deve responder pelo crime de lesão corporal, tendo em vista o excesso de legítima defesa.",
+    "B) deve ser reconhecida a exclusão da ilicitude pela legítima defesa.",
+    "C) deve ser afastada a culpabilidade, em razão da ausência de potencial conhecimento da ilicitude do fato.",
+    "D) deve ser afastada a culpabilidade, em razão de inexigibilidade de conduta diversa.",
+    "E) Adonis está isento de pena, em razão da descriminante putativa por erro de tipo inevitável."
+   ],
+   "gabarito": "E",
+   "comentario": "Adonis supôs, com razão diante das circunstâncias (bairro violento, homem armado entrando à noite), uma agressão iminente que não existia. É legítima defesa putativa por erro inevitável sobre a situação de fato: isento de pena (art. 20, §1º). Não há legítima defesa real nem excesso, porque a agressão não existia."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2023",
+   "cargo": "Oficial de Justiça TJ-RN",
+   "tipo": "me",
+   "enunciado": "João, pessoa humilde e analfabeta, com 70 anos de idade, residente em zona rural, acabou por danificar, no exercício de suas atividades diuturnas pessoais, floresta considerada de preservação permanente. Ao ser ouvido, em juízo, o réu narrou que não sabia que a sua conduta era penalmente ilícita, considerando que sempre morou no campo e que o seu sustento sempre esteve ligado à fauna e à flora locais. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que NÃO há crime, em razão do:",
+   "alternativas": [
+    "A) erro de proibição direto, excluindo-se a culpabilidade;",
+    "B) erro de proibição indireto, excluindo-se a ilicitude;",
+    "C) erro de tipo permissivo, excluindo-se a tipicidade;",
+    "D) erro de permissão, excluindo-se a tipicidade;",
+    "E) erro mandamental, excluindo-se a ilicitude."
+   ],
+   "gabarito": "A",
+   "comentario": "João conhecia a realidade (sabia que cortava a mata), mas não sabia que isso era proibido: é erro de proibição direto. Pelas condições pessoais (analfabeto, idoso, zona rural), o erro é inevitável e exclui a culpabilidade (art. 21). As demais alternativas trocam o instituto ou o elemento do crime afetado."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2018",
+   "cargo": "MPE-AL",
+   "tipo": "me",
+   "enunciado": "Durante uma festa rave, Bernardo, 19 anos, conhece Maria, e, na mesma noite, eles vão para um hotel e mantém relações sexuais. No dia seguinte, Bernardo é surpreendido pela chegada de policiais militares no hotel, que realizam sua prisão em flagrante, informando que Maria tinha apenas 13 anos. Bernardo, então, é encaminhado para a Delegacia, apesar de esclarecer que acreditava que Maria era maior de idade, devido a seu porte físico e pelo fato de que era proibida a entrada de menores de 18 anos na festa rave. Diante da situação narrada, Bernardo agiu em",
+   "alternativas": [
+    "A) erro de tipo, tornando a conduta atípica.",
+    "B) erro de tipo, afastando o dolo, mas permitindo a punição pelo crime de estupro de vulnerável culposo.",
+    "C) erro de proibição, afastando a culpabilidade do agente pela ausência de potencial conhecimento da ilicitude.",
+    "D) erro sobre a pessoa, tornando a conduta atípica.",
+    "E) erro de tipo permissivo, gerando causa de redução de pena."
+   ],
+   "gabarito": "A",
+   "comentario": "Bernardo errou sobre a idade da vítima, elementar do art. 217-A: erro de tipo essencial, que exclui o dolo. Não existe estupro de vulnerável culposo, então, mesmo que o erro fosse evitável, o fato é atípico. Não é erro de proibição, porque ele sabia da regra, nem erro sobre a pessoa."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2021",
+   "cargo": "FUNSAÚDE",
+   "tipo": "me",
+   "enunciado": "Durante operação policial em localidade com presença de criminosos armados, o policial Jonathan, temendo pela sua integridade física e de seus colegas policiais, se assusta ao ver sair de uma casa um homem segurando um guarda-chuva com ponta metálica. Por pensar tratar-se de uma arma de fogo e não de um guarda-chuva, Jonathan atira e vem a matar a vítima, Caio, que saía de casa em direção ao trabalho. Acerca do erro praticado por Jonathan, assinale a opção que indica a tese de direito material que poderia ser usada em sua defesa.",
+   "alternativas": [
+    "A) Erro de proibição, que, se for entendido como inevitável, isenta de pena e se for evitável poderá reduzi-la de um sexto a um terço, nos termos do Art. 21 do CP.",
+    "B) Erro de tipo incriminador, na medida em que errou sobre um elemento constitutivo do crime, o que poderia, nos termos do Art. 20, caput, do CP, afastar o dolo e permitir a punição por crime culposo, que existe no caso do homicídio.",
+    "C) Erro na execução, na medida em que pensou que Caio estivesse portando uma arma de fogo, o que faz com que ele seja isento de pena, nos termos do Art. 73 do CP.",
+    "D) Erro de tipo permissivo, previsto no Art. 20, § 1º, do CP, na medida em que acreditava estar diante de uma situação fática que, se existisse, tornaria sua ação legítima. Se o erro for tido como justificável, ficará isento de pena. Caso se entenda como evitável, responderá pelo crime na modalidade culposa, legalmente prevista no caso do homicídio.",
+    "E) Erro sobre o objeto, modalidade de erro acidental na qual o agente confunde um objeto com outro, o que poderá isentar o réu de pena."
+   ],
+   "gabarito": "D",
+   "comentario": "O policial pensou que o guarda-chuva era uma arma: imaginou uma situação de fato que tornaria a ação legítima. É erro de tipo permissivo (art. 20, §1º): justificável, isenta de pena; evitável, homicídio culposo. Não há erro na execução (acertou quem mirou), nem erro sobre o objeto."
+  }
+ ],
+ "lei": []
+}

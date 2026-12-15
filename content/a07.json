@@ -1,0 +1,732 @@
+{
+  "id": "a07",
+  "titulo": "Serviços públicos",
+  "resumo": [
+    {
+      "titulo": "A. Conceito e titularidade",
+      "texto": [
+        "Serviço público é atividade que o Estado assume como sua, por ser essencial à coletividade ou ao indivíduo, prestada sob **regime de direito público**, com prerrogativas e sujeições próprias. Confira: o conceito é doutrinário, e a CF não traz definição única.",
+        "A **titularidade** continua com o Estado, mesmo quando a **execução** é transferida a outra pessoa. Por isso o Poder Público mantém a competência para regulamentar e fiscalizar o serviço (CF, art. 175)."
+      ],
+      "itens": [
+        "Titularidade e execução são coisas [[diferentes]]: só a execução pode ser transferida.",
+        "A CF (art. 175) manda prestar serviços diretamente ou sob concessão ou permissão, [[sempre por licitação]].",
+        "Quem presta o serviço por delegação [[não vira titular]] do serviço."
+      ],
+      "exemplo": "Município cria autarquia para coletar lixo: a titularidade segue municipal e a autarquia só executa.",
+      "juris": [],
+      "atencao": "Cebraspe costuma dizer que a concessão transfere a titularidade. Está errado: transfere-se só a execução."
+    },
+    {
+      "titulo": "B. Princípios do serviço adequado",
+      "texto": [
+        "A Lei 8.987/1995 define o **serviço adequado** como o que satisfaz condições de **regularidade, continuidade, eficiência, segurança, atualidade, generalidade e cortesia** na prestação, além de **modicidade das tarifas** (art. 6º, §1º).",
+        "Esses atributos orientam o poder concedente, o prestador e a fiscalização. Quando faltam, abre-se caminho para sanção e para a extinção da delegação."
+      ],
+      "itens": [
+        "São sete atributos mais a [[modicidade]] das tarifas.",
+        "Atualidade inclui técnica e equipamentos, [[não se limita]] à idade dos bens.",
+        "Continuidade é regra, mas admite [[exceções legais]] (ver seção F)."
+      ],
+      "exemplo": "Concessionária de ônibus que mantém frota antiga e linhas irregulares descumpre a atualidade e a regularidade.",
+      "juris": [],
+      "atencao": "Cebraspe troca a lista: cortesia e generalidade entram no conceito, mesmo sendo princípios menos lembrados."
+    },
+    {
+      "titulo": "C. Uti universi, uti singuli e remuneração",
+      "texto": [
+        "Serviços **uti universi** beneficiam a coletividade como um todo, são indivisíveis e custeados pelos impostos gerais (ex.: segurança pública). Serviços **uti singuli** têm usuários identificáveis e são divisíveis (ex.: água e energia residenciais).",
+        "Na remuneração a diferença importa. A **taxa** só cabe para serviço específico e divisível, utilizado ou posto à disposição do contribuinte (CF, art. 145, II). A iluminação pública não pode ser remunerada por taxa (SV 41)."
+      ],
+      "itens": [
+        "Uti universi: [[indivisível]], financiado por impostos.",
+        "Uti singuli: [[divisível]], com usuário identificável.",
+        "Iluminação pública: [[não pode ser cobrada por taxa]] (SV 41)."
+      ],
+      "exemplo": "Taxa de coleta de lixo domiciliar é possível (uti singuli). Taxa de iluminação pública não é (SV 41).",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 41: o serviço de iluminação pública não pode ser remunerado mediante taxa.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Taxa exige serviço específico e divisível. Serviço genérico não pode ser cobrado como taxa."
+    },
+    {
+      "titulo": "D. Próprios, impróprios e formas de prestação",
+      "texto": [
+        "Serviços **próprios** são os que o Estado tem o dever de prestar (ex.: segurança e justiça). Serviços **impróprios** são os que o Estado pode prestar, mas que particulares também prestam livremente (ex.: ensino e saúde privados). Confira a lista dos exemplos antes de cobrar em prova.",
+        "Quanto à forma, a prestação é **centralizada** (executada pela Administração direta) ou **descentralizada**. A descentralização pode ser por **outorga**, quando a lei cria entidade e transfere a execução (ex.: autarquia), ou por **delegação**, quando um contrato ou ato transfere a execução a particular (concessão ou permissão)."
+      ],
+      "itens": [
+        "Centralizada: executada pela [[Administração direta]].",
+        "Outorga: [[por lei]] cria a entidade executora.",
+        "Delegação: [[contrato ou ato]] com particular."
+      ],
+      "exemplo": "Lei cria autarquia de transporte: outorga. Contrato com empresa de ônibus: delegação.",
+      "juris": [],
+      "atencao": "Outorga a entidade pública não depende de licitação. Delegação a particular depende de licitação (CF, art. 175)."
+    },
+    {
+      "titulo": "E. Concessão, permissão, autorização e PPP",
+      "texto": [
+        "**Concessão** é delegação por contrato administrativo, precedida de licitação. O concessionário presta o serviço por sua conta e risco e por prazo determinado (Lei 8.987/1995).",
+        "**Permissão** também é delegação, formalizada por **contrato de adesão** e de natureza precária. **Autorização** é ato unilateral, discricionário e precário, usado para serviço de interesse predominante do particular.",
+        "A **parceria público-privada** (Lei 11.079/2004) é concessão especial. Na **patrocinada**, a remuneração soma tarifa e contraprestação pública. Na **administrativa**, a remuneração vem só da contraprestação pública, e a Administração é usuária do serviço. A PPP exige valor mínimo de 10 milhões de reais e prazo de 5 a 35 anos, com prorrogação (art. 2º, §4º)."
+      ],
+      "itens": [
+        "Concessão: [[licitação]] e contrato administrativo.",
+        "Permissão: [[contrato de adesão]], em regra precária.",
+        "Autorização: [[ato unilateral]] e discricionário.",
+        "PPP: mínimo de [[10 milhões de reais]] e prazo de [[5 a 35 anos]]."
+      ],
+      "exemplo": "PPP administrativa de presídio: o governo paga só a contraprestação, e não há tarifa do preso.",
+      "juris": [],
+      "atencao": "Permissão e autorização não são contratos de longo prazo com licitação obrigatória. Não confunda os três institutos."
+    },
+    {
+      "titulo": "F. Usuários, tarifas e interrupção",
+      "texto": [
+        "A **tarifa** cobrada do usuário de concessionária tem, em regra, natureza de **preço público**, não tributária. O contrato deve preservar o **equilíbrio econômico-financeiro**, sem abrir mão da modicidade.",
+        "A Lei 8.987/1995 admite a interrupção em **situação de emergência** ou **após aviso**, por razões técnicas ou de segurança, ou por **inadimplemento do usuário**, considerado o interesse da coletividade. Nesses casos não há descontinuidade (art. 6º, §3º).",
+        "A Lei 13.460/2017 trata da participação e da defesa dos usuários de serviços públicos. Confira os artigos antes de citar número."
+      ],
+      "itens": [
+        "Tarifa: [[preço público]], em regra não tributária.",
+        "Interrupção por inadimplência: exige [[aviso prévio]] e análise do interesse coletivo.",
+        "Emergência: interrupção [[não configura descontinuidade]]."
+      ],
+      "exemplo": "Concessionária corta a água de um condomínio inadimplente sem aviso: a interrupção é irregular.",
+      "juris": [],
+      "atencao": "Interrupção sem aviso prévio nunca é válida no caso de inadimplência. O erro típico é tratar qualquer corte como legítimo."
+    },
+    {
+      "titulo": "G. Responsabilidade civil do prestador",
+      "texto": [
+        "A CF (art. 37, §6º) impõe responsabilidade **objetiva** às pessoas de direito público e às de direito privado **prestadoras de serviços públicos**, pelos danos que seus agentes causarem a terceiros. Há **direito de regresso** contra o agente, apenas nos casos de dolo ou culpa.",
+        "Para a vítima, portanto, a concessionária responde sem prova de culpa. O agente só responde a título de dolo ou culpa, e em regresso."
+      ],
+      "itens": [
+        "A vítima pode acionar a [[pessoa jurídica]] diretamente.",
+        "O regresso contra o agente exige [[dolo ou culpa]].",
+        "Concessionária: responsabilidade [[objetiva]] (art. 37, §6º)."
+      ],
+      "exemplo": "Ônibus de concessionária atropela pedestre: a empresa responde objetivamente; cabe regresso contra o motorista só se houver dolo ou culpa.",
+      "juris": [
+        {
+          "t": "STF, Tema 130 de repercussão geral (RE 591.874): a responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva em relação a terceiros usuários e não usuários do serviço, nos termos do art. 37, § 6º, da CF.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O Tema 130 do STF estende a responsabilidade objetiva da concessionária também a terceiros não usuários, como o pedestre atropelado."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Uti universi × uti singuli",
+      "cor": "azul",
+      "linhas": [
+        "Quem usa: [[coletividade em geral]] × usuário identificável",
+        "Divisibilidade: [[indivisível]] × divisível",
+        "Custeio: [[impostos]] × taxa ou tarifa",
+        "Exemplo: segurança pública × água residencial"
+      ],
+      "caiEmProva": "Iluminação pública é uti universi e não pode ser cobrada por taxa (SV 41)."
+    },
+    {
+      "titulo": "Taxa × tarifa (preço público)",
+      "cor": "verde",
+      "linhas": [
+        "Natureza: [[tributo]] × preço público, em regra",
+        "Serviço: específico e divisível × concedido a particular",
+        "Regime: legalidade tributária × contrato administrativo"
+      ],
+      "caiEmProva": "Tarifa de concessionária não é taxa, em regra."
+    },
+    {
+      "titulo": "Concessão × permissão × autorização",
+      "cor": "roxo",
+      "linhas": [
+        "Formalização: [[contrato administrativo]] × [[contrato de adesão]] × [[ato unilateral]]",
+        "Licitação: exigida na [[concessão]] e na permissão, por CF 175",
+        "Caráter: concessão por prazo determinado × permissão precária × autorização precária"
+      ],
+      "caiEmProva": "Autorização é ato unilateral, nunca contrato de concessão."
+    },
+    {
+      "titulo": "Modalidades de PPP (Lei 11.079/2004)",
+      "cor": "laranja",
+      "linhas": [
+        "Patrocinada: [[tarifa do usuário + contraprestação pública]]",
+        "Administrativa: [[só contraprestação pública]]",
+        "Mínimo: [[10 milhões de reais]]; prazo de [[5 a 35 anos]]"
+      ],
+      "caiEmProva": "PPP sem valor mínimo de 10 milhões não é PPP."
+    },
+    {
+      "titulo": "Centralização × descentralização",
+      "cor": "azul",
+      "linhas": [
+        "Executor: [[Administração direta]] × entidade criada por lei (outorga) ou particular (delegação)",
+        "Titularidade: [[sempre do Estado]] nos dois casos",
+        "Licitação: não na outorga a entidade; sim na delegação a particular"
+      ],
+      "caiEmProva": "Titularidade não se transfere; só a execução."
+    },
+    {
+      "titulo": "Princípios do serviço adequado (Lei 8.987, art. 6º, §1º)",
+      "cor": "verde",
+      "linhas": [
+        "Regularidade, continuidade, eficiência, segurança",
+        "Atualidade, generalidade, cortesia",
+        "Modicidade das tarifas"
+      ],
+      "caiEmProva": "Cebraspe troca um princípio do rol por outro parecido."
+    },
+    {
+      "titulo": "Interrupção do serviço",
+      "cor": "vermelho",
+      "linhas": [
+        "Emergência: [[não é descontinuidade]]",
+        "Razões técnicas ou de segurança: [[não é descontinuidade]] após aviso ou em emergência",
+        "Inadimplência: [[aviso prévio]] e interesse da coletividade"
+      ],
+      "caiEmProva": "Corte sem aviso por inadimplência é irregular."
+    },
+    {
+      "titulo": "Responsabilidade do prestador (CF, art. 37, §6º)",
+      "cor": "vermelho",
+      "linhas": [
+        "Vítima: [[responsabilidade objetiva]] da pessoa jurídica",
+        "Regresso: contra o agente, só com [[dolo ou culpa]]",
+        "Alcance: agentes que atuam [[nessa qualidade]]"
+      ],
+      "caiEmProva": "Regresso depende de dolo ou culpa; a vítima não precisa prová-los."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Titularidade e execução",
+      "banca": "Cebraspe",
+      "como": "Item afirma que a concessão transfere a titularidade. Errado: transfere a execução."
+    },
+    {
+      "ponto": "Princípios do serviço adequado",
+      "banca": "Cebraspe",
+      "como": "Troca de um princípio do rol do art. 6º, §1º por outro semelhante."
+    },
+    {
+      "ponto": "Uti universi × uti singuli",
+      "banca": "Cebraspe",
+      "como": "Iluminação pública cobrada como taxa. Errado pela SV 41."
+    },
+    {
+      "ponto": "Taxa × tarifa",
+      "banca": "Cebraspe",
+      "como": "Tarifa tratada como tributo. Em regra, é preço público."
+    },
+    {
+      "ponto": "Outorga × delegação",
+      "banca": "Cebraspe",
+      "como": "Autarquia criada por lei é outorga, não delegação por contrato."
+    },
+    {
+      "ponto": "Concessão e licitação",
+      "banca": "Cebraspe",
+      "como": "Afirmar que a concessão dispensa licitação. Errado pelo art. 175 da CF."
+    },
+    {
+      "ponto": "Permissão precária",
+      "banca": "Cebraspe",
+      "como": "Permissão formalizada por contrato de adesão, precária."
+    },
+    {
+      "ponto": "Autorização como ato unilateral",
+      "banca": "Cebraspe",
+      "como": "Autorização tratada como contrato de longo prazo. Errado."
+    },
+    {
+      "ponto": "PPP: valor mínimo e prazo",
+      "banca": "Cebraspe",
+      "como": "Valor de 10 milhões e prazo de 5 a 35 anos. Mudar qualquer número torna o item errado."
+    },
+    {
+      "ponto": "Interrupção por inadimplência",
+      "banca": "Cebraspe",
+      "como": "Corte sem aviso prévio é irregular. Cuidado com o interesse da coletividade."
+    },
+    {
+      "ponto": "Responsabilidade objetiva e regresso",
+      "banca": "Cebraspe",
+      "como": "Exigir culpa da vítima para responsabilizar a concessionária. Errado: é objetiva."
+    },
+    {
+      "ponto": "Greve em serviço essencial",
+      "banca": "Cebraspe",
+      "como": "Aviso de 72 horas na greve essencial (Lei 7.783/1989). Trocar o prazo torna o item errado."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quem é o titular do serviço público numa concessão?",
+      "v": "O Estado. O concessionário só executa."
+    },
+    {
+      "f": "Quais atributos formam o serviço adequado?",
+      "v": "Regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas."
+    },
+    {
+      "f": "Caso: concessionária corta a luz de um condomínio inadimplente sem aviso. Pode?",
+      "v": "Não. A interrupção por inadimplência exige aviso prévio."
+    },
+    {
+      "f": "Iluminação pública pode ser cobrada por taxa?",
+      "v": "Não (SV 41)."
+    },
+    {
+      "f": "Diferença-chave entre taxa e tarifa?",
+      "v": "Taxa é tributo para serviço específico e divisível. Tarifa é, em regra, preço público."
+    },
+    {
+      "f": "Quem custeia a segurança pública geral?",
+      "v": "Os impostos, por ser serviço uti universi."
+    },
+    {
+      "f": "Outorga é o quê?",
+      "v": "Lei cria a entidade e transfere a execução a ela."
+    },
+    {
+      "f": "Delegação é o quê?",
+      "v": "Contrato ou ato transfere a execução a particular."
+    },
+    {
+      "f": "Qual procedimento prévio a concessão exige?",
+      "v": "Licitação (CF, art. 175)."
+    },
+    {
+      "f": "Como se formaliza a permissão?",
+      "v": "Contrato de adesão, de natureza precária."
+    },
+    {
+      "f": "A autorização é o quê?",
+      "v": "Ato unilateral, discricionário e precário."
+    },
+    {
+      "f": "PPP patrocinada: como se remunera?",
+      "v": "Tarifa do usuário mais contraprestação pública."
+    },
+    {
+      "f": "PPP administrativa: como se remunera?",
+      "v": "Só por contraprestação pública."
+    },
+    {
+      "f": "Valor mínimo de uma PPP?",
+      "v": "10 milhões de reais."
+    },
+    {
+      "f": "Prazo de uma PPP?",
+      "v": "De 5 a 35 anos, incluída eventual prorrogação."
+    },
+    {
+      "f": "Responsabilidade da concessionária perante a vítima?",
+      "v": "Objetiva (CF, art. 37, §6º)."
+    },
+    {
+      "f": "Quando há regresso contra o agente?",
+      "v": "Só nos casos de dolo ou culpa."
+    },
+    {
+      "f": "O que é serviço impróprio?",
+      "v": "Serviço que o Estado pode prestar, mas que particulares também prestam livremente."
+    },
+    {
+      "f": "O que é serviço próprio?",
+      "v": "Serviço que o Estado tem o dever de prestar, como segurança e justiça."
+    },
+    {
+      "f": "Prestação centralizada é executada por quem?",
+      "v": "Pela Administração direta."
+    },
+    {
+      "f": "Autarquia criada por lei para executar serviço é exemplo de quê?",
+      "v": "Descentralização por outorga."
+    },
+    {
+      "f": "Aviso mínimo para greve em serviço essencial?",
+      "v": "72 horas (Lei 7.783/1989)."
+    },
+    {
+      "f": "Aviso mínimo para greve em atividade não essencial?",
+      "v": "48 horas (Lei 7.783/1989)."
+    },
+    {
+      "f": "Natureza da tarifa de concessionária?",
+      "v": "Preço público, em regra não tributário."
+    },
+    {
+      "f": "O que o contrato de concessão deve preservar?",
+      "v": "O equilíbrio econômico-financeiro."
+    },
+    {
+      "f": "O que acontece com os bens reversíveis na extinção da concessão?",
+      "v": "Retornam ao poder concedente."
+    },
+    {
+      "f": "Quem fiscaliza a concessão?",
+      "v": "O poder concedente, de forma permanente."
+    },
+    {
+      "f": "Segurança pública é uti singuli?",
+      "v": "Não, é uti universi."
+    },
+    {
+      "f": "Quem é o titular quando a execução é delegada?",
+      "v": "Continua o Estado; a titularidade não se transfere."
+    },
+    {
+      "f": "Qual lei trata da participação e da defesa dos usuários?",
+      "v": "Lei 13.460/2017."
+    },
+    {
+      "f": "Lei 8.987/1995 trata do quê?",
+      "v": "Regime geral de concessão e permissão de serviços públicos."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da prestação de serviços públicos, julgue os itens a seguir. I. Incumbe ao Poder Público prestar serviços públicos, diretamente ou sob regime de concessão ou permissão, sempre por meio de licitação. II. Na concessão e na permissão, a titularidade do serviço permanece com o Estado. III. A autorização é o instrumento obrigatório para delegar a particular a execução de serviço público em regime de concessão. Assinale a opção correta.",
+      "alternativas": [
+        "A) I e II estão certos; III, errado.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item III está certo.",
+        "E) Apenas os itens I e III estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Item I reproduz o art. 175 da CF. Item II é verdadeiro: delegação transfere a execução, não a titularidade. Item III é falso, pois a concessão exige licitação e contrato, não autorização."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um município oferece três serviços: iluminação pública, abastecimento residencial de água e segurança pública geral. Assinale a opção correta. I. A iluminação pública é uti universi e não pode ser remunerada por taxa. II. O abastecimento residencial é uti singuli e admite remuneração por tarifa. III. A segurança pública geral pode ser financiada por taxa específica.",
+      "alternativas": [
+        "A) Apenas o item III está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Item I segue a SV 41. Item II é uti singuli, divisível e remunerável. Item III é falso: segurança pública geral é uti universi, custeada por impostos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Lei estadual cria uma autarquia para explorar o transporte intermunicipal. Depois, por contrato, o Estado transfere a execução de uma linha a uma empresa privada. Julgue: I. A criação da autarquia por lei é descentralização por outorga. II. Na delegação à empresa privada, o Estado continua titular do serviço. III. A transferência da titularidade à autarquia depende de contrato de concessão. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item III está certo.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Apenas o item I está certo.",
+        "E) Apenas os itens I e III estão certos."
+      ],
+      "gabarito": "C",
+      "comentario": "Itens I e II são corretos. Item III é falso: a outorga se faz por lei, e a titularidade nunca se transfere."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca de taxa e tarifa na prestação de serviços públicos, julgue os itens. I. A taxa é tributo cobrado por serviço específico e divisível. II. A tarifa paga a concessionária tem, em regra, natureza de preço público e não tributária. III. A cobrança de taxa pelo serviço de iluminação pública é constitucional. Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os itens estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas o item III está certo.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Apenas os itens I e III estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Itens I e II traduzem a diferença entre taxa e tarifa. Item III contraria a SV 41."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da concessão de serviço público.",
+      "alternativas": [
+        "A) A concessão dispensa licitação quando o serviço é essencial.",
+        "B) A autorização é o instrumento obrigatório da concessão, por ser contrato de longo prazo.",
+        "C) A permissão é ato definitivo, insuscetível de revogação.",
+        "D) A concessão patrocinada dispensa contraprestação pública em qualquer hipótese.",
+        "E) A concessão é, em regra, precedida de licitação e formalizada por contrato administrativo."
+      ],
+      "gabarito": "E",
+      "comentario": "A concessão exige licitação (CF, art. 175) e contrato. As demais alternativas trocam institutos: autorização é ato unilateral, permissão é precária, e a PPP patrocinada tem contraprestação pública."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das modalidades de parceria público-privada (Lei 11.079/2004), julgue os itens. I. Na PPP patrocinada, a remuneração combina tarifa paga pelo usuário e contraprestação pública. II. Na PPP administrativa, a remuneração vem só da contraprestação pública. III. A concessão comum pode prever contraprestação pública em qualquer caso. Assinale a opção correta.",
+      "alternativas": [
+        "A) I e II estão certos; III, errado.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Apenas os itens II e III estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Itens I e II descrevem as duas modalidades. Item III é falso: a contraprestação pública é característica da PPP, não da concessão comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Conforme a Lei 8.987/1995, assinale a opção correta acerca dos atributos do serviço adequado.",
+      "alternativas": [
+        "A) A cortesia na prestação não integra o conceito de serviço adequado.",
+        "B) Regularidade, continuidade, eficiência, modicidade das tarifas e cortesia integram o conceito de serviço adequado.",
+        "C) Continuidade significa vedação absoluta a qualquer interrupção.",
+        "D) Atualidade se refere apenas à idade dos equipamentos.",
+        "E) Serviço adequado é aquele prestado pela empresa de menor custo."
+      ],
+      "gabarito": "B",
+      "comentario": "Esses atributos estão no art. 6º, §1º. A continuidade admite exceções legais, e a atualidade vai além da idade dos bens."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma concessionária de energia interrompe o fornecimento a um consumidor inadimplente. Assinale a opção correta à luz da Lei 8.987/1995.",
+      "alternativas": [
+        "A) Qualquer interrupção por inadimplência é descontinuidade ilegal, sem exceção.",
+        "B) É dispensado o aviso prévio em qualquer caso de interrupção.",
+        "C) A interrupção por inadimplência do usuário, após aviso e considerado o interesse da coletividade, não configura descontinuidade.",
+        "D) Interrupção por razões técnicas nunca é permitida.",
+        "E) A interrupção em emergência configura descontinuidade do serviço."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 6º, §3º permite a interrupção em emergência, por razões técnicas ou de segurança, ou após aviso, por inadimplência. Por isso não há descontinuidade nesses casos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta acerca da responsabilidade civil de concessionária de serviço público.",
+      "alternativas": [
+        "A) O Estado nunca responde por danos causados por concessionária.",
+        "B) A responsabilidade é objetiva apenas para serviços prestados diretamente pelo Estado.",
+        "C) O regresso contra o agente independe de dolo ou culpa.",
+        "D) A concessionária responde objetivamente perante o terceiro lesado, cabendo regresso contra o agente apenas em caso de dolo ou culpa.",
+        "E) A responsabilidade da concessionária é subjetiva por força de lei."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 37, §6º da CF prevê responsabilidade objetiva para prestadores de serviço público, com regresso só por dolo ou culpa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das formas de prestação de serviços públicos, assinale a opção correta.",
+      "alternativas": [
+        "A) Delegação transfere a titularidade do serviço ao particular.",
+        "B) Na centralização, o serviço é executado por entidade com personalidade jurídica própria.",
+        "C) A permissão é modalidade de descentralização por outorga.",
+        "D) A descentralização por outorga depende de contrato de concessão.",
+        "E) Autarquia criada por lei para executar serviço público é exemplo de descentralização por outorga."
+      ],
+      "gabarito": "E",
+      "comentario": "Na outorga, a lei cria a entidade e transfere a execução. A titularidade nunca se transfere."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da autorização de serviço público.",
+      "alternativas": [
+        "A) A autorização é ato unilateral, discricionário e em regra precário, usado para serviço de interesse predominante do particular.",
+        "B) A autorização é contrato bilateral de longo prazo, sempre precedido de licitação.",
+        "C) A autorização é forma de concessão de serviço público à empresa estatal.",
+        "D) A autorização obriga o poder público a manter o prestador por prazo determinado.",
+        "E) A autorização é instrumento exclusivo da administração indireta."
+      ],
+      "gabarito": "A",
+      "comentario": "Autorização é ato unilateral e precário. Confundi-la com contrato de concessão é a pegadinha típica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das parcerias público-privadas (Lei 11.079/2004), assinale a opção correta.",
+      "alternativas": [
+        "A) O valor mínimo é de 20 milhões de reais, com prazo de até 10 anos.",
+        "B) O valor mínimo do contrato é de 10 milhões de reais, e o prazo varia de 5 a 35 anos, com prorrogação.",
+        "C) O prazo máximo é de 10 anos, sem prorrogação.",
+        "D) Não há valor mínimo, desde que haja licitação.",
+        "E) A PPP só pode ser administrativa, nunca patrocinada."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 2º, §4º da Lei 11.079/2004 fixa 10 milhões de reais e prazo de 5 a 35 anos. Mudar um desses números torna a alternativa errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a respeito da permissão de serviço público. I. A permissão é formalizada por contrato de adesão. II. A permissão é ato unilateral definitivo, sem natureza precária. III. A permissão prescinde de licitação em qualquer caso. Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os itens estão certos.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "Item I é verdadeiro (Lei 8.987, art. 40). Item II contraria a precariedade. Item III ignora a licitação exigida pelo art. 175 da CF."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos serviços impróprios, assinale a opção correta.",
+      "alternativas": [
+        "A) São serviços privativos do Estado, insuscetíveis de exploração privada.",
+        "B) São sempre delegados por licitação.",
+        "C) São serviços de titularidade privada.",
+        "D) São serviços que o Estado pode prestar, mas que particulares também prestam livremente, independentemente de delegação.",
+        "E) Não admitem qualquer regulação estatal."
+      ],
+      "gabarito": "D",
+      "comentario": "O serviço impróprio é de atuação estatal facultativa, em que o particular atua livremente. Confira a lista de exemplos antes de cobrar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à titularidade e à execução de serviço público delegado.",
+      "alternativas": [
+        "A) A titularidade passa ao concessionário com a assinatura do contrato.",
+        "B) A titularidade e a execução são sempre indissociáveis e transferidas juntas.",
+        "C) A execução delegada não admite fiscalização estatal.",
+        "D) A titularidade é transferida ao usuário do serviço.",
+        "E) A titularidade continua com o Estado, mesmo quando a execução é delegada."
+      ],
+      "gabarito": "E",
+      "comentario": "Titularidade e execução são coisas distintas: só a execução se delega."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos bens reversíveis em concessão de serviço público, assinale a opção correta.",
+      "alternativas": [
+        "A) Extinta a concessão, retornam ao poder concedente os bens reversíveis, conforme previsto no contrato.",
+        "B) Os bens da concessionária nunca revertem ao poder concedente.",
+        "C) A reversão ocorre antes do término da concessão, por liberalidade do concessionário.",
+        "D) A reversão é doação onerosa do concessionário ao usuário.",
+        "E) Os bens reversíveis pertencem ao concessionário após a extinção."
+      ],
+      "gabarito": "A",
+      "comentario": "A reversão de bens é consequência da extinção da concessão, na forma do contrato e da Lei 8.987/1995."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da greve em serviços públicos essenciais, assinale a opção correta conforme a Lei 7.783/1989.",
+      "alternativas": [
+        "A) A antecedência mínima é de 24 horas em qualquer caso.",
+        "B) Na greve em serviço essencial, a comunicação aos empregadores e aos usuários deve ser feita com antecedência mínima de 72 horas.",
+        "C) A antecedência mínima é de 48 horas em serviço essencial.",
+        "D) Não há prazo de comunicação para greve em serviço essencial.",
+        "E) A antecedência mínima é de 30 dias em qualquer caso."
+      ],
+      "gabarito": "B",
+      "comentario": "A Lei 7.783/1989 exige 72 horas para serviços essenciais e 48 horas nos demais. Trocar os prazos torna a alternativa errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da prestação de serviço por entidade da administração indireta.",
+      "alternativas": [
+        "A) Toda execução por entidade da administração indireta depende de concessão com licitação.",
+        "B) A entidade da administração indireta nunca pode executar serviço público.",
+        "C) Entidade criada por lei para executar serviço que a lei lhe atribuiu pode fazê-lo sem licitação, por descentralização por outorga.",
+        "D) A outorga exige contrato de concessão com empresa privada.",
+        "E) Execução por estatal exige sempre permissão, em caráter definitivo."
+      ],
+      "gabarito": "C",
+      "comentario": "A outorga decorre de lei e não exige licitação, ao contrário da delegação a particular."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Segurança pública, defesa civil e polícia administrativa geral são serviços que beneficiam a coletividade como um todo. Assinale a opção correta.",
+      "alternativas": [
+        "A) São uti singuli, divisíveis e remuneráveis por tarifa de cada cidadão.",
+        "B) São impróprios e somente podem ser prestados por particulares.",
+        "C) Podem ser cobrados por taxa de cada usuário identificado, sem limite.",
+        "D) Esses serviços são uti universi, custeados por impostos gerais, e não admitem taxa específica por usuário identificado.",
+        "E) São serviços de titularidade privada."
+      ],
+      "gabarito": "D",
+      "comentario": "Serviço uti universi não identifica usuário individual, por isso não se remunera por taxa específica nem por tarifa individual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta acerca do serviço adequado e do contrato de concessão.",
+      "alternativas": [
+        "A) A modicidade das tarifas não é atributo do serviço adequado.",
+        "B) O equilíbrio econômico-financeiro é dispensável quando a concessão é por prazo determinado.",
+        "C) O equilíbrio econômico-financeiro interessa apenas ao poder concedente, não ao concessionário.",
+        "D) A tarifa pode ser fixada sem qualquer relação com o contrato.",
+        "E) A modicidade das tarifas integra o serviço adequado, e o contrato deve preservar o equilíbrio econômico-financeiro."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 6º, §1º (modicidade) e a preservação do equilíbrio econômico-financeiro do contrato são requisitos da concessão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre taxa e tarifa. I. A tarifa de concessionária tem, em regra, natureza de preço público. II. A taxa pode ser cobrada de quem não utiliza nem tem à disposição o serviço específico. III. Serviço uti universi pode ser custeado por taxa de cada usuário. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Todos os itens estão certos.",
+        "C) Apenas o item II está certo.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Item I é verdadeiro. Item II contraria o art. 145, II, da CF, que exige serviço específico e divisível, utilizado efetivamente ou posto à disposição do contribuinte. Item III contraria a lógica do uti universi."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos serviços próprios e impróprios, assinale a opção correta.",
+      "alternativas": [
+        "A) Serviço impróprio é privativo do Estado, insuscetível de exploração por particulares.",
+        "B) Serviço próprio é aquele que o Estado tem o dever de prestar, como segurança e justiça.",
+        "C) Serviço próprio pode ser prestado apenas por particulares.",
+        "D) Serviço próprio não se submete a princípios de serviço público.",
+        "E) Serviço próprio é sempre prestado por empresa privada, por ser mais eficiente."
+      ],
+      "gabarito": "B",
+      "comentario": "Serviço próprio é dever estatal. Serviço impróprio é o que o Estado pode prestar, mas que particulares também prestam livremente."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Em relação à prestação de serviços públicos e à organização da administração pública, assinale a opção correta.",
+      "alternativas": [
+        "A) As sociedades de economia mista são entidades de direito privado constituídas exclusivamente para prestar serviços públicos, de modo que não podem explorar qualquer atividade econômica.",
+        "B) Em decorrência do princípio da continuidade do serviço público, admite-se que o poder concedente tenha prerrogativas contratuais em relação ao concessionário. Uma dessas prerrogativas é a possibilidade de encampação do serviço, quando necessária à sua continuidade.",
+        "C) A concessão de serviço público pode prever a delegação do serviço a um consórcio de empresas, caso em que o contrato de concessão terá prazo indeterminado.",
+        "D) Os serviços públicos serão gratuitos, ainda que prestados por meio de agentes delegados.",
+        "E) O poder público poderá criar uma autarquia para centralizar determinados serviços públicos autônomos. Nessa hipótese, esses serviços passam a integrar a administração direta, com gestão administrativa e financeira centralizadas no respectivo ente federativo."
+      ],
+      "gabarito": "B",
+      "comentario": "A encampação é a retomada do serviço pelo poder concedente durante o prazo da concessão, por interesse público, mediante lei autorizativa e indenização prévia (Lei 8.987/1995, art. 37); é prerrogativa ligada à continuidade e à supremacia do interesse público. A) As sociedades de economia mista podem explorar atividade econômica (art. 173 da CF) e também prestar serviço público. C) A concessão tem sempre prazo determinado, inclusive para consórcios. D) A gratuidade não é regra: muitos serviços são remunerados por taxa ou tarifa. E) A autarquia compõe a administração indireta, com personalidade jurídica e autonomia próprias."
+    }
+  ],
+  "lei": [
+    {
+      "a": "CF, art. 37, §6º",
+      "x": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+    }
+  ]
+}

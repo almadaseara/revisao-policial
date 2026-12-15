@@ -1,0 +1,238 @@
+{
+  "id": "l11",
+  "titulo": "Lei 7.960/1989: prisão temporária",
+  "resumo": [
+    {
+      "titulo": "A. Natureza e finalidade",
+      "texto": [
+        "A **prisão temporária** é uma **prisão cautelar** (ao lado da preventiva e do flagrante) criada para dar à polícia judiciária um prazo curto de custódia **durante a investigação**. Seu único cenário é o **inquérito policial**: não existe prisão temporária depois de oferecida a denúncia, nem para garantir a instrução processual.",
+        "Diferença estrutural em relação à preventiva: a temporária tem **prazo certo** (5 + 5 dias, ou 30 + 30 nos hediondos), **rol taxativo de crimes** e **legitimidade restrita**. A preventiva pode ocorrer no inquérito ou no processo, tem prazo indeterminado e pode ser decretada por crimes dolosos em geral dentro dos requisitos do CPP.",
+        "Como toda cautelar, exige **fumus commissi delicti** (fundadas razões de autoria ou participação) e **periculum libertatis** (necessidade para a investigação). Em 2022 o STF, ao interpretar o art. 1º, reforçou que os requisitos devem ser lidos de forma **cumulativa** e acompanhados de fundamentação em fatos concretos e contemporâneos."
+      ],
+      "lei": "Art. 1º Caberá prisão temporária: I - quando imprescindível para as investigações do inquérito policial; II - quando o indiciado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de sua identidade; III - quando houver fundadas razões, de acordo com qualquer prova admitida na legislação penal, de autoria ou participação do indiciado nos seguintes crimes: [rol de crimes].",
+      "itens": [
+        "Prisão temporária é medida cautelar cabível só na fase do [[inquérito policial]].",
+        "Prazo comum: [[5 dias]], prorrogável por igual período, em caso de extrema e comprovada necessidade.",
+        "O rol de crimes do inciso III é [[taxativo]].",
+        "Não existe decretação de ofício: só por [[representação da autoridade policial ou requerimento do MP]].",
+        "Preventiva: pode ocorrer na investigação e no [[processo]]; temporária: só na investigação.",
+        "Fumus: fundadas razões de [[autoria ou participação]]."
+      ],
+      "exemplo": "Em investigação de roubo com várias vítimas, o delegado precisa ouvir o suspeito, fazer reconhecimento e apreender objetos antes que ele destrua provas. Representa pela temporária de 5 dias. Já oferecida a denúncia, o pedido de temporária seria incabível; só preventiva.",
+      "juris": [
+        {"t": "STF, ADI 3360 e ADI 4109 (Plenário, julgamento em 11/02/2022): interpretação conforme a Constituição do art. 1º da Lei 7.960/1989. A temporária só é cabível quando, cumulativamente: imprescindível para as investigações; houver fundadas razões de autoria ou participação; justificada em fatos novos ou contemporâneos; adequada à gravidade concreta do crime, às circunstâncias do fato e às condições pessoais do indiciado; e insuficientes as cautelares diversas. Confira a tese no acórdão.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+      ],
+      "atencao": "Não existe 'temporária para garantir a instrução criminal'. Quem pede isso troca de espécie: seria preventiva."
+    },
+    {
+      "titulo": "B. Hipóteses de cabimento: incisos I, II e III",
+      "texto": [
+        "O art. 1º tem três incisos: **I** (imprescindível para as investigações do inquérito policial), **II** (indiciado sem residência fixa ou que não forneça elementos para esclarecer a identidade) e **III** (fundadas razões de autoria ou participação em crime do rol).",
+        "A leitura **majoritária** exige o **inciso III combinado com o I ou com o II**: sempre deve haver crime do rol com indícios de autoria, e mais uma das necessidades (investigação ou identificação/residência). Isolado, o inciso III diz apenas qual crime pode ensejar a medida, e não por que prender. Corrente minoritária entende que o inciso I, sozinho, bastaria, mas essa posição, além de minoritária, foi superada pela leitura cumulativa do STF (confira).",
+        "A **imprescindibilidade** (inciso I) exige demonstração concreta de que a prisão é necessária para a apuração (por exemplo, para impedir que o suspeito destrua provas, ameace testemunhas ou frustre diligências). A mera gravidade do crime ou a necessidade de 'interrogar' o suspeito não bastam."
+      ],
+      "lei": "Art. 1º Caberá prisão temporária: I - quando imprescindível para as investigações do inquérito policial; II - quando o indiciado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de sua identidade; III - quando houver fundadas razões, de acordo com qualquer prova admitida na legislação penal, de autoria ou participação do indiciado nos seguintes crimes: (...)",
+      "itens": [
+        "Inciso I: imprescindível para [[as investigações do inquérito policial]].",
+        "Inciso II: sem [[residência fixa]] ou sem elementos para esclarecer a [[identidade]].",
+        "Inciso III: fundadas razões de autoria ou participação em [[crime do rol]].",
+        "Posição majoritária: inciso [[III]] combinado com o I ou com o II.",
+        "Prova do inciso III: qualquer [[prova admitida]] na legislação penal.",
+        "Gravidade abstrata do crime, por si só, não justifica a [[temporária]]."
+      ],
+      "exemplo": "O delegado representa pela temporária de suspeito de extorsão mediante sequestro que não tem residência fixa e se recusa a informar seu nome verdadeiro. Há crime do rol (III) e dificuldade de identificação (II): requisitos combinados.",
+      "juris": [],
+      "atencao": "Se a questão diz que 'basta o inciso II (sem residência fixa) para a temporária', está errada: a leitura dominante exige crime do rol (inciso III)."
+    },
+    {
+      "titulo": "C. O rol de crimes do inciso III",
+      "texto": [
+        "O inciso III relaciona crimes que podem ensejar a temporária. Entre eles: **homicídio doloso** (art. 121, caput e § 2º), **sequestro ou cárcere privado** (art. 148), **roubo** (art. 157), **extorsão** (art. 158), **extorsão mediante sequestro** (art. 159), **estupro** (art. 213), **epidemia com resultado morte** (art. 267, § 1º), **envenenamento de água potável ou substância alimentícia ou medicinal qualificado pela morte** (art. 270 c/c art. 285), **quadrilha ou bando** (art. 288, hoje associação criminosa), **genocídio** (Lei 2.889/1956), **tráfico de drogas**, **crimes contra o sistema financeiro** (Lei 7.492/1986) e **crimes da Lei de Terrorismo** (Lei 13.260/2016, acrescentados em 2016).",
+        "Atenção ao que **não** está no rol: furto, lesão corporal, corrupção, peculato, receptação e a própria **organização criminosa** da Lei 12.850 não constam. A interpretação é **restritiva**: o rol é taxativo e não admite analogia para ampliar o cabimento.",
+        "O rol não foi atualizado pelo legislador: algumas alíneas citam crimes revogados (atentado violento ao pudor, rapto violento), nomes antigos (quadrilha ou bando) ou leis revogadas (tráfico pela lei antiga). Para a prova, importam as figuras vigentes, e o NEXO do aluno alerta para conferir o texto ao estudar o rol."
+      ],
+      "lei": "a) homicídio doloso (art. 121, caput, e seu § 2º); b) sequestro ou cárcere privado (art. 148, caput, e seus §§ 1º e 2º); c) roubo (art. 157, caput, e seus §§ 1º, 2º e 3º); d) extorsão (art. 158, caput, e seus §§ 1º e 2º); e) extorsão mediante sequestro (art. 159, caput, e seus §§ 1º, 2º e 3º); f) estupro (art. 213, caput, e sua combinação com o art. 223); i) epidemia com resultado de morte (art. 267, § 1º); j) envenenamento de água potável ou substância alimentícia ou medicinal qualificado pela morte (art. 270, caput, combinado com art. 285); l) quadrilha ou bando (art. 288), todos do Código Penal; m) genocídio (arts. 1º, 2º e 3º da Lei 2.889/1956); n) tráfico de drogas; o) crimes contra o sistema financeiro (Lei 7.492/1986); p) crimes previstos na Lei de Terrorismo (Lei 13.260/2016).",
+      "itens": [
+        "Crimes do Código Penal no rol: homicídio doloso, sequestro, [[roubo]], extorsão, extorsão mediante sequestro e [[estupro]].",
+        "Fora do rol: [[furto]], lesão corporal, corrupção e a organização criminosa da Lei 12.850.",
+        "Leis extravagantes no rol: genocídio, [[tráfico de drogas]], crimes contra o sistema financeiro e [[terrorismo]].",
+        "O terrorismo foi incluído no rol pela Lei [[13.260/2016]].",
+        "Interpretação do rol: [[restritiva]] (taxativo).",
+        "Há alíneas defasadas: o art. 288 fala em [[quadrilha ou bando]], hoje associação criminosa."
+      ],
+      "exemplo": "Suspeito de furto qualificado com concurso de pessoas, sem violência. O delegado quer prendê-lo temporariamente para identificar comparsas. Não cabe: furto não está no rol do inciso III.",
+      "juris": [],
+      "atencao": "O rol é taxativo. Associação criminosa e tráfico estão; organização criminosa (Lei 12.850) e furto, não. Confira sempre a alínea."
+    },
+    {
+      "titulo": "D. Legitimados, decisão judicial e prazo de 24 horas",
+      "texto": [
+        "A prisão temporária é decretada **pelo juiz**, mediante **representação da autoridade policial** ou **requerimento do Ministério Público** (art. 2º). **Não há decretação de ofício**, e o ofendido, o querelante e a defesa não têm legitimidade para pedi-la.",
+        "Se o pedido vier por **representação do delegado**, o juiz, antes de decidir, **ouvirá o Ministério Público** (§ 1º). Quando o requerimento é do próprio MP, não há essa manifestação prévia. Em qualquer caso, o despacho deve ser **fundamentado** e proferido em **24 horas**, contadas do recebimento da representação ou do requerimento (§ 2º).",
+        "O art. 5º determina **plantão permanente de 24 horas** do Judiciário e do MP em todas as comarcas e seções judiciárias para apreciar esses pedidos, o que dá concretude ao prazo curto de decisão."
+      ],
+      "lei": "Art. 2º A prisão temporária será decretada pelo Juiz, em face da representação da autoridade policial ou de requerimento do Ministério Público, e terá o prazo de 5 (cinco) dias, prorrogável por igual período em caso de extrema e comprovada necessidade.\n§ 1º Na hipótese de representação da autoridade policial, o Juiz, antes de decidir, ouvirá o Ministério Público.\n§ 2º O despacho que decretar a prisão temporária deverá ser fundamentado e prolatado dentro do prazo de 24 (vinte e quatro) horas, contadas a partir do recebimento da representação ou do requerimento.",
+      "itens": [
+        "Quem decreta: o [[juiz]]; legitimados: autoridade policial (representação) e [[MP]] (requerimento).",
+        "Decretação [[de ofício]] é vedada.",
+        "Representação do delegado: o juiz ouve antes o [[Ministério Público]].",
+        "Prazo para decidir: [[24 horas]], com despacho fundamentado.",
+        "Plantão permanente de [[24 horas]] do Judiciário e do MP em todas as comarcas (art. 5º).",
+        "O pedido do ofendido ou do advogado do investigado [[não é legitimado]]."
+      ],
+      "exemplo": "O delegado protocola a representação às 15h de segunda. O juiz ouve o promotor e decide até as 15h de terça, em despacho fundamentado, mesmo que a decisão seja negar a medida.",
+      "juris": [],
+      "atencao": "Quem fundamenta a medida é o juiz; o delegado representa, mas não decreta. E o MP é ouvido apenas quando o pedido parte da polícia."
+    },
+    {
+      "titulo": "E. Mandado, execução e direitos do preso",
+      "texto": [
+        "Decretada a medida, **expede-se mandado de prisão em duas vias**: uma entregue ao indiciado, que **serve como nota de culpa** (§ 4º). A prisão **só pode ser executada depois da expedição do mandado judicial** (§ 5º): ao contrário do flagrante, não pode ser feita sem ordem escrita.",
+        "Efetuada a prisão, a autoridade policial informa ao preso os **direitos do art. 5º da CF** (§ 6º), como o direito ao silêncio e à assistência de advogado e da família. O juiz pode, de ofício ou a requerimento do MP ou do advogado, determinar que o preso lhe seja **apresentado**, solicitar **informações** à autoridade policial e submetê-lo a **exame de corpo de delito** (§ 3º).",
+        "O art. 3º dispõe que os presos temporários ficam, **obrigatoriamente, separados dos demais detentos**. A razão é proteger quem ainda é só investigado e evitar contato com presos condenados ou preventivos."
+      ],
+      "lei": "§ 3º O Juiz poderá, de ofício, ou a requerimento do Ministério Público e do Advogado, determinar que o preso lhe seja apresentado, solicitar informações e esclarecimentos da autoridade policial e submetê-lo a exame de corpo de delito.\n§ 4º Decretada a prisão temporária, expedir-se-á mandado de prisão, em duas vias, uma das quais será entregue ao indiciado e servirá como nota de culpa.\n§ 5º A prisão somente poderá ser executada depois da expedição de mandado judicial.\n§ 6º Efetuada a prisão, a autoridade policial informará ao preso dos direitos previstos no art. 5º da Constituição Federal.\nArt. 3º Os presos temporários deverão permanecer, obrigatoriamente, separados dos demais detentos.",
+      "itens": [
+        "O mandado é expedido em [[duas vias]]; uma serve como [[nota de culpa]].",
+        "A execução depende de [[mandado judicial]] prévio (§ 5º).",
+        "Ao prender, a autoridade informa os direitos do art. [[5º]] da CF.",
+        "O juiz pode determinar a [[apresentação]] do preso e o exame de corpo de delito (§ 3º).",
+        "Presos temporários ficam [[separados]] dos demais detentos.",
+        "O § 3º vale de ofício: o juiz pode [[fiscalizar]] a custódia."
+      ],
+      "exemplo": "A equipe localiza o suspeito, mas o mandado de temporária ainda não foi expedido. Só poderá prendê-lo se houver flagrante; a temporária exige o mandado em mãos.",
+      "juris": [],
+      "atencao": "Cuidado com a pegadinha do § 3º: o juiz pode agir de ofício para fiscalizar o preso, mas não para decretar a temporária."
+    },
+    {
+      "titulo": "F. Prazos: 5 + 5 e 30 + 30 nos crimes hediondos",
+      "texto": [
+        "Regra geral: **5 dias, prorrogáveis por mais 5**, em caso de **extrema e comprovada necessidade** (art. 2º, caput). A prorrogação não é automática: exige nova decisão judicial fundamentada, a partir de pedido da autoridade policial ou do MP.",
+        "Nos crimes **hediondos e equiparados** (tortura, tráfico de drogas e terrorismo), o prazo é de **30 dias, prorrogáveis por igual período** (Lei 8.072/1990, art. 2º, § 4º), também em caso de extrema e comprovada necessidade. A norma especial prevalece sobre os 5 + 5 da Lei 7.960.",
+        "Findo o prazo, o preso deve ser **posto imediatamente em liberdade**, **salvo se já decretada a prisão preventiva** (§ 7º). A soltura independe de alvará: é a autoridade responsável pela custódia que cumpre. Manter o preso além do prazo é ilegal e pode configurar abuso de autoridade (confira a Lei 13.869/2019)."
+      ],
+      "lei": "§ 7º Decorrido o prazo de 5 (cinco) dias de detenção, o preso deverá ser posto imediatamente em liberdade, salvo se já tiver sido decretada sua prisão preventiva.",
+      "itens": [
+        "Crimes comuns: [[5 + 5]] dias.",
+        "Hediondos e equiparados: [[30 + 30]] dias (Lei 8.072, art. 2º, § 4º).",
+        "Prorrogação: depende de [[extrema e comprovada necessidade]].",
+        "Vencido o prazo: soltura [[imediata]], salvo preventiva já decretada.",
+        "Prazo hediondo é regra [[especial]] que prevalece sobre a da Lei 7.960.",
+        "Equiparados a hediondos: tortura, [[tráfico de drogas]] e terrorismo."
+      ],
+      "exemplo": "Suspeito de tráfico de drogas tem temporária de 30 dias. Ao fim, a autoridade não pede prorrogação nem preventiva: deve soltá-lo imediatamente.",
+      "juris": [
+        {"t": "Lei 8.072/1990, art. 2º, § 4º: nos crimes hediondos e equiparados, a prisão temporária terá o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.", "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm", "status": "vigente"}
+      ],
+      "atencao": "O prazo de 30 + 30 vale só para hediondos e equiparados. Roubo, por exemplo, não é hediondo (salvo as qualificações do art. 1º da Lei 8.072): prazo de 5 + 5."
+    },
+    {
+      "titulo": "G. Temporária x preventiva x flagrante",
+      "texto": [
+        "**Temporária:** só no inquérito; rol de crimes; prazo certo; legitimados: delegado e MP; finalidade: investigação. **Preventiva:** inquérito ou processo; sem rol fechado de crimes (crimes dolosos com pena máxima superior a 4 anos e outras hipóteses do CPP); sem prazo certo, com reavaliação periódica; legitimados: MP, querelante, assistente ou delegado (o juiz não age de ofício; CPP, art. 311, na redação da Lei 13.964/2019).",
+        "A temporária **pode ser convertida em preventiva** antes de acabar o prazo, e a Lei 7.960 expressamente ressalva isso no § 7º. A conversão exige nova decisão e os requisitos do CPP (arts. 312 e 313).",
+        "Em relação ao **flagrante**, a temporária exige mandado prévio e decisão judicial, enquanto o flagrante pode ser feito por qualquer pessoa (facultativo) ou pela polícia (obrigatório) sem ordem. Na audiência de custódia, a pessoa presa por temporária cumprida em mandado não está nessa hipótese, mas todo preso deve ser apresentado ao juiz."
+      ],
+      "lei": "",
+      "itens": [
+        "Temporária: fase de [[investigação]]; preventiva: investigação ou [[processo]].",
+        "Temporária: [[rol taxativo]] de crimes; preventiva: hipóteses dos arts. 312 e 313 do CPP.",
+        "A temporária pode ser [[convertida]] em preventiva antes do fim do prazo.",
+        "Preventiva no inquérito: sem [[decretação de ofício]] (CPP, art. 311).",
+        "Temporária exige [[mandado]]; flagrante dispensa ordem judicial.",
+        "Prazo da temporária é [[certo]]; o da preventiva, indeterminado, com revisão periódica."
+      ],
+      "exemplo": "Findos os 5 dias da temporária de um suspeito de homicídio, o delegado reúne provas de que ele ameaça testemunhas. Representa pela preventiva, e, decretada a tempo, o preso não é solto.",
+      "juris": [],
+      "atencao": "Não há prorrogação automática. Para evitar a soltura, é preciso nova decisão: prorrogação (dentro do limite) ou conversão em preventiva."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {"titulo": "Requisitos do art. 1º (leitura majoritária)", "cor": "azul", "linhas": ["Inciso III (crime do rol): sempre", "+ Inciso I (imprescindível ao inquérito), ou", "+ Inciso II (sem residência fixa ou identidade)", "Fundadas razões de autoria ou participação", "STF (2022): fatos contemporâneos e insuficiência de cautelares diversas"], "caiEmProva": "Crime do rol sozinho não basta: exige-se também necessidade para a investigação."},
+    {"titulo": "Prazos", "cor": "vermelho", "linhas": ["Crimes comuns: 5 dias + 5", "Hediondos e equiparados: 30 dias + 30", "Prorrogação: extrema e comprovada necessidade", "Vencido o prazo: soltura imediata", "Exceção: preventiva já decretada"], "caiEmProva": "30 + 30 só nos hediondos e equiparados (Lei 8.072, art. 2º, § 4º)."},
+    {"titulo": "Quem faz o quê", "cor": "verde", "linhas": ["Delegado: representa", "MP: requer", "Juiz: decreta (nunca de ofício)", "Juiz: ouve o MP se o pedido veio da polícia", "Juiz: decide em 24 horas, fundamentado", "Plantão de 24 horas (art. 5º)"], "caiEmProva": "Sem iniciativa do juiz: só representação do delegado ou requerimento do MP."},
+    {"titulo": "Crimes do CP no rol", "cor": "roxo", "linhas": ["Homicídio doloso (121, caput e § 2º)", "Sequestro e cárcere privado (148)", "Roubo (157)", "Extorsão (158)", "Extorsão mediante sequestro (159)", "Estupro (213)", "Epidemia com morte e envenenamento qualificado (267, § 1º; 270)", "Quadrilha ou bando (288)"], "caiEmProva": "Furto e lesão corporal não estão no rol."},
+    {"titulo": "Leis especiais no rol", "cor": "laranja", "linhas": ["Genocídio (Lei 2.889/1956)", "Tráfico de drogas", "Crimes contra o sistema financeiro (Lei 7.492/1986)", "Terrorismo (Lei 13.260/2016)", "Organização criminosa (Lei 12.850): fora do rol"], "caiEmProva": "Terrorismo entrou no rol em 2016."},
+    {"titulo": "Mandado e execução", "cor": "azul", "linhas": ["Mandado em duas vias", "Uma via = nota de culpa", "Execução só após mandado judicial", "Informar direitos do art. 5º da CF", "Presos temporários separados dos demais"], "caiEmProva": "A via do mandado entregue ao preso serve de nota de culpa."},
+    {"titulo": "Temporária x preventiva", "cor": "vermelho", "linhas": ["Temporária: só inquérito; preventiva: inquérito ou processo", "Temporária: rol taxativo; preventiva: arts. 312 e 313 do CPP", "Temporária: prazo certo; preventiva: sem prazo certo", "Conversão em preventiva: possível", "Ambas sem decretação de ofício na investigação"], "caiEmProva": "A temporária não serve para garantir a instrução criminal."},
+    {"titulo": "O que o juiz pode fazer de ofício (art. 2º, § 3º)", "cor": "verde", "linhas": ["Determinar a apresentação do preso", "Solicitar informações à autoridade policial", "Determinar exame de corpo de delito", "Também a requerimento do MP e do advogado", "Decretar a temporária: NÃO"], "caiEmProva": "A iniciativa de ofício do § 3º é fiscalização, não decretação."}
+  ],
+  "prova": [
+    {"ponto": "Legitimidade: representação do delegado e requerimento do MP", "banca": "Ambas", "como": "Diz que o juiz pode decretar de ofício, ou que o advogado do investigado pode pedir. Só delegado (representa) e MP (requer)."},
+    {"ponto": "Fase de cabimento", "banca": "Cebraspe", "como": "Afirma que cabe temporária para garantir a instrução criminal ou na fase processual. Só na investigação."},
+    {"ponto": "Prazo de 5 + 5 e 30 + 30", "banca": "Ambas", "como": "Troca os prazos entre crime comum e hediondo ou diz que a prorrogação é automática."},
+    {"ponto": "Requisitos combinados (I, II e III)", "banca": "Cebraspe", "como": "Dá um caso de crime do rol sem necessidade investigativa e pergunta se cabe a temporária. A leitura majoritária exige III + (I ou II)."},
+    {"ponto": "Rol taxativo", "banca": "Ambas", "como": "Pergunta se cabe para furto, lesão corporal ou organização criminosa. Não cabem; o rol é taxativo."},
+    {"ponto": "Prazo de 24 horas para decidir", "banca": "AOCP", "como": "Altera para 48 ou 72 horas, ou omite o prazo e a fundamentação."},
+    {"ponto": "Oitiva do MP", "banca": "Cebraspe", "como": "Diz que o juiz sempre ouve o MP, inclusive quando ele mesmo requer, ou que não precisa ouvir quando o pedido é do delegado."},
+    {"ponto": "Mandado em duas vias e nota de culpa", "banca": "AOCP", "como": "Pergunta o destino das duas vias do mandado e a função da via entregue ao preso."},
+    {"ponto": "Separação dos presos temporários", "banca": "Ambas", "como": "Afirma que podem ficar com presos definitivos. Art. 3º: separados obrigatoriamente."},
+    {"ponto": "Soltura após o prazo", "banca": "Cebraspe", "como": "Caso de vencimento do prazo sem preventiva: soltar imediatamente. A pegadinha é a ressalva da preventiva já decretada."},
+    {"ponto": "Terrorismo no rol", "banca": "AOCP", "como": "Cobra a inclusão dos crimes da Lei 13.260/2016 no inciso III."},
+    {"ponto": "Critérios do STF (ADI 3360 e 4109, 2022)", "banca": "Cebraspe", "como": "Fatos novos ou contemporâneos, adequação ao caso e insuficiência das cautelares diversas; requisitos cumulativos."}
+  ],
+  "flash": [
+    {"f": "Prisão temporária cabe em qual fase da persecução penal?", "v": "Somente na fase de investigação (inquérito policial)."},
+    {"f": "Quem pode pedir a prisão temporária?", "v": "A autoridade policial, por representação, e o Ministério Público, por requerimento. O juiz não decreta de ofício."},
+    {"f": "O delegado representa pela temporária. O que o juiz faz antes de decidir?", "v": "Ouve o Ministério Público (art. 2º, § 1º)."},
+    {"f": "Em quanto tempo o juiz decide sobre a temporária?", "v": "24 horas, contadas do recebimento da representação ou do requerimento, em despacho fundamentado (art. 2º, § 2º)."},
+    {"f": "Prazo da temporária em crime comum e em hediondo?", "v": "Comum: 5 + 5 dias. Hediondo e equiparados: 30 + 30 dias (Lei 8.072, art. 2º, § 4º)."},
+    {"f": "Vencidos os 5 dias do investigado por roubo, sem prorrogação nem preventiva. O que fazer?", "v": "Soltá-lo imediatamente (art. 2º, § 7º)."},
+    {"f": "Ressalva à soltura imediata no § 7º do art. 2º?", "v": "Se já tiver sido decretada a prisão preventiva."},
+    {"f": "A prisão temporária pode ser decretada para garantir a instrução criminal?", "v": "Não. Só na investigação; instrução é matéria de preventiva."},
+    {"f": "Qual a leitura majoritária dos requisitos do art. 1º?", "v": "Inciso III (crime do rol) combinado com o I (imprescindível para a investigação) ou com o II (sem residência fixa ou identidade)."},
+    {"f": "Inciso II do art. 1º: qual hipótese?", "v": "Indiciado sem residência fixa ou que não forneça elementos necessários ao esclarecimento de sua identidade."},
+    {"f": "Suspeito de furto qualificado. Cabe temporária?", "v": "Não. O furto não consta do rol do inciso III."},
+    {"f": "A organização criminosa (Lei 12.850) está no rol da temporária?", "v": "Não. O rol é taxativo e não a inclui."},
+    {"f": "Quando o terrorismo foi incluído no rol do art. 1º, III?", "v": "Em 2016, com a Lei 13.260 (Lei de Terrorismo)."},
+    {"f": "Crimes do CP do rol: complete: homicídio doloso, sequestro, roubo, extorsão, extorsão mediante sequestro, ___.", "v": "Estupro (art. 213), além de epidemia com morte, envenenamento de água qualificado pela morte e quadrilha ou bando."},
+    {"f": "Roubo é crime hediondo para fins de prazo de 30 dias na temporária?", "v": "Em regra não (só o roubo com as qualificações elencadas no art. 1º da Lei 8.072). Roubo simples: 5 + 5 dias."},
+    {"f": "Para que serve a segunda via do mandado de prisão temporária?", "v": "É entregue ao indiciado e serve como nota de culpa (art. 2º, § 4º)."},
+    {"f": "A temporária pode ser executada antes de expedido o mandado?", "v": "Não. Só depois de expedido o mandado judicial (art. 2º, § 5º)."},
+    {"f": "Que direitos a autoridade deve informar ao preso temporário?", "v": "Os do art. 5º da Constituição Federal (§ 6º), como silêncio e assistência de advogado e família."},
+    {"f": "O juiz pode determinar de ofício a apresentação do preso temporário?", "v": "Sim (§ 3º): também pode pedir informações e determinar corpo de delito, de ofício ou a pedido do MP e do advogado."},
+    {"f": "Preso temporário pode ficar na mesma cela dos presos definitivos?", "v": "Não. Devem ficar obrigatoriamente separados dos demais detentos (art. 3º)."},
+    {"f": "Para que serve o plantão do art. 5º da Lei 7.960?", "v": "Plantão permanente de 24 horas do Judiciário e do MP em todas as comarcas para apreciar pedidos de temporária."},
+    {"f": "A temporária pode se converter em preventiva?", "v": "Sim, com nova decisão e requisitos do CPP. O § 7º ressalva expressamente a preventiva decretada."},
+    {"f": "A prorrogação da temporária é automática?", "v": "Não. Exige extrema e comprovada necessidade e nova decisão fundamentada."},
+    {"f": "Qual a distinção do prazo da temporária e da preventiva?", "v": "Temporária: prazo certo (5+5 ou 30+30). Preventiva: sem prazo certo, com revisão periódica."},
+    {"f": "O que o STF decidiu nas ADIs 3360 e 4109 sobre a temporária?", "v": "Interpretação conforme do art. 1º (11/02/2022): requisitos cumulativos, fatos novos ou contemporâneos, adequação e insuficiência de cautelares diversas. Confira o acórdão."},
+    {"f": "Mera gravidade abstrata do crime justifica a temporária?", "v": "Não. É preciso demonstrar imprescindibilidade para a investigação e os demais requisitos."},
+    {"f": "O advogado do investigado pode requerer a temporária de outro suspeito?", "v": "Não. Os legitimados são só o delegado (representação) e o MP (requerimento)."},
+    {"f": "Qual a lei que fixou 30 dias na temporária dos hediondos?", "v": "Lei 8.072/1990, art. 2º, § 4º, prevalecendo sobre os 5 dias da Lei 7.960."},
+    {"f": "Tráfico de drogas: qual prazo da temporária?", "v": "30 dias, prorrogáveis por mais 30 (equiparado a hediondo)."},
+    {"f": "Complete o art. 1º, I: caberá temporária quando ___ para as investigações do inquérito policial.", "v": "Imprescindível."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A prisão temporária pode ser decretada de ofício pelo juiz, desde que haja fundadas razões de autoria de crime de homicídio doloso.", "alternativas": [], "gabarito": "E", "comentario": "Art. 2º da Lei 7.960: só em face de representação da autoridade policial ou requerimento do MP. Não há decretação de ofício."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A prisão temporária é cabível somente na fase de investigação e não pode ser decretada para assegurar a instrução criminal.", "alternativas": [], "gabarito": "C", "comentario": "Trata-se de cautelar do inquérito policial (art. 1º, I). Para a instrução, cabe a preventiva."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No crime de tráfico de drogas, o prazo da prisão temporária é de cinco dias, prorrogável por igual período.", "alternativas": [], "gabarito": "E", "comentario": "O tráfico é equiparado a hediondo; o prazo é de 30 dias, prorrogável por igual período (Lei 8.072, art. 2º, § 4º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O despacho que decreta a prisão temporária deve ser fundamentado e proferido em até vinte e quatro horas, contadas do recebimento da representação ou do requerimento.", "alternativas": [], "gabarito": "C", "comentario": "Art. 2º, § 2º, da Lei 7.960."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quando a representação pela prisão temporária é feita pela autoridade policial, o juiz decide sem necessidade de ouvir o Ministério Público.", "alternativas": [], "gabarito": "E", "comentario": "Art. 2º, § 1º: na representação do delegado, o juiz ouvirá o MP antes de decidir."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os presos temporários podem permanecer custodiados no mesmo local dos presos definitivos, desde que em celas distintas.", "alternativas": [], "gabarito": "E", "comentario": "Art. 3º: devem permanecer obrigatoriamente separados dos demais detentos."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Vencido o prazo de cinco dias da prisão temporária de suspeito de roubo, sem prorrogação, o preso deve ser colocado imediatamente em liberdade, salvo se já decretada sua prisão preventiva.", "alternativas": [], "gabarito": "C", "comentario": "Art. 2º, § 7º, da Lei 7.960."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A prisão temporária de suspeito de furto qualificado cometido em concurso de agentes é cabível quando imprescindível para as investigações do inquérito policial.", "alternativas": [], "gabarito": "E", "comentario": "O furto não consta do rol taxativo do art. 1º, III. Faltando crime do rol, a leitura majoritária não admite a medida."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O mandado de prisão temporária é expedido em duas vias, uma das quais é entregue ao indiciado e serve como nota de culpa.", "alternativas": [], "gabarito": "C", "comentario": "Art. 2º, § 4º."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A decretação da prisão temporária exige apenas a existência de fundadas razões de autoria em crime do rol, sendo desnecessário demonstrar que a medida é imprescindível à investigação.", "alternativas": [], "gabarito": "E", "comentario": "A leitura majoritária exige o inciso III combinado com o I ou com o II; o STF, nas ADIs 3360 e 4109, fixou requisitos cumulativos, incluindo imprescindibilidade."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Determinado delegado representa pela temporária de suspeito de extorsão mediante sequestro, sem residência fixa. Na hipótese, estão presentes o rol do inciso III e a hipótese do inciso II do art. 1º.", "alternativas": [], "gabarito": "C", "comentario": "Extorsão mediante sequestro está no rol (alínea e) e a ausência de residência fixa é a hipótese do inciso II. A combinação III + II é admitida."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A autoridade policial pode executar a prisão temporária mesmo antes da expedição do mandado judicial, desde que informe o preso de seus direitos constitucionais.", "alternativas": [], "gabarito": "E", "comentario": "Art. 2º, § 5º: só depois de expedido o mandado judicial. A informação dos direitos do art. 5º da CF é posterior à prisão (§ 6º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A Lei de Terrorismo passou a integrar o rol de crimes que admitem prisão temporária, ao ser incluída no art. 1º, III, da Lei 7.960/1989.", "alternativas": [], "gabarito": "C", "comentario": "A alínea p foi incluída em 2016 pela Lei 13.260 (Lei de Terrorismo)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em todas as comarcas deve haver plantão permanente de vinte e quatro horas do Judiciário e do Ministério Público para a apreciação dos pedidos de prisão temporária.", "alternativas": [], "gabarito": "C", "comentario": "Art. 5º da Lei 7.960. O plantão viabiliza a decisão em 24 horas."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à prisão temporária, regulada pela Lei 7.960/1989, assinale a alternativa correta.", "alternativas": ["A) Pode ser decretada de ofício pelo juiz.", "B) É cabível na fase do inquérito policial e na fase processual.", "C) É decretada pelo juiz, por representação da autoridade policial ou requerimento do Ministério Público.", "D) Seu prazo é de 10 dias, prorrogáveis por mais 10, em qualquer crime.", "E) Pode ser requerida pela vítima."], "gabarito": "C", "comentario": "Art. 2º. A: vedada de ofício. B: só no inquérito. D: 5 + 5 (comum) ou 30 + 30 (hediondo). E: a vítima não é legitimada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao prazo da prisão temporária, é correto afirmar que, nos crimes hediondos,", "alternativas": ["A) é de cinco dias, prorrogável por igual período.", "B) é de 15 dias, improrrogável.", "C) é de 60 dias, improrrogável.", "D) é de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.", "E) é indeterminado."], "gabarito": "D", "comentario": "Lei 8.072, art. 2º, § 4º. A: regra geral. B, C, E: não existem."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica crime que NÃO autoriza a prisão temporária segundo o rol do art. 1º, III, da Lei 7.960/1989.", "alternativas": ["A) Roubo.", "B) Extorsão.", "C) Furto simples.", "D) Homicídio doloso qualificado.", "E) Tráfico de drogas."], "gabarito": "C", "comentario": "O furto não consta do rol taxativo. As demais alternativas estão no inciso III."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O despacho que decretar a prisão temporária deverá ser fundamentado e prolatado dentro do prazo de", "alternativas": ["A) 12 horas.", "B) 24 horas.", "C) 48 horas.", "D) 72 horas.", "E) 5 dias."], "gabarito": "B", "comentario": "Art. 2º, § 2º: 24 horas, contadas do recebimento da representação ou do requerimento."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Decorrido o prazo de cinco dias da prisão temporária por crime comum, sem decretação de prisão preventiva, o preso", "alternativas": ["A) deverá aguardar o alvará de soltura por até 10 dias.", "B) será mantido preso até a prorrogação automática.", "C) será transferido para presídio de segurança máxima.", "D) deverá ser posto imediatamente em liberdade.", "E) ficará em prisão domiciliar obrigatória."], "gabarito": "D", "comentario": "Art. 2º, § 7º. A prorrogação não é automática e exige decisão fundamentada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a execução da prisão temporária, assinale a alternativa correta.", "alternativas": ["A) A prisão pode ser executada sem mandado, se o crime for hediondo.", "B) O mandado é expedido em uma via única, mantida nos autos.", "C) O mandado é expedido em duas vias, e uma delas, entregue ao indiciado, serve como nota de culpa.", "D) O preso temporário deve ficar junto com os presos definitivos.", "E) O juiz não pode determinar a apresentação do preso."], "gabarito": "C", "comentario": "Art. 2º, § 4º. A: § 5º exige mandado. D: art. 3º manda separar. E: § 3º permite a apresentação."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Segundo a posição majoritária sobre os requisitos da prisão temporária (art. 1º da Lei 7.960/1989), é correto afirmar que ela cabe quando", "alternativas": ["A) apenas houver fundadas razões de autoria, ainda que desnecessária à investigação.", "B) o crime for do rol (inciso III) e a prisão for imprescindível à investigação ou houver dúvida sobre residência fixa/identidade.", "C) o indiciado simplesmente não tiver residência fixa, em qualquer crime.", "D) a medida for útil à instrução processual.", "E) a vítima solicitar a prisão do suspeito."], "gabarito": "B", "comentario": "Leitura dominante: inciso III combinado com o I ou com o II. A e C: ignoram a combinação. D: temporária é do inquérito. E: a vítima não tem legitimidade."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à possibilidade de conversão da prisão temporária em preventiva, é correto afirmar que", "alternativas": ["A) é vedada pela Lei 7.960/1989.", "B) é possível, e a Lei 7.960 ressalva a preventiva decretada ao tratar da soltura ao fim do prazo.", "C) só é possível após o trânsito em julgado.", "D) depende da concordância do preso.", "E) só ocorre nos crimes hediondos."], "gabarito": "B", "comentario": "Art. 2º, § 7º: o preso é solto ao fim do prazo, salvo se já decretada a preventiva. A conversão exige nova decisão e os requisitos do CPP."}
+  ],
+  "ofic": [],
+  "lei": [
+    {"a": "Art. 1º", "x": "Caberá prisão temporária: I - quando imprescindível para as investigações do inquérito policial; II - quando o indiciado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de sua identidade; III - quando houver fundadas razões, de acordo com qualquer prova admitida na legislação penal, de autoria ou participação do indiciado nos seguintes crimes: a) homicídio doloso (art. 121, caput, e seu § 2º); b) sequestro ou cárcere privado (art. 148, caput, e seus §§ 1º e 2º); c) roubo (art. 157, caput, e seus §§ 1º, 2º e 3º); d) extorsão (art. 158, caput, e seus §§ 1º e 2º); e) extorsão mediante sequestro (art. 159, caput, e seus §§ 1º, 2º e 3º); f) estupro (art. 213, caput, e sua combinação com o art. 223); i) epidemia com resultado de morte (art. 267, § 1º); j) envenenamento de água potável ou substância alimentícia ou medicinal qualificado pela morte (art. 270, caput, combinado com art. 285); l) quadrilha ou bando (art. 288), todos do Código Penal; m) genocídio (arts. 1º, 2º e 3º da Lei 2.889/1956); n) tráfico de drogas; o) crimes contra o sistema financeiro (Lei 7.492/1986); p) crimes previstos na Lei de Terrorismo (Lei 13.260/2016)."},
+    {"a": "Art. 2º", "x": "A prisão temporária será decretada pelo Juiz, em face da representação da autoridade policial ou de requerimento do Ministério Público, e terá o prazo de 5 (cinco) dias, prorrogável por igual período em caso de extrema e comprovada necessidade. § 1º Na hipótese de representação da autoridade policial, o Juiz, antes de decidir, ouvirá o Ministério Público. § 2º O despacho que decretar a prisão temporária deverá ser fundamentado e prolatado dentro do prazo de 24 (vinte e quatro) horas, contadas a partir do recebimento da representação ou do requerimento. § 3º O Juiz poderá, de ofício, ou a requerimento do Ministério Público e do Advogado, determinar que o preso lhe seja apresentado, solicitar informações e esclarecimentos da autoridade policial e submetê-lo a exame de corpo de delito. § 4º Decretada a prisão temporária, expedir-se-á mandado de prisão, em duas vias, uma das quais será entregue ao indiciado e servirá como nota de culpa. § 5º A prisão somente poderá ser executada depois da expedição de mandado judicial. § 6º Efetuada a prisão, a autoridade policial informará ao preso dos direitos previstos no art. 5º da Constituição Federal. § 7º Decorrido o prazo de 5 (cinco) dias de detenção, o preso deverá ser posto imediatamente em liberdade, salvo se já tiver sido decretada sua prisão preventiva."},
+    {"a": "Art. 3º", "x": "Os presos temporários deverão permanecer, obrigatoriamente, separados dos demais detentos."},
+    {"a": "Art. 5º", "x": "Em todas as comarcas e seções judiciárias haverá um plantão permanente de vinte e quatro horas do Poder Judiciário e do Ministério Público para apreciação dos pedidos de prisão temporária."}
+  ]
+}

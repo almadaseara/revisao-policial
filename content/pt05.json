@@ -1,0 +1,178 @@
+{
+  "id": "pt05",
+  "titulo": "Concordância verbal e nominal",
+  "resumo": [
+    {
+      "titulo": "A. A ideia central da concordância",
+      "texto": ["Concordar é fazer um termo acompanhar outro em pessoa, número e gênero. Na concordância verbal, o verbo acompanha o sujeito. Na nominal, o adjetivo, o artigo, o pronome e o particípio acompanham o substantivo a que se referem.", "A banca cobra sobretudo o caminho para achar o núcleo do sujeito. Antes de julgar o verbo, identifique quem pratica a ação e em que número ele está."],
+      "itens": ["Verbo concorda com o sujeito em [[pessoa e número]].", "Adjetivo concorda com o [[substantivo]] a que se refere.", "Para achar o sujeito, procure o [[núcleo]], ignorando a preposição e o complemento."],
+      "exemplo": "Os agentes da delegacia chegaram cedo. O núcleo do sujeito é 'agentes', por isso o verbo vai ao plural, apesar de 'delegacia' estar mais perto.",
+      "atencao": "Não concorde o verbo com o termo mais próximo. A pegadinha típica é o complemento preposicionado que parece sujeito."
+    },
+    {
+      "titulo": "B. Sujeito simples e sujeito composto",
+      "texto": ["Sujeito simples tem um núcleo, e o verbo vai para o singular ou plural conforme esse núcleo. Sujeito composto tem dois ou mais núcleos, e o verbo vai, em regra, ao plural.", "Quando o sujeito composto vem ligado por 'ou' de sentido exclusivo, isto é, um dos dois exclui o outro, o verbo vai ao singular. Com 'ou' de sentido somatório, o plural é usado."],
+      "itens": ["Sujeito composto ligado por 'e' pede verbo no [[plural]].", "'Ou' exclusivo pede verbo no [[singular]].", "Com pronomes, a primeira pessoa prevalece: 'eu e você' vai para [[nós]]."],
+      "exemplo": "Ana e Bia saíram cedo. Ou Ana ou Bia sairá cedo, porque só uma delas pode sair.",
+      "atencao": "'Eu e você sairemos' está correto: a primeira pessoa do plural prevalece sobre a segunda e a terceira."
+    },
+    {
+      "titulo": "C. Sujeito posposto e verbo antes do sujeito",
+      "texto": ["Quando o sujeito vem depois do verbo, o verbo concorda com ele, e não com um termo anterior. Esse é o caso mais cobrado em frases com verbos como 'chegar', 'faltar' e 'sobrar'.", "Se o sujeito posposto é singular, o verbo fica no singular, como em 'Chegou um candidato'."],
+      "itens": ["Sujeito posposto: o verbo concorda com o [[sujeito]] que vem depois.", "'Faltam dois documentos': o verbo vai para o [[plural]], porque o sujeito é 'dois documentos'.", "'Chegou um candidato': o verbo fica no [[singular]], porque o sujeito é 'um candidato'."],
+      "exemplo": "Chegaram os candidatos ao local. Faltam dois documentos para a inscrição.",
+      "atencao": "'Chegou os candidatos' está errado. A pegadinha é achar que o verbo deve ficar no singular só porque o sujeito vem depois."
+    },
+    {
+      "titulo": "D. Partícula se: índice de indeterminação e apassivadora",
+      "texto": ["O 'se' é índice de indeterminação do sujeito quando o verbo é intransitivo, ou transitivo indireto, e o sujeito não é identificado. Nesse caso, o verbo fica no singular e não há sujeito para concordar, como em 'Precisa-se de agentes'.", "O 'se' é apassivador quando o verbo é transitivo direto e o termo que segue é o sujeito da passiva. Nesse caso, o verbo concorda com esse termo, como em 'Vendem-se casas'."],
+      "itens": ["Índice de indeterminação: verbo fica no [[singular]], como em 'Precisa-se de agentes'.", "Apassivador: verbo concorda com o [[termo]] que segue, como em 'Vendem-se casas'.", "Com 'trata-se de', o 'se' é [[índice]] e o verbo fica no singular."],
+      "exemplo": "Vende-se casas (erro: «casas» é o sujeito e exige o verbo no plural). Vendem-se casas (correto). Precisa-se de agentes (correto: não há sujeito).",
+      "atencao": "Quando o termo após o verbo é sujeito, o verbo vai ao plural. Quando o termo é complemento preposicionado, o verbo fica no singular."
+    },
+    {
+      "titulo": "E. Verbos impessoais: haver, fazer e as horas",
+      "texto": ["O verbo 'haver' no sentido de existir é impessoal e não tem sujeito. Por isso fica sempre no singular: 'Havia muitos candidatos'. O mesmo vale quando 'haver' aparece em locuções como 'deve haver' e 'pode haver', porque o verbo auxiliar também fica no singular.", "O verbo 'fazer' indicando tempo decorrido é impessoal: 'Faz dois anos' fica no singular. Com as horas, 'ser' concorda com o número: 'São dez horas', mas 'É uma hora'."],
+      "itens": ["'Haver' com sentido de existir: sempre [[singular]].", "'Deve haver' e 'devem haver': o auxiliar também fica no [[singular]] quando 'haver' é impessoal.", "'Fazer' indicando tempo: [[singular]], como em 'faz dois anos'."],
+      "exemplo": "Havia muitos candidatos na fila. Deve haver recursos. Faz dois anos que ele saiu da delegacia.",
+      "atencao": "'Devem haver' é erro frequente. Quem escreve o plural porque o termo seguinte está no plural comete a pegadinha típica."
+    },
+    {
+      "titulo": "F. Expressões de quantidade e tratamento",
+      "texto": ["Com 'mais de um', o verbo vai ao singular, e com 'cada um', também. Com números maiores e com 'cerca de', o verbo vai ao plural, porque o sujeito é plural.", "Os pronomes de tratamento, como 'Vossa Excelência' e 'Vossa Senhoria', levam o verbo para a terceira pessoa, mesmo que se refiram a uma pessoa de quem se fala com respeito. A expressão 'a gente' também leva o verbo para a terceira pessoa do singular."],
+      "itens": ["'Mais de um' e 'cada um': verbo no [[singular]].", "'Cerca de cem candidatos': verbo no [[plural]].", "'Vossa Excelência' e 'a gente' pedem verbo na [[terceira pessoa]]."],
+      "exemplo": "Mais de um candidato foi aprovado. Cerca de cem candidatos chegaram cedo. A gente chegou cedo.",
+      "atencao": "Não escreva 'Vossa Excelência decidiram': a expressão recebe o verbo no singular, mesmo que o sentido seja plural."
+    },
+    {
+      "titulo": "G. Concordância nominal e particípio",
+      "texto": ["O adjetivo posposto a dois substantivos concorda com ambos. Se os substantivos têm gêneros diferentes, vai ao masculino plural. Se têm o mesmo gênero, vai ao feminino ou masculino plural, conforme o caso.", "O 'anexo' e o 'incluso' concordam com o termo a que se referem. 'Bastante' é advérbio quando modifica adjetivo, e fica invariável. 'É necessário que' fica invariável quando o sujeito é uma oração. No caso de particípio em passiva, ele concorda com o sujeito."],
+      "itens": ["Adjetivo com dois substantivos de gêneros diferentes: [[masculino plural]].", "'Anexo' e 'incluso' concordam com o [[termo]] a que se referem.", "No particípio da passiva, o verbo 'ser' e o particípio concordam com o [[sujeito]]."],
+      "exemplo": "Seguem anexas as cópias. As provas foram bastante difíceis. Os processos foram analisados pela equipe.",
+      "atencao": "'Bastante' é invariável como advérbio. Como determinante, 'bastantes candidatos' concorda com o substantivo."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Sujeito simples e composto",
+      "cor": "azul",
+      "linhas": ["Sujeito simples → verbo concorda com o [[núcleo]]", "Sujeito composto com 'e' → verbo no [[plural]]", "'Ou' exclusivo → verbo no [[singular]]", "'Eu e você' → [[nós]] (primeira pessoa prevalece)", "Complemento preposicionado não é sujeito → [[singular]] não se altera"],
+      "caiEmProva": "Sujeito composto com 'ou' é cobrado para checar se o aluno percebe o sentido exclusivo."
+    },
+    {
+      "titulo": "Sujeito posposto",
+      "cor": "verde",
+      "linhas": ["Verbo antes do sujeito: concorda com o [[sujeito]] que vem depois", "'Faltam dois documentos' → [[plural]]", "'Chegou um candidato' → [[singular]]", "'Sobraram lugares' → [[plural]], pelo sujeito posposto"],
+      "caiEmProva": "Frase com sujeito após verbo como 'faltar' é a pegadinha de concordância mais cobrada."
+    },
+    {
+      "titulo": "Se: índice x apassivador",
+      "cor": "vermelho",
+      "linhas": ["Índice de indeterminação → verbo no [[singular]]: 'Precisa-se de agentes'", "Apassivador → verbo concorda com o [[sujeito]]: 'Vendem-se casas'", "'Trata-se de' → [[índice]], verbo no singular", "Erro: 'Vende-se casas' (casas é sujeito)"],
+      "caiEmProva": "Distinguir se o termo após o verbo é sujeito ou complemento é a base da questão."
+    },
+    {
+      "titulo": "Haver impessoal",
+      "cor": "roxo",
+      "linhas": ["Haver = existir → [[singular]]: 'Havia candidatos'", "'Deve haver' → verbo auxiliar no [[singular]]", "Erro: 'Devem haver candidatos'", "Erro: 'Houveram problemas' (correto: 'Houve problemas')"],
+      "caiEmProva": "Haver com sentido de existir, em locução verbal, é pegadinha recorrente."
+    },
+    {
+      "titulo": "Fazer e horas",
+      "cor": "laranja",
+      "linhas": ["Fazer = tempo decorrido → [[singular]]: 'Faz dois anos'", "Horas com número plural → 'São dez horas'", "Hora única → 'É uma hora'", "Erro: 'Fazem dois meses' (tempo decorrido)"],
+      "caiEmProva": "Fazer e ser com horas são cobrados em itens de verificação rápida."
+    },
+    {
+      "titulo": "Expressões de quantidade e tratamento",
+      "cor": "azul",
+      "linhas": ["'Mais de um' → [[singular]]", "'Cerca de cem' → [[plural]]", "'Cada um' → [[singular]]", "'Vossa Excelência' → terceira pessoa [[singular]]", "'A gente' → terceira pessoa [[singular]]"],
+      "caiEmProva": "Pronome de tratamento e 'a gente' pedem verbo na terceira pessoa, mesmo com sentido plural."
+    },
+    {
+      "titulo": "Adjetivo com dois substantivos",
+      "cor": "verde",
+      "linhas": ["Gêneros diferentes → adjetivo no [[masculino plural]]", "Mesmo gênero feminino → adjetivo no [[feminino plural]]", "Adjetivo posposto aos dois substantivos → concorda com ambos", "'Seguem anexos os documentos' → [[anexo]] concorda com o termo"],
+      "caiEmProva": "Adjetivo com dois substantivos é cobrado em itens sobre concordância nominal."
+    },
+    {
+      "titulo": "Invariáveis e particípio",
+      "cor": "vermelho",
+      "linhas": ["'Bastante' advérbio → [[invariável]]: 'bastante difíceis'", "'Bastantes' determinante → concorda: 'bastantes candidatos'", "'É necessário que' → [[invariável]]", "Passiva → particípio concorda com o [[sujeito]]"],
+      "caiEmProva": "Bastante e é necessário são pegadinhas de concordância nominal."
+    }
+  ],
+  "prova": [
+    {"ponto": "Sujeito composto com 'ou' exclusivo", "banca": "Cebraspe", "como": "Cobra o sentido de exclusão. Quando um dos núcleos exclui o outro, o verbo vai ao singular."},
+    {"ponto": "Sujeito composto com 'e'", "banca": "Cebraspe", "como": "Verbo no plural. A pegadinha é o verbo no singular quando o sujeito composto vem antes."},
+    {"ponto": "Sujeito posposto", "banca": "Cebraspe", "como": "Aparece como item errado quando o verbo fica no singular com sujeito plural depois dele."},
+    {"ponto": "Verbo 'faltar' e 'sobrar'", "banca": "Cebraspe", "como": "Verbos que pedem concordância com o sujeito posposto. A banca troca o número para testar."},
+    {"ponto": "Se: índice de indeterminação x apassivador", "banca": "Cebraspe", "como": "Distinguir se o termo após o verbo é sujeito ou complemento é a pegadinha central."},
+    {"ponto": "Haver impessoal", "banca": "Cebraspe", "como": "'Devem haver' e 'houveram' são erros típicos em alternativas de concordância."},
+    {"ponto": "Fazer temporal e horas", "banca": "Cebraspe", "como": "'Fazem dois anos' é erro. Com horas, o número define o plural."},
+    {"ponto": "Mais de um e cerca de", "banca": "Cebraspe", "como": "'Mais de um' pede singular. 'Cerca de' com número plural pede plural. Cuidado com a regra que o aluno aplica de forma automática."},
+    {"ponto": "Vossa Excelência e a gente", "banca": "Cebraspe", "como": "Pronomes de tratamento e 'a gente' pedem terceira pessoa. A banca testa o sentido plural com verbo singular."},
+    {"ponto": "Adjetivo com dois substantivos", "banca": "Cebraspe", "como": "Concordância no masculino plural com gêneros diferentes. Feminino plural quando os substantivos são femininos."},
+    {"ponto": "Bastante e 'é necessário'", "banca": "Cebraspe", "como": "Bastante adverbial é invariável. 'É necessário que' também. A pegadinha é marcar a flexão."},
+    {"ponto": "Anexo e incluso", "banca": "Cebraspe", "como": "Concordam com o termo a que se referem. Erro comum em documentos e correspondências."}
+  ],
+  "flash": [
+    {"f": "Qual é o núcleo do sujeito em 'Os agentes da delegacia chegaram'?", "v": "'Agentes'. O verbo concorda com ele, não com 'delegacia'."},
+    {"f": "'Ou Ana ou Bia' pede verbo no singular ou no plural?", "v": "Singular, porque o 'ou' é exclusivo."},
+    {"f": "'Eu e você' pede verbo em qual pessoa?", "v": "Primeira do plural (nós): a primeira pessoa prevalece."},
+    {"f": "'Chegou os candidatos' está certo?", "v": "Não. Com sujeito posposto, o verbo vai ao plural: 'Chegaram os candidatos'."},
+    {"f": "Por que 'Faltam dois documentos' vai ao plural?", "v": "O sujeito é 'dois documentos', que vem depois do verbo."},
+    {"f": "Em 'Precisa-se de agentes', o 'se' é qual tipo?", "v": "Índice de indeterminação do sujeito. O verbo fica no singular."},
+    {"f": "Em 'Vendem-se casas', o 'se' é qual tipo?", "v": "Apassivador. O verbo concorda com 'casas', que é o sujeito."},
+    {"f": "'Trata-se de questões difíceis': o verbo está correto?", "v": "Sim. 'Se' é índice, e o verbo fica no singular."},
+    {"f": "'Havia muitos candidatos': por que o verbo fica no singular?", "v": "'Haver' com sentido de existir é impessoal e não tem sujeito."},
+    {"f": "'Deve haver recursos' ou 'Devem haver recursos'?", "v": "'Deve haver'. O auxiliar também fica no singular."},
+    {"f": "'Faz dois anos' ou 'Fazem dois anos'?", "v": "'Faz'. 'Fazer' indicando tempo é impessoal."},
+    {"f": "Como concordar as horas: 'É dez horas' ou 'São dez horas'?", "v": "'São dez horas'. Só 'uma hora' pede singular."},
+    {"f": "'Mais de um candidato foi aprovado' está certo?", "v": "Sim. 'Mais de um' pede verbo no singular."},
+    {"f": "'Cerca de cem candidatos chegou': está correto?", "v": "Não. Com 'cerca de' e número plural, o verbo vai ao plural."},
+    {"f": "'Cada um dos candidatos' pede verbo em qual número?", "v": "Singular: 'Cada um dos candidatos foi chamado'."},
+    {"f": "'Vossa Excelência decidiram o caso' está correto?", "v": "Não. A expressão recebe verbo na terceira pessoa do singular."},
+    {"f": "'A gente chegaram cedo' está correto?", "v": "Não. 'A gente' pede verbo na terceira pessoa do singular."},
+    {"f": "Adjetivo com 'língua' e 'história', ambos femininos: qual é o plural?", "v": "Feminino plural: 'a língua e a história antigas'."},
+    {"f": "Adjetivo com substantivos de gêneros diferentes: qual é a flexão?", "v": "Masculino plural."},
+    {"f": "'Seguem anexos os documentos': por que 'anexos' é o correto?", "v": "'Anexo' concorda com o termo a que se refere, 'documentos'."},
+    {"f": "'Bastante' como advérbio: flexiona?", "v": "Não. É invariável: 'As provas foram bastante difíceis'."},
+    {"f": "'Bastantes' como determinante: flexiona?", "v": "Sim: 'bastantes candidatos' concorda com o substantivo."},
+    {"f": "'É necessário que' flexiona?", "v": "Não. Fica invariável quando o sujeito é uma oração."},
+    {"f": "No particípio da passiva, com quem concorda?", "v": "Com o sujeito: 'Os processos foram analisados'."},
+    {"f": "'Houveram problemas na prova': está correto?", "v": "Não. Com 'haver' impessoal, usa-se 'Houve problemas'."},
+    {"f": "'Foram eles os responsáveis' ou 'Foi eles os responsáveis'?", "v": "'Foram eles'. O verbo concorda com o pronome 'eles'."},
+    {"f": "'Sobraram dois lugares': qual é o sujeito e por que o verbo vai ao plural?", "v": "'Dois lugares' é o sujeito posposto. Por isso o verbo vai ao plural."},
+    {"f": "Por que 'Fazem dois meses que ele saiu' está errado?", "v": "Porque 'fazer' indicando tempo decorrido é impessoal e fica no singular."},
+    {"f": "Pegadinha: 'a concordância é sempre com o termo mais próximo' está certo?", "v": "Não. A concordância é com o núcleo do sujeito, mesmo que outro termo esteja mais perto."},
+    {"f": "'Um ou outro candidato foram aprovados': está correto?", "v": "Não. 'Um ou outro' pede verbo no singular."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o verbo está corretamente flexionado.", "alternativas": ["A) Faltam dois documentos para a inscrição.", "B) Falta dois documentos para a inscrição.", "C) Faltaram dois documento para a inscrição.", "D) Faltam dois documento para a inscrição.", "E) Faltou dois documentos para a inscrição."], "gabarito": "A", "comentario": "O sujeito é 'dois documentos', que vem depois do verbo, e por isso o verbo vai ao plural. As alternativas B e E deixam o verbo no singular com sujeito plural, e C e D fazem o substantivo ficar no singular."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre o pronome 'se'. I. Vende-se casas. II. Precisa-se de agentes. III. Alugam-se salas. IV. Precisam-se de agentes. A quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 2", "C) 0", "D) 3", "E) 4"], "gabarito": "B", "comentario": "II e III estão certos: em II, o 'se' é índice de indeterminação e o verbo fica no singular; em III, o 'se' é apassivador e o verbo concorda com 'salas'. I e IV estão errados por inverterem a concordância."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre o verbo haver. I. Deve haver candidatos interessados. II. Devem haver candidatos interessados. III. Havia muitos candidatos na fila. IV. Hão de haver recursos. A quantidade de itens certos é igual a:", "alternativas": ["A) 3", "B) 0", "C) 4", "D) 2", "E) 1"], "gabarito": "D", "comentario": "I e III estão certos, porque 'haver' com sentido de existir é impessoal e fica no singular, inclusive em locuções. II e IV estão errados por pluralizarem o verbo auxiliar. Logo, dois itens estão certos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o verbo concorda corretamente com o sujeito composto.", "alternativas": ["A) Ana e Bia saíram cedo da delegacia.", "B) Ana e Bia saiu cedo da delegacia.", "C) Ana e Bia sairá cedo da delegacia.", "D) Ana e Bia saía cedo da delegacia.", "E) Ana, Bia e Lia saiu cedo."], "gabarito": "A", "comentario": "Sujeito composto ligado por 'e' pede verbo no plural. As demais alternativas usam singular, mesmo com sujeito composto de dois ou mais núcleos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à concordância com sujeito posposto.", "alternativas": ["A) Chegou os candidatos ao local.", "B) Chegaram os candidatos ao local.", "C) Chegaram ao local os candidato.", "D) Chegou ao local os candidatos.", "E) Chegará ao local os candidatos."], "gabarito": "B", "comentario": "O sujeito 'os candidatos' é plural e vem depois do verbo, então o verbo vai ao plural. As demais alternativas deixam o verbo no singular ou fazem o sujeito ficar no singular."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à concordância com o pronome de tratamento 'Vossa Excelência'.", "alternativas": ["A) Vossa Excelência decidiram o caso.", "B) Vossas Excelências decidiu o caso.", "C) Vossa Senhoria decidimos o caso.", "D) Vossa Excelência decidiu o caso.", "E) Vossa Senhoria decidiram o caso."], "gabarito": "D", "comentario": "A expressão 'Vossa Excelência' leva o verbo para a terceira pessoa do singular. As demais alternativas usam plural, primeira pessoa ou mistura de número e pessoa."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre quantidade. I. Mais de um candidato foi aprovado. II. Mais de dois candidatos foram aprovados. III. Cerca de cem candidatos chegaram. IV. Cerca de cem candidatos chegou. A quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 2", "C) 0", "D) 4", "E) 3"], "gabarito": "E", "comentario": "I, II e III estão certos: 'mais de um' pede singular, enquanto números maiores e 'cerca de' com número plural pedem plural. IV está errado, pois o plural é exigido pelo sujeito plural."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à concordância.", "alternativas": ["A) Muitas das questões foi anuladas.", "B) Haviam muitos candidatos na sala.", "C) Fazem dois anos que ele saiu da delegacia.", "D) Faz dois anos que ele saiu da delegacia.", "E) Um ou outro candidato foram aprovados."], "gabarito": "D", "comentario": "O verbo 'fazer' indicando tempo decorrido é impessoal e fica no singular. As demais alternativas erram a concordância com o sujeito ('questões', 'candidatos', 'um ou outro') ou com o verbo 'haver' impessoal."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a concordância do adjetivo está correta.", "alternativas": ["A) Seguem anexo os documentos.", "B) Seguem anexos os documentos.", "C) Seguem anexas os documentos.", "D) Seguem anexa os documentos.", "E) Seguem anexo os documento."], "gabarito": "B", "comentario": "O adjetivo 'anexo' concorda com 'documentos', que é masculino plural, e o verbo 'seguir' também concorda com o sujeito plural. As demais alternativas fazem o adjetivo e o substantivo discordarem em gênero ou número."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao pronome 'se'.", "alternativas": ["A) Precisam-se de agentes.", "B) Vende-se casas.", "C) Vendem-se casas.", "D) Tratam-se de questões difíceis.", "E) Vendem-se casa."], "gabarito": "C", "comentario": "Em 'Vendem-se casas', o 'se' é apassivador e 'casas' é o sujeito, por isso o verbo vai ao plural. As demais alternativas erram ao tratar o 'se' de índice ou ao fazer o verbo e o sujeito discordarem."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao verbo haver.", "alternativas": ["A) Houveram muitos problemas na prova.", "B) Houve muitos problemas na prova.", "C) Haviam problemas na prova.", "D) Devem haver problemas na prova.", "E) Hão de haver problemas na prova."], "gabarito": "B", "comentario": "Com sentido de existir, 'haver' é impessoal e fica no singular. As alternativas A e C pluralizam o verbo, e D e E pluralizam o verbo auxiliar."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o adjetivo concorda corretamente com os dois substantivos, referindo-se a ambos.", "alternativas": ["A) Estudei a língua e a história antigas.", "B) Estudei a língua e a história antigo.", "C) Estudei o idioma e a história antigo.", "D) Estudei os idiomas e as línguas antiga.", "E) Estudei a língua e a história antigos."], "gabarito": "A", "comentario": "Quando os dois substantivos são femininos, o adjetivo vai ao feminino plural. As alternativas B, C e D deixam o adjetivo no singular ou em gênero e número que não correspondem aos dois substantivos, e E usa masculino plural com dois substantivos femininos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao sujeito composto com pronomes pessoais.", "alternativas": ["A) Eu e você saiu.", "B) Eu e você sairemos.", "C) Eu e você saem.", "D) Você e eu saíram.", "E) Eu e você sairão."], "gabarito": "B", "comentario": "Com 'eu' e 'você' no sujeito, a primeira pessoa prevalece, e o verbo vai para o plural de primeira pessoa: 'sairemos'. As demais alternativas usam terceira pessoa ou não prevalecem a primeira pessoa."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o verbo concorda corretamente com o sujeito 'Ou Ana ou Bia'.", "alternativas": ["A) Ou Ana ou Bia sairá.", "B) Ou Ana ou Bia sairão.", "C) Ou Ana ou Bia saíram.", "D) Ou Ana ou Bia saímos.", "E) Ou Ana ou Bia sairiam."], "gabarito": "A", "comentario": "O 'ou' é exclusivo: só uma das duas pode sair, por isso o verbo vai ao singular. As demais alternativas usam plural e, por isso, não concordam com o sentido exclusivo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre horas e tempo. I. São dez horas da manhã. II. É dez horas da manhã. III. Eram duas horas da tarde. IV. Era dez horas da noite. A quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 3", "D) 2", "E) 4"], "gabarito": "D", "comentario": "I e III estão certos, porque o número de horas acima de uma pede o verbo 'ser' no plural. II e IV estão errados por usarem o singular com número plural de horas. Logo, dois itens estão certos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a palavra 'bastante' está empregada corretamente.", "alternativas": ["A) As provas foram bastantes difíceis.", "B) Elas foram bastantes difíceis.", "C) As provas foram bastante difíceis.", "D) As provas foram bastante difícil.", "E) As provas foram bastantes difícil."], "gabarito": "C", "comentario": "Como advérbio que modifica o adjetivo, 'bastante' é invariável, e o adjetivo 'difíceis' concorda com 'provas'. As demais alternativas flexionam o advérbio ou fazem o adjetivo discordar."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o verbo e o particípio concordam corretamente com o sujeito na passiva.", "alternativas": ["A) Os processos foram analisado.", "B) Os processos foi analisados.", "C) Os processos foram analisados.", "D) Os processos foram analisadas.", "E) Os processo foram analisados."], "gabarito": "C", "comentario": "Na passiva, o verbo 'ser' e o particípio concordam com o sujeito 'os processos', masculino plural. As demais alternativas erram o número do verbo, o gênero do particípio ou o número do substantivo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à pessoa do verbo com o sujeito 'a gente'.", "alternativas": ["A) Nós chegou cedo.", "B) A gente chegaram cedo.", "C) A gente chegamos cedo.", "D) A gente chegastes cedo.", "E) A gente chegou cedo."], "gabarito": "E", "comentario": "A expressão 'a gente' pede verbo na terceira pessoa do singular. As demais alternativas erram a pessoa ou o número do verbo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a concordância com 'cada um' está correta.", "alternativas": ["A) Cada um dos candidatos foram chamados.", "B) Cada um dos candidatos foram chamado.", "C) Cada um dos candidatos foi chamados.", "D) Cada um dos candidatos foram chamadas.", "E) Cada um dos candidatos foi chamado."], "gabarito": "E", "comentario": "'Cada um' pede verbo no singular, e o particípio concorda com o sujeito singular masculino. As demais alternativas usam plural no verbo, no particípio ou em ambos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao sujeito de 'ser'.", "alternativas": ["A) Era eles os responsáveis pelo atraso.", "B) Eram ele os responsáveis pelo atraso.", "C) Foi eles os responsáveis pelo atraso.", "D) Foi ele os responsáveis pelo atraso.", "E) Foram eles os responsáveis pelo atraso."], "gabarito": "E", "comentario": "O verbo 'ser' concorda com o pronome 'eles', que é o sujeito plural. As demais alternativas erram o número do verbo ou a forma pronominal."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto ao verbo fazer indicando tempo decorrido.", "alternativas": ["A) Fazem dois meses que ele saiu.", "B) Fizeram dois meses que ele saiu.", "C) Faz dois meses que ele saiu.", "D) Faziam dois meses que ele saiu.", "E) Fazerão dois meses que ele saiu."], "gabarito": "C", "comentario": "Fazer indicando tempo decorrido é impessoal e fica no singular. As demais alternativas pluralizam o verbo ou usam formas de tempo inadequadas."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta quanto à concordância do verbo com o pronome pessoal 'eu' no predicado de 'ser' seguido de 'que'.", "alternativas": ["A) Foi eu que fiz a prova.", "B) Fui eu quem fizeram a prova.", "C) Foram eles que fez a prova.", "D) Fui eu que fiz a prova.", "E) Foi nós que fizemos a prova."], "gabarito": "D", "comentario": "O verbo 'ser' e o verbo da oração com 'que' concordam com o pronome 'eu', que é o sujeito, por isso ambos ficam na primeira pessoa do singular. As demais alternativas trocam a pessoa ou o número de um dos verbos."}
+  ],
+  "ofic": [],
+  "lei": []
+}

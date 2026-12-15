@@ -1,0 +1,700 @@
+{
+  "id": "ct01",
+  "titulo": "Contabilidade: conceitos e finalidades, patrimônio, equação fundamental, atos e fatos",
+  "resumo": [
+    {
+      "titulo": "A. O que é contabilidade e qual é o seu objeto",
+      "texto": [
+        "A **contabilidade** é a ciência que estuda, registra, controla e demonstra o **patrimônio** de uma entidade, ou seja, as variações que ele sofre ao longo do tempo. O objeto de estudo não é o dinheiro em si, e sim tudo o que compõe o patrimônio e o que o modifica.",
+        "Por isso, uma pergunta de prova sobre contabilidade quase sempre gira em torno de saber se um evento mexe ou não no patrimônio, e de que forma ele o mexe."
+      ],
+      "itens": [
+        "O objeto da contabilidade é o [[patrimônio]] da entidade.",
+        "A contabilidade não se limita ao caixa: ela acompanha todo o [[patrimônio]] da entidade.",
+        "Patrimônio é o conjunto de [[bens, direitos e obrigações]] de uma entidade."
+      ],
+      "exemplo": "Uma empresa que compra um veículo à vista altera a composição do patrimônio: sai dinheiro do caixa e entra um bem. Esse é o objeto que a contabilidade acompanha.",
+      "atencao": "Não confunda contabilidade com controle de caixa. O caixa é apenas uma das contas do patrimônio."
+    },
+    {
+      "titulo": "B. Finalidades da contabilidade",
+      "texto": [
+        "A contabilidade tem três finalidades básicas: **registrar** os fatos, de forma ordenada e cronológica; **controlar** o patrimônio, acompanhando bens, direitos e obrigações; e **informar** os usuários, por meio das demonstrações contábeis, para que possam tomar decisões.",
+        "Os usuários incluem gestores, investidores, credores, órgãos de controle e a própria sociedade. Segundo o CPC 00 (R2), a informação útil tem como características fundamentais a **relevância** e a **representação fidedigna**, reforçadas pela comparabilidade, verificabilidade, tempestividade e compreensibilidade."
+      ],
+      "itens": [
+        "Registrar: [[ordenar os fatos]] de forma cronológica e sistemática.",
+        "Controlar: [[acompanhar]] bens, direitos e obrigações.",
+        "Informar: [[demonstrações contábeis]] para os usuários."
+      ],
+      "exemplo": "O balanço patrimonial de uma entidade mostra, em um momento, o resultado do registro e do controle, servindo de informação para quem precisa decidir.",
+      "atencao": "A finalidade de informar não elimina a de registrar: sem o registro correto, a informação não tem base."
+    },
+    {
+      "titulo": "C. Patrimônio: bens, direitos e obrigações",
+      "texto": [
+        "O patrimônio é formado por três grupos. **Bens** são coisas que a entidade possui e que têm valor econômico, como máquinas, estoques e dinheiro. **Direitos** são valores que a entidade tem a receber, como duplicatas a receber e empréstimos concedidos. **Obrigações** são dívidas e compromissos com terceiros, como fornecedores e empréstimos recebidos.",
+        "Na contabilidade, bens e direitos são classificados como **ativo**, e obrigações como **passivo**. Essa classificação é que permite montar a equação fundamental."
+      ],
+      "itens": [
+        "Bens e direitos pertencem ao [[ativo]].",
+        "Obrigações pertencem ao [[passivo]].",
+        "Dívida com fornecedor é [[passivo]], e duplicatas a receber são [[ativo]]."
+      ],
+      "exemplo": "Uma empresa tem caixa de 10.000 (bem), duplicatas a receber de 5.000 (direito) e fornecedores a pagar de 8.000 (obrigação). Seu ativo é 15.000 e seu passivo é 8.000.",
+      "atencao": "Nem tudo que é valioso é ativo. Um talento pessoal de um funcionário, por exemplo, não é bem da entidade."
+    },
+    {
+      "titulo": "D. Patrimônio líquido e equação fundamental",
+      "texto": [
+        "O **patrimônio líquido** é a diferença entre o ativo e o passivo. Representa a parte do patrimônio que pertence aos proprietários, depois que todas as obrigações são pagas.",
+        "A **equação fundamental** do patrimônio é: Ativo = Passivo + Patrimônio Líquido. Ela deve sempre estar em equilíbrio, e toda operação registrada precisa mantê-la verdadeira. Qualquer questão que informe dois dos três valores permite calcular o terceiro."
+      ],
+      "itens": [
+        "Patrimônio líquido = [[ativo − passivo]].",
+        "Equação fundamental: Ativo = [[Passivo + Patrimônio líquido]].",
+        "Se o ativo cresce e o passivo não muda, o patrimônio líquido [[cresce na mesma medida]]."
+      ],
+      "exemplo": "Ativo de 85.000 e passivo de 35.000 geram patrimônio líquido de 85.000 − 35.000 = 50.000.",
+      "atencao": "A equação é sempre Ativo = Passivo + PL, e não Ativo = Passivo − PL. A ordem da subtração é a pegadinha mais comum."
+    },
+    {
+      "titulo": "E. Fatos e atos administrativos",
+      "texto": [
+        "Um **fato contábil** é todo evento que modifica o patrimônio, ou seja, que altera pelo menos um elemento do ativo, do passivo ou do patrimônio líquido. Um **ato administrativo** (ato contábil) é um evento que não modifica o patrimônio no momento em que ocorre, mas que pode gerar consequências futuras ou precisa ser controlado.",
+        "Exemplos de atos são a assinatura de um contrato ou um pedido de compra, em que ainda não há troca de valores. Quando a operação é efetivada, passa a ser um fato contábil."
+      ],
+      "itens": [
+        "Fato contábil: [[altera o patrimônio]].",
+        "Ato administrativo: [[não altera o patrimônio]] no momento em que ocorre.",
+        "Assinatura de contrato sem pagamento antecipado é [[ato]], e a execução do pagamento é [[fato]]."
+      ],
+      "exemplo": "Um contrato de locação de imóvel é assinado por 12 meses, sem pagamento antecipado: é ato. Quando o aluguel é pago, há fato contábil.",
+      "atencao": "A distinção entre ato e fato é a que a banca mais cobra. Pergunte sempre se o patrimônio mudou no momento do evento."
+    },
+    {
+      "titulo": "F. Fatos permutativos, modificativos e mistos",
+      "texto": [
+        "Os fatos contábeis são classificados conforme o efeito sobre o patrimônio líquido. Um fato **permutativo** troca elementos do patrimônio sem alterar o patrimônio líquido, como a compra de um bem à vista ou o pagamento de uma dívida. Um fato **modificativo** altera o patrimônio líquido: é **aumentativo** quando soma, como uma receita, e **diminutivo** quando subtrai, como uma despesa.",
+        "Um fato **misto** combina as duas coisas: traz uma troca de elementos patrimoniais (parte permutativa) e também uma variação do patrimônio líquido (parte modificativa), como o recebimento de uma duplicata de 100 acrescida de 50 de juros: a duplicata é trocada por caixa (permutativo) e os juros são receita (modificativo aumentativo)."
+      ],
+      "itens": [
+        "Permutativo: [[não altera]] o patrimônio líquido.",
+        "Modificativo aumentativo: [[aumenta]] o patrimônio líquido (receita).",
+        "Modificativo diminutivo: [[diminui]] o patrimônio líquido (despesa).",
+        "Misto: parte [[permutativa]] e parte [[modificativa]]."
+      ],
+      "exemplo": "Compra de mercadoria à vista por 12.000: o caixa diminui e o estoque aumenta, o ativo total não muda e o PL fica igual. É permutativo.",
+      "atencao": "Um fato permutativo pode alterar o total de ativo ou de passivo, mas nunca o PL. Não confunda \"o total do ativo não muda\" com \"nada muda\". Quanto à venda de mercadoria, confira o critério da banca: alguns materiais a tratam como mista (baixa do estoque + receita), outros como modificativa, por envolver receita e custo; o exemplo mais seguro de fato misto é o recebimento ou pagamento com juros."
+    },
+    {
+      "titulo": "G. Efeito de fatos sobre a equação fundamental",
+      "texto": [
+        "Para verificar o efeito de um fato, basta aplicar a equação a cada etapa. Compras a prazo aumentam ativo e passivo na mesma medida. Pagamentos de dívidas reduzem caixa e passivo. Receitas e despesas afetam diretamente o patrimônio líquido, e por isso são fatos modificativos.",
+        "A conferência é sempre a mesma: depois de cada fato, o ativo precisa ser igual à soma do passivo com o patrimônio líquido. Se não for, houve erro de registro."
+      ],
+      "itens": [
+        "Compra a prazo: ativo e passivo aumentam [[na mesma medida]].",
+        "Pagamento de dívida com caixa: ativo e passivo [[diminuem na mesma medida]].",
+        "Recebimento de receita à vista: ativo e patrimônio líquido [[aumentam na mesma medida]]."
+      ],
+      "exemplo": "Ativo 100.000, passivo 40.000 e PL 60.000. Compra a prazo de 20.000: ativo 120.000, passivo 60.000, PL 60.000. A equação continua válida.",
+      "atencao": "Ao conferir a equação, não basta que o ativo cresça; é preciso que o crescimento seja acompanhado pelo passivo ou pelo PL."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Equação fundamental",
+      "cor": "azul",
+      "linhas": [
+        "Ativo = [[Passivo + Patrimônio líquido]]",
+        "Patrimônio líquido = [[ativo − passivo]]",
+        "Passivo = [[ativo − patrimônio líquido]]",
+        "A equação deve estar em [[equilíbrio]] após cada fato"
+      ],
+      "caiEmProva": "A questão dá dois valores e pede o terceiro. A subtração errada é o erro mais comum."
+    },
+    {
+      "titulo": "Elementos do patrimônio",
+      "cor": "verde",
+      "linhas": [
+        "Bens: [[máquinas, estoques, caixa]]",
+        "Direitos: [[duplicatas a receber, empréstimos concedidos]]",
+        "Obrigações: [[fornecedores, empréstimos recebidos]]",
+        "Bens e direitos = [[ativo]]; obrigações = [[passivo]]"
+      ],
+      "caiEmProva": "Duplicatas a receber é direito, portanto ativo, e não passivo."
+    },
+    {
+      "titulo": "Fato permutativo",
+      "cor": "vermelho",
+      "linhas": [
+        "Compra à vista de bem: caixa [[diminui]] e bem [[aumenta]]",
+        "Pagamento de dívida com caixa: caixa e passivo [[diminuem]]",
+        "Efeito no patrimônio líquido: [[nenhum]]",
+        "Total do ativo pode [[ficar igual]], mas o PL não muda"
+      ],
+      "caiEmProva": "Fato que não altera o PL é permutativo, mesmo que o ativo mude de composição."
+    },
+    {
+      "titulo": "Fato modificativo",
+      "cor": "laranja",
+      "linhas": [
+        "Receita à vista: [[aumentativo]], PL aumenta",
+        "Despesa paga à vista: [[diminutivo]], PL diminui",
+        "Salários pagos: [[modificativo diminutivo]]",
+        "Recebimento de cliente de uma venda já registrada: [[permutativo]]"
+      ],
+      "caiEmProva": "Receita e despesa são sempre modificativas, pois alteram o PL."
+    },
+    {
+      "titulo": "Fato misto",
+      "cor": "roxo",
+      "linhas": [
+        "Recebimento de duplicata com juros: [[misto]]",
+        "Parte permutativa: [[troca da duplicata por caixa]]",
+        "Parte modificativa: [[receita de juros, que aumenta o PL]]",
+        "Pagamento de dívida com juros: [[misto diminutivo]] (despesa financeira reduz o PL)"
+      ],
+      "caiEmProva": "Se o enunciado descreve mais de um efeito, o fato é misto."
+    },
+    {
+      "titulo": "Ato administrativo x fato contábil",
+      "cor": "azul",
+      "linhas": [
+        "Ato: [[não altera o patrimônio no momento]]",
+        "Fato: [[altera o patrimônio]]",
+        "Contrato assinado sem pagamento: [[ato]]",
+        "Pagamento previsto no contrato, quando feito: [[fato]]"
+      ],
+      "caiEmProva": "A assinatura de contrato é o caso típico de ato. A banca troca as duas palavras nas alternativas."
+    },
+    {
+      "titulo": "Finalidades da contabilidade",
+      "cor": "verde",
+      "linhas": [
+        "Registrar: [[ordenar os fatos]]",
+        "Controlar: [[acompanhar o patrimônio]]",
+        "Informar: [[demonstrações contábeis]]",
+        "Usuários: [[gestores, investidores, credores, órgãos de controle]]"
+      ],
+      "caiEmProva": "Contabilidade não se limita a controlar o caixa, e a alternativa que assim restringe está errada."
+    },
+    {
+      "titulo": "Pegadinhas da equação",
+      "cor": "vermelho",
+      "linhas": [
+        "Ativo = Passivo + PL, [[não]] Ativo = Passivo − PL",
+        "PL é [[ativo − passivo]]",
+        "Compra a prazo: ativo e passivo [[aumentam]]",
+        "Pagamento de dívida: ativo e passivo [[diminuem]]"
+      ],
+      "caiEmProva": "A alternativa com a subtração trocada costuma ser a errada mais tentadora."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Equação fundamental (Ativo = Passivo + PL)",
+      "banca": "Cebraspe",
+      "como": "A banca dá dois valores e pede o terceiro. A pegadinha é inverter a subtração, obtendo PL = passivo − ativo."
+    },
+    {
+      "ponto": "Conceito de patrimônio (bens, direitos e obrigações)",
+      "banca": "Cebraspe",
+      "como": "A alternativa certa lista os três componentes. A errada costuma tratar patrimônio como sinônimo de bens ou de caixa."
+    },
+    {
+      "ponto": "Finalidades da contabilidade (registrar, controlar, informar)",
+      "banca": "Cebraspe",
+      "como": "A banca restringe a finalidade a uma só, como cumprir obrigação fiscal ou controlar caixa. A alternativa completa costuma ser a certa."
+    },
+    {
+      "ponto": "Diferença entre ato e fato contábil",
+      "banca": "Cebraspe",
+      "como": "Ato administrativo não altera o patrimônio no momento. A banca troca os dois conceitos, então a pergunta-chave é se o patrimônio mudou."
+    },
+    {
+      "ponto": "Fato permutativo e efeito no PL",
+      "banca": "Cebraspe",
+      "como": "O item afirma que o PL não muda porque o total do ativo ou do passivo muda. A banca explora a confusão entre composição e total."
+    },
+    {
+      "ponto": "Fato modificativo aumentativo (receita)",
+      "banca": "Cebraspe",
+      "como": "Receita aumenta o PL. A alternativa errada diz que receita é permutativa, por ser recebida em caixa."
+    },
+    {
+      "ponto": "Fato modificativo diminutivo (despesa)",
+      "banca": "Cebraspe",
+      "como": "Despesa paga diminui o PL, mesmo quando a saída é de caixa. A pegadinha é classificar o pagamento como permutativo."
+    },
+    {
+      "ponto": "Fato misto (recebimento ou pagamento com juros)",
+      "banca": "Cebraspe",
+      "como": "A operação tem troca de elementos patrimoniais e variação do PL (juros). A alternativa errada classifica o fato como puramente permutativo."
+    },
+    {
+      "ponto": "Classificação de compra a prazo",
+      "banca": "Cebraspe",
+      "como": "A compra a prazo aumenta ativo e passivo na mesma medida. A alternativa errada afirma que o PL aumenta."
+    },
+    {
+      "ponto": "Patrimônio líquido como diferença entre ativo e passivo",
+      "banca": "Cebraspe",
+      "como": "A banca oferece o PL como soma de ativos ou como capital social. A definição correta é a diferença entre ativo e passivo."
+    },
+    {
+      "ponto": "Classificação de dívida e de direito (passivo e ativo)",
+      "banca": "Cebraspe",
+      "como": "Duplicatas a receber é direito e vai para o ativo. A banca troca a classificação para testar o conceito."
+    },
+    {
+      "ponto": "Contagem de itens certos sobre equação e conceitos",
+      "banca": "Cebraspe",
+      "como": "A questão pede o número de itens certos. Marque cada afirmação separadamente, pois uma errada basta para mudar a resposta."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual é o objeto da contabilidade?",
+      "v": "O patrimônio da entidade e suas variações."
+    },
+    {
+      "f": "Quais são as três finalidades da contabilidade?",
+      "v": "Registrar, controlar e informar."
+    },
+    {
+      "f": "O que é patrimônio?",
+      "v": "Conjunto de bens, direitos e obrigações de uma entidade."
+    },
+    {
+      "f": "Onde se classificam bens e direitos?",
+      "v": "No ativo."
+    },
+    {
+      "f": "Onde se classificam obrigações?",
+      "v": "No passivo."
+    },
+    {
+      "f": "Duplicatas a receber vão para qual grupo?",
+      "v": "Ativo, por ser direito."
+    },
+    {
+      "f": "Equação fundamental do patrimônio",
+      "v": "Ativo = Passivo + Patrimônio líquido."
+    },
+    {
+      "f": "Patrimônio líquido é calculado como",
+      "v": "Ativo − Passivo."
+    },
+    {
+      "f": "Ativo de 85.000 e passivo de 35.000. Qual é o PL?",
+      "v": "50.000."
+    },
+    {
+      "f": "Ativo de 150.000 e passivo de 90.000. Qual é o PL?",
+      "v": "60.000."
+    },
+    {
+      "f": "Ativo de 200.000 e PL de 120.000. Qual é o passivo?",
+      "v": "80.000."
+    },
+    {
+      "f": "O que é um fato contábil?",
+      "v": "Evento que altera o patrimônio."
+    },
+    {
+      "f": "O que é um ato administrativo na contabilidade?",
+      "v": "Evento que não altera o patrimônio no momento em que ocorre."
+    },
+    {
+      "f": "Assinatura de contrato sem pagamento antecipado é",
+      "v": "Ato administrativo."
+    },
+    {
+      "f": "Pagamento de aluguel à vista é",
+      "v": "Fato modificativo diminutivo, pois reduz o PL."
+    },
+    {
+      "f": "Recebimento de receita à vista é",
+      "v": "Fato modificativo aumentativo, pois aumenta o PL."
+    },
+    {
+      "f": "Compra à vista de bem é",
+      "v": "Fato permutativo, pois não altera o PL."
+    },
+    {
+      "f": "Pagamento de dívida com caixa é",
+      "v": "Fato permutativo, pois não altera o PL."
+    },
+    {
+      "f": "Recebimento de duplicata de 100 com 50 de juros é",
+      "v": "Fato misto: troca duplicata por caixa (permutativo) e juros são receita (modificativo aumentativo)."
+    },
+    {
+      "f": "Compra a prazo de mercadoria: o que acontece com ativo e passivo?",
+      "v": "Ambos aumentam na mesma medida."
+    },
+    {
+      "f": "O que acontece com o PL numa compra a prazo?",
+      "v": "Não muda."
+    },
+    {
+      "f": "Permutativo significa que o PL",
+      "v": "Não se altera."
+    },
+    {
+      "f": "Modificativo significa que o PL",
+      "v": "Se altera, para mais ou para menos."
+    },
+    {
+      "f": "Uma empresa tem ativo de 300.000 e passivo de 150.000. Qual é o PL?",
+      "v": "150.000."
+    },
+    {
+      "f": "Qual demonstração mostra o patrimônio em um momento?",
+      "v": "O balanço patrimonial."
+    },
+    {
+      "f": "Erro comum na equação",
+      "v": "Escrever Ativo = Passivo − PL, em vez de Passivo + PL."
+    },
+    {
+      "f": "Diferença entre contabilidade e controle de caixa",
+      "v": "Caixa é só uma conta; a contabilidade acompanha todo o patrimônio."
+    },
+    {
+      "f": "Quem são os usuários da informação contábil?",
+      "v": "Gestores, investidores, credores e órgãos de controle."
+    },
+    {
+      "f": "Ato administrativo gera registro de fato no momento da assinatura?",
+      "v": "Não, só quando a operação de troca ou variação ocorre."
+    },
+    {
+      "f": "Uma operação que muda só a composição do ativo é",
+      "v": "Permutativa."
+    },
+    {
+      "f": "Qual verificação deve ser feita após cada fato?",
+      "v": "Conferir se a equação fundamental continua em equilíbrio."
+    },
+    {
+      "f": "Aumento de PL por operação de receita tem caráter",
+      "v": "Modificativo aumentativo."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma entidade apresenta ativo total de R$ 85.000,00 e passivo total de R$ 35.000,00. Assinale a opção que indica corretamente o patrimônio líquido.",
+      "alternativas": [
+        "A) R$ 120.000,00",
+        "B) R$ 35.000,00",
+        "C) R$ 85.000,00",
+        "D) R$ 50.000,00",
+        "E) R$ 60.000,00"
+      ],
+      "gabarito": "D",
+      "comentario": "Pela equação fundamental, PL = Ativo − Passivo = 85.000 − 35.000 = 50.000. A alternativa A soma ativo e passivo, o que inverte a equação. A alternativa B é o passivo, e a C é o ativo, sem qualquer cálculo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma entidade tem ativo circulante de R$ 40.000,00, ativo não circulante de R$ 110.000,00 e passivo total de R$ 70.000,00. Assinale a opção que indica o patrimônio líquido.",
+      "alternativas": [
+        "A) R$ 40.000,00",
+        "B) R$ 70.000,00",
+        "C) R$ 80.000,00",
+        "D) R$ 110.000,00",
+        "E) R$ 150.000,00"
+      ],
+      "gabarito": "C",
+      "comentario": "O ativo total é 40.000 + 110.000 = 150.000. Logo, PL = 150.000 − 70.000 = 80.000. A alternativa E é o ativo total, sem subtrair o passivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa compra mercadoria à vista por R$ 12.000,00. Assinale a opção que descreve corretamente o efeito dessa operação sobre o ativo total e o patrimônio líquido.",
+      "alternativas": [
+        "A) O ativo aumenta R$ 12.000,00 e o PL aumenta R$ 12.000,00.",
+        "B) O ativo total e o PL não se alteram.",
+        "C) O ativo diminui R$ 12.000,00 e o PL diminui R$ 12.000,00.",
+        "D) O passivo aumenta R$ 12.000,00.",
+        "E) O PL diminui R$ 12.000,00."
+      ],
+      "gabarito": "B",
+      "comentario": "O caixa diminui 12.000 e o estoque aumenta 12.000. A composição do ativo muda, mas o total não, e o PL permanece igual. É um fato permutativo. A alternativa A confunde a troca com aumento de patrimônio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa compra mercadoria a prazo por R$ 12.000,00. Assinale a opção que descreve corretamente o efeito dessa operação.",
+      "alternativas": [
+        "A) O PL aumenta R$ 12.000,00 e o passivo não se altera.",
+        "B) O ativo e o PL diminuem R$ 12.000,00.",
+        "C) O passivo diminui R$ 12.000,00 e o ativo não se altera.",
+        "D) O ativo e o passivo aumentam R$ 12.000,00, e o PL não se altera.",
+        "E) O ativo e o PL aumentam R$ 12.000,00."
+      ],
+      "gabarito": "D",
+      "comentario": "A compra a prazo cria um bem (ativo) e uma dívida (passivo) de mesmo valor. O PL não muda, pois não há receita nem despesa. A alternativa E ignora que a obrigação também aumenta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa recebe à vista R$ 5.000,00 pela prestação de um serviço. Esse fato é classificado como:",
+      "alternativas": [
+        "A) permutativo.",
+        "B) modificativo diminutivo.",
+        "C) modificativo aumentativo.",
+        "D) misto.",
+        "E) ato administrativo."
+      ],
+      "gabarito": "C",
+      "comentario": "A receita aumenta o patrimônio líquido, por isso é modificativa aumentativa. Não há troca pura de elementos patrimoniais. A alternativa A seria válida apenas se o recebimento fosse de cliente de uma venda já registrada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A empresa paga à vista R$ 3.000,00 de salários aos empregados. Esse fato é classificado como:",
+      "alternativas": [
+        "A) permutativo.",
+        "B) ato administrativo.",
+        "C) misto.",
+        "D) modificativo diminutivo.",
+        "E) modificativo aumentativo."
+      ],
+      "gabarito": "D",
+      "comentario": "A despesa de salários reduz o PL e, como é paga, também reduz o caixa. Como altera o PL para menos, é modificativa diminutiva. A alternativa A é o erro comum, pois há saída de caixa, mas o PL é alterado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa recebe em dinheiro R$ 1.050,00 por uma duplicata de R$ 1.000,00, cobrando R$ 50,00 de juros pelo atraso. Esse fato é classificado como:",
+      "alternativas": [
+        "A) misto, pois há parte permutativa (duplicata por caixa) e parte modificativa (juros).",
+        "B) permutativo puro.",
+        "C) modificativo diminutivo.",
+        "D) modificativo aumentativo puro.",
+        "E) ato administrativo."
+      ],
+      "gabarito": "A",
+      "comentario": "A duplicata de 1.000 sai do ativo e o caixa aumenta em 1.000 (troca, parte permutativa). Os 50 de juros entram no caixa como receita, o que aumenta o PL (parte modificativa). A combinação caracteriza o fato misto. As demais alternativas consideram apenas uma das partes ou nenhuma variação patrimonial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A assinatura de um contrato de locação de imóvel por doze meses, sem pagamento antecipado, é classificada na contabilidade como:",
+      "alternativas": [
+        "A) fato permutativo.",
+        "B) fato misto.",
+        "C) fato modificativo aumentativo.",
+        "D) fato modificativo diminutivo.",
+        "E) ato administrativo."
+      ],
+      "gabarito": "E",
+      "comentario": "Não há troca de valores nem variação do patrimônio líquido no momento da assinatura. Por isso, é ato administrativo. Quando o aluguel for pago, o evento passará a ser fato contábil. As demais alternativas exigem alteração no patrimônio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica corretamente uma das finalidades da contabilidade.",
+      "alternativas": [
+        "A) Apenas cumprir obrigações fiscais.",
+        "B) Apenas controlar o estoque.",
+        "C) Registrar, controlar e informar sobre o patrimônio.",
+        "D) Somente calcular o lucro tributável.",
+        "E) Apenas elaborar a folha de pagamento."
+      ],
+      "gabarito": "C",
+      "comentario": "As finalidades clássicas são registrar os fatos, controlar o patrimônio e informar os usuários. As demais alternativas restringem a contabilidade a funções específicas, que são apenas parte do seu escopo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a definição correta de patrimônio.",
+      "alternativas": [
+        "A) Conjunto apenas dos bens móveis da entidade.",
+        "B) Conjunto de bens, direitos e obrigações de uma entidade.",
+        "C) Soma dos lucros acumulados.",
+        "D) Soma das receitas do período.",
+        "E) Valor do capital social."
+      ],
+      "gabarito": "B",
+      "comentario": "Patrimônio é o conjunto de bens, direitos e obrigações. As demais alternativas tratam de elementos isolados, como o lucro ou o capital social, que não definem o patrimônio como um todo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma dívida com fornecedor de mercadorias é classificada no grupo:",
+      "alternativas": [
+        "A) ativo.",
+        "B) receita.",
+        "C) patrimônio líquido.",
+        "D) ativo circulante.",
+        "E) passivo."
+      ],
+      "gabarito": "E",
+      "comentario": "Dívida com fornecedor é obrigação, e obrigações pertencem ao passivo. A alternativa D está errada porque o grupo do ativo não recebe obrigações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um valor a receber de cliente por venda a prazo, representado por duplicata, é classificado no grupo:",
+      "alternativas": [
+        "A) passivo.",
+        "B) despesa.",
+        "C) receita.",
+        "D) patrimônio líquido.",
+        "E) ativo."
+      ],
+      "gabarito": "E",
+      "comentario": "Duplicata a receber é um direito da entidade, e direitos são classificados no ativo. A alternativa C seria a classificação da venda, e não do direito a receber."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica corretamente o patrimônio líquido de uma entidade.",
+      "alternativas": [
+        "A) A soma de todos os direitos da entidade.",
+        "B) A diferença entre o ativo e o passivo.",
+        "C) O valor de todos os bens móveis.",
+        "D) A dívida de longo prazo.",
+        "E) A receita líquida do período."
+      ],
+      "gabarito": "B",
+      "comentario": "O patrimônio líquido é o que resta do ativo depois de pagas as obrigações, ou seja, ativo menos passivo. As demais alternativas ignoram a dedução das obrigações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o valor do patrimônio líquido, ao final, sabendo que a entidade começou com ativo de R$ 100.000,00, passivo de R$ 40.000,00 e patrimônio líquido de R$ 60.000,00, e que, depois disso, houve compra a prazo de R$ 20.000,00 de mercadoria, pagamento de R$ 8.000,00 de dívida com caixa e recebimento à vista de R$ 5.000,00 de receita.",
+      "alternativas": [
+        "A) R$ 60.000,00",
+        "B) R$ 52.000,00",
+        "C) R$ 70.000,00",
+        "D) R$ 65.000,00",
+        "E) R$ 117.000,00"
+      ],
+      "gabarito": "D",
+      "comentario": "A compra a prazo e o pagamento de dívida não alteram o PL. A receita de 5.000 aumenta o PL de 60.000 para 65.000. Conferência: ativo final 117.000 = passivo final 52.000 + PL 65.000. A alternativa E é o ativo, e a B é o passivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um balanço apresenta ativo total de R$ 300.000,00, passivo circulante de R$ 80.000,00 e passivo não circulante de R$ 70.000,00. Assinale a opção que indica o patrimônio líquido.",
+      "alternativas": [
+        "A) R$ 150.000,00",
+        "B) R$ 220.000,00",
+        "C) R$ 80.000,00",
+        "D) R$ 300.000,00",
+        "E) R$ 370.000,00"
+      ],
+      "gabarito": "A",
+      "comentario": "O passivo total é 80.000 + 70.000 = 150.000. Logo, PL = 300.000 − 150.000 = 150.000. A alternativa B (R$ 220.000,00) não corresponde a nenhuma combinação correta dos valores, e a E soma tudo, o que também não corresponde à equação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A compra à vista de equipamento por R$ 8.000,00 é classificada como fato:",
+      "alternativas": [
+        "A) modificativo aumentativo.",
+        "B) modificativo diminutivo.",
+        "C) misto.",
+        "D) permutativo.",
+        "E) ato administrativo."
+      ],
+      "gabarito": "D",
+      "comentario": "O caixa diminui 8.000 e o imobilizado aumenta 8.000. O total do ativo não muda e o PL também não, por isso é permutativo. A alternativa C seria correta se houvesse, além da troca, uma receita ou despesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a demonstração contábil que apresenta o patrimônio da entidade em determinado momento.",
+      "alternativas": [
+        "A) Demonstração do resultado do exercício.",
+        "B) Balanço patrimonial.",
+        "C) Demonstração dos fluxos de caixa.",
+        "D) Demonstração das mutações do patrimônio líquido.",
+        "E) Nota explicativa."
+      ],
+      "gabarito": "B",
+      "comentario": "O balanço patrimonial é o retrato do patrimônio em uma data, mostrando ativo, passivo e patrimônio líquido. As demais demonstrações tratam de resultado, caixa ou variações do PL ao longo de um período."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um pagamento de dívida com fornecedor, feito com dinheiro do caixa, é classificado como fato:",
+      "alternativas": [
+        "A) permutativo, pois não altera o patrimônio líquido.",
+        "B) modificativo aumentativo.",
+        "C) misto.",
+        "D) modificativo diminutivo.",
+        "E) ato administrativo."
+      ],
+      "gabarito": "A",
+      "comentario": "O caixa e o passivo diminuem no mesmo valor, sem qualquer efeito sobre o PL. Por isso é permutativo. A alternativa D seria correta se o pagamento fosse uma despesa, e não a quitação de uma dívida já registrada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o passivo de uma entidade cujo ativo é R$ 200.000,00 e cujo patrimônio líquido é R$ 120.000,00.",
+      "alternativas": [
+        "A) R$ 320.000,00",
+        "B) R$ 80.000,00",
+        "C) R$ 120.000,00",
+        "D) R$ 200.000,00",
+        "E) R$ 0,00"
+      ],
+      "gabarito": "B",
+      "comentario": "Pela equação, Passivo = Ativo − PL = 200.000 − 120.000 = 80.000. A alternativa A soma ativo e PL, o que inverte a fórmula. A alternativa C é o PL, e não o passivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma despesa de R$ 1.500,00, paga à vista, reduz o patrimônio líquido da entidade. Assinale a opção que indica corretamente a classificação desse fato.",
+      "alternativas": [
+        "A) Permutativo, pois o PL não se altera.",
+        "B) Modificativo aumentativo.",
+        "C) Misto, pois há saída de caixa.",
+        "D) Modificativo diminutivo.",
+        "E) Ato administrativo."
+      ],
+      "gabarito": "D",
+      "comentario": "Despesa reduz o PL, por isso o fato é modificativo diminutivo. A saída de caixa não o torna permutativo, porque o PL também é afetado. A alternativa C só valeria se houvesse, além da despesa, uma troca patrimonial distinta, o que o enunciado não descreve."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. Ato administrativo não altera o patrimônio no momento em que ocorre. II. Fato permutativo altera o patrimônio líquido. III. Fato modificativo altera o patrimônio líquido. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certa.",
+        "B) Apenas II está certa.",
+        "C) I e III estão certas.",
+        "D) II e III estão certas.",
+        "E) I, II e III estão certas."
+      ],
+      "gabarito": "C",
+      "comentario": "I está certa, pois o ato não altera o patrimônio no momento. III está certa, pois o fato modificativo altera o PL. II está errada, porque o fato permutativo, por definição, não altera o PL."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. Ativo = Passivo + Patrimônio líquido. II. Ativo = Passivo − Patrimônio líquido. III. Patrimônio líquido = Ativo + Passivo. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 0",
+        "B) 2",
+        "C) 1",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Apenas o item I está certo, pois é a equação fundamental. O item II inverte o sinal do PL e o item III soma ativo e passivo para obter o PL, o que não corresponde à equação. Portanto, há 1 item certo."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

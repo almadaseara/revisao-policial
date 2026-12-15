@@ -1,0 +1,751 @@
+{
+  "id": "p3d",
+  "titulo": "Dolo, culpa e preterdolo",
+  "resumo": [
+    {
+      "titulo": "A. Dolo: conceito e teorias adotadas pelo CP",
+      "texto": [
+        "Dolo é a vontade livre e consciente de realizar os elementos do tipo penal. Tem um lado cognitivo, que é saber o que se faz e qual resultado pode ocorrer, e um lado volitivo, que é querer o resultado ou aceitá-lo. Quando falta consciência sobre um elemento do tipo, não há dolo, e sim erro de tipo (art. 20).",
+        "O CP adotou a teoria da vontade para o dolo direto (o agente quis o resultado) e a teoria do assentimento para o dolo eventual (o agente assumiu o risco de produzi-lo). Não adotou a teoria da representação, para a qual bastaria prever o resultado como possível, o que apagaria a fronteira com a culpa consciente."
+      ],
+      "lei": "Art. 18 - Diz-se o crime: I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;",
+      "itens": [
+        "Dolo = [[consciência]] + vontade.",
+        "Dolo direto: o agente [[quis]] o resultado.",
+        "Dolo eventual: o agente [[assumiu o risco]] de produzi-lo.",
+        "A teoria da [[representação]] não foi adotada pelo CP.",
+        "Sem consciência de um elemento do tipo há **erro de tipo** (art. 20), e não dolo."
+      ],
+      "exemplo": "Ana pega um frasco que acredita ser açúcar, mas contém veneno, e serve a bebida à vítima. Como ela não sabia do elemento do tipo, não há dolo de matar: trata-se de erro de tipo.",
+      "juris": [],
+      "atencao": "O dolo exige consciência do fato típico, e não da ilicitude. Quem confunde os dois elementos perde a questão."
+    },
+    {
+      "titulo": "B. Dolo natural × dolo normativo (finalismo)",
+      "texto": [
+        "Nos causalistas, o dolo era normativo: além de vontade e consciência, exigia a consciência da ilicitude, que ficava no próprio dolo. O finalismo, adotado pelo CP, deslocou a consciência da ilicitude para a culpabilidade, e assim o dolo passou a ser natural.",
+        "Como consequência, para saber se a conduta é dolosa não se pergunta se o agente sabia que era proibida. Essa questão fica para a culpabilidade, na potencial consciência da ilicitude, e o erro de proibição (art. 21) afeta a culpabilidade, e não o dolo."
+      ],
+      "itens": [
+        "No finalismo, o dolo é [[natural]].",
+        "A consciência da ilicitude fica na [[culpabilidade]].",
+        "Erro de proibição (art. 21) afeta a [[culpabilidade]], e não o dolo.",
+        "No causalismo, o dolo é [[normativo]] e inclui a consciência da ilicitude."
+      ],
+      "exemplo": "Um agente que acredita, de boa-fé, que uma conduta é permitida age com dolo; o que o beneficia é a exclusão da culpabilidade pelo erro de proibição, quando inevitável.",
+      "juris": [],
+      "atencao": "Não diga que a consciência da ilicitude integra o dolo: esse é o erro mais repetido sobre o tema."
+    },
+    {
+      "titulo": "C. Dolo direto de 1º e 2º grau e dolo eventual",
+      "texto": [
+        "No dolo direto de primeiro grau, o resultado é a finalidade do agente, que o quer como fim último. No dolo direto de segundo grau, ou de consequências necessárias, o resultado colateral é certo: o agente não busca aquele efeito, mas o aceita como consequência inevitável do meio escolhido.",
+        "No dolo eventual, o resultado é apenas possível. O agente prevê que pode ocorrer, aceita o risco e age mesmo assim. O ponto decisivo é a aceitação do risco, e não a probabilidade do resultado, pois o agente pode achar o resultado pouco provável e, mesmo assim, aceitá-lo."
+      ],
+      "itens": [
+        "Dolo direto de 1º grau: o resultado é a [[finalidade]] do agente.",
+        "Dolo direto de 2º grau: o efeito colateral é [[certo]].",
+        "Dolo eventual: o resultado é [[possível]] e o agente o aceita.",
+        "A diferença entre dolo eventual e culpa consciente está na [[aceitação]] do resultado, e não na probabilidade."
+      ],
+      "exemplo": "Quem coloca uma bomba no avião para matar um executivo age com dolo direto de 1º grau contra ele e com dolo direto de 2º grau contra os demais ocupantes, cuja morte é certa.",
+      "juris": [
+        {
+          "t": "STF e STJ exigem que as circunstâncias do caso demonstrem a aceitação do resultado; a embriaguez ao volante, isoladamente, não basta para presumir o dolo eventual.",
+          "fonte": "",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não cite número de julgado sem conferir. Na prova, a pegadinha é presumir dolo eventual só pela embriaguez; confira o precedente atual antes de afirmar."
+    },
+    {
+      "titulo": "D. Dolo alternativo, genérico e específico",
+      "texto": [
+        "No dolo alternativo, o agente quer um ou outro resultado e tanto faz qual. O exemplo é atirar uma pedra querendo matar ou lesionar, indiferentemente. A doutrina majoritária, segundo o material, responde pela tentativa do crime mais grave; essa solução deve ser conferida antes de ser afirmada em prova.",
+        "Dolo genérico é a vontade de praticar a conduta descrita no tipo, sem finalidade adicional. Dolo específico, ou especial fim de agir, exige uma finalidade a mais, como no sequestro com o fim de obter vantagem. Sem esse fim, a conduta não se encaixa no tipo do art. 159."
+      ],
+      "lei": "Art. 159 - Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:",
+      "itens": [
+        "Dolo alternativo: o agente quer [[um ou outro]] resultado, indiferentemente.",
+        "Dolo genérico: vontade de praticar a [[conduta típica]].",
+        "Dolo específico: [[especial fim de agir]], como obter vantagem no sequestro.",
+        "Sem o especial fim de agir, o sequestro não se enquadra na extorsão do art. 159."
+      ],
+      "exemplo": "Quem sequestra alguém apenas para ficar com a pessoa, sem qualquer vantagem em vista, não pratica o crime do art. 159, pois falta o especial fim de agir.",
+      "juris": [],
+      "atencao": "Dolo específico não é culpa nem dolo eventual: é uma finalidade a mais exigida pelo tipo. A solução do dolo alternativo deve ser conferida antes de afirmar em prova."
+    },
+    {
+      "titulo": "E. Dolo geral, de dano e de perigo; dolo antecedente, atual e subsequente",
+      "texto": [
+        "No dolo geral, ou erro sucessivo, o agente acredita ter alcançado o objetivo, pratica nova conduta com outra finalidade, e só depois se verifica que o resultado foi causado por essa última. Ele responde pelo crime doloso consumado, porque alcançou o fim pretendido, ainda que por outro meio.",
+        "No dolo de dano, a vontade é lesar o bem jurídico, como na morte que se quer causar no homicídio. No dolo de perigo, a vontade é apenas expor o bem a risco. O art. 130, caput, exige dolo de perigo, e o §1º, que pune a intenção de transmitir a doença, exige dolo de dano.",
+        "Quanto ao momento, o dolo pode ser antecedente (antes do início da execução), atual (durante a conduta) ou subsequente (quando o agente, de início lícito, muda de ideia). O exemplo clássico do subsequente é a apropriação indébita: quem recebe o bem de boa-fé e depois decide não devolvê-lo passa a agir com dolo, mas isso não torna dolosa a fase anterior."
+      ],
+      "lei": "Art. 130 - Expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado:",
+      "itens": [
+        "Dolo geral: [[erro sucessivo]] sobre o nexo; responde por crime doloso consumado.",
+        "Art. 130, caput: dolo de [[perigo]], com intenção de expor a risco.",
+        "Art. 130, §1º: intenção de [[transmitir]] a moléstia, com dolo de dano.",
+        "Dolo subsequente **não** torna doloso um fato anterior."
+      ],
+      "exemplo": "Quem recebe um veículo emprestado de boa-fé e, dias depois, decide não devolvê-lo e vendê-lo passa a agir com dolo de apropriação indébita; os atos anteriores não são dolosos por isso.",
+      "juris": [],
+      "atencao": "O dolo subsequente só vale a partir da mudança de ânimo. Não o use para explicar um fato anterior, que continua sem dolo."
+    },
+    {
+      "titulo": "F. Crime culposo: elementos e previsão expressa",
+      "texto": [
+        "No crime culposo, a conduta é dirigida a um fim, lícito ou não, mas o agente viola o dever objetivo de cuidado e causa um resultado que não queria. A reprovação é menor que a do dolo, porque a conduta não é deliberadamente contrária ao Direito; a punição se baseia sobretudo no resultado causado.",
+        "Os elementos são conduta voluntária, violação do dever objetivo de cuidado, resultado involuntário, nexo causal e tipicidade (previsão expressa da forma culposa). Exige-se também previsibilidade objetiva: o resultado deve ser previsível para um homem médio. Se nem o homem médio podia prever, falta a culpa e o fato é caso fortuito, atípico."
+      ],
+      "lei": "Art. 18 - Diz-se o crime: II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia. Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.",
+      "itens": [
+        "Crime culposo exige [[previsão expressa]] em lei.",
+        "Previsibilidade [[objetiva]]: o resultado deveria ser previsível para o homem médio.",
+        "O resultado culposo é [[involuntário]] (salvo na culpa imprópria).",
+        "Dano culposo **não** é crime no CP."
+      ],
+      "exemplo": "Mário dá uma rasteira num amigo como brincadeira; o amigo bate a cabeça num objeto escondido na areia e morre. Mário não responde por homicídio culposo, porque ninguém poderia prever esse resultado naquele local.",
+      "juris": [],
+      "atencao": "A previsibilidade subjetiva, isto é, a capacidade do próprio agente de prever, é analisada na culpabilidade, e não na tipicidade."
+    },
+    {
+      "titulo": "G. Modalidades de culpa: imprudência, negligência e imperícia",
+      "texto": [
+        "Imprudência é agir sem cautela: a culpa é positiva, porque o agente faz algo que a prudência não recomenda. Ex.: dirigir em alta velocidade numa rua com escola. Negligência é deixar de tomar a precaução devida antes de agir: a culpa é negativa, porque o agente deixa de fazer o que deveria. Ex.: sair com o carro sabendo que os freios estão ruins.",
+        "Imperícia é a falta de aptidão técnica no exercício de arte, profissão ou ofício. Não se confunde com erro profissional escusável: se o profissional seguiu a técnica e a própria ciência é limitada, não há crime. Além disso, imperícia pressupõe atividade técnica: quem dirige sem saber dirigir age com imprudência."
+      ],
+      "itens": [
+        "Imprudência = [[ação]] perigosa, culpa positiva.",
+        "Negligência = [[omissão]] de precaução, culpa negativa.",
+        "Imperícia = falta de [[aptidão técnica]] no exercício da profissão.",
+        "Dirigir sem saber dirigir é [[imprudência]], e não imperícia.",
+        "Lacuna: imprudência, negligência e imperícia são as três [[modalidades]] de culpa."
+      ],
+      "exemplo": "Um cirurgião que corta um nervo por despreparo técnico age com imperícia; um motorista que dirige a 120 km/h numa rua estreita age com imprudência.",
+      "juris": [],
+      "atencao": "Não confunda imperícia com erro médico escusável. A pergunta da prova costuma ser se o profissional seguiu a técnica."
+    },
+    {
+      "titulo": "H. Espécies de culpa: consciente e inconsciente; própria e imprópria",
+      "texto": [
+        "Na culpa consciente, o agente prevê o resultado, mas confia sinceramente em que ele não ocorrerá, por confiar na própria habilidade. Na culpa inconsciente, o agente não prevê o que era previsível. A culpa consciente é a mais próxima do dolo eventual: ambos preveem, mas no dolo eventual o agente aceita o resultado, e na culpa consciente ele o rejeita.",
+        "Na culpa própria, o agente não quer o resultado. Na culpa imprópria, o agente quer o resultado, mas por erro evitável sobre as circunstâncias imagina estar amparado por uma excludente, como quem atira no vulto que acredita ser um ladrão e que era um familiar. A lei manda punir como culposa, nos termos do art. 20, §1º, 2ª parte."
+      ],
+      "lei": "Art. 20, §1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.",
+      "itens": [
+        "Culpa consciente: prevê o resultado e [[confia]] que não ocorrerá.",
+        "Culpa inconsciente: não prevê o que era [[previsível]].",
+        "Culpa imprópria: quer o resultado por [[erro evitável]] sobre a situação de fato.",
+        "Culpa imprópria é punida como [[culposa]] (art. 20, §1º)."
+      ],
+      "exemplo": "Um morador, ao ver um vulto na madrugada, atira acreditando ser um ladrão e percebe que era seu próprio filho. O disparo é doloso, mas a lei aplica a pena do crime culposo por causa do erro evitável.",
+      "juris": [],
+      "atencao": "A doutrina discute se a culpa imprópria admite tentativa; confira antes de afirmar em prova."
+    },
+    {
+      "titulo": "I. Compensação, concorrência e coautoria em crimes culposos",
+      "texto": [
+        "Não existe compensação de culpas no Direito Penal brasileiro. A culpa da vítima não apaga a do agente, podendo apenas influir na pena (comportamento da vítima, art. 59). Só a culpa exclusiva da vítima afasta a responsabilidade do agente, porque nesse caso ele não violou dever de cuidado.",
+        "Já a concorrência de culpas ocorre quando duas ou mais pessoas contribuem culposamente para o mesmo evento. Cada uma responde pelo seu próprio crime culposo. Quanto à participação, prevalece que o crime culposo admite coautoria, mas não admite participação dolosa, porque não se induz nem se auxilia quem não quer o resultado."
+      ],
+      "itens": [
+        "Compensação de culpas: [[não existe]].",
+        "A culpa da vítima pode influir na pena (art. [[59]]), sem excluir o crime.",
+        "Só a culpa [[exclusiva]] da vítima afasta a responsabilidade.",
+        "Concorrência de culpas: cada um responde pelo [[próprio]] crime culposo.",
+        "Coautoria culposa é admitida; participação culposa, em regra, não (posição majoritária)."
+      ],
+      "exemplo": "Motorista em alta velocidade atropela pedestre que atravessou fora da faixa. A imprudência de ambos concorre, mas a culpa do motorista não desaparece.",
+      "juris": [],
+      "atencao": "Concorrência de culpas não é compensação de culpas. Essa troca de termos é o erro mais comum em prova."
+    },
+    {
+      "titulo": "J. Preterdolo e crimes qualificados pelo resultado",
+      "texto": [
+        "No crime qualificado pelo resultado, a lei descreve uma conduta básica e acrescenta um resultado que agrava a pena. O art. 19 veda a responsabilidade objetiva: pelo resultado que agrava a pena só responde quem o causou ao menos culposamente.",
+        "O preterdolo é a espécie em que há dolo no antecedente e culpa no consequente. O exemplo clássico é a lesão corporal seguida de morte (art. 129, §3º): o soco derruba a vítima, que bate a cabeça e morre. Se o resultado mais grave não era previsível, o agente responde só pela lesão. Não se admite tentativa, porque não se tenta produzir um resultado que não se quer.",
+        "Há quatro combinações: dolo e dolo, culpa e culpa, culpa e dolo e dolo e culpa (preterdolo). O latrocínio é qualificado pelo resultado, mas não é necessariamente preterdoloso: quando a morte é dolosa, o latrocínio admite tentativa, como no agente que atira para matar e a vítima sobrevive."
+      ],
+      "lei": "Art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.",
+      "itens": [
+        "Preterdolo: dolo no [[antecedente]] e culpa no consequente.",
+        "Preterdolo [[não admite]] tentativa.",
+        "Art. 19: sem dolo ou culpa quanto ao resultado agravador, responde [[só]] pelo crime básico.",
+        "Latrocínio com morte dolosa [[admite]] tentativa."
+      ],
+      "exemplo": "Lesão corporal seguida de morte (art. 129, §3º) não admite tentativa. Já quem, durante um roubo, atira para matar e a vítima sobrevive responde por latrocínio tentado.",
+      "juris": [],
+      "atencao": "Todo preterdoloso é qualificado pelo resultado, mas nem todo qualificado pelo resultado é preterdoloso. Não invente um homicídio preterdoloso: a figura é a lesão seguida de morte."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Teorias do dolo adotadas pelo CP",
+      "cor": "azul",
+      "linhas": [
+        "Vontade: adotada para o dolo [[direto]].",
+        "Assentimento: adotada para o dolo [[eventual]].",
+        "Representação: [[não adotada]].",
+        "Dolo = consciência + [[vontade]]."
+      ],
+      "caiEmProva": "A pegadinha é dizer que o CP adotou a representação, ou que o dolo eventual é só previsão."
+    },
+    {
+      "titulo": "Espécies de dolo",
+      "cor": "vermelho",
+      "linhas": [
+        "Direto 1º grau: resultado é a [[finalidade]].",
+        "Direto 2º grau: efeito colateral [[certo]].",
+        "Eventual: resultado [[possível]] e aceito.",
+        "Alternativo: quer [[um ou outro]] resultado."
+      ],
+      "caiEmProva": "Cobra-se a diferença entre certeza do efeito colateral e mera possibilidade aceita."
+    },
+    {
+      "titulo": "Dolo eventual × culpa consciente",
+      "cor": "roxo",
+      "linhas": [
+        "Previsão do resultado: [[sim]] nas duas.",
+        "Dolo eventual: [[aceita]] o resultado.",
+        "Culpa consciente: [[confia]] que não ocorrerá.",
+        "Base legal: art. 18, I (dolo) × art. 18, II (culpa)."
+      ],
+      "caiEmProva": "A distinção decide se o agente responde por homicídio doloso ou culposo; a prova troca a atitude diante do resultado."
+    },
+    {
+      "titulo": "Dolo genérico, específico e geral",
+      "cor": "verde",
+      "linhas": [
+        "Genérico: vontade de praticar a [[conduta típica]].",
+        "Específico: [[especial fim de agir]], como o fim de obter vantagem.",
+        "Geral (erro sucessivo): responde por crime doloso [[consumado]].",
+        "Dolo específico não é culpa nem dolo eventual."
+      ],
+      "caiEmProva": "Pegadinha: afirmar que o sequestro simples basta para a extorsão, sem o fim de obter vantagem."
+    },
+    {
+      "titulo": "Dolo de dano × dolo de perigo (art. 130)",
+      "cor": "laranja",
+      "linhas": [
+        "Dano: vontade de [[lesar]] o bem jurídico.",
+        "Perigo: vontade de [[expor]] o bem a risco.",
+        "Art. 130, caput: dolo de [[perigo]].",
+        "Art. 130, §1º: intenção de [[transmitir]] a moléstia."
+      ],
+      "caiEmProva": "Cobra-se o dolo do caput do art. 130 em contraste com a intenção de transmitir, do §1º."
+    },
+    {
+      "titulo": "Dolo antecedente, atual e subsequente",
+      "cor": "azul",
+      "linhas": [
+        "Antecedente: antes do início da [[execução]].",
+        "Atual: durante a [[conduta]].",
+        "Subsequente: quando o agente, de início lícito, [[muda de ideia]].",
+        "Subsequente não torna doloso o fato anterior."
+      ],
+      "caiEmProva": "O exemplo clássico é a apropriação indébita (art. 168), com retenção posterior do bem recebido de boa-fé."
+    },
+    {
+      "titulo": "Modalidades de culpa",
+      "cor": "vermelho",
+      "linhas": [
+        "Imprudência: [[ação]] sem cautela (culpa positiva).",
+        "Negligência: [[omissão]] de precaução (culpa negativa).",
+        "Imperícia: falta de [[aptidão técnica]].",
+        "Dirigir sem saber dirigir é [[imprudência]]."
+      ],
+      "caiEmProva": "A pegadinha é chamar de imperícia uma conduta que não exige atividade técnica."
+    },
+    {
+      "titulo": "Espécies de culpa",
+      "cor": "verde",
+      "linhas": [
+        "Consciente: prevê e [[confia]] que não ocorrerá.",
+        "Inconsciente: não prevê o que era [[previsível]].",
+        "Própria: o agente [[não quer]] o resultado.",
+        "Imprópria: quer o resultado por [[erro evitável]]; punida como culposa."
+      ],
+      "caiEmProva": "Cobra-se a culpa imprópria em casos de legítima defesa putativa com erro evitável."
+    },
+    {
+      "titulo": "Elementos do crime culposo",
+      "cor": "roxo",
+      "linhas": [
+        "Conduta [[voluntária]].",
+        "Violação do dever objetivo de [[cuidado]].",
+        "Resultado [[involuntário]].",
+        "Nexo causal e tipicidade (previsão expressa).",
+        "Previsibilidade [[objetiva]] (homem médio)."
+      ],
+      "caiEmProva": "Se nem o homem médio poderia prever, falta a culpa e o fato é caso fortuito."
+    },
+    {
+      "titulo": "Preterdolo × qualificado pelo resultado × tentativa",
+      "cor": "laranja",
+      "linhas": [
+        "Preterdolo: dolo no [[antecedente]], culpa no consequente.",
+        "Preterdolo: [[não admite]] tentativa.",
+        "Latrocínio com morte dolosa: [[admite]] tentativa.",
+        "Art. 19: sem culpa quanto ao resultado, responde só pelo crime básico."
+      ],
+      "caiEmProva": "A prova troca o latrocínio tentado pelo preterdolo; a diferença é a natureza dolosa ou culposa do resultado agravador."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Teoria da vontade (dolo direto) e do assentimento (dolo eventual) adotadas pelo CP",
+      "banca": "Ambas",
+      "como": "Certo ou errado que troca as teorias; a pegadinha é dizer que o CP adotou a representação."
+    },
+    {
+      "ponto": "Dolo eventual × culpa consciente: aceitação do resultado",
+      "banca": "Ambas",
+      "como": "Caso concreto em que o agente prevê o resultado; a pegadinha é usar a probabilidade como critério."
+    },
+    {
+      "ponto": "Presunção de dolo eventual pela embriaguez ao volante: não basta",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado sobre homicídio de trânsito; a pegadinha é aceitar a presunção."
+    },
+    {
+      "ponto": "Dolo natural no finalismo; consciência da ilicitude na culpabilidade",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado que traz a consciência da ilicitude no dolo; a pegadinha é o causalismo."
+    },
+    {
+      "ponto": "Dolo direto de 2º grau: efeito colateral certo",
+      "banca": "AOCP",
+      "como": "Caso com meio que certamente produz outras mortes; a pegadinha é tratá-lo como dolo eventual."
+    },
+    {
+      "ponto": "Dolo específico: especial fim de agir, como no art. 159",
+      "banca": "Ambas",
+      "como": "Enunciado sem a finalidade exigida; a pegadinha é aceitar o dolo genérico para o sequestro com fim de vantagem."
+    },
+    {
+      "ponto": "Dolo geral (erro sucessivo): crime doloso consumado",
+      "banca": "AOCP",
+      "como": "Caso de estrangulamento seguido de afogamento; a pegadinha é aplicar tentativa."
+    },
+    {
+      "ponto": "Art. 130: dolo de perigo no caput e dolo de dano no §1º",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado que confunde a intenção de expor com a de transmitir; a pegadinha é inverter os parágrafos."
+    },
+    {
+      "ponto": "Dolo subsequente: não torna doloso o fato anterior",
+      "banca": "Ambas",
+      "como": "Caso de apropriação indébita; a pegadinha é estender o dolo para trás."
+    },
+    {
+      "ponto": "Crime culposo exige previsão expressa; dano culposo não é crime no CP",
+      "banca": "Ambas",
+      "como": "Certo ou errado sobre crime culposo; a pegadinha é dizer que todo crime doloso admite a forma culposa."
+    },
+    {
+      "ponto": "Imprudência, negligência e imperícia: ação, omissão e falta de aptidão técnica",
+      "banca": "AOCP",
+      "como": "Alternativas com conduta concreta; a pegadinha é confundir negligência com imprudência."
+    },
+    {
+      "ponto": "Culpa imprópria: erro evitável sobre situação de fato, punida como culposa (art. 20, §1º)",
+      "banca": "Cebraspe",
+      "como": "Caso de legítima defesa putativa com erro evitável; a pegadinha é dizer que a culpa imprópria é dolo eventual."
+    },
+    {
+      "ponto": "Compensação de culpas inexistente; concorrência de culpas existente",
+      "banca": "Ambas",
+      "como": "Caso com culpa da vítima; a pegadinha é afirmar que a culpa da vítima isenta o agente, salvo se exclusiva."
+    },
+    {
+      "ponto": "Preterdolo: lesão corporal seguida de morte, sem tentativa; art. 19 e responsabilidade objetiva vedada",
+      "banca": "Ambas",
+      "como": "Caso de soco com morte imprevisível; a pegadinha é aplicar homicídio preterdoloso ou tentativa."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O CP adotou qual teoria para o dolo direto?",
+      "v": "A da vontade (quis o resultado)."
+    },
+    {
+      "f": "O CP adotou qual teoria para o dolo eventual?",
+      "v": "A do assentimento (assumiu o risco)."
+    },
+    {
+      "f": "Qual teoria do dolo o CP não adotou?",
+      "v": "A da representação."
+    },
+    {
+      "f": "No finalismo, o dolo é natural ou normativo?",
+      "v": "Natural; a consciência da ilicitude fica na culpabilidade."
+    },
+    {
+      "f": "Erro sobre elemento do tipo exclui o quê?",
+      "v": "O dolo (art. 20, erro de tipo)."
+    },
+    {
+      "f": "Erro de proibição afeta o dolo ou a culpabilidade?",
+      "v": "A culpabilidade (art. 21)."
+    },
+    {
+      "f": "Dolo de 2º grau: o que é certo?",
+      "v": "O efeito colateral, consequência necessária do meio escolhido."
+    },
+    {
+      "f": "Dolo eventual: o resultado é...?",
+      "v": "Possível, e o agente o aceita."
+    },
+    {
+      "f": "Culpa consciente: o agente prevê e...?",
+      "v": "Confia sinceramente que o resultado não ocorrerá."
+    },
+    {
+      "f": "Culpa inconsciente: o agente não prevê o que era...?",
+      "v": "Previsível."
+    },
+    {
+      "f": "Dolo alternativo: o agente quer...?",
+      "v": "Um ou outro resultado, indiferentemente."
+    },
+    {
+      "f": "Dolo específico: exige o quê além da conduta?",
+      "v": "Especial fim de agir (ex.: obter vantagem no art. 159)."
+    },
+    {
+      "f": "Sem o fim de obter vantagem, o sequestro cai em que?",
+      "v": "Não se enquadra no art. 159."
+    },
+    {
+      "f": "Dolo geral (erro sucessivo): responde por quê?",
+      "v": "Crime doloso consumado."
+    },
+    {
+      "f": "Art. 130, caput: dolo de quê?",
+      "v": "Perigo (intenção de expor a risco)."
+    },
+    {
+      "f": "Art. 130, §1º: o que exige a lei?",
+      "v": "Intenção de transmitir a moléstia (dolo de dano)."
+    },
+    {
+      "f": "Dolo subsequente: exemplo clássico?",
+      "v": "Apropriação indébita (art. 168), com retenção posterior."
+    },
+    {
+      "f": "Dolo subsequente torna doloso o fato anterior?",
+      "v": "Não."
+    },
+    {
+      "f": "Crime culposo: qual a regra de punibilidade?",
+      "v": "Só se a lei prever expressamente a forma culposa (art. 18, parágrafo único)."
+    },
+    {
+      "f": "Dano culposo é crime no CP?",
+      "v": "Não."
+    },
+    {
+      "f": "Previsibilidade objetiva: quem é o parâmetro?",
+      "v": "O homem médio."
+    },
+    {
+      "f": "Se nem o homem médio podia prever, o fato é...?",
+      "v": "Caso fortuito, atípico por falta de culpa."
+    },
+    {
+      "f": "Imprudência: a culpa é positiva ou negativa?",
+      "v": "Positiva (ação sem cautela)."
+    },
+    {
+      "f": "Negligência: a culpa é positiva ou negativa?",
+      "v": "Negativa (deixar de tomar a precaução)."
+    },
+    {
+      "f": "Imperícia: o que é?",
+      "v": "Falta de aptidão técnica no exercício de profissão ou ofício."
+    },
+    {
+      "f": "Dirigir sem saber dirigir: imprudência ou imperícia?",
+      "v": "Imprudência."
+    },
+    {
+      "f": "Culpa imprópria: o agente quer o resultado?",
+      "v": "Sim, por erro evitável sobre situação de fato."
+    },
+    {
+      "f": "Culpa imprópria: como é punida?",
+      "v": "Como culposa (art. 20, §1º, 2ª parte)."
+    },
+    {
+      "f": "Compensação de culpas existe no Direito Penal brasileiro?",
+      "v": "Não."
+    },
+    {
+      "f": "A culpa da vítima exclui o crime do agente?",
+      "v": "Só se for exclusiva; caso contrário, pode influir na pena (art. 59)."
+    },
+    {
+      "f": "Concorrência de culpas: cada um responde por...?",
+      "v": "Seu próprio crime culposo."
+    },
+    {
+      "f": "Crime culposo: admite coautoria?",
+      "v": "Sim; a participação culposa, em regra, não (posição majoritária)."
+    },
+    {
+      "f": "Preterdolo: dolo no antecedente e...?",
+      "v": "Culpa no consequente."
+    },
+    {
+      "f": "Preterdolo admite tentativa?",
+      "v": "Não."
+    },
+    {
+      "f": "Art. 19: sem dolo ou culpa quanto ao resultado agravador, responde por quê?",
+      "v": "Só pelo crime básico."
+    },
+    {
+      "f": "Latrocínio com morte dolosa: admite tentativa?",
+      "v": "Sim (ex.: atira para matar e a vítima sobrevive)."
+    },
+    {
+      "f": "Lesão corporal seguida de morte: qual dispositivo?",
+      "v": "Art. 129, §3º."
+    },
+    {
+      "f": "Todo preterdoloso é qualificado pelo resultado?",
+      "v": "Sim; mas nem todo qualificado pelo resultado é preterdoloso."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Dolo eventual e culpa consciente pressupõem a previsão do resultado; no dolo eventual o agente aceita o resultado, enquanto na culpa consciente confia sinceramente que ele não ocorrerá.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. A previsão é comum às duas figuras, e a diferença está na atitude diante do resultado: aceitação no dolo eventual (art. 18, I) e confiança na culpa consciente (art. 18, II). A probabilidade do resultado não é o critério decisivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O dolo eventual se caracteriza quando o agente tem certeza de que o resultado vai ocorrer e age mesmo assim.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A certeza do efeito é característica do dolo direto de segundo grau. No dolo eventual, o resultado é apenas possível e o agente o aceita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pelo art. 18, I, do Código Penal, o crime é doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O dispositivo reúne a vontade (quis) e a aceitação do risco (assumiu o risco), que são as teorias da vontade e do assentimento adotadas pelo Código."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O Código Penal adotou a teoria da representação, bastando que o agente preveja o resultado como possível para que haja dolo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O CP não adotou a teoria da representação. Essa teoria apagaria a diferença entre dolo eventual e culpa consciente, por isso não foi acolhida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No finalismo, o dolo é natural e a consciência da ilicitude não integra o dolo, sendo analisada na culpabilidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Com a teoria finalista adotada pelo CP, o dolo ficou restrito à consciência e à vontade, e a consciência da ilicitude passou para a culpabilidade, na forma de potencial consciência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No finalismo, a consciência da ilicitude integra o dolo, que por isso é classificado como normativo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O dolo normativo é próprio do causalismo, em que a consciência da ilicitude fazia parte do dolo. No finalismo, o dolo é natural e a consciência da ilicitude fica na culpabilidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na lesão corporal seguida de morte, o resultado morte é culposo, razão pela qual o crime não admite tentativa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O crime é preterdoloso: o dolo recai sobre a lesão e a morte é produzida culposamente. Não se tenta produzir um resultado que não se quer, por isso não há tentativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime preterdoloso admite tentativa quando o agente inicia a conduta dolosa e não consegue produzir o resultado agravador.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O resultado agravador do preterdolo é culposo, e não se tenta produzir um resultado culposo. A tentativa seria possível apenas nos qualificados pelo resultado com resultado agravador doloso, como o latrocínio com morte dolosa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O dolo específico exige uma finalidade especial, além da vontade de praticar a conduta típica, como ocorre na extorsão mediante sequestro, que exige o fim de obter vantagem como condição ou preço do resgate.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Esse é o conceito de dolo específico, ou especial fim de agir. No art. 159, o fim de obter vantagem é o elemento que distingue o crime de um sequestro comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o agente quer lesionar a vítima e, sem querer a morte nem assumir o risco de produzi-la, a mata, responde por homicídio preterdoloso qualificado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Não existe homicídio preterdoloso. A figura é a lesão corporal seguida de morte (art. 129, §3º), sem as qualificadoras do art. 121, que pressupõem dolo quanto à morte."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crime culposo, a previsibilidade objetiva é verificada pelo parâmetro do homem médio, de modo que o resultado deve ser previsível para uma pessoa de inteligência mediana.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. A previsibilidade objetiva usa o homem médio como referência. Se nem ele podia prever o resultado, falta a culpa e o fato é atípico, por caso fortuito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Havendo culpa concorrente da vítima, a culpa do agente é compensada com a dela, reduzindo-se a pena do agente à metade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Não existe compensação de culpas no Direito Penal brasileiro. A culpa da vítima pode influir na pena, sem exclusão do crime, e só a culpa exclusiva afasta a responsabilidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na culpa imprópria, o agente quer o resultado, mas, por erro evitável sobre a situação de fato, imagina estar amparado por uma excludente, e é punido como se tivesse agido com culpa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Esse é o conceito de culpa imprópria, prevista no art. 20, §1º, 2ª parte: a conduta é dolosa na essência, mas a lei aplica a pena do crime culposo por causa do erro evitável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na culpa inconsciente, o agente prevê o resultado, mas o rejeita por acreditar que ele não ocorrerá, o que a distingue da culpa consciente.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Quem prevê o resultado e confia que ele não ocorrerá está na culpa consciente. Na culpa inconsciente, o agente não prevê o que era previsível, e a questão inverte os dois conceitos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à teoria do dolo adotada pelo Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Teoria da representação para o dolo direto e teoria da vontade para o dolo eventual.",
+        "B) Teoria da vontade para o dolo eventual e teoria da representação para o dolo direto.",
+        "C) Teoria da vontade para o dolo direto e teoria do assentimento para o dolo eventual.",
+        "D) Apenas a teoria da representação, que basta para qualquer modalidade de dolo.",
+        "E) Teoria do assentimento para o dolo direto e teoria da vontade para o dolo eventual."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 18, I, combina a vontade (quis o resultado) para o dolo direto e o assentimento (assumiu o risco) para o dolo eventual. As demais alternativas invertem as teorias ou adotam a representação, que o CP não acolheu."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Pedro atira uma pedra contra Marcos, querendo matá-lo ou lesioná-lo, tanto faz para ele. O caso é de:",
+      "alternativas": [
+        "A) dolo específico.",
+        "B) dolo alternativo.",
+        "C) dolo de consequências necessárias.",
+        "D) culpa imprópria.",
+        "E) preterdolo."
+      ],
+      "gabarito": "B",
+      "comentario": "Há dolo alternativo, porque o agente quer um ou outro resultado, indiferentemente. Dolo específico exige uma finalidade especial, a culpa imprópria pressupõe erro sobre excludente e o preterdolo tem dolo e culpa em resultados diferentes, o que não ocorre aqui."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Expor alguém, por meio de relações sexuais, a contágio de moléstia venérea, sem a intenção de transmitir a doença, corresponde ao dolo:",
+      "alternativas": [
+        "A) de dano, pois lesiona a saúde da vítima.",
+        "B) eventual de homicídio.",
+        "C) específico, por exigir finalidade especial.",
+        "D) de perigo, pois a vontade é apenas expor a risco.",
+        "E) de culpa consciente."
+      ],
+      "gabarito": "D",
+      "comentario": "No caput do art. 130, a vontade do agente é expor a vítima a risco, o que caracteriza o dolo de perigo. A intenção de transmitir a doença, prevista no §1º, é que caracteriza o dolo de dano, por isso a alternativa A está errada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um cirurgião, sem o conhecimento técnico necessário, corta um nervo durante a cirurgia. Essa conduta caracteriza:",
+      "alternativas": [
+        "A) negligência, por deixar de tomar precauções.",
+        "B) imprudência, por praticar ato arriscado.",
+        "C) dolo eventual, por aceitar o resultado.",
+        "D) caso fortuito, por ser imprevisível.",
+        "E) imperícia, por falta de aptidão técnica."
+      ],
+      "gabarito": "E",
+      "comentario": "A imperícia é a falta de aptidão técnica no exercício de profissão ou ofício, e é o caso do cirurgião sem conhecimento necessário. A negligência e a imprudência se referem a omissão de cautela e ação arriscada, respectivamente, e o caso fortuito pressupõe ausência de previsibilidade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Dirigir em alta velocidade numa rua com escola, sem cautela, caracteriza qual modalidade de culpa?",
+      "alternativas": [
+        "A) Imprudência.",
+        "B) Negligência.",
+        "C) Imperícia.",
+        "D) Dolo eventual.",
+        "E) Caso fortuito."
+      ],
+      "gabarito": "A",
+      "comentario": "A imprudência é a ação sem cautela, que é a culpa positiva: o agente faz algo que a prudência não recomenda. A negligência seria deixar de tomar a precaução devida antes de agir, e a imperícia exige falta de aptidão técnica."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sair de casa com o carro sabendo que os freios estão defeituosos caracteriza:",
+      "alternativas": [
+        "A) imprudência, por praticar ato arriscado.",
+        "B) imperícia, por falta de conhecimento técnico.",
+        "C) negligência, por deixar de tomar a precaução devida.",
+        "D) dolo direto, por querer o resultado.",
+        "E) preterdolo, por dolo no antecedente e culpa no consequente."
+      ],
+      "gabarito": "C",
+      "comentario": "A negligência é a omissão da precaução devida antes de agir, como deixar de consertar freios conhecidamente defeituosos. As demais alternativas trocam a modalidade de culpa ou atribuem dolo ao agente, que não quis o resultado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um agente dá um soco no rosto de outra pessoa, que cai, bate a cabeça e morre. O resultado morte era imprevisível para um homem médio. Segundo o art. 19 do Código Penal, o agente responde:",
+      "alternativas": [
+        "A) por homicídio doloso.",
+        "B) pelo crime básico de lesão corporal, sem a morte como resultado agravador.",
+        "C) por homicídio culposo.",
+        "D) por latrocínio, por se tratar de crime qualificado pelo resultado.",
+        "E) por lesão corporal seguida de morte, com tentativa de homicídio."
+      ],
+      "gabarito": "B",
+      "comentario": "Pelo art. 19, só responde pelo resultado agravador quem o causou ao menos culposamente, e a morte imprevisível não foi causada nem com culpa. Por isso o agente responde apenas pela lesão, o crime básico. As demais alternativas aplicam figuras que pressupõem dolo ou culpa quanto à morte."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Dois motoristas imprudentes colidem e ferem um terceiro. Segundo o Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Há compensação de culpas, e ambos ficam isentos de pena.",
+        "B) Apenas um deles responde, pois a culpa do outro é absorvida.",
+        "C) Ambos respondem, mas a culpa de um apaga a do outro.",
+        "D) Cada um responde pelo seu próprio crime culposo, por concorrência de culpas.",
+        "E) Nenhum responde, por culpa mútua que afasta a tipicidade."
+      ],
+      "gabarito": "D",
+      "comentario": "A concorrência de culpas faz com que cada agente responda pelo seu próprio crime culposo, porque não existe compensação de culpas no Direito Penal. As alternativas A, B, C e E contrariam essa regra ou criam solução inexistente."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

@@ -1,0 +1,288 @@
+{
+  "id": "p3e",
+  "titulo": "Consumação, tentativa, desistência, arrependimento e crime impossível",
+  "resumo": [
+    {
+      "titulo": "A. Iter criminis: do pensamento à consumação",
+      "texto": [
+        "O **iter criminis** é o caminho que o agente percorre até o crime se completar. Ele se divide em fase **interna** (cogitação, que não é punível porque fica na mente) e fase **externa** (atos preparatórios, atos executórios, consumação e, depois dela, exaurimento).",
+        "A cogitação se decompõe em idealização, deliberação e resolução. Por ser puramente psicológica, nunca gera punição. Por isso a lei só atua quando a conduta sai para o mundo exterior."
+      ],
+      "lei": "",
+      "itens": [
+        "Fase interna: [[cogitação]], sempre impunível, porque não sai da esfera psicológica.",
+        "Fase externa: atos [[preparatórios]], atos [[executórios]] e [[consumação]].",
+        "Exaurimento é um acontecimento posterior à consumação que não muda a tipificação.",
+        "Quem só pensa no crime, ou só se prepara sem começar a execução, normalmente não responde por nada."
+      ],
+      "exemplo": "José decide matar Maria e compra uma faca: a compra é ato preparatório. Quando espera Maria passar e dispara, a execução começou.",
+      "juris": [],
+      "atencao": "Não confunda exaurimento com consumação. Se a vítima é condenada por causa de um falso testemunho, isso é exaurimento e não muda o crime, que já estava consumado."
+    },
+    {
+      "titulo": "B. Atos preparatórios x atos executórios",
+      "texto": [
+        "Como regra, o **ato preparatório** é impunível, porque ainda não ataca o bem jurídico. Há duas exceções: quando a própria lei pune o preparo como crime autônomo (o tipo penal preventivo, como os petrechos de falsificação de moeda) e quando a lei expressamente prevê a punição do preparo, como no terrorismo.",
+        "Já o **ato executório** é aquele que dá início à conduta descrita no núcleo do tipo. Traçar a linha entre preparo e execução é difícil. As teorias são a material (criar perigo ao bem jurídico), a objetivo-formal (começar a realizar o verbo do tipo), a objetivo-material (inclui os atos imediatamente anteriores ao verbo, vistos por um terceiro) e a objetivo-individual (inclui atos imediatamente anteriores segundo o plano do autor). A tendência majoritária é a objetivo-individual."
+      ],
+      "lei": "",
+      "itens": [
+        "Ato preparatório: [[regra impunível]], com exceções expressas em lei.",
+        "Petrechos de falsificação (art. 291 do CP) são [[tipo penal preventivo]].",
+        "Teoria [[objetivo-individual]]: a tendência majoritária, que usa o plano do autor.",
+        "Teoria [[material]]: a execução começa quando o agente cria perigo ao bem jurídico."
+      ],
+      "exemplo": "José espera Maria passar em frente à casa e dispara: a execução começou. Se ele apenas se esconde atrás de uma moita, a teoria material já fala em execução e a objetivo-formal ainda não.",
+      "juris": [],
+      "atencao": "Na prova, o ato preparatório só é punido se houver tipo específico. Na dúvida, procure um crime autônomo que descreva a conduta antes de aceitar a punição."
+    },
+    {
+      "titulo": "C. Consumação e exaurimento",
+      "texto": [
+        "O crime está **consumado** quando nele se reúnem todos os elementos de sua definição legal (art. 14, I, do CP). Quando o tipo exige resultado naturalístico, a consumação depende de o resultado realmente acontecer. Quando é formal, a consumação ocorre antes do resultado, como na extorsão, em que basta constranger com violência ou grave ameaça e o recebimento da vantagem é só exaurimento.",
+        "O **exaurimento** é o que vem depois da consumação. Ele pode pesar na pena em alguns casos, mas não altera a tipicidade nem o momento em que o crime se consuma."
+      ],
+      "lei": "",
+      "itens": [
+        "Crime [[material]]: exige o resultado naturalístico para consumar.",
+        "Crime [[formal]]: consuma-se antes do resultado; o recebimento da vantagem é exaurimento.",
+        "Crime de [[mera conduta]]: consuma-se com a simples conduta, como a violação de domicílio.",
+        "Exaurimento não muda a [[tipificação]] do crime."
+      ],
+      "exemplo": "Na extorsão, o agente constrange a vítima e ela ainda não paga. O crime já está consumado. Quando o dinheiro chega, isso é exaurimento.",
+      "juris": [],
+      "atencao": "Cuidado com a ideia de que todo crime tem resultado naturalístico. Todo crime tem resultado jurídico (lesão ou perigo ao bem), mas nem todo tem resultado naturalístico."
+    },
+    {
+      "titulo": "D. Tentativa (art. 14, II e parágrafo único)",
+      "texto": [
+        "A tentativa existe quando, **iniciada a execução**, o crime não se consuma por **circunstâncias alheias à vontade do agente**. Esse é o elemento central: o agente quer continuar, mas algo de fora impede o resultado. Por isso a tentativa é chamada de tipo mediato, pois o tipo penal do crime consumado só alcança a tentativa por força de uma norma de extensão (o próprio art. 14, II).",
+        "A pena da tentativa é a do crime consumado **diminuída de um a dois terços**. O juiz escolhe a fração pela proximidade do resultado: quanto mais perto da consumação, menor a redução. Se o agente quase matou a vítima, a redução é de um terço; se foi impedido logo no início, a redução tende ao máximo."
+      ],
+      "lei": "",
+      "itens": [
+        "Tentativa exige início de [[execução]] e não consumação por causas [[alheias à vontade]].",
+        "Redução: [[um a dois terços]], calibrada pela proximidade do resultado.",
+        "Quanto mais perto da consumação, [[menor]] a redução.",
+        "Tentativa [[branca]]: o agente nem atinge o objeto visado."
+      ],
+      "exemplo": "Marcelo dispara cinco tiros contra Rodrigo com dolo de matar, mas erra o alvo. Responde por homicídio tentado. Se acerta, mas Rodrigo sobrevive ao socorro, também é tentativa.",
+      "juris": [],
+      "atencao": "Não confunda tentativa com crime impossível. Na tentativa o resultado era possível e só não ocorreu por fator externo."
+    },
+    {
+      "titulo": "E. Espécies de tentativa",
+      "texto": [
+        "A doutrina classifica a tentativa pelo que aconteceu com o objeto e com os meios. A **tentativa branca** (incruenta) ocorre quando o objeto não é atingido. A **tentativa vermelha** (cruenta) ocorre quando há atingimento, mas sem o resultado pretendido.",
+        "A **tentativa perfeita** (acabada, ou crime falho) acontece quando o agente esgota todos os meios de que dispunha e mesmo assim o resultado não ocorre. A **tentativa imperfeita** (inacabada) acontece quando o agente é impedido antes de esgotar a potencialidade lesiva. Pode haver mescla (cruenta e imperfeita, por exemplo), mas nunca entre cruenta e incruenta, nem entre perfeita e imperfeita."
+      ],
+      "lei": "",
+      "itens": [
+        "Branca ou incruenta: o agente [[sequer atinge]] o objeto.",
+        "Vermelha ou cruenta: o objeto é atingido, mas o resultado [[não ocorre]].",
+        "Perfeita ou acabada: o agente [[esgota]] os meios e o resultado não ocorre.",
+        "Imperfeita ou inacabada: o agente é [[interrompido]] antes de esgotar os meios."
+      ],
+      "exemplo": "José dispara os três primeiros de seis tiros contra Maria e é surpreendido pela polícia antes do quarto. É tentativa imperfeita. Se ele tivesse descarregado toda a arma, seria perfeita.",
+      "juris": [],
+      "atencao": "Perfeita e imperfeita se distinguem pelo esgotamento dos meios, não pelo número de tiros. Esgotar os meios exige que a potencialidade lesiva acabe."
+    },
+    {
+      "titulo": "F. Crimes que não admitem tentativa",
+      "texto": [
+        "Em regra todo crime admite tentativa. Não admitem: os **culposos** (o resultado não é querido, logo não há interrupção voluntária da execução), os **preterdolosos** (dolo na conduta inicial e culpa no resultado, então a conduta seguinte é culposa), os **unissubsistentes** (um único ato, ou se consuma ou não começa), os **omissivos próprios** (ou a omissão se consuma, ou não há crime), as **contravenções** (a tentativa existe, mas não é punida) e os **habituais** (cada ato isolado é indiferente penal).",
+        "Os **crimes de atentado** (ou de empreendimento) se consumam com a tentativa, então a tentativa é punida com a pena do crime consumado. A evasão do art. 352 do CP, que pune o ato de “evadir-se ou tentar evadir-se”, é o exemplo típico."
+      ],
+      "lei": "",
+      "itens": [
+        "Culposos, preterdolosos, unissubsistentes, omissivos próprios, habituais, contravenções: [[não admitem]] tentativa (ou ela não é punível).",
+        "Crime de atentado: a [[tentativa]] já é o crime consumado.",
+        "Injúria verbal presencial é exemplo de crime [[unissubsistente]].",
+        "Curandeirismo (art. 284, I) é exemplo de crime [[habitual]]."
+      ],
+      "exemplo": "Injúria verbal presencial: ou o agente profere a ofensa e o crime se consuma, ou não chega a iniciar a execução. Não há meio-termo para tentar.",
+      "juris": [],
+      "atencao": "Crime preterdoloso não admite tentativa, mas o crime qualificado pelo resultado (gênero) pode ter resultado doloso ou culposo. Não confunda o preterdoloso, que é espécie, com o gênero."
+    },
+    {
+      "titulo": "G. Crime impossível (art. 17)",
+      "texto": [
+        "Não se pune a tentativa quando, por **ineficácia absoluta do meio** ou por **absoluta impropriedade do objeto**, é impossível consumar o crime. O agente inicia a execução, mas nenhuma situação real permitiria a consumação. É o que o CP chama de crime impossível, ou tentativa inidônea, e que a doutrina lembra como “crime oco”.",
+        "O CP adotou a **teoria objetiva** da punibilidade: como o desvalor da conduta não basta, a lei exige um mínimo de risco concreto ao bem jurídico. Por isso, sem risco, não há punição. A ineficácia ou a impropriedade precisam ser absolutas: se a vítima estava de colete e o tiro não a atingiu, não há crime impossível, porque o crime poderia ter se consumado em outras circunstâncias."
+      ],
+      "lei": "",
+      "itens": [
+        "Ineficácia [[absoluta]] do meio: uma arma de brinquedo não consegue matar.",
+        "Impropriedade [[absoluta]] do objeto: a vítima já estava morta antes do ataque.",
+        "O CP adotou a teoria [[objetiva]] da punibilidade.",
+        "Colete à prova de balas: [[não]] é crime impossível, pois o crime poderia ocorrer."
+      ],
+      "exemplo": "Marcelo desfere dez facadas numa mulher que já havia morrido de mal súbito horas antes: crime impossível. Se a faca não tivesse sido usada porque a vítima estava de colete, não haveria.",
+      "juris": [
+        {"t": "STJ, Súmula 567: sistema de vigilância eletrônica ou segurança interna do estabelecimento, por si só, não torna impossível o crime de furto.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "Se o meio é relativamente ineficaz (um meio que, em outras circunstâncias, mataria), o caso é de tentativa e não de crime impossível. Essa é a pegadinha mais comum."
+    },
+    {
+      "titulo": "H. Desistência voluntária (art. 15, 1ª parte)",
+      "texto": [
+        "Na **desistência voluntária** o agente, já na execução, interrompe os atos por vontade própria, podendo continuar. A fórmula clássica de Frank resume: na tentativa o agente quer, mas não pode seguir; na desistência ele pode, mas não quer. Por isso o instituto afasta a tipicidade do crime inicialmente pretendido e o agente só responde pelos atos já praticados.",
+        "A espontaneidade não é exigida: basta que a desistência seja voluntária. Mesmo quem desiste para fazer depois, por motivo pouco nobre, pode ter a desistência reconhecida enquanto não retomar a execução. Em concurso de pessoas, a desistência de um se comunica aos demais, porque é causa de afastamento da tipicidade."
+      ],
+      "lei": "CP, art. 15: O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.",
+      "itens": [
+        "Na desistência, o agente [[pode]] continuar, mas [[não quer]].",
+        "Efeito: [[só responde pelos atos já praticados]], com o intento inicial desprezado.",
+        "Não exige [[espontaneidade]], apenas voluntariedade.",
+        "É chamada de [[ponte de ouro para a legalidade]] pela doutrina alemã."
+      ],
+      "exemplo": "José dá uma facada em Pedro, depois se aproxima para outra e desiste pela antiga amizade. Não responde por homicídio, nem consumado nem tentado, mas responde pela lesão corporal leve causada.",
+      "juris": [],
+      "atencao": "Na desistência e no arrependimento eficaz o resultado não ocorre. Se o resultado ocorrer apesar da desistência, o agente responde pelo crime, com atenuante genérica (art. 65, III, b, do CP)."
+    },
+    {
+      "titulo": "I. Arrependimento eficaz (art. 15, 2ª parte)",
+      "texto": [
+        "No **arrependimento eficaz** o agente já esgotou a execução que queria e podia, e depois, arrependido, pratica nova conduta que impede o resultado. A distinção para a desistência é temporal: ali a execução foi interrompida, aqui ela foi completada e depois neutralizada.",
+        "A consequência é a mesma da desistência: o agente responde só pelos atos já praticados. Se o resultado ocorrer mesmo com a ação posterior, a pena segue, com atenuação. Se, por exemplo, o agente socorre a vítima e ela morre, a solução é outra."
+      ],
+      "lei": "",
+      "itens": [
+        "Execução [[completada]] e, depois, nova conduta que impede o resultado.",
+        "Consequência: [[mesma da desistência]], só pelos atos praticados.",
+        "Se o resultado ocorre apesar da ação posterior, o agente responde pelo crime com [[atenuante]].",
+        "A comunicação a coautores segue a regra da [[desistência]]."
+      ],
+      "exemplo": "José dá cinco facadas em Pedro, sai, e depois volta arrependido e o socorre. Pedro sobrevive com lesão grave. José não responde por homicídio, e sim pela lesão grave.",
+      "juris": [],
+      "atencao": "Não confunda arrependimento eficaz com arrependimento posterior: o eficaz é antes do resultado; o posterior, depois dele."
+    },
+    {
+      "titulo": "J. Arrependimento posterior (art. 16)",
+      "texto": [
+        "O **arrependimento posterior** não exclui o crime, que já está consumado. É uma causa de diminuição de pena. Ele exige três requisitos: crime cometido **sem violência ou grave ameaça à pessoa**; reparação do dano ou restituição da coisa por ato voluntário do agente; e tudo isso **até o recebimento da denúncia ou da queixa**.",
+        "A redução vai de um terço a dois terços. Quanto mais rápida a reparação, maior a redução. A violência contra coisa não impede o benefício. A violência culposa pode permitir o benefício, como no caso de quem paga as despesas médicas da vítima de uma lesão culposa. Já a violência imprópria divide a doutrina, e prevalece, sem ser pacífico, que o benefício cabe. Quanto à comunicação a coautores, a posição majoritária é a de circunstância objetiva."
+      ],
+      "lei": "CP, art. 16: Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
+      "itens": [
+        "Requisito: crime [[sem violência ou grave ameaça à pessoa]].",
+        "Prazo: [[até o recebimento da denúncia ou da queixa]].",
+        "Redução de [[um terço a dois terços]], conforme a rapidez da reparação.",
+        "Violência [[contra coisa]] não impede o instituto."
+      ],
+      "exemplo": "Um agente quebra a vidraça de uma padaria e, antes do recebimento da queixa, paga o prejuízo. Responde por dano, com pena reduzida de um a dois terços.",
+      "juris": [],
+      "atencao": "Roubo, por ter grave ameaça ou violência à pessoa, não admite arrependimento posterior, mesmo que o agente devolva tudo depois. Confira a posição da banca sobre violência imprópria, que é tema divergente."
+    },
+    {
+      "titulo": "K. Flagrante preparado e tentativa",
+      "texto": [
+        "O **flagrante preparado** é aquele em que a polícia prepara a situação para que o crime não se consume. A jurisprudência trata o caso como crime impossível, por causa da ineficácia da própria situação criada pela polícia. Há fonte expressa no STF: não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.",
+        "Diferente é o flagrante esperado, em que a polícia apenas aguarda a prática do crime sem induzir ninguém. Nesse caso, a tentativa pode ser reconhecida, pois o resultado só não ocorre por fator externo."
+      ],
+      "lei": "",
+      "itens": [
+        "Flagrante [[preparado]]: a polícia cria a situação e torna a consumação [[impossível]].",
+        "Flagrante [[esperado]]: a polícia só aguarda, sem induzir, e cabe [[tentativa]].",
+        "STF, Súmula 145: não há crime quando a preparação do flagrante torna impossível a consumação."
+      ],
+      "exemplo": "A polícia oferece uma pseudovítima em situação armada para incriminar alguém que nunca cometeria o crime por conta própria: o flagrante é preparado.",
+      "juris": [
+        {"t": "STF, Súmula 145: não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"}
+      ],
+      "atencao": "Não confunda flagrante preparado com flagrante esperado. No primeiro não há crime; no segundo pode haver tentativa."
+    }
+  ],
+  "mnem": [
+    {"sigla": "CCHOUPE", "significado": "Crimes que não admitem tentativa: Contravenções, Culposos, Habituais, Omissivos próprios, Unissubsistentes, Preterdolosos e Empreendimento (atentado)."}
+  ],
+  "quadros": [
+    {"titulo": "Iter criminis", "cor": "azul", "linhas": ["Cogitação: [[impunível]], fica na mente", "Atos preparatórios: regra [[impunível]]", "Atos executórios: começa a [[execução]]", "Consumação: [[todos os elementos]] do tipo", "Exaurimento: [[após]] a consumação, não muda o crime"], "caiEmProva": "Distinguir ato preparatório de ato executório é a base de quase toda questão sobre tentativa."},
+    {"titulo": "Tentativa x crime impossível", "cor": "vermelho", "linhas": ["Tentativa: resultado [[possível]], interrompido por fator externo", "Tentativa: [[punida]] com redução de um a dois terços", "Crime impossível: ineficácia ou impropriedade [[absoluta]]", "Crime impossível: [[não se pune]] a tentativa", "Ineficácia relativa do meio: é [[tentativa]]"], "caiEmProva": "A palavra absoluta decide se é crime impossível ou tentativa."},
+    {"titulo": "Desistência x arrependimento eficaz", "cor": "roxo", "linhas": ["Desistência: [[interrompe]] a execução", "Arrependimento eficaz: [[completa]] a execução e depois neutraliza", "Ambos: [[só responde pelos atos praticados]]", "Ambos: efeito [[comunicável]] no concurso de pessoas", "Se o resultado ocorrer: responde pelo crime com [[atenuante]]"], "caiEmProva": "A diferença está no momento: antes de esgotar a execução ou depois de esgotá-la."},
+    {"titulo": "Arrependimento posterior", "cor": "verde", "linhas": ["Crime [[sem violência ou grave ameaça]] à pessoa", "Reparar o dano ou restituir a coisa por [[ato voluntário]]", "Até o recebimento da [[denúncia ou queixa]]", "Redução de [[1/3 a 2/3]]", "O crime já está [[consumado]]: não é tentativa"], "caiEmProva": "O prazo é o recebimento da denúncia ou queixa, não o fim da ação penal."},
+    {"titulo": "Espécies de tentativa", "cor": "laranja", "linhas": ["Branca: objeto [[não atingido]]", "Vermelha: objeto atingido, resultado [[não ocorre]]", "Perfeita: meios [[esgotados]]", "Imperfeita: execução [[interrompida]]", "Nunca mesclar cruenta com incruenta, nem perfeita com imperfeita"], "caiEmProva": "A combinação proibida é a que mistura cruenta com incruenta ou perfeita com imperfeita."},
+    {"titulo": "Não admitem tentativa", "cor": "vermelho", "linhas": ["Culposos: resultado [[não querido]]", "Preterdolosos: conduta seguinte é [[culposa]]", "Unissubsistentes: [[um único ato]]", "Omissivos próprios: [[ou consumam, ou não]] há crime", "Habituais: cada ato é [[indiferente penal]]"], "caiEmProva": "A regra CCHOUPE cobre a maior parte dos casos, mas atenção à contravenção, que admite tentativa sem punição."},
+    {"titulo": "Atos preparatórios punidos", "cor": "azul", "linhas": ["Regra: [[impunível]]", "Exceção expressa: terrorismo, art. 5º da Lei 13.260/16 (atos preparatórios com [[propósito inequívoco]])", "Exceção por tipo autônomo: petrechos de falsificação, art. 291 do CP", "Tipo penal [[preventivo]]: criminaliza o preparo", "Teste: a lei criminaliza o preparo como crime [[próprio]]?"], "caiEmProva": "Quando a lei cria um tipo autônomo para o preparo, a conduta deixa de ser um ato preparatório impunível."},
+    {"titulo": "Quantum das reduções", "cor": "roxo", "linhas": ["Tentativa: [[um a dois terços]] pela proximidade", "Arrependimento posterior: [[um a dois terços]] pela rapidez", "Atenuante do art. 65, III, b: [[reparação antes do julgamento]]", "Desistência e arrependimento eficaz: [[sem redução fixa]], pois não há crime pelo intento inicial"], "caiEmProva": "Tentativa e arrependimento posterior têm a mesma faixa, mas critérios diferentes."}
+  ],
+  "prova": [
+    {"ponto": "Diferença entre tentativa e crime impossível", "banca": "Ambas", "como": "A banca costuma trocar a palavra absoluta por relativa. Ineficácia relativa do meio é tentativa, não crime impossível."},
+    {"ponto": "Desistência voluntária x arrependimento eficaz", "banca": "Ambas", "como": "Cobra-se o momento da conduta. Quem já completou a execução e depois impediu o resultado está no arrependimento eficaz."},
+    {"ponto": "Arrependimento posterior: requisitos e prazo", "banca": "Ambas", "como": "A pegadinha é o crime com violência à pessoa, que afasta o instituto, e o prazo até o recebimento da denúncia ou queixa."},
+    {"ponto": "Crimes que não admitem tentativa", "banca": "Cebraspe", "como": "Costuma-se pedir um item certo ou errado sobre culposos, preterdolosos ou crimes de atentado. Atenção à contravenção, que admite a tentativa mas não é punida."},
+    {"ponto": "Crime de atentado ou de empreendimento", "banca": "AOCP", "como": "Pede-se a evasão do art. 352 como exemplo. A tentativa já consuma o crime, sem redução."},
+    {"ponto": "Critério para a fração da tentativa", "banca": "Ambas", "como": "A resposta correta é a proximidade do resultado. Quanto mais perto da consumação, menor a redução."},
+    {"ponto": "Tentativa branca, vermelha, perfeita e imperfeita", "banca": "Ambas", "como": "Pede-se a espécie pelo que aconteceu com o objeto e com os meios. Confunda-se a perfeita (meios esgotados) com a imperfeita (meios não esgotados)."},
+    {"ponto": "Crime impossível e flagrante preparado", "banca": "Ambas", "como": "A Súmula 145 do STF costuma aparecer junto com o crime impossível. Flagrante preparado não tem crime; flagrante esperado pode ter tentativa."},
+    {"ponto": "Ato preparatório punido por tipo autônomo", "banca": "Cebraspe", "como": "O petrecho de falsificação é o exemplo clássico de tipo penal preventivo. Cobra-se a distinção entre punir o preparo e punir a execução."},
+    {"ponto": "Ineficácia do meio e vigilância no furto", "banca": "Ambas", "como": "A Súmula 567 do STJ afasta o crime impossível quando há vigilância. A banca testa se o candidato confunde a vigilância com ineficácia absoluta."},
+    {"ponto": "Desistência comunicável no concurso de pessoas", "banca": "Cebraspe", "como": "A desistência de um coautor se comunica aos demais, por causar afastamento da tipicidade. Muitos candidatos erram ao tratá-la como circunstância pessoal."},
+    {"ponto": "Exaurimento x consumação", "banca": "AOCP", "como": "Pede-se o exemplo de exaurimento, como a condenação decorrente de falso testemunho. O exaurimento não muda o momento da consumação."},
+    {"ponto": "Atenuante por reparação antes do julgamento", "banca": "Ambas", "como": "Quando o resultado ocorre apesar da desistência ou do arrependimento eficaz, cobra-se a atenuante genérica, não a exclusão do crime."},
+    {"ponto": "Tentativa e pena com redução mínima e máxima", "banca": "Cebraspe", "como": "Costuma-se dar um caso de quase consumação e pedir a fração mínima. Quanto mais distante, maior a redução."}
+  ],
+  "flash": [
+    {"f": "Qual é o único momento do iter criminis que nunca é punível?", "v": "A cogitação, por ficar apenas na mente do agente."},
+    {"f": "José compra uma faca para matar Maria. Isso é ato preparatório?", "v": "Sim, impunível como regra, pois ainda não iniciou a execução."},
+    {"f": "José espera Maria passar e dispara. O que é?", "v": "Ato executório: a execução começou."},
+    {"f": "Qual teoria exige que o ato executório seja imediatamente anterior ao verbo, segundo o plano do autor?", "v": "Teoria objetivo-individual, a tendência majoritária."},
+    {"f": "Qual é o efeito do exaurimento sobre o crime?", "v": "Não altera a tipificação; o crime já estava consumado."},
+    {"f": "Qual é a pena da tentativa, em regra?", "v": "A do crime consumado diminuída de um a dois terços."},
+    {"f": "Quanto mais perto da consumação, a redução da tentativa é maior ou menor?", "v": "Menor, pois o desvalor do resultado é maior."},
+    {"f": "Tentativa em que o agente nem atinge o objeto visado é qual?", "v": "Tentativa branca ou incruenta."},
+    {"f": "Tentativa em que o agente esgota todos os meios, mas o resultado não ocorre?", "v": "Tentativa perfeita, acabada ou crime falho."},
+    {"f": "Tentativa interrompida antes de esgotar os meios é qual?", "v": "Tentativa imperfeita ou inacabada."},
+    {"f": "Pode haver mescla entre tentativa cruenta e tentativa imperfeita?", "v": "Sim. Nunca entre cruenta e incruenta, nem entre perfeita e imperfeita."},
+    {"f": "Crimes culposos admitem tentativa?", "v": "Não, pois o resultado não é querido e não há interrupção voluntária."},
+    {"f": "O que significa a sigla CCHOUPE?", "v": "Crimes que não admitem tentativa: Contravenções, Culposos, Habituais, Omissivos próprios, Unissubsistentes, Preterdolosos e Empreendimento."},
+    {"f": "Por que o crime preterdoloso não admite tentativa?", "v": "Porque a conduta seguinte, que causa o resultado, é culposa."},
+    {"f": "O crime de evasão (art. 352) é de qual categoria?", "v": "Crime de atentado: a tentativa já consuma o crime."},
+    {"f": "Injúria verbal presencial é exemplo de crime de qual tipo?", "v": "Unissubsistente: ou se consuma ou não começa."},
+    {"f": "Curandeirismo, pela regra, é que tipo de crime?", "v": "Habitual: cada ato isolado é indiferente penal."},
+    {"f": "Arma de brinquedo para matar alguém: qual é o caso?", "v": "Crime impossível, por ineficácia absoluta do meio."},
+    {"f": "Vítima já morta antes do ataque: qual é o caso?", "v": "Crime impossível, por impropriedade absoluta do objeto."},
+    {"f": "Vítima que usava colete à prova de balas: crime impossível?", "v": "Não. O crime poderia ter se consumado em outras circunstâncias."},
+    {"f": "Qual é a teoria adotada pelo CP para o crime impossível?", "v": "Teoria objetiva da punibilidade."},
+    {"f": "Qual é a Súmula do STJ sobre vigilância e furto?", "v": "Súmula 567: vigilância não torna impossível o crime de furto."},
+    {"f": "Qual é a Súmula do STF sobre flagrante preparado?", "v": "Súmula 145: não há crime quando a preparação do flagrante torna impossível a consumação."},
+    {"f": "Desistência voluntária afasta o quê?", "v": "A tipicidade do crime inicialmente pretendido."},
+    {"f": "Por que a desistência é chamada de ponte de ouro?", "v": "A doutrina alemã usa a expressão para o agente que retorna à legalidade sem punição pelo crime pretendido."},
+    {"f": "A desistência exige espontaneidade?", "v": "Não. Basta que seja voluntária."},
+    {"f": "Arrependimento eficaz ocorre antes ou depois de esgotada a execução?", "v": "Depois. O agente completa a execução e depois impede o resultado."},
+    {"f": "José dá cinco facadas, sai e depois volta e socorre a vítima, que sobrevive. Qual instituto?", "v": "Arrependimento eficaz; responde pela lesão grave, não por homicídio."},
+    {"f": "Qual é o prazo do arrependimento posterior?", "v": "Até o recebimento da denúncia ou da queixa."},
+    {"f": "O arrependimento posterior se aplica ao roubo?", "v": "Não, pois o roubo tem grave ameaça ou violência à pessoa."},
+    {"f": "Qual é a redução do arrependimento posterior?", "v": "De um terço a dois terços, conforme a rapidez da reparação."},
+    {"f": "Violência contra coisa afasta o arrependimento posterior?", "v": "Não. Só a violência ou grave ameaça à pessoa afasta o instituto."},
+    {"f": "Se a desistência não impede o resultado, o que acontece?", "v": "O agente responde pelo crime, com atenuante genérica do art. 65, III, b."},
+    {"f": "Desistência em concurso de pessoas se comunica?", "v": "Sim, por ser causa de afastamento da tipicidade."},
+    {"f": "Terrorismo: ato preparatório é punido?", "v": "Sim, por expressa previsão da Lei 13.260/16, com propósito inequívoco de consumar o delito."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Paulo, com dolo de matar Antônio, efetua disparos em direção à vítima, mas erra todos os tiros. Nessa situação, a conduta de Paulo configura tentativa branca de homicídio, pois a execução foi iniciada e a consumação não ocorreu por circunstâncias alheias à vontade do agente.", "alternativas": [], "gabarito": "C", "comentario": "A execução começou com os disparos e o resultado não veio por fator externo, como o erro de pontaria. O objeto não foi atingido, então é tentativa incruenta, prevista no art. 14, II, do CP."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em um crime de atentado ou de empreendimento, a tentativa é punida com pena diminuída de um a dois terços, nos termos do art. 14, parágrafo único, do CP.", "alternativas": [], "gabarito": "E", "comentario": "Nos crimes de atentado a tentativa já consuma o delito. Não há redução, porque a própria tipificação equipara a tentativa ao crime consumado."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de homicídio culposo admite tentativa desde que o agente tenha iniciado a execução com imprudência.", "alternativas": [], "gabarito": "E", "comentario": "Nos culposos o resultado não é querido, então não há interrupção voluntária da execução. Por isso não se admite tentativa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a Súmula 567 do STJ, a existência de sistema de vigilância eletrônica em loja, por si só, não torna impossível a configuração do crime de furto, o que afasta o crime impossível.", "alternativas": [], "gabarito": "C", "comentario": "A vigilância não é ineficácia absoluta, porque o furto ainda pode se consumar. Trata-se então de tentativa, e não de crime impossível."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Caio, após esgotar os disparos com dolo de matar contra Tício, presta socorro imediato e a vítima sobrevive. Trata-se de arrependimento eficaz, e Caio responde apenas pelos atos já praticados, o que inclui as lesões causadas.", "alternativas": [], "gabarito": "C", "comentario": "A execução foi completada e depois neutralizada, o que caracteriza o arrependimento eficaz do art. 15, segunda parte. O agente responde pelo que já causou, as lesões, e não pelo homicídio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente desiste voluntariamente de prosseguir na execução e o resultado não ocorre, ele responde por tentativa do crime inicialmente pretendido.", "alternativas": [], "gabarito": "E", "comentario": "A desistência voluntária afasta a tipicidade do crime pretendido, e não cabe tentativa. O agente responde apenas pelos atos já praticados, conforme o art. 15 do CP."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A desistência voluntária afasta a tipicidade do crime inicialmente pretendido, pois o agente só responde pelos atos já praticados, razão pela qual a doutrina a chama de ponte de ouro para a legalidade.", "alternativas": [], "gabarito": "C", "comentario": "A doutrina usa a expressão justamente porque o agente volta à legalidade sem ser punido pelo crime pretendido, apenas pelos atos já praticados."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de evasão, tipificado no art. 352 do CP como evadir-se ou tentar evadir-se, é exemplo de crime de atentado, pois a tentativa já consuma o delito, e por isso a tentativa é punida com redução de um a dois terços.", "alternativas": [], "gabarito": "E", "comentario": "A tentativa já é o crime consumado. Não há redução, porque o tipo descreve o próprio ato de tentar."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um agente que, sem violência ou grave ameaça à pessoa, devolve a coisa subtraída por ato voluntário antes do recebimento da denúncia faz jus à redução de pena de um a dois terços, por arrependimento posterior.", "alternativas": [], "gabarito": "C", "comentario": "Os três requisitos do art. 16 estão presentes: crime sem violência à pessoa, restituição voluntária e prazo até a denúncia. A redução é de um a dois terços."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O arrependimento posterior aplica-se ao crime de roubo, desde que a coisa seja restituída até o recebimento da denúncia, pois o roubo praticado mediante grave ameaça não afasta o benefício.", "alternativas": [], "gabarito": "E", "comentario": "O roubo tem grave ameaça ou violência à pessoa, que o art. 16 expressamente exclui. Restituir a coisa não basta para o benefício."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Crimes habituais, como o curandeirismo, não admitem tentativa, porque cada ato isolado praticado pelo agente é, em regra, indiferente penal.", "alternativas": [], "gabarito": "C", "comentario": "Só a habitualidade torna o crime punível. Um ato isolado não configura o delito, logo não há como interromper a execução de um crime habitual."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A tentativa perfeita ocorre quando o agente, antes de esgotar a potencialidade lesiva de que dispunha, é impedido por circunstâncias alheias à sua vontade.", "alternativas": [], "gabarito": "E", "comentario": "Esse é o conceito de tentativa imperfeita ou inacabada. A tentativa perfeita exige que o agente tenha esgotado todos os meios de que dispunha."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na tentativa, a fração de redução da pena deve ser maior quanto mais distante a conduta estiver da consumação, critério que considera a proximidade do resultado.", "alternativas": [], "gabarito": "C", "comentario": "Quanto mais distante o agente ficou da consumação, menor o desvalor do resultado e maior a redução. Por isso o juiz usa a proximidade do resultado como critério."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para o crime impossível, a inexistência de consumação deve decorrer de ineficácia relativa do meio, hipótese que permite a punição a título de tentativa.", "alternativas": [], "gabarito": "E", "comentario": "Na tentativa idônea o meio é relativamente ineficaz e o crime é punível. O crime impossível exige ineficácia absoluta, e nesse caso não há punição."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre consumação e tentativa, nos termos do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Os crimes culposos admitem tentativa quando o agente inicia a execução por imprudência.", "B) Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado, diminuída de um a dois terços.", "C) Nos crimes de atentado ou de empreendimento, a tentativa é punida com redução obrigatória de um terço.", "D) Nos crimes preterdolosos, a tentativa é punida com a pena do crime consumado, sem qualquer redução.", "E) Os atos preparatórios são sempre puníveis como tentativa."], "gabarito": "B", "comentario": "O art. 14, parágrafo único, do CP fixa a regra da tentativa. As demais estão erradas: culposos e preterdolosos não admitem tentativa, o atentado já consuma com a tentativa, e atos preparatórios são impuníveis como regra."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Marcos, com intenção de matar Afonso, efetua disparos com uma arma de brinquedo, que não tem qualquer potencialidade lesiva. Assinale a alternativa correta.", "alternativas": ["A) Marcos responde por homicídio consumado, pois a vítima foi atingida.", "B) Marcos responde por tentativa de homicídio, com redução de dois terços.", "C) Trata-se de crime impossível, por ineficácia absoluta do meio, e a tentativa não é punível.", "D) Trata-se de desistência voluntária, pois Marcos interrompeu os disparos.", "E) Trata-se de arrependimento posterior, pois Marcos entregou a arma à polícia."], "gabarito": "C", "comentario": "A arma de brinquedo é absolutamente incapaz de matar, o que é ineficácia absoluta do meio. O art. 17 do CP afasta a punição da tentativa nesse caso. As demais alternativas trocam o instituto aplicável."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Ana, com dolo de matar Bruno, desfere um golpe de faca e, em seguida, quando poderia continuar, abandona a execução por ter se compadecido da vítima, que sofre lesão leve. Assinale a alternativa correta.", "alternativas": ["A) Ana responde por homicídio tentado, com redução de um a dois terços.", "B) Ana responde apenas pela lesão corporal leve causada, em razão da desistência voluntária.", "C) Ana não responde por nada, pois o crime é impossível.", "D) Ana responde por arrependimento posterior, com pena reduzida.", "E) Ana responde por homicídio consumado, pois houve lesão."], "gabarito": "B", "comentario": "A desistência voluntária do art. 15 afasta o homicídio pretendido, seja consumado, seja tentado. O agente responde apenas pelos atos já praticados, que é a lesão leve."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Carlos, sem emprego de violência ou grave ameaça à pessoa, subtrai um bem e o restitui à vítima por ato voluntário, antes do recebimento da denúncia. Assinale a alternativa correta.", "alternativas": ["A) Carlos não responde por qualquer crime, pois houve devolução do bem.", "B) Carlos responde pelo furto, com pena reduzida de um a dois terços, por arrependimento posterior.", "C) Carlos responde por furto qualificado, pois a restituição agrava a pena.", "D) Carlos responde por roubo, pois houve restituição tardia.", "E) Carlos responde por tentativa de furto, com pena aumentada."], "gabarito": "B", "comentario": "O art. 16 do CP exige crime sem violência à pessoa, reparação ou restituição voluntária e prazo até o recebimento da denúncia. Preenchidos os requisitos, a pena é reduzida de um a dois terços, e o crime continua existindo."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica um crime que não admite tentativa.", "alternativas": ["A) Homicídio doloso.", "B) Furto.", "C) Homicídio culposo.", "D) Roubo.", "E) Estupro."], "gabarito": "C", "comentario": "O crime culposo não admite tentativa, porque o resultado não é querido pelo agente e, portanto, não há interrupção voluntária da execução. Os demais admitem tentativa, por terem dolo como elemento."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O art. 352 do Código Penal tipifica a evasão como evadir-se ou tentar evadir-se. Esse tipo penal ilustra qual categoria de crime?", "alternativas": ["A) Crime habitual.", "B) Crime de atentado ou de empreendimento.", "C) Crime de mera conduta exclusivamente culposo.", "D) Crime omissivo próprio.", "E) Crime preterdoloso."], "gabarito": "B", "comentario": "No crime de atentado a tentativa já consuma o delito, pois o tipo a equipara ao crime consumado. A evasão do art. 352 é exemplo clássico."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre o crime preterdoloso.", "alternativas": ["A) Admite tentativa, pois há dolo na conduta inicial.", "B) Não admite tentativa, pois a conduta que causa o resultado é culposa.", "C) Admite tentativa com redução de um terço.", "D) Não admite tentativa, pois não há dolo em nenhuma fase.", "E) Admite tentativa apenas quando o resultado é doloso."], "gabarito": "B", "comentario": "No preterdoloso há dolo na conduta inicial e culpa no resultado que de fato ocorre. Como a conduta seguinte é culposa, não há como interromper voluntariamente a execução, e por isso não há tentativa."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre desistência voluntária e arrependimento eficaz, assinale a alternativa correta.", "alternativas": ["A) Exigem que o agente tenha sido impedido pela polícia de continuar a execução.", "B) Ocorrendo o resultado, o agente fica isento de pena.", "C) Afastam a tipicidade do crime inicialmente pretendido, respondendo o agente apenas pelos atos já praticados.", "D) Aplicam-se somente ao crime de furto.", "E) Comunicam-se apenas ao autor que desistiu, nunca aos coautores."], "gabarito": "C", "comentario": "Ambos estão no art. 15 do CP e têm como efeito o afastamento da tipicidade pretendida. Não se exige intervenção policial, o resultado ocorrendo não isenta de pena, e a comunicação aos coautores é a regra."}
+  ],
+  "ofic": [],
+  "lei": []
+}

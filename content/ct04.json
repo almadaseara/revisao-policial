@@ -1,0 +1,697 @@
+{
+  "id": "ct04",
+  "titulo": "Compras, vendas, CMV, provisões, depreciação e baixa de bens",
+  "resumo": [
+    {
+      "titulo": "A. Compras e custo de aquisição",
+      "texto": [
+        "Mercadorias compradas são registradas pelo **custo de aquisição**: preço, fretes e outros custos necessários para trazer o bem ao local de venda, deduzidos os descontos comerciais e abatimentos obtidos. A compra a prazo gera fornecedores; a compra à vista reduz o caixa.",
+        "Há dois controles de estoque. No **inventário periódico**, a conta de estoque só é atualizada no fim do período, e o CMV é apurado pela fórmula. No **inventário permanente**, cada venda já baixa o custo do estoque no momento da saída."
+      ],
+      "itens": [
+        "Custo de aquisição inclui o [[preço]] e os fretes de compra.",
+        "Descontos e abatimentos obtidos na compra [[reduzem]] o custo.",
+        "No inventário periódico, o CMV é apurado pela [[fórmula]] de fechamento.",
+        "No inventário permanente, cada venda baixa o [[custo]] do estoque."
+      ],
+      "exemplo": "Compra a prazo de mercadoria por R$ 8.000: D Estoques 8.000 / C Fornecedores 8.000. O pagamento posterior é D Fornecedores / C Caixa.",
+      "atencao": "A compra a prazo não é despesa de compras no momento da operação. Ela entra no estoque e só vira custo quando a mercadoria é vendida."
+    },
+    {
+      "titulo": "B. Métodos de custo e ajuste ao valor realizável",
+      "texto": [
+        "O CPC 16 admite a mensuração do custo de estoques pelo PEPS (primeiro que entra, primeiro que sai) e pelo custo médio ponderado. O método UEPS não é admitido. A escolha afeta o CMV e o lucro, porque o mesmo estoque pode gerar custos de saída diferentes.",
+        "O estoque é apresentado pelo menor valor entre o custo e o valor realizável líquido. Quando o valor realizável for menor, a diferença é uma perda reconhecida no resultado, e o estoque é reduzido para esse valor."
+      ],
+      "itens": [
+        "PEPS e custo médio são métodos [[admitidos]] pelo CPC 16.",
+        "UEPS [[não é admitido]] para mensuração de estoques.",
+        "Estoque é apresentado pelo [[menor]] valor entre custo e valor realizável líquido.",
+        "A diferença de ajuste ao valor realizável é uma [[perda]] no resultado."
+      ],
+      "exemplo": "Duas compras: 100 unidades a R$ 10 e 100 unidades a R$ 12. Vendem-se 150 unidades. Pelo PEPS, o CMV é 100 x 10 + 50 x 12 = R$ 1.600. Pelo custo médio, o custo unitário é R$ 11, e o CMV é 150 x 11 = R$ 1.650.",
+      "atencao": "Mesmo estoque, dois métodos, dois CMVs. Se o enunciado não disser o método, não é possível calcular o CMV com precisão."
+    },
+    {
+      "titulo": "C. Vendas: receita líquida, CMV e tributos sobre vendas",
+      "texto": [
+        "A receita bruta é o valor das vendas. Dela se deduzem as devoluções, os abatimentos e os tributos incidentes sobre vendas, como ICMS, PIS/COFINS e ISS, para chegar à **receita líquida**. Só depois se subtrai o CMV para apurar o lucro bruto.",
+        "Na venda, há dois lançamentos: um pela receita, a débito de Clientes ou Caixa, e outro pelo custo, com baixa do estoque. O tributo sobre vendas é retido ou destacado como obrigação e deduzido da receita na DRE."
+      ],
+      "itens": [
+        "Receita líquida é a receita bruta menos as [[deduções]].",
+        "O CMV é subtraído da [[receita líquida]] para chegar ao lucro bruto.",
+        "Tributos sobre vendas são deduzidos da [[receita bruta]].",
+        "A venda gera lançamento de receita e de [[CMV]]."
+      ],
+      "exemplo": "Venda de R$ 1.000 com ICMS de 18% (alíquota hipotética) e custo de R$ 600: receita bruta R$ 1.000, deduções de R$ 180, receita líquida R$ 820 e lucro bruto de R$ 220.",
+      "atencao": "Tributo sobre vendas não é despesa operacional na DRE: é dedução da receita. O CMV não entra nas deduções da receita bruta. O IPI destacado na nota, em regra, não integra a receita bruta; se o enunciado o tratar como dedução, siga o enunciado (confira)."
+    },
+    {
+      "titulo": "D. Provisões e passivos contingentes (CPC 25)",
+      "texto": [
+        "Provisão é um passivo com prazo ou valor incertos. Ela é reconhecida quando há obrigação presente, saída de recursos provável e estimativa confiável do valor. Exemplo típico é a garantia de produtos vendidos, que gera provisão com despesa no período da venda.",
+        "Passivo contingente com saída de recursos apenas possível não é reconhecido como provisão, mas divulgado em nota. Ativo contingente não é reconhecido no balanço; é divulgado quando a entrada é provável. A perda estimada com créditos de liquidação duvidosa (PCLD) não é provisão do CPC 25, mas uma estimativa de perda: é registrada como despesa, com conta redutora de clientes."
+      ],
+      "itens": [
+        "Provisão exige obrigação [[presente]], saída provável e estimativa confiável.",
+        "Passivo contingente apenas possível é [[divulgado]] em nota, sem provisão.",
+        "Ativo contingente não é reconhecido no [[balanço]].",
+        "A perda estimada com clientes é [[conta redutora]] de clientes."
+      ],
+      "exemplo": "Vendas de R$ 200.000 com garantia estimada em 3%: provisão de R$ 6.000, com D Despesa de garantia / C Provisão para garantia, no período da venda.",
+      "atencao": "Possibilidade não é obrigação. O passivo contingente só possível não vira provisão, e o ativo contingente provável só se divulga."
+    },
+    {
+      "titulo": "E. Depreciação de bens do imobilizado (CPC 27)",
+      "texto": [
+        "Depreciação é a alocação sistemática do custo de um bem depreciável ao longo da vida útil. Pelo método linear, a quota anual é (custo - valor residual) / vida útil. A depreciação começa quando o bem está disponível para uso.",
+        "Terrenos não são depreciados, porque têm vida útil indefinida. Edifícios e máquinas são depreciados. A depreciação acumulada é conta retificadora do imobilizado, e o valor contábil líquido é o custo menos a depreciação acumulada."
+      ],
+      "itens": [
+        "A quota linear é (custo - [[valor residual]]) / vida útil.",
+        "Terrenos [[não são depreciados]].",
+        "Depreciação acumulada é conta [[retificadora]] do imobilizado.",
+        "O valor contábil líquido é o custo menos a [[depreciação acumulada]]."
+      ],
+      "exemplo": "Máquina de R$ 50.000, vida útil de 10 anos e valor residual de R$ 5.000: quota anual de R$ 4.500 e mensal de R$ 375. Após 3 anos, a depreciação acumulada é R$ 13.500 e o valor contábil líquido, R$ 36.500.",
+      "atencao": "Depreciação é alocação de custo, não redução de caixa. Terreno é a exceção mais cobrada: não se deprecia."
+    },
+    {
+      "titulo": "F. Baixa de bens: venda, sucata e perda",
+      "texto": [
+        "Na baixa de um bem, retira-se o custo do bem e sua depreciação acumulada. A diferença entre o valor recebido e o valor contábil líquido é ganho, se positiva, ou perda, se negativa, na alienação ou baixa.",
+        "Um bem totalmente depreciado tem valor contábil líquido zero, por isso qualquer valor recebido por ele é ganho integral."
+      ],
+      "itens": [
+        "A baixa retira o [[custo]] e a depreciação acumulada.",
+        "Valor recebido maior que o contábil líquido gera [[ganho]].",
+        "Valor recebido menor que o contábil líquido gera [[perda]].",
+        "Bem totalmente depreciado tem valor contábil líquido de [[zero]]."
+      ],
+      "exemplo": "Máquina de custo R$ 50.000, depreciação acumulada de R$ 13.500 e valor contábil líquido de R$ 36.500, vendida por R$ 30.000: perda de R$ 6.500. Lançamento: D Caixa 30.000, D Depreciação acumulada 13.500, D Perda na alienação 6.500 / C Máquinas 50.000.",
+      "atencao": "O lançamento precisa fechar: a soma dos débitos iguala 50.000, que é o custo baixado."
+    },
+    {
+      "titulo": "G. Estoque no ajuste ao valor realizável",
+      "texto": [
+        "Estoques com perda de valor, como produtos obsoletos ou danificados, são ajustados ao valor realizável líquido. Esse ajuste é reconhecido como perda no período em que a redução de valor ocorre.",
+        "O valor realizável líquido é o preço de venda estimado menos os custos para concluir e vender. O ajuste não é provisão de garantia, nem depreciação."
+      ],
+      "itens": [
+        "Ajuste de estoque é reconhecido como [[perda]] no período.",
+        "Valor realizável líquido é o preço de venda estimado menos os [[custos]] para vender.",
+        "O ajuste de estoque [[não é]] depreciação."
+      ],
+      "exemplo": "Estoque com custo de R$ 5.000 e valor realizável líquido de R$ 4.200: o estoque é apresentado por R$ 4.200, com perda de R$ 800.",
+      "atencao": "Estoque apresentado por valor maior que o custo é erro. A regra é o menor valor."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Métodos de custo de estoques",
+      "cor": "azul",
+      "linhas": [
+        "PEPS: saem os [[custos mais antigos]]",
+        "Custo médio ponderado: custo [[médio]] unitário",
+        "UEPS: [[não é admitido]] pelo CPC 16"
+      ],
+      "caiEmProva": "Calcular o CMV pelo PEPS e pelo custo médio para o mesmo conjunto de compras."
+    },
+    {
+      "titulo": "Fórmula do CMV",
+      "cor": "verde",
+      "linhas": [
+        "CMV = [[estoque inicial]] + compras - estoque final",
+        "Compras líquidas: compras + fretes - [[devoluções e descontos]]",
+        "Lucro bruto = receita líquida - [[CMV]]"
+      ],
+      "caiEmProva": "Calcular o CMV com dados de inventário periódico."
+    },
+    {
+      "titulo": "Tributos sobre vendas na DRE",
+      "cor": "roxo",
+      "linhas": [
+        "Receita bruta - [[deduções]] = receita líquida",
+        "Deduções: devoluções, abatimentos e [[tributos sobre vendas]]",
+        "CMV não é [[dedução]] da receita bruta"
+      ],
+      "caiEmProva": "Calcular a receita líquida com devoluções e ICMS destacado."
+    },
+    {
+      "titulo": "Provisão x passivo contingente x ativo contingente",
+      "cor": "laranja",
+      "linhas": [
+        "Provisão: obrigação [[presente]], saída provável, estimativa confiável",
+        "Passivo contingente só possível: [[divulgado]] em nota",
+        "Ativo contingente: [[não reconhecido]] no balanço"
+      ],
+      "caiEmProva": "Distinguir provisão de passivo possível e ativo contingente."
+    },
+    {
+      "titulo": "Depreciação linear",
+      "cor": "vermelho",
+      "linhas": [
+        "Quota anual = (custo - [[valor residual]]) / vida útil",
+        "Quota mensal = quota anual / [[12]]",
+        "Terreno: [[não se deprecia]]"
+      ],
+      "caiEmProva": "Calcular a quota mensal e o valor contábil líquido após certo número de anos."
+    },
+    {
+      "titulo": "Valor contábil líquido e baixa",
+      "cor": "azul",
+      "linhas": [
+        "VCL = custo - [[depreciação acumulada]]",
+        "Valor recebido > VCL: [[ganho]]",
+        "Valor recebido < VCL: [[perda]]"
+      ],
+      "caiEmProva": "Identificar ganho ou perda na venda de um bem depreciado."
+    },
+    {
+      "titulo": "Lançamento de baixa",
+      "cor": "verde",
+      "linhas": [
+        "D Caixa (valor recebido)",
+        "D Depreciação acumulada",
+        "D Perda (se houver) / C [[custo do bem]]"
+      ],
+      "caiEmProva": "Completar um lançamento de baixa fechando débitos e créditos."
+    },
+    {
+      "titulo": "Estoque: custo x valor realizável",
+      "cor": "laranja",
+      "linhas": [
+        "Apresentação: [[menor]] entre custo e VRL",
+        "VRL = preço de venda estimado - custos para [[vender]]",
+        "Ajuste de estoque é [[perda]], não depreciação"
+      ],
+      "caiEmProva": "Calcular a perda de estoque quando o valor realizável cai abaixo do custo."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Custo de aquisição de estoques",
+      "banca": "Cebraspe",
+      "como": "Frete de compra integra o custo; descontos obtidos reduzem o custo. A pegadinha é tratar o frete como despesa operacional."
+    },
+    {
+      "ponto": "Métodos PEPS e custo médio",
+      "banca": "Cebraspe",
+      "como": "Cobra-se o cálculo do CMV pelos dois métodos. Afirmar que o UEPS é admitido pelo CPC 16 é item errado."
+    },
+    {
+      "ponto": "Inventário periódico x permanente",
+      "banca": "Cebraspe",
+      "como": "No periódico, o CMV sai da fórmula de fechamento; no permanente, a baixa ocorre a cada venda."
+    },
+    {
+      "ponto": "Ajuste ao valor realizável líquido",
+      "banca": "Cebraspe",
+      "como": "Estoque apresentado pelo menor valor entre custo e VRL. A banca troca 'menor' por 'maior'."
+    },
+    {
+      "ponto": "Receita líquida e CMV",
+      "banca": "Cebraspe",
+      "como": "Tributos sobre vendas e devoluções são deduções da receita bruta. O CMV não é dedução."
+    },
+    {
+      "ponto": "Provisão de garantia",
+      "banca": "Cebraspe",
+      "como": "Reconhecida no período da venda, com despesa e provisão. A pegadinha é esperar o pedido de garantia."
+    },
+    {
+      "ponto": "Passivo contingente e ativo contingente",
+      "banca": "Cebraspe",
+      "como": "Passivo só possível é divulgado, não provisionado; ativo contingente não é reconhecido no balanço."
+    },
+    {
+      "ponto": "Depreciação linear",
+      "banca": "Cebraspe",
+      "como": "Quota calculada sobre custo menos valor residual. A banca oferece a quota sem descontar o residual."
+    },
+    {
+      "ponto": "Terrenos e intangível de vida indefinida",
+      "banca": "Cebraspe",
+      "como": "Terreno não é depreciado. Intangível de vida útil indefinida não é amortizado."
+    },
+    {
+      "ponto": "Ganho ou perda na baixa",
+      "banca": "Cebraspe",
+      "como": "Compara-se o valor recebido com o valor contábil líquido, e não com o custo original."
+    },
+    {
+      "ponto": "Lançamento de baixa de bem",
+      "banca": "Cebraspe",
+      "como": "O débito de depreciação acumulada e a perda devem fechar o custo baixado. Item com saldo desbalanceado é errado."
+    },
+    {
+      "ponto": "Bem totalmente depreciado",
+      "banca": "Cebraspe",
+      "como": "Valor contábil líquido zero; o valor recebido é ganho integral. A pegadinha é tratar como perda."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O custo de aquisição de mercadoria inclui…",
+      "v": "Preço e fretes de compra; descontos obtidos são deduzidos."
+    },
+    {
+      "f": "Compra a prazo de mercadoria gera…",
+      "v": "D Estoques / C Fornecedores, sem despesa no momento da compra."
+    },
+    {
+      "f": "No inventário periódico, o CMV é apurado por…",
+      "v": "Estoque inicial + compras - estoque final."
+    },
+    {
+      "f": "No inventário permanente, quando o custo é baixado?",
+      "v": "A cada venda, no momento da saída."
+    },
+    {
+      "f": "Qual método o CPC 16 não admite para estoques?",
+      "v": "UEPS (último que entra, primeiro que sai)."
+    },
+    {
+      "f": "PEPS no exemplo de 100 un a R$ 10 e 100 un a R$ 12, saindo 150?",
+      "v": "R$ 1.600 de CMV."
+    },
+    {
+      "f": "Custo médio no mesmo exemplo: CMV?",
+      "v": "R$ 1.650, com custo médio unitário de R$ 11."
+    },
+    {
+      "f": "Estoque é apresentado por qual valor?",
+      "v": "O menor entre custo e valor realizável líquido."
+    },
+    {
+      "f": "Ajuste de estoque ao valor realizável gera…",
+      "v": "Perda no resultado do período."
+    },
+    {
+      "f": "Receita líquida é…",
+      "v": "Receita bruta menos devoluções, abatimentos e tributos sobre vendas."
+    },
+    {
+      "f": "CMV é deduzido de qual valor para chegar ao lucro bruto?",
+      "v": "Da receita líquida."
+    },
+    {
+      "f": "ICMS de 18% sobre venda de R$ 1.000 (hipotético): dedução?",
+      "v": "R$ 180, reduzindo a receita líquida para R$ 820."
+    },
+    {
+      "f": "Provisão exige quais três elementos?",
+      "v": "Obrigação presente, saída provável e estimativa confiável."
+    },
+    {
+      "f": "Passivo contingente só possível é…",
+      "v": "Divulgado em nota, não provisionado."
+    },
+    {
+      "f": "Ativo contingente é reconhecido no balanço?",
+      "v": "Não; é divulgado quando a entrada é provável."
+    },
+    {
+      "f": "Garantia de produto, estimada em 3% sobre R$ 200.000?",
+      "v": "Provisão de R$ 6.000, com despesa no período da venda."
+    },
+    {
+      "f": "Perda estimada com clientes reduz…",
+      "v": "A conta de clientes, como conta redutora."
+    },
+    {
+      "f": "Quota linear de depreciação é…",
+      "v": "(Custo - valor residual) / vida útil."
+    },
+    {
+      "f": "Máquina de R$ 50.000, residual de R$ 5.000, vida de 10 anos: quota anual?",
+      "v": "R$ 4.500, ou R$ 375 por mês."
+    },
+    {
+      "f": "Terreno é depreciado?",
+      "v": "Não, porque tem vida útil indefinida."
+    },
+    {
+      "f": "Depreciação acumulada é conta…",
+      "v": "Retificadora do ativo imobilizado."
+    },
+    {
+      "f": "Valor contábil líquido é…",
+      "v": "Custo menos depreciação acumulada."
+    },
+    {
+      "f": "Na baixa de um bem, retira-se…",
+      "v": "O custo e a depreciação acumulada do bem."
+    },
+    {
+      "f": "Valor recebido maior que o VCL gera…",
+      "v": "Ganho na baixa."
+    },
+    {
+      "f": "Valor recebido menor que o VCL gera…",
+      "v": "Perda na baixa."
+    },
+    {
+      "f": "Bem totalmente depreciado vendido por R$ 500 gera…",
+      "v": "Ganho de R$ 500, pois o VCL é zero."
+    },
+    {
+      "f": "Máquina de custo R$ 50.000, depreciação de R$ 13.500, vendida por R$ 30.000: perda?",
+      "v": "R$ 6.500."
+    },
+    {
+      "f": "Vida útil e valor residual aparecem em qual fórmula?",
+      "v": "Quota de depreciação linear."
+    },
+    {
+      "f": "Venda de mercadoria com custo de R$ 600 lança…",
+      "v": "D CMV 600 / C Estoques 600, além da receita."
+    },
+    {
+      "f": "Valor realizável líquido é…",
+      "v": "Preço de venda estimado menos os custos para concluir e vender."
+    },
+    {
+      "f": "Ajuste de estoque é…",
+      "v": "Perda, não depreciação."
+    },
+    {
+      "f": "Estoque com custo de R$ 5.000 e VRL de R$ 4.200?",
+      "v": "Apresentado por R$ 4.200, com perda de R$ 800."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o custo de estoques. I. O custo de aquisição inclui o preço de compra e os fretes necessários para trazer o bem ao local de venda. II. Pelo CPC 16, o método UEPS é admitido para mensurar estoques. III. Pelo PEPS, o custo de saída reflete os custos mais antigos. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e III.",
+        "C) Apenas II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque o CPC 16 não admite o UEPS para mensurar estoques."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa, pelo inventário periódico, tem estoque inicial de R$ 3.000, compras de R$ 8.000 e estoque final de R$ 2.500. Assinale a opção correta quanto ao CMV.",
+      "alternativas": [
+        "A) R$ 3.000.",
+        "B) R$ 5.500.",
+        "C) R$ 7.500.",
+        "D) R$ 8.000.",
+        "E) R$ 8.500."
+      ],
+      "gabarito": "E",
+      "comentario": "CMV = estoque inicial + compras - estoque final = 3.000 + 8.000 - 2.500 = R$ 8.500."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Foram comprados 100 unidades a R$ 10 e 100 unidades a R$ 12. Vendem-se 150 unidades. Assinale a opção que indica, respectivamente, o CMV pelo PEPS e pelo custo médio ponderado.",
+      "alternativas": [
+        "A) R$ 1.500 e R$ 1.650.",
+        "B) R$ 1.650 e R$ 1.600.",
+        "C) R$ 1.600 e R$ 1.650.",
+        "D) R$ 1.600 e R$ 1.800.",
+        "E) R$ 1.200 e R$ 1.650."
+      ],
+      "gabarito": "C",
+      "comentario": "Pelo PEPS, 100 x 10 + 50 x 12 = R$ 1.600. Pelo custo médio, o unitário é R$ 2.200 / 200 = R$ 11, e 150 x 11 = R$ 1.650."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um estoque tem custo de R$ 5.000 e valor realizável líquido de R$ 4.200. Assinale a opção correta quanto à apresentação no balanço.",
+      "alternativas": [
+        "A) Apresenta-se por R$ 4.200, com perda de R$ 800 no resultado.",
+        "B) Apresenta-se por R$ 5.000, com perda de R$ 800 no resultado.",
+        "C) Apresenta-se por R$ 4.200, sem reconhecimento de perda.",
+        "D) Mantém-se por R$ 5.000, sem ajuste.",
+        "E) Apresenta-se pela média de R$ 4.600."
+      ],
+      "gabarito": "A",
+      "comentario": "O estoque é apresentado pelo menor valor entre custo e valor realizável líquido. A diferença de R$ 800 é perda reconhecida no resultado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa vende mercadoria por R$ 1.000, com ICMS de 18% destacado (alíquota hipotética), e o custo da mercadoria vendida é de R$ 600. Assinale a opção correta.",
+      "alternativas": [
+        "A) Receita líquida de R$ 1.000 e CMV de R$ 600.",
+        "B) Receita líquida de R$ 820 e CMV de R$ 1.000.",
+        "C) Receita bruta de R$ 820.",
+        "D) Receita líquida de R$ 820, com ICMS de R$ 180 deduzido da receita bruta, e CMV de R$ 600.",
+        "E) Lucro bruto de R$ 400."
+      ],
+      "gabarito": "D",
+      "comentario": "O ICMS de R$ 180 é dedução da receita bruta de R$ 1.000, resultando em receita líquida de R$ 820. Com CMV de R$ 600, o lucro bruto é de R$ 220."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a apuração da receita líquida. I. A receita líquida é a receita bruta menos as deduções, como devoluções e tributos sobre vendas. II. Devoluções de vendas são deduções da receita bruta. III. O CMV é deduzido da receita bruta para apurar a receita líquida. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos. O item III está errado: o CMV é subtraído da receita líquida para chegar ao lucro bruto, e não entra nas deduções."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa vende produtos com garantia de dois anos e estima o custo da garantia em 3% sobre vendas de R$ 200.000. Assinale a opção correta.",
+      "alternativas": [
+        "A) Não há provisão, pois o custo é incerto.",
+        "B) Provisão de R$ 3.000.",
+        "C) Provisão de R$ 6.000, com despesa no período da venda.",
+        "D) Provisão de R$ 6.000, com receita no período da venda.",
+        "E) A provisão só se reconhece quando o cliente reclamar."
+      ],
+      "gabarito": "C",
+      "comentario": "3% de R$ 200.000 são R$ 6.000. Pelo CPC 25, a obrigação de garantia gera provisão e despesa no período da venda, sem esperar a reclamação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre provisões e passivos contingentes. I. Provisão exige obrigação presente, saída de recursos provável e estimativa confiável. II. Passivo contingente cuja saída de recursos é apenas possível é divulgado em nota, não reconhecido como provisão. III. Ativo contingente é reconhecido no balanço assim que a entrada se torna provável. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas III.",
+        "C) Apenas I e III.",
+        "D) Apenas II e III.",
+        "E) Apenas I e II."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e II estão certos. O item III está errado: o ativo contingente não é reconhecido no balanço, apenas divulgado quando a entrada é provável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma máquina custa R$ 50.000, tem valor residual de R$ 5.000 e vida útil de 10 anos, com depreciação linear. Assinale a opção que indica a quota mensal de depreciação.",
+      "alternativas": [
+        "A) R$ 375.",
+        "B) R$ 450.",
+        "C) R$ 500.",
+        "D) R$ 4.500.",
+        "E) R$ 1.000."
+      ],
+      "gabarito": "A",
+      "comentario": "A quota anual é (50.000 - 5.000) / 10 = R$ 4.500, e a mensal é R$ 4.500 / 12 = R$ 375. O valor de R$ 4.500 é a quota anual, não a mensal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma máquina de custo R$ 50.000, valor residual de R$ 5.000 e vida útil de 10 anos, com depreciação linear, tem após 3 anos de uso a seguinte depreciação acumulada e valor contábil líquido:",
+      "alternativas": [
+        "A) Acumulada de R$ 15.000 e VCL de R$ 35.000.",
+        "B) Acumulada de R$ 13.500 e VCL de R$ 40.000.",
+        "C) Acumulada de R$ 4.500 e VCL de R$ 45.500.",
+        "D) Acumulada de R$ 13.500 e VCL de R$ 36.500.",
+        "E) Acumulada de R$ 12.500 e VCL de R$ 37.500."
+      ],
+      "gabarito": "D",
+      "comentario": "A depreciação acumulada é 3 x R$ 4.500 = R$ 13.500, e o VCL é R$ 50.000 - R$ 13.500 = R$ 36.500."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre bens do ativo. I. Terrenos não são depreciados. II. Edifícios são depreciados conforme a vida útil. III. Intangível com vida útil indefinida é amortizado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos. O item III está errado: o intangível de vida útil indefinida não é amortizado, mas testado quanto a perda por redução ao valor recuperável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma máquina tem valor contábil líquido de R$ 36.500 e é vendida por R$ 30.000 à vista. Assinale a opção correta quanto ao resultado da baixa.",
+      "alternativas": [
+        "A) Ganho de R$ 6.500.",
+        "B) Perda de R$ 30.000.",
+        "C) Perda de R$ 6.500.",
+        "D) Ganho de R$ 36.500.",
+        "E) Perda de R$ 13.500."
+      ],
+      "gabarito": "C",
+      "comentario": "Como o valor recebido (R$ 30.000) é menor que o VCL (R$ 36.500), a diferença de R$ 6.500 é perda na alienação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na baixa, por venda à vista por R$ 30.000, de uma máquina de custo R$ 50.000 e depreciação acumulada de R$ 13.500, assinale o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 30.000 / C Máquinas 30.000.",
+        "B) D Caixa 30.000, D Depreciação acumulada 13.500 / C Máquinas 43.500.",
+        "C) D Caixa 50.000 / C Máquinas 50.000.",
+        "D) D Caixa 30.000, D Depreciação acumulada 13.500, D Perda na alienação 6.500 / C Máquinas 50.000.",
+        "E) D Máquinas 50.000 / C Caixa 30.000, C Depreciação acumulada 13.500, C Ganho 6.500."
+      ],
+      "gabarito": "D",
+      "comentario": "Os débitos somam R$ 50.000 (30.000 + 13.500 + 6.500), igual ao crédito de R$ 50.000 em Máquinas. A opção E inverte a baixa e registra ganho onde há perda."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre estoques e o CPC 16. I. PEPS e custo médio ponderado são métodos admitidos. II. O UEPS é admitido para fins de apresentação. III. O estoque é ajustado ao valor realizável líquido quando este for menor que o custo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e III.",
+        "B) Apenas II.",
+        "C) Apenas I e II.",
+        "D) I, II e III.",
+        "E) Apenas III."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque o UEPS não é admitido pelo CPC 16."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa vende mercadorias por R$ 10.000, com devoluções de R$ 500 e ICMS de 18% sobre a venda bruta (alíquota hipotética). Assinale a opção que indica a receita líquida.",
+      "alternativas": [
+        "A) R$ 9.500.",
+        "B) R$ 8.200.",
+        "C) R$ 7.500.",
+        "D) R$ 7.700.",
+        "E) R$ 10.000."
+      ],
+      "gabarito": "D",
+      "comentario": "A receita líquida é 10.000 - 500 - 1.800 = R$ 7.700, pois devoluções e tributos sobre vendas são deduções da receita bruta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa adquire terreno de R$ 100.000 e edifício de R$ 200.000, com vida útil de 25 anos e sem valor residual para o edifício. Assinale a opção que indica a depreciação anual.",
+      "alternativas": [
+        "A) R$ 12.000.",
+        "B) R$ 8.000.",
+        "C) R$ 4.000.",
+        "D) R$ 300.000.",
+        "E) R$ 11.000."
+      ],
+      "gabarito": "B",
+      "comentario": "O terreno não é depreciado. A depreciação anual do edifício é R$ 200.000 / 25 = R$ 8.000."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem clientes de R$ 50.000 e estima perda de 2% com créditos de liquidação duvidosa. Assinale a opção correta.",
+      "alternativas": [
+        "A) Clientes de R$ 50.000 e receita de R$ 1.000.",
+        "B) Clientes de R$ 48.000 e despesa de R$ 2.000.",
+        "C) Clientes de R$ 49.000 e receita de R$ 1.000.",
+        "D) Clientes de R$ 51.000 e receita de R$ 1.000.",
+        "E) Clientes líquidos de R$ 49.000 e despesa de R$ 1.000."
+      ],
+      "gabarito": "E",
+      "comentario": "A perda de 2% de R$ 50.000 é R$ 1.000, reconhecida como despesa, com conta redutora de clientes. O saldo líquido é R$ 49.000."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa compra mercadoria a prazo, por R$ 8.000, de fornecedor. Assinale o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 8.000 / C Compras 8.000.",
+        "B) D Estoques 8.000 / C Caixa 8.000.",
+        "C) D Estoques 8.000 / C Fornecedores 8.000.",
+        "D) D Fornecedores 8.000 / C Estoques 8.000.",
+        "E) D Despesa de compras 8.000 / C Caixa 8.000."
+      ],
+      "gabarito": "C",
+      "comentario": "A mercadoria entra no estoque e o fornecedor é creditado, pois a compra é a prazo. Não há caixa nem despesa no momento da compra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma máquina totalmente depreciada, com custo de R$ 10.000 e depreciação acumulada de R$ 10.000, é vendida por R$ 500. Assinale a opção correta quanto ao resultado.",
+      "alternativas": [
+        "A) Perda de R$ 10.000.",
+        "B) Perda de R$ 500.",
+        "C) Ganho de R$ 500.",
+        "D) Ganho de R$ 10.000.",
+        "E) Nenhum efeito no resultado."
+      ],
+      "gabarito": "C",
+      "comentario": "O VCL é zero. Como o valor recebido de R$ 500 é maior que zero, a diferença é ganho na alienação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a compra de mercadorias. I. O frete pago na compra integra o custo de aquisição. II. Descontos comerciais e abatimentos obtidos na compra reduzem o custo de aquisição. III. A depreciação é saída de caixa do período. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) Apenas I e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos. O item III está errado: a depreciação aloca o custo do bem e não representa saída de caixa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem receita de vendas de R$ 20.000, CMV de R$ 12.000 e despesas administrativas de R$ 3.000. Assinale a opção que indica o lucro bruto.",
+      "alternativas": [
+        "A) R$ 3.000.",
+        "B) R$ 5.000.",
+        "C) R$ 7.400.",
+        "D) R$ 8.000.",
+        "E) R$ 20.000."
+      ],
+      "gabarito": "D",
+      "comentario": "O lucro bruto é receita menos CMV: R$ 20.000 - R$ 12.000 = R$ 8.000. As despesas administrativas são posteriores ao lucro bruto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa vende 100 unidades a R$ 30 cada, com custo de R$ 15 por unidade e ICMS de 18% sobre o preço (alíquota hipotética). Assinale a opção que indica o lucro bruto.",
+      "alternativas": [
+        "A) R$ 1.500.",
+        "B) R$ 2.460.",
+        "C) R$ 960.",
+        "D) R$ 540.",
+        "E) R$ 1.000."
+      ],
+      "gabarito": "C",
+      "comentario": "A receita bruta é R$ 3.000, o ICMS é R$ 540 e a receita líquida é R$ 2.460. Com CMV de R$ 1.500, o lucro bruto é R$ 960."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

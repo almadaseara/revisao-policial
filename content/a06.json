@@ -1,0 +1,768 @@
+{
+  "id": "a06",
+  "titulo": "Responsabilidade civil do Estado",
+  "resumo": [
+    {
+      "titulo": "A. Evolução das teorias e fundamento constitucional",
+      "texto": [
+        "A responsabilidade do Estado passou da irresponsabilidade para a culpa civil (atos de gestão), depois para a culpa administrativa, conhecida como falta do serviço (o serviço não funcionou, funcionou mal ou atrasou), e chegou ao risco administrativo e, em casos excepcionais, ao risco integral.",
+        "A regra brasileira está no art. 37, §6º, da CF: responsabilidade **objetiva**, pela teoria do **risco administrativo**. Basta provar conduta, dano e nexo causal. A culpa do agente não precisa ser demonstrada pela vítima."
+      ],
+      "lei": "CF, art. 37, §6º.",
+      "itens": [
+        "Regra: responsabilidade [[objetiva]], pela teoria do risco administrativo.",
+        "Elementos: [[conduta, dano e nexo causal]].",
+        "Alcança pessoas de direito público e de direito privado [[prestadoras de serviço público]].",
+        "A estatal exploradora de atividade econômica responde como [[empresa privada]]."
+      ],
+      "exemplo": "Viatura de polícia, em serviço, causa dano a pedestre: o Estado responde pela conduta, pelo dano e pelo nexo, sem que a vítima prove culpa do motorista.",
+      "juris": [],
+      "atencao": "Concessionária responde objetivamente também perante terceiro que não é usuário do serviço."
+    },
+    {
+      "titulo": "B. Risco administrativo, risco integral e excludentes",
+      "texto": [
+        "No **risco administrativo**, admitem-se excludentes que rompem o nexo causal: **culpa exclusiva da vítima**, **caso fortuito ou força maior** e **fato exclusivo de terceiro**. A culpa concorrente da vítima não exclui a responsabilidade; apenas **reduz** a indenização.",
+        "No **risco integral**, não há excludentes. Aplica-se em hipóteses excepcionais, como o dano nuclear (CF, art. 21, XXIII, d), o dano ambiental e os atentados terroristas e atos de guerra contra aeronaves brasileiras. Confira as leis específicas sobre aeronaves (Leis 10.309/2001 e 10.744/2003) antes de citá-las."
+      ],
+      "lei": "CF, art. 37, §6º.",
+      "itens": [
+        "Excludentes no risco administrativo: [[culpa exclusiva da vítima]], caso fortuito ou força maior, fato de terceiro.",
+        "A culpa [[concorrente]] da vítima apenas reduz a indenização.",
+        "No risco integral, não há [[excludentes]].",
+        "Dano nuclear é hipótese de [[risco integral]]."
+      ],
+      "exemplo": "Dano sofrido por quem deu causa exclusiva a ele: culpa exclusiva da vítima, excludente que afasta o dever de indenizar.",
+      "juris": [],
+      "atencao": "Risco administrativo admite excludentes; risco integral não. Não confunda com culpa concorrente, que só reduz a indenização."
+    },
+    {
+      "titulo": "C. Omissão do Estado e dever específico",
+      "texto": [
+        "Na omissão, a doutrina clássica aplica responsabilidade **subjetiva**, pela culpa do serviço. Quando há **omissão específica**, ou seja, um dever individualizado de agir que o Estado descumpre, o STF tem aplicado a responsabilidade objetiva.",
+        "Caso típico cobrado: o detento morto por outro preso. O Estado responde quando descumpre o dever específico de proteção do art. 5º, XLIX, da CF (Tema 592). Ele se exime se provar que a morte não podia ser evitada, como a morte natural súbita."
+      ],
+      "lei": "CF, art. 5º, XLIX.",
+      "itens": [
+        "Omissão específica: [[dever individualizado]] de agir que o Estado descumpre.",
+        "Morte de detento: o Estado responde ao [[descumprir o dever específico de proteção]] (Tema 592).",
+        "O Estado se exime se provar que a morte [[não podia ser evitada]].",
+        "Condições degradantes de encarceramento podem gerar [[dano moral]] (Tema 365; confira)."
+      ],
+      "exemplo": "Detento morto por outro preso na cela, com vigilância falha: o Estado responde, salvo prova de que a morte não podia ser evitada.",
+      "juris": [
+        {
+          "t": "STF, Tema 592 (RE 841.526): em caso de inobservância do dever específico de proteção previsto no art. 5º, XLIX, da Constituição Federal, o Estado é responsável pela morte de detento.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O Tema 365, sobre dano moral por condições degradantes, deve ser conferido no site do STF antes de citar o número."
+    },
+    {
+      "titulo": "D. Foragidos e crimes praticados após a fuga",
+      "texto": [
+        "Em regra, o Estado não responde pelo crime praticado por pessoa foragida do sistema prisional. Só há responsabilidade quando se demonstra **nexo causal direto** entre o momento da fuga e a conduta praticada (Tema 362).",
+        "Fuga seguida de crime logo em seguida tem nexo direto. Crime meses depois, em outra cidade, em regra afasta a responsabilidade."
+      ],
+      "lei": "CF, art. 5º, XLIX, e art. 37, §6º.",
+      "itens": [
+        "Crime de foragido: exige [[nexo causal direto]] entre a fuga e o crime.",
+        "Crime meses depois, longe do presídio: em regra, o Estado [[não responde]].",
+        "A responsabilidade objetiva, nesse caso, depende de [[demonstração do nexo]]."
+      ],
+      "exemplo": "Preso foge e, oito meses depois, em outra cidade, comete latrocínio: em regra, o Estado não responde.",
+      "juris": [
+        {
+          "t": "STF, Tema 362 (RE 608.880): não se caracteriza a responsabilidade civil objetiva do Estado por danos decorrentes de crime praticado por pessoa foragida do sistema prisional, quando não demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não confunda a regra do foragido com a do detento morto (Tema 592). Aqui falta o nexo direto."
+    },
+    {
+      "titulo": "E. Operações policiais e ônus da prova",
+      "texto": [
+        "Em operações de segurança pública, o Estado responde na esfera cível por morte ou ferimento, pela teoria do risco administrativo (Tema 1.237). O ônus de provar eventuais excludentes é do ente federativo.",
+        "A perícia inconclusiva sobre a origem do disparo fatal não basta, por si só, para afastar a responsabilidade civil, pois é apenas elemento indiciário."
+      ],
+      "lei": "CF, art. 37, §6º.",
+      "itens": [
+        "Operação policial: responsabilidade pelo risco [[administrativo]].",
+        "O ônus de provar excludentes é do [[ente federativo]].",
+        "Perícia inconclusiva não afasta, [[por si só]], a responsabilidade.",
+        "A responsabilidade é na [[esfera cível]]."
+      ],
+      "exemplo": "Bala perdida em operação mata morador, e a perícia não identifica a arma: o Estado responde, salvo prova de excludente.",
+      "juris": [
+        {
+          "t": "STF, Tema 1.237 (ARE 1.385.315): o Estado é responsável, na esfera cível, por morte ou ferimento decorrente de operações de segurança pública, nos termos da teoria do risco administrativo; é ônus do ente federativo demonstrar excludentes; a perícia inconclusiva não é suficiente, por si só, para afastar a responsabilidade.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Perícia inconclusiva é indício, não prova de excludente. Quem precisa provar é o Estado."
+    },
+    {
+      "titulo": "F. Dupla garantia, regresso e cartórios",
+      "texto": [
+        "Pela **dupla garantia** (Tema 940), a vítima de dano causado por agente público no exercício da função deve acionar o **Estado** ou a pessoa jurídica prestadora do serviço. O agente é parte ilegítima. O Estado tem **direito de regresso** contra o agente, nos casos de dolo ou culpa.",
+        "O Estado responde objetivamente pelos atos de tabeliães e registradores que causem dano a terceiros (Tema 777). O regresso contra o responsável, em caso de dolo ou culpa, é obrigatório, sob pena de improbidade administrativa."
+      ],
+      "lei": "CF, art. 37, §6º.",
+      "itens": [
+        "A ação por dano de agente público é proposta contra o [[Estado]], e o agente é parte [[ilegítima]].",
+        "O regresso contra o agente exige [[dolo ou culpa]].",
+        "Cartórios: o Estado responde [[objetivamente]].",
+        "No caso dos cartórios, o regresso é [[obrigatório]]."
+      ],
+      "exemplo": "Vítima de agressão por policial em serviço ajuíza ação só contra o policial: o juiz reconhece a ilegitimidade passiva dele.",
+      "juris": [
+        {
+          "t": "STF, Tema 940 (RE 1.027.633): a ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Tema 777 (RE 842.846): o Estado responde, objetivamente, pelos atos dos tabeliães e registradores oficiais que causem dano a terceiros, assegurado o direito de regresso contra o responsável, nos casos de dolo ou culpa.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Regresso é obrigatório nos cartórios, não facultativo. Não cobrar pode configurar improbidade."
+    },
+    {
+      "titulo": "G. Erro judiciário, atos legislativos e prescrição",
+      "texto": [
+        "O Estado indenizará o condenado por erro judiciário, assim como quem ficar preso além do tempo fixado na sentença (CF, art. 5º, LXXV). Atos legislativos, em regra, não geram indenização, salvo quando a lei é declarada inconstitucional ou tem efeitos concretos.",
+        "A pretensão contra a Fazenda Pública prescreve em **5 anos**, pelo Decreto 20.910/1932, segundo o STJ. Confira o prazo e o termo inicial no site do STJ antes de responder."
+      ],
+      "lei": "CF, art. 5º, LXXV.",
+      "itens": [
+        "Erro judiciário: [[indenização]] ao condenado (art. 5º, LXXV).",
+        "Preso além do tempo fixado na sentença: [[indenização]].",
+        "Atos legislativos: em regra, [[não geram indenização]].",
+        "Prescrição contra a Fazenda: [[5 anos]]."
+      ],
+      "exemplo": "Preso cumpre dois meses além da pena por falha da vara de execução: tem direito à indenização.",
+      "juris": [],
+      "atencao": "Lei declarada inconstitucional e lei de efeitos concretos são as exceções aos atos legislativos."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Evolução da responsabilidade do Estado",
+      "cor": "azul",
+      "linhas": [
+        "Irresponsabilidade",
+        "Culpa civil (atos de gestão)",
+        "Culpa administrativa (falta do serviço)",
+        "Risco administrativo: [[objetiva]], com excludentes",
+        "Risco integral: [[objetiva]], sem excludentes"
+      ],
+      "caiEmProva": "A regra no Brasil é o risco administrativo (art. 37, §6º)."
+    },
+    {
+      "titulo": "Risco administrativo × integral",
+      "cor": "vermelho",
+      "linhas": [
+        "Administrativo: [[regra]] no Brasil",
+        "Integral: [[exceção]]",
+        "Administrativo: [[admite]] excludentes",
+        "Integral: [[não admite]] excludentes",
+        "Integral: dano nuclear e dano ambiental (confira)"
+      ],
+      "caiEmProva": "Excludentes existem no risco administrativo, não no integral."
+    },
+    {
+      "titulo": "Excludentes e atenuante",
+      "cor": "verde",
+      "linhas": [
+        "Culpa exclusiva da vítima: [[exclui]]",
+        "Caso fortuito ou força maior: [[exclui]]",
+        "Fato exclusivo de terceiro: [[exclui]]",
+        "Culpa concorrente da vítima: [[reduz]] a indenização",
+        "Operações policiais: ônus de provar excludentes é do [[Estado]] (Tema 1.237)"
+      ],
+      "caiEmProva": "Culpa concorrente reduz; a exclusiva afasta o dever de indenizar."
+    },
+    {
+      "titulo": "Omissão: subjetiva ou objetiva",
+      "cor": "roxo",
+      "linhas": [
+        "Regra clássica: culpa do serviço (subjetiva)",
+        "Omissão específica: [[objetiva]], segundo o STF",
+        "Dever individualizado de agir: caracteriza a [[omissão específica]]",
+        "Detento morto: Tema 592"
+      ],
+      "caiEmProva": "Dever individualizado de agir é o que caracteriza a omissão específica."
+    },
+    {
+      "titulo": "Presos e foragidos",
+      "cor": "laranja",
+      "linhas": [
+        "Detento morto: responde se [[descumprir]] o dever de proteção (Tema 592)",
+        "Foragido: só com [[nexo causal direto]] (Tema 362)",
+        "Crime logo após a fuga: há [[nexo]]",
+        "Crime meses depois, em outra cidade: em regra, [[não responde]]"
+      ],
+      "caiEmProva": "Fuga recente liga; fuga antiga desliga."
+    },
+    {
+      "titulo": "Dupla garantia (Tema 940)",
+      "cor": "azul",
+      "linhas": [
+        "A ação é contra o [[Estado]] ou a prestadora",
+        "O agente é parte [[ilegítima]]",
+        "Regresso contra o agente: [[dolo ou culpa]]"
+      ],
+      "caiEmProva": "Vítima não pode escolher processar só o agente."
+    },
+    {
+      "titulo": "Cartórios (Tema 777)",
+      "cor": "verde",
+      "linhas": [
+        "Estado responde [[objetivamente]]",
+        "Regresso contra o tabelião: [[obrigatório]] com dolo ou culpa",
+        "Não cobrar o regresso: pode configurar [[improbidade]]"
+      ],
+      "caiEmProva": "Regresso nos cartórios é obrigatório."
+    },
+    {
+      "titulo": "Indenizações e prazos",
+      "cor": "roxo",
+      "linhas": [
+        "Erro judiciário: [[indenização]] (art. 5º, LXXV)",
+        "Preso além do tempo: [[indenização]]",
+        "Atos legislativos: em regra, [[sem indenização]]",
+        "Prescrição contra a Fazenda: [[5 anos]] (Decreto 20.910/1932)"
+      ],
+      "caiEmProva": "Prescrição contra a Fazenda Pública é de 5 anos."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Alcance do art. 37, §6º",
+      "banca": "Cebraspe",
+      "como": "A banca cobra que a responsabilidade alcança prestadoras de serviço público, inclusive perante terceiros não usuários."
+    },
+    {
+      "ponto": "Risco administrativo × risco integral",
+      "banca": "Cebraspe",
+      "como": "Excludentes existem só no risco administrativo. A banca troca os dois e atribui excludentes ao risco integral."
+    },
+    {
+      "ponto": "Culpa concorrente e culpa exclusiva da vítima",
+      "banca": "Cebraspe",
+      "como": "Concorrente reduz a indenização; exclusiva afasta o dever. Afirmativa que diz que a concorrente exclui tudo está errada."
+    },
+    {
+      "ponto": "Dupla garantia (Tema 940)",
+      "banca": "Cebraspe",
+      "como": "A ação é contra o Estado ou a prestadora. A banca diz que a vítima pode processar diretamente o agente: é erro."
+    },
+    {
+      "ponto": "Direito de regresso",
+      "banca": "Cebraspe",
+      "como": "Exige dolo ou culpa do agente. Nos cartórios (Tema 777), o regresso é obrigatório."
+    },
+    {
+      "ponto": "Omissão específica",
+      "banca": "Cebraspe",
+      "como": "O dever individualizado de agir é o que caracteriza a omissão específica, com aplicação da responsabilidade objetiva."
+    },
+    {
+      "ponto": "Morte de detento (Tema 592)",
+      "banca": "Cebraspe",
+      "como": "O Estado responde quando descumpre o dever específico de proteção. A banca exige que a afirmativa diga que a responsabilidade só existe com dolo."
+    },
+    {
+      "ponto": "Crime de foragido (Tema 362)",
+      "banca": "Cebraspe",
+      "como": "Em regra não há responsabilidade sem nexo causal direto entre a fuga e o crime. O caso de crime meses depois é a pegadinha."
+    },
+    {
+      "ponto": "Operações policiais (Tema 1.237)",
+      "banca": "Cebraspe",
+      "como": "Perícia inconclusiva não afasta a responsabilidade por si só, e o ônus de provar excludentes é do Estado."
+    },
+    {
+      "ponto": "Cartórios e registradores (Tema 777)",
+      "banca": "Cebraspe",
+      "como": "Responsabilidade objetiva do Estado, com regresso obrigatório. A banca transforma o regresso em facultativo."
+    },
+    {
+      "ponto": "Erro judiciário e prisão além do tempo (art. 5º, LXXV)",
+      "banca": "Cebraspe",
+      "como": "Ambos geram indenização. A banca tenta excluir a hipótese de prisão além do tempo fixado na sentença."
+    },
+    {
+      "ponto": "Atos legislativos",
+      "banca": "Cebraspe",
+      "como": "Em regra não geram indenização. As exceções são lei declarada inconstitucional e lei de efeitos concretos."
+    },
+    {
+      "ponto": "Prescrição contra a Fazenda Pública",
+      "banca": "Cebraspe",
+      "como": "5 anos (Decreto 20.910/1932). A banca troca para 2 ou 3 anos, por analogia ao Código Civil."
+    },
+    {
+      "ponto": "Dano moral por condições degradantes no presídio (Tema 365)",
+      "banca": "Cebraspe",
+      "como": "Ponto mais sensível, que exige conferência no STF antes da prova. Use a orientação do tema com cautela."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual a regra da responsabilidade do Estado no Brasil?",
+      "v": "Objetiva, pela teoria do risco administrativo (CF, art. 37, §6º)."
+    },
+    {
+      "f": "Quais os elementos da responsabilidade objetiva?",
+      "v": "Conduta, dano e nexo causal."
+    },
+    {
+      "f": "Quem a responsabilidade alcança?",
+      "v": "Pessoas de direito público e pessoas de direito privado prestadoras de serviço público."
+    },
+    {
+      "f": "Estatal que explora atividade econômica responde como?",
+      "v": "Empresa privada."
+    },
+    {
+      "f": "Concessionária responde perante terceiro não usuário?",
+      "v": "Sim, objetivamente."
+    },
+    {
+      "f": "Quais são as excludentes no risco administrativo?",
+      "v": "Culpa exclusiva da vítima, caso fortuito ou força maior, e fato exclusivo de terceiro."
+    },
+    {
+      "f": "Culpa concorrente da vítima exclui a responsabilidade?",
+      "v": "Não. Apenas reduz a indenização."
+    },
+    {
+      "f": "Risco integral admite excludentes?",
+      "v": "Não."
+    },
+    {
+      "f": "Exemplos de risco integral",
+      "v": "Dano nuclear, dano ambiental e atentados terroristas ou atos de guerra contra aeronaves brasileiras."
+    },
+    {
+      "f": "Qual a sequência evolutiva das teorias?",
+      "v": "Irresponsabilidade, culpa civil, culpa administrativa, risco administrativo e risco integral."
+    },
+    {
+      "f": "Na omissão, qual é a regra clássica?",
+      "v": "Responsabilidade subjetiva, pela culpa do serviço."
+    },
+    {
+      "f": "O que caracteriza a omissão específica?",
+      "v": "Dever individualizado de agir que o Estado descumpre."
+    },
+    {
+      "f": "Morte de detento: quando o Estado responde?",
+      "v": "Quando descumpre o dever específico de proteção do art. 5º, XLIX (Tema 592)."
+    },
+    {
+      "f": "O Estado se exime, na morte de detento?",
+      "v": "Se provar que a morte não podia ser evitada, como a morte natural súbita."
+    },
+    {
+      "f": "Crime de foragido: o que é exigido?",
+      "v": "Nexo causal direto entre o momento da fuga e o crime (Tema 362)."
+    },
+    {
+      "f": "Crime cometido meses após a fuga, em outra cidade",
+      "v": "Em regra, o Estado não responde."
+    },
+    {
+      "f": "Operação policial: qual o regime?",
+      "v": "Risco administrativo; o ônus de provar excludentes é do ente federativo (Tema 1.237)."
+    },
+    {
+      "f": "Perícia inconclusiva sobre o disparo fatal afasta a responsabilidade?",
+      "v": "Não, por si só. É elemento indiciário (Tema 1.237)."
+    },
+    {
+      "f": "Dupla garantia (Tema 940): contra quem se propõe a ação?",
+      "v": "Contra o Estado ou a pessoa jurídica prestadora de serviço público."
+    },
+    {
+      "f": "O agente público é parte legítima na ação de indenização?",
+      "v": "Não. É parte ilegítima."
+    },
+    {
+      "f": "Regresso contra o agente exige o quê?",
+      "v": "Dolo ou culpa."
+    },
+    {
+      "f": "Cartórios: responsabilidade do Estado (Tema 777)",
+      "v": "Objetiva, com regresso obrigatório em caso de dolo ou culpa."
+    },
+    {
+      "f": "Não cobrar o regresso do notário culpado",
+      "v": "Pode configurar improbidade administrativa."
+    },
+    {
+      "f": "Erro judiciário: quem tem direito?",
+      "v": "O condenado, à indenização (CF, art. 5º, LXXV)."
+    },
+    {
+      "f": "Preso além do tempo fixado na sentença",
+      "v": "Tem direito à indenização (CF, art. 5º, LXXV)."
+    },
+    {
+      "f": "Atos legislativos geram indenização?",
+      "v": "Em regra, não. Exceções: lei declarada inconstitucional e lei de efeitos concretos."
+    },
+    {
+      "f": "Prazo prescricional contra a Fazenda Pública",
+      "v": "5 anos, pelo Decreto 20.910/1932, segundo o STJ."
+    },
+    {
+      "f": "Dano moral por condições degradantes no presídio",
+      "v": "Tema 365: confira o entendimento no site do STF antes de citar."
+    },
+    {
+      "f": "Qual a diferença entre excludente e culpa concorrente?",
+      "v": "Excludente afasta o nexo; culpa concorrente só reduz a indenização."
+    },
+    {
+      "f": "Em que tipo de risco não há excludentes?",
+      "v": "No risco integral."
+    },
+    {
+      "f": "A vítima pode processar só o agente público?",
+      "v": "Não. Tema 940: a ação é contra o Estado ou a prestadora; o agente é parte ilegítima."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da responsabilidade objetiva do Estado. I - Na teoria do risco administrativo, admitem-se excludentes, como a culpa exclusiva da vítima. II - No risco integral, a culpa exclusiva da vítima exclui a responsabilidade do Estado. III - A culpa concorrente da vítima exclui totalmente a responsabilidade do Estado.",
+      "alternativas": [
+        "A) Apenas I está certo.",
+        "B) Apenas II está certo.",
+        "C) Apenas I e II estão certos.",
+        "D) Apenas II e III estão certos.",
+        "E) I, II e III estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Só o item I está certo: o risco administrativo admite excludentes. O item II está errado, pois o risco integral não admite excludentes. O item III também está errado, porque a culpa concorrente apenas reduz a indenização. Por isso a alternativa A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Vítima de agressão praticada por policial civil no exercício da função decide processar somente o policial. Assinale a opção correta conforme o Tema 940 do STF.",
+      "alternativas": [
+        "A) O policial é parte legítima e responde sozinho, sem direito de regresso.",
+        "B) O processo pode seguir contra o policial, pois o agente pode ser demandado diretamente.",
+        "C) O policial é parte ilegítima; a ação deve ser movida contra o Estado, cabendo regresso contra o agente em caso de dolo ou culpa.",
+        "D) A ação deve ser proposta contra o agente somente se o Estado não tiver patrimônio.",
+        "E) Cabe à vítima escolher entre o Estado e o policial, sem regresso."
+      ],
+      "gabarito": "C",
+      "comentario": "Pelo Tema 940, a ação deve ser movida contra o Estado ou a prestadora, sendo o agente parte ilegítima, com direito de regresso em caso de dolo ou culpa. As alternativas A, B, D e E contrariam essa orientação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um detento morre na cela após agressão de outro preso, por falha de vigilância do Estado. Considerando o Tema 592 do STF, assinale a opção correta.",
+      "alternativas": [
+        "A) O Estado não responde, pois a morte foi causada por outro preso.",
+        "B) O Estado responde apenas se houver dolo do diretor do presídio.",
+        "C) O Estado responde somente se o detento era inocente.",
+        "D) O Estado responde, pois descumpriu o dever específico de proteção do preso previsto no art. 5º, XLIX, da CF.",
+        "E) A responsabilidade é do outro preso, sem reflexo para o Estado."
+      ],
+      "gabarito": "D",
+      "comentario": "O Tema 592 fixa que o Estado responde quando descumpre o dever específico de proteção do art. 5º, XLIX, da CF, hipótese do caso, com falha de vigilância. As demais alternativas exigem dolo, inocência do detento ou afastam a responsabilidade sem fundamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um preso foge e, oito meses depois, em outra cidade, pratica latrocínio contra uma vítima. Assinale a opção correta.",
+      "alternativas": [
+        "A) O Estado responde objetivamente, pois a fuga foi causada pela falha de custódia.",
+        "B) O Estado responde, pois o preso estava sob sua custódia no momento da fuga.",
+        "C) O Estado responde somente se a família provar dolo do diretor do presídio.",
+        "D) O Estado responde pela morte, pois o fato ocorreu após a evasão.",
+        "E) Em regra, o Estado não responde, pois falta nexo causal direto entre a fuga e o crime, conforme o Tema 362 do STF."
+      ],
+      "gabarito": "E",
+      "comentario": "Pelo Tema 362, em regra não há responsabilidade sem nexo causal direto entre a fuga e o crime, e o caso descreve crime oito meses depois, em outra cidade. As alternativas A, B e D ignoram a exigência do nexo direto, e a C exige um dolo que não é o critério."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em operação policial, um morador é atingido por disparo fatal. A perícia é inconclusiva sobre a origem do disparo. Assinale a opção correta conforme o Tema 1.237 do STF.",
+      "alternativas": [
+        "A) A perícia inconclusiva afasta, por si só, a responsabilidade do Estado.",
+        "B) O ônus de provar a origem do disparo é da família da vítima.",
+        "C) O Estado responde na esfera cível, pois a perícia inconclusiva não afasta, por si só, a responsabilidade, e o ônus de provar excludentes é do ente público.",
+        "D) O Estado não responde, pois a operação era legal.",
+        "E) Só há responsabilidade se houver condenação criminal do policial."
+      ],
+      "gabarito": "C",
+      "comentario": "O Tema 1.237 fixa a responsabilidade civil do Estado por morte decorrente de operação policial, com o ônus de provar excludentes do ente federativo, e a perícia inconclusiva não basta, por si só, para afastá-la. As demais alternativas invertem o ônus, afirmam a validade do ato como excludente ou condicionam a responsabilidade a uma condenação criminal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um tabelião causa dano a terceiro no exercício de sua função. Assinale a opção correta conforme o Tema 777 do STF.",
+      "alternativas": [
+        "A) O Estado não responde, pois o tabelião é particular.",
+        "B) O Estado responde subjetivamente, e a vítima deve provar a culpa do Estado.",
+        "C) O Estado responde somente se o tabelião for servidor estatutário.",
+        "D) O Estado responde objetivamente, com regresso obrigatório contra o tabelião em caso de dolo ou culpa.",
+        "E) O regresso é facultativo, por decisão do administrador."
+      ],
+      "gabarito": "D",
+      "comentario": "O Tema 777 fixa a responsabilidade objetiva do Estado pelos atos de tabeliães e registradores, com regresso obrigatório em caso de dolo ou culpa. As alternativas A, B e C contrariam essa orientação, e a E torna facultativo o regresso que é obrigatório."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da responsabilidade do Estado por erro judiciário e atos legislativos, segundo a CF.",
+      "alternativas": [
+        "A) Atos legislativos sempre geram indenização, independentemente de declaração de inconstitucionalidade.",
+        "B) A prescrição contra a Fazenda Pública é de dois anos, pelo Código Civil.",
+        "C) Erro judiciário não gera direito a indenização, por independência do juiz.",
+        "D) Preso além do tempo fixado na sentença não tem direito a indenização, por ter dado causa à demora.",
+        "E) O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença (CF, art. 5º, LXXV)."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 5º, LXXV, da CF prevê a indenização por erro judiciário e pela prisão além do tempo fixado na sentença. A alternativa A contraria a regra geral sobre atos legislativos; a B erra o prazo, que é de 5 anos; a C e a D negam um direito que a Constituição assegura."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da responsabilidade do Estado no Brasil.",
+      "alternativas": [
+        "A) A teoria do risco administrativo é a regra adotada pela CF, art. 37, §6º, para a responsabilidade objetiva.",
+        "B) A teoria da culpa administrativa é a regra adotada pela CF.",
+        "C) A irresponsabilidade do Estado é a regra do ordenamento brasileiro.",
+        "D) O risco integral é a regra geral para atos de agentes públicos.",
+        "E) A responsabilidade do Estado é subjetiva por regra, com prova da culpa da vítima."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 37, §6º, da CF adota a responsabilidade objetiva pela teoria do risco administrativo como regra. As alternativas B e E indicam teorias que não são a regra constitucional; a C adota a irresponsabilidade, superada. A D inverte a regra, já que o risco integral é exceção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das excludentes de responsabilidade do Estado.",
+      "alternativas": [
+        "A) Caso fortuito e força maior não são excludentes.",
+        "B) Fato exclusivo de terceiro rompe o nexo causal e é excludente da responsabilidade objetiva.",
+        "C) Culpa concorrente da vítima exclui totalmente a responsabilidade.",
+        "D) No risco integral, o caso fortuito exclui a responsabilidade.",
+        "E) Culpa exclusiva da vítima não é excludente."
+      ],
+      "gabarito": "B",
+      "comentario": "O fato exclusivo de terceiro rompe o nexo e é excludente no risco administrativo. As alternativas A e E estão erradas, pois caso fortuito, força maior e culpa exclusiva da vítima são excludentes. A C confunde a culpa concorrente, que só reduz. A D está errada, pois o risco integral não admite excludentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em caso de culpa concorrente da vítima, no risco administrativo, a consequência é:",
+      "alternativas": [
+        "A) exclusão total da responsabilidade do Estado.",
+        "B) inversão do ônus da prova em favor do Estado.",
+        "C) nenhuma consequência, pois a vítima teve culpa.",
+        "D) redução da indenização.",
+        "E) transferência da responsabilidade ao agente."
+      ],
+      "gabarito": "D",
+      "comentario": "A culpa concorrente não exclui a responsabilidade do Estado; apenas reduz a indenização. A exclusão total ocorre só com a culpa exclusiva. As alternativas A, B, C e E não correspondem à consequência prevista."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em operação policial, um morador morre por disparo, e a origem do tiro não é esclarecida. Assinale a opção correta conforme o Tema 1.237 do STF.",
+      "alternativas": [
+        "A) A responsabilidade é subjetiva, cabendo à vítima provar a culpa do policial.",
+        "B) Não há responsabilidade, pois operação policial é atividade de polícia.",
+        "C) Cabe à vítima provar que o disparo partiu de agente estatal.",
+        "D) A responsabilidade é objetiva, pelo risco administrativo, cabendo ao ente federativo provar excludentes.",
+        "E) Depende de condenação criminal do policial."
+      ],
+      "gabarito": "D",
+      "comentario": "O Tema 1.237 fixa responsabilidade objetiva pelo risco administrativo, com ônus de provar excludentes a cargo do ente federativo. As alternativas A e C transferem o ônus à vítima; a B afasta indevidamente a responsabilidade; a E condiciona a responsabilidade civil a uma condenação criminal, o que o tema não exige."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em caso de morte de detento causada por outro preso, assinale a alternativa que indica a hipótese em que o Estado se exime da responsabilidade.",
+      "alternativas": [
+        "A) Falha de vigilância.",
+        "B) Ausência de dolo do diretor do presídio.",
+        "C) Prisão preventiva do detento.",
+        "D) Negligência do agente penitenciário.",
+        "E) Prova de que a morte não podia ser evitada, como uma morte natural súbita."
+      ],
+      "gabarito": "E",
+      "comentario": "O Tema 592 admite que o Estado se exima se provar que a morte não podia ser evitada, o que rompe o nexo. As demais alternativas são circunstâncias que não afastam o dever de proteção, como a falha de vigilância e a negligência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um preso foge e, dois dias depois, comete roubo a dois quarteirões do presídio. Assinale a opção correta.",
+      "alternativas": [
+        "A) O Estado não responde, pois o crime foi praticado por foragido.",
+        "B) Há nexo causal direto entre a fuga e o crime, e a responsabilidade pode ser reconhecida (Tema 362).",
+        "C) O Estado responde apenas se houver dolo de agente.",
+        "D) O Estado responde apenas se o preso era primário.",
+        "E) Não há responsabilidade, pois o nexo é indireto."
+      ],
+      "gabarito": "B",
+      "comentario": "O Tema 362 exige nexo causal direto entre o momento da fuga e a conduta. Dois dias depois e a poucos quarteirões há nexo direto. A alternativa A ignora esse critério; a C e a D criam requisitos inexistentes; a E contraria a situação descrita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um agente público causa dano a terceiro, o Estado é condenado a indenizar e paga. Assinale a opção correta.",
+      "alternativas": [
+        "A) O Estado não pode cobrar do agente em nenhuma hipótese.",
+        "B) O regresso depende de sentença penal condenatória do agente, e não de dolo ou culpa.",
+        "C) O Estado pode exercer direito de regresso contra o agente que agiu com dolo ou culpa.",
+        "D) O regresso é ajuizado contra a vítima.",
+        "E) O agente responde diretamente à vítima, sem regresso."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 37, §6º, assegura o direito de regresso contra o responsável, nos casos de dolo ou culpa. A alternativa A nega esse direito; a B exige sentença penal que o texto não prevê; a D e a E estão erradas, pois o regresso é do Estado contra o agente, e a ação direta contra o agente é, em regra, ilegítima (Tema 940)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da indenização por erro judiciário e prisão além do tempo.",
+      "alternativas": [
+        "A) Erro judiciário não gera indenização.",
+        "B) Preso além do tempo fixado na sentença não tem direito a indenização.",
+        "C) Atos legislativos sempre geram indenização.",
+        "D) O condenado por erro judiciário tem direito à indenização do Estado (CF, art. 5º, LXXV).",
+        "E) A prescrição contra a Fazenda Pública é de dois anos."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 5º, LXXV, da CF assegura a indenização ao condenado por erro judiciário e a quem fica preso além do tempo fixado na sentença. As alternativas A e B negam esse direito; a C contraria a regra geral sobre atos legislativos; a E erra o prazo, que é de 5 anos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Qual é o prazo prescricional da pretensão de indenização contra a Fazenda Pública, segundo o entendimento do STJ?",
+      "alternativas": [
+        "A) 2 anos, pelo Código Civil.",
+        "B) 5 anos, pelo Decreto 20.910/1932.",
+        "C) 10 anos, pelo Código Civil.",
+        "D) 3 anos, pelo Código Civil.",
+        "E) 1 ano, pela Lei 8.112/1990."
+      ],
+      "gabarito": "B",
+      "comentario": "O STJ aplica às ações contra a Fazenda Pública o prazo de 5 anos do Decreto 20.910/1932. As demais alternativas indicam prazos de outras normas, que não são o critério aplicável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto à responsabilidade por atos legislativos, assinale a opção correta.",
+      "alternativas": [
+        "A) Atos legislativos sempre geram indenização.",
+        "B) Em regra, atos legislativos não geram indenização, salvo lei declarada inconstitucional ou de efeitos concretos.",
+        "C) Atos judiciais nunca geram indenização, em nenhuma hipótese.",
+        "D) Atos legislativos geram indenização apenas quando há dolo do legislador.",
+        "E) Erro judiciário não gera indenização."
+      ],
+      "gabarito": "B",
+      "comentario": "A regra é a não indenização por ato legislativo, com exceções para lei declarada inconstitucional e lei de efeitos concretos. A alternativa A contraria a regra; a C e a E negam hipóteses que o sistema admite; a D cria requisito de dolo que não é exigido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto à responsabilidade por atos de registradores, assinale a opção correta.",
+      "alternativas": [
+        "A) O Estado não responde por atos de registradores, que são particulares em qualquer hipótese.",
+        "B) O regresso contra o registrador é facultativo.",
+        "C) Só há responsabilidade se o registrador for servidor estatutário.",
+        "D) O Estado responde subjetivamente, cabendo à vítima provar a culpa do registrador.",
+        "E) O Estado responde objetivamente pelos atos de registradores que causem dano a terceiros, com regresso obrigatório em caso de dolo ou culpa."
+      ],
+      "gabarito": "E",
+      "comentario": "O Tema 777 fixa responsabilidade objetiva do Estado pelos atos de tabeliães e registradores, com regresso obrigatório em caso de dolo ou culpa. As demais alternativas negam a responsabilidade, tornam o regresso facultativo ou exigem a prova de culpa que a responsabilidade objetiva dispensa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto à omissão do Estado, assinale a opção correta.",
+      "alternativas": [
+        "A) Na omissão, sempre se aplica responsabilidade objetiva, sem exceções.",
+        "B) A omissão específica é aquela em que o Estado não tem dever algum de agir.",
+        "C) Na omissão específica, há dever individualizado de agir que o Estado descumpre, caso em que o STF tem aplicado a responsabilidade objetiva.",
+        "D) A omissão genérica é sempre objetiva.",
+        "E) O Estado nunca responde por omissão."
+      ],
+      "gabarito": "C",
+      "comentario": "A omissão específica envolve dever individualizado de agir que o Estado descumpre, e o STF tem aplicado a responsabilidade objetiva nesses casos. A regra clássica para a omissão é subjetiva. As demais alternativas negam ou ampliam indevidamente o entendimento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto ao risco integral, assinale a opção correta.",
+      "alternativas": [
+        "A) Admite as excludentes do risco administrativo.",
+        "B) Aplica-se em hipóteses excepcionais, como dano nuclear e dano ambiental, sem excludentes.",
+        "C) É a regra geral no Brasil.",
+        "D) Aplica-se apenas a particulares.",
+        "E) Admite a culpa concorrente como excludente."
+      ],
+      "gabarito": "B",
+      "comentario": "No risco integral não há excludentes, e a teoria é aplicada em casos excepcionais, como o dano nuclear e o dano ambiental. A alternativa A é o oposto. A C erra, porque a regra é o risco administrativo. A D e a E estão erradas, pois a teoria se aplica ao Estado e não admite excludentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Pela dupla garantia (Tema 940), a ação por dano causado por agente público no exercício da função deve ser proposta:",
+      "alternativas": [
+        "A) contra o Estado ou a pessoa jurídica prestadora de serviço público.",
+        "B) contra o agente, exclusivamente.",
+        "C) contra o servidor e o Estado, em litisconsórcio necessário.",
+        "D) contra o Ministério Público.",
+        "E) contra o juiz da causa."
+      ],
+      "gabarito": "A",
+      "comentario": "O Tema 940 fixa que a ação é contra o Estado ou a pessoa jurídica prestadora, sendo o agente parte ilegítima. As alternativas B e C incluem o agente, e a D e a E indicam partes sem relação com o dano."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma concessionária de transporte causa dano a um pedestre, que não é usuário do serviço. Assinale a opção correta.",
+      "alternativas": [
+        "A) Responde objetivamente, pois o art. 37, §6º, alcança prestadoras de serviço público, inclusive perante não usuários.",
+        "B) Não responde, pois o pedestre não é usuário.",
+        "C) Responde subjetivamente.",
+        "D) Não responde, pois o Estado é o titular do serviço.",
+        "E) Responde apenas se houver dolo."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 37, §6º, abrange as prestadoras de serviço público, e a responsabilidade alcança terceiros não usuários. As demais alternativas exigem a condição de usuário, a prova de culpa ou o dolo, o que o regime objetivo dispensa."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "CF, art. 37, §6º",
+      "x": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+    },
+    {
+      "a": "CF, art. 5º, LXXV",
+      "x": "o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;"
+    },
+    {
+      "a": "CF, art. 5º, XLIX",
+      "x": "é assegurado aos presos o respeito à integridade física e moral;"
+    }
+  ]
+}

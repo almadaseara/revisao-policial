@@ -1,0 +1,459 @@
+{
+  "id": "p11c",
+  "titulo": "Moeda falsa e falsidade de títulos e papéis públicos",
+  "resumo": [
+    {
+      "titulo": "A. Moeda falsa (art. 289, caput): falsificar, fabricando ou alterando",
+      "texto": [
+        "O art. 289 protege a **fé pública**, mais especificamente a confiança da coletividade na **autenticidade das cédulas e moedas** que circulam. A conduta é **falsificar**, de duas formas: **fabricando** (criando a moeda falsa do zero, contrafação) ou **alterando** (transformando uma moeda verdadeira em outra, falsa, como mudar o valor de uma nota).",
+        "O **objeto material** é a **moeda metálica ou o papel-moeda de curso legal no país ou no exterior** (real, dólar, euro). Se a moeda não tem curso legal ou já saiu de circulação (cruzeiro, cruzado), não há o crime do art. 289.",
+        "É **crime comum** (qualquer pessoa), **doloso** (sem finalidade especial de agir e sem forma culposa), de **sujeito passivo** a coletividade (e, eventualmente, a pessoa lesada). Consuma-se **no momento da fabricação ou da alteração**, mesmo que a moeda nunca seja posta em circulação. **Admite tentativa**, pois o iter criminis é fracionável."
+      ],
+      "lei": "Art. 289 - Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:\nPena - reclusão, de três a doze anos, e multa.",
+      "itens": [
+        "Bem jurídico: [[fé pública]] (autenticidade da moeda).",
+        "Condutas: falsificar [[fabricando]] ou [[alterando]].",
+        "Objeto: moeda metálica ou papel-moeda de [[curso legal]], nacional ou estrangeira.",
+        "Moeda sem curso legal (cruzeiro, cruzado): [[não há]] o crime do art. 289.",
+        "Consuma-se com a [[fabricação ou alteração]], sem exigir circulação.",
+        "Pena do caput: reclusão de [[3 a 12 anos]] e multa.",
+        "Só há dolo; [[não existe]] modalidade culposa; não exige finalidade especial."
+      ],
+      "exemplo": "Marcos fabrica, com equipamento profissional, 200 notas de R$ 100,00 de ótima qualidade e as guarda em casa, sem colocá-las em circulação. O crime do art. 289, caput, já está consumado.",
+      "juris": [],
+      "atencao": "A pena do caput (3 a 12) é bem maior que a do estelionato. Moeda falsa é crime federal por tutelar a moeda nacional (na prática, competência da Justiça Federal; confira o tema se a banca cobrar competência)."
+    },
+    {
+      "titulo": "B. Imitatio veri, falsificação grosseira, Súmula 73 e insignificância",
+      "texto": [
+        "Para haver moeda falsa a falsificação precisa ter **imitatio veri**: capacidade de **enganar o homem médio**. Se a falsificação é **grosseira**, perceptível a olho nu, o fato é **atípico** como moeda falsa (crime impossível por ineficácia absoluta do meio, art. 17 do CP).",
+        "Se, apesar de grosseira, o agente conseguir enganar alguém e obter vantagem indevida, responde por **estelionato** (art. 171), de competência da **Justiça Estadual** (**Súmula 73 do STJ**). Exemplo: nota de papel comum e cores borradas passada a um vendedor ambulante desatento, que ainda dá troco.",
+        "Os tribunais superiores **não aplicam o princípio da insignificância** ao crime de moeda falsa (STJ e STF): o bem protegido é a fé pública, não o valor da cédula. Também vale a **Súmula 17 do STJ** quando um falso se exaure no estelionato, sem potencialidade lesiva posterior: o estelionato absorve o falso."
+      ],
+      "lei": "",
+      "itens": [
+        "Sem [[imitatio veri]] (falsificação grosseira) não há moeda falsa.",
+        "Falsificação grosseira que engana a vítima: [[estelionato]], Justiça [[Estadual]] (Súmula 73).",
+        "Falsificação grosseira que [[não engana]] ninguém: fato atípico.",
+        "Insignificância: [[inaplicável]] à moeda falsa (STJ e STF).",
+        "Súmula 17: o falso que se exaure no [[estelionato]] é absorvido por ele.",
+        "Valor irrisório da cédula [[não afasta]] a tipicidade."
+      ],
+      "exemplo": "João paga as compras num pequeno comércio com nota grosseiramente falsificada e leva a mercadoria. Não responde por moeda falsa (falta imitatio veri), mas por estelionato (Súmula 73). Se a vítima for maior de 70 anos, a ação é pública incondicionada.",
+      "juris": [
+        {"t": "STJ, Súmula 73: a utilização de papel-moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
+        {"t": "STJ, HC 257.421/MG (6ª Turma, 22/04/2014): não se aplica ao crime de moeda falsa (art. 289) o princípio da insignificância, em linha com a orientação do STF.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
+        {"t": "STJ, Súmula 17: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "Falsificação grosseira não quer dizer “moeda falsa de menor pena”: é atipicidade quanto ao 289. A banca troca a Justiça Estadual (Súmula 73) pela Federal e pede o crime de “moeda falsa”."
+    },
+    {
+      "titulo": "C. Forma equiparada (§ 1º): quem importa, vende, guarda, introduz em circulação",
+      "texto": [
+        "O § 1º pune com a **mesma pena do caput** quem, por conta própria ou alheia, **importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação** moeda falsa. É o **tipo misto alternativo** (ação múltipla): vários verbos, e praticar vários, no mesmo contexto e em relação ao mesmo lote, é **crime único**.",
+        "O § 1º é para quem **não é o falsificador**. Se o mesmo agente fabrica a moeda e depois a usa, guarda ou passa adiante, responde só pelo caput; o uso posterior é **pós-fato impunível**.",
+        "É essencial que o agente saiba que a moeda é falsa. Se a recebe de boa-fé e depois, ao descobrir a falsidade, a repassa, aplica-se o § 2º (privilegiada), e não o § 1º."
+      ],
+      "lei": "§ 1º - Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.",
+      "itens": [
+        "§ 1º: mesma pena do caput ([[3 a 12 anos]]).",
+        "Tipo misto [[alternativo]]: vários verbos = crime único se mesmo contexto.",
+        "Quem falsifica e usa responde só pelo [[caput]]; o uso é pós-fato impunível.",
+        "Quem recebe de [[má-fé]] e repassa: § 1º.",
+        "Introduzir na [[circulação]] é o verbo mais cobrado."
+      ],
+      "exemplo": "Bruna compra de um desconhecido 200 notas falsas de R$ 100, guarda-as em casa e depois compra um videogame com parte delas. Adquirir, guardar e introduzir em circulação são condutas do § 1º; no mesmo contexto, é crime único.",
+      "atencao": "A banca diz que “quem fabrica e depois usa responde em concurso material pelo caput e pelo § 1º”. Errado: pós-fato impunível, só o caput."
+    },
+    {
+      "titulo": "D. Moeda falsa privilegiada (§ 2º): recebeu de boa-fé e repassou depois",
+      "texto": [
+        "O § 2º trata de quem **recebeu de boa-fé**, como verdadeira, a moeda falsa ou alterada e, **depois de conhecer a falsidade**, a **restitui à circulação**. A lei pune com menos rigor porque a pessoa foi vítima primeiro, e repassa para evitar o prejuízo.",
+        "Três etapas precisam estar presentes: (1) **recebe de boa-fé**; (2) **descobre** que é falsa; (3) **repassa** (restitui à circulação). Se já recebe sabendo da falsidade, o caso é do § 1º.",
+        "A pena é de **detenção de 6 meses a 2 anos**, e multa. Por isso é **infração de menor potencial ofensivo** (pena máxima não superior a 2 anos) e cabe **suspensão condicional do processo** (pena mínima de até 1 ano)."
+      ],
+      "lei": "§ 2º - Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.",
+      "itens": [
+        "Requisito 1: recebeu de [[boa-fé]].",
+        "Requisito 2: [[depois]] conheceu a falsidade.",
+        "Requisito 3: [[restituiu]] a moeda à circulação.",
+        "Pena: detenção de [[6 meses a 2 anos]] e multa.",
+        "É infração de menor potencial ofensivo e cabe [[sursis processual]]."
+      ],
+      "exemplo": "Carla recebe de troco uma nota de R$ 20 falsa, sem perceber. Em casa descobre a falsidade, mas dias depois a usa para pagar um lanche. Responde pelo § 2º.",
+      "atencao": "Se a pessoa recebe a nota falsa de boa-fé e a entrega à polícia, não há crime. Se recebe de má-fé e repassa, responde pelo § 1º (pena igual ao caput), e não pelo § 2º."
+    },
+    {
+      "titulo": "E. Formas qualificadas do § 3º e equiparada do § 4º",
+      "texto": [
+        "O § 3º pune com **reclusão de 3 a 15 anos**, e multa, o **funcionário público ou diretor, gerente ou fiscal de banco de emissão** que fabrica, emite ou autoriza a fabricação ou emissão de **(I)** moeda com título ou peso inferior ao determinado em lei, ou **(II)** papel-moeda em quantidade superior à autorizada. É **crime próprio**: abuso de posição funcional ou institucional.",
+        "O § 4º, por sua vez, pune com as **mesmas penas do § 3º** quem **desvia e faz circular moeda cuja circulação ainda não estava autorizada**. É crime **comum**, mas com pena da forma qualificada (por isso se fala em “forma equiparada da qualificada”).",
+        "Note o contraste: o caput e o § 1º são crimes comuns; o § 3º é próprio; o § 4º volta a ser comum, mas com a pena do § 3º."
+      ],
+      "lei": "§ 3º - É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:\nI - de moeda com título ou peso inferior ao determinado em lei;\nII - de papel-moeda em quantidade superior à autorizada.\n§ 4º - Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.",
+      "itens": [
+        "§ 3º: pena de reclusão de [[3 a 15 anos]] e multa.",
+        "§ 3º é crime [[próprio]] (funcionário, diretor, gerente ou fiscal de banco de emissão).",
+        "§ 3º, I: moeda com título ou peso [[inferior]] ao legal.",
+        "§ 3º, II: papel-moeda em quantidade [[superior]] à autorizada.",
+        "§ 4º: [[desvia e faz circular]] moeda ainda não autorizada; mesma pena do § 3º.",
+        "§ 4º é crime [[comum]]."
+      ],
+      "exemplo": "Ricardo, diretor de banco autorizado a emitir cédulas, ordena a impressão de lote muito acima do limite contratado com o Banco Central: art. 289, § 3º, II.",
+      "atencao": "A pegadinha é dizer que o § 4º só pode ser praticado por funcionário público. Ele é comum; só a pena é a do § 3º."
+    },
+    {
+      "titulo": "F. Crimes assimilados ao de moeda falsa (art. 290)",
+      "texto": [
+        "O **art. 290** reúne três condutas parecidas com a falsificação de moeda, todas com **reclusão de 2 a 8 anos**, e multa: **(a)** formar cédula, nota ou bilhete representativo de moeda com **fragmentos de cédulas verdadeiras**; **(b)** **suprimir**, em nota ou cédula recolhida, o sinal que indica sua inutilização, para restituí-la à circulação; **(c)** **restituir à circulação** a cédula, nota ou bilhete nessas condições, ou já recolhidos para inutilização.",
+        "O **parágrafo único** eleva o **máximo para 12 anos** se o crime é cometido por **funcionário que trabalha na repartição onde o dinheiro estava recolhido, ou nela tem fácil ingresso, em razão do cargo**. Nesse caso o crime passa a ser próprio.",
+        "É **crime comum** em regra, doloso, que **admite tentativa**. A falsificação grosseira, sem imitatio veri, também afasta a tipicidade, podendo restar o estelionato."
+      ],
+      "lei": "Art. 290 - Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros; suprimir, em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização; restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização:\nPena - reclusão, de dois a oito anos, e multa.\nParágrafo único - O máximo da reclusão é elevado a doze anos e multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo.",
+      "itens": [
+        "Art. 290: reclusão de [[2 a 8 anos]] e multa.",
+        "Forma cédula com [[fragmentos]] de cédulas verdadeiras.",
+        "Suprime o [[sinal de inutilização]] para repor em circulação.",
+        "Parágrafo único: máximo de [[12 anos]] para funcionário da repartição onde o dinheiro estava recolhido.",
+        "Também exige [[imitatio veri]]."
+      ],
+      "exemplo": "Pedro cola fragmentos de várias notas de R$ 50 rasgadas para formar uma nota que parece inteira e a entrega em pagamento: art. 290.",
+      "atencao": "Não confunda os fragmentos de cédulas verdadeiras (art. 290) com a fabricação ou alteração da cédula (art. 289)."
+    },
+    {
+      "titulo": "G. Petrechos para falsificação de moeda (art. 291) e emissão de título ao portador (art. 292)",
+      "texto": [
+        "O **art. 291** pune com **reclusão de 2 a 6 anos**, e multa, quem **fabrica, adquire, fornece (a título oneroso ou gratuito), possui ou guarda** maquinismo, aparelho, instrumento ou qualquer objeto **especialmente destinado** à falsificação de moeda. É a criminalização de **ato preparatório** (a regra é que os atos preparatórios não são puníveis, art. 31 do CP). Crime **comum, doloso**, de ação múltipla.",
+        "O equipamento deve ter como finalidade **precípua** a falsificação. Se for aparelho de uso geral (uma impressora comum), não há o crime, ainda que alguém o use para falsificar. O fabricante da moeda que usou o próprio maquinário **responde só pela moeda falsa** (o petrecho é absorvido pelo crime-fim).",
+        "O **art. 292** (emissão de título ao portador sem permissão legal) pune com **detenção de 1 a 6 meses, ou multa**, quem emite, sem permissão legal, nota, bilhete, ficha, vale ou título com promessa de pagamento em dinheiro ao portador, ou sem indicar o nome do beneficiário. O **parágrafo único** pune com **detenção de 15 dias a 3 meses, ou multa**, quem **recebe ou utiliza como dinheiro** esses documentos. Consuma-se com a emissão."
+      ],
+      "lei": "Art. 291 - Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda:\nPena - reclusão, de dois a seis anos, e multa.\nArt. 292 - Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago:\nPena - detenção, de um a seis meses, ou multa.\nParágrafo único - Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa.",
+      "itens": [
+        "Art. 291: reclusão de [[2 a 6 anos]] e multa.",
+        "Petrechos: crime que pune [[ato preparatório]].",
+        "O objeto deve ser “[[especialmente destinado]]” à falsificação.",
+        "Fabricante que usa o próprio maquinário responde só por [[moeda falsa]].",
+        "Art. 292: detenção de [[1 a 6 meses]] ou multa.",
+        "Art. 292, parágrafo único: quem [[recebe ou utiliza]] como dinheiro: 15 dias a 3 meses, ou multa."
+      ],
+      "exemplo": "Talles fabrica máquina destinada à falsificação de moedas e tenta colocar em circulação uma moeda falsa de R$ 3,00, de valor suspeito, rapidamente percebida. Não responde por moeda falsa (sem imitatio veri), mas por petrechos (art. 291).",
+      "juris": [],
+      "atencao": "Quem fabrica a máquina e depois falsifica o dinheiro com ela responde apenas pelo art. 289: o petrecho é absorvido. Quem só fornece a máquina a outro responde pelo art. 291."
+    },
+    {
+      "titulo": "H. Falsificação de papéis públicos (art. 293, caput)",
+      "texto": [
+        "Passamos ao **Capítulo II** (Da falsidade de títulos e outros papéis públicos). O **art. 293** pune, com **reclusão de 2 a 8 anos**, e multa, quem **falsifica, fabricando ou alterando**: **(I)** selo destinado a controle tributário, papel selado ou papel de emissão legal destinado à arrecadação de tributo; **(II)** papel de crédito público que não seja moeda (títulos da dívida pública); **(III)** vale postal; **(IV)** cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público; **(V)** talão, recibo, guia, alvará ou qualquer documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável; **(VI)** bilhete, passe ou conhecimento de empresa de transporte administrada pela União, Estado ou Município.",
+        "É **crime comum**, doloso (sem fim especial) e **formal**: consuma-se com a falsificação, ainda que o agente não obtenha vantagem. Exige **imitatio veri**: falsificação grosseira é **crime impossível** (art. 17 do CP). O Estado e a coletividade são os sujeitos passivos.",
+        "Atenção ao **inciso III**: prevalece que o vale postal foi **revogado** pelo art. 36 da Lei 6.538/76 (confira se a banca adotou outra posição). No **inciso VI**, o transporte deve ser administrado por ente federativo; bilhete de empresa privada configura, em tese, falsificação de documento particular (art. 298)."
+      ],
+      "lei": "Art. 293 - Falsificar, fabricando-os ou alterando-os:\nI - selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;\nII - papel de crédito público que não seja moeda de curso legal;\nIII - vale postal;\nIV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;\nV - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;\nVI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:\nPena - reclusão, de dois a oito anos, e multa.",
+      "itens": [
+        "Art. 293: reclusão de [[2 a 8 anos]] e multa.",
+        "Condutas: falsificar [[fabricando]] ou [[alterando]].",
+        "Objetos: selo tributário, título de crédito público, cautela de penhor, guias de rendas públicas, [[bilhete de transporte público]].",
+        "Falsificar DARF ou guia de recolhimento enquadra-se no inciso [[V]].",
+        "Passe de empresa de transporte [[privada]]: não é 293; pode ser art. 298.",
+        "Falsificação grosseira: [[crime impossível]].",
+        "Crime [[formal]] e comum."
+      ],
+      "exemplo": "Falsificar um DARF com autenticação mecânica falsa, para simular o recolhimento de tributos federais, é art. 293, V.",
+      "juris": [
+        {"t": "STJ, Súmula 17: o falso que se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido (aplicável também à falsificação de papéis quando serviu apenas de meio para o golpe).", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "Papel público não é “documento público”. Documento público falso é art. 297 (reclusão de 2 a 6); papel público do art. 293 tem pena maior (2 a 8). A banca costuma trocar os dois."
+    },
+    {
+      "titulo": "I. Formas equiparadas e § 5º (art. 293, § 1º e § 5º)",
+      "texto": [
+        "O **§ 1º** equipara ao caput, com a **mesma pena**, três grupos: **(I)** quem **usa, guarda, possui ou detém** qualquer dos papéis falsificados; **(II)** quem **importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado** destinado a controle tributário; **(III)** quem, **no exercício de atividade comercial ou industrial**, importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou utiliza em proveito próprio ou alheio produto ou mercadoria (a) com selo tributário falsificado, ou (b) **sem o selo oficial** quando a legislação tributária o exige.",
+        "Quem **falsificou** e depois usa o papel responde só pelo caput; o uso é **pós-fato impunível**. O inciso III é **crime próprio** (de quem exerce atividade comercial ou industrial) e exige **dolo específico**: finalidade de obter **proveito próprio ou alheio**, sem necessidade de efetivamente obtê-lo. A alínea “b” é **norma penal em branco homogênea**, pois depende da legislação tributária.",
+        "O **§ 5º** é norma explicativa: **equipara-se a atividade comercial** qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças, logradouros públicos e residências (camelôs, por exemplo)."
+      ],
+      "lei": "§ 1º Incorre na mesma pena quem:\nI - usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;\nII - importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;\nIII - importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:\na) em que tenha sido aplicado selo que se destine a controle tributário, falsificado;\nb) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.\n§ 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.",
+      "itens": [
+        "§ 1º: [[mesma pena]] do caput.",
+        "Falsifica e usa o mesmo papel: só o caput; uso = [[pós-fato impunível]].",
+        "§ 1º, III: crime [[próprio]] de quem exerce atividade comercial ou industrial.",
+        "§ 1º, III: exige [[proveito próprio ou alheio]] (dolo específico), sem necessidade de obtê-lo.",
+        "§ 1º, III, “b”: norma penal em [[branco homogênea]].",
+        "§ 5º: comércio irregular, clandestino ou de [[rua]] equivale a atividade comercial.",
+        "Vários verbos no mesmo contexto: [[crime único]]."
+      ],
+      "exemplo": "José, dono de mercearia, compra e expõe à venda bebidas alcoólicas com selo tributário falsificado, sem ter falsificado o selo. Praticou duas condutas do § 1º, III, “a” (adquirir e expor à venda), mas responde por um crime só.",
+      "atencao": "A divergência: parte da doutrina vê crime material no inciso III por causa de “em proveito próprio ou alheio”; o curso entende que é apenas dolo específico, e o crime continua formal."
+    },
+    {
+      "titulo": "J. Supressão de carimbo (§§ 2º e 3º) e forma privilegiada (§ 4º)",
+      "texto": [
+        "O **§ 2º** pune com **reclusão de 1 a 4 anos**, e multa, quem **suprime**, em qualquer dos papéis (que são **verdadeiros**, “quando legítimos”), **carimbo ou sinal de inutilização**, **com o fim de torná-los novamente utilizáveis**. Há dolo específico. O § 3º equipara quem **usa o papel depois de alterado**, sem ter sido o autor da supressão; se o mesmo agente suprimiu e usou, responde só pelo § 2º (pós-fato impunível).",
+        "O **§ 4º** é a **forma privilegiada**: quem **usa ou restitui à circulação**, embora recebido de **boa-fé**, qualquer dos papéis falsificados ou alterados do artigo e do § 2º, **depois de conhecer a falsidade ou alteração**. A pena é de **detenção de 6 meses a 2 anos, ou multa**. É a mesma lógica da moeda falsa privilegiada.",
+        "Mas atenção: se o agente recebeu o papel já sabendo da falsidade e o usa ou repassa, responde pelo **§ 1º** (pena igual à do caput), e não pelo § 4º."
+      ],
+      "lei": "§ 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:\nPena - reclusão, de um a quatro anos, e multa.\n§ 3º - Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.\n§ 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.",
+      "itens": [
+        "§ 2º: o papel é [[verdadeiro]]; o agente retira o carimbo de [[inutilização]].",
+        "§ 2º: exige o fim de torná-los [[novamente utilizáveis]] (dolo específico).",
+        "§ 2º: reclusão de [[1 a 4 anos]] e multa.",
+        "§ 3º: quem usa o papel [[depois de alterado]]; mesma pena do § 2º.",
+        "§ 4º (privilegiada): recebeu de [[boa-fé]] e usa ou repassa depois de conhecer a falsidade.",
+        "§ 4º: detenção de [[6 meses a 2 anos]], ou multa."
+      ],
+      "exemplo": "José compra um talão de estacionamento rotativo, usa-o e depois apaga a marca de utilização (dia e hora) para usá-lo de novo: § 2º. Já quem compra de boa-fé 10 bilhetes de transporte público falsos e, ao descobrir, os vende a Pedro, incorre no § 4º.",
+      "atencao": "Na supressão de carimbo, o papel não é falso: ele é legítimo, mas já utilizado. Sem o fim de tornar o papel novamente utilizável, não há o crime."
+    },
+    {
+      "titulo": "K. Petrechos de falsificação de papéis (art. 294) e majorante do art. 295",
+      "texto": [
+        "O **art. 294** pune com **reclusão de 1 a 3 anos**, e multa, quem **fabrica, adquire, fornece, possui ou guarda** objeto **especialmente destinado** à falsificação de qualquer dos papéis do art. 293. Tal como no art. 291, a lei pune um ato **preparatório**. É crime comum, **formal**, de ação múltipla. **Possuir** e **guardar** são condutas **permanentes**; as demais são instantâneas. Prevalece que **não cabe tentativa**.",
+        "O **art. 295** diz que, se o agente é **funcionário público** e comete o crime **prevalecendo-se do cargo**, a pena aumenta de **1/6 (sexta parte)**. Embora esteja logo abaixo do art. 294, prevalece na doutrina que a majorante vale para os **crimes do capítulo** (arts. 293 e 294), já que, se fosse só para o 294, o legislador teria criado um parágrafo dentro dele.",
+        "Os crimes do capítulo são **comuns**; a condição de funcionário só opera como **causa de aumento**, e somente quando há **abuso do cargo**."
+      ],
+      "lei": "Art. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:\nPena - reclusão, de um a três anos, e multa.\nArt. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.",
+      "itens": [
+        "Art. 294: reclusão de [[1 a 3 anos]] e multa.",
+        "Objeto: especialmente destinado à falsificação dos [[papéis do art. 293]].",
+        "Possuir e guardar: crime [[permanente]].",
+        "Tentativa: não cabe, segundo o entendimento [[prevalente]].",
+        "Art. 295: aumento de [[1/6]] (sexta parte).",
+        "Exige funcionário que cometa o crime [[prevalecendo-se do cargo]].",
+        "A majorante do 295 aplica-se aos arts. [[293 e 294]] (posição prevalente)."
+      ],
+      "exemplo": "Um servidor da prefeitura, valendo-se do acesso à gráfica municipal, fabrica clichês para falsificar guias de recolhimento do município: art. 294, com aumento de 1/6 do art. 295.",
+      "atencao": "O aumento do art. 295 é de 1/6, e não de 1/3 como no art. 327, § 2º, ou no art. 311-A, § 3º. A VUNESP cobra “intuito de lucro” ou “prejuízo” como se fossem a majorante: pegadinha."
+    },
+    {
+      "titulo": "L. Comparação rápida: moeda falsa × papéis públicos",
+      "texto": [
+        "Objeto: o art. 289 protege a **moeda de curso legal**; o art. 293, **papéis de emissão estatal ou de arrecadação** (selos, guias, títulos públicos). Penas do caput: 3 a 12 anos (moeda) × 2 a 8 anos (papéis).",
+        "Os dois têm **forma equiparada** (usar, guardar, introduzir), **forma privilegiada** (receber de boa-fé e repassar), **petrechos** (291 × 294, com penas de 2 a 6 × 1 a 3 anos) e **imitatio veri** como requisito. Na moeda falsa, a qualificadora do § 3º atinge o funcionário ou dirigente de banco de emissão; nos papéis, o servidor tem o aumento de 1/6 do art. 295.",
+        "A privilegiada da moeda falsa (detenção de 6 meses a 2 anos e multa) e a dos papéis (detenção de 6 meses a 2 anos **ou** multa) são parecidas: preste atenção na **conjunção** “e” × “ou”."
+      ],
+      "lei": "",
+      "itens": [
+        "Moeda falsa (289): [[3 a 12]]; papéis públicos (293): [[2 a 8]].",
+        "Petrechos de moeda (291): [[2 a 6]]; petrechos de papéis (294): [[1 a 3]].",
+        "Privilegiada de moeda (§ 2º): detenção, 6 meses a 2 anos [[e]] multa.",
+        "Privilegiada de papéis (§ 4º): detenção, 6 meses a 2 anos [[ou]] multa.",
+        "Aumento do funcionário nos papéis: [[1/6]] (art. 295)."
+      ],
+      "exemplo": "Quem falsifica um passe de transporte municipal comete o art. 293, VI (2 a 8 anos), e não moeda falsa. Quem falsifica a nota de R$ 100 comete o art. 289.",
+      "atencao": "A VUNESP trocou passe de transporte público por “selo ou sinal público”: o enquadramento correto é art. 293, VI."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Art. 289 por parágrafo",
+      "cor": "azul",
+      "linhas": [
+        "Caput: falsificar (fabricar ou alterar); [[3 a 12]] anos",
+        "§ 1º: importa, vende, guarda, introduz em circulação; [[mesma pena]]",
+        "§ 2º: recebeu de boa-fé e repassou; detenção de [[6 meses a 2 anos]]",
+        "§ 3º: funcionário ou dirigente de banco de emissão; [[3 a 15]] anos",
+        "§ 4º: desvia e faz circular moeda não autorizada; pena do [[§ 3º]]"
+      ],
+      "caiEmProva": "A banca troca a pena e a natureza (comum × própria) de cada parágrafo."
+    },
+    {
+      "titulo": "Falsificação grosseira",
+      "cor": "vermelho",
+      "linhas": [
+        "Sem [[imitatio veri]]: não é moeda falsa",
+        "Ninguém enganado: fato [[atípico]] (crime impossível)",
+        "Alguém enganado com prejuízo: [[estelionato]] (Súmula 73)",
+        "Competência: Justiça [[Estadual]] no estelionato",
+        "Insignificância: [[inaplicável]] à moeda falsa"
+      ],
+      "caiEmProva": "Pergunta a Justiça competente e o crime da falsificação grosseira: estelionato, Justiça Estadual."
+    },
+    {
+      "titulo": "Moeda falsa: privilegiada × equiparada",
+      "cor": "laranja",
+      "linhas": [
+        "Recebeu de [[má-fé]] e repassa: § 1º (3 a 12 anos)",
+        "Recebeu de [[boa-fé]], descobre e repassa: § 2º (detenção, 6 meses a 2 anos)",
+        "Recebeu de boa-fé e [[entrega à polícia]]: sem crime",
+        "Fabricou e depois usou: só o [[caput]]"
+      ],
+      "caiEmProva": "Três personagens (falsificador, introdutor, comerciante de boa-fé) numa mesma questão: caput, § 1º, § 2º."
+    },
+    {
+      "titulo": "Quem pode praticar (moeda)",
+      "cor": "roxo",
+      "linhas": [
+        "Caput e § 1º: crime [[comum]]",
+        "§ 2º: comum, mas exige recebimento de [[boa-fé]]",
+        "§ 3º: crime [[próprio]] (funcionário, diretor, gerente, fiscal de banco de emissão)",
+        "§ 4º: crime [[comum]], com pena do § 3º",
+        "Art. 290, p. único: funcionário com [[fácil ingresso]] na repartição"
+      ],
+      "caiEmProva": "“O § 4º só pode ser praticado por funcionário” é pegadinha."
+    },
+    {
+      "titulo": "Petrechos: moeda × papéis",
+      "cor": "verde",
+      "linhas": [
+        "Art. 291 (moeda): reclusão de [[2 a 6]] anos e multa",
+        "Art. 294 (papéis): reclusão de [[1 a 3]] anos e multa",
+        "Ambos punem ato [[preparatório]]",
+        "Objeto [[especialmente destinado]] à falsificação",
+        "Quem falsifica com o próprio maquinário: só o crime [[principal]]"
+      ],
+      "caiEmProva": "FCC (MP-PE 2012): Leo comprou aparelho, falsificou e circulou notas: responde unicamente por moeda falsa."
+    },
+    {
+      "titulo": "Objetos do art. 293 (incisos)",
+      "cor": "azul",
+      "linhas": [
+        "I - selo de controle [[tributário]], papel selado",
+        "II - papel de [[crédito público]] (não é moeda)",
+        "III - [[vale postal]] (revogado, segundo prevalece)",
+        "IV - cautela de penhor, caderneta de depósito de [[caixa econômica]]",
+        "V - talão, recibo, guia, alvará de [[rendas públicas]]",
+        "VI - bilhete, passe de transporte [[público]]"
+      ],
+      "caiEmProva": "A banca sempre pergunta a conduta de falsificar passe de transporte municipal: é art. 293, VI."
+    },
+    {
+      "titulo": "Equiparação do § 1º do art. 293",
+      "cor": "laranja",
+      "linhas": [
+        "I: [[usa, guarda, possui ou detém]] papel falsificado",
+        "II: importa, vende, restitui à circulação [[selo falsificado]]",
+        "III: comerciante ou industrial com produto de selo [[falso]] ou [[sem selo]]",
+        "III exige [[proveito próprio ou alheio]]",
+        "§ 5º: comércio [[irregular ou de rua]] equivale a atividade comercial"
+      ],
+      "caiEmProva": "Aparece a norma penal em branco do inciso III, “b” (selo exigido pela legislação tributária)."
+    },
+    {
+      "titulo": "Papéis públicos: formas especiais",
+      "cor": "roxo",
+      "linhas": [
+        "§ 2º: suprime [[carimbo]] de papel legítimo para reutilizar; 1 a 4 anos",
+        "§ 3º: usa o papel [[depois de alterado]]",
+        "§ 4º: privilegiada; [[boa-fé]] e depois repassa; detenção, 6 meses a 2 anos, ou multa",
+        "Art. 295: funcionário que se prevalece do cargo: [[+1/6]]"
+      ],
+      "caiEmProva": "Pós-fato impunível: quem suprime o carimbo e usa responde só pelo § 2º."
+    },
+    {
+      "titulo": "Consumação, tentativa e classificação",
+      "cor": "vermelho",
+      "linhas": [
+        "289 caput: consuma-se na [[fabricação ou alteração]]; admite tentativa",
+        "289 § 1º e 293 § 1º: tipo [[misto alternativo]]",
+        "293: crime [[formal]], sem exigir vantagem",
+        "294: possuir e guardar são [[permanentes]]; tentativa em regra [[inadmitida]]",
+        "292: consuma-se com a [[emissão]]"
+      ],
+      "caiEmProva": "Crime de ação múltipla: várias condutas no mesmo contexto formam crime único."
+    },
+    {
+      "titulo": "Art. 292: título ao portador",
+      "cor": "verde",
+      "linhas": [
+        "Emitir sem [[permissão legal]] nota, bilhete, ficha, vale ou título ao portador",
+        "Pena: detenção de [[1 a 6 meses]] ou multa",
+        "P. único: quem [[recebe ou utiliza como dinheiro]]: detenção de 15 dias a 3 meses, ou multa",
+        "Crime comum, doloso, consuma-se com a [[emissão]]"
+      ],
+      "caiEmProva": "É o único crime do capítulo da moeda com pena de detenção ou multa no caput."
+    }
+  ],
+  "prova": [
+    {"ponto": "Moeda falsa: fabricar ou alterar", "banca": "Ambas", "como": "Particular fabricou notas de excelente qualidade e a pergunta é qual crime. Resposta: moeda falsa (289, caput), e não falsidade documental ou petrechos."},
+    {"ponto": "Falsificação grosseira e Súmula 73 do STJ", "banca": "Ambas", "como": "Nota grosseira enganou o caixa: estelionato, Justiça Estadual. A banca oferece “moeda falsa” como isca."},
+    {"ponto": "Insignificância na moeda falsa", "banca": "Cebraspe", "como": "Valor ínfimo da cédula e item que diz ser aplicável o princípio da insignificância. Errado."},
+    {"ponto": "Falsificador, introdutor e comerciante de boa-fé", "banca": "Ambas", "como": "Três agentes: caput, § 1º e § 2º. Os três cometem moeda falsa, em formas diferentes (FGV, MPU 2025)."},
+    {"ponto": "Moeda falsa privilegiada: requisitos", "banca": "Ambas", "como": "Recebimento de boa-fé, descoberta posterior e restituição à circulação. Quem repassa de má-fé responde pelo § 1º."},
+    {"ponto": "Petrechos (art. 291) e sua absorção", "banca": "Ambas", "como": "Agente adquire aparelho e fabrica as notas: só moeda falsa. Quem apenas fabrica ou fornece o aparelho responde por petrechos."},
+    {"ponto": "Ato preparatório punido", "banca": "Cebraspe", "como": "Item diz que não se pune ato preparatório. Regra geral, sim; o art. 291 é exceção legal."},
+    {"ponto": "§ 3º do art. 289: crime próprio", "banca": "AOCP", "como": "Diretor de banco de emissão que autoriza impressão acima do limite: 289, § 3º, II (3 a 15 anos)."},
+    {"ponto": "Papéis públicos × documento público", "banca": "Ambas", "como": "Falsificar passe, selo ou guia é art. 293 (2 a 8 anos). Documento público (certidão, RG) é art. 297."},
+    {"ponto": "Majorante do art. 295 (1/6)", "banca": "AOCP", "como": "VUNESP: agente funcionário que comete o crime prevalecendo-se do cargo. A banca troca por intuito de lucro ou prejuízo."},
+    {"ponto": "Privilegiada dos papéis (§ 4º do 293)", "banca": "Ambas", "como": "Recebeu de boa-fé selo falso, descobriu e passou adiante. Pena de detenção (6 meses a 2 anos) ou multa, sem a mesma pena do caput."},
+    {"ponto": "Tipo misto alternativo e crime único", "banca": "Cebraspe", "como": "Agente adquire, guarda e usa moeda falsa do mesmo lote: um só crime."},
+    {"ponto": "Supressão de carimbo (§ 2º do 293)", "banca": "Ambas", "como": "Quem retira o carimbo do talão já usado para reutilizá-lo. Exige o fim de tornar o papel novamente utilizável."},
+    {"ponto": "Norma penal em branco do § 1º, III, “b”", "banca": "Cebraspe", "como": "A obrigatoriedade de selo vem da legislação tributária: norma penal em branco homogênea."},
+    {"ponto": "Art. 292: título ao portador", "banca": "Ambas", "como": "Emissão de vale ou ficha com promessa de pagamento ao portador, sem permissão legal. Pena de detenção ou multa."}
+  ],
+  "flash": [
+    {"f": "Pena do caput do art. 289 (moeda falsa).", "v": "Reclusão de 3 a 12 anos e multa."},
+    {"f": "Nota de R$ 100 grosseiramente falsificada engana um vendedor, que entrega a mercadoria. Qual o crime e qual a Justiça?", "v": "Estelionato, Justiça Estadual (Súmula 73 do STJ). Não há moeda falsa por falta de imitatio veri."},
+    {"f": "O princípio da insignificância se aplica à moeda falsa?", "v": "Não (STJ e STF). O bem jurídico é a fé pública."},
+    {"f": "Moeda falsa: crime consuma-se quando?", "v": "Com a fabricação ou alteração; não precisa entrar em circulação."},
+    {"f": "O § 1º do art. 289 pune quem?", "v": "Importa, exporta, adquire, vende, troca, cede, empresta, guarda ou introduz moeda falsa na circulação. Mesma pena do caput."},
+    {"f": "Marcos fabrica nota falsa e depois a usa para pagar uma conta. Responde por quê?", "v": "Só pelo caput do art. 289. O uso é pós-fato impunível."},
+    {"f": "Carla recebe nota falsa de troco, sem notar. Depois descobre e a usa na padaria. Qual figura?", "v": "Moeda falsa privilegiada, art. 289, § 2º: detenção de 6 meses a 2 anos e multa."},
+    {"f": "Por que a privilegiada da moeda falsa é infração de menor potencial ofensivo e permite sursis processual?", "v": "Pena máxima de 2 anos (IMPO) e mínima de 6 meses (até 1 ano): art. 289, § 2º."},
+    {"f": "Pena do § 3º do art. 289 e quem comete.", "v": "Reclusão de 3 a 15 anos e multa; funcionário público ou diretor, gerente ou fiscal de banco de emissão (crime próprio)."},
+    {"f": "O § 4º do art. 289 (desvia e faz circular moeda não autorizada) é crime próprio?", "v": "Não, é comum; só a pena é a mesma do § 3º."},
+    {"f": "Moeda de cruzeiro (sem curso legal) falsificada hoje: art. 289?", "v": "Não. O objeto é moeda de curso legal no país ou no exterior."},
+    {"f": "Art. 290: pena e uma de suas condutas.", "v": "Reclusão de 2 a 8 anos e multa; formar cédula com fragmentos de cédulas verdadeiras, suprimir sinal de inutilização ou restituí-la à circulação."},
+    {"f": "O máximo da pena do art. 290 sobe para quanto e quando?", "v": "12 anos, se cometido por funcionário que trabalha na repartição onde o dinheiro estava recolhido, ou nela tem fácil ingresso em razão do cargo."},
+    {"f": "Pena do art. 291 (petrechos para falsificação de moeda).", "v": "Reclusão de 2 a 6 anos e multa."},
+    {"f": "Leo comprou um aparelho de falsificação, fabricou cédulas falsas e as colocou em circulação. Qual(is) crime(s)?", "v": "Somente moeda falsa (art. 289). O petrecho é absorvido (FCC, MP-PE 2012)."},
+    {"f": "Talles fabrica máquina de falsificar moedas e tenta passar uma nota de R$ 3,00 falsa. Responde por quê?", "v": "Só por petrechos (art. 291). A moeda de R$ 3 não tem imitatio veri (OAB XXVII)."},
+    {"f": "Por que o art. 291 é exceção à regra geral dos atos preparatórios?", "v": "A lei transformou em crime autônomo um ato que seria apenas preparatório da moeda falsa (art. 31 do CP não se aplica)."},
+    {"f": "Pena do art. 292 (título ao portador).", "v": "Detenção de 1 a 6 meses, ou multa. Parágrafo único: 15 dias a 3 meses, ou multa."},
+    {"f": "Pena do caput do art. 293 (falsificar papéis públicos).", "v": "Reclusão de 2 a 8 anos e multa."},
+    {"f": "Falsificar um DARF enquadra-se em qual inciso do art. 293?", "v": "Inciso V (documento relativo a arrecadação de rendas públicas)."},
+    {"f": "Falsificar bilhete de empresa de transporte privada: art. 293, VI?", "v": "Não. O transporte deve ser administrado por União, Estado ou Município; pode ser art. 298 (documento particular)."},
+    {"f": "Tirso, servidor, imprime dez passes de transporte público municipal para usar nos deslocamentos. Qual crime (VUNESP 2018)?", "v": "Falsificação de papéis públicos (art. 293, VI)."},
+    {"f": "Quem falsifica um selo tributário e depois o guarda responde por quê?", "v": "Só pelo caput do 293 (pós-fato impunível quanto ao § 1º, I)."},
+    {"f": "O § 1º, III, do art. 293 é crime comum ou próprio?", "v": "Próprio: de quem exerce atividade comercial ou industrial. O § 5º equipara o comércio irregular ou de rua."},
+    {"f": "Por que o § 1º, III, “b”, do 293 é norma penal em branco?", "v": "Depende da legislação tributária para saber em quais produtos o selo é obrigatório (homogênea)."},
+    {"f": "Qual o fim especial exigido no § 2º do art. 293 (supressão de carimbo)?", "v": "Torná-los novamente utilizáveis. Pena: reclusão de 1 a 4 anos e multa."},
+    {"f": "Pena e requisito do § 4º do art. 293.", "v": "Detenção de 6 meses a 2 anos, ou multa; recebeu de boa-fé, depois conheceu a falsidade e usou ou repassou o papel."},
+    {"f": "Pena do art. 294 e se cabe tentativa.", "v": "Reclusão de 1 a 3 anos e multa; em regra, não cabe tentativa."},
+    {"f": "Qual o aumento do art. 295 e para quais crimes vale (posição prevalente)?", "v": "1/6, se funcionário prevalecendo-se do cargo; aplica-se aos arts. 293 e 294."},
+    {"f": "Possuir e guardar objeto de falsificação (294): crime instantâneo ou permanente?", "v": "Permanente nas modalidades possuir e guardar; instantâneo nas demais."},
+    {"f": "Súmula 17 do STJ: o que diz e qual a consequência?", "v": "O falso que se exaure no estelionato, sem mais potencialidade lesiva, é absorvido por ele."},
+    {"f": "Moeda falsa × papel público: pena do caput de cada um.", "v": "Moeda falsa: 3 a 12 anos; papéis públicos (293): 2 a 8 anos."},
+    {"f": "Lacuna: Art. 289, § 2º: Quem, tendo recebido de ______, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de ______ a falsidade.", "v": "boa-fé; conhecer."},
+    {"f": "Lacuna: Art. 295 - Se o agente é funcionário público, e comete o crime ______ do cargo, aumenta-se a pena de ______ parte.", "v": "prevalecendo-se; sexta."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Particular que fabrica, com impressora doméstica e papel comum, notas de R$ 100,00 de má qualidade, imediatamente reconhecidas como falsas por qualquer pessoa, pratica o crime de moeda falsa em sua forma tentada.", "alternativas": [], "gabarito": "E", "comentario": "Falta a imitatio veri. Falsificação grosseira, incapaz de enganar o homem médio, torna o fato atípico como moeda falsa (crime impossível, art. 17 do CP). Poderia haver estelionato apenas se alguém fosse efetivamente enganado (Súmula 73 do STJ)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente usar papel-moeda grosseiramente falsificado para enganar um comerciante desatento e obtiver vantagem indevida, responderá por estelionato, de competência da Justiça Estadual.", "alternativas": [], "gabarito": "C", "comentario": "É o teor da Súmula 73 do STJ: falsificação grosseira que engana a vítima configura estelionato, de competência estadual, e não moeda falsa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em razão da ínfima quantia de uma cédula falsificada, o STJ admite a aplicação do princípio da insignificância ao crime de moeda falsa.", "alternativas": [], "gabarito": "E", "comentario": "O STJ, acompanhando o STF, não aplica a insignificância ao art. 289, porque o bem tutelado é a fé pública, e não o valor da cédula (HC 257.421/MG)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lucas fabricou notas falsas de R$ 100,00, entregou-as a José, que sabia da falsidade e as colocou em circulação. Caio, comerciante, recebeu uma nota de boa-fé, soube da falsidade depois e a repassou. Lucas responde pelo caput, José pelo § 1º e Caio pelo § 2º do art. 289 do CP.", "alternativas": [], "gabarito": "C", "comentario": "Lucas falsificou (caput). José introduziu em circulação conhecendo a falsidade (§ 1º, mesma pena). Caio recebeu de boa-fé, descobriu e repassou (§ 2º, privilegiada)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem fabrica cédulas falsas e depois as utiliza para pagar compras responde por moeda falsa (caput) em concurso material com o delito do § 1º, que pune introduzir moeda falsa em circulação.", "alternativas": [], "gabarito": "E", "comentario": "O uso posterior pelo próprio falsificador é pós-fato impunível. Responde apenas pelo caput. O § 1º é voltado a quem não é o autor da falsificação."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O § 2º do art. 289 do CP, que trata da moeda falsa privilegiada, comina pena de detenção de seis meses a dois anos, e multa, sendo infração de menor potencial ofensivo e admitindo suspensão condicional do processo.", "alternativas": [], "gabarito": "C", "comentario": "Pena máxima de 2 anos (Lei 9.099/95, art. 61) e mínima de 6 meses, abaixo do teto de 1 ano para o sursis processual (art. 89)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O § 4º do art. 289 do CP, ao punir quem desvia e faz circular moeda cuja circulação ainda não estava autorizada, constitui crime próprio, pois só pode ser praticado por funcionário público ou dirigente de banco de emissão.", "alternativas": [], "gabarito": "E", "comentario": "O § 4º é crime comum, pode ser praticado por qualquer pessoa; apenas a pena é a do § 3º (3 a 15 anos), que sim é crime próprio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem adquire aparelho especialmente destinado à falsificação de moeda e o guarda em casa, sem ainda ter falsificado qualquer cédula, comete o crime de petrechos para falsificação de moeda, apesar de se tratar de conduta meramente preparatória.", "alternativas": [], "gabarito": "C", "comentario": "O art. 291 pune como crime autônomo atos que seriam preparatórios, entre eles adquirir e guardar objeto especialmente destinado à falsificação de moeda."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem falsifica um passe de transporte de empresa administrada por município comete o crime de falsificação de papéis públicos, cuja pena pode ser aumentada de um sexto se o agente for funcionário público e cometer o delito prevalecendo-se do cargo.", "alternativas": [], "gabarito": "C", "comentario": "Passe de transporte de empresa administrada por ente federativo é objeto do art. 293, VI. O art. 295 aumenta a pena de 1/6 para funcionário público que se prevalece do cargo."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A falsificação de bilhete de empresa privada de transporte coletivo caracteriza o crime do art. 293 do CP, pois o bem jurídico tutelado é a fé pública.", "alternativas": [], "gabarito": "E", "comentario": "O inciso VI do art. 293 exige empresa de transporte administrada pela União, Estado ou Município. Bilhete de empresa privada pode configurar falsificação de documento particular (art. 298)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O comerciante que, em sua loja, mantém em depósito, para venda, produtos com selo de controle tributário falsificado, ainda que não tenha sido o autor da falsificação, pratica o crime do art. 293, § 1º, III, “a”, do CP.", "alternativas": [], "gabarito": "C", "comentario": "O § 1º, III, “a” equipara ao caput quem, no exercício de atividade comercial ou industrial, mantém em depósito ou vende mercadoria com selo tributário falsificado, em proveito próprio ou alheio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem suprime carimbo de inutilização de talão de estacionamento rotativo já utilizado, com o fim de reutilizá-lo, comete o crime do art. 293, § 2º, do CP, ainda que não consiga reutilizar o papel.", "alternativas": [], "gabarito": "C", "comentario": "O crime se consuma com a simples supressão do sinal de inutilização do papel legítimo, com o fim de torná-lo novamente utilizável. O benefício não é exigido."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A forma privilegiada do art. 293, § 4º, do CP aplica-se também a quem recebeu o papel falsificado já sabendo da falsidade e o repassa, porque a pena é menor.", "alternativas": [], "gabarito": "E", "comentario": "A privilegiada exige o recebimento de boa-fé e o conhecimento posterior da falsidade. Quem recebe sabendo da falsidade e usa ou repassa responde pelo § 1º (mesma pena do caput)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de petrechos de falsificação de papéis públicos (art. 294 do CP) admite, por entendimento majoritário, a forma tentada, por se tratar de crime formal de ação múltipla.", "alternativas": [], "gabarito": "E", "comentario": "Prevalece que não cabe tentativa, pois o tipo já antecipa a punição de ato preparatório. Possuir e guardar são, ainda, condutas permanentes."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta corretamente a consequência jurídica de um indivíduo que, utilizando aparelho adquirido de desconhecido para falsificar moedas, fabrica cédulas falsas de cem reais e as coloca em circulação.", "alternativas": ["A) Responde apenas por petrechos para falsificação de moeda.", "B) Responde por petrechos e moeda falsa em concurso formal.", "C) Responde por petrechos e moeda falsa em concurso material.", "D) Responde apenas por moeda falsa, sendo os petrechos absorvidos.", "E) Responde por estelionato, por ter obtido vantagem com as cédulas."], "gabarito": "D", "comentario": "O petrecho é meio para a fabricação e uso da moeda falsa: o crime-fim (art. 289) absorve o art. 291. Não há concurso. Estelionato não se aplica porque a moeda falsa é crime próprio contra a fé pública."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito do art. 289, § 2º, do Código Penal, é correto afirmar que", "alternativas": ["A) pune quem recebe a moeda falsa sabendo de sua falsidade e a repassa.", "B) tem pena de reclusão de 3 a 12 anos.", "C) exige recebimento de boa-fé, conhecimento posterior da falsidade e restituição à circulação.", "D) só pode ser praticado por funcionário público.", "E) afasta a tipicidade se o valor da moeda for baixo."], "gabarito": "C", "comentario": "É a moeda falsa privilegiada. A: quem recebe sabendo e repassa pratica o § 1º. B: pena de detenção de 6 meses a 2 anos e multa. D: crime comum. E: a insignificância não se aplica."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a Súmula 73 do STJ, é correto afirmar que", "alternativas": ["A) a utilização de papel-moeda grosseiramente falsificado configura moeda falsa, de competência federal.", "B) a utilização de papel-moeda grosseiramente falsificado configura, em tese, estelionato, de competência da Justiça Estadual.", "C) a falsificação grosseira afasta qualquer crime, mesmo que a vítima tenha sido enganada.", "D) o estelionato é absorvido pela moeda falsa grosseira.", "E) aplica-se apenas à moeda metálica."], "gabarito": "B", "comentario": "A súmula diz que a utilização de papel-moeda grosseiramente falsificado configura, em tese, estelionato, competência estadual. A, C e D contradizem o enunciado; E é invenção (a súmula fala em papel-moeda)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao art. 290 do Código Penal (crimes assimilados ao de moeda falsa), assinale a alternativa correta.", "alternativas": ["A) A pena é de reclusão de 2 a 8 anos e multa; o máximo sobe para 12 anos se o crime é cometido por funcionário da repartição onde o dinheiro estava recolhido.", "B) A pena é de detenção de 1 a 4 anos.", "C) Pune quem fabrica a cédula do zero.", "D) O crime só é próprio de funcionário público.", "E) Não admite tentativa por ser crime unissubsistente."], "gabarito": "A", "comentario": "O art. 290 comina 2 a 8 anos de reclusão, e multa, com o máximo elevado a 12 se o agente é funcionário da repartição. C descreve o art. 289. D: é crime comum em regra. E: admite tentativa."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O funcionário público que, prevalecendo-se do cargo, falsifica selo destinado a controle tributário comete o crime do art. 293 do Código Penal. Considerando o art. 295, a pena sofrerá", "alternativas": ["A) aumento de 1/3.", "B) aumento de 1/6.", "C) aumento da metade.", "D) redução de 1/6.", "E) nenhum aumento, pois o crime é comum."], "gabarito": "B", "comentario": "O art. 295 aumenta a pena de sexta parte se o agente é funcionário público e comete o crime prevalecendo-se do cargo. A fração de 1/3 aparece no art. 327, § 2º, e no art. 311-A, § 3º, que não são os aplicáveis."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "José, dono de uma mercearia, adquire e expõe à venda garrafas de bebida com selo de controle tributário falsificado, sem ser o autor da falsificação. Nesse caso, José", "alternativas": ["A) não pratica crime, porque não falsificou o selo.", "B) responde por dois crimes do art. 293, § 1º, III, em concurso material.", "C) responde por um único crime do art. 293, § 1º, III, “a”, pois se trata de tipo misto alternativo.", "D) responde por estelionato.", "E) responde pelo art. 293, § 2º, por suprimir sinal de inutilização."], "gabarito": "C", "comentario": "Adquirir e expor à venda são verbos do mesmo tipo misto alternativo; no mesmo contexto, crime único. Não é preciso ser o falsificador para responder pelo § 1º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao art. 293, § 4º, do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Aplica-se a quem recebeu papel falsificado de má-fé e o repassou.", "B) Prevê detenção de seis meses a dois anos, ou multa, para quem usa ou restitui à circulação o papel recebido de boa-fé depois de conhecer a falsidade.", "C) Prevê reclusão de 2 a 8 anos.", "D) Pune quem suprime o carimbo de inutilização do papel.", "E) É crime próprio de funcionário público."], "gabarito": "B", "comentario": "É a forma privilegiada do art. 293. A: o recebimento de má-fé gera o § 1º. C: pena do caput. D: conduta do § 2º. E: crime comum."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O art. 291 do Código Penal tipifica como crime fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de moeda. Sobre esse delito, é correto afirmar que", "alternativas": ["A) é a regra: os atos preparatórios são sempre puníveis.", "B) é exceção legal à impunidade dos atos preparatórios; exige que o objeto seja especialmente destinado à falsificação.", "C) só pode ser praticado por quem integre a Casa da Moeda.", "D) tem pena de detenção.", "E) exige que a moeda tenha sido efetivamente falsificada."], "gabarito": "B", "comentario": "Em regra os atos preparatórios não são puníveis (art. 31); o art. 291 é exceção expressa. A pena é de reclusão de 2 a 6 anos. O crime é comum e independe de a moeda ser falsificada."}
+  ],
+  "ofic": [
+    {"banca": "FGV", "ano": "2025", "cargo": "Técnico - Polícia Institucional (MPU)", "tipo": "me", "enunciado": "Após fabricar dezenas de notas de R$ 100,00, com o objetivo de, posteriormente, repassá-las aos estabelecimentos comerciais da sua cidade, Lucas as guardou em uma gaveta, além de entregar parte do material a José, seu familiar. Registre-se que José, conhecendo a procedência dos papéis-moedas, os introduziu no mercado consumerista. Por fim, Caio, dono de uma banca de jornal, tendo recebido de boa-fé, como verdadeira, uma das notas de R$ 100,00, a restituiu à circulação, depois de conhecer da falsidade. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que:", "alternativas": ["a) José responderá pelo crime de moeda falsa. Por sua vez, as condutas de Lucas e Caio são formalmente atípicas;", "b) Lucas responderá pelo crime de moeda falsa. Por sua vez, as condutas de José e Caio são formalmente atípicas;", "c) José e Caio responderão pelo crime de moeda falsa. Por sua vez, a conduta de Lucas é formalmente atípica;", "d) Lucas e José responderão pelo crime de moeda falsa. Por sua vez, a conduta de Caio é formalmente atípica;", "e) Lucas, José e Caio responderão pelo crime de moeda falsa."], "gabarito": "E", "comentario": "Lucas, o falsificador, responde pelo caput. José, que introduziu as notas em circulação sabendo da falsidade, pelo § 1º. Caio, que recebeu de boa-fé e repassou após descobrir, pelo § 2º (privilegiada). Nenhuma das condutas é atípica."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Analista Administrativo (TJ SC)", "tipo": "me", "enunciado": "Caio, particular, falsificou, com extrema qualidade, papel moeda de curso legal na República Federativa do Brasil, fabricando dezenas de notas de cinquenta reais, com o objetivo de colocá-las em circulação no mercado. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de:", "alternativas": ["A) falsificação de documento particular;", "B) falsificação de documento público;", "C) petrechos de falsificação;", "D) falsidade ideológica;", "E) moeda falsa."], "gabarito": "E", "comentario": "Falsificar, fabricando, papel-moeda de curso legal é o núcleo do art. 289, caput. A boa qualidade da falsificação demonstra a imitatio veri. Petrechos seria pelo maquinário; os demais tratam de documentos."},
+    {"banca": "FGV", "ano": "2023", "cargo": "Conciliador (TJ BA)", "tipo": "me", "enunciado": "João compareceu ao pequeno comércio de Joana, idosa de 71 anos de idade. Após colocar diversos produtos em um carrinho de compras, o agente dirigiu-se ao caixa, ocasião em que entregou à proprietária papel-moeda grosseiramente falsificado, para fins de pagamento. Em seguida, logrando êxito em seu intento, João deixou o estabelecimento e se evadiu. Nesse cenário, considerando as disposições do Código Penal e o entendimento dominante do Superior Tribunal de Justiça, João incorrerá no crime de:", "alternativas": ["A) estelionato, persequível mediante ação penal pública incondicionada;", "B) moeda falsa, persequível mediante ação penal pública incondicionada;", "C) furto, persequível mediante ação penal pública incondicionada;", "D) moeda falsa qualificado, por se tratar de vítima idosa;", "E) estelionato qualificado, por se tratar de vítima idosa."], "gabarito": "A", "comentario": "Falsificação grosseira que enganou a vítima é estelionato (Súmula 73 do STJ). Como a vítima tem mais de 70 anos, a ação é pública incondicionada (art. 171, § 5º, IV). Não há “estelionato qualificado” por idade nesse sentido."},
+    {"banca": "FCC", "ano": "2012", "cargo": "Analista Ministerial - Jurídica (MP PE)", "tipo": "me", "enunciado": "Leo adquiriu de pessoa desconhecida um aparelho destinado à falsificação de moeda. Em seguida, fabricou várias cédulas falsas de cem reais e as colocou em circulação, adquirindo bens diversos. Nesse caso, Leo responderá", "alternativas": ["A) pelos crimes de petrechos para falsificação de moeda, em continuidade delitiva.", "B) unicamente pelo crime de petrechos para falsificação de moeda.", "C) pelos crimes de petrechos para falsificação de moeda e moeda falsa, em concurso formal.", "D) pelos crimes de petrechos para falsificação de moeda e moeda falsa, em concurso material.", "E) unicamente pelo crime de moeda falsa."], "gabarito": "E", "comentario": "O aparelho foi adquirido e usado na própria falsificação, que é o crime-fim. Aplica-se a consunção: o art. 289 absorve o art. 291. Não há concurso nem continuidade delitiva."},
+    {"banca": "Exame de Ordem (OAB)", "ano": "2018", "cargo": "Advogado, Exame XXVII, 1ª fase", "tipo": "me", "enunciado": "Talles, desempregado, decide utilizar seu conhecimento de engenharia para fabricar máquina destinada à falsificação de moedas. Ao mesmo tempo, pega uma moeda falsa de R$ 3,00 (três reais) e, com um colega também envolvido com falsificações, tenta colocá-la em livre circulação, para provar o sucesso da empreitada. Ocorre que aquele que recebe a moeda percebe a falsidade rapidamente, em razão do valor suspeito, e decide chamar a Polícia, que apreende a moeda e o maquinário já fabricado. Talles é indiciado pela prática de crimes e, já na Delegacia, liga para você, na condição de advogado(a), para esclarecimentos sobre a tipicidade de sua conduta. Considerando as informações narradas, em conversa sigilosa com seu cliente, você deverá esclarecer que a conduta de Talles configura", "alternativas": ["A) atos preparatórios, sem a prática de qualquer delito.", "B) crimes de moeda falsa e de petrechos para falsificação de moeda.", "C) crime de petrechos para falsificação de moeda, apenas.", "D) crime de moeda falsa, apenas, em sua modalidade tentada."], "gabarito": "C", "comentario": "A moeda de R$ 3,00 não tem imitatio veri, logo não há moeda falsa nem tentativa. A fabricação do maquinário, porém, é o crime autônomo do art. 291."},
+    {"banca": "VUNESP", "ano": "2018", "cargo": "Investigador de Polícia (PC BA)", "tipo": "me", "enunciado": "Teodoro, 30 anos de idade, brasileiro, casado e sem antecedentes, falsificou 10 cédulas de R$ 10,00 (dez reais) com o intuito de introduzi-las em circulação, na conduta de pagar uma conta de TV a cabo atrasada. A caminho da casa lotérica, no entanto, foi abordado por policiais e, assustado, entregou as cédulas e confessou a falsificação. Considerando-se a situação hipotética, é correto afirmar que:", "alternativas": ["A) Teodoro praticou o crime de moeda falsa na modalidade tentada, pois não conseguiu consumar seu intento que era o de colocar as cédulas em circulação.", "B) tendo em vista o ínfimo valor das cédulas falsificadas, trata-se de fato atípico.", "C) Teodoro praticou o crime de moeda falsa na modalidade consumada e, se condenado, poderá receber uma pena de reclusão de 3 (três) a 12 (doze) anos, mais a imposição de multa.", "D) apesar de ter falsificado as cédulas, tendo em vista que as entregou à autoridade policial antes de introduzi-las na circulação, Teodoro poderá ter reconhecida em seu favor a figura privilegiada prevista no § 2º do art. 289 do Código Penal, que trata de figura privilegiada.", "E) por ter falsificado as cédulas visando pagar uma conta atrasada, Teodoro poderá alegar estado de necessidade e ter reconhecida a excludente de ilicitude."], "gabarito": "C", "comentario": "A moeda falsa se consuma com a falsificação, independentemente de circulação (A errada). O valor baixo não afasta o crime (B: sem insignificância). A privilegiada exige recebimento de boa-fé (D). Dívida comum não configura estado de necessidade (E)."},
+    {"banca": "VUNESP", "ano": "2015", "cargo": "Procurador Jurídico (Câmara Municipal de Marília/SP)", "tipo": "me", "enunciado": "Aquele que guarda instrumento especialmente destinado à falsificação de moeda", "alternativas": ["A) comete crime equiparado ao crime de falsificação de moeda (CP, art. 289), mas receberá pena reduzida.", "B) comete crime equiparado ao crime de falsificação de moeda (CP, art. 289), com idêntica pena.", "C) comete crime assimilado ao crime de falsificação de moeda (CP, art. 290).", "D) comete o crime de petrechos para falsificação de moeda (CP, art. 291).", "E) não comete crime algum, por se tratar de ato preparatório."], "gabarito": "D", "comentario": "Guardar objeto especialmente destinado à falsificação de moeda é verbo do art. 291, exceção legal que pune ato preparatório."},
+    {"banca": "VUNESP", "ano": "2018", "cargo": "Administrador Judiciário (TJ SP)", "tipo": "me", "enunciado": "Tirso de Arruda é servidor público e nas horas de folga auxilia seu irmão, Tássio, em uma pequena gráfica, sem qualquer remuneração. Aproveitando-se dos materiais ali existentes, imprimiu dez passes de transporte público municipal, para usar nos deslocamentos de casa para o trabalho e vice-versa. Ao agir dessa forma, Tirso cometeu o crime", "alternativas": ["A) de falsificação de selo ou sinal público.", "B) de falsificação de papéis públicos.", "C) de emissão de título ao portador sem permissão legal.", "D) de falsificação de documento público.", "E) assimilado ao de moeda falsa."], "gabarito": "B", "comentario": "Falsificar passe de transporte de empresa administrada pelo Município é o art. 293, VI. Como Tirso é servidor, mas não se prevaleceu do cargo (agiu na gráfica do irmão), não incide o art. 295."},
+    {"banca": "VUNESP", "ano": "2012", "cargo": "Escrevente Técnico Judiciário (TJ SP)", "tipo": "me", "enunciado": "O crime de “petrechos de falsificação” (CP, art. 294), por expressa disposição do art. 295 do CP, tem a pena aumentada de sexta parte se o agente", "alternativas": ["A) é funcionário público.", "B) é funcionário público, e comete o crime, prevalecendo-se do cargo.", "C) tem intuito de lucro.", "D) confecciona documento falso hábil a enganar o homem médio.", "E) causa, com sua ação, prejuízo ao erário público."], "gabarito": "B", "comentario": "O art. 295 exige que o agente seja funcionário público e cometa o crime prevalecendo-se do cargo; ser servidor, só por isso, não basta."},
+    {"banca": "VUNESP", "ano": "2017", "cargo": "Escrevente Técnico Judiciário (TJ SP)", "tipo": "me", "enunciado": "O crime denominado “petrechos de falsificação” (CP, art. 294) tem a pena aumentada, de acordo com o art. 295 do CP, se", "alternativas": ["A) cometido em detrimento de órgão público ou da administração indireta.", "B) o agente for funcionário público e cometer o crime prevalecendo-se do cargo.", "C) causar expressivo prejuízo à fé pública.", "D) a vítima for menor de idade, idosa ou incapaz.", "E) praticado com intuito de lucro."], "gabarito": "B", "comentario": "É a majorante de 1/6 do art. 295: funcionário público que comete o crime prevalecendo-se do cargo."},
+    {"banca": "VUNESP", "ano": "2015", "cargo": "Escrevente Técnico Judiciário (TJ SP)", "tipo": "me", "enunciado": "O caput do art. 293 do CP tipifica a falsificação de papéis públicos, especial e expressamente no que concerne às seguintes ações:", "alternativas": ["A) produção e confecção.", "B) contrafação e conspurcação.", "C) fabricação e alteração.", "D) adulteração e corrupção.", "E) corrupção e produção."], "gabarito": "C", "comentario": "O caput do art. 293 diz “falsificar, fabricando-os ou alterando-os”: fabricação (contrafação) e alteração (adulteração)."},
+    {"banca": "FGV", "ano": "2010", "cargo": "Delegado de Polícia (PC AP)", "tipo": "me", "enunciado": "Relativamente ao tema dos crimes contra a fé pública, analise as afirmativas a seguir. I. O crime de atestado médico falso só é punido com detenção se há intuito de lucro. II. A simples posse de qualquer objeto especialmente destinado à falsificação de moeda constitui crime punido com pena de reclusão. III. A reprodução ou alteração de selo ou peça filatélica que tenha valor para coleção constitui modalidade criminosa, independentemente dessa reprodução ou a alteração estar visivelmente anotada no verso do selo ou peça. Assinale:", "alternativas": ["A) se somente a afirmativa I estiver correta.", "B) se somente a afirmativa II estiver correta.", "C) se somente a afirmativa III estiver correta.", "D) se somente as afirmativas II e III estiverem corretas.", "E) se todas as afirmativas estiverem corretas."], "gabarito": "B", "comentario": "A afirmativa II está correta: possuir ou guardar petrechos de moeda falsa é crime do art. 291 (reclusão de 2 a 6 anos). A I está errada (o atestado médico falso é punido com detenção; o intuito de lucro gera multa cumulativa) e a III também (a reprodução visivelmente anotada afasta o crime do art. 303)."},
+    {"banca": "Cebraspe", "ano": "2012", "cargo": "Juiz (TJ BA)", "tipo": "me", "enunciado": "Considerando o que dispõe o CP a respeito dos crimes contra a incolumidade, a paz, a fé e a administração públicas, assinale a opção correta.", "alternativas": ["A) Não integram o tipo penal perigo de desastre ferroviário os veículos de tração mecânica por meio de cabo aéreo.", "B) Considere que João, Pedro, Antônio e Joaquim, todos maiores de idade, associem-se com a finalidade de falsificar um único ingresso de evento esportivo. Nessa situação, a conduta dos agentes se amolda ao crime de quadrilha.", "C) Suponha que Maria, de dezenove anos de idade, receba, de boa-fé, de um desconhecido passe falso de transporte de empresa administrada pelo governo e o utilize imediatamente após ser alertada, por seu irmão, da falsidade do bilhete. Nessa situação, a conduta de Maria caracteriza-se como atípica.", "D) Responde criminalmente o funcionário público que, em razão da função, e mesmo antes de assumi-la, aceita promessa de vantagem indevida, ainda que não venha a recebê-la.", "E) Não é prevista a modalidade culposa para o crime de desabamento."], "gabarito": "D", "comentario": "A C é falsa: Maria recebeu de boa-fé, soube da falsidade e usou o passe, o que é a forma privilegiada do art. 293, § 4º (detenção de 6 meses a 2 anos, ou multa). A D é a corrupção passiva do art. 317, que alcança quem aceita promessa mesmo antes de assumir a função, em razão dela."},
+    {"banca": "Cebraspe", "ano": "2011", "cargo": "Defensor Público (DPE MA)", "tipo": "me", "enunciado": "Acerca dos crimes contra a fé pública e contra a administração pública, assinale a opção correta.", "alternativas": ["A) A incidência da circunstância agravante relativa ao abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão não se mostra incompatível com o delito de peculato.", "B) Caracteriza o delito de moeda falsa a fabricação de instrumento ou de qualquer objeto especialmente destinado à falsificação de moeda.", "C) Reconhecer como verdadeira, no exercício de função pública, firma ou letra que não o seja caracteriza o delito de falsificação de documento particular.", "D) Destruir, em benefício próprio ou de outrem, documento público ou particular verdadeiro de que não se pode dispor configura o delito de falsidade ideológica.", "E) A consumação do crime de peculato-apropriação ocorre no momento em que o funcionário público, em virtude do cargo, começa a dispor do bem móvel de que se tenha apropriado, como se proprietário dele fosse."], "gabarito": "E", "comentario": "A B está errada: fabricar petrecho é o crime de petrechos (art. 291), e não moeda falsa. A C trata do falso reconhecimento de firma (art. 300) e a D, da supressão de documento (art. 305). O peculato-apropriação consuma-se quando o servidor passa a se comportar como dono do bem (E)."}
+  ],
+  "lei": []
+}

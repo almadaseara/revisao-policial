@@ -1,0 +1,735 @@
+{
+  "id": "rl01",
+  "titulo": "Conjuntos numéricos, sistema de medidas, razões, proporções e porcentagens",
+  "resumo": [
+    {
+      "titulo": "A. Conjuntos numéricos",
+      "texto": [
+        "Os **naturais** (N) são 0, 1, 2, 3... Os **inteiros** (Z) acrescentam os negativos. Os **racionais** (Q) são as frações **a/b**, com b diferente de zero. Os **irracionais** não podem ser escritos como fração, como √2 e π. Juntos, racionais e irracionais formam os **reais** (R).",
+        "Regra de ouro: todo número cuja representação decimal é **finita** ou **dízima periódica** é racional. Dízima periódica, como 0,777..., tem fração geratriz (0,777... = 7/9). Raiz não exata (√2, √3) é irracional. Raiz exata (√9 = 3) é racional."
+      ],
+      "itens": [
+        "Todo natural é inteiro, e todo inteiro é racional, mas **nem todo racional é inteiro** (1/2 é racional e não é inteiro).",
+        "Dízima periódica é [[racional]]; raiz não exata é [[irracional]].",
+        "Em questões de conjuntos, leia a convenção do enunciado: se o texto não diz se o zero é natural, a afirmativa que depende disso não pode ser julgada isoladamente.",
+        "Os reais contêm racionais e [[irracionais]]; não há número real que seja ao mesmo tempo racional e irracional.",
+        "Número negativo não tem raiz real de índice par (√(−4) não é real)."
+      ],
+      "exemplo": "Os números 0,777..., √2, −5/2 e 0,25 são quantos racionais? 0,777... = 7/9 (racional); √2 (irracional); −5/2 (racional); 0,25 = 1/4 (racional). Resposta: 3 racionais.",
+      "atencao": "Cebraspe cobra a inclusão N ⊂ Z ⊂ Q ⊂ R. Afirmar que 'todo racional é inteiro' está errado."
+    },
+    {
+      "titulo": "B. Sistema de medidas",
+      "texto": [
+        "O Sistema Internacional (SI) usa o metro como base de comprimento, o metro quadrado para área, o metro cúbico para volume e o litro como unidade usual de capacidade. Cada degrau de unidade do SI anda **uma casa decimal** (multiplica ou divide por 10).",
+        "Para **área**, cada degrau é de 100 (uma casa dupla); para **volume**, cada degrau é de 1000. Por isso 1 m² = 10 000 cm² e 1 m³ = 1000 L. Hectare (ha) vale 10 000 m², e o alqueire não é do SI."
+      ],
+      "itens": [
+        "1 km = [[1000 m]]; 1 m = 100 cm; 1 cm = 10 mm.",
+        "1 m² = [[10 000 cm²]]; **não** é 100 cm².",
+        "1 m³ = [[1000 L]]; 1 L = 1 dm³.",
+        "1 ha = [[10 000 m²]].",
+        "Na conversão de área e volume, o erro mais comum é multiplicar pelo fator linear (100 ou 1000) em vez do quadrático ou cúbico."
+      ],
+      "exemplo": "Uma caixa-d'água de 2 m³ tem quantos litros? 2 m³ × 1000 L/m³ = 2000 L. Um terreno de 1,5 ha tem 1,5 × 10 000 = 15 000 m².",
+      "atencao": "Não converta área como se fosse comprimento. 2,5 m² não são 250 cm², e sim 25 000 cm²."
+    },
+    {
+      "titulo": "C. Razão, proporção e divisão proporcional",
+      "texto": [
+        "**Razão** é a comparação entre dois números por divisão: a/b (com b diferente de zero). Em uma sala com 12 meninas e 18 meninos, a razão entre meninas e meninos é 12/18 = 2/3, e a razão entre meninas e o total de alunos é 12/30 = 2/5. Cuidado com a pergunta: 'entre' e 'do total' mudam o denominador.",
+        "**Proporção** é a igualdade entre duas razões: a/b = c/d, valendo a propriedade fundamental a·d = b·c. Na **divisão diretamente proporcional**, cada parte é proporcional ao seu fator; dividir 120 em partes proporcionais a 2 e 3 dá 120 · 2/5 = 48 e 120 · 3/5 = 72."
+      ],
+      "itens": [
+        "Razão compara por divisão; a pergunta 'entre X e Y' usa como denominador o **outro** grupo, não o total.",
+        "Na propriedade fundamental, a·d = b·c. Se a/b = c/d, então [[a·d = b·c]].",
+        "Divisão diretamente proporcional: a soma das partes é o total, e cada parte é [[total × fator / soma dos fatores]].",
+        "Divisão inversamente proporcional usa os **inversos** dos fatores (1/2 e 1/3 no lugar de 2 e 3).",
+        "Quando as duas grandezas têm unidades diferentes (km por litro, por exemplo), a razão carrega essa unidade; só a razão entre grandezas de mesma unidade é adimensional."
+      ],
+      "exemplo": "Dividir R$ 120,00 em partes diretamente proporcionais a 2 e 3: soma dos fatores = 5; parte de 2 = 120 × 2/5 = 48; parte de 3 = 120 × 3/5 = 72. Confere: 48 + 72 = 120.",
+      "atencao": "Divisão diretamente proporcional não é inversamente proporcional. Em questões de 'quanto maior o fator, maior a parte', a direta é a certa."
+    },
+    {
+      "titulo": "D. Regra de três",
+      "texto": [
+        "A **regra de três simples** relaciona duas grandezas. Se elas são **diretamente proporcionais** (mais de uma, mais da outra), a razão se mantém igual. Se são **inversamente proporcionais** (mais de uma, menos da outra), a razão se inverte, e o produto é que se mantém constante.",
+        "Na regra de três composta, comparam-se várias grandezas duas a duas, com o cuidado de inverter as relações inversas. Em provas, a forma mais segura é montar a tabela, marcar as setas e só então resolver."
+      ],
+      "itens": [
+        "Mais operários, menos dias: a relação é [[inversamente proporcional]], e 12 × 30 = 18 × x.",
+        "Mais litros consumidos, mais quilômetros percorridos: relação [[diretamente proporcional]].",
+        "Em grandezas inversas, o **produto** dos valores correspondentes é constante.",
+        "Não basta multiplicar 'em cruz' sem verificar o sentido da relação."
+      ],
+      "exemplo": "12 operários fazem uma obra em 30 dias. Com 18 operários (mesmo ritmo), em quantos dias? Inversa: 12 × 30 = 18 × x, então x = 360/18 = 20 dias. Um carro que roda 180 km com 15 L roda, com 20 L, 180/15 × 20 = 240 km (direta).",
+      "atencao": "Errar o sentido da proporção é a pegadinha clássica: se mais operários reduzem o tempo, a relação é inversa, e a resposta cai, não sobe."
+    },
+    {
+      "titulo": "E. Porcentagem e variações sucessivas",
+      "texto": [
+        "**Porcentagem** é uma razão com denominador 100. Para calcular p% de um valor V, multiplica-se V por p/100. Para aumentar p%, multiplica-se por (1 + p/100). Para diminuir p%, multiplica-se por (1 − p/100).",
+        "Descontos e aumentos **sucessivos** não se somam: o fator de cada etapa se multiplica. Um aumento de 20% seguido de um desconto de 20% não volta ao valor original, porque 1,2 × 0,8 = 0,96. Na prática, o resultado final é sempre o valor inicial multiplicado por todos os fatores, e a ordem das etapas não altera o produto."
+      ],
+      "itens": [
+        "Fração para porcentagem: 3/8 = 0,375 = [[37,5%]].",
+        "Dois descontos sucessivos de 10% equivalem a [[19%]], não a 20% (0,9 × 0,9 = 0,81).",
+        "Aumento de 10% seguido de redução de 10% resulta no valor [[inferior]] ao inicial (1,1 × 0,9 = 0,99).",
+        "Para achar o percentual de uma variação, use a razão entre a diferença e o valor **inicial**."
+      ],
+      "exemplo": "Um salário de R$ 3 000,00 recebe aumento de 10% e depois redução de 10%: 3000 × 1,1 × 0,9 = 2970. O valor final é R$ 2 970,00, abaixo do inicial.",
+      "atencao": "Cebraspe frequentemente oferece o valor original como alternativa de 'aumento e desconto iguais'. A resposta é sempre o produto dos fatores."
+    },
+    {
+      "titulo": "F. Juros simples",
+      "texto": [
+        "No regime de **juros simples**, os juros incidem sempre sobre o **capital inicial**, e não sobre o montante anterior. O crescimento é linear. A fórmula é J = C · i · n, em que C é o capital, i a taxa na mesma unidade de tempo de n, e M = C + J = C · (1 + i · n).",
+        "A **taxa proporcional** de juros simples divide ou multiplica a taxa pelo número de períodos: 12% ao ano equivale a 1% ao mês. Essa equivalência vale apenas no regime simples."
+      ],
+      "itens": [
+        "Fórmula dos juros simples: J = [[C · i · n]].",
+        "Taxa de 12% a.a. proporcional mensal: [[1% a.m.]].",
+        "Os juros simples são **iguais** em cada período, pois incidem sempre sobre C.",
+        "Sempre converta a taxa para a mesma unidade do tempo antes de calcular."
+      ],
+      "exemplo": "Capital de R$ 2 000,00, juros simples de 3% ao mês, por 5 meses: J = 2000 × 0,03 × 5 = 300. Montante: M = 2000 + 300 = R$ 2 300,00.",
+      "atencao": "Se o prazo estiver em dias e a taxa em meses, converta antes. Taxa ao ano com prazo em meses é a pegadinha mais comum."
+    },
+    {
+      "titulo": "G. Juros compostos básicos",
+      "texto": [
+        "No regime de **juros compostos**, os juros de cada período incidem sobre o montante do período anterior. O crescimento é exponencial. A fórmula do montante é M = C · (1 + i)^n, e os juros são J = M − C.",
+        "No primeiro período, os dois regimes coincidem. A partir do segundo, os compostos ficam acima dos simples para a mesma taxa positiva, e a distância aumenta a cada período."
+      ],
+      "itens": [
+        "Fórmula dos juros compostos: M = [[C · (1 + i)^n]].",
+        "Para 2 períodos, o montante é C · (1 + i)²; o juro do primeiro período é igual ao do simples, e o segundo já inclui o juro sobre o juro.",
+        "Juros compostos: a taxa deve estar na mesma unidade do período de capitalização.",
+        "Taxa de 10% a.a. por 2 anos: em juros simples o rendimento total é [[20%]] do capital; em juros compostos é 21% (1,1² = 1,21)."
+      ],
+      "exemplo": "R$ 10 000,00 a 2% ao mês por 3 meses: M = 10 000 × 1,02³ = 10 000 × 1,061208 = R$ 10 612,08. Juros: R$ 612,08. Simples daria 10 000 × (1 + 0,06) = R$ 10 600,00.",
+      "atencao": "A alternativa com o montante simples (R$ 10 600,00) é a armadilha clássica. Compostos é potência, não multiplicação pelo total de períodos."
+    },
+    {
+      "titulo": "H. Comparação entre simples e compostos",
+      "texto": [
+        "Na mesma taxa e prazo, os juros compostos superam os simples a partir do segundo período. A diferença cresce a cada período. Num único período, os dois regimes dão o mesmo resultado.",
+        "Em questões de comparação, calcule os dois montantes e subtraia. Não confie na intuição de que 'os compostos sempre rendem o dobro'."
+      ],
+      "itens": [
+        "Num único período, juros simples e compostos [[produzem o mesmo resultado]].",
+        "Em dois períodos, a diferença é o juro sobre o juro: C · i².",
+        "Para capital de R$ 1 000,00 a 10% ao ano por 2 anos, a diferença é [[R$ 10,00]] (1210 − 1200)."
+      ],
+      "exemplo": "Capital de R$ 1 000,00 a 10% ao ano, por 2 anos. Simples: 1000 × (1 + 0,2) = R$ 1 200,00. Compostos: 1000 × 1,1² = R$ 1 210,00. Diferença: R$ 10,00 = C · i².",
+      "atencao": "O erro típico é dizer que a diferença é de 20 (o dobro do juro simples do primeiro ano). O juro sobre o juro do segundo ano é só 10."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Conjuntos numéricos",
+      "cor": "azul",
+      "linhas": [
+        "N: 0, 1, 2, 3...",
+        "Z: inteiros (negativos incluídos)",
+        "Q: frações a/b, b ≠ 0 (decimal finito ou dízima periódica)",
+        "I: irracionais (raiz não exata, π)",
+        "R = Q ∪ I"
+      ],
+      "caiEmProva": "Afirmativa 'todo racional é inteiro' é errada; dízima periódica é racional."
+    },
+    {
+      "titulo": "Conversões de medidas",
+      "cor": "verde",
+      "linhas": [
+        "1 km = 1000 m",
+        "1 m = 100 cm = 1000 mm",
+        "1 m² = 10 000 cm²",
+        "1 m³ = 1000 L",
+        "1 ha = 10 000 m²"
+      ],
+      "caiEmProva": "Área e volume usam fator quadrático e cúbico, não linear."
+    },
+    {
+      "titulo": "Razão e proporção",
+      "cor": "roxo",
+      "linhas": [
+        "Razão: a/b (b ≠ 0)",
+        "Proporção: a/b = c/d ⇔ a·d = b·c",
+        "Direta: divide-se pela soma dos fatores",
+        "Inversa: divide-se pelos inversos dos fatores",
+        "Razão 'entre' X e Y usa o outro grupo como denominador"
+      ],
+      "caiEmProva": "Divisão de parte proporcional a fatores com soma e inversos é a pegadinha mais cobrada."
+    },
+    {
+      "titulo": "Regra de três",
+      "cor": "laranja",
+      "linhas": [
+        "Direta: a razão se mantém",
+        "Inversa: o produto se mantém",
+        "Mais operários, menos dias: inversa",
+        "Mais consumo, mais distância: direta",
+        "Monte a tabela e marque as setas antes de resolver"
+      ],
+      "caiEmProva": "Errar o sentido da relação dá resposta na direção oposta; é o erro mais comum."
+    },
+    {
+      "titulo": "Porcentagem",
+      "cor": "vermelho",
+      "linhas": [
+        "p% de V = V · p/100",
+        "Aumento de p%: fator 1 + p/100",
+        "Desconto de p%: fator 1 − p/100",
+        "Sucessivos: multiplique os fatores",
+        "Desconto de 10% + 10% = 19%"
+      ],
+      "caiEmProva": "Aumento e desconto de mesmo percentual não se anulam."
+    },
+    {
+      "titulo": "Juros simples",
+      "cor": "azul",
+      "linhas": [
+        "J = C · i · n",
+        "M = C · (1 + i · n)",
+        "Juros sempre sobre o capital inicial",
+        "Crescimento linear",
+        "Taxa proporcional: 12% a.a. = 1% a.m."
+      ],
+      "caiEmProva": "Conversão de taxa para o mesmo período antes de aplicar a fórmula."
+    },
+    {
+      "titulo": "Juros compostos",
+      "cor": "verde",
+      "linhas": [
+        "M = C · (1 + i)^n",
+        "J = M − C",
+        "Juros sobre o montante anterior",
+        "Crescimento exponencial",
+        "1,02³ = 1,061208"
+      ],
+      "caiEmProva": "Montante simples (C · (1 + i · n)) é a alternativa armadilha em quase toda questão."
+    },
+    {
+      "titulo": "Simples × compostos",
+      "cor": "roxo",
+      "linhas": [
+        "1 período: resultados iguais",
+        "2 períodos: diferença = C · i²",
+        "A partir do 2º período, compostos rendem mais",
+        "Verifique com cálculo, não com intuição"
+      ],
+      "caiEmProva": "Diferença de juros em dois períodos é C · i², não o dobro do juro simples."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Classificação de números em N, Z, Q, I e R",
+      "banca": "Cebraspe",
+      "como": "Afirmativas do tipo 'todo racional é inteiro' ou 'dízima periódica é irracional'. Pegadinha: confundir racional com inteiro."
+    },
+    {
+      "ponto": "Dízima periódica e fração geratriz",
+      "banca": "Cebraspe",
+      "como": "Pede a fração ou classifica 0,333... como racional. Não se deve confundir com decimal não periódico."
+    },
+    {
+      "ponto": "Raiz quadrada exata e não exata",
+      "banca": "Cebraspe",
+      "como": "√16 é racional; √5 é irracional. Cuidado com raiz de número negativo no conjunto dos reais."
+    },
+    {
+      "ponto": "Conversões de área e volume",
+      "banca": "Cebraspe",
+      "como": "Converter m² em cm² ou m³ em litros. Pegadinha: usar 100 ou 1000 linearmente."
+    },
+    {
+      "ponto": "Razão e proporção com denominador correto",
+      "banca": "Cebraspe",
+      "como": "Razão 'entre' dois grupos com o total como denominador. Pegadinha: usar o total no lugar do outro grupo."
+    },
+    {
+      "ponto": "Divisão em partes proporcionais",
+      "banca": "Cebraspe",
+      "como": "Dividir um valor entre pessoas com fatores diretos ou inversos. Pegadinha: não inverter os fatores."
+    },
+    {
+      "ponto": "Regra de três simples",
+      "banca": "Cebraspe",
+      "como": "Operários e dias, consumo e distância. Pegadinha: confundir direta com inversa."
+    },
+    {
+      "ponto": "Regra de três composta",
+      "banca": "Cebraspe",
+      "como": "Três ou mais grandezas comparadas duas a duas. Pegadinha: esquecer de inverter uma das relações."
+    },
+    {
+      "ponto": "Descontos e aumentos sucessivos",
+      "banca": "Cebraspe",
+      "como": "Dois descontos de 10% não somam 20%. Pegadinha: o aumento seguido de desconto de mesmo percentual não retorna ao valor inicial."
+    },
+    {
+      "ponto": "Juros simples",
+      "banca": "Cebraspe",
+      "como": "Cálculo de J e M com C, i e n. Pegadinha: taxa anual com prazo mensal, sem conversão."
+    },
+    {
+      "ponto": "Taxa proporcional e equivalente",
+      "banca": "Cebraspe",
+      "como": "Converter 12% a.a. em taxa mensal proporcional (1%). Pegadinha: confundir proporcional com equivalente composta."
+    },
+    {
+      "ponto": "Juros compostos (montante)",
+      "banca": "Cebraspe",
+      "como": "M = C · (1 + i)^n. Pegadinha: usar a fórmula simples em vez da exponencial."
+    },
+    {
+      "ponto": "Comparação entre simples e compostos",
+      "banca": "Cebraspe",
+      "como": "Diferença de juros em dois períodos é C · i². Pegadinha: dizer que o composto é o dobro do simples."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O que caracteriza um número racional?",
+      "v": "Pode ser escrito como fração a/b com b ≠ 0; decimal finito ou dízima periódica."
+    },
+    {
+      "f": "0,333... é racional ou irracional?",
+      "v": "Racional. É a dízima periódica 1/3."
+    },
+    {
+      "f": "√25 é racional?",
+      "v": "Sim, vale 5, raiz exata."
+    },
+    {
+      "f": "√3 pertence a qual conjunto?",
+      "v": "Irracionais (raiz não exata), contido em R."
+    },
+    {
+      "f": "Todo inteiro é natural?",
+      "v": "Não. Os negativos são inteiros, mas não naturais."
+    },
+    {
+      "f": "Quantos metros tem 1 km?",
+      "v": "1000 m."
+    },
+    {
+      "f": "Quantos cm² tem 1 m²?",
+      "v": "10 000 cm²."
+    },
+    {
+      "f": "Quantos litros tem 1 m³?",
+      "v": "1000 L."
+    },
+    {
+      "f": "Quantos m² tem 1 hectare?",
+      "v": "10 000 m²."
+    },
+    {
+      "f": "Razão de 12 para 18 é?",
+      "v": "12/18 = 2/3 (simplificada)."
+    },
+    {
+      "f": "Na propriedade fundamental da proporção a/b = c/d, qual a igualdade?",
+      "v": "a · d = b · c."
+    },
+    {
+      "f": "Divisão diretamente proporcional de 120 entre 2 e 3: partes?",
+      "v": "48 e 72."
+    },
+    {
+      "f": "Grandezas inversamente proporcionais: o que se mantém constante?",
+      "v": "O produto dos valores correspondentes."
+    },
+    {
+      "f": "Mais operários, menos dias para a mesma obra: que tipo de proporção?",
+      "v": "Inversa."
+    },
+    {
+      "f": "Mais litros, mais quilômetros: que tipo de proporção?",
+      "v": "Direta."
+    },
+    {
+      "f": "p% de V é calculado como?",
+      "v": "V · p/100."
+    },
+    {
+      "f": "Fator de aumento de 15%?",
+      "v": "1,15."
+    },
+    {
+      "f": "Fator de desconto de 15%?",
+      "v": "0,85."
+    },
+    {
+      "f": "Dois descontos sucessivos de 10% equivalem a quanto?",
+      "v": "19% (0,9 × 0,9 = 0,81)."
+    },
+    {
+      "f": "Aumento de 10% seguido de redução de 10% dá quanto em relação ao inicial?",
+      "v": "Um valor 1% menor (1,1 × 0,9 = 0,99)."
+    },
+    {
+      "f": "Fórmula dos juros simples?",
+      "v": "J = C · i · n."
+    },
+    {
+      "f": "Fórmula do montante simples?",
+      "v": "M = C · (1 + i · n)."
+    },
+    {
+      "f": "Fórmula do montante composto?",
+      "v": "M = C · (1 + i)^n."
+    },
+    {
+      "f": "Em juros simples, sobre o que incidem os juros?",
+      "v": "Sempre sobre o capital inicial."
+    },
+    {
+      "f": "Em juros compostos, sobre o que incidem os juros?",
+      "v": "Sobre o montante do período anterior."
+    },
+    {
+      "f": "Taxa proporcional de 12% ao ano em taxa mensal?",
+      "v": "1% ao mês (juros simples)."
+    },
+    {
+      "f": "R$ 1 000,00 a 10% ao ano por 2 anos: juros simples e compostos.",
+      "v": "Simples: R$ 200,00. Compostos: R$ 210,00."
+    },
+    {
+      "f": "Diferença entre compostos e simples em 2 períodos, em função de C e i?",
+      "v": "C · i²."
+    },
+    {
+      "f": "Num único período, simples e compostos dão o quê?",
+      "v": "O mesmo resultado."
+    },
+    {
+      "f": "Capital de R$ 500,00 a 4% a.m. por 6 meses, simples: montante?",
+      "v": "R$ 620,00 (J = R$ 120,00)."
+    },
+    {
+      "f": "Qual é o erro típico em porcentagem sucessiva?",
+      "v": "Somar os percentuais em vez de multiplicar os fatores."
+    },
+    {
+      "f": "Como se relacionam N, Z, Q e R?",
+      "v": "N ⊂ Z ⊂ Q ⊂ R."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma caixa-d'água tem capacidade de 2 m³. Em litros, essa capacidade é igual a:",
+      "alternativas": [
+        "A) 2 000 L",
+        "B) 200 L",
+        "C) 20 000 L",
+        "D) 2 000 000 L",
+        "E) 20 L"
+      ],
+      "gabarito": "A",
+      "comentario": "1 m³ = 1000 L, então 2 m³ = 2000 L. A alternativa B aplica o fator de 100 em vez de 1000. C e D multiplicam pelo fator errado. E divide quando deveria multiplicar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os números 0,777..., √2, −5/2 e 0,25. Quantos desses números são racionais?",
+      "alternativas": [
+        "A) 2",
+        "B) 3",
+        "C) 1",
+        "D) 4",
+        "E) 0"
+      ],
+      "gabarito": "B",
+      "comentario": "0,777... = 7/9, −5/2 e 0,25 = 1/4 são racionais; √2 é irracional. Logo, 3 racionais. A alternativa D trata o √2 como racional, e a A ignora um dos racionais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma sala há 12 meninas e 18 meninos. A razão entre o número de meninas e o total de alunos é:",
+      "alternativas": [
+        "A) 3/2",
+        "B) 2/3",
+        "C) 2/5",
+        "D) 3/5",
+        "E) 1/3"
+      ],
+      "gabarito": "C",
+      "comentario": "O total é 30, então 12/30 = 2/5. A alternativa B é a razão entre meninas e meninos, que é a pegadinha de usar o outro grupo como denominador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "12 operários concluem uma obra em 30 dias. Mantido o mesmo ritmo, em quantos dias 18 operários concluiriam essa mesma obra?",
+      "alternativas": [
+        "A) 15",
+        "B) 18",
+        "C) 24",
+        "D) 20",
+        "E) 45"
+      ],
+      "gabarito": "D",
+      "comentario": "A relação é inversa: 12 × 30 = 18 × x, logo x = 20 dias. A alternativa E aplica a relação direta, que inverte o sentido da proporção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um produto custava R$ 250,00 e recebeu aumento de 20%. Em seguida, o novo preço recebeu desconto de 20%. O preço final é:",
+      "alternativas": [
+        "A) R$ 250,00",
+        "B) R$ 300,00",
+        "C) R$ 225,00",
+        "D) R$ 200,00",
+        "E) R$ 240,00"
+      ],
+      "gabarito": "E",
+      "comentario": "250 × 1,2 = 300 e 300 × 0,8 = 240. A alternativa A é a armadilha de imaginar que o aumento e o desconto se anulam. A alternativa B é só o aumento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um desconto de 10% seguido de outro desconto de 10% equivale a um único desconto de:",
+      "alternativas": [
+        "A) 19%",
+        "B) 20%",
+        "C) 10%",
+        "D) 18%",
+        "E) 9%"
+      ],
+      "gabarito": "A",
+      "comentario": "0,9 × 0,9 = 0,81, o que corresponde a 19% de desconto. A alternativa B é a soma dos percentuais, que não se aplica a descontos sucessivos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de R$ 2 000,00 é aplicado a juros simples de 3% ao mês, por 5 meses. O montante ao final do período é:",
+      "alternativas": [
+        "A) R$ 2 150,00",
+        "B) R$ 2 300,00",
+        "C) R$ 2 360,00",
+        "D) R$ 2 600,00",
+        "E) R$ 2 030,00"
+      ],
+      "gabarito": "B",
+      "comentario": "J = 2000 × 0,03 × 5 = 300, logo M = 2 300. A alternativa E (2 030) não corresponde a nenhum cálculo correto; A (2 150) usaria taxa de 1,5% ao mês; C e D também não resultam de J = C · i · n."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "R$ 10 000,00 são aplicados a juros compostos de 2% ao mês, por 3 meses. Considerando 1,02³ = 1,061208, o montante é:",
+      "alternativas": [
+        "A) R$ 10 600,00",
+        "B) R$ 10 606,00",
+        "C) R$ 10 612,00",
+        "D) R$ 10 612,08",
+        "E) R$ 10 624,00"
+      ],
+      "gabarito": "D",
+      "comentario": "M = 10 000 × 1,061208 = 10 612,08. A alternativa A é o montante simples (10 000 × 1,06), a armadilha clássica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de R$ 1 000,00 é aplicado a 10% ao ano por 2 anos. A diferença entre o montante em juros compostos e o montante em juros simples é:",
+      "alternativas": [
+        "A) R$ 0,00",
+        "B) R$ 20,00",
+        "C) R$ 210,00",
+        "D) R$ 10,00",
+        "E) R$ 200,00"
+      ],
+      "gabarito": "D",
+      "comentario": "Simples: 1200. Compostos: 1210. Diferença: R$ 10,00, que é C · i². A alternativa B é o dobro do valor correto, ao tratar o juro do segundo ano como o do primeiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sejam A = {1, 2, 3, 4} e B = {3, 4, 5}. O conjunto A ∩ B é:",
+      "alternativas": [
+        "A) {1, 2, 5}",
+        "B) {1, 2, 3, 4, 5}",
+        "C) {5}",
+        "D) ∅",
+        "E) {3, 4}"
+      ],
+      "gabarito": "E",
+      "comentario": "A interseção reúne os elementos comuns, que são 3 e 4. A alternativa B é a união, e a alternativa D só valeria se não houvesse elementos em comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das afirmativas: I. 0,5 é uma dízima periódica. II. √9 é irracional. III. 7/4 = 1,75 é racional.",
+      "alternativas": [
+        "A) Apenas III está correta.",
+        "B) Apenas I e II estão corretas.",
+        "C) I, II e III estão corretas.",
+        "D) Nenhuma está correta.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "0,5 = 1/2 é decimal exato, não dízima periódica, logo I é falsa. √9 = 3 é racional, logo II é falsa. 7/4 = 1,75 é racional, logo III é verdadeira. Só III está correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma taxa de juros simples de 12% ao ano é equivalente, em taxa proporcional, a uma taxa mensal de:",
+      "alternativas": [
+        "A) 0,12%",
+        "B) 1%",
+        "C) 12%",
+        "D) 1,2%",
+        "E) 10%"
+      ],
+      "gabarito": "B",
+      "comentario": "Na taxa proporcional do regime simples, 12% ÷ 12 meses = 1% ao mês. A alternativa A divide por 100 duas vezes, D (1,2%) aplicaria um fator 10 indevido, C mantém a taxa anual e E (10%) não decorre de cálculo algum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um terreno tem área de 1,5 hectare. Em metros quadrados, a área é de:",
+      "alternativas": [
+        "A) 1 500 m²",
+        "B) 150 000 m²",
+        "C) 15 000 m²",
+        "D) 1 500 000 m²",
+        "E) 150 m²"
+      ],
+      "gabarito": "C",
+      "comentario": "1 ha = 10 000 m², logo 1,5 ha = 15 000 m². A alternativa B aplica um fator de 100 000, que não corresponde à conversão de hectare para metro quadrado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dividem-se R$ 120,00 em partes diretamente proporcionais a 2 e 3. A parte maior é:",
+      "alternativas": [
+        "A) R$ 48,00",
+        "B) R$ 60,00",
+        "C) R$ 64,00",
+        "D) R$ 72,00",
+        "E) R$ 80,00"
+      ],
+      "gabarito": "D",
+      "comentario": "A soma dos fatores é 5. Partes: 120 × 2/5 = 48 e 120 × 3/5 = 72. A parte maior é 72. A alternativa A é a menor parte."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um carro percorre 180 km com 15 litros de combustível. Mantido o mesmo consumo, a distância percorrida com 20 litros é de:",
+      "alternativas": [
+        "A) 200 km",
+        "B) 220 km",
+        "C) 230 km",
+        "D) 260 km",
+        "E) 240 km"
+      ],
+      "gabarito": "E",
+      "comentario": "A relação é direta: 180 / 15 × 20 = 240 km. A alternativa A não corresponde a nenhuma relação proporcional correta com esses dados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos por cento representa a fração 3/8?",
+      "alternativas": [
+        "A) 37,5%",
+        "B) 38%",
+        "C) 35%",
+        "D) 40%",
+        "E) 33,3%"
+      ],
+      "gabarito": "A",
+      "comentario": "3/8 = 0,375 = 37,5%. A alternativa E é a aproximação de 1/3, que não corresponde à fração dada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de R$ 1 000,00 é aplicado a juros compostos de 10% ao ano, por 2 anos. O montante é:",
+      "alternativas": [
+        "A) R$ 1 200,00",
+        "B) R$ 1 210,00",
+        "C) R$ 1 220,00",
+        "D) R$ 1 000,00",
+        "E) R$ 1 240,00"
+      ],
+      "gabarito": "B",
+      "comentario": "M = 1000 × 1,1² = 1210. A alternativa A é o montante simples, que é a armadilha usual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de R$ 500,00 é aplicado a juros simples de 4% ao mês, por 6 meses. O montante é:",
+      "alternativas": [
+        "A) R$ 580,00",
+        "B) R$ 600,00",
+        "C) R$ 620,00",
+        "D) R$ 640,00",
+        "E) R$ 720,00"
+      ],
+      "gabarito": "C",
+      "comentario": "J = 500 × 0,04 × 6 = 120, e M = 620. A alternativa E não corresponde a nenhum cálculo correto com esses dados, e a B soma apenas um valor de 100 ao capital."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Cinco máquinas iguais produzem certo lote em 12 horas. Com 8 máquinas iguais, mantido o mesmo ritmo, o mesmo lote é produzido em:",
+      "alternativas": [
+        "A) 7 horas",
+        "B) 8 horas",
+        "C) 7,2 horas",
+        "D) 7,5 horas",
+        "E) 9 horas"
+      ],
+      "gabarito": "D",
+      "comentario": "A relação é inversa: 5 × 12 = 8 × x, logo x = 60/8 = 7,5 horas. A alternativa C não corresponde à relação inversa entre máquinas e horas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos subconjuntos possui o conjunto {a, b, c}?",
+      "alternativas": [
+        "A) 3",
+        "B) 6",
+        "C) 7",
+        "D) 9",
+        "E) 8"
+      ],
+      "gabarito": "E",
+      "comentario": "Um conjunto com 3 elementos tem 2³ = 8 subconjuntos, incluindo o vazio e o próprio conjunto. A alternativa C esquece o vazio ou o conjunto total."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das afirmativas: I. Todo número natural é inteiro. II. Todo número racional é inteiro. III. Todo número inteiro é real.",
+      "alternativas": [
+        "A) I e III estão corretas.",
+        "B) Apenas II está correta.",
+        "C) I, II e III estão corretas.",
+        "D) Apenas I está correta.",
+        "E) II e III estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "I é verdadeira, pois N ⊂ Z. II é falsa, pois 1/2 é racional e não é inteiro. III é verdadeira, pois Z ⊂ R. Logo I e III. A alternativa E inclui II, que é falsa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um salário de R$ 3 000,00 sofre aumento de 10% e, em seguida, redução de 10%. O salário resultante é:",
+      "alternativas": [
+        "A) R$ 3 000,00",
+        "B) R$ 2 970,00",
+        "C) R$ 2 900,00",
+        "D) R$ 3 030,00",
+        "E) R$ 2 990,00"
+      ],
+      "gabarito": "B",
+      "comentario": "3000 × 1,1 × 0,9 = 2970. A alternativa A é a armadilha de imaginar que as variações se anulam. D (3 030) e E (2 990) não decorrem de nenhum cálculo correto, e C (2 900) não corresponde ao produto dos fatores."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

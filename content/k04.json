@@ -1,0 +1,1024 @@
+{
+  "id": "k04",
+  "titulo": "Art. 5º (parte 2): garantias, direito penal constitucional e remédios constitucionais",
+  "resumo": [
+    {
+      "titulo": "A. Inafastabilidade, direito adquirido e juiz natural",
+      "texto": [
+        "O Judiciário não pode ser afastado de lesão ou ameaça a direito (art. 5º, XXXV), e a lei não prejudica o direito adquirido, o ato jurídico perfeito e a coisa julgada (XXXVI).",
+        "**Não haverá juízo ou tribunal de exceção** (XXXVII). Ninguém será processado nem sentenciado senão pela **autoridade competente** (LIII). É o princípio do juiz natural: o órgão já deve existir e ter competência antes do fato.",
+        "A razoável duração do processo e os meios que garantam sua celeridade são direito de todos, no âmbito judicial e administrativo (LXXVIII). A proteção de dados pessoais, inclusive nos meios digitais, também é direito fundamental (LXXIX).",
+        "A lei só pode restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem (LX)."
+      ],
+      "lei": "XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;\nXXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;\nXXXVII - não haverá juízo ou tribunal de exceção;\nLIII - ninguém será processado nem sentenciado senão pela autoridade competente;\nLX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;\nLXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação.\nLXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.",
+      "itens": [
+        "Juízo ou tribunal de **exceção** é vedado; quem decide tem de ser [[juiz competente]] antes do fato.",
+        "A duração razoável do processo está no inciso [[LXXVIII]].",
+        "A proteção de dados pessoais, inclusive digitais, está no inciso [[LXXIX]].",
+        "Direito adquirido, ato jurídico perfeito e [[coisa julgada]] são intangíveis pela lei nova.",
+        "A publicidade dos atos processuais só é restringida quando a defesa da [[intimidade]] ou o interesse social o exigirem (LX)."
+      ],
+      "exemplo": "Uma lei nova cria novo juízo especial e transfere para ele processos já em curso desde antes da sua criação. A regra do juiz natural impede a transferência.",
+      "juris": [],
+      "atencao": "Não confunda juiz natural (órgão competente previamente fixado) com juízo de exceção (criado depois do fato para julgar um caso específico)."
+    },
+    {
+      "titulo": "B. Tribunal do júri",
+      "texto": [
+        "O júri é reconhecido, com a organização que lhe der a lei, e tem quatro garantias: **plenitude de defesa**, **sigilo das votações**, **soberania dos veredictos** e **competência para os crimes dolosos contra a vida** (art. 5º, XXXVIII).",
+        "A soberania dos veredictos foi usada pelo STF para permitir a execução imediata da condenação pelo júri, independentemente do total da pena aplicada (Tema 1.068). Esse é o ponto de exceção ao entendimento de que a prisão antes do trânsito só pode ser cautelar.",
+        "A competência do júri atinge apenas os crimes **dolosos contra a vida** (homicídio doloso, induzimento, instigação, auxílio ao suicídio e aborto). Latrocínio e lesão corporal seguida de morte não são julgados pelo júri."
+      ],
+      "lei": "XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:\na) a plenitude de defesa;\nb) o sigilo das votações;\nc) a soberania dos veredictos;\nd) a competência para o julgamento dos crimes dolosos contra a vida;",
+      "itens": [
+        "Plenitude de defesa é mais que ampla defesa: o defensor pode apelar a argumentos [[extrajurídicos]].",
+        "Sigilo das votações e soberania dos veredictos são garantias do [[júri]].",
+        "Competência do júri: crimes [[dolosos contra a vida]].",
+        "Latrocínio **não** é julgado pelo júri, porque é crime [[contra o patrimônio]] com morte."
+      ],
+      "exemplo": "Num homicídio doloso julgado pelo júri, os jurados condenam o réu a 12 anos. Pelo Tema 1.068, a condenação pode ser executada logo, sem esperar o trânsito em julgado.",
+      "juris": [
+        {
+          "t": "STF, Tema 1.068: a soberania dos veredictos autoriza a execução imediata da condenação imposta pelo júri, independentemente da pena fixada.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A execução imediata vale só para o júri. Para os demais crimes, vale a regra das ADCs 43, 44 e 54."
+    },
+    {
+      "titulo": "C. Legalidade e irretroatividade da lei penal",
+      "texto": [
+        "**Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal** (art. 5º, XXXIX). A lei penal não retroage, **salvo para beneficiar o réu** (XL).",
+        "Em crime permanente ou continuado, a lei mais grave aplica-se se sua vigência for anterior à cessação da permanência ou da continuidade (Súmula 711/STF). Quem pratica o fato antes e depois da lei nova responde pela lei mais grave, se ela entrou em vigor enquanto o crime continuava."
+      ],
+      "lei": "XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;\nXL - a lei penal não retroagirá, salvo para beneficiar o réu;",
+      "itens": [
+        "A lei penal [[retroage]] somente para beneficiar o réu.",
+        "Crime continuado ou permanente: a lei mais grave vale se entrou em vigor antes da [[cessação da continuidade]].",
+        "Sem lei anterior que o defina, não há [[crime]]."
+      ],
+      "exemplo": "Em 2026 uma lei aumenta a pena de um crime. Quem praticou o fato em 2025 não recebe a pena maior, porque a lei não retroage para prejudicar.",
+      "juris": [
+        {
+          "t": "STF, Súmula 711: a lei mais grave aplica-se ao crime continuado ou permanente se sua vigência é anterior à cessação da continuidade ou permanência.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A lei penal benéfica retroage mesmo com condenação transitada em julgado, desde que a execução ainda não esteja extinta. Não confunda com o caso da lei mais grave no crime continuado."
+    },
+    {
+      "titulo": "D. Imprescritíveis e inafiançáveis: RAÇÃO",
+      "texto": [
+        "O inciso XLI manda a lei punir qualquer discriminação atentatória dos direitos e liberdades fundamentais. O racismo é **crime inafiançável e imprescritível**, sujeito à pena de reclusão, nos termos da lei (art. 5º, XLII). Pela Constituição, a mesma regra vale para a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático (XLIV).",
+        "Esses são os dois únicos crimes imprescritíveis previstos no texto. A regra mnemônica é **RAÇÃO**: RAcismo + AÇÃO de grupos armados. Ambos são também inafiançáveis."
+      ],
+      "lei": "XLI - a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;\nXLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;\nXLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;",
+      "itens": [
+        "Imprescritíveis: [[racismo]] e ação de grupos armados contra a ordem constitucional.",
+        "Ambos são também [[inafiançáveis]].",
+        "A regra para o racismo está no inciso [[XLII]]."
+      ],
+      "exemplo": "Um crime de racismo praticado há 30 anos pode ser punido hoje, porque não prescreve.",
+      "juris": [],
+      "atencao": "Tortura, tráfico, terrorismo e hediondos são inafiançáveis, mas prescrevem. Só racismo e grupos armados são imprescritíveis."
+    },
+    {
+      "titulo": "E. Inafiançáveis sem graça ou anistia: TTTH",
+      "texto": [
+        "A lei considerará **inafiançáveis e insuscetíveis de graça ou anistia** a tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os crimes hediondos (art. 5º, XLIII). A sigla **TTTH** resume esses crimes: Tortura, Tráfico, Terrorismo e Hediondos.",
+        "Os mandantes, os executores e os que, podendo evitá-los, se omitirem respondem por esses crimes. A omissão de quem poderia impedir o fato também é punida."
+      ],
+      "lei": "XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;",
+      "itens": [
+        "TTTH: [[tortura, tráfico, terrorismo e hediondos]].",
+        "Esses crimes são inafiançáveis e insuscetíveis de [[graça ou anistia]].",
+        "Esses crimes [[prescrevem]], ao contrário do racismo.",
+        "Quem podia evitar o crime e se omitiu também [[responde]]."
+      ],
+      "exemplo": "Um agente que presenciou a tortura de um preso e nada fez responde pelo crime, pois podia evitá-lo e se omitiu.",
+      "juris": [],
+      "atencao": "Prescrição: TTTH prescreve. Só racismo e ação de grupos armados são imprescritíveis (RAÇÃO)."
+    },
+    {
+      "titulo": "F. Penas: pessoalidade, individualização, vedações e a EC 142/2026 (XLVI-A, LXXX, LXXXI)",
+      "texto": [
+        "Nenhuma pena passará da pessoa do condenado (art. 5º, XLV). A obrigação de reparar o dano e a perda de bens podem ser estendidas aos sucessores, mas só até o limite do patrimônio transferido.",
+        "A lei regula a individualização da pena e admite, entre outras, privação ou restrição da liberdade, perda de bens, multa, prestação social alternativa e suspensão ou interdição de direitos (XLVI). O rol é exemplificativo.",
+        "Não haverá pena de morte, salvo em caso de guerra declarada; pena de caráter perpétuo; trabalhos forçados; banimento; ou pena cruel (XLVII). A presa tem direito de permanecer com os filhos na amamentação (L). A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado (XLVIII), e é assegurado aos presos o respeito à integridade física e moral (XLIX).",
+        "A **EC 142/2026** (promulgada em 3/12/2026, em vigor na data da publicação) acrescentou ao art. 5º os incisos **XLVI-A**, **LXXX** e **LXXXI**. O XLVI-A manda a lei definir as atividades ilícitas próprias de **organizações criminosas de alta periculosidade ou lesividade** (comando ou facção criminosos, organização paramilitar e milícia privada) e prever sanções mais gravosas e regime legal especial para seus integrantes e líderes, proporcionais à posição hierárquica. A lei disciplinará ainda sanções mais gravosas aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber.",
+        "O XLVI-A é norma de **eficácia limitada**: depende de lei. Entre os temas que a lei deve disciplinar estão a prisão em estabelecimento de **segurança máxima** ou de natureza especial (e, se necessário, regime disciplinar diferenciado), a **restrição ou vedação** de progressão de regime, liberdade provisória (com ou sem fiança, inclusive em audiência de custódia) e acordo de não persecução penal, em razão de reiteração delitiva e perigo da liberdade, a restrição de penas restritivas de direitos, sursis, livramento condicional, remição e saída temporária, as medidas cautelares patrimoniais, a **expropriação sem indenização** de bens envolvidos nas atividades criminosas, a responsabilização da pessoa jurídica e a proteção ao noticiante.",
+        "O inciso **LXXX** assegura às **vítimas de infração penal** a tutela judicial efetiva (proteção, informação, assistência, acesso à justiça e participação no processo penal, especialmente às mulheres, na forma da lei). O inciso **LXXXI** dispõe que a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano e a proteção da sociedade, com vistas à prevenção de novo ilícito."
+      ],
+      "lei": "XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;\nXLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:\na) privação ou restrição da liberdade;\nb) perda de bens;\nc) multa;\nd) prestação social alternativa;\ne) suspensão ou interdição de direitos;\nXLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre:\na) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado;\nb) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade;\nc) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária;\nd) a imposição de medidas cautelares de natureza patrimonial;\ne) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica;\nf) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes;\ng) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares;\nXLVII - não haverá penas:\na) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;\nb) de caráter perpétuo;\nc) de trabalhos forçados;\nd) de banimento;\ne) cruéis;\nXLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;\nXLIX - é assegurado aos presos o respeito à integridade física e moral;\nL - às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação;",
+      "itens": [
+        "A pena não passa da pessoa do [[condenado]].",
+        "Pena de morte só em caso de [[guerra declarada]].",
+        "Banimento é [[vedado]]; expulsão de estrangeiro não é pena.",
+        "A lista de penas admitidas é [[exemplificativa]].",
+        "O inciso [[XLVI-A]] trata das organizações criminosas de alta periculosidade ou lesividade, e depende de [[lei]].",
+        "O inciso [[LXXX]] assegura às vítimas de infração penal a tutela judicial [[efetiva]].",
+        "O inciso [[LXXXI]] fala em pena imposta e executada com o [[rigor necessário]] para a prestação de justiça à vítima.",
+        "A lei poderá restringir ou vedar progressão de regime e liberdade provisória aos integrantes dessas organizações, em razão de [[reiteração delitiva]] e perigo da liberdade."
+      ],
+      "exemplo": "Um condenado morre antes de pagar a multa. A multa não passa aos herdeiros, mas a reparação do dano pode alcançá-los até o limite do que receberam. Outro caso: Uma facção criminosa com atuação interestadual tem seus líderes presos. Pelo XLVI-A, a lei pode prever prisão em estabelecimento de segurança máxima e a expropriação, sem indenização, dos bens ligados à atividade criminosa.",
+      "juris": [],
+      "atencao": "Multa é pena admitida; banimento e pena perpétua são vedados. Cuidado com a expressão pena cruel, que é vedada. Texto conferido no Planalto (EC 142/2026). Como o XLVI-A depende de lei, enquanto não houver lei regulamentadora os efeitos práticos são limitados: confira se já foi editada antes da prova."
+    },
+    {
+      "titulo": "G. Extradição",
+      "texto": [
+        "**Brasileiro nato nunca será extraditado**. O naturalizado pode ser extraditado em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes, antes ou depois da naturalização (art. 5º, LI).",
+        "Não será concedida extradição de estrangeiro por crime político ou de opinião (LII). O STF examina a legalidade do pedido, e a decisão final de entregar o extraditando cabe ao Presidente da República."
+      ],
+      "lei": "LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;\nLII - não será concedida extradição de estrangeiro por crime político ou de opinião;",
+      "itens": [
+        "Brasileiro [[nato]] nunca é extraditado.",
+        "Naturalizado: crime comum anterior à naturalização ou [[tráfico]].",
+        "Estrangeiro: não se extradita por crime [[político ou de opinião]].",
+        "A decisão final de entregar o extraditando cabe ao [[Presidente da República]]."
+      ],
+      "exemplo": "Um naturalizado acusado de tráfico de drogas, com envolvimento comprovado, pode ser extraditado, mesmo que o envolvimento seja posterior à naturalização.",
+      "juris": [],
+      "atencao": "Crime político não extradita estrangeiro. Mas o naturalizado com crime comum anterior à naturalização pode ser extraditado."
+    },
+    {
+      "titulo": "H. Provas ilícitas e presunção de inocência",
+      "texto": [
+        "São inadmissíveis as provas obtidas por meios ilícitos (art. 5º, LVI). O art. 157 do CPP estende a inadmissibilidade às provas derivadas, salvo quando houver fonte independente ou descoberta inevitável.",
+        "Ninguém é considerado culpado até o trânsito em julgado de sentença penal condenatória (LVII). Nas ADCs 43, 44 e 54, o STF entendeu que a prisão antes do trânsito só pode ter natureza cautelar, por isso a execução provisória automática após a segunda instância é inconstitucional.",
+        "A exceção é a condenação pelo júri, em que a execução imediata foi admitida (Tema 1.068)."
+      ],
+      "lei": "LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;\nLVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;",
+      "itens": [
+        "Provas ilícitas são [[inadmissíveis]] no processo.",
+        "Prova derivada da ilícita: [[fonte independente]] salva a prova.",
+        "Após as ADCs 43, 44 e 54, a prisão antes do trânsito é [[cautelar]].",
+        "Exceção: a condenação pelo [[júri]] (Tema 1.068)."
+      ],
+      "exemplo": "Uma busca sem mandado revela a arma do crime. A arma é prova ilícita. Se a polícia chegou à arma por outra fonte, independente da busca, a prova pode ser aproveitada.",
+      "juris": [
+        {
+          "t": "STF, ADCs 43, 44 e 54: o art. 283 do CPP é constitucional; a prisão antes do trânsito só pode ter natureza cautelar.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Presunção de inocência não impede prisão cautelar. A ADC proíbe execução automática da pena antes do trânsito."
+    },
+    {
+      "titulo": "I. Prisão, comunicação, ação privada subsidiária e prisão civil",
+      "texto": [
+        "Ninguém será preso senão em **flagrante delito** ou por **ordem escrita e fundamentada** de autoridade judiciária competente (art. 5º, LXI). Há duas exceções: transgressão militar e crime propriamente militar, definidos em lei.",
+        "A prisão de qualquer pessoa e o local em que ela se encontre devem ser comunicados imediatamente ao juiz competente e à família ou pessoa indicada pelo preso (LXII). A prisão ilegal será imediatamente relaxada pela autoridade judiciária (LXV).",
+        "Ninguém será levado à prisão, ou nela mantido, quando a lei admitir liberdade provisória, com ou sem fiança (LXVI).",
+        "Nos crimes de ação pública, será admitida ação privada se o Ministério Público não a intentar no prazo legal (art. 5º, LIX). O remédio serve à inércia do MP, e não ao arquivamento do inquérito.",
+        "Não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel (LXVII). A SV 25 declarou ilícita a prisão do depositário infiel, qualquer que seja a modalidade do depósito."
+      ],
+      "lei": "LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;\nLXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;\nLXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;\nLXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;\nLXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;\nLXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;",
+      "itens": [
+        "Prisão regular: [[flagrante]] ou ordem escrita e fundamentada de juiz competente.",
+        "Exceções: transgressão militar ou crime propriamente [[militar]].",
+        "Comunicação imediata ao juiz e à [[família]] ou pessoa indicada.",
+        "Prisão ilegal é [[relaxada]] imediatamente.",
+        "Ação privada subsidiária cabe por [[inércia]] do MP no prazo legal.",
+        "Arquivamento pelo MP [[não]] abre a ação privada subsidiária.",
+        "Prisão civil admitida só para o devedor de [[alimentos]].",
+        "Depositário infiel: prisão civil [[ilícita]] (SV 25)."
+      ],
+      "exemplo": "Um policial prende alguém em flagrante de furto e comunica a prisão ao juiz e à família no mesmo dia.",
+      "juris": [
+        {
+          "t": "STF, SV 25: é ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Prisão ordenada por autoridade administrativa, sem flagrante, é ilegal. Só o juiz expede ordem de prisão, salvo as exceções militares. Ação privada subsidiária não substitui a pública de forma definitiva: o MP pode retomar a ação."
+    },
+    {
+      "titulo": "J. Direitos do preso e súmulas vinculantes 11 e 14",
+      "texto": [
+        "O preso será informado de seus direitos, entre eles o de permanecer calado. É assegurada a assistência da família e de advogado (art. 5º, LXIII). Tem direito à identificação dos responsáveis pela prisão e pelo interrogatório policial (LXIV).",
+        "A SV 11 só admite algemas em caso de resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, com justificativa escrita. A SV 14 garante ao defensor acesso amplo aos elementos de prova já documentados em procedimento investigatório de polícia judiciária, mas não às diligências em andamento."
+      ],
+      "lei": "LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;\nLXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;",
+      "itens": [
+        "O preso tem direito de permanecer [[calado]].",
+        "Algemas: só em caso de [[resistência]], fundado receio de fuga ou perigo, com justificativa [[escrita]] (SV 11).",
+        "SV 14: acesso aos elementos [[já documentados]] (não às diligências em curso).",
+        "Preso tem direito à identificação dos [[responsáveis]] pela prisão."
+      ],
+      "exemplo": "O delegado nega ao advogado o acesso a uma interceptação telefônica que ainda está em andamento. A negativa é válida, porque a SV 14 não alcança diligências em curso.",
+      "juris": [
+        {
+          "t": "STF, SV 11: só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física, com justificativa por escrito.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, SV 14: é direito do defensor ter acesso amplo aos elementos de prova já documentados em procedimento investigatório.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O silêncio do preso não pode ser interpretado em seu prejuízo. SV 14 não dá acesso a diligência em andamento."
+    },
+    {
+      "titulo": "K. Habeas corpus e habeas data",
+      "texto": [
+        "**Habeas corpus** é concedido sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder (art. 5º, LXVIII). Qualquer pessoa pode impetrá-lo, sem advogado, e é gratuito (LXXVII). Cabe também contra particular, como o hospital que retém paciente.",
+        "**Habeas data** assegura o conhecimento de informações relativas à pessoa do impetrante em registros de entidades governamentais ou de caráter público, e a retificação de dados, quando não se prefira fazê-la por processo sigiloso, judicial ou administrativo (LXXII). Protege os dados do próprio impetrante."
+      ],
+      "lei": "LXVIII - conceder-se-á \"habeas-corpus\" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;\nLXXII - conceder-se-á \"habeas-data\":\na) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;\nb) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;\nLXXVII - são gratuitas as ações de \"habeas-corpus\" e \"habeas-data\", e, na forma da lei, os atos necessários ao exercício da cidadania.",
+      "itens": [
+        "HC protege a [[liberdade de locomoção]].",
+        "HD protege os dados do [[próprio impetrante]].",
+        "HC e HD são [[gratuitos]].",
+        "Pessoa jurídica pode impetrar HC em favor de pessoa física, mas não pode ser [[paciente]]."
+      ],
+      "exemplo": "Um hospital retém paciente sem alta. Cabe HC contra o hospital, que é particular.",
+      "juris": [],
+      "atencao": "HD não protege dados de terceiro. Para negativa de certidão, o remédio é o mandado de segurança, não o HD."
+    },
+    {
+      "titulo": "L. Mandado de segurança, mandado de injunção, ação popular e gratuidade (LXIX a LXXVII)",
+      "texto": [
+        "**Mandado de segurança** protege direito líquido e certo, não amparado por HC ou HD, contra ilegalidade ou abuso de autoridade pública ou de agente de pessoa jurídica no exercício de atribuições do Poder Público (art. 5º, LXIX). Exige prova pré-constituída. O **coletivo** pode ser impetrado por partido político com representação no Congresso Nacional, e por organização sindical, entidade de classe ou associação constituída e em funcionamento há pelo menos um ano (LXX).",
+        "**Mandado de injunção** é concedido quando a falta de norma regulamentadora torna inviável o exercício de direito constitucional (LXXI). **Ação popular** é proposta por qualquer cidadão, com título de eleitor, para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural. O autor fica isento de custas e de ônus da sucumbência, salvo má-fé (LXXIII).",
+        "O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos (LXXIV) e indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença (LXXV). São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito (LXXVI)."
+      ],
+      "lei": "LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por \"habeas-corpus\" ou \"habeas-data\", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;\nLXX - o mandado de segurança coletivo pode ser impetrado por:\na) partido político com representação no Congresso Nacional;\nb) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;\nLXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;\nLXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;\nLXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;\nLXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;\nLXXVI - são gratuitos para os reconhecidamente pobres, na forma da lei:\na) o registro civil de nascimento;\nb) a certidão de óbito;",
+      "itens": [
+        "MS protege [[direito líquido e certo]], com prova pré-constituída.",
+        "MS coletivo: partido com representação no [[Congresso]]; associação com um ano de funcionamento.",
+        "MI: falta de [[norma regulamentadora]] inviabiliza o direito.",
+        "Ação popular: só [[cidadão]] com título de eleitor; pessoa jurídica não tem legitimidade (Súmula 365/STF).",
+        "O Estado indenizará o condenado por [[erro judiciário]] e quem ficar preso além do tempo fixado na sentença (LXXV).",
+        "A assistência jurídica integral e gratuita é devida a quem comprovar [[insuficiência de recursos]] (LXXIV)."
+      ],
+      "exemplo": "Uma associação constituída há oito meses quer MS coletivo em favor de seus associados. Não pode, porque não tem um ano de funcionamento.",
+      "juris": [
+        {
+          "t": "STF, Súmula 365: pessoa jurídica não tem legitimidade para propor ação popular.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, MIs 670, 708 e 712: falta de lei específica sobre greve de servidor civil, com aplicação provisória da Lei 7.783/1989.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Estrangeiro não propõe ação popular, porque não é cidadão. Para o MS coletivo, o requisito de um ano é expresso para associação."
+    }
+  ],
+  "mnem": [
+    {
+      "sigla": "RAÇÃO",
+      "significado": "RAcismo + AÇÃO de grupos armados: crimes imprescritíveis e inafiançáveis (art. 5º, XLII e XLIV)."
+    },
+    {
+      "sigla": "TTTH",
+      "significado": "Tortura, Tráfico, Terrorismo e Hediondos: inafiançáveis e insuscetíveis de graça ou anistia, mas prescrevem (art. 5º, XLIII)."
+    }
+  ],
+  "quadros": [
+    {
+      "titulo": "Imprescritível × inafiançável sem graça ou anistia",
+      "cor": "azul",
+      "linhas": [
+        "Imprescritíveis: racismo e ação de grupos armados (RAÇÃO).",
+        "Inafiançáveis e sem graça ou anistia: tortura, tráfico, terrorismo e hediondos (TTTH).",
+        "TTTH prescrevem; RAÇÃO não prescreve.",
+        "Todos esses crimes são inafiançáveis."
+      ],
+      "caiEmProva": "Pegadinha clássica: afirmar que tortura é imprescritível."
+    },
+    {
+      "titulo": "Remédios constitucionais: objeto e cabimento",
+      "cor": "vermelho",
+      "linhas": [
+        "HC: liberdade de locomoção; qualquer pessoa; gratuito.",
+        "HD: dados pessoais do impetrante em registros públicos.",
+        "MS: direito líquido e certo, não amparado por HC ou HD.",
+        "MI: falta de norma regulamentadora que inviabilize direito.",
+        "Ação popular: ato lesivo ao patrimônio público, moralidade, meio ambiente, patrimônio histórico."
+      ],
+      "caiEmProva": "Qual remédio cabe para quê: a banca troca o objeto de HC e HD."
+    },
+    {
+      "titulo": "MS individual × MS coletivo",
+      "cor": "verde",
+      "linhas": [
+        "Individual: qualquer pessoa com direito líquido e certo.",
+        "Coletivo: partido com representação no Congresso.",
+        "Coletivo: organização sindical, entidade de classe ou associação com um ano de funcionamento.",
+        "Ambos exigem prova pré-constituída."
+      ],
+      "caiEmProva": "Associação recém-criada não impetra MS coletivo: o prazo de um ano é expresso."
+    },
+    {
+      "titulo": "Penas vedadas × admitidas e a EC 142/2026",
+      "cor": "roxo",
+      "linhas": [
+        "Vedadas: morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento, cruel.",
+        "Admitidas: privação ou restrição de liberdade, perda de bens, multa, prestação social alternativa, suspensão ou interdição de direitos.",
+        "Rol de penas admitidas é exemplificativo.",
+        "Pena não passa da pessoa do condenado.",
+        "EC 142/2026: XLVI-A (organizações criminosas de alta periculosidade; depende de lei), LXXX (tutela judicial efetiva da vítima) e LXXXI (pena com o rigor necessário)"
+      ],
+      "caiEmProva": "Multa é pena admitida; banimento não é."
+    },
+    {
+      "titulo": "Extradição: nato × naturalizado × estrangeiro",
+      "cor": "laranja",
+      "linhas": [
+        "Brasileiro nato: nunca é extraditado.",
+        "Naturalizado: crime comum anterior à naturalização ou tráfico de drogas.",
+        "Estrangeiro: não se extradita por crime político ou de opinião.",
+        "Decisão final de entregar: Presidente da República."
+      ],
+      "caiEmProva": "Naturalizado é extraditado em hipóteses específicas, e nato não é."
+    },
+    {
+      "titulo": "Prisão: quando pode ocorrer",
+      "cor": "azul",
+      "linhas": [
+        "Regra: flagrante ou ordem escrita e fundamentada de juiz competente.",
+        "Exceção: transgressão militar ou crime propriamente militar.",
+        "Comunicação imediata ao juiz e à família ou pessoa indicada.",
+        "Prisão ilegal é relaxada imediatamente.",
+        "Liberdade provisória, quando admitida, impede a prisão."
+      ],
+      "caiEmProva": "Prisão administrativa sem flagrante e sem ordem judicial é ilegal."
+    },
+    {
+      "titulo": "Direitos do preso e súmulas vinculantes",
+      "cor": "verde",
+      "linhas": [
+        "Direito de permanecer calado, sem silêncio como prova contra si.",
+        "Assistência da família e de advogado.",
+        "SV 11: algemas só em resistência, fuga ou perigo, com justificativa escrita.",
+        "SV 14: acesso a elementos já documentados, não a diligências em andamento.",
+        "SV 25: prisão do depositário infiel é ilícita."
+      ],
+      "caiEmProva": "SV 11 e SV 14 são súmulas vinculantes clássicas do tema: decore os requisitos de cada uma."
+    },
+    {
+      "titulo": "Júri: garantias e alcance",
+      "cor": "laranja",
+      "linhas": [
+        "Plenitude de defesa; sigilo das votações; soberania dos veredictos.",
+        "Competência: crimes dolosos contra a vida.",
+        "Latrocínio não é julgado pelo júri.",
+        "Tema 1.068: execução imediata da condenação do júri."
+      ],
+      "caiEmProva": "Exceção ao entendimento das ADCs 43, 44 e 54."
+    },
+    {
+      "titulo": "Ação privada subsidiária × ação popular",
+      "cor": "vermelho",
+      "linhas": [
+        "Subsidiária: inércia do MP no prazo legal, em ação pública.",
+        "Arquivamento pelo MP não autoriza a subsidiária.",
+        "Ação popular: qualquer cidadão, com título de eleitor.",
+        "Pessoa jurídica e estrangeiro não propõem ação popular."
+      ],
+      "caiEmProva": "Pessoa jurídica não propõe ação popular (Súmula 365/STF)."
+    },
+    {
+      "titulo": "Lei penal e processo penal no tempo",
+      "cor": "roxo",
+      "linhas": [
+        "Lei penal não retroage, salvo para beneficiar o réu.",
+        "Lei penal benéfica retroage.",
+        "Crime continuado ou permanente: lei mais grave se vigente antes da cessação (Súmula 711/STF).",
+        "Não há crime sem lei anterior que o defina."
+      ],
+      "caiEmProva": "Confundir a regra da lei penal mais grave com a da lei benéfica."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Tortura como crime imprescritível",
+      "banca": "Cebraspe",
+      "como": "Enunciado afirma que tortura é inafiançável e imprescritível. Errado: tortura prescreve, só racismo e ação de grupos armados são imprescritíveis."
+    },
+    {
+      "ponto": "Crime inafiançável sem graça ou anistia (TTTH)",
+      "banca": "Cebraspe",
+      "como": "A banca troca a lista de TTTH com o rol de imprescritíveis. Decorar: TTTH prescreve, RAÇÃO não."
+    },
+    {
+      "ponto": "Execução imediata da condenação pelo júri (Tema 1.068)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: o enunciado diz que nenhuma condenação pode ser executada antes do trânsito. A exceção é o júri."
+    },
+    {
+      "ponto": "Competência do júri: crimes dolosos contra a vida",
+      "banca": "Cebraspe",
+      "como": "Latrocínio e lesão corporal seguida de morte não são julgados pelo júri. Caem como alternativa falsa."
+    },
+    {
+      "ponto": "Extradição de brasileiro naturalizado",
+      "banca": "Cebraspe",
+      "como": "Enunciado troca naturalizado por nato. Naturalizado pode ser extraditado por crime comum anterior à naturalização ou por tráfico."
+    },
+    {
+      "ponto": "Provas ilícitas e derivadas",
+      "banca": "Cebraspe",
+      "como": "A banca cobra a ressalva da fonte independente e da descoberta inevitável (art. 157 do CPP)."
+    },
+    {
+      "ponto": "Prisão antes do trânsito (ADCs 43, 44 e 54)",
+      "banca": "Cebraspe",
+      "como": "Errado afirmar que a condenação em segunda instância autoriza o início da pena. A prisão antes do trânsito é cautelar."
+    },
+    {
+      "ponto": "Algemas (SV 11)",
+      "banca": "Cebraspe",
+      "como": "Enunciado usa algemas por simples suspeita. A SV 11 exige resistência, fundado receio de fuga ou perigo, com justificativa escrita."
+    },
+    {
+      "ponto": "Acesso do defensor (SV 14)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: o acesso alcança só elementos já documentados. Diligências em andamento podem ficar sob sigilo."
+    },
+    {
+      "ponto": "Ação privada subsidiária",
+      "banca": "Cebraspe",
+      "como": "Errado quando o enunciado diz que o arquivamento pelo MP autoriza a subsidiária. A ação é cabível só por inércia."
+    },
+    {
+      "ponto": "Habeas corpus contra particular e por pessoa jurídica",
+      "banca": "Cebraspe",
+      "como": "Cabe HC contra particular, como hospital que retém paciente. Pessoa jurídica impetra em favor de pessoa física, mas não é paciente."
+    },
+    {
+      "ponto": "Habeas data: objeto",
+      "banca": "Cebraspe",
+      "como": "Cuidado com o HD como proteção de dados de terceiro. O remédio protege os dados do próprio impetrante."
+    },
+    {
+      "ponto": "Mandado de segurança coletivo: legitimados e prazo",
+      "banca": "Cebraspe",
+      "como": "Associação com menos de um ano não impetra MS coletivo. Partido precisa ter representação no Congresso."
+    },
+    {
+      "ponto": "Mandado de injunção",
+      "banca": "Cebraspe",
+      "como": "MI cabe pela falta de norma regulamentadora que inviabilize direito constitucional, não para anular ato administrativo."
+    },
+    {
+      "ponto": "Ação popular: legitimados e custas",
+      "banca": "Cebraspe",
+      "como": "Pessoa jurídica e estrangeiro não propõem. Autor é isento de custas salvo má-fé, e a banca troca isso por pagamento obrigatório."
+    },
+    {
+      "ponto": "Juiz natural e juízo de exceção",
+      "banca": "Cebraspe",
+      "como": "Enunciado confunde juiz competente com juízo criado para o caso. O juízo de exceção é vedado."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual a sigla dos crimes imprescritíveis do art. 5º?",
+      "v": "RAÇÃO: RAcismo e AÇÃO de grupos armados contra a ordem constitucional."
+    },
+    {
+      "f": "Qual a sigla dos crimes inafiançáveis sem graça ou anistia?",
+      "v": "TTTH: Tortura, Tráfico, Terrorismo e Hediondos (art. 5º, XLIII)."
+    },
+    {
+      "f": "Tortura é imprescritível?",
+      "v": "Não. É inafiançável e insuscetível de graça ou anistia, mas prescreve."
+    },
+    {
+      "f": "Quem responde pelos crimes do art. 5º, XLIII?",
+      "v": "Mandantes, executores e os que, podendo evitá-los, se omitirem."
+    },
+    {
+      "f": "Pena de morte é admitida no Brasil?",
+      "v": "Só em caso de guerra declarada, nos termos do art. 84, XIX (art. 5º, XLVII, a)."
+    },
+    {
+      "f": "Banimento é pena?",
+      "v": "É pena vedada. Expulsão de estrangeiro não é pena."
+    },
+    {
+      "f": "A pena passa aos herdeiros?",
+      "v": "Não. Só a obrigação de reparar o dano e o perdimento de bens podem ser estendidos, até o limite do patrimônio transferido."
+    },
+    {
+      "f": "Brasileiro nato pode ser extraditado?",
+      "v": "Nunca (art. 5º, LI)."
+    },
+    {
+      "f": "Naturalizado pode ser extraditado por quê?",
+      "v": "Crime comum praticado antes da naturalização, ou comprovado envolvimento em tráfico de drogas."
+    },
+    {
+      "f": "Estrangeiro pode ser extraditado por crime político?",
+      "v": "Não (art. 5º, LII)."
+    },
+    {
+      "f": "Quem decide pela entrega do extraditando?",
+      "v": "O Presidente da República, após o controle de legalidade do STF."
+    },
+    {
+      "f": "Prova obtida por meio ilícito é admissível?",
+      "v": "Não (art. 5º, LVI)."
+    },
+    {
+      "f": "A prova derivada da ilícita é admitida?",
+      "v": "Em regra não, salvo fonte independente ou descoberta inevitável (art. 157 do CPP)."
+    },
+    {
+      "f": "O que as ADCs 43, 44 e 54 decidiram?",
+      "v": "A prisão antes do trânsito só pode ser cautelar, por constitucionalidade do art. 283 do CPP."
+    },
+    {
+      "f": "Qual a exceção à prisão antes do trânsito?",
+      "v": "A condenação pelo júri, com execução imediata (Tema 1.068)."
+    },
+    {
+      "f": "Quando cabe prisão em flagrante ou por ordem escrita?",
+      "v": "Quando o juiz competente expede ordem escrita e fundamentada, ou em flagrante delito (art. 5º, LXI)."
+    },
+    {
+      "f": "Exceções à regra da ordem judicial para prisão?",
+      "v": "Transgressão militar e crime propriamente militar."
+    },
+    {
+      "f": "Prisão ilegal é o que?",
+      "v": "É imediatamente relaxada pela autoridade judiciária (art. 5º, LXV)."
+    },
+    {
+      "f": "O preso tem direito a qual silêncio?",
+      "v": "Direito de permanecer calado; o silêncio não pode prejudicá-lo."
+    },
+    {
+      "f": "Quando a SV 11 admite algemas?",
+      "v": "Em resistência, fundado receio de fuga ou perigo, com justificativa escrita."
+    },
+    {
+      "f": "A SV 14 alcança diligência em andamento?",
+      "v": "Não. Alcança só elementos já documentados."
+    },
+    {
+      "f": "Ação privada subsidiária cabe por quê?",
+      "v": "Inércia do MP no prazo legal, e não por arquivamento."
+    },
+    {
+      "f": "Prisão civil por dívida é admitida?",
+      "v": "Só para o devedor de alimentos; depositário infiel é ilícito (SV 25)."
+    },
+    {
+      "f": "Qual o objeto do HC?",
+      "v": "Liberdade de locomoção, por ilegalidade ou abuso de poder (art. 5º, LXVIII)."
+    },
+    {
+      "f": "Qual o objeto do HD?",
+      "v": "Conhecer ou retificar dados pessoais do impetrante em registros públicos (art. 5º, LXXII)."
+    },
+    {
+      "f": "Qual o direito protegido pelo MS?",
+      "v": "Direito líquido e certo não amparado por HC ou HD (art. 5º, LXIX)."
+    },
+    {
+      "f": "Quem pode impetrar MS coletivo?",
+      "v": "Partido com representação no Congresso; organização sindical, entidade de classe ou associação com um ano de funcionamento."
+    },
+    {
+      "f": "Para que serve o mandado de injunção?",
+      "v": "Quando a falta de norma regulamentadora torna inviável o exercício de direito constitucional (art. 5º, LXXI)."
+    },
+    {
+      "f": "Quem propõe ação popular?",
+      "v": "Qualquer cidadão, com título de eleitor. Pessoa jurídica não tem legitimidade (Súmula 365/STF)."
+    },
+    {
+      "f": "Ação popular: custas do autor?",
+      "v": "Isento de custas e do ônus da sucumbência, salvo comprovada má-fé (art. 5º, LXXIII)."
+    },
+    {
+      "f": "HC e HD são gratuitos?",
+      "v": "Sim (art. 5º, LXXVII)."
+    },
+    {
+      "f": "A razoável duração do processo é direito de quem?",
+      "v": "De todos, no âmbito judicial e administrativo (art. 5º, LXXVIII)."
+    },
+    {
+      "f": "A proteção de dados pessoais é direito fundamental?",
+      "v": "Sim, inclusive nos meios digitais (art. 5º, LXXIX)."
+    },
+    {
+      "f": "Juízo ou tribunal de exceção é admitido?",
+      "v": "Não (art. 5º, XXXVII)."
+    },
+    {
+      "f": "EC 142/2026: que incisos novos ela acrescentou ao art. 5º?",
+      "v": "XLVI-A (organizações criminosas de alta periculosidade ou lesividade), LXXX (tutela judicial efetiva das vítimas) e LXXXI (pena com o rigor necessário para a prestação de justiça à vítima)."
+    },
+    {
+      "f": "Art. 5º, XLVI-A: aplica-se de imediato ou depende de lei?",
+      "v": "Depende de lei (eficácia limitada): a lei definirá as atividades ilícitas e as sanções mais gravosas e o regime especial."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, à luz do art. 5º da Constituição Federal. I - A prática de tortura é crime inafiançável e imprescritível. II - A prática do racismo é crime inafiançável e imprescritível. III - A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático é crime inafiançável e imprescritível. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas o item III está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item I está errado: tortura é inafiançável e insuscetível de graça ou anistia, mas prescreve. Os itens II e III estão certos, pois racismo e ação de grupos armados são imprescritíveis e inafiançáveis (art. 5º, XLII e XLIV). Por isso a alternativa B é a correta e as demais estão erradas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um tribunal do júri condenou João a doze anos de reclusão por homicídio doloso. A defesa pede que a execução aguarde o trânsito em julgado. Julgue os itens. I - Compete ao tribunal do júri julgar os crimes dolosos contra a vida. II - Segundo o STF, no Tema 1.068, a soberania dos veredictos autoriza a execução imediata da condenação do júri. III - O sigilo das votações pode ser afastado pelo juiz togado presidente. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos. O item III está errado, porque o sigilo das votações é garantia constitucional do júri (art. 5º, XXXVIII, b). A execução imediata é a exceção admitida pelo Tema 1.068 para a condenação do júri. A alternativa D é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com base no art. 5º da Constituição e na Súmula 711 do STF, julgue os itens. I - A lei penal não retroage, salvo para beneficiar o réu. II - Não há crime sem lei anterior que o defina. III - A lei mais grave sempre se aplica ao crime continuado, ainda que tenha entrado em vigor após a cessação da continuidade. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e II reproduzem o art. 5º, XL e XXXIX. O item III está errado: pela Súmula 711, a lei mais grave só se aplica ao crime continuado se sua vigência for anterior à cessação da continuidade. A alternativa A é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre penas, conforme o art. 5º da Constituição Federal. I - Não haverá pena de morte, salvo em caso de guerra declarada. II - É admitida a pena de banimento para o brasileiro reincidente. III - Nenhuma pena passará da pessoa do condenado, mas a obrigação de reparar o dano poderá ser estendida aos sucessores, até o limite do patrimônio transferido. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item III está certo.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Apenas os itens I e III estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e III estão certos (art. 5º, XLVII, a, e XLV). O item II está errado, porque o banimento é pena vedada pelo art. 5º, XLVII, d, independentemente da reincidência. A alternativa E é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da extradição, à luz do art. 5º da Constituição, julgue os itens. I - Brasileiro nato nunca será extraditado. II - Brasileiro naturalizado poderá ser extraditado por crime comum praticado antes da naturalização. III - Estrangeiro poderá ser extraditado por crime político. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos (art. 5º, LI). O item III está errado, porque não será concedida extradição de estrangeiro por crime político ou de opinião (LII). A alternativa C é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre provas e presunção de inocência, à luz da Constituição e das ADCs 43, 44 e 54 do STF. I - Segundo o art. 157 do CPP, as provas derivadas de prova ilícita são inadmissíveis, salvo fonte independente. II - Como a execução provisória da pena após a segunda instância é constitucional, a condenação de segundo grau pode ser executada de imediato. III - Após as ADCs 43, 44 e 54, a prisão antes do trânsito em julgado só pode ter natureza cautelar. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas o item II está certo.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas o item I está certo.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos. O item II está errado: a execução provisória automática após a segunda instância foi declarada inconstitucional, e a prisão antes do trânsito é cautelar. A exceção é a condenação pelo júri (Tema 1.068). A alternativa A é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre remédios constitucionais, com base no art. 5º da Constituição. I - O habeas corpus protege a liberdade de locomoção e cabe também contra ato de particular. II - O habeas data protege dados pessoais de terceiros. III - O mandado de segurança é cabível para proteger direito líquido e certo não amparado por habeas corpus ou habeas data. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas o item III está certo.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e III estão certos. O habeas corpus cabe contra particular, como o hospital que retém paciente. O item II está errado, porque o habeas data protege os dados do próprio impetrante, e não de terceiros (art. 5º, LXXII). A alternativa B é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o mandado de segurança coletivo e a ação popular, nos termos do art. 5º da Constituição. I - Partido político sem representação no Congresso Nacional pode impetrar mandado de segurança coletivo. II - Associação constituída há menos de um ano não pode impetrar mandado de segurança coletivo. III - Pessoa jurídica pode propor ação popular. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens II e III estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas o item III está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Apenas o item II está certo."
+      ],
+      "gabarito": "E",
+      "comentario": "Apenas o item II está certo: o art. 5º, LXX, b, exige associação em funcionamento há pelo menos um ano. O item I está errado, porque o partido precisa ter representação no Congresso (LXX, a). O item III está errado, pois a pessoa jurídica não tem legitimidade para a ação popular (Súmula 365/STF). A alternativa E é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do habeas data, julgue os itens. I - Cabe para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros de entidades governamentais. II - Cabe para proteger dados de terceiro, mesmo sem autorização deste. III - Cabe para a retificação de dados, quando não se prefira fazê-la por processo sigiloso, judicial ou administrativo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item III está certo.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos (art. 5º, LXXII, a e b). O item II está errado, pois o habeas data protege os dados do próprio impetrante. A alternativa D é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o mandado de injunção, à luz do art. 5º, LXXI, da Constituição. I - Cabe quando a falta de norma regulamentadora torna inviável o exercício de direito constitucional. II - Serve para anular ato administrativo ilegal. III - O STF, nos MIs 670, 708 e 712, tratou da falta de lei sobre greve de servidor civil. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque o mandado de injunção não anula ato administrativo: ele supre a falta de norma para viabilizar direito constitucional. A alternativa C é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre habeas corpus, com base no art. 5º, LXVIII e LXXVII, da Constituição. I - Pessoa jurídica pode impetrar habeas corpus em favor de pessoa física. II - Pessoa jurídica pode ser paciente de habeas corpus. III - O habeas corpus é gratuito. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque a pessoa jurídica não tem liberdade de locomoção e, por isso, não pode ser paciente. A alternativa A é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o princípio do juiz natural, conforme o art. 5º, XXXVII e LIII, da Constituição. I - Não haverá juízo ou tribunal de exceção. II - O Ministério Público escolhe caso a caso o juiz que julgará o réu. III - Ninguém será processado nem sentenciado senão pela autoridade competente. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas o item I está certo.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e III estão certos. O item II está errado: a escolha do juiz pelo MP ofenderia o juiz natural e configuraria juízo de exceção. A alternativa B é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre os incisos acrescentados ao art. 5º da Constituição Federal pela EC 142/2026.\nI. O inciso XLVI-A manda a lei definir as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada.\nII. O inciso LXXX assegura às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei.\nIII. O inciso XLVI-A veda, por si só e sem necessidade de lei, a progressão de regime a qualquer integrante de facção criminosa.\nIV. O inciso LXXXI dispõe que a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) Um.",
+        "B) Dois.",
+        "C) Três.",
+        "D) Quatro.",
+        "E) Nenhum."
+      ],
+      "gabarito": "C",
+      "comentario": "Estão certos os itens I, II e IV, que reproduzem os incisos XLVI-A (caput), LXXX e LXXXI do art. 5º. O item III está errado: o XLVI-A manda a lei disciplinar a restrição ou vedação de progressão de regime, em razão de reiteração delitiva e do perigo da manutenção da liberdade, e não a estabelece diretamente. Por isso a alternativa C (três itens) é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a ação privada subsidiária da pública, nos termos do art. 5º, LIX, da Constituição. I - Cabe quando o Ministério Público não oferece denúncia no prazo legal. II - Cabe quando o Ministério Público requer o arquivamento do inquérito. III - Ela extingue a atuação do Ministério Público no processo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "Apenas o item I está certo. A ação privada subsidiária cabe pela inércia do MP no prazo legal. O item II está errado, porque o arquivamento não autoriza a ação privada. O item III está errado, pois a subsidiária não afasta a atuação do MP, que pode retomar a ação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a prisão, com base no art. 5º, LXI e LXII, da Constituição. I - Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar. II - A prisão de qualquer pessoa será comunicada imediatamente ao juiz competente e à família do preso. III - A prisão civil por dívida é admitida para o devedor de qualquer obrigação. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e II estão certos (art. 5º, LXI e LXII). O item III está errado: a prisão civil é admitida só para o devedor de alimentos (LXVII). A alternativa A é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a duração do processo e a proteção de dados, conforme o art. 5º da Constituição. I - A razoável duração do processo é assegurada no âmbito judicial e administrativo. II - A proteção de dados pessoais é direito fundamental, inclusive nos meios digitais. III - O habeas corpus e o habeas data são gratuitos, mas a ação popular exige pagamento de custas, salvo má-fé do autor. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item III está certo.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos (art. 5º, LXXVIII e LXXIX). O item III está errado: a ação popular é isenta de custas, salvo comprovada má-fé (LXXIII). A alternativa B é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a prisão de preso e o direito ao silêncio, conforme o art. 5º, LXIII e LXIV, e a Súmula Vinculante 11. I - O preso tem direito de permanecer calado, e seu silêncio não pode prejudicá-lo. II - As algemas podem ser usadas sempre que o preso for considerado perigoso, sem justificativa escrita. III - O preso tem direito à identificação dos responsáveis por sua prisão e por seu interrogatório policial. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos (art. 5º, LXIII e LXIV). O item II está errado: a SV 11 só admite algemas em resistência, fundado receio de fuga ou perigo, com justificativa escrita. A alternativa D é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um advogado pede acesso a uma interceptação telefônica em andamento no inquérito policial, invocando a Súmula Vinculante 14. Julgue os itens. I - A SV 14 garante ao defensor acesso amplo aos elementos de prova já documentados. II - A SV 14 alcança diligências ainda em curso, que podem ser mantidas sob sigilo. III - A negativa de acesso a elementos já documentados pode ser questionada por reclamação ao STF. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e III estão certos. O item II está errado: a SV 14 não alcança diligências em andamento, que podem permanecer sob sigilo. A alternativa C é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a tortura, o terrorismo e os crimes hediondos, à luz do art. 5º, XLIII, da Constituição. I - Esses crimes são inafiançáveis e insuscetíveis de graça ou anistia. II - Respondem por eles os mandantes, os executores e os que, podendo evitá-los, se omitirem. III - A tortura é imprescritível, assim como o racismo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Apenas os itens I e II estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e II estão certos (art. 5º, XLIII). O item III está errado: a tortura prescreve, pois só racismo e ação de grupos armados são imprescritíveis. A alternativa E é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o mandado de segurança individual e os remédios constitucionais, com base no art. 5º, LXIX, da Constituição. I - O mandado de segurança protege direito líquido e certo contra ilegalidade de autoridade pública. II - O mandado de segurança pode ser usado contra ato de particular que não exerça atribuição pública. III - Não cabe mandado de segurança quando couber habeas corpus ou habeas data para a mesma proteção. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item III está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos. O item II está errado: o mandado de segurança exige autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público. A alternativa A é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o racismo e a ação de grupos armados, conforme o art. 5º, XLII e XLIV, da Constituição. I - O racismo é crime inafiançável e imprescritível, sujeito à pena de reclusão. II - A ação de grupos armados contra o Estado Democrático é crime prescritível. III - Na lei, o crime de racismo pode ser afiançável. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Apenas o item I está certo."
+      ],
+      "gabarito": "E",
+      "comentario": "Apenas o item I está certo (art. 5º, XLII). O item II está errado: a ação de grupos armados é imprescritível (XLIV). O item III está errado: o racismo é inafiançável. A alternativa E é a correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a presunção de inocência e a prisão, à luz do art. 5º, LVII, da Constituição e das ADCs 43, 44 e 54 do STF. I - A prisão preventiva, por ser cautelar, é compatível com a presunção de inocência. II - Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. III - Após as ADCs, a execução da pena após a segunda instância é automática. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Apenas os itens I e II estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e II estão certos. A prisão cautelar é compatível com a presunção de inocência, e o art. 5º, LVII, afirma a regra do trânsito em julgado. O item III está errado: as ADCs 43, 44 e 54 afastaram a execução automática da pena após a segunda instância. A alternativa E é a correta."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "Art. 5º, XXXV a XXXVII",
+      "x": "XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;\nXXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;\nXXXVII - não haverá juízo ou tribunal de exceção;"
+    },
+    {
+      "a": "Art. 5º, XXXVIII",
+      "x": "XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:\na) a plenitude de defesa;\nb) o sigilo das votações;\nc) a soberania dos veredictos;\nd) a competência para o julgamento dos crimes dolosos contra a vida;"
+    },
+    {
+      "a": "Art. 5º, XXXIX e XL",
+      "x": "XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;\nXL - a lei penal não retroagirá, salvo para beneficiar o réu;"
+    },
+    {
+      "a": "Art. 5º, XLI a XLIV",
+      "x": "XLI - a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;\nXLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;\nXLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;\nXLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;"
+    },
+    {
+      "a": "Art. 5º, XLV e XLVI",
+      "x": "XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;\nXLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:\na) privação ou restrição da liberdade;\nb) perda de bens;\nc) multa;\nd) prestação social alternativa;\ne) suspensão ou interdição de direitos;"
+    },
+    {
+      "a": "Art. 5º, XLVI-A (EC 142/2026)",
+      "x": "XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre:\na) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado;\nb) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade;\nc) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária;\nd) a imposição de medidas cautelares de natureza patrimonial;\ne) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica;\nf) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes;\ng) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares;"
+    },
+    {
+      "a": "Art. 5º, XLVII a L",
+      "x": "XLVII - não haverá penas:\na) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;\nb) de caráter perpétuo;\nc) de trabalhos forçados;\nd) de banimento;\ne) cruéis;\nXLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;\nXLIX - é assegurado aos presos o respeito à integridade física e moral;\nL - às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação;"
+    },
+    {
+      "a": "Art. 5º, LI e LII",
+      "x": "LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;\nLII - não será concedida extradição de estrangeiro por crime político ou de opinião;"
+    },
+    {
+      "a": "Art. 5º, LIII",
+      "x": "LIII - ninguém será processado nem sentenciado senão pela autoridade competente;"
+    },
+    {
+      "a": "Art. 5º, LVI e LVII",
+      "x": "LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;\nLVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;"
+    },
+    {
+      "a": "Art. 5º, LIX e LX",
+      "x": "LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;\nLX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;"
+    },
+    {
+      "a": "Art. 5º, LXI a LXVII",
+      "x": "LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;\nLXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;\nLXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;\nLXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;\nLXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;\nLXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;\nLXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;"
+    },
+    {
+      "a": "Art. 5º, LXVIII",
+      "x": "LXVIII - conceder-se-á \"habeas-corpus\" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;"
+    },
+    {
+      "a": "Art. 5º, LXIX e LXX",
+      "x": "LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por \"habeas-corpus\" ou \"habeas-data\", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;\nLXX - o mandado de segurança coletivo pode ser impetrado por:\na) partido político com representação no Congresso Nacional;\nb) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;"
+    },
+    {
+      "a": "Art. 5º, LXXI",
+      "x": "LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;"
+    },
+    {
+      "a": "Art. 5º, LXXII",
+      "x": "LXXII - conceder-se-á \"habeas-data\":\na) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;\nb) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;"
+    },
+    {
+      "a": "Art. 5º, LXXIII",
+      "x": "LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;"
+    },
+    {
+      "a": "Art. 5º, LXXIV a LXXVII",
+      "x": "LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;\nLXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;\nLXXVI - são gratuitos para os reconhecidamente pobres, na forma da lei:\na) o registro civil de nascimento;\nb) a certidão de óbito;\nLXXVII - são gratuitas as ações de \"habeas-corpus\" e \"habeas-data\", e, na forma da lei, os atos necessários ao exercício da cidadania."
+    },
+    {
+      "a": "Art. 5º, LXXVIII e LXXIX",
+      "x": "LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação.\nLXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais."
+    },
+    {
+      "a": "Art. 5º, LXXX e LXXXI (EC 142/2026)",
+      "x": "LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei;\nLXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito."
+    }
+  ]
+}

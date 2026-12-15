@@ -1,0 +1,850 @@
+{
+  "id": "k09",
+  "titulo": "Poder Executivo (CF, arts. 76 a 91)",
+  "resumo": [
+    {
+      "titulo": "A. Eleição, mandato e posse",
+      "texto": [
+        "O Presidente da República é eleito por **maioria absoluta dos votos válidos**, excluídos brancos e nulos. Se nenhum candidato alcançar essa maioria, há segundo turno entre os dois mais votados, no último domingo de outubro.",
+        "O mandato é de **4 anos** e começa em **5 de janeiro** do ano seguinte ao da eleição, nos termos da EC 111/2021, que vale a partir da posse de 2027. Se o eleito não assumir em 10 dias, salvo força maior, o cargo é declarado vago."
+      ],
+      "itens": [
+        "Eleição: [[maioria absoluta dos votos válidos]].",
+        "Segundo turno: [[último domingo de outubro]].",
+        "Mandato: [[4 anos]], iniciado em [[5 de janeiro]].",
+        "**Pegadinha:** brancos e nulos não entram no cálculo da maioria absoluta."
+      ],
+      "exemplo": "Candidato com 49% dos votos válidos vai ao segundo turno, porque não alcança a maioria absoluta.",
+      "juris": [],
+      "atencao": "A data de início de 5 de janeiro vale a partir da posse de 2027, conforme a EC 111/2021 (art. 82 da CF: 4 anos, com início em 5 de janeiro)."
+    },
+    {
+      "titulo": "B. Substituição, sucessão e vacância",
+      "texto": [
+        "Em caso de impedimento, o **Vice substitui** o Presidente. Em caso de vaga, o **Vice sucede**. Na falta de ambos, são chamados, **temporariamente**, o Presidente da Câmara, o do Senado e o do STF, nessa ordem. Esses presidentes apenas substituem; não sucedem.",
+        "Na **dupla vacância** nos dois primeiros anos do mandato, a eleição é direta, em 90 dias. Nos dois últimos anos, a eleição é indireta, feita pelo Congresso em 30 dias. Em ambos os casos, os eleitos apenas completam o período do antecessor (mandato-tampão)."
+      ],
+      "itens": [
+        "Impedimento: [[substitui]]; vaga: [[sucede]].",
+        "Na falta de ambos: presidentes da Câmara, do Senado e do STF, [[temporariamente]].",
+        "Dupla vacância no 1º biênio: eleição [[direta em 90 dias]].",
+        "Dupla vacância no 2º biênio: eleição [[indireta pelo Congresso em 30 dias]]."
+      ],
+      "exemplo": "Presidente e Vice morrem no 3º ano do mandato: o Congresso elege indiretamente em 30 dias, e o eleito completa o período.",
+      "juris": [],
+      "atencao": "Não confunda 'substituir' com 'suceder'. Só o Vice sucede; os presidentes das Casas e do STF apenas substituem."
+    },
+    {
+      "titulo": "C. Ausência do País e licença do Congresso",
+      "texto": [
+        "O Presidente e o Vice não podem se ausentar do País por **mais de 15 dias** sem licença do Congresso Nacional, sob pena de perda do cargo (art. 83). A regra vale para os dois cargos e exige licença prévia, e não comunicação posterior.",
+        "O descumprimento tem como consequência a perda do cargo, e não apenas uma sanção administrativa."
+      ],
+      "itens": [
+        "Ausência do País por mais de [[15 dias]] exige [[licença do Congresso]].",
+        "Consequência: [[perda do cargo]].",
+        "A regra vale para o [[Presidente e o Vice]].",
+        "**Pegadinha:** a licença é do Congresso Nacional, e não da Câmara."
+      ],
+      "exemplo": "Vice que viaja por 20 dias ao exterior sem licença prévia do Congresso incorre na perda do cargo.",
+      "juris": [],
+      "atencao": "Art. 83: o Presidente e o Vice-Presidente não podem, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo."
+    },
+    {
+      "titulo": "D. Atribuições e delegação (art. 84)",
+      "texto": [
+        "O Presidente acumula a **chefia de Estado** (relações internacionais, tratados, declaração de guerra) e a **chefia de Governo** (direção da administração, iniciativa de leis, sanção, veto e decretos). A competência do art. 84 é privativa. Pela EC 142/2026, o Presidente também fixa a **Política Nacional de Inteligência** (art. 84, XXIX).",
+        "Os incisos VI (decreto autônomo), XII (indulto e comutação de penas) e XXV, primeira parte (prover cargos públicos federais), podem ser **delegados** a Ministros de Estado, ao PGR ou ao AGU, dentro dos limites da delegação."
+      ],
+      "itens": [
+        "Delegáveis: incisos [[VI]], [[XII]] e [[XXV, primeira parte]].",
+        "Delegatários: [[Ministros de Estado]], [[PGR]] ou [[AGU]].",
+        "Vetar e sancionar: [[não são delegáveis]].",
+        "**Pegadinha:** declarar guerra é competência privativa, e não se delega."
+      ],
+      "exemplo": "Presidente delega ao Ministro da Justiça a concessão de indulto: a delegação é válida, pelo parágrafo único do art. 84.",
+      "juris": [],
+      "atencao": "Delegação de veto é inválida, porque o veto não consta do rol de delegáveis."
+    },
+    {
+      "titulo": "E. Decreto autônomo e extinção de cargos (art. 84, VI)",
+      "texto": [
+        "O Presidente pode dispor, por decreto, sobre a **organização e o funcionamento da administração federal**, desde que não haja aumento de despesa nem criação ou extinção de órgãos públicos. Também pode extinguir funções ou cargos públicos **vagos** por decreto.",
+        "Extinguir cargo **ocupado** exige lei. O inciso VI (alíneas a e b) é delegável a Ministros de Estado, ao PGR e ao AGU, nos limites da delegação (art. 84, parágrafo único)."
+      ],
+      "itens": [
+        "Decreto autônomo: sem [[aumento de despesa]] e sem criar ou extinguir [[órgãos]].",
+        "Extinção de cargo [[vago]]: por decreto; de cargo [[ocupado]]: por lei.",
+        "Decreto autônomo não cria Ministério: isso exige [[lei]].",
+        "**Pegadinha:** o decreto autônomo não pode aumentar despesa, ainda que o órgão seja legal."
+      ],
+      "exemplo": "Presidente, por decreto, cria um novo Ministério: a medida é inválida, porque criar órgão exige lei.",
+      "juris": [],
+      "atencao": "O decreto autônomo é o mais cobrado da alínea VI. Decore os dois limites: despesa e criação ou extinção de órgãos."
+    },
+    {
+      "titulo": "F. Indulto e comutação de penas (art. 84, XII)",
+      "texto": [
+        "O Presidente pode **conceder indulto e comutar penas**, com audiência, se necessário, dos órgãos instituídos em lei. O indulto é ato discricionário, mas sujeito a controle de constitucionalidade (ADI 5.874), e não alcança crimes hediondos e equiparados, nos termos do art. 5º, XLIII.",
+        "A competência para indulto é delegável a Ministros de Estado, ao PGR e ao AGU, pelo parágrafo único do art. 84."
+      ],
+      "itens": [
+        "Indulto: ato [[discricionário]], mas sujeito a controle de constitucionalidade.",
+        "Não alcança [[crimes hediondos e equiparados]] (art. 5º, XLIII).",
+        "Indulto é [[delegável]]; veto não é.",
+        "**Pegadinha:** a graça não se confunde com a anistia, que é do Congresso."
+      ],
+      "exemplo": "Presidente concede indulto a condenado por tráfico de drogas: a medida é inválida, porque o tráfico é equiparado a hediondo.",
+      "juris": [],
+      "atencao": "A referência à ADI 5.874 está no NEXO e deve ser conferida antes da prova."
+    },
+    {
+      "titulo": "G. Crime de responsabilidade e impeachment (art. 86)",
+      "texto": [
+        "Admitida a acusação por **2/3 da Câmara**, o Presidente é julgado pelo **STF** nas infrações penais comuns e pelo **Senado** nos crimes de responsabilidade. No julgamento pelo Senado, a condenação exige 2/3 dos votos, presidido o julgamento pelo Presidente do STF.",
+        "O afastamento ocorre quando o STF recebe a denúncia nos crimes comuns e quando o Senado instaura o processo nos crimes de responsabilidade. Se o julgamento não se concluir em **180 dias**, cessa o afastamento, sem prejuízo do prosseguimento do processo. Na ADPF 378, o STF decidiu que o Senado não está vinculado à autorização da Câmara."
+      ],
+      "itens": [
+        "Admissão da acusação: [[2/3 da Câmara]].",
+        "Crime comum: julgado pelo [[STF]]; crime de responsabilidade: julgado pelo [[Senado]].",
+        "Prazo do afastamento sem julgamento: [[180 dias]].",
+        "Senado [[pode rejeitar]] a instauração, por maioria simples (ADPF 378)."
+      ],
+      "exemplo": "Presidente acusado de crime de responsabilidade: a Câmara autoriza por 2/3, e o Senado decide se instaura o processo.",
+      "juris": [
+        {
+          "t": "ADPF 378: a Câmara apenas autoriza a instauração do processo; cabe ao Senado decidir se instaura ou não, por maioria simples.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca troca 2/3 da Câmara por maioria do Senado. Na admissão, é 2/3; na instauração pelo Senado, é maioria simples, segundo a ADPF 378."
+    },
+    {
+      "titulo": "H. Imunidades do Presidente e Conselhos (arts. 86, 89 e 91)",
+      "texto": [
+        "Enquanto não houver sentença condenatória, o Presidente **não pode ser preso** por infração comum. Na vigência do mandato, **não pode ser responsabilizado por atos estranhos** ao exercício das funções, e o processo fica para depois. Essas imunidades não se estendem a Governadores.",
+        "O Conselho da República (art. 89) e o Conselho de Defesa Nacional (art. 91) são **órgãos consultivos**. Eles são ouvidos na intervenção federal, no estado de defesa e no estado de sítio."
+      ],
+      "itens": [
+        "Prisão do Presidente: [[só após sentença condenatória]] em infração comum.",
+        "Atos estranhos às funções: [[não responde]] durante o mandato.",
+        "As imunidades [[não se estendem]] a Governadores.",
+        "Conselhos: [[órgãos consultivos]]; ouvidos na intervenção, no estado de defesa e no de sítio."
+      ],
+      "exemplo": "Presidente acusado de lesão corporal numa briga de trânsito, sem relação com o cargo: não pode ser processado durante o mandato.",
+      "juris": [],
+      "atencao": "Governador não tem a mesma imunidade do Presidente. O STF entendeu, nas ADIs 4.764, 4.797 e 4.798, que não é preciso autorização da Assembleia para processá-lo."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Mandato e posse do Presidente",
+      "cor": "azul",
+      "linhas": [
+        "Eleição: maioria absoluta dos votos válidos",
+        "Segundo turno: último domingo de outubro",
+        "Mandato: 4 anos",
+        "Início: 5 de janeiro do ano seguinte (EC 111/2021)",
+        "Eleito que não assume em 10 dias: cargo vago"
+      ],
+      "caiEmProva": "A banca troca a data de início e a base do cálculo da maioria."
+    },
+    {
+      "titulo": "Substituição x sucessão",
+      "cor": "roxo",
+      "linhas": [
+        "Impedimento: o Vice substitui",
+        "Vaga: o Vice sucede",
+        "Na falta de ambos: presidentes da Câmara, do Senado e do STF, temporariamente",
+        "Mandato-tampão: eleitos completam o período"
+      ],
+      "caiEmProva": "Pegadinha: o presidente da Câmara sucede definitivamente. Errado."
+    },
+    {
+      "titulo": "Dupla vacância",
+      "cor": "vermelho",
+      "linhas": [
+        "1º biênio: eleição direta em 90 dias",
+        "2º biênio: eleição indireta pelo Congresso em 30 dias",
+        "Eleitos completam o período do antecessor",
+        "Cobra-se a troca de 90 com 30 dias"
+      ],
+      "caiEmProva": "Prazo de 90 e 30 dias e a troca de biênio são cobrados juntos."
+    },
+    {
+      "titulo": "Delegáveis (art. 84, parágrafo único)",
+      "cor": "verde",
+      "linhas": [
+        "Inciso VI: decreto autônomo",
+        "Inciso XII: indulto e comutação de penas",
+        "Inciso XXV, 1ª parte: prover cargos federais",
+        "Delegatários: Ministros, PGR e AGU",
+        "Não delegáveis: veto, sanção, declaração de guerra"
+      ],
+      "caiEmProva": "Cobra-se a lista de incisos delegáveis e o rol de delegatários."
+    },
+    {
+      "titulo": "Decreto autônomo (art. 84, VI)",
+      "cor": "laranja",
+      "linhas": [
+        "Pode: organizar a administração sem aumento de despesa",
+        "Pode: extinguir cargos ou funções vagos",
+        "Não pode: criar ou extinguir órgãos",
+        "Não pode: aumentar despesa",
+        "Extinguir cargo ocupado: exige lei"
+      ],
+      "caiEmProva": "Certo ou errado sobre criar órgão por decreto: errado."
+    },
+    {
+      "titulo": "Crime comum x crime de responsabilidade",
+      "cor": "vermelho",
+      "linhas": [
+        "Crime comum: julgado pelo STF",
+        "Crime de responsabilidade: julgado pelo Senado",
+        "Admissão em ambos: 2/3 da Câmara",
+        "Afastamento no crime comum: recebimento da denúncia pelo STF",
+        "Afastamento: 180 dias sem julgamento, e depois reassume"
+      ],
+      "caiEmProva": "Troca de órgão julgador e de momento do afastamento."
+    },
+    {
+      "titulo": "Imunidades do Presidente (art. 86, §§3º e 4º)",
+      "cor": "verde",
+      "linhas": [
+        "Sem prisão antes de sentença condenatória (infração comum)",
+        "Sem responsabilização por atos estranhos ao cargo, no mandato",
+        "Não se estendem a Governadores",
+        "Processo fica para depois do mandato"
+      ],
+      "caiEmProva": "Pegadinha: a imunidade vale para Governador. Errado."
+    },
+    {
+      "titulo": "Indulto (art. 84, XII)",
+      "cor": "azul",
+      "linhas": [
+        "Ato discricionário, com controle de constitucionalidade",
+        "Não alcança hediondos e equiparados (art. 5º, XLIII)",
+        "Delegável a Ministros, PGR e AGU",
+        "Anistia é do Congresso, e não se confunde com indulto"
+      ],
+      "caiEmProva": "Cobra-se a vedação a hediondos e a delegação do indulto."
+    },
+    {
+      "titulo": "Conselhos (arts. 89 e 91)",
+      "cor": "roxo",
+      "linhas": [
+        "Conselho da República: órgão consultivo (art. 89)",
+        "Conselho de Defesa Nacional: órgão consultivo (art. 91)",
+        "Ouvidos na intervenção federal, no estado de defesa e no de sítio",
+        "Não decidem, apenas opinam"
+      ],
+      "caiEmProva": "Pegadinha: conselho consultivo não decide. Errado se disser que decide."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Maioria absoluta dos votos válidos e segundo turno",
+      "banca": "Cebraspe",
+      "como": "Brancos e nulos ficam fora do cálculo. Segundo turno no último domingo de outubro."
+    },
+    {
+      "ponto": "Início do mandato presidencial (EC 111/2021)",
+      "banca": "Cebraspe",
+      "como": "5 de janeiro do ano seguinte à eleição. Pegadinha: 1º de janeiro, regra anterior."
+    },
+    {
+      "ponto": "Vice sucede; presidentes da Câmara, Senado e STF apenas substituem",
+      "banca": "Cebraspe",
+      "como": "Errado afirmar que o presidente da Câmara sucede definitivamente."
+    },
+    {
+      "ponto": "Dupla vacância nos dois biênios",
+      "banca": "Cebraspe",
+      "como": "Primeiro biênio: direta em 90 dias. Segundo biênio: indireta pelo Congresso em 30 dias."
+    },
+    {
+      "ponto": "Ausência do País por mais de 15 dias",
+      "banca": "Cebraspe",
+      "como": "Exige licença do Congresso Nacional, sob pena de perda do cargo."
+    },
+    {
+      "ponto": "Atribuições do art. 84 e delegação",
+      "banca": "Cebraspe",
+      "como": "Delegáveis: VI, XII e XXV (primeira parte). Veto e sanção não se delegam."
+    },
+    {
+      "ponto": "Decreto autônomo",
+      "banca": "Cebraspe",
+      "como": "Sem aumento de despesa e sem criar ou extinguir órgãos. Extinção de cargo vago é permitida."
+    },
+    {
+      "ponto": "Indulto e crimes hediondos",
+      "banca": "Cebraspe",
+      "como": "Indulto não alcança hediondos e equiparados. Veja o art. 5º, XLIII."
+    },
+    {
+      "ponto": "Admissão da acusação e julgamento do Presidente",
+      "banca": "Cebraspe",
+      "como": "Câmara admite por 2/3; STF julga crime comum; Senado julga crime de responsabilidade."
+    },
+    {
+      "ponto": "Afastamento e prazo de 180 dias",
+      "banca": "Cebraspe",
+      "como": "Crime comum: com o recebimento da denúncia. Crime de responsabilidade: com a instauração pelo Senado. Cessa em 180 dias."
+    },
+    {
+      "ponto": "Imunidades do Presidente (art. 86)",
+      "banca": "Cebraspe",
+      "como": "Não pode ser preso antes de sentença em infração comum; não responde por atos estranhos no mandato. Não vale para Governador."
+    },
+    {
+      "ponto": "ADPF 378 e o papel do Senado",
+      "banca": "Cebraspe",
+      "como": "O Senado não está vinculado à autorização da Câmara; decide a instauração por maioria simples."
+    },
+    {
+      "ponto": "Conselhos da República e de Defesa Nacional",
+      "banca": "Cebraspe",
+      "como": "Órgãos consultivos, ouvidos na intervenção federal, no estado de defesa e no de sítio."
+    },
+    {
+      "ponto": "Governador e imunidades",
+      "banca": "Cebraspe",
+      "como": "Imunidade do art. 86 não se estende a Governador. Crime de responsabilidade de Governador é definido por lei federal (SV 46)."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual é a maioria exigida para eleger o Presidente da República?",
+      "v": "Maioria absoluta dos votos válidos, excluídos brancos e nulos."
+    },
+    {
+      "f": "Quando ocorre o segundo turno da eleição presidencial?",
+      "v": "No último domingo de outubro, entre os dois mais votados."
+    },
+    {
+      "f": "Quanto dura o mandato presidencial?",
+      "v": "4 anos."
+    },
+    {
+      "f": "Quando começa o mandato presidencial?",
+      "v": "5 de janeiro do ano seguinte ao da eleição (EC 111/2021)."
+    },
+    {
+      "f": "Em quanto tempo o eleito deve tomar posse, sob pena de vaga?",
+      "v": "10 dias da data fixada, salvo força maior."
+    },
+    {
+      "f": "O que é impedimento e quem o substitui?",
+      "v": "Impedimento temporário; o Vice substitui o Presidente."
+    },
+    {
+      "f": "Na vaga, quem sucede o Presidente?",
+      "v": "O Vice-Presidente."
+    },
+    {
+      "f": "Quem assume se faltarem o Presidente e o Vice?",
+      "v": "Os presidentes da Câmara, do Senado e do STF, nessa ordem, temporariamente."
+    },
+    {
+      "f": "Os presidentes da Câmara, do Senado e do STF sucedem definitivamente?",
+      "v": "Não. Apenas substituem, de forma temporária."
+    },
+    {
+      "f": "Qual é a eleição na dupla vacância do primeiro biênio?",
+      "v": "Direta, em 90 dias."
+    },
+    {
+      "f": "Qual é a eleição na dupla vacância do segundo biênio?",
+      "v": "Indireta, pelo Congresso Nacional, em 30 dias."
+    },
+    {
+      "f": "Os eleitos em dupla vacância completam que período?",
+      "v": "O período do antecessor (mandato-tampão)."
+    },
+    {
+      "f": "Quanto tempo o Presidente pode ficar fora do País sem licença?",
+      "v": "Não mais de 15 dias; além disso, precisa de licença do Congresso."
+    },
+    {
+      "f": "Qual é a consequência de sair do País por mais de 15 dias sem licença?",
+      "v": "Perda do cargo."
+    },
+    {
+      "f": "Quais incisos do art. 84 são delegáveis?",
+      "v": "VI (decreto autônomo), XII (indulto e comutação) e XXV, primeira parte (prover cargos)."
+    },
+    {
+      "f": "A quem o Presidente pode delegar essas atribuições?",
+      "v": "Ministros de Estado, Procurador-Geral da República ou Advogado-Geral da União."
+    },
+    {
+      "f": "O veto é delegável?",
+      "v": "Não. Não consta do rol de delegáveis."
+    },
+    {
+      "f": "O decreto autônomo pode criar órgão?",
+      "v": "Não. Pode organizar a administração, sem aumento de despesa, sem criar ou extinguir órgãos."
+    },
+    {
+      "f": "Por decreto autônomo, pode-se extinguir cargo vago?",
+      "v": "Sim. Extinguir cargo ocupado exige lei."
+    },
+    {
+      "f": "O indulto alcança crimes hediondos?",
+      "v": "Não. Crimes hediondos e equiparados são insuscetíveis de graça ou anistia (art. 5º, XLIII)."
+    },
+    {
+      "f": "O indulto é ato vinculado ou discricionário?",
+      "v": "Discricionário, mas sujeito a controle de constitucionalidade."
+    },
+    {
+      "f": "Quem admite a acusação contra o Presidente?",
+      "v": "A Câmara dos Deputados, por 2/3."
+    },
+    {
+      "f": "Quem julga o Presidente por crime comum?",
+      "v": "O STF."
+    },
+    {
+      "f": "Quem julga o Presidente por crime de responsabilidade?",
+      "v": "O Senado Federal, presidido pelo Presidente do STF."
+    },
+    {
+      "f": "Quando o Presidente é afastado por crime comum?",
+      "v": "Quando o STF recebe a denúncia ou queixa-crime."
+    },
+    {
+      "f": "Quando o Presidente é afastado por crime de responsabilidade?",
+      "v": "Com a instauração do processo pelo Senado."
+    },
+    {
+      "f": "Por quanto tempo pode durar o afastamento sem julgamento?",
+      "v": "180 dias; depois, cessa o afastamento e o processo continua."
+    },
+    {
+      "f": "O Presidente pode ser preso antes de sentença por infração comum?",
+      "v": "Não. Só após sentença condenatória."
+    },
+    {
+      "f": "O Presidente responde, no mandato, por atos estranhos às funções?",
+      "v": "Não. O processo fica para depois do mandato (art. 86, §4º)."
+    },
+    {
+      "f": "As imunidades do art. 86 valem para Governadores?",
+      "v": "Não. São exclusivas do Presidente."
+    },
+    {
+      "f": "Qual é a natureza dos Conselhos da República e de Defesa Nacional?",
+      "v": "Órgãos consultivos (arts. 89 e 91)."
+    },
+    {
+      "f": "Em que casos os Conselhos são ouvidos?",
+      "v": "Na intervenção federal, no estado de defesa e no estado de sítio."
+    },
+    {
+      "f": "Quem fixa a Política Nacional de Inteligência após a EC 142/2026?",
+      "v": "O Presidente da República, privativamente (art. 84, XXIX)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a eleição e o mandato do Presidente da República, avalie: I. O eleito precisa de maioria absoluta dos votos válidos, excluídos brancos e nulos. II. O mandato dura 5 anos. III. O mandato começa em 5 de janeiro do ano seguinte ao da eleição. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 2 itens certos",
+        "B) 1 item certo",
+        "C) 0 item certo",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos (art. 77, §2º, e art. 82, com a EC 111/2021). O item II erra: o mandato é de 4 anos. Dois itens certos, letra A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma vaga da Presidência, avalie: I. O Vice-Presidente sucede o Presidente. II. O presidente da Câmara dos Deputados sucede definitivamente o titular, se ambos os cargos estiverem vagos. III. O presidente do STF sucede definitivamente o titular, na falta do Vice. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e III estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item I está certo. Os presidentes da Câmara, do Senado e do STF apenas substituem, de forma temporária (art. 80). Quem sucede é o Vice."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Presidente e um Vice-Presidente vagaram os cargos no terceiro ano do mandato. Avalie: I. A eleição é indireta, feita pelo Congresso Nacional em 30 dias. II. A eleição é direta, em 90 dias. III. Os eleitos completam apenas o período dos antecessores. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens I e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos (art. 81, §§1º e 2º). O item II erra: a eleição direta em 90 dias é para o primeiro biênio, e não para o segundo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o decreto autônomo do Presidente da República, avalie: I. Pode extinguir cargos ou funções públicas vagos. II. Pode criar órgão público, desde que não haja aumento de despesa. III. Pode tratar de matéria tributária. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 1 item certo",
+        "B) 0 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item I está certo (art. 84, VI, b). O item II erra: o decreto autônomo não cria nem extingue órgãos. O item III erra: a matéria tributária não é objeto de decreto autônomo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o processo contra o Presidente da República, avalie: I. A Câmara dos Deputados admite a acusação por 2/3 de seus membros. II. O STF julga o Presidente por infração penal comum. III. O Senado Federal julga o Presidente por crime de responsabilidade, presidido pelo Presidente do STF. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) todos os itens estão certos.",
+        "E) apenas os itens II e III estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Todos os itens estão certos (art. 86, caput, e art. 52, parágrafo único). A banca costuma trocar o órgão julgador, por isso vale decorar cada um."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a delegação de atribuições pelo Presidente da República (art. 84), avalie: I. O indulto pode ser delegado a Ministro de Estado. II. O veto pode ser delegado ao Procurador-Geral da República. III. A função de prover cargos públicos federais pode ser delegada, na sua primeira parte. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 3 itens certos",
+        "D) 2 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos (art. 84, XII e XXV, primeira parte, com o parágrafo único). O item II erra: o veto não consta do rol de delegáveis."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Presidente da República, na vigência do mandato, é investigado. Avalie: I. Pode ser preso antes de sentença condenatória, se a infração for comum. II. Não pode ser responsabilizado, no mandato, por atos estranhos ao exercício das funções. III. As mesmas imunidades se estendem aos Governadores. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item II está certo (art. 86, §4º). O item I erra: enquanto não houver sentença condenatória, o Presidente não está sujeito a prisão em infração comum (art. 86, §3º). O item III erra: as imunidades não se estendem a Governadores."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o afastamento do Presidente da República, avalie: I. Por crime comum, ocorre quando o STF recebe a denúncia ou queixa-crime. II. Por crime de responsabilidade, ocorre com a instauração do processo pelo Senado. III. Por crime comum, ocorre com a admissão da acusação pela Câmara. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 3 itens certos",
+        "D) 2 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos (art. 86, §1º, I e II). O item III erra: por crime comum, o afastamento ocorre com o recebimento da denúncia pelo STF, e não com a admissão da acusação pela Câmara, que é apenas a etapa anterior. Dois itens certos, letra D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto ao afastamento do Presidente por prazo excessivo, avalie: I. Se o julgamento não se concluir em 180 dias, cessa o afastamento. II. Cessado o afastamento, o processo prossegue normalmente. III. O prazo é de 90 dias, contado do recebimento da denúncia. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 3 itens certos",
+        "D) 2 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos (art. 86, §2º). O item III erra: o prazo é de 180 dias. Dois itens certos, letra D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a sucessão presidencial, avalie: I. Na dupla vacância do primeiro biênio, a eleição é direta, em 90 dias. II. Na dupla vacância do segundo biênio, a eleição é indireta, feita pelo Congresso em 30 dias. III. O presidente da Câmara dos Deputados sucede o Presidente na dupla vacância, de forma definitiva. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos (art. 81). O item III erra: o presidente da Câmara apenas substitui, de forma temporária (art. 80)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a ausência do Presidente do País, assinale a opção correta.",
+      "alternativas": [
+        "A) O Presidente pode se ausentar por até 30 dias sem licença do Congresso.",
+        "B) Ausência por mais de 15 dias exige licença do Congresso, sob pena de perda do cargo.",
+        "C) A licença dispensa qualquer aviso prévio, e o Presidente pode comunicar a ausência depois.",
+        "D) A licença é concedida pela Câmara dos Deputados.",
+        "E) Só o Vice-Presidente precisa de licença do Congresso."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 83 exige licença do Congresso para ausência superior a 15 dias, sob pena de perda do cargo. A licença é do Congresso Nacional, e não da Câmara, e a regra vale também para o Vice."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Presidente da República, por decreto autônomo, pretende criar um novo Ministério. Assinale a opção correta.",
+      "alternativas": [
+        "A) A criação é válida, porque o decreto pode dispor sobre a administração federal.",
+        "B) A criação é válida, desde que publicada no Diário Oficial.",
+        "C) A criação é válida, desde que não haja aumento de despesa.",
+        "D) A criação é válida, se o Congresso não se opuser.",
+        "E) A criação é inválida, porque criar órgão exige lei."
+      ],
+      "gabarito": "E",
+      "comentario": "O decreto autônomo não pode criar nem extinguir órgãos (art. 84, VI, a). Criar órgão exige lei. As demais alternativas invocam condições que não substituem a exigência de lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os Conselhos previstos na Constituição, avalie: I. O Conselho da República é órgão consultivo. II. O Conselho de Defesa Nacional é órgão consultivo. III. O Conselho da República se pronuncia sobre intervenção federal, estado de defesa e estado de sítio. IV. O Conselho de Defesa Nacional é presidido pelo Presidente da República. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "E",
+      "comentario": "Os quatro itens estão certos (arts. 89, 90 e 91; a presidência pelo Presidente da República está no art. 84, XVIII). Os Conselhos são órgãos consultivos, e o Presidente da República preside o Conselho de Defesa Nacional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as chefias de Estado e de Governo do Presidente da República, avalie: I. O Presidente exerce a chefia de Estado e a chefia de Governo. II. O Presidente pode declarar guerra sem autorização do Congresso. III. O veto pode ser delegado a Ministros de Estado. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item I está certo. O item II erra: declarar guerra depende de autorização do Congresso, ou de referendo dele se ocorrida no intervalo das sessões legislativas (art. 84, XIX). O item III erra: o veto não é delegável (art. 84, parágrafo único)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o indulto presidencial, assinale a opção correta.",
+      "alternativas": [
+        "A) O indulto pode alcançar crimes hediondos, desde que a pena seja inferior a 5 anos.",
+        "B) O indulto é ato vinculado, insuscetível de controle de constitucionalidade.",
+        "C) O indulto é ato discricionário, sujeito a controle de constitucionalidade, e não alcança crimes hediondos.",
+        "D) O indulto é competência exclusiva do Congresso Nacional.",
+        "E) O indulto não pode ser delegado a nenhum Ministro de Estado."
+      ],
+      "gabarito": "C",
+      "comentario": "O indulto é discricionário e sujeito a controle de constitucionalidade (ADI 5.874), e não alcança crimes hediondos e equiparados (art. 5º, XLIII). É delegável pelo parágrafo único do art. 84."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Governador de Estado foi acusado de crime comum. Avalie: I. As imunidades do art. 86 se aplicam ao Governador. II. A Assembleia Legislativa deve autorizar o STJ a processá-lo. III. Os crimes de responsabilidade do Governador são definidos por lei federal. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item III está certo (SV 46). O item I erra: as imunidades do art. 86 são exclusivas do Presidente. O item II erra: o STF entendeu, nas ADIs 4.764, 4.797 e 4.798, que a autorização da Assembleia é inconstitucional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o processo de impeachment do Presidente da República, avalie: I. O Senado decide se instaura o processo, por maioria simples, e não está vinculado à autorização da Câmara (ADPF 378). II. A Câmara dos Deputados afasta o Presidente logo após a autorização. III. O Senado tem obrigação de instaurar o processo quando a Câmara autoriza. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item I está certo, conforme a ADPF 378. O item II erra: o afastamento só ocorre com a instauração do processo pelo Senado. O item III erra: o Senado não está vinculado à autorização da Câmara."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o Presidente da República, avalie que atribuições podem ser delegadas (art. 84, parágrafo único). I. Prover cargos públicos federais, na sua primeira parte. II. Extinguir cargos públicos vagos, por decreto. III. Dispor sobre a organização da administração federal, sem aumento de despesa. IV. Conceder indulto e comutar penas. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "E",
+      "comentario": "Os quatro itens estão certos. Os incisos VI, XII e XXV, primeira parte, são delegáveis aos Ministros de Estado, ao PGR e ao AGU. A extinção de cargo vago e a organização da administração são atribuições do decreto autônomo (inciso VI)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a sucessão presidencial e o mandato-tampão, assinale a opção correta.",
+      "alternativas": [
+        "A) O presidente da Câmara dos Deputados sucede definitivamente o Presidente.",
+        "B) Na dupla vacância do primeiro biênio, a eleição é indireta, em 30 dias.",
+        "C) Na falta de Presidente e Vice, o presidente da Câmara é chamado temporariamente, até nova eleição.",
+        "D) O mandato-tampão dura 5 anos, por ser sempre o mandato integral.",
+        "E) A eleição indireta ocorre no primeiro biênio, feita pelo Supremo Tribunal Federal."
+      ],
+      "gabarito": "C",
+      "comentario": "Na falta de Presidente e Vice, são chamados temporariamente os presidentes da Câmara, do Senado e do STF, nessa ordem (art. 80). Os eleitos apenas completam o período do antecessor (art. 81, §2º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as regras do Presidente da República, avalie: I. O Ministro de Estado precisa ter mais de 21 anos, ser brasileiro e estar no exercício dos direitos políticos. II. O Presidente pode se ausentar do País por 30 dias sem licença. III. O Presidente, ao decidir sobre o veto, pode delegá-lo a Ministro. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item I está certo (art. 87). O item II erra: ausência superior a 15 dias exige licença do Congresso (art. 83). O item III erra: o veto não é delegável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a responsabilidade do Presidente da República, avalie: I. Na vigência do mandato, o Presidente não responde por atos estranhos às suas funções. II. Enquanto não houver sentença condenatória, não está sujeito a prisão por infração comum. III. O processo por ato estranho à função fica para depois do mandato. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Todos os itens estão certos, conforme o art. 86, §§3º e 4º. O processo por ato estranho ao cargo fica suspenso enquanto durar o mandato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os Conselhos e o estado de defesa, assinale a opção correta.",
+      "alternativas": [
+        "A) O Conselho da República decide sobre o estado de defesa, em caráter vinculante.",
+        "B) O Conselho de Defesa Nacional é órgão deliberativo, com poder de decisão sobre o estado de sítio.",
+        "C) Os Conselhos são órgãos consultivos e são ouvidos na intervenção federal, no estado de defesa e no estado de sítio.",
+        "D) Os Conselhos são órgãos do Poder Judiciário, presididos pelo STF.",
+        "E) O Conselho da República é presidido pelo Vice-Presidente, e decide por maioria absoluta."
+      ],
+      "gabarito": "C",
+      "comentario": "Os Conselhos são órgãos consultivos, ouvidos nas hipóteses do art. 90 e do art. 91. Não decidem com caráter vinculante, e não são órgãos do Judiciário."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta no que se refere às responsabilidades do presidente da República estabelecidas na CF.",
+      "alternativas": [
+        "A) Acusado da prática de crime comum estranho ao exercício de suas funções, cometido na vigência do mandato, o presidente da República será julgado pelo Supremo Tribunal Federal (STF) após deixar a função.",
+        "B) O afastamento do presidente da República cessará se, decorrido o prazo de cento e oitenta dias, o Senado Federal não tiver concluído o julgamento do processo pela prática de crime de responsabilidade aberto contra ele; nesse caso, o processo será arquivado.",
+        "C) A única possibilidade de responsabilização do presidente da República investido em suas funções se refere ao cometimento de infração político-administrativa, não respondendo o chefe do Poder Executivo por infração penal comum na vigência do mandato.",
+        "D) O presidente da República dispõe de imunidade material, sendo inviolável por suas palavras e opiniões no estrito exercício das funções presidenciais.",
+        "E) A decisão do Senado Federal que absolve ou condena o presidente da República em processo pela prática de crime de responsabilidade não pode ser reformada pelo Poder Judiciário."
+      ],
+      "gabarito": "E",
+      "comentario": "O julgamento do presidente por crime de responsabilidade cabe ao Senado (art. 52, I), e o mérito dessa decisão política não é reexaminado pelo Judiciário, segundo o gabarito. A) Por infração penal comum, o presidente é julgado pelo STF durante o mandato, após autorização de dois terços da Câmara (arts. 86 e 102, I, b). B) Decorridos 180 dias, o afastamento cessa, mas o processo continua (art. 86, § 2º). C) Pelo art. 86, § 4º, ele não responde por atos estranhos ao exercício das funções durante o mandato, mas responde por crimes comuns ligados ao cargo. D) A imunidade material é prerrogativa dos parlamentares (art. 53); o presidente tem imunidades formais e a irresponsabilidade penal relativa."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Art. 5º, XLIII",
+      "x": "XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;"
+    },
+    {
+      "a": "Art. 76",
+      "x": "Art. 76. O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado."
+    },
+    {
+      "a": "Art. 77",
+      "x": "Art. 77. A eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato presidencial vigente.\n§ 1º A eleição do Presidente da República importará a do Vice-Presidente com ele registrado.\n§ 2º Será considerado eleito Presidente o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, não computados os em branco e os nulos.\n§ 3º Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.\n§ 4º Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.\n§ 5º Se, na hipótese dos parágrafos anteriores, remanescer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso."
+    },
+    {
+      "a": "Art. 78",
+      "x": "Art. 78. O Presidente e o Vice-Presidente da República tomarão posse em sessão do Congresso Nacional, prestando o compromisso de manter, defender e cumprir a Constituição, observar as leis, promover o bem geral do povo brasileiro, sustentar a união, a integridade e a independência do Brasil.\nParágrafo único. Se, decorridos dez dias da data fixada para a posse, o Presidente ou o Vice-Presidente, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago."
+    },
+    {
+      "a": "Art. 79",
+      "x": "Art. 79. Substituirá o Presidente, no caso de impedimento, e suceder-lhe-á, no de vaga, o Vice-Presidente.\nParágrafo único. O Vice-Presidente da República, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Presidente, sempre que por ele convocado para missões especiais."
+    },
+    {
+      "a": "Art. 80",
+      "x": "Art. 80. Em caso de impedimento do Presidente e do Vice-Presidente, ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Presidência o Presidente da Câmara dos Deputados, o do Senado Federal e o do Supremo Tribunal Federal."
+    },
+    {
+      "a": "Art. 81",
+      "x": "Art. 81. Vagando os cargos de Presidente e Vice-Presidente da República, far-se-á eleição noventa dias depois de aberta a última vaga.\n§ 1º Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.\n§ 2º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores."
+    },
+    {
+      "a": "Art. 82",
+      "x": "Art. 82. O mandato do Presidente da República é de 4 (quatro) anos e terá início em 5 de janeiro do ano seguinte ao de sua eleição."
+    },
+    {
+      "a": "Art. 83",
+      "x": "Art. 83. O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo."
+    },
+    {
+      "a": "Art. 84",
+      "x": "Art. 84. Compete privativamente ao Presidente da República:\nI - nomear e exonerar os Ministros de Estado;\nII - exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal;\nIII - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;\nIV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;\nV - vetar projetos de lei, total ou parcialmente;\nVI - dispor, mediante decreto, sobre:\na) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;\nb) extinção de funções ou cargos públicos, quando vagos;\nVII - manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;\nVIII - celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional;\nIX - decretar o estado de defesa e o estado de sítio;\nX - decretar e executar a intervenção federal;\nXI - remeter mensagem e plano de governo ao Congresso Nacional por ocasião da abertura da sessão legislativa, expondo a situação do País e solicitando as providências que julgar necessárias;\nXII - conceder indulto e comutar penas, com audiência, se necessário, dos órgãos instituídos em lei;\nXIII - exercer o comando supremo das Forças Armadas, nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos;\nXIV - nomear, após aprovação pelo Senado Federal, os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central e outros servidores, quando determinado em lei;\nXV - nomear, observado o disposto no art. 73, os Ministros do Tribunal de Contas da União;\nXVI - nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União;\nXVII - nomear membros do Conselho da República, nos termos do art. 89, VII;\nXVIII - convocar e presidir o Conselho da República e o Conselho de Defesa Nacional;\nXIX - declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou referendado por ele, quando ocorrida no intervalo das sessões legislativas, e, nas mesmas condições, decretar, total ou parcialmente, a mobilização nacional;\nXX - celebrar a paz, autorizado ou com o referendo do Congresso Nacional;\nXXI - conferir condecorações e distinções honoríficas;\nXXII - permitir, nos casos previstos em lei complementar, que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente;\nXXIII - enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição;\nXXIV - prestar, anualmente, ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior;\nXXV - prover e extinguir os cargos públicos federais, na forma da lei;\nXXVI - editar medidas provisórias com força de lei, nos termos do art. 62;\nXXVII - exercer outras atribuições previstas nesta Constituição.\nXXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição.\nXXIX - fixar a Política Nacional de Inteligência.\nParágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações."
+    },
+    {
+      "a": "Art. 85",
+      "x": "Art. 85. São crimes de responsabilidade os atos do Presidente da República que atentem contra a Constituição Federal e, especialmente, contra:\nI - a existência da União;\nII - o livre exercício do Poder Legislativo, do Poder Judiciário, do Ministério Público e dos Poderes constitucionais das unidades da Federação;\nIII - o exercício dos direitos políticos, individuais e sociais;\nIV - a segurança interna do País;\nV - a probidade na administração;\nVI - a lei orçamentária;\nVII - o cumprimento das leis e das decisões judiciais.\nParágrafo único. Esses crimes serão definidos em lei especial, que estabelecerá as normas de processo e julgamento."
+    },
+    {
+      "a": "Art. 86",
+      "x": "Art. 86. Admitida a acusação contra o Presidente da República, por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Supremo Tribunal Federal, nas infrações penais comuns, ou perante o Senado Federal, nos crimes de responsabilidade.\n§ 1º O Presidente ficará suspenso de suas funções:\nI - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Supremo Tribunal Federal;\nII - nos crimes de responsabilidade, após a instauração do processo pelo Senado Federal.\n§ 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Presidente, sem prejuízo do regular prosseguimento do processo.\n§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão.\n§ 4º O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções."
+    },
+    {
+      "a": "Art. 87",
+      "x": "Art. 87. Os Ministros de Estado serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.\nParágrafo único. Compete ao Ministro de Estado, além de outras atribuições estabelecidas nesta Constituição e na lei:\nI - exercer a orientação, coordenação e supervisão dos órgãos e entidades da administração federal na área de sua competência e referendar os atos e decretos assinados pelo Presidente da República;\nII - expedir instruções para a execução das leis, decretos e regulamentos;\nIII - apresentar ao Presidente da República relatório anual de sua gestão no Ministério;\nIV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Presidente da República."
+    },
+    {
+      "a": "Art. 88",
+      "x": "Art. 88. A lei disporá sobre a criação e extinção de Ministérios e órgãos da administração pública."
+    },
+    {
+      "a": "Art. 89",
+      "x": "Art. 89. O Conselho da República é órgão superior de consulta do Presidente da República, e dele participam:\nI - o Vice-Presidente da República;\nII - o Presidente da Câmara dos Deputados;\nIII - o Presidente do Senado Federal;\nIV - os líderes da maioria e da minoria na Câmara dos Deputados;\nV - os líderes da maioria e da minoria no Senado Federal;\nVI - o Ministro da Justiça;\nVII - seis cidadãos brasileiros natos, com mais de trinta e cinco anos de idade, sendo dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos, vedada a recondução."
+    },
+    {
+      "a": "Art. 90",
+      "x": "Art. 90. Compete ao Conselho da República pronunciar-se sobre:\nI - intervenção federal, estado de defesa e estado de sítio;\nII - as questões relevantes para a estabilidade das instituições democráticas.\n§ 1º O Presidente da República poderá convocar Ministro de Estado para participar da reunião do Conselho, quando constar da pauta questão relacionada com o respectivo Ministério.\n§ 2º A lei regulará a organização e o funcionamento do Conselho da República."
+    },
+    {
+      "a": "Art. 91",
+      "x": "Art. 91. O Conselho de Defesa Nacional é órgão de consulta do Presidente da República nos assuntos relacionados com a soberania nacional e a defesa do Estado democrático, e dele participam como membros natos:\nI - o Vice-Presidente da República;\nII - o Presidente da Câmara dos Deputados;\nIII - o Presidente do Senado Federal;\nIV - o Ministro da Justiça;\nV - o Ministro de Estado da Defesa;\nVI - o Ministro das Relações Exteriores;\nVII - o Ministro do Planejamento.\nVIII - os Comandantes da Marinha, do Exército e da Aeronáutica.\n§ 1º Compete ao Conselho de Defesa Nacional:\nI - opinar nas hipóteses de declaração de guerra e de celebração da paz, nos termos desta Constituição;\nII - opinar sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal;\nIII - propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional e opinar sobre seu efetivo uso, especialmente na faixa de fronteira e nas relacionadas com a preservação e a exploração dos recursos naturais de qualquer tipo;\nIV - estudar, propor e acompanhar o desenvolvimento de iniciativas necessárias a garantir a independência nacional e a defesa do Estado democrático.\n§ 2º A lei regulará a organização e o funcionamento do Conselho de Defesa Nacional."
+    }
+  ]
+}

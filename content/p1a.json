@@ -1,0 +1,672 @@
+{
+  "id": "p1a",
+  "titulo": "Princípios constitucionais e outros princípios",
+  "resumo": [
+    {
+      "titulo": "A. Para que servem os princípios penais (e o princípio da culpabilidade)",
+      "texto": [
+        "Os princípios constitucionais do Direito Penal não são só conselhos de interpretação: têm **força normativa**. Uma lei penal que contrarie um princípio constitucional é **inconstitucional**, e o juiz deve deixar de aplicá-la. Por isso a banca cobra tanto o nome do princípio quanto a consequência prática dele.",
+        "Os principais princípios expressos estão no art. 5º da CF: legalidade (XXXIX), retroatividade benéfica (XL), intranscendência (XLV), individualização (XLVI), humanidade (XLVII) e presunção de inocência (LVII). Outros são **implícitos**, extraídos do sistema: ofensividade, alteridade, intervenção mínima (fragmentariedade e subsidiariedade), adequação social, confiança, ne bis in idem e **proporcionalidade** (esta não tem previsão expressa e literal).",
+        "O **princípio da culpabilidade** veda a **responsabilidade penal objetiva**: só responde quem agiu com dolo ou culpa. A responsabilidade é **pessoal, subjetiva e pelo fato** (Direito Penal do fato, não do autor): pune-se o que a pessoa fez, e não quem ela é. O CP concretiza isso no art. 19 (resultado agravador só se causado ao menos culposamente) e usa a culpabilidade como medida da pena no art. 59.",
+        "Legalidade, presunção de inocência e insignificância têm tópicos próprios neste capítulo; aqui ficam os demais princípios."
+      ],
+      "lei": "CP, art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.",
+      "itens": [
+        "Princípios constitucionais penais têm [[força normativa]]: lei que os contraria é inconstitucional.",
+        "Culpabilidade: veda a [[responsabilidade objetiva]]; exige dolo ou culpa.",
+        "A responsabilidade penal é pessoal, subjetiva e [[pelo fato]], e não pelo modo de ser do agente.",
+        "Direito Penal do autor (punir alguém pelo que é) é incompatível com a CF.",
+        "Proporcionalidade é princípio [[implícito]]: não tem disposição constitucional expressa e literal.",
+        "Individualização, pessoalidade, legalidade e dignidade humana têm previsão expressa na CF."
+      ],
+      "exemplo": "Em uma briga, A dá um soco leve em B, que cai, bate a cabeça e morre de forma totalmente imprevisível. Pelo art. 19 do CP, A não responde pelo resultado morte se este não lhe era sequer previsível: responder só pelo resultado, sem dolo ou culpa, seria responsabilidade objetiva.",
+      "juris": [],
+      "atencao": "A banca troca nomes: “vedação da responsabilidade objetiva” é culpabilidade, e não legalidade nem intervenção mínima. E “proporcionalidade” é o princípio que costuma aparecer como o que NÃO está expresso na CF."
+    },
+    {
+      "titulo": "B. Individualização da pena",
+      "texto": [
+        "Previsto no art. 5º, XLVI, da CF, manda que cada condenado receba a pena adequada ao seu caso. A individualização ocorre em **três fases**: **legislativa** (o legislador comina penas mínimas e máximas proporcionais à gravidade do crime), **judicial** (o juiz fixa a pena concreta, o regime e eventual substituição, analisando circunstâncias e antecedentes) e **executória ou administrativa** (o juiz da execução decide progressão, saídas e demais benefícios conforme o comportamento de cada preso).",
+        "Com base nesse princípio, o STF, em 2006 (HC 82.959), declarou inconstitucional o **regime integralmente fechado** que a Lei dos Crimes Hediondos impunha: proibir a progressão suprimia a fase executória da individualização. O entendimento foi consolidado na Súmula Vinculante 26.",
+        "A individualização na execução também aparece no art. 5º, XLVIII: a pena é cumprida em **estabelecimentos distintos**, conforme a natureza do delito, a idade e o sexo do apenado. E o STJ estende a lógica às medidas socioeducativas: o ato infracional análogo ao tráfico não leva automaticamente à internação (Súmula 492)."
+      ],
+      "lei": "CF, art. 5º, XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes: a) privação ou restrição da liberdade; b) perda de bens; c) multa; d) prestação social alternativa; e) suspensão ou interdição de direitos;\nXLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;",
+      "itens": [
+        "Três fases da individualização: [[legislativa]], judicial e [[executória]].",
+        "Fase legislativa: cominação de penas mínima e máxima em abstrato.",
+        "Fase judicial: dosimetria, regime inicial e substituição no caso concreto.",
+        "Regime [[integralmente fechado]] para hediondos foi julgado inconstitucional pelo STF (HC 82.959, 2006).",
+        "Estabelecimentos distintos conforme [[natureza do delito]], idade e sexo (CF, art. 5º, XLVIII).",
+        "Penas previstas no XLVI: privação/restrição da liberdade, perda de bens, multa, prestação social alternativa e suspensão/interdição de direitos.",
+        "Súmula 492 do STJ: ato infracional análogo ao tráfico não impõe, por si só, a [[internação]]."
+      ],
+      "exemplo": "Dois réus praticam juntos o mesmo roubo. Um é primário e confessou; o outro é reincidente. Receberem exatamente a mesma pena, sem análise individual, violaria a individualização na fase judicial.",
+      "juris": [
+        {"t": "STF, Súmula Vinculante 26: para efeito de progressão de regime no cumprimento de pena por crime hediondo, ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072/90, sem prejuízo de avaliar se o condenado preenche os requisitos objetivos e subjetivos do benefício, podendo determinar, de modo fundamentado, a realização de exame criminológico.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp", "status": "vigente"},
+        {"t": "STF, HC 82.959 (Plenário, 2006): inconstitucionalidade do regime integralmente fechado previsto na redação original da Lei 8.072/90, por violar a individualização da pena.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search?base=acordaos&queryString=HC%2082959", "status": "vigente"},
+        {"t": "STJ, Súmula 492: o ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "A terceira fase é chamada de executória, administrativa ou de execução: todas as expressões aparecem em prova. E o rol de penas do XLVI é exemplificativo (“entre outras”)."
+    },
+    {
+      "titulo": "C. Intranscendência (pessoalidade ou personalidade da pena)",
+      "texto": [
+        "Pelo art. 5º, XLV, **nenhuma pena passa da pessoa do condenado**. Se o condenado morre, extingue-se a punibilidade (CP, art. 107, I) e ninguém cumpre a pena no lugar dele, nem a privativa de liberdade, nem a restritiva, nem a **multa**.",
+        "O que pode alcançar os sucessores são dois efeitos patrimoniais que **não são pena**: a **obrigação de reparar o dano** e a **decretação do perdimento de bens**, nos termos da lei, e sempre **até o limite do valor do patrimônio transferido**. Os herdeiros não respondem com o patrimônio próprio, só com o que receberam do falecido.",
+        "A multa engana muitos candidatos: embora seja cobrada como dívida de valor, continua sendo **pena**, destina-se ao Estado e não à vítima. Por isso não pode ser executada contra os herdeiros."
+      ],
+      "lei": "CF, art. 5º, XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;\nCP, art. 107 - Extingue-se a punibilidade: I - pela morte do agente;",
+      "itens": [
+        "A pena não passa da pessoa do condenado: nem prisão, nem [[multa]].",
+        "Podem passar aos sucessores: reparação do dano e [[perdimento de bens]].",
+        "Limite: o [[valor do patrimônio transferido]].",
+        "Herdeiro não paga indenização com patrimônio próprio.",
+        "Morte do agente extingue a punibilidade (CP, art. 107, I).",
+        "Nomes equivalentes: intranscendência, pessoalidade, personalidade ou responsabilidade pessoal.",
+        "É princípio [[expresso]] na CF, e não implícito."
+      ],
+      "exemplo": "Roberto, condenado por homicídio e a indenizar a família da vítima em R$ 100 mil, morre deixando herança de R$ 30 mil. A pena se extingue; os herdeiros só podem ser cobrados pela indenização até R$ 30 mil. A multa penal, se houvesse, não seria cobrada.",
+      "juris": [],
+      "atencao": "Alternativa clássica errada: “os sucessores suportam a multa até o limite da herança”. A multa é pena e não passa. Outra pegadinha: dizer que o princípio é implícito."
+    },
+    {
+      "titulo": "D. Humanidade ou limitação das penas",
+      "texto": [
+        "O art. 5º, XLVII, proíbe penas de **morte** (salvo guerra declarada, art. 84, XIX), de **caráter perpétuo**, de **trabalhos forçados**, de **banimento** e **cruéis**. A vedação é **cláusula pétrea** (art. 60, §4º, IV): nem emenda constitucional pode instituir essas penas.",
+        "A exceção da pena de morte é restrita a crimes ligados à guerra declarada, sobretudo crimes militares em tempo de guerra (como traição). Não autoriza, por exemplo, punir com morte um furto só porque o país está em guerra.",
+        "A proibição de pena perpétua explica o limite do art. 75 do CP: o tempo de cumprimento não pode passar de **40 anos** (desde a Lei 13.964/2019; antes eram 30). Também seria fraude ao princípio uma pena mínima tão alta que, na prática, fosse perpétua. A vedação de trabalhos forçados não impede o trabalho do preso: ele é remunerado e gera remição.",
+        "A humanidade não se resume ao rol de penas: dela decorrem o respeito à **integridade física e moral** do preso (XLIX), a proibição de tortura e maus-tratos e o dever do Estado de manter estrutura carcerária que não degrade o condenado."
+      ],
+      "lei": "CF, art. 5º, XLVII - não haverá penas: a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX; b) de caráter perpétuo; c) de trabalhos forçados; d) de banimento; e) cruéis;\nXLIX - é assegurado aos presos o respeito à integridade física e moral;\nCP, art. 75 - O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 (quarenta) anos.",
+      "itens": [
+        "Penas vedadas: morte (salvo [[guerra declarada]]), perpétua, trabalhos forçados, banimento e cruéis.",
+        "A vedação é [[cláusula pétrea]]: só uma nova Constituição poderia mudá-la.",
+        "Limite de cumprimento: [[40 anos]] (CP, art. 75).",
+        "Trabalho do preso é permitido: remunerado e com remição; vedado é o trabalho forçado.",
+        "Presos têm direito à integridade física [[e moral]] (XLIX).",
+        "Banimento: expulsão de brasileiro do território como pena.",
+        "Também chamado de princípio da limitação das penas."
+      ],
+      "exemplo": "Lei que fixasse pena mínima de 60 anos para certo crime seria inconstitucional: quem fosse condenado aos 18 anos sairia, no mínimo, aos 78, o que equivale a prisão perpétua.",
+      "juris": [],
+      "atencao": "Cuidado com alternativas que listam “perda de bens”, “suspensão de direitos” ou “restrição da liberdade” como penas vedadas: essas estão permitidas pelo XLVI. Vedadas são só as cinco do XLVII."
+    },
+    {
+      "titulo": "E. Ofensividade (lesividade) e exclusiva proteção de bens jurídicos",
+      "texto": [
+        "A ofensividade exige que a conduta **lese ou exponha a perigo de lesão** um bem jurídico relevante. Não basta a previsão formal em lei: se a conduta não tem aptidão para afetar bem jurídico algum, não pode ser validamente criminalizada.",
+        "A razão é que o poder punitivo não é um fim em si mesmo; existe para **proteger bens jurídicos** (vida, patrimônio, liberdade sexual, honra etc.). Daí o princípio da **exclusiva proteção de bens jurídicos**: o Direito Penal não pode tutelar valores puramente morais, religiosos ou de etiqueta. Usá-lo para isso seria autoritarismo.",
+        "A lesão pode ser efetiva (crimes de dano) ou consistir em exposição a risco (crimes de perigo). A ofensividade se dirige principalmente ao legislador, mas também orienta o juiz ao interpretar os tipos penais."
+      ],
+      "lei": "",
+      "itens": [
+        "Ofensividade: não há crime sem [[lesão ou perigo de lesão]] a bem jurídico.",
+        "Sinônimo cobrado: princípio da [[lesividade]].",
+        "Decorrência: exclusiva proteção de [[bens jurídicos]].",
+        "Condutas apenas imorais ou deselegantes não podem ser crime.",
+        "Dano efetivo: crimes de dano; risco: crimes de perigo.",
+        "Destinatário principal: o legislador."
+      ],
+      "exemplo": "Uma lei que criminalizasse cuspir na rua puniria conduta reprovável pela etiqueta, mas sem ofensa relevante a qualquer bem jurídico: violaria a ofensividade.",
+      "juris": [],
+      "atencao": "Enunciado “não há crime sem lesão efetiva ou ameaça concreta ao bem jurídico” é ofensividade, e não alteridade. A alteridade exige que o bem lesado seja de terceiro."
+    },
+    {
+      "titulo": "F. Alteridade",
+      "texto": [
+        "Pela alteridade, para ser materialmente crime, o fato precisa atingir **bem jurídico de terceiro**. Por isso o Direito Penal **não pune a autolesão**: quem destrói o próprio carro não comete dano, quem se fere não comete lesão corporal.",
+        "A ofensa a bem próprio não abala a paz social a ponto de justificar a intervenção penal. O limite aparece quando a conduta sobre bem próprio tem como alvo um terceiro: quem incendeia a própria casa ou se mutila para receber seguro é punido porque busca prejuízo da **seguradora** (CP, art. 171, §2º, V).",
+        "A alteridade também sustenta a ideia de que não se pune o mero pensamento, a cogitação, nem o simples modo de vida da pessoa."
+      ],
+      "lei": "CP, art. 171, §2º - Nas mesmas penas incorre quem: (...) V - destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o próprio corpo ou a saúde, ou agrava as consequências da lesão ou doença, com o intuito de haver indenização ou valor de seguro;",
+      "itens": [
+        "Alteridade: o crime precisa atingir bem jurídico [[de terceiro]].",
+        "A [[autolesão]] não é punida.",
+        "Destruir coisa própria não é crime de dano.",
+        "Exceção aparente: fraude para receber [[seguro]] (art. 171, §2º, V), porque a vítima é a seguradora.",
+        "Não se pune a cogitação nem o modo de ser do agente."
+      ],
+      "exemplo": "João ateia fogo no próprio carro, quitado, por raiva. Não há crime de dano (bem próprio). Se fizesse isso para receber o seguro, responderia por estelionato na forma de fraude para recebimento de seguro.",
+      "juris": [],
+      "atencao": "O fundamento da punição na fraude ao seguro não é a destruição do bem próprio, e sim o prejuízo patrimonial visado contra a seguradora."
+    },
+    {
+      "titulo": "G. Princípio da confiança",
+      "texto": [
+        "Nem sempre citado pela doutrina, afirma que todos podem agir **confiando que os outros vão respeitar as normas** de convivência. Quem age corretamente não precisa prever e evitar a conduta irregular alheia.",
+        "Tem grande utilidade nos **crimes culposos**, porque um de seus requisitos é a violação do dever objetivo de cuidado (negligência, imprudência ou imperícia). Quem age dentro da regra, confiando na conduta correta do outro, não viola esse dever."
+      ],
+      "lei": "",
+      "itens": [
+        "Confiança: cada um pode agir esperando que os outros [[cumpram as normas]].",
+        "Aplicação principal: crimes [[culposos]] (dever de cuidado).",
+        "Quem age conforme a regra não responde pelo resultado causado pela violação alheia.",
+        "Exemplo clássico: trânsito e trabalho em equipe (ex.: cirurgia)."
+      ],
+      "exemplo": "Motorista avança com sinal verde e colide com outro carro que furou o sinal vermelho. Quem passou no verde agiu amparado pela confiança e não tem culpa.",
+      "juris": [],
+      "atencao": "A confiança cede quando há sinais concretos de que o outro não vai cumprir a regra (por exemplo, uma criança correndo para a rua): aí persiste o dever de cuidado."
+    },
+    {
+      "titulo": "H. Adequação social",
+      "texto": [
+        "Condutas que, embora formalmente típicas, são **socialmente aceitas** e não afrontam o sentimento social de justiça não seriam crimes em sentido **material**. O efeito é afastar a **tipicidade material**, e não a ilicitude.",
+        "Exemplo histórico: o adultério. Antes da revogação (Lei 11.106/2005), a sociedade já não o via como crime, embora a lei ainda o previsse; o juiz poderia absolver alegando adequação social. Hoje nem há tipicidade formal.",
+        "Os tribunais aplicam o princípio com cautela. O STJ rejeita a adequação social para a venda de CDs e DVDs piratas (Súmula 502). E condutas como solicitar pequenos presentes por servidores públicos não são socialmente adequadas."
+      ],
+      "lei": "",
+      "itens": [
+        "Adequação social exclui a [[tipicidade material]], não a ilicitude.",
+        "Exemplo histórico: [[adultério]], revogado pela Lei 11.106/2005.",
+        "Súmula 502 do STJ: vender CDs e DVDs [[piratas]] é conduta típica.",
+        "Costume ou tolerância social não revoga lei penal; a adequação atua na análise material do tipo.",
+        "Servidor que solicita “pequenos presentes” não está amparado pela adequação social.",
+        "Exemplo doutrinário de conduta adequada: furar a orelha de criança para colocar brinco."
+      ],
+      "exemplo": "Camelô é preso vendendo DVDs piratas e alega que a prática é tolerada por toda a sociedade. Pela Súmula 502 do STJ, a conduta é típica (art. 184, §2º, do CP).",
+      "juris": [
+        {"t": "STJ, Súmula 502: presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, §2º, do CP, a conduta de expor à venda CDs e DVDs piratas.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "Se a alternativa disser que a adequação social “afasta a ilicitude”, está errada: ela atua na tipicidade material."
+    },
+    {
+      "titulo": "I. Intervenção mínima: fragmentariedade e subsidiariedade",
+      "texto": [
+        "A **intervenção mínima** (ou **ultima ratio**) é princípio limitador do poder punitivo: a criminalização só se legitima quando for meio **necessário** à proteção de bens jurídicos. Não está expressa na CF nem na lei; decorre da lógica do sistema. Tem como destinatário principal o **legislador** e, subsidiariamente, o aplicador do Direito.",
+        "Ela se expressa em dois princípios. **Fragmentariedade**: o Direito Penal só protege os bens **mais relevantes**, contra os ataques **mais graves**; é um “fragmento” do ordenamento, um sistema descontínuo de ilícitos, e não proteção exaustiva de todos os bens. Por isso se diz que ela relativiza a função de proteção de bens jurídicos da lei penal.",
+        "**Subsidiariedade**: mesmo diante de bem relevante, o Direito Penal só atua quando os outros ramos (civil, administrativo) e as demais formas de controle social não bastam. Ele não é o único controle social formal com recursos coativos, mas é o que tem os instrumentos mais enérgicos.",
+        "Em resumo: fragmentariedade olha para a **importância do bem e a gravidade do ataque**; subsidiariedade olha para a **suficiência dos outros meios**."
+      ],
+      "lei": "",
+      "itens": [
+        "Intervenção mínima = [[ultima ratio]].",
+        "Intervenção mínima se expressa na [[fragmentariedade]] e na [[subsidiariedade]].",
+        "Fragmentariedade: só bens mais relevantes contra ataques mais graves.",
+        "Subsidiariedade: o Penal atua só se os [[outros ramos]] falharem.",
+        "Princípio implícito, destinado principalmente ao legislador.",
+        "Não pagar dívida, em regra, é ilícito civil, não crime: exemplo de subsidiariedade.",
+        "Imputação objetiva e funcionalismo sistêmico não são expressões da intervenção mínima."
+      ],
+      "exemplo": "O patrimônio é bem relevante, mas o inadimplemento de um contrato é resolvido pelo Direito Civil (cobrança, execução). Criminalizá-lo violaria a subsidiariedade.",
+      "juris": [],
+      "atencao": "As bancas FCC e FGV adoram a frase “não é o único controle social formal, mas é o mais enérgico”: é subsidiariedade. Já “sistema descontínuo de seleção de ilícitos” é fragmentariedade."
+    },
+    {
+      "titulo": "J. Ne bis in idem",
+      "texto": [
+        "Ninguém pode ser **punido duas vezes** pelo mesmo fato, nem sequer **processado duas vezes** por ele. Por isso não existe, no processo penal brasileiro, **revisão criminal pro societate**: absolvido por sentença definitiva, o réu não volta a ser processado, ainda que surjam provas novas.",
+        "A garantia vale mesmo quando a decisão definitiva foi proferida por **juiz absolutamente incompetente**: prevalecem o favor rei e a segurança jurídica (STJ, HC 362.054). O que permite novo processo é a decisão que **não faz coisa julgada material**, como a rejeição da denúncia por defeito formal.",
+        "Na dosimetria, o princípio proíbe a **dupla valoração** da mesma circunstância: se o motivo torpe já qualifica o homicídio, não pode também funcionar como agravante. É a lógica do art. 61 do CP (agravantes só quando não constituem ou qualificam o crime) e da Súmula 241 do STJ.",
+        "No plano internacional, o CP evita a dupla punição material: a pena cumprida no estrangeiro atenua ou é computada na pena imposta no Brasil pelo mesmo crime (art. 8º)."
+      ],
+      "lei": "CP, art. 61 - São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime:\nCP, art. 8º - A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+      "itens": [
+        "Ne bis in idem: proíbe dupla [[punição]] e duplo [[processo]] pelo mesmo fato.",
+        "Não existe revisão criminal [[pro societate]].",
+        "Absolvição definitiva por juiz absolutamente incompetente também impede novo processo.",
+        "Decisão sem coisa julgada material (ex.: rejeição formal da denúncia) admite nova ação.",
+        "Proíbe a [[dupla valoração]] da mesma circunstância na pena.",
+        "Súmula 241 do STJ: reincidência não pode ser agravante e circunstância judicial ao mesmo tempo.",
+        "Pena cumprida no exterior: atenua (diversas) ou é computada (idênticas), art. 8º do CP."
+      ],
+      "exemplo": "José, réu por homicídio qualificado por motivo torpe, é condenado. O juiz não pode aplicar também a agravante do art. 61, II, a (motivo torpe), porque a circunstância já qualificou o crime.",
+      "juris": [
+        {"t": "STJ, HC 362.054/PB (6ª Turma, 2016): a absolvição sumária na Justiça Comum impede nova ação pelo mesmo fato na Justiça Militar, ainda que proferida por juízo absolutamente incompetente, em respeito ao favor rei e ao ne bis in idem.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
+        {"t": "STJ, Súmula 241: a reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "Não confunda: a intranscendência impede que a pena passe a terceiros; o ne bis in idem impede punir ou processar a mesma pessoa duas vezes pelo mesmo fato."
+    },
+    {
+      "titulo": "K. Proporcionalidade",
+      "texto": [
+        "As penas devem ser **cominadas, aplicadas e executadas** em medida proporcional à gravidade do fato. Se o CP punisse o homicídio com até 2 anos e o furto com até 4, a proporcionalidade estaria violada já na cominação abstrata.",
+        "O princípio tem duas faces. **Proibição do excesso**: a pena não pode ir além do necessário para reprovar e prevenir o crime. **Proibição da proteção deficiente**: a pena também não pode ficar aquém do adequado, sob pena de deixar desprotegido um bem jurídico importante (ex.: homicídio punido com 3 a 6 meses de detenção).",
+        "É princípio **implícito** (não tem disposição constitucional expressa e literal), extraído do Estado de Direito e da individualização. Liga a dignidade penal do bem à necessidade de tutela: quanto mais valioso o bem, maior a legitimidade de uma resposta penal firme."
+      ],
+      "lei": "",
+      "itens": [
+        "Proporcionalidade vale na cominação, na aplicação e na [[execução]] da pena.",
+        "Face 1: proibição do [[excesso]].",
+        "Face 2: proibição da [[proteção deficiente]].",
+        "Princípio implícito na CF.",
+        "Relaciona importância do bem jurídico e necessidade de tutela penal."
+      ],
+      "exemplo": "Lei que punisse o furto de um chocolate com pena maior que a do estupro violaria a proibição do excesso; lei que punisse o homicídio com multa violaria a proibição da proteção deficiente.",
+      "juris": [],
+      "atencao": "Proteção deficiente também é violação da proporcionalidade: a banca costuma afirmar que o princípio só limita excessos, o que está incompleto."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {"titulo": "Princípios expressos × implícitos", "cor": "azul", "linhas": ["Expressos na CF: legalidade (XXXIX), retroatividade benéfica (XL)", "Expressos: intranscendência (XLV), individualização (XLVI)", "Expressos: humanidade (XLVII), presunção de inocência (LVII)", "Dignidade humana: art. 1º, III", "Implícitos: [[proporcionalidade]], intervenção mínima, ofensividade", "Implícitos: alteridade, adequação social, confiança, ne bis in idem"], "caiEmProva": "Questão pergunta qual NÃO tem previsão expressa e literal: proporcionalidade."},
+    {"titulo": "Intervenção mínima", "cor": "verde", "linhas": ["Intervenção mínima = ultima ratio", "Fragmentariedade: bens [[mais relevantes]] + ataques mais graves", "Subsidiariedade: só quando [[outros ramos]] falham", "Destinatário principal: legislador", "Não é expressa na CF nem na lei"], "caiEmProva": "“Encontra expressão nos princípios da fragmentariedade e da subsidiariedade.”"},
+    {"titulo": "Intranscendência: o que passa e o que não passa", "cor": "vermelho", "linhas": ["NÃO passa: pena privativa de liberdade", "NÃO passa: pena restritiva de direitos", "NÃO passa: [[multa]] (é pena)", "PASSA: obrigação de reparar o dano", "PASSA: perdimento de bens", "Limite: valor do [[patrimônio transferido]]"], "caiEmProva": "Alternativa que manda herdeiro pagar a multa está errada."},
+    {"titulo": "Penas vedadas × permitidas", "cor": "roxo", "linhas": ["Vedadas (XLVII): morte (salvo guerra declarada), perpétua", "Vedadas: trabalhos forçados, banimento, cruéis", "Permitidas (XLVI): privação ou restrição da liberdade", "Permitidas: perda de bens, multa", "Permitidas: prestação social alternativa, suspensão ou interdição de direitos", "Limite de cumprimento: [[40 anos]] (CP, art. 75)"], "caiEmProva": "“Perda de bens” é pena permitida; “trabalhos forçados” é vedada."},
+    {"titulo": "Individualização em três fases", "cor": "laranja", "linhas": ["Legislativa: cominação de mínimo e máximo", "Judicial: dosimetria, regime, substituição", "Executória: progressão, saídas, benefícios", "HC 82.959: regime [[integralmente fechado]] inconstitucional", "XLVIII: estabelecimentos distintos (delito, idade, sexo)"], "caiEmProva": "Proibir progressão viola a fase executória da individualização."},
+    {"titulo": "Ofensividade × alteridade", "cor": "azul", "linhas": ["Ofensividade: exige lesão ou [[perigo de lesão]] ao bem jurídico", "Alteridade: o bem lesado deve ser [[de terceiro]]", "Ofensividade barra crime de “cuspir na rua”", "Alteridade barra punir a autolesão", "Fraude ao seguro: punida, a vítima é a seguradora"], "caiEmProva": "“Não há crime sem lesão efetiva ou ameaça concreta” = ofensividade."},
+    {"titulo": "Adequação social", "cor": "verde", "linhas": ["Afasta a [[tipicidade material]]", "Não afasta ilicitude nem culpabilidade", "Ex. histórico: adultério (revogado em 2005)", "Súmula 502 STJ: DVD pirata é típico", "Pequenos presentes a servidor não são adequados"], "caiEmProva": "Trocar tipicidade material por ilicitude é a pegadinha típica."},
+    {"titulo": "Ne bis in idem", "cor": "vermelho", "linhas": ["Proíbe punir duas vezes pelo mesmo fato", "Proíbe processar duas vezes pelo mesmo fato", "Sem revisão criminal [[pro societate]]", "Vale mesmo com juiz absolutamente incompetente", "Proíbe dupla valoração na dosimetria (Súm. 241 STJ)"], "caiEmProva": "Absolvido em definitivo, o réu não é processado de novo mesmo com prova nova."},
+    {"titulo": "Proporcionalidade: duas faces", "cor": "roxo", "linhas": ["Proibição do [[excesso]]: pena além do necessário", "Proibição da [[proteção deficiente]]: pena aquém do adequado", "Atua na cominação, aplicação e execução", "Princípio implícito"], "caiEmProva": "Homicídio com pena de 3 a 6 meses violaria a proteção deficiente."},
+    {"titulo": "Culpabilidade como princípio", "cor": "laranja", "linhas": ["Veda a responsabilidade [[objetiva]]", "Responsabilidade pessoal, subjetiva e pelo fato", "Direito Penal do fato, não do autor", "CP, art. 19: resultado agravador ao menos culposo", "Mede a pena (CP, art. 59)"], "caiEmProva": "“Vedada a responsabilidade objetiva” = culpabilidade."}
+  ],
+  "prova": [
+    {"ponto": "Associar o princípio à sua definição", "banca": "Ambas", "como": "Questões de correspondência (legalidade, intervenção mínima, culpabilidade, humanidade). A troca mais comum é entre culpabilidade (vedação da responsabilidade objetiva) e legalidade."},
+    {"ponto": "Intranscendência e a multa", "banca": "Ambas", "como": "Caso de condenado que morre: a banca afirma que os herdeiros pagam a multa até o limite da herança. Errado: só reparação do dano e perdimento de bens passam."},
+    {"ponto": "Limite do patrimônio transferido", "banca": "Cebraspe", "como": "Item diz que o herdeiro responde com bens próprios pela indenização. Errado: responde só até o valor herdado."},
+    {"ponto": "Penas vedadas pela CF", "banca": "Ambas", "como": "Lista misturando penas do XLVI (permitidas) e do XLVII (vedadas). Perda de bens e suspensão de direitos são permitidas."},
+    {"ponto": "Pena de morte em guerra declarada", "banca": "Cebraspe", "como": "Item afirma que a CF não admite pena de morte em hipótese alguma. Errado: admite em guerra declarada (art. 84, XIX)."},
+    {"ponto": "Limite de 40 anos", "banca": "Ambas", "como": "Banca cobra o antigo limite de 30 anos ou diz que o limite é de pena aplicada. O art. 75 limita o tempo de cumprimento a 40 anos."},
+    {"ponto": "Cláusula pétrea", "banca": "Cebraspe", "como": "Item diz que emenda constitucional poderia instituir prisão perpétua. Errado: é direito individual protegido pelo art. 60, §4º, IV."},
+    {"ponto": "Individualização e hediondos", "banca": "Ambas", "como": "Pergunta qual princípio fundamentou a queda do regime integralmente fechado: individualização da pena (fase executória)."},
+    {"ponto": "Fragmentariedade × subsidiariedade", "banca": "Ambas", "como": "Definições doutrinárias longas. “Sistema descontínuo, só bens mais relevantes” é fragmentariedade; “só quando outros ramos falham, controle mais enérgico” é subsidiariedade."},
+    {"ponto": "Intervenção mínima se expressa em quê", "banca": "AOCP", "como": "Alternativas misturam imputação objetiva e funcionalismo. A resposta é sempre fragmentariedade e subsidiariedade."},
+    {"ponto": "Ofensividade × alteridade", "banca": "Ambas", "como": "Frase sobre lesão efetiva ou ameaça concreta ao bem jurídico: ofensividade. Frase sobre autolesão: alteridade."},
+    {"ponto": "Fraude ao seguro e alteridade", "banca": "Cebraspe", "como": "Item diz que, pela alteridade, quem destrói bem próprio para receber seguro não comete crime. Errado: lesa a seguradora (art. 171, §2º, V)."},
+    {"ponto": "Adequação social e tipicidade material", "banca": "Ambas", "como": "Banca diz que exclui a ilicitude ou aplica a pirataria. Exclui a tipicidade material e não se aplica a DVD pirata (Súm. 502)."},
+    {"ponto": "Ne bis in idem e juiz incompetente", "banca": "Cebraspe", "como": "Caso de absolvição definitiva por juiz incompetente seguida de nova denúncia. Não pode: prevalece o ne bis in idem."},
+    {"ponto": "Dupla valoração", "banca": "AOCP", "como": "Motivo torpe usado como qualificadora e agravante ao mesmo tempo: vedado."},
+    {"ponto": "Proporcionalidade implícita", "banca": "AOCP", "como": "Qual princípio não tem previsão expressa na CF? Proporcionalidade."},
+    {"ponto": "Proteção deficiente", "banca": "Cebraspe", "como": "Item restringe a proporcionalidade à proibição do excesso. Incompleto/errado: há também a proibição da proteção deficiente."},
+    {"ponto": "Princípio da confiança", "banca": "Cebraspe", "como": "Casos de trânsito: quem age conforme a regra não responde pela imprudência alheia; aplicação típica nos crimes culposos."}
+  ],
+  "flash": [
+    {"f": "Condenado por roubo morre durante a execução. Os herdeiros pagam a multa até o limite da herança?", "v": "Não. A multa é pena e não passa da pessoa do condenado. Só a reparação do dano e o perdimento de bens alcançam os sucessores, até o patrimônio transferido."},
+    {"f": "Herança de R$ 30 mil e indenização devida de R$ 100 mil. Quanto os herdeiros pagam?", "v": "No máximo R$ 30 mil: o limite é o valor do patrimônio transferido (CF, art. 5º, XLV)."},
+    {"f": "CF, art. 5º, XLVII: não haverá penas de morte (salvo ______), de caráter perpétuo, de ______, de banimento e cruéis.", "v": "guerra declarada · trabalhos forçados"},
+    {"f": "Qual o limite de cumprimento das penas privativas de liberdade?", "v": "40 anos (CP, art. 75, redação da Lei 13.964/2019). Antes eram 30."},
+    {"f": "Emenda constitucional pode instituir prisão perpétua?", "v": "Não. A vedação é cláusula pétrea (direito individual, art. 60, §4º, IV)."},
+    {"f": "Perda de bens é pena vedada ou permitida?", "v": "Permitida (CF, art. 5º, XLVI, b). Vedadas são as do XLVII."},
+    {"f": "Trabalho do preso viola a vedação de trabalhos forçados?", "v": "Não. O trabalho do preso é remunerado e gera remição; vedado é o trabalho forçado, sem essas garantias."},
+    {"f": "Quais as três fases da individualização da pena?", "v": "Legislativa (cominação), judicial (dosimetria e regime) e executória ou administrativa (progressão e benefícios)."},
+    {"f": "Qual princípio levou o STF a derrubar o regime integralmente fechado dos hediondos (HC 82.959)?", "v": "Individualização da pena, em sua fase executória."},
+    {"f": "CF, art. 5º, XLVIII: a pena será cumprida em estabelecimentos distintos, de acordo com ______.", "v": "a natureza do delito, a idade e o sexo do apenado."},
+    {"f": "Ato infracional análogo ao tráfico gera internação automática?", "v": "Não. Súmula 492 do STJ: por si só, não conduz obrigatoriamente à internação."},
+    {"f": "Ofensividade × alteridade.", "v": "Ofensividade: exige lesão ou perigo de lesão a bem jurídico. Alteridade: o bem lesado deve ser de terceiro (não se pune autolesão)."},
+    {"f": "Pessoa destrói o próprio carro por raiva. Crime de dano?", "v": "Não. Pela alteridade, a ofensa a bem próprio não é crime."},
+    {"f": "Pessoa incendeia a própria casa para receber o seguro. Há crime?", "v": "Sim: fraude para recebimento de seguro (CP, art. 171, §2º, V). A vítima é a seguradora."},
+    {"f": "Lei que criminaliza “cuspir na rua” viola qual princípio?", "v": "Ofensividade (lesividade): a conduta não ofende de modo relevante bem jurídico algum."},
+    {"f": "Fragmentariedade × subsidiariedade.", "v": "Fragmentariedade: só bens mais relevantes contra ataques mais graves. Subsidiariedade: o Penal só atua quando os outros ramos não bastam."},
+    {"f": "“O Direito Penal não é o único controle social formal, mas é o mais enérgico.” Qual princípio?", "v": "Subsidiariedade."},
+    {"f": "“O Direito Penal é sistema descontínuo de seleção de ilícitos, não protege todos os bens.” Qual princípio?", "v": "Fragmentariedade (corolário da intervenção mínima)."},
+    {"f": "A fragmentariedade relativiza o quê?", "v": "A função de proteção de bens jurídicos atribuída à lei penal: nem todo bem digno de proteção é tutelado pelo Penal."},
+    {"f": "Intervenção mínima e ultima ratio são o mesmo princípio?", "v": "Sim, são sinônimos."},
+    {"f": "Adequação social exclui o quê?", "v": "A tipicidade material (não a ilicitude)."},
+    {"f": "Camelô alega adequação social na venda de DVDs piratas. Procede?", "v": "Não. Súmula 502 do STJ: a conduta é típica (art. 184, §2º, do CP)."},
+    {"f": "Motorista passa no sinal verde e é atingido por quem furou o vermelho. Qual princípio afasta a culpa?", "v": "Princípio da confiança."},
+    {"f": "Réu absolvido em definitivo; dois meses depois surgem provas da autoria. Pode ser processado de novo?", "v": "Não. Ne bis in idem: não há revisão criminal pro societate."},
+    {"f": "Absolvição definitiva proferida por juiz absolutamente incompetente impede novo processo?", "v": "Sim (STJ, HC 362.054): prevalecem favor rei e ne bis in idem."},
+    {"f": "Denúncia rejeitada por vício formal. Pode ser oferecida nova denúncia?", "v": "Sim: a decisão não fez coisa julgada material."},
+    {"f": "Motivo torpe que qualifica o homicídio pode também servir de agravante?", "v": "Não. Seria dupla valoração (ne bis in idem); o art. 61 só agrava quando a circunstância não qualifica o crime."},
+    {"f": "Súmula 241 do STJ.", "v": "A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial."},
+    {"f": "Pena cumprida no estrangeiro pelo mesmo crime: o que acontece no Brasil?", "v": "Atenua a pena imposta aqui, se diversas; é computada, se idênticas (CP, art. 8º)."},
+    {"f": "Proporcionalidade: quais as duas faces?", "v": "Proibição do excesso e proibição da proteção deficiente."},
+    {"f": "Qual princípio NÃO tem previsão expressa e literal na CF: legalidade, proporcionalidade, individualização ou pessoalidade?", "v": "Proporcionalidade."},
+    {"f": "Princípio que veda a responsabilidade objetiva.", "v": "Culpabilidade (responsabilidade pessoal, subjetiva e pelo fato)."},
+    {"f": "Revista vexatória de familiares de presos fere qual postulado, além da dignidade?", "v": "Pessoalidade da pena (intranscendência): o sofrimento da pena não pode atingir terceiros."},
+    {"f": "Proibição de tortura em interrogatório e dever de estrutura carcerária digna decorrem de qual princípio?", "v": "Humanidade."},
+    {"f": "Presos têm assegurada a integridade física e ______ (CF, art. 5º, XLIX).", "v": "moral"}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pelo princípio da intranscendência, a pena de multa imposta a condenado que faleceu antes de pagá-la pode ser executada contra seus herdeiros, até o limite do patrimônio transferido.", "alternativas": [], "gabarito": "E", "comentario": "A multa é pena e não passa da pessoa do condenado; a morte extingue a punibilidade (CP, art. 107, I). O que se estende aos sucessores, até o patrimônio transferido, é a reparação do dano e o perdimento de bens (CF, art. 5º, XLV)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Paulo foi condenado a indenizar a vítima em R$ 80 mil e faleceu deixando herança de R$ 50 mil. Nessa situação, seus sucessores podem ser cobrados pela indenização apenas até R$ 50 mil.", "alternativas": [], "gabarito": "C", "comentario": "A obrigação de reparar o dano pode ser estendida aos sucessores, mas só até o limite do valor do patrimônio transferido (CF, art. 5º, XLV). Os herdeiros não respondem com bens próprios."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A Constituição Federal proíbe a pena de morte em qualquer hipótese, por se tratar de cláusula pétrea.", "alternativas": [], "gabarito": "E", "comentario": "A vedação é cláusula pétrea, mas a própria CF ressalva a pena de morte em caso de guerra declarada, nos termos do art. 84, XIX (art. 5º, XLVII, a)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A perda de bens e a suspensão ou interdição de direitos são penas admitidas pela Constituição Federal.", "alternativas": [], "gabarito": "C", "comentario": "Ambas constam do rol exemplificativo do art. 5º, XLVI. As penas vedadas são as do XLVII: morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento e cruéis."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 30 anos, limite que decorre da vedação constitucional às penas de caráter perpétuo.", "alternativas": [], "gabarito": "E", "comentario": "Desde a Lei 13.964/2019, o art. 75 do CP fixa o limite em 40 anos. A ligação com a vedação de penas perpétuas está certa; o número, não."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A individualização da pena desenvolve-se nas fases legislativa, judicial e executória, e a proibição absoluta de progressão de regime viola esta última.", "alternativas": [], "gabarito": "C", "comentario": "Foi o fundamento do STF no HC 82.959 para declarar inconstitucional o regime integralmente fechado dos hediondos, entendimento consolidado na Súmula Vinculante 26."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos, para receber o valor do seguro, provocou incêndio no próprio carro. Pelo princípio da alteridade, sua conduta é atípica, pois atingiu apenas bem próprio.", "alternativas": [], "gabarito": "E", "comentario": "A alteridade impede punir a autolesão, mas aqui a conduta mira o patrimônio da seguradora. O CP pune a fraude para recebimento de indenização ou valor de seguro (art. 171, §2º, V)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da ofensividade exige, para a criminalização legítima de uma conduta, que ela seja capaz de lesar ou expor a perigo de lesão um bem jurídico.", "alternativas": [], "gabarito": "C", "comentario": "É a definição do princípio da ofensividade ou lesividade, do qual decorre a exclusiva proteção de bens jurídicos. Condutas meramente imorais não podem ser criminalizadas."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da adequação social exclui a ilicitude de condutas formalmente típicas que sejam aceitas pela sociedade, o que alcança a exposição à venda de CDs e DVDs piratas.", "alternativas": [], "gabarito": "E", "comentario": "A adequação social atua na tipicidade material, e não na ilicitude. Além disso, a Súmula 502 do STJ afirma que vender CDs e DVDs piratas é conduta típica."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pelo princípio da subsidiariedade, o Direito Penal só deve atuar quando os demais ramos do Direito e as outras formas de controle social se mostrarem insuficientes para proteger o bem jurídico.", "alternativas": [], "gabarito": "C", "comentario": "Subsidiariedade é uma das expressões da intervenção mínima (ultima ratio). A fragmentariedade, a outra, liga-se à relevância do bem e à gravidade do ataque."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Absolvido por sentença transitada em julgado, o réu pode voltar a ser processado pelo mesmo fato se surgirem novas provas, desde que a sentença tenha sido proferida por juiz absolutamente incompetente.", "alternativas": [], "gabarito": "E", "comentario": "Não existe revisão pro societate. Mesmo a decisão do juiz absolutamente incompetente impede novo processo, em respeito ao ne bis in idem e ao favor rei (STJ, HC 362.054)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No homicídio qualificado pelo motivo torpe, o juiz não pode aplicar também a agravante genérica do motivo torpe, sob pena de violar o ne bis in idem.", "alternativas": [], "gabarito": "C", "comentario": "A mesma circunstância não pode ser valorada duas vezes. O art. 61 do CP só agrava a pena quando a circunstância não constitui nem qualifica o crime."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da proporcionalidade limita apenas os excessos punitivos do Estado, não podendo ser invocado para questionar penas brandas demais.", "alternativas": [], "gabarito": "E", "comentario": "Além da proibição do excesso, a proporcionalidade abrange a proibição da proteção deficiente: pena muito branda para bem jurídico relevante também a viola."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da culpabilidade veda a responsabilidade penal objetiva e impõe que a responsabilidade seja pessoal, subjetiva e pelo fato.", "alternativas": [], "gabarito": "C", "comentario": "A culpabilidade exige dolo ou culpa e afasta o Direito Penal do autor. O art. 19 do CP é exemplo: o resultado agravador exige ao menos culpa."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o princípio da intranscendência da pena, assinale a alternativa correta.", "alternativas": ["A) A pena de multa pode ser executada contra os herdeiros, até o limite da herança.", "B) A obrigação de reparar o dano pode ser estendida aos sucessores, até o limite do valor do patrimônio transferido.", "C) Os herdeiros respondem com patrimônio próprio pela reparação do dano.", "D) Trata-se de princípio implícito, sem previsão constitucional expressa.", "E) A pena privativa de liberdade pode ser cumprida por sucessor que aceite substituí-lo."], "gabarito": "B", "comentario": "B reproduz o art. 5º, XLV. A erra porque a multa é pena; C erra porque o limite é o patrimônio transferido; D erra porque o princípio é expresso; E erra porque nenhuma pena passa da pessoa do condenado."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos da Constituição Federal, NÃO é pena vedada:", "alternativas": ["A) banimento.", "B) trabalhos forçados.", "C) caráter perpétuo.", "D) perda de bens.", "E) cruéis."], "gabarito": "D", "comentario": "A perda de bens é pena admitida pelo art. 5º, XLVI, b. Banimento, trabalhos forçados, caráter perpétuo e penas cruéis estão vedados pelo XLVII, ao lado da pena de morte (salvo guerra declarada)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O princípio da intervenção mínima encontra expressão:", "alternativas": ["A) na teoria da imputação objetiva e na adequação social.", "B) nos princípios da fragmentariedade e da subsidiariedade.", "C) nos princípios da legalidade e da anterioridade.", "D) na proposta funcionalista sistêmica.", "E) no princípio da confiança e na alteridade."], "gabarito": "B", "comentario": "A intervenção mínima (ultima ratio) se desdobra em fragmentariedade (só bens relevantes contra ataques graves) e subsidiariedade (só quando outros ramos falham). As demais alternativas citam teorias ou princípios autônomos."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Lei hipotética passa a punir com reclusão quem cuspir em via pública. Essa lei viola, mais diretamente, o princípio da:", "alternativas": ["A) ofensividade.", "B) intranscendência.", "C) anterioridade.", "D) individualização da pena.", "E) confiança."], "gabarito": "A", "comentario": "A conduta não lesa nem expõe a perigo bem jurídico relevante, o que viola a ofensividade. Intranscendência trata de a pena não passar a terceiros; anterioridade, de lei prévia; individualização, da pena concreta; confiança, do dever de cuidado nos culposos."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "José foi condenado por homicídio qualificado pelo motivo torpe. Na segunda fase da dosimetria, o juiz aplicou a agravante do motivo torpe. A decisão:", "alternativas": ["A) está correta, pois qualificadora e agravante têm naturezas distintas.", "B) está correta, em razão do princípio da individualização da pena.", "C) viola o ne bis in idem, pois a mesma circunstância foi valorada duas vezes.", "D) viola apenas o princípio da legalidade.", "E) viola o princípio da intranscendência."], "gabarito": "C", "comentario": "A circunstância que já qualifica o crime não pode agravar a pena (CP, art. 61, caput), sob pena de dupla valoração. A e B ignoram essa vedação; D e E indicam princípios sem relação com o caso."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta princípio sem previsão expressa e literal na Constituição Federal.", "alternativas": ["A) Legalidade.", "B) Individualização da pena.", "C) Proporcionalidade.", "D) Pessoalidade da pena.", "E) Presunção de inocência."], "gabarito": "C", "comentario": "A proporcionalidade é implícita. Legalidade (XXXIX), individualização (XLVI), pessoalidade (XLV) e presunção de inocência (LVII) estão expressas no art. 5º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O princípio da alteridade:", "alternativas": ["A) exige lesão a bem jurídico de terceiro, razão pela qual a autolesão não é punida.", "B) autoriza punir a autolesão quando grave.", "C) é sinônimo do princípio da adequação social.", "D) impede punir quem destrói coisa própria para receber seguro.", "E) proíbe a dupla punição pelo mesmo fato."], "gabarito": "A", "comentario": "Alteridade exige ofensa a bem alheio. B contraria o princípio; C confunde princípios distintos; D erra porque a fraude ao seguro é punida (art. 171, §2º, V); E descreve o ne bis in idem."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto aos princípios penais, assinale a alternativa correta.", "alternativas": ["A) A adequação social exclui a ilicitude da conduta.", "B) A proporcionalidade se limita à proibição do excesso.", "C) A individualização da pena ocorre apenas na sentença.", "D) O princípio da confiança é especialmente útil na análise dos crimes culposos.", "E) A vedação de penas perpétuas pode ser suprimida por emenda constitucional."], "gabarito": "D", "comentario": "A confiança afasta a violação do dever de cuidado de quem age conforme as regras. A erra (exclui tipicidade material); B esquece a proteção deficiente; C ignora as fases legislativa e executória; E contraria a cláusula pétrea."}
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Psicólogo Policial Civil (PC SC)",
+      "tipo": "me",
+      "enunciado": "Relacione o princípio com a afirmativa com ele compatível:\n1. Princípio da legalidade\n2. Princípio da intervenção mínima\n3. Princípio da culpabilidade\n4. Princípio da humanidade\n( ) Este princípio também é chamado de ultima ratio , implica na limitação do pode punitivo do Estado, segundo o qual a criminalização de uma conduta só se legitima se constituir meio necessário para a proteção de um determinado bem jurídico.\n( ) De acordo com este princípio, é vedada a responsabilidade objetiva no direito penal.\n( ) A ninguém pode ser imposta uma pena que não esteja prevista em lei.\n( ) São vedadas penas que violem a dignidade humana.\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+      "alternativas": [
+        "A) 1 – 2 – 3 – 4.",
+        "B) 4 – 3 – 2 – 1.",
+        "C) 2 – 3 – 4 – 1.",
+        "D) 3 – 2 – 1 – 4.",
+        "E) 2 – 3 – 1 – 4."
+      ],
+      "gabarito": "E",
+      "comentario": "Ultima ratio é a intervenção mínima (2); vedar a responsabilidade objetiva é a culpabilidade (3); exigir pena prevista em lei é a legalidade (1); vedar penas indignas é a humanidade (4)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Programa de Residência - Direito (TJ RJ)",
+      "tipo": "me",
+      "enunciado": "Assinale a afirmativa que corretamente descreve um princípio do Direito Penal.",
+      "alternativas": [
+        "A) O princípio da insignificância afasta a tipicidade formal do delito.",
+        "B) O princípio da culpabilidade penal impõe que a responsabilidade deve ser pessoal, subjetiva e pelo fato, afastando-se a influência de qualidades pessoais na formação da culpa.",
+        "C) O princípio da anterioridade defende que a lei anterior ao delito é aplicável ao fato, afastando a possibilidade de aplicação de lei penal posterior que de qualquer forma modifique as características do tipo penal.",
+        "D) O princípio da adequação social possibilita afastar a ilicitude do fato e tolerar condutas socialmente aceitas, tal como a solicitação de pequenos presentes por servidores públicos.",
+        "E) O princípio da consunção se caracteriza pela absorção de um delito menos grave por um delito mais grave, também denominado de concurso formal perfeito."
+      ],
+      "gabarito": "B",
+      "comentario": "A culpabilidade exige responsabilidade pessoal, subjetiva e pelo fato. A insignificância afasta a tipicidade material; a anterioridade não impede a retroatividade benéfica; a adequação social atua na tipicidade material e não cobre presentes a servidores; a consunção é absorção do crime-meio, sem concurso."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Analista Judiciário – Área Judiciária – Direito (TJ RN)",
+      "tipo": "me",
+      "enunciado": "1º cenário: Caio foi preso em flagrante, em razão da prática do crime de tortura. Após a audiência de custódia, Caio foi colocado em liberdade, mediante pagamento de fiança.\n2º cenário: João foi condenado, definitivamente, pela prática do crime de roubo, a uma pena de quatro anos de reclusão e dez dias-multa, no valor mínimo unitário, em razão da subtração de um telefone celular da vítima Joana. João, no curso do processo, veio a óbito.\nConsiderando os cenários narrados e as disposições constitucionais aplicáveis ao Direito Penal, é correto afirmar que:",
+      "alternativas": [
+        "A) é juridicamente adequada a decisão que exigiu de Caio, no 1º cenário, o pagamento de fiança, considerando que o crime de tortura é afiançável. No 2º cenário, considerando o princípio da intranscendência da pena, os sucessores de João terão o dever, apenas, de reparar o dano causado pelo crime e suportar o perdimento de bens, nos termos da lei, até o limite do patrimônio transferido;",
+        "B) não se poderia exigir de Caio, no 1º cenário, o pagamento de fiança, considerando que o crime de tortura é inafiançável. No 2º cenário, considerando o princípio da intranscendência da pena, os sucessores de João terão o dever, apenas, de reparar o dano causado pelo crime e suportar o perdimento de bens, nos termos da lei, até o limite do patrimônio transferido;",
+        "C) não se poderia exigir de Caio, no 1º cenário, o pagamento de fiança, considerando que o crime de tortura é inafiançável. No 2º cenário, considerando o princípio da intranscendência da pena, os sucessores de João terão o dever, apenas, de reparar o dano causado pelo crime e suportar a multa fixada em juízo, até o limite do patrimônio transferido;",
+        "D) não se poderia exigir de Caio, no 1º cenário, o pagamento de fiança, considerando que o crime de tortura é inafiançável. No 2º cenário, considerando o princípio da intranscendência da pena, os sucessores de João não terão o dever de reparar o dano causado pelo crime, tampouco de suportar o perdimento de bens;",
+        "E) é juridicamente adequada a decisão que exigiu de Caio, no 1º cenário, o pagamento de fiança, considerando que o crime de tortura é afiançável. No 2º cenário, considerando o princípio da intranscendência da pena, os sucessores de João não terão o dever de reparar o dano causado pelo crime, tampouco de suportar o perdimento de bens."
+      ],
+      "gabarito": "B",
+      "comentario": "A tortura é inafiançável (CF, art. 5º, XLIII), embora caiba liberdade provisória sem fiança. Quanto a João, a multa não passa aos herdeiros; só a reparação do dano e o perdimento de bens, até o patrimônio transferido (XLV)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Advogado (Senado Federal)",
+      "tipo": "me",
+      "enunciado": "O princípio da intranscendência da pena veda que",
+      "alternativas": [
+        "A) o tempo total de cumprimento das penas privativas de liberdade ultrapasse 40 anos.",
+        "B) uma pessoa seja novamente punida no Brasil, se já houver cumprido pena pelo mesmo crime no exterior.",
+        "C) em caso de concurso de crimes, a pena final aplicável, obtida pelo critério da exasperação da pena de um dos delitos, supere o resultado da soma das penas de cada um deles.",
+        "D) o sucessor do condenado pelo crime seja obrigado a reparar o dano causado pelo infrator em valor superior ao que este deixou de herança.",
+        "E) se cumpra, no Brasil, pena aplicada por órgão jurisdicional estrangeiro sem o exequatur do STJ."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 5º, XLV, permite estender a reparação do dano aos sucessores apenas até o limite do patrimônio transferido. As demais alternativas tratam do limite do art. 75, da pena cumprida no estrangeiro, do concurso material benéfico e da homologação de sentença estrangeira."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM)",
+      "tipo": "me",
+      "enunciado": "Com relação aos princípios penais, assinale a assertiva incorreta.",
+      "alternativas": [
+        "A) Segundo o princípio da legalidade estrita, novos crimes só podem ser criados através de lei ordinária.",
+        "B) O princípio da lesividade parte da premissa que o direito penal só pode incidir em hipóteses de lesão ou risco de lesão a bens jurídico-penais.",
+        "C) O princípio da intranscendência possui previsão constitucional, além de ser acolhido pela jurisprudência dos tribunais superiores.",
+        "D) O princípio da adequação social implica na exclusão da tipicidade material diante da prática de condutas criminosas, porém socialmente aceitas.",
+        "E) O princípio da insignificância implica na exclusão da tipicidade formal diante lesão ou risco de lesão irrelevante ao bem jurídico tutelado."
+      ],
+      "gabarito": "E",
+      "comentario": "A questão pede a incorreta: a insignificância exclui a tipicidade material, e não a formal (o fato continua previsto em lei). As demais assertivas estão corretas."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2018",
+      "cargo": "Técnico Ministerial - Área: Administrativa (MP PE)",
+      "tipo": "me",
+      "enunciado": "Não há crime sem lesão efetiva ou ameaça concreta ao bem jurídico tutelado. Tal enunciado refere-se ao princípio da",
+      "alternativas": [
+        "A) proporcionalidade.",
+        "B) intervenção mínima.",
+        "C) ofensividade.",
+        "D) bagatela imprópria.",
+        "E) alteridade."
+      ],
+      "gabarito": "C",
+      "comentario": "Exigir lesão ou perigo concreto ao bem jurídico é a essência da ofensividade (lesividade). A alteridade exige que o bem seja de terceiro, e a bagatela imprópria trata da desnecessidade da pena."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2017",
+      "cargo": "Analista - Área Processual (DPE RS)",
+      "tipo": "me",
+      "enunciado": "O que nos parece é que as duas dimensões do bem jurídico-penal ― a valorativa e a pragmática ― apresentam áreas de intensa interpenetração, o que origina a tendencial convergência entre elevada dignidade penal e necessidade de tutela penal, assim como, inversamente, entre reduzida dignidade penal e desnecessidade de tutela penal.\n(CUNHA, Maria da Conceição Ferreira da. Constituição e crime: uma perspectiva da criminalização e da descriminalização. Porto: Universidade Católica Portuguesa Editora, 1995, p. 424)\nNesse tópico, o tema central do raciocínio da jurista portuguesa radica primacialmente no campo da ideia constitucional de",
+      "alternativas": [
+        "A) individualização",
+        "B) dignidade humana.",
+        "C) irretroatividade",
+        "D) proporcionalidade",
+        "E) publicidade"
+      ],
+      "gabarito": "D",
+      "comentario": "O texto relaciona o valor do bem jurídico com a necessidade e a intensidade da tutela penal, o que é a lógica da proporcionalidade. Quanto mais relevante o bem, mais justificada a resposta penal firme."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2017",
+      "cargo": "Defensor Público (DPE PR)",
+      "tipo": "me",
+      "enunciado": "O princípio da intervenção mínima no Direito Penal encontra reflexo",
+      "alternativas": [
+        "A) no princípio da fragmentariedade e na teoria da imputação objetiva.",
+        "B) no princípio da subsidiariedade e na teoria da imputação objetiva.",
+        "C) nos princípios da subsidiariedade e da fragmentariedade.",
+        "D) no princípio da fragmentariedade e na proposta funcionalista sistêmica.",
+        "E) na teoria da imputação objetiva e na proposta funcionalista sistêmica."
+      ],
+      "gabarito": "C",
+      "comentario": "A intervenção mínima se desdobra em fragmentariedade e subsidiariedade. As alternativas que incluem imputação objetiva ou funcionalismo sistêmico misturam teorias da tipicidade ou da função da pena."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2015",
+      "cargo": "Juiz Estadual (TJ SC)",
+      "tipo": "me",
+      "enunciado": "A afirmação de que o Direito Penal não constitui um sistema exaustivo de proteção de bens jurídicos, de sorte a abranger todos os bens que constituem o universo de bens do indivíduo, mas representa um sistema descontínuo de seleção de ilícitos decorrentes da necessidade de criminalizá-los ante a indispensabilidade da proteção jurídico-penal, amolda-se, mais exatamente,",
+      "alternativas": [
+        "A) ao conceito estrito de reserva legal aplicado ao significado de taxatividade da descrição dos modelos incriminadores.",
+        "B) à descrição do princípio da fragmentariedade do Direito Penal que é corolário do princípio da intervenção mínima e da reserva legal",
+        "C) à descrição do princípio da culpabilidade como fenômeno social",
+        "D) ao conteúdo jurídico do princípio de humanidade relacionado ao conceito de Justiça distributiva.",
+        "E) à descrição do princípio da insignificância em sua relativização na busca de mínima proporcionalidade entre gravidade da conduta e cominação de sanção."
+      ],
+      "gabarito": "B",
+      "comentario": "“Sistema descontínuo”, que não protege todos os bens, é a imagem do Direito Penal como fragmento do ordenamento. Por isso a resposta é a fragmentariedade, desdobramento da intervenção mínima."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2015",
+      "cargo": "Defensor Público (DPE MA)",
+      "tipo": "me",
+      "enunciado": "A proscrição de penas cruéis e infamantes, a proibição de tortura e maus-tratos nos interrogatórios policiais e a obrigação imposta ao Estado de dotar sua infraestrutura carcerária de meios e recursos que impeçam a degradação e a dessocialização dos condenados são desdobramentos do princípio da",
+      "alternativas": [
+        "A) proporcionalidade.",
+        "B) intervenção mínima do Estado.",
+        "C) fragmentariedade do Direito Penal.",
+        "D) humanidade.",
+        "E) adequação social."
+      ],
+      "gabarito": "D",
+      "comentario": "A humanidade vai além do rol de penas vedadas: alcança todo o sistema penal, inclusive o tratamento do investigado e as condições do cárcere."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2013",
+      "cargo": "Analista Judiciário - Área Judiciária (TRF 3ª Região)",
+      "tipo": "me",
+      "enunciado": "Dentre as ideias estruturantes ou princípios abaixo, todos especialmente importantes ao direito penal brasileiro, NÃO tem expressa e literal disposição constitucional o da",
+      "alternativas": [
+        "A) legalidade.",
+        "B) proporcionalidade.",
+        "C) individualização.",
+        "D) pessoalidade.",
+        "E) dignidade humana."
+      ],
+      "gabarito": "B",
+      "comentario": "A proporcionalidade é implícita. Legalidade (art. 5º, XXXIX), individualização (XLVI), pessoalidade (XLV) e dignidade humana (art. 1º, III) têm previsão expressa."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2014",
+      "cargo": "Defensor Público (DPE PB)",
+      "tipo": "me",
+      "enunciado": "\"A terrível humilhação por que passam familiares de presos ao visitarem seus parentes encarcerados consiste na obrigação de ficarem nus, de agacharem diante de espelhos e mostrarem seus órgãos genitais para agentes públicos. A maioria que sofre esses procedimentos é de mães, esposas e filhos de presos. Até mesmo idosos, crianças e bebês são submetidos ao vexame. É princípio de direito penal que a pena não ultrapasse a pessoa do condenado\". (DIAS, José Carlos. \"O fim das revistas vexatórias\". In: Folha de São Paulo. São Paulo: 25 de julho de 2014, 1º caderno, seção Tendências e Debates, p. A-3)\nAlém da ideia de dignidade humana, por esse trecho o inconformismo do autor, recentemente publicado na imprensa brasileira, sustenta-se mais diretamente também no postulado constitucional da",
+      "alternativas": [
+        "A) individualização.",
+        "B) fragmentariedade.",
+        "C) pessoalidade.",
+        "D) presunção de inocência.",
+        "E) legalidade."
+      ],
+      "gabarito": "C",
+      "comentario": "O próprio texto termina dizendo que a pena não pode ultrapassar a pessoa do condenado, o que é a pessoalidade (intranscendência). A revista vexatória impõe aos familiares um sofrimento ligado à pena."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2010",
+      "cargo": "Defensor Público (DPE SP)",
+      "tipo": "me",
+      "enunciado": "O postulado da fragmentariedade em matéria penal relativiza",
+      "alternativas": [
+        "A) a proporcionalidade entre o fato praticado e a consequência jurídica.",
+        "B) a dignidade humana como limite material à atividade punitiva do Estado.",
+        "C) o concurso entre causas de aumento e diminuição de penas.",
+        "D) a função de proteção dos bens jurídicos atribuída à lei penal.",
+        "E) o caráter estritamente pessoal que decorre da norma penal."
+      ],
+      "gabarito": "D",
+      "comentario": "Como só os bens mais relevantes são tutelados penalmente, a fragmentariedade relativiza a ideia de que a lei penal protegeria todos os bens jurídicos."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2012",
+      "cargo": "Analista Judiciário - Execução de Mandados (TRF 5ª Região)",
+      "tipo": "me",
+      "enunciado": "O princípio, segundo o qual se afirma que o Direito Penal não é o único controle social formal dotado de recursos coativos, embora seja o que disponha dos instrumentos mais enérgicos, é reconhecido pela doutrina como princípio da",
+      "alternativas": [
+        "A) lesividade.",
+        "B) intervenção mínima.",
+        "C) fragmentariedade.",
+        "D) subsidiariedade.",
+        "E) proporcionalidade."
+      ],
+      "gabarito": "D",
+      "comentario": "Se há outros controles sociais e o Penal é o mais enérgico, ele deve ficar para quando os demais falharem: é a subsidiariedade."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2010",
+      "cargo": "Juiz Substituto (TJ MS)",
+      "tipo": "me",
+      "enunciado": "O princípio de intervenção mínima do Direito Penal encontra expressão",
+      "alternativas": [
+        "A) nos princípios da fragmentariedade e da subsidiariedade.",
+        "B) na teoria da imputação objetiva e no princípio da fragmentariedade.",
+        "C) no princípio da fragmentariedade e na proposta funcionalista.",
+        "D) na teoria da imputação objetiva e no princípio da subsidiariedade.",
+        "E) no princípio da subsidiariedade e na proposta funcionalista."
+      ],
+      "gabarito": "A",
+      "comentario": "Mesma lógica da questão da DPE PR: intervenção mínima = fragmentariedade + subsidiariedade. Imputação objetiva e funcionalismo não são expressões dela."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Oficial Administrativo (PC SP)",
+      "tipo": "me",
+      "enunciado": "No direito brasileiro, é vedada a pena de",
+      "alternativas": [
+        "A) suspensão ou interdição de direitos.",
+        "B) perda de bens.",
+        "C) trabalhos forçados.",
+        "D) privação da liberdade.",
+        "E) restrição da liberdade."
+      ],
+      "gabarito": "C",
+      "comentario": "Trabalhos forçados estão vedados pelo art. 5º, XLVII, c. As demais alternativas são penas expressamente admitidas pelo inciso XLVI."
+    },
+    {
+      "banca": "Fundação Universa",
+      "ano": "2013",
+      "cargo": "Soldado - Músicos (PM DF)",
+      "tipo": "me",
+      "enunciado": "Sentença penal condenatória determinou a aplicação da sanção de pena privativa de liberdade ao réu e a decretação do perdimento de bens que, nos termos da lei, acabaram por afetar seus familiares, exatamente no montante do patrimônio transferido pelo réu.\nConsiderando essa situação hipotética e os princípios constitucionais que regem o Direito Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A imposição da pena privativa de liberdade ao réu e não a seus familiares, que não praticaram crime, corresponde à aplicação integral do princípio constitucional da individualização da pena.",
+        "B) A imposição do perdimento de bens aos familiares do condenado acabou por não observar o princípio constitucional da personalidade ou responsabilidade pessoal.",
+        "C) A extensão dos efeitos da condenação, com a decretação do perdimento de bens, afetando os familiares do condenado não poderia ocorrer, em virtude da necessidade de se observar o princípio constitucional da legalidade estrita.",
+        "D) O fato de a pena privativa de liberdade ter atingido apenas a pessoa do condenado com extensão, aos familiares, da obrigação de reparar o dano, atende integralmente o que prescreve o princípio constitucional da personalidade ou responsabilidade pessoal.",
+        "E) O princípio da personalidade ou da responsabilidade pessoal é um princípio implícito na Constituição Federal vigente."
+      ],
+      "gabarito": "D",
+      "comentario": "A pena fica restrita ao condenado, e o art. 5º, XLV, autoriza estender aos sucessores a reparação do dano e o perdimento de bens até o patrimônio transferido. O princípio é expresso, o que derruba a alternativa E."
+    },
+    {
+      "banca": "FUNCAB",
+      "ano": "2013",
+      "cargo": "Investigador (PJC MT)",
+      "tipo": "me",
+      "enunciado": "O princípio da fragmentariedade do Direito Penal significa:",
+      "alternativas": [
+        "A) que, uma vez escolhidos aqueles bens fundamentais, comprovada a lesividade e a inadequação das condutas que os ofendem, esses bens passarão a fazer parte de uma pequena parcela que é protegida pelo Direito Penal.",
+        "B) que o legislador valora as condutas, cominando-lhes penas que variam de acordo com a importância do bem a ser tutelado.",
+        "C) que apesar de uma conduta se subsumir ao modelo legal não será considerada típica se for socialmente adequada ou reconhecida, isto é, se estiver de acordo com a ordem social da vida historicamente condicionada.",
+        "D) que as proibições penais somente se justificam quando se referem a condutas que afetem gravemente direitos de terceiros.",
+        "E) que a lei é a única fonte do Direito Penal quando se quer proibir ou impor condutas sob a ameaça de sanção."
+      ],
+      "gabarito": "A",
+      "comentario": "A fragmentariedade seleciona uma pequena parcela de bens fundamentais para proteção penal. B descreve a proporcionalidade, C a adequação social, D a ofensividade/alteridade e E a legalidade."
+    },
+    {
+      "banca": "UDESC",
+      "ano": "2010",
+      "cargo": "Advogado (UDESC)",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta.",
+      "alternativas": [
+        "A) O princípio da humanidade das penas está consagrado na Constituição Federal.",
+        "B) O princípio da aplicação da lei mais benéfica não é utilizado pelo direito penal.",
+        "C) O princípio da intervenção mínima não se confunde com o principio da ultima ratio.",
+        "D) Por força do princípio da insignificância não são punidos os crimes de menor potencial ofensivo.",
+        "E) A existência de crimes funcionais ofende o princípio da igualdade."
+      ],
+      "gabarito": "A",
+      "comentario": "A humanidade está no art. 5º, XLVII. A lei mais benéfica retroage (XL); intervenção mínima e ultima ratio são sinônimos; menor potencial ofensivo não se confunde com insignificância; e crimes funcionais tratam de modo diverso situações diversas, sem ferir a isonomia."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2008",
+      "cargo": "Oficial de Polícia Civil (PC RJ)",
+      "tipo": "me",
+      "enunciado": "Em matéria de princípios constitucionais de Direito Penal, é correto afirmar que:",
+      "alternativas": [
+        "A) a lei penal não retroagirá mesmo que seja para beneficiar o réu.",
+        "B) a prática de racismo não é considerada crime, salvo se a vítima for detentor de função pública.",
+        "C) os presos têm assegurado o respeito à sua integridade física, mas não à integridade moral.",
+        "D) a Constituição não autoriza a criação de penas de trabalhos forçados.",
+        "E) as penas privativas de liberdade poderão ser impostas aos sucessores do condenado."
+      ],
+      "gabarito": "D",
+      "comentario": "Trabalhos forçados são vedados (art. 5º, XLVII, c). A lei benéfica retroage (XL), o racismo é crime contra qualquer pessoa (XLII), a integridade moral do preso é protegida (XLIX) e a pena não passa aos sucessores (XLV)."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Acerca dos princípios básicos do direito penal brasileiro, assinale a opção correta.",
+      "alternativas": [
+        "A) O princípio da fragmentariedade ou o caráter fragmentário do direito penal quer dizer que a pessoa cometerá o crime se sua conduta coincidir com qualquer verbo da descrição desse crime, ou seja, com qualquer fragmento de seu tipo penal.",
+        "B) O princípio da anterioridade, no direito penal, informa que ninguém será punido sem lei anterior que defina a conduta como crime e que a pena também deve ser prevista previamente, ou seja, a lei nunca poderá retroagir.",
+        "C) É possível que uma lei penal mais benigna alcance condutas anteriores à sua vigência, seja para possibilitar a aplicação de pena menos severa, seja para contemplar situação em que a conduta tipificada passe a não mais ser crime.",
+        "D) O princípio da insignificância no direito penal dispõe que nenhuma vida humana será considerada insignificante, sendo que todas deverão ser protegidas.",
+        "E) O princípio da ultima ratio ou da intervenção mínima do direito penal significa que a pessoa só cometerá um crime se a pessoa a ser prejudicada por esse crime o permitir."
+      ],
+      "gabarito": "C",
+      "comentario": "A lei penal mais benéfica retroage (art. 5º, XL, da CF e art. 2º do CP): vale tanto para a abolitio criminis quanto para a novatio legis in mellius. A) Fragmentariedade significa que o direito penal protege apenas fragmentos dos bens jurídicos, os mais relevantes; o que a alternativa descreve é a tipicidade. B) A anterioridade exige lei prévia, mas a retroatividade benéfica é exceção. D) A insignificância afasta a tipicidade material de lesões mínimas ao bem jurídico, nada tendo a ver com a vida. E) A intervenção mínima faz do direito penal o último recurso; não depende do consentimento da vítima."
+    }
+  ],
+  "lei": []
+}

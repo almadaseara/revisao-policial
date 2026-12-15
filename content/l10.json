@@ -1,0 +1,268 @@
+{
+  "id": "l10",
+  "titulo": "Lei 9.296/1996: interceptação telefônica e captação ambiental",
+  "resumo": [
+    {
+      "titulo": "A. Base constitucional, alcance e conceitos",
+      "texto": [
+        "O art. 5º, XII, da Constituição protege o sigilo das comunicações e admite a quebra do sigilo das **comunicações telefônicas** só por **ordem judicial**, nas hipóteses e na forma que a lei estabelecer, **para fins de investigação criminal ou instrução processual penal**. A Lei 9.296/1996 é essa lei. Por isso a interceptação nunca serve a processo civil ou administrativo como finalidade original.",
+        "A lei também se aplica à interceptação do **fluxo de comunicações em sistemas de informática e telemática** (art. 1º, parágrafo único): e-mails, mensagens e dados em trânsito. Atenção: dados já **armazenados** (como conversas guardadas no celular apreendido) não são interceptação; o acesso a eles também depende de autorização judicial, mas por outro fundamento (proteção da intimidade).",
+        "Conceitos que a banca adora: **interceptação em sentido estrito** é a captação por um **terceiro** sem o conhecimento de nenhum dos interlocutores; **escuta** é a captação por terceiro com o **conhecimento de um** dos interlocutores; **gravação** (clandestina) é feita **por um dos próprios interlocutores**. Só a interceptação em sentido estrito segue o regime da Lei 9.296.",
+        "A competência para decretar é do **juiz competente da ação principal**, e o procedimento corre **sob segredo de justiça**. Há **reserva de jurisdição**: delegado, MP ou CPI não podem decretar interceptação."
+      ],
+      "lei": "Art. 1º A interceptação de comunicações telefônicas, de qualquer natureza, para prova em investigação criminal e em instrução processual penal, observará o disposto nesta Lei e dependerá de ordem do juiz competente da ação principal, sob segredo de justiça.\nParágrafo único. O disposto nesta Lei aplica-se à interceptação do fluxo de comunicações em sistemas de informática e telemática.",
+      "itens": [
+        "Finalidade: prova em [[investigação criminal]] ou instrução processual penal.",
+        "Quem decreta: o [[juiz competente da ação principal]], sob segredo de justiça.",
+        "Também vale para o fluxo de comunicações em [[informática e telemática]].",
+        "Interceptação: terceiro, sem ciência de [[nenhum]] interlocutor.",
+        "Escuta: terceiro, com ciência de [[um]] dos interlocutores.",
+        "Gravação: feita por um dos próprios interlocutores.",
+        "CPI e delegado não decretam interceptação (reserva de jurisdição)."
+      ],
+      "exemplo": "A vítima de extorsão permite que a polícia ouça, por extensão, a ligação que receberá do extorsionário. Como um dos interlocutores sabe, é escuta telefônica, não interceptação em sentido estrito.",
+      "juris": [
+        {"t": "STJ, RHC 51.531/RO (2016): é ilícita a prova obtida pelo acesso, sem autorização judicial, às conversas de WhatsApp armazenadas no celular apreendido no flagrante.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+      ],
+      "atencao": "Dados armazenados no celular não são fluxo de comunicação. A banca tenta dizer que o acesso a eles dispensa ordem judicial por não ser interceptação: errado, a jurisprudência exige autorização."
+    },
+    {
+      "titulo": "B. Hipóteses em que a interceptação não é admitida (art. 2º)",
+      "texto": [
+        "O art. 2º é redigido em negativa: não se admite a interceptação se ocorrer **qualquer** destas hipóteses: I) não houver **indícios razoáveis de autoria ou participação**; II) a prova puder ser feita **por outros meios disponíveis** (subsidiariedade); III) o fato for punido, **no máximo, com detenção**. Lendo pelo lado positivo: exige indícios, imprescindibilidade e crime punido com **reclusão**.",
+        "O parágrafo único exige que a situação investigada seja descrita com clareza, com **indicação e qualificação dos investigados**, salvo impossibilidade manifesta e justificada. Isso afasta a chamada interceptação de prospecção, genérica, para ver o que aparece.",
+        "O STF mitigou o inciso III: interceptação lícita, decretada para crime de reclusão, pode servir de prova para **crimes conexos punidos com detenção** (HC 83.515). A doutrina e os tribunais também admitem o **encontro fortuito** de provas (serendipidade) de outros crimes ou de outras pessoas, desde que a interceptação original seja válida.",
+        "A prova colhida pode ser usada como **prova emprestada** em processo administrativo disciplinar, desde que autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa (STJ, Súmula 591)."
+      ],
+      "lei": "Art. 2º Não será admitida a interceptação de comunicações telefônicas quando ocorrer qualquer das seguintes hipóteses:\nI - não houver indícios razoáveis da autoria ou participação em infração penal;\nII - a prova puder ser feita por outros meios disponíveis;\nIII - o fato investigado constituir infração penal punida, no máximo, com pena de detenção.\nParágrafo único. Em qualquer hipótese deve ser descrita com clareza a situação objeto da investigação, inclusive com a indicação e qualificação dos investigados, salvo impossibilidade manifesta, devidamente justificada.",
+      "itens": [
+        "Sem [[indícios razoáveis]] de autoria ou participação: não cabe.",
+        "Prova possível por [[outros meios]]: não cabe (subsidiariedade).",
+        "Crime punido, no máximo, com [[detenção]]: não cabe.",
+        "Contravenção penal nunca admite interceptação (não é punida com reclusão).",
+        "Exige descrição clara do fato e [[qualificação dos investigados]], salvo impossibilidade justificada.",
+        "Crime conexo de detenção descoberto em interceptação lícita: a prova [[pode ser usada]] (STF, HC 83.515).",
+        "Prova emprestada para PAD: permitida com autorização judicial e contraditório (STJ, Súmula 591)."
+      ],
+      "exemplo": "O delegado investiga ameaça (detenção de 1 a 6 meses) e pede interceptação do suspeito. O pedido deve ser negado pelo art. 2º, III. Se, porém, a interceptação tivesse sido autorizada para tráfico e revelasse a ameaça conexa, a prova poderia ser usada.",
+      "juris": [
+        {"t": "STF, HC 83.515/RS (2004): provas obtidas em interceptação lícita podem subsidiar denúncia por crimes punidos com detenção, desde que conexos aos que justificaram a medida.", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"},
+        {"t": "STJ, Súmula 591: é permitida a prova emprestada no processo administrativo disciplinar, desde que devidamente autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+      ],
+      "atencao": "O inciso III fala em pena de detenção como máximo. Crime com pena de reclusão de qualquer quantidade admite, preenchidos os outros requisitos. Não confunda com a captação ambiental, que exige pena máxima superior a 4 anos."
+    },
+    {
+      "titulo": "C. Legitimidade, pedido e decisão (arts. 3º a 5º)",
+      "texto": [
+        "O juiz pode determinar a interceptação **de ofício** ou a requerimento da **autoridade policial** (só **na investigação criminal**) ou do **Ministério Público** (na investigação **e** na instrução processual penal). A atuação de ofício é criticada à luz do sistema acusatório (CPP, art. 3º-A), mas o texto da lei continua prevendo; em prova objetiva, siga a letra da lei, salvo se a questão pedir o entendimento doutrinário.",
+        "O pedido deve demonstrar que a interceptação é **necessária** à apuração da infração e indicar os **meios** a empregar (art. 4º). **Excepcionalmente**, pode ser **verbal**, desde que presentes os pressupostos, mas a concessão fica condicionada à **redução a termo**. O juiz decide em **no máximo 24 horas**.",
+        "A decisão deve ser **fundamentada, sob pena de nulidade**, indicando a forma de execução. O prazo da diligência é de **15 dias, renovável por igual tempo** se comprovada a indispensabilidade do meio de prova (art. 5º).",
+        "Sobre renovações, o STF fixou (Tema 661) que são **lícitas as sucessivas renovações**, desde que cada decisão seja motivada com base em elementos concretos, ainda que de forma sucinta; motivações padronizadas ou genéricas são ilegais. O STJ conta os 15 dias a partir do **início efetivo** da interceptação, não da data da decisão."
+      ],
+      "lei": "Art. 3º A interceptação das comunicações telefônicas poderá ser determinada pelo juiz, de ofício ou a requerimento:\nI - da autoridade policial, na investigação criminal;\nII - do representante do Ministério Público, na investigação criminal e na instrução processual penal.\nArt. 4º O pedido de interceptação de comunicação telefônica conterá a demonstração de que a sua realização é necessária à apuração de infração penal, com indicação dos meios a serem empregados.\n§ 1º Excepcionalmente, o juiz poderá admitir que o pedido seja formulado verbalmente, desde que estejam presentes os pressupostos que autorizem a interceptação, caso em que a concessão será condicionada à sua redução a termo.\n§ 2º O juiz, no prazo máximo de vinte e quatro horas, decidirá sobre o pedido.\nArt. 5º A decisão será fundamentada, sob pena de nulidade, indicando também a forma de execução da diligência, que não poderá exceder o prazo de quinze dias, renovável por igual tempo uma vez comprovada a indispensabilidade do meio de prova.",
+      "itens": [
+        "Autoridade policial requer [[só na investigação]].",
+        "MP requer na investigação e na [[instrução processual]].",
+        "O texto legal admite decretação [[de ofício]] pelo juiz.",
+        "Pedido verbal: excepcional, com [[redução a termo]].",
+        "Prazo para o juiz decidir: [[24 horas]].",
+        "Decisão sem fundamentação: [[nulidade]].",
+        "Prazo da diligência: [[15 dias]], renovável por igual tempo.",
+        "Renovações sucessivas: lícitas, se cada uma for fundamentada (STF, Tema 661)."
+      ],
+      "exemplo": "Já iniciada a ação penal por tráfico, o delegado representa por interceptação de um corréu. Pela letra do art. 3º, I, a autoridade policial só pode requerer na investigação; na instrução, quem pode pedir é o MP.",
+      "juris": [
+        {"t": "STF, RE 625.263 (Tema 661 da repercussão geral, 2022): são lícitas as sucessivas renovações de interceptação telefônica, desde que, verificados os requisitos do art. 2º da Lei 9.296 e demonstrada a necessidade diante de elementos concretos e da complexidade da investigação, a decisão inicial e as prorrogações sejam motivadas, ainda que sucintamente; são ilegais motivações padronizadas ou modelos genéricos.", "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/", "status": "vigente"}
+      ],
+      "atencao": "A lei fala em renovação por igual tempo, e a banca pode dizer que só cabe uma renovação. A jurisprudência admite várias, cada uma fundamentada. Outro erro comum: dizer que o delegado pode pedir durante o processo."
+    },
+    {
+      "titulo": "D. Execução, sigilo e inutilização (arts. 6º a 9º)",
+      "texto": [
+        "Deferido o pedido, a **autoridade policial conduz** os procedimentos e **dá ciência ao MP**, que pode acompanhar (art. 6º). Se houver gravação, determina-se a **transcrição**. Ao final, a polícia encaminha ao juiz o resultado com **auto circunstanciado**, que resume as operações. Para isso, pode **requisitar serviços e técnicos especializados às concessionárias** de serviço público (art. 7º).",
+        "A interceptação corre em **autos apartados**, apensados ao inquérito ou ao processo, preservando o sigilo das diligências, gravações e transcrições (art. 8º). O sigilo vale durante a diligência; concluída, a defesa tem direito de acesso ao material para exercer o contraditório (contraditório diferido).",
+        "A jurisprudência não exige **transcrição integral** das conversas nem perícia oficial na degravação, desde que a defesa tenha acesso a **todo o material** gravado. Também se admite que o investigado se recuse a fornecer padrões de voz para perícia (ninguém é obrigado a produzir prova contra si).",
+        "A gravação que **não interessar à prova** será **inutilizada por decisão judicial**, durante o inquérito, a instrução ou depois dela, a requerimento do MP ou da parte interessada. O incidente é **assistido pelo MP**, facultada a presença do acusado ou de seu representante (art. 9º)."
+      ],
+      "lei": "Art. 6º Deferido o pedido, a autoridade policial conduzirá os procedimentos de interceptação, dando ciência ao Ministério Público, que poderá acompanhar a sua realização.\n§ 1º No caso de a diligência possibilitar a gravação da comunicação interceptada, será determinada a sua transcrição.\n§ 2º Cumprida a diligência, a autoridade policial encaminhará o resultado da interceptação ao juiz, acompanhado de auto circunstanciado, que deverá conter o resumo das operações realizadas.\nArt. 8º A interceptação de comunicação telefônica, de qualquer natureza, ocorrerá em autos apartados, apensados aos autos do inquérito policial ou do processo criminal, preservando-se o sigilo das diligências, gravações e transcrições respectivas.\nArt. 9º A gravação que não interessar à prova será inutilizada por decisão judicial, durante o inquérito, a instrução processual ou após esta, em virtude de requerimento do Ministério Público ou da parte interessada.\nParágrafo único. O incidente de inutilização será assistido pelo Ministério Público, sendo facultada a presença do acusado ou de seu representante legal.",
+      "itens": [
+        "Quem conduz a interceptação: a [[autoridade policial]], com ciência ao MP.",
+        "Ao fim: resultado ao juiz com [[auto circunstanciado]].",
+        "A polícia pode requisitar serviços e técnicos às [[concessionárias]] (art. 7º).",
+        "Tramitação: [[autos apartados]], apensados, com sigilo.",
+        "Não se exige transcrição integral, desde que a defesa acesse todo o material.",
+        "Gravação inútil à prova: inutilizada por [[decisão judicial]].",
+        "Incidente de inutilização: assistido pelo MP, facultada a presença do acusado."
+      ],
+      "exemplo": "Na interceptação de um traficante, gravam-se conversas íntimas dele com a esposa, sem relação com o crime. A defesa requer a inutilização; o juiz decide, com assistência do MP, e a gravação é destruída.",
+      "juris": [
+        {"t": "STJ, Informativo 696 (segundo o material do aluno): é ilegal a quebra do sigilo telefônico mediante habilitação de chip da autoridade policial em substituição ao do investigado titular da linha. Confira o julgado.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+      ],
+      "atencao": "Quem conduz é a polícia, não o MP; o MP é cientificado e pode acompanhar. E a inutilização é sempre por decisão do juiz, nunca por ato do delegado."
+    },
+    {
+      "titulo": "E. Captação ambiental (art. 8º-A, Pacote Anticrime)",
+      "texto": [
+        "A Lei 13.964/2019 incluiu a **captação ambiental de sinais eletromagnéticos, ópticos ou acústicos**: escutas e câmeras instaladas no ambiente. Depende de autorização do **juiz**, a **requerimento** da autoridade policial ou do MP (o artigo não prevê atuação de ofício).",
+        "Requisitos: I) a prova **não puder ser feita por outros meios disponíveis e igualmente eficazes**; e II) houver elementos probatórios razoáveis de autoria e participação em infrações com **pena máxima superior a 4 anos** ou em infrações penais **conexas**. O requerimento descreve circunstanciadamente o **local e a forma de instalação** do dispositivo.",
+        "A instalação pode ser feita, quando necessária, por **operação policial disfarçada** ou no **período noturno**, **exceto na casa** (CF, art. 5º, XI). O prazo é de **15 dias**, renovável por decisão judicial por iguais períodos, se comprovada a indispensabilidade **e** houver atividade criminal **permanente, habitual ou continuada**.",
+        "A captação feita **por um dos interlocutores**, sem prévio conhecimento da polícia ou do MP, pode ser usada **em matéria de defesa**, demonstrada a integridade da gravação (§ 4º). Aplicam-se subsidiariamente as regras da interceptação telefônica e telemática (§ 5º). Fora desse dispositivo, o STF já reconheceu, em repercussão geral, que é lícita a gravação ambiental feita por um interlocutor sem o conhecimento do outro (Tema 237)."
+      ],
+      "lei": "Art. 8º-A. Para investigação ou instrução criminal, poderá ser autorizada pelo juiz, a requerimento da autoridade policial ou do Ministério Público, a captação ambiental de sinais eletromagnéticos, ópticos ou acústicos, quando:\nI - a prova não puder ser feita por outros meios disponíveis e igualmente eficazes; e\nII - houver elementos probatórios razoáveis de autoria e participação em infrações criminais cujas penas máximas sejam superiores a 4 (quatro) anos ou em infrações penais conexas.\n§ 1º O requerimento deverá descrever circunstanciadamente o local e a forma de instalação do dispositivo de captação ambiental.\n§ 2º A instalação do dispositivo de captação ambiental poderá ser realizada, quando necessária, por meio de operação policial disfarçada ou no período noturno, exceto na casa, nos termos do inciso XI do caput do art. 5º da Constituição Federal.\n§ 3º A captação ambiental não poderá exceder o prazo de 15 (quinze) dias, renovável por decisão judicial por iguais períodos, se comprovada a indispensabilidade do meio de prova e quando presente atividade criminal permanente, habitual ou continuada.",
+      "itens": [
+        "Captação ambiental: só a [[requerimento]] da polícia ou do MP.",
+        "Crimes com pena máxima [[superior a 4 anos]] ou conexos.",
+        "Requerimento descreve o [[local e a forma de instalação]].",
+        "Instalação por operação disfarçada ou à noite, [[exceto na casa]].",
+        "Prazo: 15 dias, renovável se houver atividade criminal [[permanente, habitual ou continuada]].",
+        "Gravação por interlocutor sem conhecimento da polícia: usada [[em matéria de defesa]].",
+        "Regras da interceptação aplicam-se subsidiariamente."
+      ],
+      "exemplo": "Para apurar organização criminosa que se reúne num galpão comercial, o delegado requer a instalação de microfones. O juiz pode autorizar a instalação à noite, por ser local que não é casa. Se o ponto de encontro fosse a residência do líder, a instalação noturna estaria vedada.",
+      "juris": [
+        {"t": "STF, RE 583.937 (Tema 237 da repercussão geral, 2009): é lícita a prova consistente em gravação ambiental realizada por um dos interlocutores sem conhecimento do outro.", "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/", "status": "vigente"}
+      ],
+      "atencao": "Interceptação exige reclusão; captação ambiental exige pena máxima superior a 4 anos. A banca troca os critérios. E a instalação noturna é proibida justamente na casa."
+    },
+    {
+      "titulo": "F. Crimes (arts. 10 e 10-A)",
+      "texto": [
+        "O **art. 10** pune quem **realiza interceptação** de comunicações telefônicas, de informática ou telemática, **promove escuta ambiental** ou **quebra segredo da Justiça**, **sem autorização judicial ou com objetivos não autorizados em lei**: **reclusão de 2 a 4 anos e multa**. Incorre na mesma pena a **autoridade judicial** que determina a execução da conduta com objetivo não autorizado em lei (parágrafo único, redação da Lei 13.869/2019).",
+        "O **art. 10-A** pune quem **realiza captação ambiental** para investigação ou instrução criminal **sem autorização judicial, quando esta for exigida**: **reclusão de 2 a 4 anos e multa**. **Não há crime** se a captação é realizada **por um dos interlocutores** (§ 1º).",
+        "A pena do art. 10-A é aplicada **em dobro** ao funcionário público que **descumprir determinação de sigilo** das investigações que envolvam a captação ambiental ou **revelar o conteúdo das gravações** enquanto mantido o sigilo judicial (§ 2º).",
+        "Interceptação feita sem prévia autorização judicial é prova ilícita, e o vício não se convalida pela concordância posterior de um dos interlocutores em tratá-la como escuta (STJ, HC 161.053, conforme o material do aluno)."
+      ],
+      "lei": "Art. 10. Constitui crime realizar interceptação de comunicações telefônicas, de informática ou telemática, promover escuta ambiental ou quebrar segredo da Justiça, sem autorização judicial ou com objetivos não autorizados em lei:\nPena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.\nParágrafo único. Incorre na mesma pena a autoridade judicial que determina a execução de conduta prevista no caput deste artigo com objetivo não autorizado em lei.\nArt. 10-A. Realizar captação ambiental de sinais eletromagnéticos, ópticos ou acústicos para investigação ou instrução criminal sem autorização judicial, quando esta for exigida:\nPena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.\n§ 1º Não há crime se a captação é realizada por um dos interlocutores.\n§ 2º A pena será aplicada em dobro ao funcionário público que descumprir determinação de sigilo das investigações que envolvam a captação ambiental ou revelar o conteúdo das gravações enquanto mantido o sigilo judicial.",
+      "itens": [
+        "Art. 10: interceptar, promover escuta ambiental ou quebrar [[segredo da Justiça]] sem autorização.",
+        "Pena dos arts. 10 e 10-A: reclusão de [[2 a 4 anos]] e multa.",
+        "Juiz que determina com objetivo não autorizado: [[mesma pena]] do art. 10.",
+        "Captação ambiental por um dos interlocutores: [[não há crime]].",
+        "Funcionário que quebra o sigilo da captação ambiental: pena [[em dobro]].",
+        "Interceptação sem ordem judicial não se convalida pelo consentimento posterior."
+      ],
+      "exemplo": "Um investigador, sem ordem judicial, instala aparelho para ouvir as ligações do vizinho que ele suspeita de tráfico. Comete o crime do art. 10 (reclusão de 2 a 4 anos e multa), e a prova é ilícita.",
+      "juris": [
+        {"t": "STJ, HC 161.053/SP (segundo o material do aluno): é inválida a interceptação realizada sem prévia autorização judicial, ainda que haja consentimento posterior de um dos interlocutores para tratá-la como escuta. Confira o acórdão.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+      ],
+      "atencao": "O § 1º do art. 10-A (interlocutor não comete crime) é exclusivo da captação ambiental, mas a lógica vale para a gravação telefônica: ela não é interceptação e não é crime."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {"titulo": "Interceptação × escuta × gravação", "cor": "azul", "linhas": ["Interceptação: [[terceiro]], sem ciência de nenhum interlocutor", "Escuta: terceiro, com ciência de [[um]] interlocutor", "Gravação: feita por [[um dos interlocutores]]", "Só a interceptação em sentido estrito segue a Lei 9.296", "Gravação ambiental por interlocutor: lícita (STF, Tema 237)"], "caiEmProva": "Casos práticos pedindo para classificar a captação."},
+    {"titulo": "Art. 2º: quando NÃO cabe", "cor": "vermelho", "linhas": ["Sem [[indícios razoáveis]] de autoria ou participação", "Prova possível por [[outros meios]]", "Crime punido, no máximo, com [[detenção]]", "Basta uma hipótese para vedar", "Contravenção: nunca"], "caiEmProva": "Pedido de interceptação para crime de detenção, como ameaça."},
+    {"titulo": "Quem pede e quando", "cor": "verde", "linhas": ["Autoridade policial: só na [[investigação]]", "MP: investigação e [[instrução]]", "Juiz: de ofício, pelo texto legal", "Captação ambiental: só a requerimento da polícia ou do MP", "CPI e delegado não decretam"], "caiEmProva": "Delegado pedindo interceptação na fase judicial."},
+    {"titulo": "Números da interceptação", "cor": "laranja", "linhas": ["Decisão do juiz: em até [[24 horas]]", "Prazo da diligência: [[15 dias]]", "Renovação: por igual tempo, sucessivamente se fundamentada", "Contagem: do início efetivo da interceptação (STJ)", "Pena dos crimes: reclusão de 2 a 4 anos e multa"], "caiEmProva": "Confundir 15 dias com 30 ou dizer que só há uma renovação."},
+    {"titulo": "Interceptação × captação ambiental", "cor": "roxo", "linhas": ["Interceptação: crime punido com [[reclusão]]", "Captação: pena máxima [[superior a 4 anos]] ou conexas", "Ambas: 15 dias, renováveis", "Captação: renovação exige atividade permanente, habitual ou continuada", "Captação: instalação noturna, exceto na [[casa]]", "Captação: requerimento descreve local e forma de instalação"], "caiEmProva": "Trocar o critério de gravidade entre as duas medidas."},
+    {"titulo": "Procedimento de execução", "cor": "azul", "linhas": ["Conduz: [[autoridade policial]], com ciência ao MP", "Gravação: determina-se a transcrição", "Fim: resultado com [[auto circunstanciado]]", "Autos apartados, apensados, com sigilo", "Transcrição integral não obrigatória, com acesso da defesa a todo o material"], "caiEmProva": "Dizer que o MP conduz a interceptação."},
+    {"titulo": "Inutilização (art. 9º)", "cor": "verde", "linhas": ["Objeto: gravação que [[não interessar à prova]]", "Quem decide: o juiz", "Quem requer: MP ou parte interessada", "Quando: no inquérito, na instrução ou após", "Incidente assistido pelo MP; presença do acusado facultada"], "caiEmProva": "Inutilização determinada pelo delegado: errado."},
+    {"titulo": "Crimes dos arts. 10 e 10-A", "cor": "vermelho", "linhas": ["Art. 10: interceptar, escuta ambiental, quebrar segredo de Justiça", "Juiz com objetivo não autorizado: mesma pena", "Art. 10-A: captação ambiental sem autorização", "Interlocutor que capta: [[não há crime]]", "Funcionário que revela captação sigilosa: pena [[em dobro]]", "Penas: reclusão de 2 a 4 anos e multa"], "caiEmProva": "Afirmar que o interlocutor que grava comete o art. 10-A."}
+  ],
+  "prova": [
+    {"ponto": "Hipóteses de não cabimento (art. 2º)", "banca": "Ambas", "como": "Caso de crime punido com detenção ou de prova disponível por outro meio. Basta uma hipótese para vedar."},
+    {"ponto": "Legitimidade da autoridade policial", "banca": "Cebraspe", "como": "Dizem que o delegado pode requerer na instrução. Só na investigação."},
+    {"ponto": "Prazo de 15 dias e renovações", "banca": "Ambas", "como": "Afirmam que só cabe uma renovação ou que o prazo é de 30 dias."},
+    {"ponto": "Prazo de 24 horas para decidir", "banca": "AOCP", "como": "Alternativas com 48 horas ou 5 dias."},
+    {"ponto": "Pedido verbal", "banca": "Cebraspe", "como": "Dizem que é vedado. Cabe excepcionalmente, com redução a termo."},
+    {"ponto": "Conceitos de interceptação, escuta e gravação", "banca": "Ambas", "como": "Caso concreto para classificar; gravação por interlocutor é lícita."},
+    {"ponto": "Crime conexo de detenção", "banca": "Cebraspe", "como": "Afirmam que a prova é ilícita para o crime conexo de detenção. O STF admite (HC 83.515)."},
+    {"ponto": "Autos apartados e sigilo", "banca": "AOCP", "como": "Pedem onde corre a interceptação: autos apartados, apensados ao inquérito ou processo."},
+    {"ponto": "Inutilização de gravações", "banca": "Cebraspe", "como": "Atribuem a inutilização ao delegado ou ao MP. É decisão judicial."},
+    {"ponto": "Captação ambiental: requisitos", "banca": "Ambas", "como": "Trocam pena máxima superior a 4 anos por qualquer crime de reclusão."},
+    {"ponto": "Instalação na casa", "banca": "Cebraspe", "como": "Dizem que pode ser noturna em qualquer local. Na casa, não."},
+    {"ponto": "Crime do art. 10-A e o interlocutor", "banca": "Ambas", "como": "Afirmam que o interlocutor que capta sem autorização comete crime. O § 1º exclui."},
+    {"ponto": "Pena dos crimes", "banca": "AOCP", "como": "Pedem a pena dos arts. 10 e 10-A (reclusão de 2 a 4 anos e multa) e o dobro do § 2º do 10-A."},
+    {"ponto": "Prova emprestada", "banca": "Cebraspe", "como": "Uso da interceptação em PAD: permitido com autorização judicial e contraditório (Súmula 591 do STJ)."}
+  ],
+  "flash": [
+    {"f": "Para que finalidades a CF admite interceptação telefônica?", "v": "Só para investigação criminal ou instrução processual penal, por ordem judicial (CF, art. 5º, XII)."},
+    {"f": "Quem é o juiz competente para decretar a interceptação?", "v": "O juiz competente da ação principal, sob segredo de justiça (art. 1º)."},
+    {"f": "A Lei 9.296 alcança e-mails e mensagens em trânsito?", "v": "Sim. Aplica-se ao fluxo de comunicações em sistemas de informática e telemática (art. 1º, parágrafo único)."},
+    {"f": "Terceiro grava a ligação com o consentimento de um dos interlocutores. Como se chama?", "v": "Escuta telefônica."},
+    {"f": "Um dos interlocutores grava a própria conversa sem avisar o outro. É lícito?", "v": "Sim. É gravação clandestina, lícita segundo o STF (Tema 237), e não depende da Lei 9.296."},
+    {"f": "Três hipóteses em que a interceptação não é admitida.", "v": "Sem indícios razoáveis de autoria ou participação; prova possível por outros meios; fato punido, no máximo, com detenção (art. 2º)."},
+    {"f": "Cabe interceptação para apurar ameaça (detenção)?", "v": "Não. Crime punido, no máximo, com detenção (art. 2º, III)."},
+    {"f": "Cabe interceptação para apurar contravenção penal?", "v": "Não. Contravenção não é punida com reclusão."},
+    {"f": "Interceptação lícita para tráfico revela crime conexo de detenção. A prova vale?", "v": "Sim (STF, HC 83.515)."},
+    {"f": "O pedido de interceptação pode ser genérico, sem indicar os investigados?", "v": "Não. Deve descrever a situação e qualificar os investigados, salvo impossibilidade manifesta e justificada (art. 2º, parágrafo único)."},
+    {"f": "Em que fases a autoridade policial pode requerer a interceptação?", "v": "Só na investigação criminal (art. 3º, I)."},
+    {"f": "Em que fases o MP pode requerer a interceptação?", "v": "Na investigação e na instrução processual penal (art. 3º, II)."},
+    {"f": "O juiz pode decretar interceptação de ofício?", "v": "O texto do art. 3º permite. A doutrina critica com base no sistema acusatório (CPP, art. 3º-A)."},
+    {"f": "O pedido de interceptação pode ser verbal?", "v": "Excepcionalmente, presentes os pressupostos, com a concessão condicionada à redução a termo (art. 4º, § 1º)."},
+    {"f": "Prazo para o juiz decidir o pedido de interceptação.", "v": "No máximo 24 horas (art. 4º, § 2º)."},
+    {"f": "Decisão de interceptação sem fundamentação: consequência.", "v": "Nulidade (art. 5º)."},
+    {"f": "Prazo da interceptação e renovação.", "v": "15 dias, renovável por igual tempo se comprovada a indispensabilidade; o STF admite renovações sucessivas fundamentadas (Tema 661)."},
+    {"f": "Renovações com decisão padronizada, copiada de modelo: são válidas?", "v": "Não. O STF (Tema 661) considera ilegais as motivações padronizadas ou genéricas."},
+    {"f": "Quem conduz a interceptação e quem é cientificado?", "v": "A autoridade policial conduz e dá ciência ao MP, que pode acompanhar (art. 6º)."},
+    {"f": "Concluída a interceptação, o que a polícia envia ao juiz?", "v": "O resultado, com auto circunstanciado contendo o resumo das operações (art. 6º, § 2º)."},
+    {"f": "A interceptação corre em autos ___, apensados ao inquérito ou ao processo.", "v": "apartados (art. 8º)."},
+    {"f": "É obrigatória a transcrição integral das conversas interceptadas?", "v": "Não, segundo a jurisprudência, desde que a defesa tenha acesso a todo o material."},
+    {"f": "Quem determina a inutilização de gravação que não interessa à prova?", "v": "O juiz, a requerimento do MP ou da parte; o incidente é assistido pelo MP (art. 9º)."},
+    {"f": "Captação ambiental: qual a exigência de gravidade do crime?", "v": "Pena máxima superior a 4 anos, ou infrações penais conexas (art. 8º-A, II)."},
+    {"f": "A instalação do dispositivo de captação ambiental pode ser noturna?", "v": "Sim, por operação disfarçada ou no período noturno, exceto na casa (art. 8º-A, § 2º)."},
+    {"f": "Requisito específico para renovar a captação ambiental.", "v": "Indispensabilidade do meio de prova e atividade criminal permanente, habitual ou continuada (art. 8º-A, § 3º)."},
+    {"f": "Gravação ambiental feita pela vítima sem conhecimento da polícia: pode ser usada?", "v": "Sim, em matéria de defesa, demonstrada a integridade da gravação (art. 8º-A, § 4º)."},
+    {"f": "Pena do art. 10 da Lei 9.296.", "v": "Reclusão de 2 a 4 anos e multa; a mesma para o juiz que determina a conduta com objetivo não autorizado em lei."},
+    {"f": "Interlocutor faz captação ambiental sem autorização judicial: crime do art. 10-A?", "v": "Não. Não há crime se a captação é feita por um dos interlocutores (§ 1º)."},
+    {"f": "Servidor revela o conteúdo de captação ambiental sob sigilo judicial: pena.", "v": "A do art. 10-A (2 a 4 anos e multa) aplicada em dobro (§ 2º)."},
+    {"f": "Prova de interceptação pode ser usada em processo administrativo disciplinar?", "v": "Sim, como prova emprestada, autorizada pelo juízo competente e com contraditório e ampla defesa (STJ, Súmula 591)."},
+    {"f": "Polícia acessa o WhatsApp do celular apreendido sem autorização judicial: a prova vale?", "v": "Não. É ilícita (STJ, RHC 51.531)."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Não será admitida a interceptação de comunicações telefônicas quando o fato investigado constituir infração penal punida, no máximo, com pena de detenção.", "alternativas": [], "gabarito": "C", "comentario": "É o art. 2º, III, da Lei 9.296/1996. A interceptação pressupõe crime punido com reclusão."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante a instrução processual de ação penal por tráfico de drogas, o delegado de polícia pode representar ao juiz pela interceptação telefônica de corréu.", "alternativas": [], "gabarito": "E", "comentario": "A autoridade policial só requer interceptação na investigação criminal (art. 3º, I). Na instrução, a legitimidade é do MP (art. 3º, II), além da previsão legal de atuação de ofício do juiz."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O prazo da interceptação telefônica é de quinze dias, renovável por igual tempo, sendo admitidas renovações sucessivas, desde que cada decisão seja fundamentada em elementos concretos.", "alternativas": [], "gabarito": "C", "comentario": "Art. 5º e tese do STF no Tema 661: renovações sucessivas são lícitas se motivadas, ainda que de forma sucinta, vedados modelos genéricos."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O pedido de interceptação telefônica deve ser sempre escrito, sendo nulo o pedido formulado verbalmente.", "alternativas": [], "gabarito": "E", "comentario": "O art. 4º, § 1º, admite excepcionalmente o pedido verbal, presentes os pressupostos, com a concessão condicionada à redução a termo."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro gravou, sem o conhecimento do interlocutor, a conversa telefônica em que era ameaçado. Essa gravação não se submete às exigências da Lei 9.296/1996.", "alternativas": [], "gabarito": "C", "comentario": "A gravação feita por um dos interlocutores não é interceptação em sentido estrito. O STF reconhece sua licitude (Tema 237)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A interceptação telefônica é conduzida pelo Ministério Público, que deve dar ciência à autoridade policial.", "alternativas": [], "gabarito": "E", "comentario": "O art. 6º inverte: a autoridade policial conduz e dá ciência ao MP, que pode acompanhar."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Interceptação telefônica autorizada para investigar roubo revelou crime conexo punido com detenção. Conforme o STF, as provas obtidas podem subsidiar a denúncia também pelo crime conexo.", "alternativas": [], "gabarito": "C", "comentario": "Entendimento do HC 83.515: a interceptação lícita pode servir de prova para crimes conexos punidos com detenção."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A gravação que não interessar à prova pode ser inutilizada por determinação da autoridade policial, ao final do inquérito.", "alternativas": [], "gabarito": "E", "comentario": "A inutilização depende de decisão judicial, a requerimento do MP ou da parte, e o incidente é assistido pelo MP (art. 9º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A captação ambiental pode ser autorizada para a investigação de qualquer crime punido com reclusão, desde que a prova não possa ser feita por outros meios.", "alternativas": [], "gabarito": "E", "comentario": "O art. 8º-A, II, exige infrações com pena máxima superior a 4 anos, ou conexas. O critério de reclusão é o da interceptação telefônica."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A instalação de dispositivo de captação ambiental pode ser feita no período noturno, por meio de operação policial disfarçada, salvo na casa.", "alternativas": [], "gabarito": "C", "comentario": "Art. 8º-A, § 2º: a instalação noturna ou disfarçada é permitida, exceto na casa (CF, art. 5º, XI)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Comete o crime do art. 10-A da Lei 9.296/1996 a vítima que, sem autorização judicial, grava em áudio a conversa presencial em que o autor do fato lhe faz ameaças.", "alternativas": [], "gabarito": "E", "comentario": "O § 1º do art. 10-A afasta o crime quando a captação é feita por um dos interlocutores."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Incorre na mesma pena do crime de interceptação ilegal o juiz que determina a execução de interceptação com objetivo não autorizado em lei.", "alternativas": [], "gabarito": "C", "comentario": "Parágrafo único do art. 10: a autoridade judicial que determina a conduta com objetivo não autorizado responde com reclusão de 2 a 4 anos e multa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A Lei 9.296/1996 não se aplica à interceptação do fluxo de comunicações em sistemas de informática, restrita que é às comunicações telefônicas.", "alternativas": [], "gabarito": "E", "comentario": "O parágrafo único do art. 1º estende a lei à interceptação do fluxo em sistemas de informática e telemática."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A interceptação telefônica corre em autos apartados, apensados aos autos do inquérito ou do processo, preservando-se o sigilo das diligências, gravações e transcrições.", "alternativas": [], "gabarito": "C", "comentario": "Literalidade do art. 8º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "De acordo com a Lei 9.296/1996, a interceptação telefônica NÃO será admitida quando:", "alternativas": ["A) o crime for punido com reclusão e houver indícios razoáveis de autoria.", "B) a prova puder ser feita por outros meios disponíveis.", "C) o pedido for formulado pelo Ministério Público na fase de instrução.", "D) o investigado for qualificado no pedido.", "E) o fato for crime hediondo."], "gabarito": "B", "comentario": "B é o art. 2º, II (subsidiariedade). A descreve situação que autoriza a medida. C: o MP pode requerer na instrução. D: a qualificação é exigida, não vedada. E: crime hediondo é de reclusão e admite a medida."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O juiz deve decidir sobre o pedido de interceptação telefônica no prazo máximo de:", "alternativas": ["A) 12 horas.", "B) 24 horas.", "C) 48 horas.", "D) 5 dias.", "E) 15 dias."], "gabarito": "B", "comentario": "Art. 4º, § 2º: 24 horas. Quinze dias (E) é o prazo da diligência; os demais não constam da lei."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a legitimidade para requerer a interceptação telefônica, assinale a correta.", "alternativas": ["A) A autoridade policial pode requerê-la na investigação e na instrução.", "B) O Ministério Público só pode requerê-la na instrução processual.", "C) A autoridade policial pode requerê-la na investigação criminal, e o Ministério Público, na investigação e na instrução.", "D) A vítima pode requerê-la diretamente ao juiz.", "E) A CPI pode decretá-la, por ter poderes de investigação próprios das autoridades judiciais."], "gabarito": "C", "comentario": "C reproduz o art. 3º. A: a polícia só na investigação. B: o MP também na investigação. D: a vítima não está entre os legitimados. E: há reserva de jurisdição; CPI não decreta interceptação."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "José, terceiro, capta a conversa telefônica entre A e B com o conhecimento de A, mas sem que B saiba. Trata-se de:", "alternativas": ["A) interceptação telefônica em sentido estrito.", "B) escuta telefônica.", "C) gravação clandestina.", "D) captação ambiental.", "E) quebra de sigilo de dados."], "gabarito": "B", "comentario": "Escuta é a captação por terceiro com ciência de um interlocutor. Interceptação (A) pressupõe que nenhum saiba. Gravação (C) é feita pelo próprio interlocutor. D trata de sinais do ambiente. E diz respeito a registros, não ao conteúdo em fluxo."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação à captação ambiental prevista no art. 8º-A da Lei 9.296/1996, é correto afirmar:", "alternativas": ["A) Pode ser decretada de ofício pelo juiz.", "B) Exige infrações com pena máxima superior a 4 anos ou infrações conexas.", "C) Seu prazo é de 30 dias, renovável uma vez.", "D) A instalação pode ser feita à noite, inclusive na casa do investigado.", "E) A captação feita por um dos interlocutores é sempre ilícita."], "gabarito": "B", "comentario": "B é o art. 8º-A, II. A: depende de requerimento da polícia ou do MP. C: o prazo é de 15 dias. D: a casa é exceção. E: pode ser usada em matéria de defesa (§ 4º) e não é crime (art. 10-A, § 1º)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "A pena prevista para quem realiza interceptação telefônica sem autorização judicial é:", "alternativas": ["A) detenção de 6 meses a 2 anos.", "B) reclusão de 1 a 4 anos.", "C) reclusão de 2 a 4 anos e multa.", "D) reclusão de 2 a 5 anos.", "E) detenção de 1 a 3 anos e multa."], "gabarito": "C", "comentario": "Art. 10: reclusão de 2 a 4 anos e multa, a mesma do art. 10-A. As demais faixas não constam da lei."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Após o término da interceptação, a autoridade policial deve:", "alternativas": ["A) arquivar as gravações na delegacia.", "B) encaminhar o resultado ao juiz, acompanhado de auto circunstanciado com o resumo das operações.", "C) inutilizar as gravações que considerar irrelevantes.", "D) entregar cópia integral ao investigado antes de comunicar o juiz.", "E) remeter o material diretamente ao tribunal."], "gabarito": "B", "comentario": "B é o art. 6º, § 2º. A e E não têm previsão. C: a inutilização é por decisão judicial (art. 9º). D: o acesso da defesa ocorre nos autos, após a diligência, não antes da comunicação ao juiz."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre o art. 10-A da Lei 9.296/1996.", "alternativas": ["A) Pune a interceptação telefônica sem autorização judicial.", "B) Pune a captação ambiental sem autorização judicial, quando esta for exigida, e não há crime se realizada por um dos interlocutores.", "C) Prevê pena de detenção.", "D) Aumenta a pena de 1/3 para o funcionário que revela as gravações sigilosas.", "E) Aplica-se apenas a particulares."], "gabarito": "B", "comentario": "B resume o caput e o § 1º. A é o art. 10. C: a pena é de reclusão. D: a pena é aplicada em dobro (§ 2º). E: o § 2º trata justamente do funcionário público."}
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Considerando os princípios e normas que orientam a produção de provas no processo penal, assinale a opção correta.",
+      "alternativas": [
+        "A) O reconhecimento de pessoas no âmbito do inquérito policial poderá ser feito pessoalmente, com a apresentação do suspeito, ou por meio de fotografias, com idêntico valor probante, conforme disciplinado no Código de Processo Penal.",
+        "B) Conforme a teoria dos frutos da árvore envenenada, são inadmissíveis provas ilícitas no processo penal, restringindo-se o seu aproveitamento a casos excepcionais, mediante decisão fundamentada do juiz.",
+        "C) Nos crimes cometidos com destruição ou rompimento de obstáculo, embora indispensável a perícia técnica que descreva os vestígios materiais e indique os instrumentos utilizados, ela pode ser suprida pela confissão espontânea do acusado.",
+        "D) O pedido de interceptação telefônica do investigado cabe exclusivamente ao Ministério Público e somente a ele deve se reportar a autoridade policial.",
+        "E) A interceptação telefônica é admitida no processo se determinada por despacho fundamentado do juiz competente, na fase investigativa ou no curso da ação penal, sob segredo de justiça."
+      ],
+      "gabarito": "E",
+      "comentario": "A interceptação telefônica depende de ordem do juiz competente da ação principal, e pode ser deferida na investigação ou no curso do processo, correndo em segredo de justiça (Lei 9.296/1996, arts. 1º, 3º e 8º). A) O art. 226 do CPP traz procedimento próprio para o reconhecimento pessoal e não equipara fotografia a ele. B) A teoria dos frutos da árvore envenenada torna inadmissíveis também as provas derivadas das ilícitas (art. 157, § 1º), com exceções como a fonte independente. C) Se a infração deixa vestígios, o exame de corpo de delito é indispensável e a confissão não o supre (art. 158). D) O pedido pode partir da autoridade policial, na investigação, ou do MP (art. 3º)."
+    }
+  ],
+  "lei": [
+    {"a": "Art. 1º", "x": "A interceptação de comunicações telefônicas, de qualquer natureza, para prova em investigação criminal e em instrução processual penal, observará o disposto nesta Lei e dependerá de ordem do juiz competente da ação principal, sob segredo de justiça. Parágrafo único. O disposto nesta Lei aplica-se à interceptação do fluxo de comunicações em sistemas de informática e telemática."},
+    {"a": "Art. 2º", "x": "Não será admitida a interceptação de comunicações telefônicas quando ocorrer qualquer das seguintes hipóteses: I - não houver indícios razoáveis da autoria ou participação em infração penal; II - a prova puder ser feita por outros meios disponíveis; III - o fato investigado constituir infração penal punida, no máximo, com pena de detenção. Parágrafo único. Em qualquer hipótese deve ser descrita com clareza a situação objeto da investigação, inclusive com a indicação e qualificação dos investigados, salvo impossibilidade manifesta, devidamente justificada."},
+    {"a": "Art. 3º", "x": "A interceptação das comunicações telefônicas poderá ser determinada pelo juiz, de ofício ou a requerimento: I - da autoridade policial, na investigação criminal; II - do representante do Ministério Público, na investigação criminal e na instrução processual penal."},
+    {"a": "Art. 4º", "x": "O pedido de interceptação de comunicação telefônica conterá a demonstração de que a sua realização é necessária à apuração de infração penal, com indicação dos meios a serem empregados. § 1º Excepcionalmente, o juiz poderá admitir que o pedido seja formulado verbalmente, desde que estejam presentes os pressupostos que autorizem a interceptação, caso em que a concessão será condicionada à sua redução a termo. § 2º O juiz, no prazo máximo de vinte e quatro horas, decidirá sobre o pedido."},
+    {"a": "Art. 5º", "x": "A decisão será fundamentada, sob pena de nulidade, indicando também a forma de execução da diligência, que não poderá exceder o prazo de quinze dias, renovável por igual tempo uma vez comprovada a indispensabilidade do meio de prova."},
+    {"a": "Art. 6º", "x": "Deferido o pedido, a autoridade policial conduzirá os procedimentos de interceptação, dando ciência ao Ministério Público, que poderá acompanhar a sua realização. § 1º No caso de a diligência possibilitar a gravação da comunicação interceptada, será determinada a sua transcrição. § 2º Cumprida a diligência, a autoridade policial encaminhará o resultado da interceptação ao juiz, acompanhado de auto circunstanciado, que deverá conter o resumo das operações realizadas."},
+    {"a": "Art. 7º", "x": "Para os procedimentos de interceptação de que trata esta Lei, a autoridade policial poderá requisitar serviços e técnicos especializados às concessionárias de serviço público."},
+    {"a": "Art. 8º", "x": "A interceptação de comunicação telefônica, de qualquer natureza, ocorrerá em autos apartados, apensados aos autos do inquérito policial ou do processo criminal, preservando-se o sigilo das diligências, gravações e transcrições respectivas."},
+    {"a": "Art. 8º-A", "x": "Para investigação ou instrução criminal, poderá ser autorizada pelo juiz, a requerimento da autoridade policial ou do Ministério Público, a captação ambiental de sinais eletromagnéticos, ópticos ou acústicos, quando: I - a prova não puder ser feita por outros meios disponíveis e igualmente eficazes; e II - houver elementos probatórios razoáveis de autoria e participação em infrações criminais cujas penas máximas sejam superiores a 4 (quatro) anos ou em infrações penais conexas. § 1º O requerimento deverá descrever circunstanciadamente o local e a forma de instalação do dispositivo de captação ambiental. § 2º A instalação do dispositivo de captação ambiental poderá ser realizada, quando necessária, por meio de operação policial disfarçada ou no período noturno, exceto na casa, nos termos do inciso XI do caput do art. 5º da Constituição Federal. § 3º A captação ambiental não poderá exceder o prazo de 15 (quinze) dias, renovável por decisão judicial por iguais períodos, se comprovada a indispensabilidade do meio de prova e quando presente atividade criminal permanente, habitual ou continuada. § 4º A captação ambiental feita por um dos interlocutores sem o prévio conhecimento da autoridade policial ou do Ministério Público poderá ser utilizada, em matéria de defesa, quando demonstrada a integridade da gravação. § 5º Aplicam-se subsidiariamente à captação ambiental as regras previstas na legislação específica para a interceptação telefônica e telemática."},
+    {"a": "Art. 9º", "x": "A gravação que não interessar à prova será inutilizada por decisão judicial, durante o inquérito, a instrução processual ou após esta, em virtude de requerimento do Ministério Público ou da parte interessada. Parágrafo único. O incidente de inutilização será assistido pelo Ministério Público, sendo facultada a presença do acusado ou de seu representante legal."},
+    {"a": "Art. 10", "x": "Constitui crime realizar interceptação de comunicações telefônicas, de informática ou telemática, promover escuta ambiental ou quebrar segredo da Justiça, sem autorização judicial ou com objetivos não autorizados em lei: Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. Parágrafo único. Incorre na mesma pena a autoridade judicial que determina a execução de conduta prevista no caput deste artigo com objetivo não autorizado em lei."},
+    {"a": "Art. 10-A", "x": "Realizar captação ambiental de sinais eletromagnéticos, ópticos ou acústicos para investigação ou instrução criminal sem autorização judicial, quando esta for exigida: Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. § 1º Não há crime se a captação é realizada por um dos interlocutores. § 2º A pena será aplicada em dobro ao funcionário público que descumprir determinação de sigilo das investigações que envolvam a captação ambiental ou revelar o conteúdo das gravações enquanto mantido o sigilo judicial."}
+  ]
+}

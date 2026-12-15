@@ -1,0 +1,850 @@
+{
+  "id": "k11",
+  "titulo": "Funções essenciais à Justiça (MP, Advocacia Pública, Advocacia e Defensoria Pública)",
+  "resumo": [
+    {
+      "titulo": "A. Ministério Público: natureza e princípios (art. 127)",
+      "texto": [
+        "O Ministério Público é **instituição permanente**, **essencial à função jurisdicional do Estado**. Incumbe-lhe defender a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis.",
+        "Seus princípios institucionais são a **unidade**, a **indivisibilidade** e a **independência funcional**. Além deles, o MP tem autonomia funcional e administrativa, com iniciativa de sua proposta orçamentária (art. 127, §§ 2º e 3º).",
+        "O MP da União (MPU) abrange o MPF, o MPT, o MPM e o MPDFT. Cada Estado tem seu próprio MP. O MP que atua junto ao Tribunal de Contas é órgão à parte (art. 130)."
+      ],
+      "lei": "Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. § 1º São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.",
+      "itens": [
+        "Os princípios institucionais do MP são a [[unidade]], a [[indivisibilidade]] e a independência funcional.",
+        "O MP é instituição [[permanente]], essencial à função jurisdicional do Estado.",
+        "O MP tem autonomia [[funcional e administrativa]]."
+      ],
+      "exemplo": "Promotor de Justiça atua em comarca do interior com independência funcional: não recebe ordem de outro promotor para mudar sua manifestação no processo.",
+      "juris": [],
+      "atencao": "A independência funcional não significa ausência de hierarquia interna. A banca cobra esse equilíbrio nos princípios institucionais."
+    },
+    {
+      "titulo": "B. Chefia do MP: PGR e PGJ (art. 128, §§ 1º a 4º)",
+      "texto": [
+        "O **PGR** chefia o MPU. Ele é nomeado pelo Presidente da República entre integrantes da carreira, **maiores de 35 anos**, após aprovação pela **maioria absoluta do Senado**. Tem mandato de **2 anos**, com recondução permitida, sem limite de número.",
+        "O **PGJ** é o chefe do MP estadual. Sai de **lista tríplice** formada na própria carreira e é nomeado pelo Chefe do Poder Executivo estadual, para mandato de **2 anos**, com **uma única recondução**.",
+        "A destituição do PGR, por iniciativa do Presidente, exige autorização da maioria absoluta do Senado. A destituição do PGJ se dá por deliberação da **maioria absoluta do Poder Legislativo**, na forma da lei complementar."
+      ],
+      "lei": "§ 1º O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução. § 3º Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução. § 4º Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.",
+      "itens": [
+        "O PGR é nomeado entre integrantes da carreira com mais de [[35 anos]].",
+        "O PGR pode ser reconduzido [[sem limite]] de número, desde que mantido o mandato de 2 anos.",
+        "O PGJ pode ser reconduzido [[uma única vez]].",
+        "A destituição do PGJ exige [[maioria absoluta]] do Poder Legislativo."
+      ],
+      "exemplo": "Governador insatisfeito com o PGJ edita decreto que o destitui. O ato é inválido: a destituição depende de deliberação da maioria absoluta do Legislativo estadual.",
+      "juris": [],
+      "atencao": "A pegadinha é dizer que PGR e PGJ têm a mesma regra de recondução. O PGR não tem limite; o PGJ tem uma recondução."
+    },
+    {
+      "titulo": "C. Garantias e vedações dos membros do MP (art. 128, §§ 5º e 6º)",
+      "texto": [
+        "Os membros do MP têm **vitaliciedade**, após **2 anos de exercício**, **inamovibilidade** e **irredutibilidade de subsídio**. Como nos juízes, o cargo só se perde por sentença judicial transitada em julgado, após a vitaliciedade.",
+        "São vedados, entre outros: receber honorários, percentagens ou custas processuais; exercer advocacia; participar de sociedade comercial, na forma da lei; exercer atividade político-partidária; e exercer outra função pública, salvo uma de magistério.",
+        "A **quarentena de 3 anos** dos juízes **também se aplica** aos membros do MP: o art. 128, § 6º manda aplicar a eles o art. 95, parágrafo único, V (advocacia no juízo ou tribunal do qual se afastaram, por aposentadoria ou exoneração)."
+      ],
+      "lei": "",
+      "itens": [
+        "É vedado ao membro do MP receber [[honorários, percentagens ou custas]] processuais.",
+        "É vedada a atividade [[político-partidária]].",
+        "A quarentena de 3 anos dos juízes [[também se aplica]] aos membros do MP (art. 128, § 6º).",
+        "A vitaliciedade do membro do MP é adquirida após [[2 anos]] de exercício."
+      ],
+      "exemplo": "Promotor pede exoneração e, três meses depois, quer advogar no juízo em que atuava. Não pode: a quarentena de 3 anos do art. 95, parágrafo único, V, vale para o MP (art. 128, § 6º).",
+      "juris": [],
+      "atencao": "Art. 128, § 6º: aplica-se aos membros do MP o disposto no art. 95, parágrafo único, V. Cuidado com a alternativa que afasta a quarentena do MP."
+    },
+    {
+      "titulo": "D. Funções institucionais do MP (art. 129, I, II e III)",
+      "texto": [
+        "São funções institucionais do MP, entre outras: promover **privativamente** a ação penal pública; promover o inquérito civil e a ação civil pública para proteção do patrimônio público e social e de outros interesses difusos e coletivos.",
+        "A ação penal privada subsidiária da pública é **exceção** constitucional, cabível quando o MP não age no prazo legal. A regra é que a ação penal pública seja do MP.",
+        "O MP não representa judicialmente a União: isso é função da AGU (art. 131). A defesa dos necessitados é função da Defensoria Pública (art. 134)."
+      ],
+      "itens": [
+        "A ação penal pública é promovida [[privativamente]] pelo MP.",
+        "A ação civil pública é função [[institucional]] do MP.",
+        "A ação penal privada subsidiária é a [[exceção]] constitucional.",
+        "A representação judicial da União é função da [[AGU]], e não do MP."
+      ],
+      "exemplo": "Promotor ajuíza ação civil pública para proteger o patrimônio público. A função é institucional do MP, e não da AGU.",
+      "juris": [],
+      "atencao": "A banca troca MP, AGU e Defensoria. Lembre: ação penal pública é do MP; representação da União é da AGU; defesa dos necessitados é da Defensoria."
+    },
+    {
+      "titulo": "E. Controle externo da atividade policial e requisições (art. 129, VII e VIII)",
+      "texto": [
+        "O MP exerce o **controle externo da atividade policial**, na forma da lei complementar. Esse controle fiscaliza a legalidade da atuação policial.",
+        "O controle externo **não é hierarquia**. Pela EC 142/2026, as guardas e polícias municipais também estão sujeitas ao controle externo do MP (art. 144, § 8º-B). O MP não comanda a polícia. A polícia civil é dirigida por delegado de carreira e se subordina ao Governador (art. 144, §§ 4º e 6º).",
+        "O MP pode **requisitar diligências investigatórias** e a **instauração de inquérito policial**, indicando os fundamentos jurídicos de sua manifestação. Em regra, a requisição deve ser atendida, salvo se manifestamente ilegal."
+      ],
+      "lei": "Art. 129. São funções institucionais do Ministério Público: VII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior; VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;",
+      "itens": [
+        "O controle externo da atividade policial [[não]] implica hierarquia do MP sobre a polícia.",
+        "O MP pode requisitar a [[instauração de inquérito]] policial.",
+        "A requisição do MP deve ser atendida, em regra, salvo se [[manifestamente ilegal]].",
+        "A polícia civil é dirigida por [[delegado de carreira]]."
+      ],
+      "exemplo": "Promotor requisita ao delegado a instauração de inquérito sobre fato típico com indícios. O delegado deve atender, salvo se a requisição for manifestamente ilegal.",
+      "juris": [],
+      "atencao": "Controle externo fiscaliza; não manda. A banca usa essa diferença para transformar uma alternativa correta em errada."
+    },
+    {
+      "titulo": "F. Investigação criminal própria pelo MP (Tema 184, RE 593.727)",
+      "texto": [
+        "O STF reconheceu que o MP pode promover, **por autoridade própria** e por **prazo razoável**, investigações de natureza penal. A investigação policial não é exclusiva.",
+        "A investigação do MP deve respeitar os direitos e as garantias do investigado, as prerrogativas dos advogados e a **reserva constitucional de jurisdição**. Há também controle jurisdicional permanente dos atos, que devem ser documentados (SV 14).",
+        "Em 2024, o STF teria fixado parâmetros adicionais para os procedimentos de investigação do MP (ADIs 2.943, 3.309 e 3.318, a confirmar). Confira a tese consolidada no site do STF antes da prova."
+      ],
+      "itens": [
+        "O MP pode investigar penalmente por [[autoridade própria]].",
+        "A investigação do MP dura por [[prazo razoável]].",
+        "A investigação do MP está sujeita a [[controle jurisdicional]] permanente.",
+        "A investigação do MP deve respeitar as [[prerrogativas dos advogados]]."
+      ],
+      "exemplo": "Promotoria investiga desvios em contrato público. A investigação é válida se respeitar as garantias do investigado e a reserva de jurisdição, com controle do juiz.",
+      "juris": [
+        {
+          "t": "STF, Tema 184 (RE 593.727): o MP dispõe de competência para promover, por autoridade própria e por prazo razoável, investigações de natureza penal, respeitados os direitos do investigado e a reserva de jurisdição, com controle judicial.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O item que nega ao MP qualquer poder investigatório está errado. O que se cobra é o limite: prazo razoável, controle judicial e garantias."
+    },
+    {
+      "titulo": "G. CNMP: composição e função (art. 130-A)",
+      "texto": [
+        "O Conselho Nacional do Ministério Público (CNMP) tem **14 membros** e é presidido pelo **Procurador-Geral da República**.",
+        "O CNMP exerce o controle **administrativo, financeiro e disciplinar** do MP. Não exerce função jurisdicional. Pela EC 142/2026, pode expedir atos regulamentares na sua competência, vedada a adoção de medidas que atentem contra as competências do Congresso Nacional (art. 130-A, § 2º, I), que pode sustar seus atos normativos que exorbitem em matéria de segurança pública e penal (art. 49, V-A).",
+        "Assim como o CNJ, o CNMP não julga processos judiciais. Sua competência é de controle da instituição."
+      ],
+      "itens": [
+        "O CNMP tem [[14 membros]].",
+        "O CNMP é presidido pelo [[PGR]].",
+        "O CNMP exerce controle [[administrativo, financeiro e disciplinar]] do MP.",
+        "O CNMP exerce [[função jurisdicional]]."
+      ],
+      "exemplo": "Membro do MP é punido disciplinarmente. A decisão cabe ao CNMP no controle disciplinar, e não em função jurisdicional.",
+      "juris": [],
+      "atencao": "A alternativa que atribui função jurisdicional ao CNMP é errada, pela mesma razão do CNJ."
+    },
+    {
+      "titulo": "H. Advocacia Pública: AGU, PGFN e procuradorias estaduais (arts. 131 e 132)",
+      "texto": [
+        "A **AGU** é chefiada pelo **Advogado-Geral da União**, de **livre nomeação** pelo Presidente da República. Deve ser maior de 35 anos, de notável saber jurídico e reputação ilibada. Não é obrigatório que seja membro da carreira.",
+        "A **PGFN** executa a dívida ativa de natureza tributária da União. Os procuradores dos Estados e do DF ingressam por concurso com participação da OAB e exercem a representação judicial e a consultoria jurídica de suas unidades federadas.",
+        "A estabilidade dos procuradores estaduais segue a regra geral do servidor estável, após 3 anos de efetivo exercício, com avaliação de desempenho."
+      ],
+      "itens": [
+        "O Advogado-Geral da União é de [[livre nomeação]] do Presidente da República.",
+        "A execução da dívida ativa tributária da União é função da [[PGFN]].",
+        "O ingresso dos procuradores estaduais exige concurso com participação da [[OAB]].",
+        "O Advogado-Geral da União é [[dispensado]] da carreira, mas deve ter mais de 35 anos."
+      ],
+      "exemplo": "Dívida tributária da União não paga é executada pela PGFN, e não pela Defensoria Pública da União.",
+      "juris": [],
+      "atencao": "Livre nomeação não significa que o cargo dispense requisitos de idade e de notável saber jurídico."
+    },
+    {
+      "titulo": "I. Advocacia (art. 133)",
+      "texto": [
+        "O advogado é **indispensável à administração da justiça**. Ele é inviolável por seus atos e manifestações no exercício da profissão, mas essa inviolabilidade é **nos limites da lei**.",
+        "Como a inviolabilidade não é absoluta, o advogado responde pelos excessos previstos em lei. A banca cobra a diferença entre prerrogativa e imunidade absoluta."
+      ],
+      "itens": [
+        "O advogado é [[indispensável]] à administração da justiça.",
+        "A inviolabilidade do advogado vale [[nos limites da lei]].",
+        "A inviolabilidade do advogado [[não]] é absoluta: ela tem limites legais.",
+        "A inviolabilidade vale para atos praticados no [[exercício da profissão]]."
+      ],
+      "exemplo": "Advogado ofende a parte em petição. A inviolabilidade não o protege de forma absoluta, pois ela vale nos limites da lei.",
+      "juris": [],
+      "atencao": "Quando a alternativa diz que a inviolabilidade é absoluta, ela está errada."
+    },
+    {
+      "titulo": "J. Defensoria Pública (art. 134; EC 80/2014)",
+      "texto": [
+        "A Defensoria Pública é **instituição permanente**, essencial à função jurisdicional. Incumbe-lhe a orientação jurídica, a promoção dos direitos humanos e a defesa, judicial e extrajudicial, dos necessitados, em todos os graus.",
+        "A Defensoria tem **autonomia funcional e administrativa** e iniciativa de sua proposta orçamentária. Seus princípios são a unidade, a indivisibilidade e a independência funcional.",
+        "O STF reconheceu que a Defensoria tem **legitimidade para propor ação civil pública**. É vedado ao defensor exercer a advocacia fora das atribuições institucionais. Na falta de defensor na comarca, o juiz nomeia advogado dativo, sem deixar o réu sem defesa."
+      ],
+      "lei": "Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal.",
+      "itens": [
+        "A Defensoria tem autonomia [[funcional e administrativa]].",
+        "A Defensoria tem legitimidade para propor [[ação civil pública]].",
+        "É vedado ao defensor exercer advocacia [[fora das atribuições institucionais]].",
+        "Na falta de defensor, o juiz [[nomeia advogado dativo]]."
+      ],
+      "exemplo": "Defensoria ajuíza ação civil pública em favor de moradores de comunidade. Tem legitimidade, segundo o STF (ADI 3.943).",
+      "juris": [
+        {
+          "t": "STF, ADI 3.943: é constitucional a atribuição à Defensoria Pública de legitimidade para propor ação civil pública.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A ausência de defensoria na comarca não autoriza deixar o réu sem defesa. A solução é o advogado dativo."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "PGR × PGJ",
+      "cor": "azul",
+      "linhas": [
+        "PGR: nomeado pelo [[Presidente]], após maioria absoluta do Senado",
+        "PGJ: nomeado pelo [[Governador]], de lista tríplice",
+        "Mandato: [[2 anos]] nos dois casos",
+        "Recondução: PGR [[sem limite]]; PGJ [[uma vez]]"
+      ],
+      "caiEmProva": "A troca de recondução ilimitada com a de uma única recondução é a pegadinha mais comum."
+    },
+    {
+      "titulo": "Princípios institucionais",
+      "cor": "verde",
+      "linhas": [
+        "MP: [[unidade]], indivisibilidade e independência funcional",
+        "Defensoria: [[unidade]], indivisibilidade e independência funcional",
+        "Advogado: inviolável nos [[limites da lei]]"
+      ],
+      "caiEmProva": "A banca troca o rol de princípios entre MP e Defensoria."
+    },
+    {
+      "titulo": "Quem faz o quê",
+      "cor": "roxo",
+      "linhas": [
+        "Ação penal pública: [[MP]], privativamente",
+        "Representação da União: [[AGU]]",
+        "Dívida ativa tributária da União: [[PGFN]]",
+        "Defesa dos necessitados: [[Defensoria]]"
+      ],
+      "caiEmProva": "Associe cada função ao órgão certo; a banca cobra essa correspondência."
+    },
+    {
+      "titulo": "Controle externo × hierarquia",
+      "cor": "vermelho",
+      "linhas": [
+        "Controle externo: [[fiscaliza]] a legalidade da atividade policial",
+        "Hierarquia: [[não existe]] entre MP e polícia",
+        "Requisição: diligências e [[inquérito]], em regra atendida",
+        "Polícia civil: dirigida por [[delegado de carreira]]"
+      ],
+      "caiEmProva": "Controle externo não é subordinação; a alternativa que afirma o contrário está errada."
+    },
+    {
+      "titulo": "Investigação do MP (Tema 184)",
+      "cor": "laranja",
+      "linhas": [
+        "Autoridade: [[própria]], mas não exclusiva",
+        "Prazo: [[razoável]]",
+        "Limites: direitos do investigado e [[reserva de jurisdição]]",
+        "Controle: [[judicial]] permanente"
+      ],
+      "caiEmProva": "A banca cobra o caráter não exclusivo e os limites da investigação."
+    },
+    {
+      "titulo": "CNMP",
+      "cor": "azul",
+      "linhas": [
+        "Composição: [[14 membros]]",
+        "Presidência: [[PGR]]",
+        "Função: controle [[administrativo, financeiro e disciplinar]]",
+        "Jurisdição: [[não]] exerce"
+      ],
+      "caiEmProva": "O CNMP não tem função jurisdicional."
+    },
+    {
+      "titulo": "Advocacia Pública",
+      "cor": "verde",
+      "linhas": [
+        "AGU: [[livre nomeação]] do Presidente, mais de 35 anos",
+        "PGFN: dívida ativa [[tributária]] da União",
+        "Procuradores estaduais: concurso com [[OAB]]",
+        "Estabilidade: [[3 anos]] de efetivo exercício"
+      ],
+      "caiEmProva": "A livre nomeação da AGU é o ponto mais cobrado da advocacia pública."
+    },
+    {
+      "titulo": "Defensoria Pública (EC 80/2014)",
+      "cor": "roxo",
+      "linhas": [
+        "Autonomia: [[funcional e administrativa]]",
+        "Orçamento: [[iniciativa]] de proposta orçamentária",
+        "Legitimidade: [[ação civil pública]] (ADI 3.943)",
+        "Falta de defensor: [[advogado dativo]]"
+      ],
+      "caiEmProva": "A banca cobra a legitimidade para ACP e a autonomia da Defensoria."
+    },
+    {
+      "titulo": "Garantias do MP",
+      "cor": "vermelho",
+      "linhas": [
+        "Vitaliciedade: após [[2 anos]]",
+        "Inamovibilidade e irredutibilidade: [[garantidas]]",
+        "Quarentena de 3 anos dos juízes: [[também se aplica]] ao MP (art. 128, § 6º)",
+        "Vedação: receber [[honorários ou custas]]"
+      ],
+      "caiEmProva": "A quarentena dos juízes vale também para o MP."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Princípios institucionais do MP",
+      "banca": "Cebraspe",
+      "como": "Unidade, indivisibilidade e independência funcional; a banca troca um deles por outro princípio."
+    },
+    {
+      "ponto": "PGR e PGJ: nomeação e recondução",
+      "banca": "Cebraspe",
+      "como": "PGR tem recondução sem limite; PGJ tem uma única recondução. Atenção à lista tríplice do PGJ."
+    },
+    {
+      "ponto": "Destituição do PGR e do PGJ",
+      "banca": "Cebraspe",
+      "como": "PGR: iniciativa do Presidente com autorização da maioria absoluta do Senado. PGJ: maioria absoluta do Poder Legislativo."
+    },
+    {
+      "ponto": "Funções institucionais do MP (art. 129)",
+      "banca": "Cebraspe",
+      "como": "Ação penal pública privativa e ação civil pública. A banca troca as funções com as da AGU e da Defensoria."
+    },
+    {
+      "ponto": "Controle externo da atividade policial",
+      "banca": "Cebraspe",
+      "como": "Controle não é hierarquia. A alternativa que fala em subordinação da polícia ao MP é a pegadinha típica."
+    },
+    {
+      "ponto": "Requisição de inquérito pelo MP",
+      "banca": "Cebraspe",
+      "como": "Em regra, o delegado deve atender; a exceção é a requisição manifestamente ilegal."
+    },
+    {
+      "ponto": "Investigação criminal pelo MP (Tema 184)",
+      "banca": "Cebraspe",
+      "como": "Investigação por autoridade própria, por prazo razoável, com reserva de jurisdição e controle judicial."
+    },
+    {
+      "ponto": "CNMP",
+      "banca": "Cebraspe",
+      "como": "14 membros, presidido pelo PGR, controle administrativo, financeiro e disciplinar, sem função jurisdicional."
+    },
+    {
+      "ponto": "Garantias e vedações do membro do MP",
+      "banca": "Cebraspe",
+      "como": "Vitaliciedade após 2 anos; vedação de receber honorários e custas; a quarentena de 3 anos dos juízes também vale para o MP."
+    },
+    {
+      "ponto": "Advocacia Pública: AGU e PGFN",
+      "banca": "Cebraspe",
+      "como": "AGU de livre nomeação, com mais de 35 anos; PGFN executa a dívida ativa tributária da União."
+    },
+    {
+      "ponto": "Procuradores estaduais",
+      "banca": "Cebraspe",
+      "como": "Concurso com participação da OAB; estabilidade após 3 anos de efetivo exercício."
+    },
+    {
+      "ponto": "Inviolabilidade do advogado",
+      "banca": "Cebraspe",
+      "como": "Vale nos limites da lei. A alternativa que a torna absoluta está errada."
+    },
+    {
+      "ponto": "Defensoria Pública: autonomia e legitimidade",
+      "banca": "Cebraspe",
+      "como": "Autonomia funcional e administrativa, iniciativa orçamentária e legitimidade para ação civil pública (ADI 3.943)."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Princípios institucionais do MP",
+      "v": "Unidade, indivisibilidade e independência funcional (art. 127, § 1º)."
+    },
+    {
+      "f": "O MP é instituição de que natureza?",
+      "v": "Permanente e essencial à função jurisdicional do Estado (art. 127, caput)."
+    },
+    {
+      "f": "PGR: idade e aprovação",
+      "v": "Mais de 35 anos, integrante da carreira, após maioria absoluta do Senado (art. 128, § 1º)."
+    },
+    {
+      "f": "PGR: recondução",
+      "v": "Permitida, sem limite de número, com mandato de 2 anos."
+    },
+    {
+      "f": "PGJ: como é escolhido?",
+      "v": "Lista tríplice da carreira, nomeado pelo Chefe do Poder Executivo estadual, mandato de 2 anos."
+    },
+    {
+      "f": "PGJ: recondução",
+      "v": "Permitida uma única vez."
+    },
+    {
+      "f": "Destituição do PGJ",
+      "v": "Deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar (art. 128, § 4º)."
+    },
+    {
+      "f": "Destituição do PGR por iniciativa do Presidente",
+      "v": "Exige autorização da maioria absoluta do Senado (art. 128, § 2º)."
+    },
+    {
+      "f": "Ação penal pública: quem promove?",
+      "v": "O MP, privativamente (art. 129, I)."
+    },
+    {
+      "f": "Ação penal privada subsidiária",
+      "v": "Exceção constitucional, cabível quando o MP não age no prazo."
+    },
+    {
+      "f": "Controle externo da atividade policial: implica hierarquia?",
+      "v": "Não. Fiscaliza a legalidade; não comanda a polícia (art. 129, VII)."
+    },
+    {
+      "f": "Requisição do MP ao delegado",
+      "v": "Diligências e instauração de inquérito (art. 129, VIII). Em regra, deve ser atendida."
+    },
+    {
+      "f": "Requisição manifestamente ilegal",
+      "v": "Pode ser recusada pelo delegado."
+    },
+    {
+      "f": "Investigação criminal própria do MP",
+      "v": "Sim, por autoridade própria e prazo razoável, com controle judicial (Tema 184)."
+    },
+    {
+      "f": "Investigação do MP dispensa reserva de jurisdição?",
+      "v": "Não. Deve respeitá-la (Tema 184)."
+    },
+    {
+      "f": "CNMP: número de membros",
+      "v": "14, presidido pelo PGR."
+    },
+    {
+      "f": "CNMP tem função jurisdicional?",
+      "v": "Não. Exerce controle administrativo, financeiro e disciplinar."
+    },
+    {
+      "f": "Quarentena de 3 anos: aplica-se ao MP?",
+      "v": "Sim. O art. 128, § 6º manda aplicar ao MP o art. 95, parágrafo único, V (3 anos para advogar no juízo ou tribunal de origem)."
+    },
+    {
+      "f": "Vedação de receber custas ou honorários",
+      "v": "Aplica-se ao membro do MP (art. 128, § 5º, II)."
+    },
+    {
+      "f": "Vitaliciedade do membro do MP",
+      "v": "Após 2 anos de exercício (art. 128, § 5º, I, a)."
+    },
+    {
+      "f": "AGU: como é escolhido o Advogado-Geral?",
+      "v": "Livre nomeação pelo Presidente, mais de 35 anos, notável saber jurídico."
+    },
+    {
+      "f": "Execução da dívida ativa tributária da União",
+      "v": "PGFN."
+    },
+    {
+      "f": "Procuradores dos Estados: como ingressam?",
+      "v": "Concurso com participação da OAB em todas as fases."
+    },
+    {
+      "f": "Estabilidade do procurador estadual",
+      "v": "Após 3 anos de efetivo exercício, com avaliação de desempenho."
+    },
+    {
+      "f": "Inviolabilidade do advogado: é absoluta?",
+      "v": "Não. Vale nos limites da lei (art. 133)."
+    },
+    {
+      "f": "Advogado é indispensável?",
+      "v": "Sim, à administração da justiça (art. 133)."
+    },
+    {
+      "f": "Defensoria: autonomia",
+      "v": "Funcional e administrativa, com iniciativa de proposta orçamentária (EC 80/2014)."
+    },
+    {
+      "f": "Defensoria tem legitimidade para ação civil pública?",
+      "v": "Sim (ADI 3.943)."
+    },
+    {
+      "f": "Defensor pode advogar fora das atribuições institucionais?",
+      "v": "Não (art. 134, § 1º)."
+    },
+    {
+      "f": "Comarca sem defensor: o réu fica sem defesa?",
+      "v": "Não. O juiz nomeia advogado dativo."
+    },
+    {
+      "f": "Defensoria: função principal",
+      "v": "Orientação jurídica, promoção dos direitos humanos e defesa dos necessitados (art. 134)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Ministério Público, julgue os itens.\nI. Seus princípios institucionais são a unidade, a indivisibilidade e a independência funcional.\nII. É instituição permanente, essencial à função jurisdicional do Estado.\nIII. Tem autonomia funcional e administrativa.\nIV. A destituição do PGR, por iniciativa do Presidente da República, depende de autorização da maioria absoluta do Senado Federal.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens III e IV estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e IV estão certos.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "E",
+      "comentario": "Os quatro itens estão certos: princípios e natureza no art. 127, caput e § 1º; autonomia funcional e administrativa no art. 127, § 2º; a exigência de autorização do Senado para destituir o PGR está no art. 128, § 2º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a chefia do Ministério Público, julgue os itens.\nI. O PGR é nomeado pelo Presidente da República entre integrantes da carreira com mais de trinta e cinco anos.\nII. O PGR tem mandato de dois anos, com recondução permitida uma única vez.\nIII. O PGJ é escolhido pelo Governador a partir de lista tríplice formada na carreira.\nIV. O PGJ pode ser destituído por deliberação da maioria absoluta do Poder Legislativo.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, III e IV.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e IV estão certos.",
+        "D) Apenas o item II está certo.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, III e IV estão certos (art. 128, §§ 1º, 3º e 4º). O item II está errado: a recondução do PGR é permitida sem limite de número, enquanto a do PGJ se limita a uma única vez."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das funções institucionais do Ministério Público, julgue os itens.\nI. Promover privativamente a ação penal pública é função institucional do MP.\nII. Promover a ação civil pública para a defesa de interesses difusos e coletivos é função institucional do MP.\nIII. O MP exerce a representação judicial da União.\nIV. O MP tem a função de defender os necessitados.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e II (art. 129, I e III). O item III está errado: a representação judicial da União é da AGU (art. 131). O item IV está errado: a defesa dos necessitados é da Defensoria Pública (art. 134)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Advocacia Pública da União e dos Estados, julgue os itens.\nI. O Advogado-Geral da União é de livre nomeação do Presidente da República, desde que tenha mais de trinta e cinco anos.\nII. O Advogado-Geral da União deve ser obrigatoriamente membro da carreira da AGU.\nIII. A execução da dívida ativa tributária da União é atribuição da PGFN.\nIV. O ingresso dos procuradores dos Estados e do Distrito Federal depende de concurso com participação da OAB.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 3.",
+        "E) nenhum."
+      ],
+      "gabarito": "D",
+      "comentario": "Estão certos os itens I, III e IV (art. 131, § 1º; art. 131, § 3º; art. 132). O item II está errado: o Advogado-Geral da União não precisa ser membro da carreira, bastando a livre nomeação e os requisitos de idade e notável saber."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a advocacia, assinale a opção correta.",
+      "alternativas": [
+        "A) O advogado é inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.",
+        "B) A inviolabilidade do advogado é absoluta e não encontra limites na legislação.",
+        "C) A inviolabilidade do advogado alcança atos praticados fora do exercício da profissão.",
+        "D) A inviolabilidade é prerrogativa exclusiva do advogado público.",
+        "E) O advogado pode dispensar-se da administração da justiça nas causas de menor valor."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 133 afirma que o advogado é indispensável à administração da justiça e inviolável por seus atos no exercício da profissão, nos limites da lei. As demais alternativas contrariam o texto constitucional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Defensoria Pública, julgue os itens.\nI. Tem autonomia funcional e administrativa.\nII. Tem legitimidade para propor ação civil pública.\nIII. É permitido ao defensor exercer advocacia fora das atribuições institucionais.\nIV. Na falta de defensor na comarca, o juiz pode deixar o réu sem defesa.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 0.",
+        "E) 4."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e II (art. 134, § 2º; ADI 3.943). O item III está errado: é vedado ao defensor exercer advocacia fora das atribuições institucionais (art. 134, § 1º). O item IV também está errado: o juiz nomeia advogado dativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com relação à Defensoria Pública e à sua autonomia, assinale a opção correta.",
+      "alternativas": [
+        "A) É órgão subordinado ao Poder Executivo, sem autonomia administrativa.",
+        "B) Não tem legitimidade para propor ação civil pública.",
+        "C) Tem autonomia funcional e administrativa e iniciativa de sua proposta orçamentária.",
+        "D) Atua apenas na área criminal, sem atribuição cível.",
+        "E) Seus membros são nomeados pelo Poder Legislativo."
+      ],
+      "gabarito": "C",
+      "comentario": "A Defensoria Pública tem autonomia funcional e administrativa e iniciativa de proposta orçamentária (art. 134, § 2º, incluído pela EC 45/2004). As demais alternativas contrariam o texto e a jurisprudência do STF."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Ministério Público, julgue os itens.\nI. O controle externo da atividade policial implica subordinação hierárquica da polícia civil ao MP.\nII. O MP pode requisitar a instauração de inquérito policial, indicando os fundamentos jurídicos.\nIII. A requisição do MP deve ser atendida pelo delegado, salvo se manifestamente ilegal.\nIV. O controle externo fiscaliza a legalidade da atividade policial, sem comandá-la.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I e II.",
+        "B) Estão certos os itens II, III e IV.",
+        "C) Estão certos os itens I, III e IV.",
+        "D) Apenas o item I está certo.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "B",
+      "comentario": "II, III e IV estão certos (art. 129, VII e VIII). O item I está errado: controle externo não é hierarquia, e a polícia civil é dirigida por delegado de carreira (art. 144, § 4º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um promotor de Justiça requisita ao delegado de polícia a instauração de inquérito sobre fato típico com indícios. O delegado recusa a requisição por mera conveniência. Assinale a opção correta.",
+      "alternativas": [
+        "A) O delegado pode recusar a requisição por conveniência, pois é autônomo.",
+        "B) O MP não pode requisitar a instauração de inquérito policial.",
+        "C) Em regra, o delegado deve atender à requisição, salvo se ela for manifestamente ilegal.",
+        "D) A requisição só é vinculante quando feita por juiz.",
+        "E) O MP deve pedir a instauração do inquérito ao Governador do estado."
+      ],
+      "gabarito": "C",
+      "comentario": "O MP pode requisitar diligências e a instauração de inquérito (art. 129, VIII). A recusa por conveniência não se justifica; a exceção é a requisição manifestamente ilegal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da investigação criminal pelo Ministério Público, julgue os itens.\nI. O MP pode promover investigação penal por autoridade própria.\nII. A investigação pelo MP pode durar indefinidamente, sem prazo.\nIII. A investigação deve respeitar as prerrogativas dos advogados e a reserva de jurisdição.\nIV. A investigação do MP dispensa qualquer controle judicial.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 0.",
+        "E) 4."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e III (Tema 184, RE 593.727). O item II está errado: a investigação deve observar prazo razoável. O item IV está errado: há controle jurisdicional permanente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Conselho Nacional do Ministério Público (CNMP), julgue os itens.\nI. Tem catorze membros.\nII. É presidido pelo Procurador-Geral da República.\nIII. Exerce controle administrativo, financeiro e disciplinar do Ministério Público.\nIV. Exerce função jurisdicional, podendo julgar ações penais contra membros do MP.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, II e III.",
+        "B) Estão certos apenas os itens I e IV.",
+        "C) Estão certos apenas os itens II e IV.",
+        "D) Estão certos apenas os itens III e IV.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, II e III estão certos (art. 130-A). O item IV está errado: o CNMP não exerce função jurisdicional, e sua competência é de controle da instituição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das garantias e das vedações dos membros do Ministério Público, julgue os itens.\nI. A vitaliciedade é adquirida após dois anos de exercício.\nII. Os membros do MP são inamovíveis e têm irredutibilidade de subsídio.\nIII. Aplica-se ao membro do MP a quarentena de três anos para advogar no juízo de origem.\nIV. É vedado ao membro do MP receber honorários, percentagens ou custas processuais.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 3.",
+        "E) 0."
+      ],
+      "gabarito": "C",
+      "comentario": "Os quatro itens estão certos: vitaliciedade após 2 anos e inamovibilidade (art. 128, § 5º, I); a quarentena de três anos do art. 95, parágrafo único, V, aplica-se ao MP por força do art. 128, § 6º; e é vedado receber honorários, percentagens ou custas (art. 128, § 5º, II, a)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da investigação criminal pelo MP e da Defensoria Pública, julgue os itens.\nI. O STF reconheceu ao MP competência investigatória própria, com controle judicial.\nII. A investigação do MP dispensa a reserva de jurisdição.\nIII. A Defensoria tem legitimidade para propor ação civil pública.\nIV. A Defensoria pode exercer advocacia privada sem restrições.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0.",
+        "B) 2.",
+        "C) 1.",
+        "D) 3.",
+        "E) 4."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e III (Tema 184; ADI 3.943). O item II está errado: a investigação deve respeitar a reserva de jurisdição. O item IV está errado: é vedado ao defensor exercer advocacia fora das atribuições institucionais (art. 134, § 1º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Conselho Nacional do Ministério Público, assinale a opção correta.",
+      "alternativas": [
+        "A) É composto por quatorze membros e presidido pelo Procurador-Geral da República.",
+        "B) É composto por onze membros e presidido pelo Ministro da Justiça.",
+        "C) É composto por quinze membros e presidido pelo Procurador-Geral da República.",
+        "D) É composto por quatorze membros e presidido pelo Presidente do STF.",
+        "E) É composto por nove membros e presidido pelo Presidente do Senado."
+      ],
+      "gabarito": "A",
+      "comentario": "O CNMP tem quatorze membros e é presidido pelo PGR (art. 130-A, caput e inciso I). As demais alternativas trazem composição ou presidência erradas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Procurador-Geral de Justiça de um Estado é destituído. Assinale a opção correta quanto à destituição.",
+      "alternativas": [
+        "A) Pode ocorrer por decreto do Governador do estado.",
+        "B) Pode ocorrer por decisão do Presidente da República.",
+        "C) Pode ocorrer por maioria simples da Assembleia Legislativa.",
+        "D) Pode ocorrer por decisão monocrática do STF.",
+        "E) Pode ocorrer por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar."
+      ],
+      "gabarito": "E",
+      "comentario": "O PGJ pode ser destituído por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar (art. 128, § 4º). O decreto do Governador não basta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Ministério Público e da Advocacia, julgue os itens.\nI. A PGFN executa a dívida ativa de natureza tributária da União.\nII. A inviolabilidade do advogado é absoluta, não encontrando limites na lei.\nIII. O MP tem autonomia funcional e administrativa.\nIV. O advogado é indispensável à administração da justiça.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "C",
+      "comentario": "Estão certos os itens I, III e IV (art. 131, § 3º; art. 127, § 2º; art. 133). O item II está errado: a inviolabilidade do advogado vale nos limites da lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma comarca sem defensor público, um réu sem advogado precisa de defesa no processo criminal. Assinale a opção correta.",
+      "alternativas": [
+        "A) O réu deve ficar sem defesa até a instalação da Defensoria.",
+        "B) O processo deve ser arquivado.",
+        "C) O juiz nomeia advogado dativo para o réu.",
+        "D) O promotor de Justiça passa a defender o réu.",
+        "E) O Governador deve nomear um defensor antes de qualquer ato."
+      ],
+      "gabarito": "C",
+      "comentario": "A ausência de defensoria não autoriza deixar o réu sem defesa. O juiz nomeia advogado dativo, garantindo a defesa técnica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma Defensoria Pública propõe ação civil pública em favor de moradores de uma comunidade. Assinale a opção correta.",
+      "alternativas": [
+        "A) Não tem legitimidade, pois a ação civil pública é exclusiva do MP.",
+        "B) Só pode propor a ação se o MP concordar previamente.",
+        "C) Depende de autorização prévia do Governador do estado.",
+        "D) Tem legitimidade, segundo o STF (ADI 3.943).",
+        "E) Só pode propor ação de natureza criminal."
+      ],
+      "gabarito": "D",
+      "comentario": "O STF reconheceu a legitimidade da Defensoria para propor ação civil pública (ADI 3.943), em coerência com a defesa de direitos coletivos do art. 134."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a Advocacia Pública e a Defensoria Pública.\nI. O Advogado-Geral da União tem mandato fixo de quatro anos.\nII. A PGFN executa a dívida ativa tributária da União.\nIII. A Defensoria tem iniciativa de sua proposta orçamentária.\nIV. Os procuradores estaduais têm ingresso sem a participação da OAB.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens II e III (art. 131, § 3º; art. 134, § 2º). O item I está errado: o Advogado-Geral da União é de livre nomeação, sem mandato fixo. O item IV está errado: o concurso dos procuradores estaduais tem participação da OAB."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com base no regime do Ministério Público e da Defensoria, julgue os itens.\nI. A ação penal pública é privativa do Ministério Público.\nII. A ação penal privada subsidiária é a regra no processo penal.\nIII. A Defensoria pode exercer advocacia fora de suas atribuições.\nIV. O MP tem autonomia funcional e administrativa.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e IV (art. 129, I; art. 127, § 2º). O item II está errado: a ação penal privada subsidiária é exceção (art. 5º, LIX). O item III está errado: é vedado ao defensor exercer advocacia fora das atribuições institucionais (art. 134, § 1º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Defensoria Pública, julgue os itens.\nI. Tem autonomia funcional e administrativa.\nII. É vedado ao defensor exercer advocacia fora das atribuições institucionais.\nIII. Tem princípios de unidade, indivisibilidade e independência funcional.\nIV. A Defensoria atua apenas na defesa criminal.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos apenas os itens I e IV.",
+        "B) Estão certos apenas os itens II e IV.",
+        "C) Estão certos os itens I, II e III.",
+        "D) Estão certos apenas os itens III e IV.",
+        "E) Estão certos apenas os itens I e II."
+      ],
+      "gabarito": "C",
+      "comentario": "I, II e III estão certos (art. 134, §§ 1º e 2º). O item IV está errado: a Defensoria atua também na defesa cível e coletiva, inclusive por ação civil pública."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o MP, a Advocacia e a Defensoria.\nI. O MP tem autonomia funcional e administrativa.\nII. A inviolabilidade do advogado vale nos limites da lei.\nIII. A Defensoria tem legitimidade para ação civil pública.\nIV. O membro do MP pode receber custas processuais.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "C",
+      "comentario": "I, II e III estão certos (art. 127, § 2º; art. 133; ADI 3.943). O item IV está errado: é vedado ao membro do MP receber custas ou honorários processuais (art. 128, § 5º, II)."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "Art. 127",
+      "x": "Art. 127. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.\n§ 1º São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.\n§ 2º Ao Ministério Público é assegurada autonomia funcional e administrativa, podendo, observado o disposto no art. 169, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos, a política remuneratória e os planos de carreira; a lei disporá sobre sua organização e funcionamento.\n§ 3º O Ministério Público elaborará sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias.\n§ 4º Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 3º.\n§ 5º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 3º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual.\n§ 6º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais."
+    },
+    {
+      "a": "Art. 128",
+      "x": "Art. 128. O Ministério Público abrange:\nI - o Ministério Público da União, que compreende:\na) o Ministério Público Federal;\nb) o Ministério Público do Trabalho;\nc) o Ministério Público Militar;\nd) o Ministério Público do Distrito Federal e Territórios;\nII - os Ministérios Públicos dos Estados.\n§ 1º O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução.\n§ 2º A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, deverá ser precedida de autorização da maioria absoluta do Senado Federal.\n§ 3º Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução.\n§ 4º Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.\n§ 5º Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, observadas, relativamente a seus membros:\nI - as seguintes garantias:\na) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado;\nb) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa;\nc) irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, e ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I;\nII - as seguintes vedações:\na) receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais;\nb) exercer a advocacia;\nc) participar de sociedade comercial, na forma da lei;\nd) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério;\ne) exercer atividade político-partidária;\nf) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.\n§ 6º Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V."
+    },
+    {
+      "a": "Art. 129",
+      "x": "Art. 129. São funções institucionais do Ministério Público:\nI - promover, privativamente, a ação penal pública, na forma da lei;\nII - zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados nesta Constituição, promovendo as medidas necessárias a sua garantia;\nIII - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;\nIV - promover a ação de inconstitucionalidade ou representação para fins de intervenção da União e dos Estados, nos casos previstos nesta Constituição;\nV - defender judicialmente os direitos e interesses das populações indígenas;\nVI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva;\nVII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior;\nVIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;\nIX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.\n§ 1º A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto nesta Constituição e na lei.\n§ 2º As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que deverão residir na comarca da respectiva lotação, salvo autorização do chefe da instituição.\n§ 3º O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos, assegurada a participação da Ordem dos Advogados do Brasil em sua realização, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observando-se, nas nomeações, a ordem de classificação.\n§ 4º Aplica-se ao Ministério Público, no que couber, o disposto no art. 93.\n§ 5º A distribuição de processos no Ministério Público será imediata."
+    },
+    {
+      "a": "Art. 130",
+      "x": "Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta seção pertinentes a direitos, vedações e forma de investidura."
+    },
+    {
+      "a": "Art. 130-A",
+      "x": "Art. 130-A. O Conselho Nacional do Ministério Público compõe-se de quatorze membros nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal, para um mandato de dois anos, admitida uma recondução, sendo:\nI - o Procurador-Geral da República, que o preside;\nII - quatro membros do Ministério Público da União, assegurada a representação de cada uma de suas carreiras;\nIII - três membros do Ministério Público dos Estados;\nIV - dois juízes, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça;\nV - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil;\nVI - dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.\n§ 1º Os membros do Conselho oriundos do Ministério Público serão indicados pelos respectivos Ministérios Públicos, na forma da lei.\n§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo-lhe:\nI - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;\nII - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas;\nIII - receber e conhecer das reclamações contra membros ou órgãos do Ministério Público da União ou dos Estados, inclusive contra seus serviços auxiliares, sem prejuízo da competência disciplinar e correicional da instituição, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa;\nIV - rever, de ofício ou mediante provocação, os processos disciplinares de membros do Ministério Público da União ou dos Estados julgados há menos de um ano;\nV - elaborar relatório anual, propondo as providências que julgar necessárias sobre a situação do Ministério Público no País e as atividades do Conselho, o qual deve integrar a mensagem prevista no art. 84, XI.\n§ 3º O Conselho escolherá, em votação secreta, um Corregedor nacional, dentre os membros do Ministério Público que o integram, vedada a recondução, competindo-lhe, além das atribuições que lhe forem conferidas pela lei, as seguintes:\nI - receber reclamações e denúncias, de qualquer interessado, relativas aos membros do Ministério Público e dos seus serviços auxiliares;\nII - exercer funções executivas do Conselho, de inspeção e correição geral;\nIII - requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público.\n§ 4º O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficiará junto ao Conselho.\n§ 5º Leis da União e dos Estados criarão ouvidorias do Ministério Público, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Ministério Público, inclusive contra seus serviços auxiliares, representando diretamente ao Conselho Nacional do Ministério Público."
+    },
+    {
+      "a": "Art. 131",
+      "x": "Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.\n§ 1º A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.\n§ 2º O ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos.\n§ 3º Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei."
+    },
+    {
+      "a": "Art. 132",
+      "x": "Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas.\nParágrafo único. Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias."
+    },
+    {
+      "a": "Art. 133",
+      "x": "Art. 133. O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei."
+    },
+    {
+      "a": "Art. 134",
+      "x": "Art. 134. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal.\n§ 1º Lei complementar organizará a Defensoria Pública da União e do Distrito Federal e dos Territórios e prescreverá normas gerais para sua organização nos Estados, em cargos de carreira, providos, na classe inicial, mediante concurso público de provas e títulos, assegurada a seus integrantes a garantia da inamovibilidade e vedado o exercício da advocacia fora das atribuições institucionais.\n§ 2º Às Defensorias Públicas Estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias e subordinação ao disposto no art. 99, § 2º.\n§ 3º Aplica-se o disposto no § 2º às Defensorias Públicas da União e do Distrito Federal.\n§ 4º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, aplicando-se também, no que couber, o disposto no art. 93 e no inciso II do art. 96 desta Constituição Federal."
+    },
+    {
+      "a": "Art. 135",
+      "x": "Art. 135. Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do art. 39, § 4º."
+    },
+    {
+      "a": "Art. 5º, LIX",
+      "x": "LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;"
+    },
+    {
+      "a": "Art. 5º, LXXIV",
+      "x": "LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;"
+    },
+    {
+      "a": "Art. 144, § 8º-B",
+      "x": "§ 8º-B As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público."
+    }
+  ]
+}

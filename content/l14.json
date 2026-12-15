@@ -1,0 +1,874 @@
+{
+ "id": "l14",
+ "titulo": "Lei 9.605/1998: crimes ambientais",
+ "resumo": [
+  {
+   "titulo": "A. Parte geral: concurso de pessoas e responsabilidade da pessoa jurídica",
+   "texto": [
+    "A Lei 9.605/1998 reúne a tutela penal e administrativa do meio ambiente. Ela convive com outras normas penais ambientais e, no que não conflitar, aplica-se o **Código Penal subsidiariamente**. O art. 2º cuida do concurso de pessoas: responde quem concorre para o crime **na medida da sua culpabilidade** e também o diretor, administrador, membro de conselho ou de órgão técnico, auditor, gerente, preposto ou mandatário de pessoa jurídica que, **sabendo** da conduta criminosa de outrem, **deixa de impedi-la quando podia agir**. É uma omissão imprópria: o dever de agir decorre da posição de garante.",
+    "O art. 3º prevê a **responsabilidade penal da pessoa jurídica**, além da administrativa e civil. Exige dois requisitos cumulativos: a infração decorre de **decisão do representante legal ou contratual (ou do órgão colegiado)** e foi cometida **no interesse ou benefício da entidade**. A responsabilidade da pessoa jurídica **não exclui** a das pessoas físicas autoras, coautoras ou partícipes (parágrafo único).",
+    "O STF, no RE 548.181, abandonou a chamada **teoria da dupla imputação necessária**: a pessoa jurídica pode ser denunciada e condenada ainda que não se identifique ou não se condene a pessoa física. O art. 4º permite a **desconsideração da personalidade jurídica** sempre que ela for obstáculo ao ressarcimento de prejuízos causados à qualidade do meio ambiente."
+   ],
+   "lei": "Art. 2º Quem, de qualquer forma, concorre para a prática dos crimes previstos nesta Lei, incide nas penas a estes cominadas, na medida da sua culpabilidade, bem como o diretor, o administrador, o membro de conselho e de órgão técnico, o auditor, o gerente, o preposto ou mandatário de pessoa jurídica, que, sabendo da conduta criminosa de outrem, deixar de impedir a sua prática, quando podia agir para evitá-la.\nArt. 3º As pessoas jurídicas serão responsabilizadas administrativa, civil e penalmente conforme o disposto nesta Lei, nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício da sua entidade.\nParágrafo único. A responsabilidade das pessoas jurídicas não exclui a das pessoas físicas, autoras, coautoras ou partícipes do mesmo fato.",
+   "itens": [
+    "Dirigente que sabe do crime e [[podia agir]] para evitá-lo responde pelo art. 2º.",
+    "A pessoa jurídica responde penal, [[administrativa]] e civilmente.",
+    "Requisitos do art. 3º: decisão do [[representante legal ou contratual]] (ou órgão colegiado) e [[interesse ou benefício]] da entidade.",
+    "A responsabilidade da pessoa jurídica [[não exclui]] a das pessoas físicas.",
+    "STF (RE 548.181): [[não exige]] a dupla imputação; a PJ pode ser condenada sozinha.",
+    "Desconsideração da personalidade jurídica quando for obstáculo ao [[ressarcimento]] do dano (art. 4º).",
+    "Aplicação subsidiária do Código Penal e do CPP, naquilo que a lei não dispuser de forma diversa."
+   ],
+   "exemplo": "O conselho de uma mineradora decide lançar rejeitos em rio para economizar o custo de tratamento. A empresa responde penalmente (decisão do órgão colegiado, em benefício da entidade) e os dirigentes que decidiram também. O gerente que soube e podia impedir, mas se omitiu, responde pelo art. 2º.",
+   "juris": [
+    {
+     "t": "STF, RE 548.181/PR: a responsabilização penal da pessoa jurídica por crime ambiental não depende da imputação ou condenação simultânea da pessoa física (superada a dupla imputação necessária). Confira data e relatoria.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A banca costuma afirmar que a PJ só responde se a pessoa física for denunciada junto. Está errado desde o RE 548.181."
+  },
+  {
+   "titulo": "B. Aplicação da pena: circunstâncias, atenuantes e agravantes",
+   "texto": [
+    "O art. 6º manda o juiz observar, na imposição e gradação da pena, **a gravidade do fato** (motivos da infração e consequências para a saúde pública e para o meio ambiente), os **antecedentes do infrator** quanto ao cumprimento da legislação ambiental e, para a multa, a **situação econômica** do infrator.",
+    "As **atenuantes** do art. 14 são: baixo grau de instrução ou escolaridade do agente; arrependimento do infrator, manifestado pela espontânea reparação do dano ou limitação significativa da degradação; comunicação prévia do perigo iminente de degradação; colaboração com os agentes encarregados da vigilância e do controle ambiental.",
+    "As **agravantes** do art. 15 incluem reincidência em crimes ambientais, vantagem pecuniária, coagir outrem à execução material, grave risco à saúde pública ou ao meio ambiente, dano à propriedade alheia, crime em unidades de conservação, áreas urbanas, período de defeso, domingos, feriados e noite, em época de seca ou inundação, com métodos cruéis, mediante fraude ou abuso de confiança, abuso de licença, contra espécies ameaçadas e facilitado por funcionário público no exercício de funções."
+   ],
+   "itens": [
+    "Gradação da pena: gravidade do fato, [[antecedentes ambientais]] e situação econômica (para a multa).",
+    "Atenuante: [[baixo grau de instrução]] do agente.",
+    "Atenuante: arrependimento com [[reparação espontânea]] do dano ou limitação significativa da degradação.",
+    "Atenuante: comunicação prévia do [[perigo iminente]] e colaboração com a fiscalização.",
+    "Agravante: reincidência [[em crimes ambientais]] (não em qualquer crime).",
+    "Agravantes ligam-se a lugar (unidade de conservação, área urbana), tempo (defeso, noite, feriado) e meio (métodos cruéis)."
+   ],
+   "atencao": "A agravante de reincidência da lei fala em **crimes ambientais**; a reincidência comum, do CP, é outra figura."
+  },
+  {
+   "titulo": "C. Penas alternativas, sursis e multa",
+   "texto": [
+    "As penas restritivas de direitos são **autônomas** e substituem a privativa de liberdade quando o crime for **culposo** ou a pena aplicada for **inferior a 4 anos**, e as circunstâncias subjetivas (culpabilidade, antecedentes, conduta social, personalidade, motivos e circunstâncias) indicarem que a substituição basta (art. 7º). Têm a mesma duração da pena substituída. Atenção: a lei ambiental **não exige** crime sem violência ou grave ameaça, como o art. 44 do CP.",
+    "As espécies (art. 8º) são: prestação de serviços à comunidade, interdição temporária de direitos, suspensão de atividades, prestação pecuniária e recolhimento domiciliar. A **interdição temporária** (art. 10) é a proibição de contratar com o Poder Público, receber incentivos fiscais e participar de licitações, por **5 anos** nos crimes dolosos e **3 anos** nos culposos. A **prestação pecuniária** (art. 12) vai de **1 a 360 salários mínimos**.",
+    "O **sursis** (art. 16) cabe para condenação a pena privativa **não superior a 3 anos**, ao contrário do CP (2 anos). A **multa** (art. 18) segue os critérios do CP, mas, se ineficaz mesmo no valor máximo, pode ser aumentada **até 3 vezes**, considerando a vantagem econômica auferida."
+   ],
+   "lei": "Art. 7º As penas restritivas de direitos são autônomas e substituem as privativas de liberdade quando: I - tratar-se de crime culposo ou for aplicada a pena privativa de liberdade inferior a quatro anos; II - a culpabilidade, os antecedentes, a conduta social e a personalidade do condenado, bem como os motivos e as circunstâncias do crime indicarem que a substituição seja suficiente para efeitos de reprovação e prevenção do crime.\nArt. 16. Nos crimes previstos nesta Lei, a suspensão condicional da pena pode ser aplicada nos casos de condenação a pena privativa de liberdade não superior a três anos.\nArt. 18. A multa será calculada segundo os critérios do Código Penal; se revelar-se ineficaz, ainda que aplicada no valor máximo, poderá ser aumentada até três vezes, tendo em vista o valor da vantagem econômica auferida.",
+   "itens": [
+    "Substituição: crime [[culposo]] ou pena privativa [[inferior a 4 anos]].",
+    "Restritiva de direitos tem a [[mesma duração]] da pena substituída.",
+    "Interdição temporária: [[5 anos]] (doloso) e [[3 anos]] (culposo).",
+    "Prestação pecuniária: de [[1 a 360]] salários mínimos.",
+    "Sursis ambiental: condenação [[até 3 anos]] (no CP, 2 anos).",
+    "Multa ineficaz pode ser aumentada até [[3 vezes]].",
+    "Espécies do art. 8º: serviços à comunidade, interdição, suspensão de atividades, prestação pecuniária e recolhimento domiciliar."
+   ],
+   "exemplo": "Pescador condenado a 3 anos de detenção por crime ambiental doloso, sem antecedentes: pode ter sursis (limite de 3 anos) e, alternativamente, substituição por restritivas (pena inferior a 4 anos).",
+   "atencao": "O erro clássico é aplicar o limite do CP (2 anos de sursis). Na Lei 9.605, o limite é 3 anos."
+  },
+  {
+   "titulo": "D. Pena da pessoa jurídica e processo penal",
+   "texto": [
+    "As penas da pessoa jurídica (art. 21) são **multa, restritivas de direitos e prestação de serviços à comunidade**, aplicáveis isolada, cumulativa ou alternativamente. As restritivas (art. 22) são suspensão parcial ou total de atividades, interdição temporária de estabelecimento, obra ou atividade e proibição de contratar com o Poder Público e dele obter subsídios, subvenções ou doações, por prazo **não superior a 10 anos**.",
+    "A prestação de serviços (art. 23) consiste em custeio de programas e projetos ambientais, execução de obras de recuperação de áreas degradadas, manutenção de espaços públicos e contribuições a entidades ambientais ou culturais. Se a empresa foi constituída ou usada **preponderantemente para facilitar ou ocultar crime ambiental**, sofre **liquidação forçada**, e o patrimônio é considerado instrumento do crime, **perdido em favor do Fundo Penitenciário Nacional** (art. 24).",
+    "A **ação penal é pública incondicionada** (art. 26). Nos crimes de menor potencial ofensivo, a **transação penal** (art. 76 da Lei 9.099/95) só pode ser proposta se houve **prévia composição do dano ambiental**, salvo comprovada impossibilidade (art. 27). A ação civil de reparação do dano ambiental é **imprescritível**, segundo o STJ."
+   ],
+   "lei": "Art. 21. As penas aplicáveis isolada, cumulativa ou alternativamente às pessoas jurídicas, de acordo com o disposto no art. 3º, são: I - multa; II - restritivas de direitos; III - prestação de serviços à comunidade.\nArt. 22. As penas restritivas de direitos da pessoa jurídica são: suspensão parcial ou total de atividades; interdição temporária de estabelecimento, obra ou atividade; proibição de contratar com o Poder Público, bem como dele obter subsídios, subvenções ou doações, por prazo não superior a dez anos.\nArt. 24. A pessoa jurídica constituída ou utilizada, preponderantemente, com o fim de permitir, facilitar ou ocultar a prática de crime definido nesta Lei terá decretada sua liquidação forçada, seu patrimônio será considerado instrumento do crime e como tal perdido em favor do Fundo Penitenciário Nacional.\nArt. 26. Nas infrações penais previstas nesta Lei, a ação penal é pública incondicionada.\nArt. 27. Nos crimes ambientais de menor potencial ofensivo, a proposta de aplicação imediata de pena restritiva de direitos ou multa, prevista no art. 76 da Lei 9.099/95, somente poderá ser formulada desde que tenha havido a prévia composição do dano ambiental, de que trata o art. 74 da mesma Lei, salvo em caso de comprovada impossibilidade.",
+   "itens": [
+    "Penas da PJ: multa, [[restritivas de direitos]] e prestação de serviços à comunidade.",
+    "Proibição de contratar com o Poder Público: até [[10 anos]] para a PJ.",
+    "Liquidação forçada se a PJ foi criada ou usada [[preponderantemente]] para facilitar o crime.",
+    "Patrimônio da PJ liquidada vira instrumento do crime e vai para o [[Funpen]].",
+    "Ação penal: [[pública incondicionada]].",
+    "Transação penal só com [[prévia composição do dano]], salvo impossibilidade comprovada."
+   ],
+   "atencao": "Prazo de 10 anos vale para a pessoa jurídica (art. 22). Para a pessoa física, a interdição é de 5 ou 3 anos (art. 10)."
+  },
+  {
+   "titulo": "E. Crimes contra a fauna: caça e utilização (arts. 29 a 31)",
+   "texto": [
+    "O **art. 29** pune quem mata, persegue, caça, apanha ou utiliza espécimes da **fauna silvestre**, nativos ou em rota migratória, sem permissão, licença ou autorização, ou em desacordo com a obtida: **detenção de 6 meses a 1 ano e multa**, infração de menor potencial ofensivo. O §1º equipara quem impede a procriação, modifica, danifica ou destrói ninho, abrigo ou criadouro natural, ou vende, expõe à venda, exporta, adquire, guarda, mantém em cativeiro ou depósito, utiliza ou transporta ovos, larvas ou espécimes provenientes de criadouros não autorizados.",
+    "O §2º traz um **perdão judicial facultativo**: na guarda doméstica de espécie silvestre **não ameaçada de extinção**, o juiz pode deixar de aplicar a pena. As **causas de aumento** do §4º elevam a pena **da metade**: espécie rara ou ameaçada (ainda que só no local), período proibido à caça, noite, abuso de licença, unidade de conservação, métodos capazes de destruição em massa. No §5º, a **caça profissional** aumenta a pena **até o triplo**. O §6º afasta o art. 29 dos **atos de pesca**, que têm regramento próprio.",
+    "O art. 30 pune exportar peles e couros de anfíbios e répteis em bruto, sem autorização (**reclusão de 1 a 3 anos e multa**). O art. 31 pune introduzir espécime animal no País sem parecer técnico oficial favorável e licença (**detenção de 3 meses a 1 ano e multa**)."
+   ],
+   "lei": "Art. 29. Matar, perseguir, caçar, apanhar, utilizar espécimes da fauna silvestre, nativos ou em rota migratória, sem a devida permissão, licença ou autorização da autoridade competente, ou em desacordo com a obtida: Pena - detenção de seis meses a um ano, e multa.\n§ 2º No caso de guarda doméstica de espécie silvestre não considerada ameaçada de extinção, pode o juiz, considerando as circunstâncias, deixar de aplicar a pena.\n§ 4º A pena é aumentada de metade, se o crime é praticado: I - contra espécie rara ou considerada ameaçada de extinção, ainda que somente no local da infração; II - em período proibido à caça; III - durante a noite; IV - com abuso de licença; V - em unidade de conservação; VI - com emprego de métodos ou instrumentos capazes de provocar destruição em massa.\n§ 5º A pena é aumentada até o triplo, se o crime decorre do exercício de caça profissional.\n§ 6º As disposições deste artigo não se aplicam aos atos de pesca.",
+   "itens": [
+    "Art. 29, caput: [[detenção de 6 meses a 1 ano]] e multa.",
+    "Guarda doméstica de espécie não ameaçada: o juiz pode [[deixar de aplicar a pena]] (§2º).",
+    "Aumento de [[metade]] nas hipóteses do §4º (espécie ameaçada, período proibido, noite, abuso de licença, unidade de conservação, destruição em massa).",
+    "Caça profissional: aumento [[até o triplo]] (§5º).",
+    "O art. 29 [[não se aplica]] à pesca (§6º).",
+    "Fauna silvestre é o objeto; espécime proveniente de [[criadouro não autorizado]] gera o crime do §1º, III.",
+    "Art. 30: exportar peles de anfíbios e répteis em bruto, reclusão de 1 a 3 anos."
+   ],
+   "exemplo": "Caçador profissional abate, de madrugada, animal de espécie ameaçada no local: incidem causas de aumento do §4º (espécie ameaçada e noite) e a do §5º (caça profissional). Cada majorante opera na terceira fase da dosimetria.",
+   "atencao": "As majorantes do §4º são de **metade**; só a caça profissional vai **até o triplo**. A banca inverte os valores."
+  },
+  {
+   "titulo": "F. Maus-tratos a animais (art. 32)",
+   "texto": [
+    "O art. 32 pune **praticar ato de abuso, maus-tratos, ferir ou mutilar animais silvestres, domésticos ou domesticados, nativos ou exóticos**: detenção de 3 meses a 1 ano e multa. O §1º equipara quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, **quando existirem recursos alternativos**.",
+    "O **§1º-A** é a **forma qualificada**: se a vítima é **cão ou gato**, a pena passa a **reclusão de 2 a 5 anos, multa e proibição da guarda**. O §1º-B equipara quem realiza ou permite tatuagem e piercing em cães e gatos com fins estéticos. O **§2º** aumenta a pena de **1/6 a 1/3** se ocorre **morte do animal**.",
+    "Há, portanto, três patamares a memorizar: caput (detenção, 3 meses a 1 ano), cão ou gato (reclusão, 2 a 5 anos) e a majorante da morte (1/6 a 1/3), que incide sobre qualquer das formas. Não existe forma preterdolosa nesses tipos."
+   ],
+   "lei": "Art. 32. Praticar ato de abuso, maus-tratos, ferir ou mutilar animais silvestres, domésticos ou domesticados, nativos ou exóticos: Pena - detenção, de três meses a um ano, e multa.\n§ 1º Incorre nas mesmas penas quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos.\n§ 1º-A Quando se tratar de cão ou gato, a pena para as condutas descritas no caput deste artigo será de reclusão, de 2 (dois) a 5 (cinco) anos, multa e proibição da guarda.\n§ 1º-B Incorre nas mesmas penas quem realiza ou permite a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos.\n§ 2º A pena é aumentada de um sexto a um terço, se ocorre morte do animal.",
+   "itens": [
+    "Caput: [[detenção de 3 meses a 1 ano]] e multa, para qualquer animal.",
+    "Cão ou gato: [[reclusão de 2 a 5 anos]], multa e proibição da guarda.",
+    "Experiência dolorosa ou cruel: só é crime se houver [[recursos alternativos]].",
+    "Morte do animal: aumento de [[1/6 a 1/3]].",
+    "Tatuagem e piercing estéticos em cães e gatos são [[equiparados]] (§1º-B)."
+   ],
+   "exemplo": "Tutor que espanca o próprio gato até a morte: incide o §1º-A (reclusão de 2 a 5 anos) com a majorante do §2º (1/6 a 1/3).",
+   "atencao": "O animal pode ser silvestre, doméstico ou domesticado, nativo ou exótico. A qualificadora de pena maior vale **só** para cão e gato."
+  },
+  {
+   "titulo": "G. Pesca criminosa (arts. 33 a 35)",
+   "texto": [
+    "O art. 33 pune provocar, pela emissão de efluentes ou carreamento de materiais, o **perecimento de espécimes da fauna aquática** existentes em rios, lagos, açudes, lagoas, baías ou águas jurisdicionais: detenção de 1 a 3 anos, ou multa, ou ambas.",
+    "O **art. 34** pune pescar em período em que a pesca é proibida ou em lugares interditados por órgão competente: **detenção de 1 a 3 anos ou multa, ou ambas**. O parágrafo único equipara quem pesca espécies que devam ser preservadas ou espécimes menores que o permitido, pesca em quantidade superior à permitida ou com aparelhos, petrechos, técnicas e métodos não permitidos, e quem transporta, comercializa, beneficia ou industrializa produto da pesca proibida.",
+    "O **art. 35** é mais grave: pescar com **explosivos** (ou substâncias que, em contato com a água, produzam efeito semelhante) ou com **substâncias tóxicas** (ou outro meio proibido pela autoridade): **reclusão de 1 a 5 anos**. O STJ já reconheceu a **insignificância** no art. 34 em caso específico: pescador que devolve vivo o único peixe, sem atingir espécie ameaçada e sem atividade profissional."
+   ],
+   "lei": "Art. 34. Pescar em período no qual a pesca seja proibida ou em lugares interditados por órgão competente: Pena - detenção de um ano a três anos ou multa, ou ambas as penas cumulativamente.\nArt. 35. Pescar mediante a utilização de: I - explosivos ou substâncias que, em contato com a água, produzam efeito semelhante; II - substâncias tóxicas, ou outro meio proibido pela autoridade competente: Pena - reclusão de um ano a cinco anos.",
+   "itens": [
+    "Art. 34: pesca em período proibido ou local interditado, [[detenção de 1 a 3 anos]] ou multa ou ambas.",
+    "Art. 35: pesca com explosivos ou tóxicos, [[reclusão de 1 a 5 anos]].",
+    "Pescar espécime abaixo do tamanho permitido é [[equiparado]] ao art. 34.",
+    "Transportar ou comercializar produto de pesca proibida também é crime do [[art. 34, parágrafo único]].",
+    "Insignificância no art. 34 só em caso concreto: devolução do [[único peixe]] vivo, sem espécie ameaçada."
+   ],
+   "juris": [
+    {
+     "t": "STJ, REsp 1.409.051/SC (Info 602): afastou o crime do art. 34 quando o pescador devolve vivo ao rio o único peixe, sem atingir espécie ameaçada e sem sinal de atividade profissional.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "O art. 29 não se aplica à pesca (§6º). A pesca tem regime próprio nos arts. 34 e 35."
+  },
+  {
+   "titulo": "H. Crimes contra a flora e o ordenamento urbano",
+   "texto": [
+    "O **art. 38** pune destruir ou danificar floresta de **preservação permanente**, ainda que em formação, ou utilizá-la contra as normas de proteção (**detenção de 1 a 3 anos, ou multa, ou ambas**; se culposo, a pena cai à metade). O art. 39 pune cortar árvores em floresta de preservação permanente sem permissão. O **art. 40** pune dano direto ou indireto às Unidades de Conservação (**reclusão de 1 a 5 anos**). O **art. 41** pune provocar incêndio em mata ou floresta (**reclusão de 2 a 4 anos e multa**; culposo: detenção de 6 meses a 1 ano e multa). O **art. 42** pune fabricar, vender, transportar ou soltar **balões** que possam provocar incêndios (**detenção de 1 a 3 anos ou multa**).",
+    "O **art. 50-A** pune desmatar, explorar economicamente ou degradar floresta em terras públicas ou devolutas sem autorização (**reclusão de 2 a 4 anos e multa**). Não é crime se necessário à **subsistência imediata** do agente ou de sua família (§1º). Se a área passar de **1.000 hectares**, a pena aumenta **1 ano por milhar de hectare** (§2º). O art. 51 pune comercializar ou usar motosserra sem licença ou registro; o art. 46, receber ou adquirir madeira, lenha ou carvão sem licença.",
+    "O **art. 53** traz causas de aumento de **1/6 a 1/3** para os crimes dessa seção: diminuição de águas naturais, erosão do solo ou modificação do regime climático; período de queda de sementes ou de formação de vegetações; contra espécies raras ou ameaçadas; em época de seca ou inundação; durante a noite, em domingo ou feriado.",
+    "No **ordenamento urbano**, o art. 62 pune destruir, inutilizar ou deteriorar bem especialmente protegido (**reclusão de 1 a 3 anos e multa**), e o art. 63, alterar o aspecto ou estrutura de edificação ou local protegido. O **art. 64** pune construir em solo não edificável (**detenção de 6 meses a 1 ano e multa**). O **art. 65** pune **pichar** ou conspurcar edificação ou monumento urbano (**detenção de 3 meses a 1 ano e multa**; **6 meses a 1 ano** se o bem é tombado). O **grafite artístico consentido** não é crime (§2º)."
+   ],
+   "lei": "Art. 38. Destruir ou danificar floresta considerada de preservação permanente, mesmo que em formação, ou utilizá-la com infringência das normas de proteção: Pena - detenção, de um a três anos, ou multa, ou ambas as penas cumulativamente. Parágrafo único. Se o crime for culposo, a pena será reduzida à metade.\nArt. 40. Causar dano direto ou indireto às Unidades de Conservação e às áreas de que trata o art. 27 do Decreto 99.274/1990: Pena - reclusão, de um a cinco anos.\nArt. 41. Provocar incêndio em mata ou floresta: Pena - reclusão, de dois a quatro anos, e multa. Parágrafo único. Se o crime é culposo, a pena é de detenção de seis meses a um ano, e multa.\nArt. 50-A. Desmatar, explorar economicamente ou degradar floresta, plantada ou nativa, em terras de domínio público ou devolutas, sem autorização do órgão competente: Pena - reclusão de 2 (dois) a 4 (quatro) anos e multa. § 1º Não é crime a conduta praticada quando necessária à subsistência imediata pessoal do agente ou de sua família. § 2º Se a área explorada for superior a 1.000 ha (mil hectares), a pena será aumentada de 1 (um) ano por milhar de hectare.\nArt. 65. Pichar, ou por outro meio conspurcar edificação ou monumento urbano: Pena - detenção, de 3 (três) meses a 1 (um) ano, e multa. § 1º Se o ato for realizado em monumento ou coisa tombada em virtude do seu valor artístico, arqueológico ou histórico, a pena é de 6 (seis) meses a 1 (um) ano de detenção e multa.",
+   "itens": [
+    "Art. 38: dano a floresta de preservação permanente, [[detenção de 1 a 3 anos]], ou multa, ou ambas; culposo, pena [[à metade]].",
+    "Art. 40: dano a Unidade de Conservação, [[reclusão de 1 a 5 anos]].",
+    "Art. 41: incêndio em mata ou floresta, [[reclusão de 2 a 4 anos]] e multa.",
+    "Art. 42 (balões): detenção de 1 a 3 anos [[ou multa]].",
+    "Art. 50-A: não é crime se necessário à [[subsistência imediata]]; acima de 1.000 ha, [[+1 ano por milhar]].",
+    "Art. 53: aumento de [[1/6 a 1/3]] (seca, noite, domingo, feriado, espécies ameaçadas, erosão).",
+    "Art. 64 (solo não edificável): [[detenção de 6 meses a 1 ano]] e multa.",
+    "Art. 65 (pichação): 3 meses a 1 ano; [[bem tombado]]: 6 meses a 1 ano.",
+    "Grafite artístico [[consentido]] pelo proprietário não é crime."
+   ],
+   "exemplo": "Proprietário derruba vegetação para erguer casa em solo não edificável, sem outro propósito: pelo STJ, o art. 64 absorve o art. 48 (impedir regeneração), pois a destruição foi crime-meio.",
+   "juris": [
+    {
+     "t": "STJ, REsp 1.639.723/PR (Info 597): o crime do art. 64 absorve o do art. 48 quando a destruição da vegetação teve como único intento construir em local não edificável; se havia outro propósito, há concurso de crimes.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Incêndio doloso (art. 41) é reclusão; balões (art. 42) é detenção. E o art. 50-A só trata de terras **públicas ou devolutas**."
+  },
+  {
+   "titulo": "I. Poluição e produtos perigosos (arts. 54 a 61)",
+   "texto": [
+    "O **art. 54** pune causar poluição de qualquer natureza em níveis que **resultem ou possam resultar** em danos à saúde humana, ou que provoquem mortandade de animais ou destruição significativa da flora: **reclusão de 1 a 4 anos e multa**. O STJ entende que a primeira parte é **crime formal**: basta a potencialidade de dano, **dispensando perícia** (EREsp 1.417.279). Se culposo (§1º): detenção de 6 meses a 1 ano e multa. As hipóteses do §2º (área imprópria à ocupação humana, poluição atmosférica que retire habitantes, poluição hídrica que interrompa o abastecimento público, impedir o uso público das praias, lançamento irregular de resíduos e óleos) elevam a pena para **reclusão de 1 a 5 anos**. O §3º pune quem deixa de adotar medidas de precaução exigidas pela autoridade em risco de dano grave ou irreversível.",
+    "O **art. 56** pune produzir, processar, embalar, importar, exportar, comercializar, fornecer, transportar, armazenar, guardar, ter em depósito ou usar produto tóxico, perigoso ou nocivo em desacordo com leis ou regulamentos: **reclusão de 1 a 4 anos e multa**. É **norma penal em branco** e **crime de perigo abstrato**, sem exigência de perícia (REsp 1.439.150). Aumento de **1/6 a 1/3** se o produto é nuclear ou radioativo; culposo: detenção de 6 meses a 1 ano e multa.",
+    "O art. 55 pune pesquisa, lavra ou extração mineral sem autorização (detenção de 6 meses a 1 ano e multa). O art. 60 pune construir, reformar, ampliar, instalar ou fazer funcionar estabelecimento potencialmente poluidor sem licença (detenção; confira a pena no Planalto). O art. 61 pune disseminar doença ou praga ou espécies que possam causar dano à agricultura, pecuária, fauna, flora ou ecossistemas (**reclusão de 1 a 4 anos e multa**)."
+   ],
+   "lei": "Art. 54. Causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais ou a destruição significativa da flora: Pena - reclusão, de um a quatro anos, e multa. § 1º Se o crime é culposo: Pena - detenção, de seis meses a um ano, e multa. § 2º Se o crime: I - tornar uma área, urbana ou rural, imprópria para a ocupação humana; II - causar poluição atmosférica que provoque a retirada, ainda que momentânea, dos habitantes das áreas afetadas, ou que cause danos diretos à saúde da população; III - causar poluição hídrica que torne necessária a interrupção do abastecimento público de água de uma comunidade; IV - dificultar ou impedir o uso público das praias; V - ocorrer por lançamento de resíduos sólidos, líquidos ou gasosos, ou detritos, óleos ou substâncias oleosas, em desacordo com as exigências estabelecidas em leis ou regulamentos: Pena - reclusão, de um a cinco anos.\nArt. 56. Produzir, processar, embalar, importar, exportar, comercializar, fornecer, transportar, armazenar, guardar, ter em depósito ou usar produto ou substância tóxica, perigosa ou nociva à saúde humana ou ao meio ambiente, em desacordo com as exigências estabelecidas em leis ou nos seus regulamentos: Pena - reclusão, de um a quatro anos, e multa.",
+   "itens": [
+    "Art. 54: poluição que [[resulte ou possa resultar]] em dano à saúde; reclusão de 1 a 4 anos e multa.",
+    "Art. 54 é crime [[formal]]; dispensa [[perícia]] (STJ).",
+    "Art. 54, §2º: reclusão de [[1 a 5 anos]] (abastecimento de água interrompido, praias, resíduos em desacordo com a lei).",
+    "Art. 56: produto perigoso, [[perigo abstrato]] e norma penal em branco.",
+    "Art. 56: produto nuclear ou radioativo, aumento de [[1/6 a 1/3]].",
+    "Art. 61: disseminar doença ou praga, [[reclusão de 1 a 4 anos]] e multa."
+   ],
+   "juris": [
+    {
+     "t": "STJ, EREsp 1.417.279/SC (Info 624): a primeira parte do art. 54 é crime formal; basta a potencialidade de dano à saúde humana, dispensada a perícia.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, REsp 1.439.150/RS (Info 613): o art. 56, caput, é crime de perigo abstrato; basta que o produto conste da Resolução ANTT 420/2004, sem perícia.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Crime de perigo abstrato e crime formal não exigem dano nem perícia. A banca afirma o contrário para induzir ao erro."
+  },
+  {
+   "titulo": "J. Crimes contra a administração ambiental (arts. 66 a 69-A)",
+   "texto": [
+    "O **art. 66** pune o **funcionário público** que faz afirmação falsa ou enganosa, omite a verdade ou sonega informações ou dados técnico-científicos em procedimentos de autorização ou licenciamento ambiental (**reclusão de 1 a 3 anos e multa**). O **art. 67** pune o funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais (**detenção de 1 a 3 anos e multa**; culposo, 3 meses a 1 ano).",
+    "O **art. 68** pune quem tem o dever legal ou contratual e deixa de cumprir obrigação de relevante interesse ambiental (detenção de 1 a 3 anos e multa; culposo, 3 meses a 1 ano). O **art. 69** pune obstar ou dificultar a ação fiscalizadora do Poder Público (**detenção de 1 a 3 anos e multa**).",
+    "O **art. 69-A** pune elaborar ou apresentar estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, inclusive por omissão: **reclusão de 3 a 6 anos e multa** (a maior pena dessa seção). Culposo: detenção de 1 a 3 anos. Se há **dano significativo** ao meio ambiente pelo uso da informação falsa, a pena aumenta de **1/3 a 2/3**."
+   ],
+   "lei": "Art. 66. Fazer o funcionário público afirmação falsa ou enganosa, omitir a verdade, sonegar informações ou dados técnico-científicos em procedimentos de autorização ou de licenciamento ambiental: Pena - reclusão de um a três anos, e multa.\nArt. 67. Conceder o funcionário público licença, autorização ou permissão em desacordo com as normas ambientais: Pena - detenção, de um a três anos, e multa.\nArt. 69. Obstar ou dificultar a ação fiscalizadora do Poder Público no trato de questões ambientais: Pena - detenção, de um a três anos, e multa.\nArt. 69-A. Elaborar ou apresentar, no licenciamento, concessão florestal ou qualquer outro procedimento administrativo, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, inclusive por omissão: Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa. § 1º Se o crime é culposo: Pena - detenção, de 1 (um) a 3 (três) anos. § 2º A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços), se há dano significativo ao meio ambiente, em decorrência do uso da informação falsa, incompleta ou enganosa.",
+   "itens": [
+    "Art. 66: afirmação falsa do [[funcionário público]] no licenciamento, reclusão de 1 a 3 anos.",
+    "Art. 67: concessão de licença em desacordo com as normas, [[detenção de 1 a 3 anos]].",
+    "Art. 69: obstar a [[fiscalização]], detenção de 1 a 3 anos e multa.",
+    "Art. 69-A: laudo ou estudo falso, reclusão de [[3 a 6 anos]].",
+    "Art. 69-A, §2º: dano significativo, aumento de [[1/3 a 2/3]].",
+    "Os arts. 66 e 67 são crimes [[próprios]] (funcionário público); o 69-A pode ser cometido por qualquer pessoa."
+   ],
+   "atencao": "O art. 69-A é a pena mais alta da seção. O art. 66 é do funcionário público; o 69-A, de quem elabora ou apresenta o laudo (perito, consultor, empresa)."
+  },
+  {
+   "titulo": "K. Infração administrativa ambiental e apreensão",
+   "texto": [
+    "Infração administrativa ambiental (art. 70) é **toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente**. Têm competência para lavrar o auto e instaurar o processo os **funcionários de órgãos ambientais do Sisnama** designados para a fiscalização e os **agentes das Capitanias dos Portos**. Quem tem conhecimento da infração e não promove sua apuração é **corresponsável**.",
+    "O art. 71 fixa os **prazos máximos** do processo: **20 dias** para defesa ou impugnação (da ciência da autuação); **30 dias** para o julgamento do auto (da lavratura); **20 dias** para recurso à instância superior do Sisnama; **5 dias** para pagamento da multa (do recebimento da notificação).",
+    "As **sanções** do art. 72 são: advertência, multa simples, multa diária, apreensão de animais, produtos, instrumentos e veículos, destruição ou inutilização do produto, suspensão de venda e fabricação, embargo, demolição, suspensão de atividades e restritiva de direitos. O art. 25 trata da **apreensão** no crime: produtos e instrumentos são apreendidos e os animais, sempre que possível, **libertados em seu habitat**; só se inviável vão a zoológicos ou entidades."
+   ],
+   "lei": "Art. 70. Considera-se infração administrativa ambiental toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente.\nArt. 71. O processo administrativo para apuração de infração ambiental deve observar os seguintes prazos máximos: I - vinte dias para o infrator oferecer defesa ou impugnação contra o auto de infração, contados da data da ciência da autuação; II - trinta dias para a autoridade competente julgar o auto de infração, contados da data da sua lavratura, apresentada ou não a defesa; III - vinte dias para o infrator recorrer da decisão condenatória à instância superior do Sisnama, ou à Diretoria de Portos e Costas; IV - cinco dias para o pagamento de multa, contados da data do recebimento da notificação.",
+   "itens": [
+    "Autuam os servidores do [[Sisnama]] designados e os agentes das [[Capitanias dos Portos]].",
+    "Prazos máximos: [[20]] dias (defesa), [[30]] (julgamento), [[20]] (recurso), [[5]] (pagamento da multa).",
+    "Quem conhece a infração e não promove a apuração é [[corresponsável]].",
+    "Sanções cumulativas: advertência, multa simples, multa diária, apreensão, embargo, demolição, suspensão e restritiva de direitos.",
+    "Animais apreendidos: prioridade para [[libertação no habitat]]."
+   ],
+   "atencao": "Memorize a sequência 20-30-20-5. A banca troca prazos entre as fases."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Pessoa jurídica: requisitos e consequências",
+   "cor": "azul",
+   "linhas": [
+    "Responde penal, [[administrativa]] e civilmente (art. 3º).",
+    "Decisão do representante legal/contratual ou [[órgão colegiado]].",
+    "Infração no [[interesse ou benefício]] da entidade.",
+    "Não exclui a responsabilidade das [[pessoas físicas]].",
+    "STF: sem dupla imputação (RE 548.181).",
+    "Penas: multa, restritivas, serviços à comunidade.",
+    "Proibição de contratar: até [[10 anos]]."
+   ],
+   "caiEmProva": "A PJ pode ser condenada sem a condenação da pessoa física."
+  },
+  {
+   "titulo": "Sursis, substituição e multa",
+   "cor": "verde",
+   "linhas": [
+    "Sursis: condenação até [[3 anos]] (CP: 2).",
+    "Substituição: culposo ou pena [[inferior a 4 anos]].",
+    "Interdição: 5 anos (doloso) e [[3 anos]] (culposo).",
+    "Prestação pecuniária: [[1 a 360]] salários mínimos.",
+    "Multa ineficaz: até [[3 vezes]] o valor.",
+    "Ação penal: [[pública incondicionada]]."
+   ],
+   "caiEmProva": "O limite do sursis ambiental é 3 anos, e não 2."
+  },
+  {
+   "titulo": "Art. 29: fauna silvestre",
+   "cor": "laranja",
+   "linhas": [
+    "Pena: [[detenção de 6 meses a 1 ano]] e multa.",
+    "Guarda doméstica de espécie não ameaçada: [[perdão judicial]] facultativo.",
+    "Majorantes do §4º: [[metade]].",
+    "Caça profissional: [[até o triplo]].",
+    "Não se aplica à [[pesca]] (§6º).",
+    "Infração de menor potencial ofensivo."
+   ],
+   "caiEmProva": "Metade para as hipóteses do §4º; até o triplo só na caça profissional."
+  },
+  {
+   "titulo": "Art. 32: maus-tratos",
+   "cor": "vermelho",
+   "linhas": [
+    "Caput: detenção de [[3 meses a 1 ano]] e multa.",
+    "Cão ou gato: reclusão de [[2 a 5 anos]], multa e proibição da guarda.",
+    "Morte do animal: aumento de [[1/6 a 1/3]].",
+    "Experiência cruel: só com [[recursos alternativos]].",
+    "Tatuagem e piercing estéticos em cães e gatos: mesmas penas."
+   ],
+   "caiEmProva": "A reclusão de 2 a 5 anos vale somente para cão ou gato."
+  },
+  {
+   "titulo": "Pesca: art. 34 × art. 35",
+   "cor": "azul",
+   "linhas": [
+    "Art. 34: período ou local [[proibido]].",
+    "Pena do 34: detenção de 1 a 3 anos ou multa ou ambas.",
+    "Também: espécie ou tamanho proibido, quantidade excessiva, petrechos proibidos.",
+    "Art. 35: [[explosivos]] ou substâncias tóxicas.",
+    "Pena do 35: reclusão de [[1 a 5 anos]].",
+    "Insignificância (STJ): devolução do único peixe vivo."
+   ],
+   "caiEmProva": "Explosivo e substância tóxica passam para reclusão (art. 35)."
+  },
+  {
+   "titulo": "Flora: penas em ordem",
+   "cor": "verde",
+   "linhas": [
+    "Art. 38 (APP): detenção 1 a 3 anos ou multa.",
+    "Art. 40 (unidade de conservação): reclusão [[1 a 5 anos]].",
+    "Art. 41 (incêndio): reclusão [[2 a 4 anos]] e multa.",
+    "Art. 42 (balões): detenção 1 a 3 anos ou multa.",
+    "Art. 50-A: reclusão 2 a 4 anos; [[1.000 ha]]: +1 ano por milhar.",
+    "Art. 53: aumento de [[1/6 a 1/3]]."
+   ],
+   "caiEmProva": "Art. 50-A não é crime se for para subsistência imediata do agente ou da família."
+  },
+  {
+   "titulo": "Poluição e perigo abstrato",
+   "cor": "roxo",
+   "linhas": [
+    "Art. 54: reclusão de [[1 a 4 anos]] e multa.",
+    "Natureza: crime [[formal]]; sem perícia (STJ).",
+    "Art. 54, §2º: reclusão de [[1 a 5 anos]].",
+    "Art. 56: reclusão de 1 a 4 anos; [[perigo abstrato]].",
+    "Art. 56 nuclear ou radioativo: +1/6 a 1/3.",
+    "Art. 61: reclusão de 1 a 4 anos."
+   ],
+   "caiEmProva": "Crime formal e de perigo abstrato: dano e perícia não são exigidos."
+  },
+  {
+   "titulo": "Administração ambiental",
+   "cor": "laranja",
+   "linhas": [
+    "Art. 66 (funcionário, informação falsa): reclusão [[1 a 3 anos]].",
+    "Art. 67 (licença irregular): detenção [[1 a 3 anos]].",
+    "Art. 68 (omissão de dever): detenção 1 a 3 anos.",
+    "Art. 69 (obstar fiscalização): detenção 1 a 3 anos.",
+    "Art. 69-A (laudo falso): reclusão [[3 a 6 anos]].",
+    "69-A, §2º: dano significativo, +[[1/3 a 2/3]]."
+   ],
+   "caiEmProva": "A maior pena é a do art. 69-A (3 a 6 anos)."
+  },
+  {
+   "titulo": "Processo administrativo (art. 71)",
+   "cor": "roxo",
+   "linhas": [
+    "Defesa: [[20 dias]].",
+    "Julgamento do auto: [[30 dias]].",
+    "Recurso: [[20 dias]].",
+    "Pagamento da multa: [[5 dias]].",
+    "Autuam: Sisnama e Capitanias dos Portos.",
+    "Quem sabe e não apura: [[corresponsável]]."
+   ],
+   "caiEmProva": "A sequência 20-30-20-5 é cobrada literalmente."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Responsabilidade penal da pessoa jurídica (art. 3º)",
+   "banca": "Ambas",
+   "como": "Cobra os dois requisitos (decisão do representante ou órgão colegiado e interesse ou benefício) e a regra de que a PJ não exclui a pessoa física. Pegadinha: afirmar que a PJ só responde se a pessoa física também for processada."
+  },
+  {
+   "ponto": "Dupla imputação (RE 548.181)",
+   "banca": "Cebraspe",
+   "como": "Afirma que a PJ só responde com a pessoa física. Errado: o STF abandonou a dupla imputação necessária."
+  },
+  {
+   "ponto": "Omissão do dirigente (art. 2º)",
+   "banca": "Cebraspe",
+   "como": "Caso de gerente que sabe do crime e não impede. Responde se podia agir para evitar."
+  },
+  {
+   "ponto": "Sursis de 3 anos (art. 16)",
+   "banca": "Ambas",
+   "como": "Compara com o CP (2 anos). Pegadinha: aplicar o limite do CP aos crimes ambientais."
+  },
+  {
+   "ponto": "Substituição por restritivas (art. 7º)",
+   "banca": "Ambas",
+   "como": "Culposo ou pena inferior a 4 anos. Pegadinha: exigir 'sem violência', requisito do CP."
+  },
+  {
+   "ponto": "Interdição temporária de direitos (art. 10)",
+   "banca": "AOCP",
+   "como": "Cobra 5 anos (doloso) e 3 anos (culposo). A banca inverte os prazos."
+  },
+  {
+   "ponto": "Ação penal e transação (arts. 26 e 27)",
+   "banca": "Ambas",
+   "como": "Pública incondicionada; transação só com prévia composição do dano ambiental, salvo impossibilidade."
+  },
+  {
+   "ponto": "Art. 29: pena e majorantes",
+   "banca": "Ambas",
+   "como": "Detenção de 6 meses a 1 ano; metade nas hipóteses do §4º; até o triplo na caça profissional; não se aplica à pesca."
+  },
+  {
+   "ponto": "Art. 32, §1º-A (cão ou gato)",
+   "banca": "Ambas",
+   "como": "Reclusão de 2 a 5 anos, multa e proibição da guarda. Pegadinha: estender essa pena a qualquer animal."
+  },
+  {
+   "ponto": "Morte do animal (art. 32, §2º)",
+   "banca": "Cebraspe",
+   "como": "Aumento de 1/6 a 1/3. Pegadinha: tratar como crime autônomo ou preterdoloso."
+  },
+  {
+   "ponto": "Pesca com explosivos (art. 35)",
+   "banca": "AOCP",
+   "como": "Reclusão de 1 a 5 anos. Compara com o art. 34 (detenção ou multa)."
+  },
+  {
+   "ponto": "Art. 50-A e subsistência",
+   "banca": "Cebraspe",
+   "como": "Não é crime se necessário à subsistência imediata; acima de 1.000 ha, +1 ano por milhar."
+  },
+  {
+   "ponto": "Pichação e grafite (art. 65)",
+   "banca": "Ambas",
+   "como": "Pichar é crime; grafite artístico consentido não é. Bem tombado eleva a pena para 6 meses a 1 ano."
+  },
+  {
+   "ponto": "Poluição como crime formal (art. 54)",
+   "banca": "Cebraspe",
+   "como": "Dispensa perícia e resultado danoso; basta a potencialidade. Pegadinha: exigir dano efetivo."
+  },
+  {
+   "ponto": "Produto perigoso (art. 56)",
+   "banca": "Cebraspe",
+   "como": "Norma penal em branco e perigo abstrato (STJ)."
+  },
+  {
+   "ponto": "Art. 69-A e prazos do art. 71",
+   "banca": "Ambas",
+   "como": "69-A: reclusão de 3 a 6 anos. Art. 71: 20-30-20-5 dias, com troca de prazos como pegadinha."
+  }
+ ],
+ "flash": [
+  {
+   "f": "A diretora de uma empresa sabe que o gerente despeja resíduos no rio e nada faz, embora pudesse impedir. Responde?",
+   "v": "Sim, pelo art. 2º: dirigente que, sabendo da conduta criminosa de outrem, deixa de impedi-la quando podia agir."
+  },
+  {
+   "f": "Requisitos para a responsabilidade penal da PJ (art. 3º)",
+   "v": "Infração decorrente de decisão do representante legal ou contratual (ou órgão colegiado) e no interesse ou benefício da entidade."
+  },
+  {
+   "f": "A condenação da PJ exige a condenação da pessoa física?",
+   "v": "Não. O STF (RE 548.181) abandonou a dupla imputação necessária."
+  },
+  {
+   "f": "Quando se desconsidera a personalidade jurídica na lei ambiental?",
+   "v": "Sempre que for obstáculo ao ressarcimento de prejuízos à qualidade do meio ambiente (art. 4º)."
+  },
+  {
+   "f": "Limite de pena para sursis: Lei 9.605 × CP",
+   "v": "Lei 9.605: até 3 anos (art. 16). CP: 2 anos."
+  },
+  {
+   "f": "Quando a restritiva de direitos substitui a privativa (art. 7º)?",
+   "v": "Crime culposo ou pena aplicada inferior a 4 anos, mais as circunstâncias subjetivas favoráveis."
+  },
+  {
+   "f": "Interdição temporária de direitos: prazos",
+   "v": "5 anos nos crimes dolosos e 3 anos nos culposos (art. 10)."
+  },
+  {
+   "f": "Prestação pecuniária (art. 12): valores",
+   "v": "De 1 a 360 salários mínimos."
+  },
+  {
+   "f": "Multa ineficaz, mesmo no máximo: o que fazer?",
+   "v": "Pode ser aumentada até 3 vezes, considerando a vantagem econômica (art. 18)."
+  },
+  {
+   "f": "Destino do patrimônio da PJ constituída para facilitar crime ambiental",
+   "v": "Liquidação forçada; o patrimônio é instrumento do crime e perdido em favor do Funpen (art. 24)."
+  },
+  {
+   "f": "Natureza da ação penal nos crimes ambientais",
+   "v": "Pública incondicionada (art. 26)."
+  },
+  {
+   "f": "Condição para transação penal em crime ambiental de menor potencial ofensivo",
+   "v": "Prévia composição do dano ambiental, salvo comprovada impossibilidade (art. 27)."
+  },
+  {
+   "f": "Pena do art. 29, caput",
+   "v": "Detenção de 6 meses a 1 ano e multa."
+  },
+  {
+   "f": "Morador mantém papagaio silvestre (espécie não ameaçada) em casa há anos. Consequência?",
+   "v": "Há o crime do art. 29, §1º, III, mas o juiz pode deixar de aplicar a pena (§2º, guarda doméstica de espécie não ameaçada)."
+  },
+  {
+   "f": "Art. 29: majorante geral × caça profissional",
+   "v": "Hipóteses do §4º: aumento de metade. Caça profissional (§5º): até o triplo."
+  },
+  {
+   "f": "Art. 29 se aplica à pesca?",
+   "v": "Não (§6º). A pesca tem regramento próprio nos arts. 34 e 35."
+  },
+  {
+   "f": "Pena do art. 32 para maus-tratos a cão ou gato",
+   "v": "Reclusão de 2 a 5 anos, multa e proibição da guarda (§1º-A)."
+  },
+  {
+   "f": "Morte do animal no art. 32 (§2º)",
+   "v": "Aumento de 1/6 a 1/3."
+  },
+  {
+   "f": "Art. 34 × art. 35",
+   "v": "34: pesca em período ou local proibido, detenção de 1 a 3 anos ou multa. 35: explosivos ou tóxicos, reclusão de 1 a 5 anos."
+  },
+  {
+   "f": "Pescador devolve vivo o único peixe, em local proibido. Há crime?",
+   "v": "O STJ (REsp 1.409.051) afastou o art. 34 por insignificância: espécie não ameaçada, sem atividade profissional."
+  },
+  {
+   "f": "Pena do art. 41 (incêndio doloso) e do culposo",
+   "v": "Doloso: reclusão de 2 a 4 anos e multa. Culposo: detenção de 6 meses a 1 ano e multa."
+  },
+  {
+   "f": "Art. 50-A: quando NÃO é crime e quando a pena aumenta",
+   "v": "Não é crime se necessário à subsistência imediata; acima de 1.000 ha, +1 ano por milhar de hectare."
+  },
+  {
+   "f": "Aumento do art. 53 para crimes contra a flora",
+   "v": "De 1/6 a 1/3 (seca ou inundação, noite, domingo ou feriado, espécie ameaçada etc.)."
+  },
+  {
+   "f": "Penas da pichação (art. 65)",
+   "v": "Detenção de 3 meses a 1 ano e multa; 6 meses a 1 ano se o bem é tombado. Grafite artístico consentido não é crime."
+  },
+  {
+   "f": "O agente derruba vegetação apenas para construir em solo não edificável. Quais crimes?",
+   "v": "Só o art. 64 (STJ, REsp 1.639.723): ele absorve o art. 48. Com outro propósito, há concurso."
+  },
+  {
+   "f": "Art. 54: crime formal ou material? Exige perícia?",
+   "v": "Formal na primeira parte; basta a potencialidade de dano, sem perícia (EREsp 1.417.279)."
+  },
+  {
+   "f": "Pena do art. 54, caput e §2º",
+   "v": "Caput: reclusão de 1 a 4 anos e multa. §2º: reclusão de 1 a 5 anos."
+  },
+  {
+   "f": "Art. 56: natureza do crime",
+   "v": "Norma penal em branco e crime de perigo abstrato; dispensa perícia (REsp 1.439.150)."
+  },
+  {
+   "f": "Pena do art. 69-A e aumento",
+   "v": "Reclusão de 3 a 6 anos e multa; aumento de 1/3 a 2/3 se há dano significativo."
+  },
+  {
+   "f": "Servidor do Ibama concede licença ambiental em desacordo com as normas. Crime?",
+   "v": "Sim, art. 67: detenção de 1 a 3 anos e multa (culposo: 3 meses a 1 ano)."
+  },
+  {
+   "f": "Prazos do processo administrativo (art. 71)",
+   "v": "Defesa 20 dias; julgamento 30; recurso 20; pagamento da multa 5 dias."
+  },
+  {
+   "f": "Quem pode lavrar auto de infração ambiental?",
+   "v": "Servidores de órgãos do Sisnama designados para fiscalização e agentes das Capitanias dos Portos (art. 70, §1º)."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A pessoa jurídica pode ser responsabilizada penalmente por crime ambiental ainda que a pessoa física responsável pela decisão não seja identificada ou condenada.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O STF (RE 548.181) abandonou a teoria da dupla imputação necessária. A PJ responde quando a infração decorre de decisão de seu representante ou órgão colegiado, no interesse ou benefício da entidade (art. 3º)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A responsabilidade penal da pessoa jurídica prevista na Lei 9.605/1998 afasta a responsabilidade das pessoas físicas que concorreram para o mesmo fato.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O parágrafo único do art. 3º dispõe que a responsabilidade da PJ não exclui a das pessoas físicas, autoras, coautoras ou partícipes."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um gerente toma conhecimento de que um funcionário despeja substância tóxica em rio, tem poder para impedir, mas se omite. Nessa situação, o gerente incide nas penas do crime praticado, na medida de sua culpabilidade.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a hipótese do art. 2º: quem, sabendo da conduta criminosa de outrem, deixa de impedi-la quando podia agir responde pelo crime."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos crimes ambientais, a suspensão condicional da pena pode ser aplicada à condenação a pena privativa de liberdade de até dois anos, como no Código Penal.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 16 da Lei 9.605 permite o sursis para condenação não superior a três anos."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Condenado por crime ambiental doloso a pena privativa de liberdade inferior a quatro anos, com circunstâncias subjetivas favoráveis, poderá ter a pena substituída por restritiva de direitos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 7º: a restritiva substitui a privativa quando o crime é culposo ou a pena aplicada é inferior a quatro anos, presentes as circunstâncias subjetivas favoráveis."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em crime ambiental de menor potencial ofensivo, a transação penal pode ser proposta independentemente de reparação do dano, que será apurado na esfera cível.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 27 condiciona a transação à prévia composição do dano ambiental, salvo comprovada impossibilidade."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A pena de interdição temporária de direitos aplicada a pessoa física condenada por crime ambiental culposo é de três anos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 10: cinco anos para os crimes dolosos e três anos para os culposos."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Pessoa jurídica constituída ou utilizada preponderantemente para ocultar a prática de crime ambiental terá liquidação forçada, e seu patrimônio será perdido em favor do Fundo Nacional do Meio Ambiente.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 24 destina o patrimônio ao Fundo Penitenciário Nacional (Funpen), e não ao Fundo Nacional do Meio Ambiente."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Caçador profissional que abate espécime de fauna silvestre sem licença responde pelo art. 29 com pena aumentada até o triplo, em razão da caça profissional.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O §5º do art. 29 prevê aumento até o triplo se o crime decorre do exercício de caça profissional."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quem mantém em casa, por anos, ave silvestre não ameaçada de extinção comete crime do art. 29 e, necessariamente, deve ser condenado, pois a lei não admite não aplicação da pena.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 29, §2º, permite ao juiz deixar de aplicar a pena na guarda doméstica de espécie silvestre não considerada ameaçada de extinção."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O crime de maus-tratos praticado contra cão ou gato é punido com reclusão de dois a cinco anos, multa e proibição da guarda.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É o art. 32, §1º-A, da Lei 9.605/1998."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A pesca realizada com utilização de explosivos é punida com detenção de um a três anos, ou multa, nos mesmos termos de quem pesca em período proibido.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A pesca com explosivos ou tóxicos (art. 35) é punida com reclusão de um a cinco anos. O art. 34 (período ou local proibido) tem detenção ou multa."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Agricultor desmata pequena área de terra devoluta, sem autorização, por necessitar da produção para a subsistência imediata de sua família. A conduta, segundo o art. 50-A, não constitui crime.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O §1º do art. 50-A exclui o crime quando a conduta é necessária à subsistência imediata pessoal do agente ou de sua família."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O crime de poluição do art. 54, na modalidade de causar poluição que possa resultar em dano à saúde humana, é material e exige perícia para comprovar o dano efetivo.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Segundo o STJ (EREsp 1.417.279), a primeira parte do art. 54 é crime formal; basta a potencialidade do dano, sem exigência de perícia."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a responsabilidade da pessoa jurídica na Lei 9.605/1998, assinale a alternativa correta.",
+   "alternativas": [
+    "A) A pessoa jurídica só responde penalmente se a pessoa física for condenada no mesmo processo.",
+    "B) A responsabilidade da pessoa jurídica exclui a das pessoas físicas autoras ou partícipes.",
+    "C) A pessoa jurídica responde penal, civil e administrativamente quando a infração decorre de decisão de seu representante ou órgão colegiado, no interesse ou benefício da entidade.",
+    "D) A pessoa jurídica responde apenas administrativamente, pois penas criminais são exclusivas da pessoa física.",
+    "E) A desconsideração da personalidade jurídica é vedada na lei ambiental."
+   ],
+   "gabarito": "C",
+   "comentario": "A alternativa C reproduz o art. 3º. A está errada pelo RE 548.181 (sem dupla imputação). B contraria o parágrafo único do art. 3º. D ignora a responsabilidade penal da PJ. E contraria o art. 4º, que admite a desconsideração quando for obstáculo ao ressarcimento."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto às penas aplicáveis aos crimes ambientais, é correto afirmar que",
+   "alternativas": [
+    "A) o sursis é cabível para condenação de até dois anos.",
+    "B) a prestação pecuniária varia de um a trezentos e sessenta salários mínimos.",
+    "C) a interdição temporária de direitos é de três anos para os crimes dolosos.",
+    "D) a restritiva substitui a privativa apenas se a pena for inferior a dois anos.",
+    "E) a multa nunca pode ultrapassar o limite do Código Penal."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 12 fixa a prestação pecuniária de 1 a 360 salários mínimos. A: o sursis ambiental é de até 3 anos. C: nos dolosos, 5 anos (3 nos culposos). D: o limite é 4 anos. E: a multa ineficaz pode ser triplicada (art. 18)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação ao art. 29 da Lei 9.605/1998, é correto afirmar:",
+   "alternativas": [
+    "A) Aplica-se também aos atos de pesca.",
+    "B) A pena é aumentada até o triplo em todas as hipóteses de majorante do §4º.",
+    "C) Na guarda doméstica de espécie não ameaçada, o juiz pode deixar de aplicar a pena.",
+    "D) A pena do caput é de reclusão de um a três anos.",
+    "E) A caça profissional é causa de diminuição de pena."
+   ],
+   "gabarito": "C",
+   "comentario": "C reproduz o §2º. A: o §6º afasta o art. 29 da pesca. B: o §4º aumenta de metade; só a caça profissional vai até o triplo (§5º). D: a pena é detenção de 6 meses a 1 ano. E: é majorante."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Tutor agride seu cachorro, causando-lhe lesões e, em seguida, a morte. Segundo a Lei 9.605/1998, a conduta",
+   "alternativas": [
+    "A) configura o art. 32, caput, com detenção de três meses a um ano.",
+    "B) configura o art. 32, §1º-A, com reclusão de dois a cinco anos, multa e proibição da guarda, aumentada de 1/6 a 1/3 pela morte.",
+    "C) é contravenção penal, por ser animal doméstico.",
+    "D) não é crime, por ser animal de propriedade do agressor.",
+    "E) configura o art. 29, por se tratar de fauna."
+   ],
+   "gabarito": "B",
+   "comentario": "Maus-tratos a cão ou gato: art. 32, §1º-A, com a majorante do §2º (morte do animal). A ignora a qualificação. C e D estão erradas porque a lei tutela animais domésticos, inclusive do próprio agente. E: o art. 29 trata de fauna silvestre."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre os crimes de poluição e de produto perigoso, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O art. 54 é crime material, e a perícia é imprescindível.",
+    "B) O art. 56 é crime de perigo concreto.",
+    "C) O art. 56 prevê reclusão de um a quatro anos e multa.",
+    "D) O art. 54 não admite forma culposa.",
+    "E) O art. 56 não pode ser norma penal em branco."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 56 prevê reclusão de 1 a 4 anos e multa. A: o art. 54, primeira parte, é formal e dispensa perícia. B: o art. 56 é de perigo abstrato. D: o §1º prevê a forma culposa. E: é norma penal em branco, complementada por leis e regulamentos."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre os crimes contra a flora, é correto afirmar:",
+   "alternativas": [
+    "A) O art. 50-A prevê reclusão de 2 a 4 anos e multa e inclui aumento de um ano por milhar de hectares acima de mil.",
+    "B) O art. 42 (balões) prevê reclusão de 2 a 4 anos.",
+    "C) O art. 41 (incêndio doloso) prevê detenção.",
+    "D) O art. 40 (unidade de conservação) é punido com multa apenas.",
+    "E) O art. 38 não admite forma culposa."
+   ],
+   "gabarito": "A",
+   "comentario": "A reproduz o art. 50-A e seu §2º. B: o art. 42 é detenção de 1 a 3 anos ou multa. C: o incêndio doloso é reclusão de 2 a 4 anos. D: o art. 40 é reclusão de 1 a 5 anos. E: o parágrafo único do art. 38 prevê a forma culposa, com pena pela metade."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação aos crimes contra a administração ambiental, assinale a correta.",
+   "alternativas": [
+    "A) O art. 69-A prevê detenção de 1 a 3 anos para a forma dolosa.",
+    "B) O art. 66 pode ser praticado por qualquer pessoa, e não apenas por funcionário público.",
+    "C) O art. 69-A prevê reclusão de 3 a 6 anos e multa, com aumento de 1/3 a 2/3 se houver dano significativo.",
+    "D) O art. 67 pune somente a forma dolosa.",
+    "E) O art. 69 pune apenas o servidor público."
+   ],
+   "gabarito": "C",
+   "comentario": "C reproduz o art. 69-A e seu §2º. A: 1 a 3 anos é a forma culposa. B: o art. 66 exige a qualidade de funcionário público. D: o art. 67 prevê forma culposa (3 meses a 1 ano). E: o art. 69 pode ser cometido por qualquer pessoa que obste a fiscalização."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto ao processo administrativo para apuração de infração ambiental, são prazos máximos previstos na lei:",
+   "alternativas": [
+    "A) 10 dias para defesa e 30 dias para julgamento.",
+    "B) 20 dias para defesa, 30 para julgamento, 20 para recurso e 5 para pagamento da multa.",
+    "C) 30 dias para defesa e 20 para julgamento.",
+    "D) 20 dias para defesa, 20 para julgamento, 30 para recurso e 10 para pagar a multa.",
+    "E) 15 dias para defesa e 15 para recurso."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 71 fixa 20 dias para defesa, 30 para julgamento, 20 para recurso e 5 para pagamento da multa. As demais alternativas trocam ou inventam prazos."
+  }
+ ],
+ "ofic": [],
+ "lei": [
+  {
+   "a": "Arts. 2º e 3º",
+   "x": "Art. 2º Quem, de qualquer forma, concorre para a prática dos crimes previstos nesta Lei, incide nas penas a estes cominadas, na medida da sua culpabilidade, bem como o diretor, o administrador, o membro de conselho e de órgão técnico, o auditor, o gerente, o preposto ou mandatário de pessoa jurídica, que, sabendo da conduta criminosa de outrem, deixar de impedir a sua prática, quando podia agir para evitá-la. Art. 3º As pessoas jurídicas serão responsabilizadas administrativa, civil e penalmente conforme o disposto nesta Lei, nos casos em que a infração seja cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício da sua entidade. Parágrafo único. A responsabilidade das pessoas jurídicas não exclui a das pessoas físicas, autoras, coautoras ou partícipes do mesmo fato."
+  },
+  {
+   "a": "Art. 7º",
+   "x": "As penas restritivas de direitos são autônomas e substituem as privativas de liberdade quando: I - tratar-se de crime culposo ou for aplicada a pena privativa de liberdade inferior a quatro anos; II - a culpabilidade, os antecedentes, a conduta social e a personalidade do condenado, bem como os motivos e as circunstâncias do crime indicarem que a substituição seja suficiente para efeitos de reprovação e prevenção do crime. Parágrafo único. As penas restritivas de direitos a que se refere este artigo terão a mesma duração da pena privativa de liberdade substituída."
+  },
+  {
+   "a": "Arts. 8º a 10",
+   "x": "Art. 8º As penas restritivas de direitos são: I - prestação de serviços à comunidade; II - interdição temporária de direitos; III - suspensão de atividades; IV - prestação pecuniária; V - recolhimento domiciliar. Art. 10. As penas de interdição temporária de direito são a proibição de o condenado contratar com o Poder Público, de receber incentivos fiscais ou quaisquer outros benefícios, bem como de participar de licitações, pelo prazo de cinco anos, no caso de crimes dolosos, e de três anos, no de crimes culposos. Art. 12. A prestação pecuniária consiste no pagamento em dinheiro à vítima ou à entidade pública ou privada com fim social, de importância, fixada pelo juiz, não inferior a um salário mínimo nem superior a trezentos e sessenta salários mínimos."
+  },
+  {
+   "a": "Arts. 16 e 18",
+   "x": "Art. 16. Nos crimes previstos nesta Lei, a suspensão condicional da pena pode ser aplicada nos casos de condenação a pena privativa de liberdade não superior a três anos. Art. 18. A multa será calculada segundo os critérios do Código Penal; se revelar-se ineficaz, ainda que aplicada no valor máximo, poderá ser aumentada até três vezes, tendo em vista o valor da vantagem econômica auferida."
+  },
+  {
+   "a": "Arts. 21 e 24",
+   "x": "Art. 21. As penas aplicáveis isolada, cumulativa ou alternativamente às pessoas jurídicas, de acordo com o disposto no art. 3º, são: I - multa; II - restritivas de direitos; III - prestação de serviços à comunidade. Art. 22. As penas restritivas de direitos da pessoa jurídica são: suspensão parcial ou total de atividades; interdição temporária de estabelecimento, obra ou atividade; proibição de contratar com o Poder Público, bem como dele obter subsídios, subvenções ou doações, por prazo não superior a dez anos. Art. 24. A pessoa jurídica constituída ou utilizada, preponderantemente, com o fim de permitir, facilitar ou ocultar a prática de crime definido nesta Lei terá decretada sua liquidação forçada, seu patrimônio será considerado instrumento do crime e como tal perdido em favor do Fundo Penitenciário Nacional."
+  },
+  {
+   "a": "Arts. 26 e 27",
+   "x": "Art. 26. Nas infrações penais previstas nesta Lei, a ação penal é pública incondicionada. Art. 27. Nos crimes ambientais de menor potencial ofensivo, a proposta de aplicação imediata de pena restritiva de direitos ou multa, prevista no art. 76 da Lei 9.099/95, somente poderá ser formulada desde que tenha havido a prévia composição do dano ambiental, de que trata o art. 74 da mesma Lei, salvo em caso de comprovada impossibilidade."
+  },
+  {
+   "a": "Art. 29",
+   "x": "Matar, perseguir, caçar, apanhar, utilizar espécimes da fauna silvestre, nativos ou em rota migratória, sem a devida permissão, licença ou autorização da autoridade competente, ou em desacordo com a obtida: Pena - detenção de seis meses a um ano, e multa. § 2º No caso de guarda doméstica de espécie silvestre não considerada ameaçada de extinção, pode o juiz, considerando as circunstâncias, deixar de aplicar a pena. § 4º A pena é aumentada de metade, se o crime é praticado: I - contra espécie rara ou considerada ameaçada de extinção, ainda que somente no local da infração; II - em período proibido à caça; III - durante a noite; IV - com abuso de licença; V - em unidade de conservação; VI - com emprego de métodos ou instrumentos capazes de provocar destruição em massa. § 5º A pena é aumentada até o triplo, se o crime decorre do exercício de caça profissional. § 6º As disposições deste artigo não se aplicam aos atos de pesca."
+  },
+  {
+   "a": "Art. 32",
+   "x": "Praticar ato de abuso, maus-tratos, ferir ou mutilar animais silvestres, domésticos ou domesticados, nativos ou exóticos: Pena - detenção, de três meses a um ano, e multa. § 1º Incorre nas mesmas penas quem realiza experiência dolorosa ou cruel em animal vivo, ainda que para fins didáticos ou científicos, quando existirem recursos alternativos. § 1º-A Quando se tratar de cão ou gato, a pena para as condutas descritas no caput deste artigo será de reclusão, de 2 (dois) a 5 (cinco) anos, multa e proibição da guarda. § 1º-B Incorre nas mesmas penas quem realiza ou permite a realização de tatuagens e a colocação de piercings em cães e gatos, com fins estéticos. § 2º A pena é aumentada de um sexto a um terço, se ocorre morte do animal."
+  },
+  {
+   "a": "Arts. 34 e 35",
+   "x": "Art. 34. Pescar em período no qual a pesca seja proibida ou em lugares interditados por órgão competente: Pena - detenção de um ano a três anos ou multa, ou ambas as penas cumulativamente. Parágrafo único. Incorre nas mesmas penas quem: I - pesca espécies que devam ser preservadas ou espécimes com tamanhos inferiores aos permitidos; II - pesca quantidades superiores às permitidas, ou mediante a utilização de aparelhos, petrechos, técnicas e métodos não permitidos; III - transporta, comercializa, beneficia ou industrializa espécimes provenientes da coleta, apanha e pesca proibidas. Art. 35. Pescar mediante a utilização de: I - explosivos ou substâncias que, em contato com a água, produzam efeito semelhante; II - substâncias tóxicas, ou outro meio proibido pela autoridade competente: Pena - reclusão de um ano a cinco anos."
+  },
+  {
+   "a": "Arts. 38 a 41",
+   "x": "Art. 38. Destruir ou danificar floresta considerada de preservação permanente, mesmo que em formação, ou utilizá-la com infringência das normas de proteção: Pena - detenção, de um a três anos, ou multa, ou ambas as penas cumulativamente. Parágrafo único. Se o crime for culposo, a pena será reduzida à metade. Art. 39. Cortar árvores em floresta considerada de preservação permanente, sem permissão da autoridade competente. Art. 40. Causar dano direto ou indireto às Unidades de Conservação e às áreas de que trata o art. 27 do Decreto 99.274/1990: Pena - reclusão, de um a cinco anos. Art. 41. Provocar incêndio em mata ou floresta: Pena - reclusão, de dois a quatro anos, e multa. Parágrafo único. Se o crime é culposo, a pena é de detenção de seis meses a um ano, e multa. Art. 42. Fabricar, vender, transportar ou soltar balões que possam provocar incêndios nas florestas e demais formas de vegetação, em áreas urbanas ou qualquer tipo de assentamento humano: Pena - detenção de um a três anos ou multa, ou ambas."
+  },
+  {
+   "a": "Art. 50-A",
+   "x": "Desmatar, explorar economicamente ou degradar floresta, plantada ou nativa, em terras de domínio público ou devolutas, sem autorização do órgão competente: Pena - reclusão de 2 (dois) a 4 (quatro) anos e multa. § 1º Não é crime a conduta praticada quando necessária à subsistência imediata pessoal do agente ou de sua família. § 2º Se a área explorada for superior a 1.000 ha (mil hectares), a pena será aumentada de 1 (um) ano por milhar de hectare."
+  },
+  {
+   "a": "Art. 53",
+   "x": "Nos crimes previstos nesta Seção, a pena é aumentada de um sexto a um terço se: I - do fato resulta a diminuição de águas naturais, a erosão do solo ou a modificação do regime climático; II - o crime é cometido: a) no período de queda das sementes; b) no período de formação de vegetações; c) contra espécies raras ou ameaçadas de extinção, ainda que a ameaça ocorra somente no local da infração; d) em época de seca ou inundação; e) durante a noite, em domingo ou feriado."
+  },
+  {
+   "a": "Arts. 64 e 65",
+   "x": "Art. 64. Promover construção em solo não edificável, ou no seu entorno, assim considerado em razão de seu valor paisagístico, ecológico, artístico, turístico, histórico, cultural, religioso, arqueológico, etnográfico ou monumental, sem autorização da autoridade competente ou em desacordo com a concedida: Pena - detenção, de seis meses a um ano, e multa. Art. 65. Pichar, ou por outro meio conspurcar edificação ou monumento urbano: Pena - detenção, de 3 (três) meses a 1 (um) ano, e multa. § 1º Se o ato for realizado em monumento ou coisa tombada em virtude do seu valor artístico, arqueológico ou histórico, a pena é de 6 (seis) meses a 1 (um) ano de detenção e multa. § 2º Não constitui crime a prática de grafite realizada com o objetivo de valorizar o patrimônio público ou privado mediante manifestação artística, desde que consentida pelo proprietário e, quando couber, pelo locatário ou arrendatário do bem privado e, no caso de bem público, com a autorização do órgão competente."
+  },
+  {
+   "a": "Art. 54",
+   "x": "Causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais ou a destruição significativa da flora: Pena - reclusão, de um a quatro anos, e multa. § 1º Se o crime é culposo: Pena - detenção, de seis meses a um ano, e multa. § 2º Se o crime: I - tornar uma área, urbana ou rural, imprópria para a ocupação humana; II - causar poluição atmosférica que provoque a retirada, ainda que momentânea, dos habitantes das áreas afetadas, ou que cause danos diretos à saúde da população; III - causar poluição hídrica que torne necessária a interrupção do abastecimento público de água de uma comunidade; IV - dificultar ou impedir o uso público das praias; V - ocorrer por lançamento de resíduos sólidos, líquidos ou gasosos, ou detritos, óleos ou substâncias oleosas, em desacordo com as exigências estabelecidas em leis ou regulamentos: Pena - reclusão, de um a cinco anos. § 3º Incorre nas mesmas penas previstas no parágrafo anterior quem deixar de adotar, quando assim o exigir a autoridade competente, medidas de precaução em caso de risco de dano ambiental grave ou irreversível."
+  },
+  {
+   "a": "Art. 56",
+   "x": "Produzir, processar, embalar, importar, exportar, comercializar, fornecer, transportar, armazenar, guardar, ter em depósito ou usar produto ou substância tóxica, perigosa ou nociva à saúde humana ou ao meio ambiente, em desacordo com as exigências estabelecidas em leis ou nos seus regulamentos: Pena - reclusão, de um a quatro anos, e multa. § 2º Se o produto ou a substância for nuclear ou radioativa, a pena é aumentada de um sexto a um terço. § 3º Se o crime é culposo: Pena - detenção, de seis meses a um ano, e multa."
+  },
+  {
+   "a": "Arts. 66 a 69-A",
+   "x": "Art. 66. Fazer o funcionário público afirmação falsa ou enganosa, omitir a verdade, sonegar informações ou dados técnico-científicos em procedimentos de autorização ou de licenciamento ambiental: Pena - reclusão, de um a três anos, e multa. Art. 67. Conceder o funcionário público licença, autorização ou permissão em desacordo com as normas ambientais: Pena - detenção, de um a três anos, e multa. Art. 68. Deixar, aquele que tiver o dever legal ou contratual de fazê-lo, de cumprir obrigação de relevante interesse ambiental: Pena - detenção, de um a três anos, e multa. Art. 69. Obstar ou dificultar a ação fiscalizadora do Poder Público no trato de questões ambientais: Pena - detenção, de um a três anos, e multa. Art. 69-A. Elaborar ou apresentar, no licenciamento, concessão florestal ou qualquer outro procedimento administrativo, estudo, laudo ou relatório ambiental total ou parcialmente falso ou enganoso, inclusive por omissão: Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa. § 1º Se o crime é culposo: Pena - detenção, de 1 (um) a 3 (três) anos. § 2º A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços), se há dano significativo ao meio ambiente, em decorrência do uso da informação falsa, incompleta ou enganosa."
+  },
+  {
+   "a": "Arts. 70 a 72",
+   "x": "Art. 70. Considera-se infração administrativa ambiental toda ação ou omissão que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente. § 1º São autoridades competentes para lavrar auto de infração ambiental e instaurar processo administrativo os funcionários de órgãos ambientais integrantes do Sisnama, designados para as atividades de fiscalização, bem como os agentes das Capitanias dos Portos. Art. 71. O processo administrativo para apuração de infração ambiental deve observar os seguintes prazos máximos: I - vinte dias para o infrator oferecer defesa ou impugnação contra o auto de infração, contados da data da ciência da autuação; II - trinta dias para a autoridade competente julgar o auto de infração, contados da data da sua lavratura, apresentada ou não a defesa; III - vinte dias para o infrator recorrer da decisão condenatória à instância superior do Sisnama, ou à Diretoria de Portos e Costas; IV - cinco dias para o pagamento de multa, contados da data do recebimento da notificação. Art. 72. As infrações administrativas são punidas com as seguintes sanções, observado o disposto no art. 6º: I - advertência; II - multa simples; III - multa diária; IV - apreensão dos animais, produtos e subprodutos da fauna e flora, instrumentos, petrechos, equipamentos ou veículos utilizados na infração; V - destruição ou inutilização do produto; VI - suspensão de venda e fabricação do produto; VII - embargo de obra ou atividade; VIII - demolição de obra; IX - suspensão parcial ou total de atividades; XI - restritiva de direitos."
+  }
+ ]
+}

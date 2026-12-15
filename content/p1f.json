@@ -1,0 +1,795 @@
+{
+  "id": "p1f",
+  "titulo": "Princípio da insignificância",
+  "resumo": [
+    {
+      "titulo": "A. Tipicidade formal × tipicidade material",
+      "texto": [
+        "Para haver crime, a conduta precisa ser típica: deve se encaixar na descrição legal (tipicidade formal) e lesar de forma relevante o bem jurídico protegido (tipicidade material).",
+        "A insignificância atua justamente na tipicidade material. O fato é formalmente típico, mas a lesão é irrelevante, e por isso o fato é atípico e o réu é absolvido."
+      ],
+      "itens": [
+        "Tipicidade formal: a conduta [[se encaixa no texto]] da lei.",
+        "Tipicidade material: [[lesão relevante]] ao bem jurídico.",
+        "Insignificância exclui a [[tipicidade material]], não a formal."
+      ],
+      "exemplo": "Quem leva de um supermercado um produto de baixíssimo valor comete ato previsto no art. 155, mas a lesão patrimonial pode ser irrelevante.",
+      "juris": [],
+      "atencao": "Insignificância exclui a tipicidade, não a ilicitude nem a culpabilidade. Essa é a pegadinha mais comum da prova."
+    },
+    {
+      "titulo": "B. Origem e natureza: causa supralegal",
+      "texto": [
+        "A ideia é atribuída a Claus Roxin. Não há previsão expressa no Código Penal, por isso a doutrina e os tribunais a tratam como causa supralegal de exclusão da tipicidade material, reconhecida pelo juiz no caso concreto."
+      ],
+      "itens": [
+        "Origem: [[Claus Roxin]].",
+        "Natureza: causa [[supralegal]], sem previsão expressa.",
+        "Efeito: o fato deixa de ser [[típico]]."
+      ],
+      "exemplo": "Juiz reconhece a insignificância de furto de valor irrisório e absolve o réu por atipicidade.",
+      "juris": [],
+      "atencao": "Causa supralegal de exclusão da tipicidade material não é causa legal de exclusão da ilicitude (CP, art. 23). Não misture as duas."
+    },
+    {
+      "titulo": "C. Vetores do STF: quatro requisitos cumulativos",
+      "texto": [
+        "Para reconhecer a atipicidade material, o STF exige que concorram: mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica.",
+        "São cumulativos: se falta um, não há insignificância."
+      ],
+      "itens": [
+        "Mínima [[ofensividade]] da conduta.",
+        "Ausência de [[periculosidade social]] da ação.",
+        "Reduzido grau de [[reprovabilidade]] do comportamento.",
+        "[[Inexpressividade]] da lesão jurídica."
+      ],
+      "exemplo": "Furto de bem irrisório, praticado por réu que não tem histórico de crimes e sem violência: os quatro vetores tendem a estar presentes.",
+      "juris": [
+        {
+          "t": "STF, HC 84.412 (rel. Min. Celso de Mello, 2004): vetores da insignificância: mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica provocada.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search?base=acordaos&queryString=HC%2084412",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Confira o número do precedente antes de citar. Na prova, o que se cobra é a lista dos quatro vetores."
+    },
+    {
+      "titulo": "D. Parâmetro de valor: 10% do salário mínimo",
+      "texto": [
+        "Como regra, a jurisprudência do STJ toma como referência 10% do salário mínimo vigente na data do fato para considerar a lesão irrisória, independentemente da condição financeira da vítima.",
+        "É um parâmetro jurisprudencial, não um limite de lei. A análise do caso concreto continua necessária."
+      ],
+      "itens": [
+        "Referência: [[10% do salário mínimo]] na data do fato.",
+        "Vale [[independentemente]] da condição financeira da vítima.",
+        "É parâmetro de [[jurisprudência]], não limite legal."
+      ],
+      "exemplo": "Subtração de bem avaliado em valor inferior a 10% do salário mínimo da época tende a ser considerada irrisória.",
+      "juris": [
+        {
+          "t": "STJ, jurisprudência consolidada: considera-se irrisório o valor inferior a 10% do salário mínimo vigente à época do fato, independentemente da condição financeira da vítima (AgRg no HC 858.869/GO, 2023).",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "O valor de 10% do salário mínimo não está em lei. Não o apresente como número legal."
+    },
+    {
+      "titulo": "E. Furto: valor irrisório × pequeno valor",
+      "texto": [
+        "Quem subtrai coisa de valor irrisório comete fato atípico, e a insignificância pode ser reconhecida. Quem subtrai coisa de pequeno valor não se livra do crime, mas pode ter a pena reduzida pelo furto privilegiado.",
+        "O privilégio exige réu primário e coisa de pequeno valor. Já a insignificância depende de a lesão ser irrelevante, e não de o réu ser primário."
+      ],
+      "lei": "CP, art. 155, §2º: se o agente é primário e a coisa furtada é de pequeno valor, o juiz pode substituir a pena de reclusão por detenção, diminuí-la de um a dois terços ou aplicar somente a multa.",
+      "itens": [
+        "Valor irrisório: fato [[atípico]].",
+        "Pequeno valor: [[furto privilegiado]] (CP, art. 155, §2º).",
+        "Privilégio exige [[primariedade]] e coisa de pequeno valor."
+      ],
+      "exemplo": "Réu primário que furta bem de pequeno valor: pode ter pena reduzida. Se o valor for irrisório, o fato nem é típico.",
+      "juris": [],
+      "atencao": "Pequeno valor não é o mesmo que irrisório. A banca troca os dois termos para confundir."
+    },
+    {
+      "titulo": "F. Descaminho e tributos federais: teto de R$ 20 mil",
+      "texto": [
+        "No descaminho (CP, art. 334) e nos crimes tributários federais, o STJ fixou o teto de R$ 20 mil, valor do débito abaixo do qual a Fazenda não promove execução. Esse limite inclui os acessórios do tributo.",
+        "Para tributos de outros entes federados, o parâmetro é o da lei local que trate do tema; sem lei local, prevalece o teto federal."
+      ],
+      "lei": "CP, art. 334: iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria.",
+      "itens": [
+        "Descaminho: teto de [[R$ 20 mil]] (Tema 157 do STJ).",
+        "Tributo estadual: vale a [[lei local]] que tratar do tema.",
+        "O teto inclui os [[acessórios]] do tributo."
+      ],
+      "exemplo": "Descaminho de mercadoria com tributo de R$ 3.500, sem outros antecedentes: pode ser reconhecida a insignificância.",
+      "juris": [
+        {
+          "t": "STJ, Tema Repetitivo 157: incide o princípio da insignificância aos crimes tributários federais e de descaminho quando o débito tributário verificado não ultrapassar R$ 20.000,00.",
+          "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=157&cod_tema_final=157",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Confira se o teto de R$ 20 mil não foi atualizado por norma posterior à data do fato."
+    },
+    {
+      "titulo": "G. Contrabando: regra e exceções",
+      "texto": [
+        "No contrabando (CP, art. 334-A), a regra é a inaplicabilidade, porque o crime protege também segurança nacional e controle de fronteiras, e não só a arrecadação.",
+        "Admite-se a insignificância em exceções: importação de pequena quantidade de medicamento para uso próprio, e cigarros em quantidade de até mil maços, desde que não haja reiteração. Importação de arma de pressão não admite a exceção."
+      ],
+      "itens": [
+        "Contrabando: a regra é [[inaplicável]].",
+        "Medicamento de uso próprio em [[pequena quantidade]]: exceção admitida.",
+        "Cigarros até [[1.000 maços]], sem reiteração da conduta."
+      ],
+      "exemplo": "Apreensão de mil maços de cigarros, em primeira ocorrência, pode ser considerada insignificante.",
+      "juris": [],
+      "atencao": "Confira a tese do Tema 1143 do STJ antes de usar o número de maços. A banca cobra o limite exato."
+    },
+    {
+      "titulo": "H. Administração pública e violência doméstica",
+      "texto": [
+        "A Súmula 599 do STJ diz que a insignificância é inaplicável aos crimes contra a administração pública, pois esses crimes protegem valores que vão além do patrimônio, como a probidade e a moralidade administrativa. O próprio STJ admite, em casos excepcionais, afastar a súmula quando a lesão for ínfima.",
+        "A Súmula 589 veda a insignificância nos crimes e contravenções praticados contra a mulher no âmbito doméstico e familiar."
+      ],
+      "itens": [
+        "Administração pública: [[Súmula 599]] do STJ.",
+        "Exceção: lesão [[ínfima]] pode afastar a súmula.",
+        "Violência doméstica contra a mulher: [[Súmula 589]] do STJ."
+      ],
+      "exemplo": "Servidor que subtrai pequeno valor de material do órgão: em regra, a insignificância não se aplica, pela Súmula 599.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 599: o princípio da insignificância é inaplicável aos crimes contra a administração pública.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Súmula 589: é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A exceção à Súmula 599 existe. Na prova objetiva, a resposta costuma seguir a regra da súmula; confira o enunciado."
+    },
+    {
+      "titulo": "I. Crimes em que não cabe a insignificância",
+      "texto": [
+        "Não cabe a insignificância nos crimes praticados com violência ou grave ameaça à pessoa, como o roubo, no tráfico de drogas, na moeda falsa (a fé pública é o bem protegido) e nos crimes contra a previdência social, como a apropriação indébita previdenciária e a sonegação de contribuição.",
+        "Nos crimes contra a previdência, o bem protegido é a própria subsistência do sistema, por isso a análise de valor não resolve."
+      ],
+      "itens": [
+        "Roubo e crime com violência ou [[grave ameaça]]: não cabe.",
+        "Tráfico de drogas: [[não cabe]].",
+        "Moeda falsa: a [[fé pública]] é o bem protegido.",
+        "Apropriação e sonegação previdenciárias: [[não cabem]]."
+      ],
+      "exemplo": "Roubo de celular de baixo valor com ameaça à vítima: não cabe insignificância, por violência ou grave ameaça.",
+      "juris": [],
+      "atencao": "Furto qualificado, em regra, afasta a insignificância segundo o STJ, mas admite exceções. Veja a seção de reincidência."
+    },
+    {
+      "titulo": "J. Reincidência, maus antecedentes e reiteração",
+      "texto": [
+        "Para o STJ, em regra, reincidência, antecedentes e reiteração afastam a insignificância, por faltar o reduzido grau de reprovabilidade. Excepcionalmente, admite-se a insignificância mesmo nessas hipóteses, quando as peculiaridades do caso mostram lesão inexpressiva e reprovabilidade reduzidíssima.",
+        "O STF entende que a reincidência, por si só, não impede o juiz de reconhecer a insignificância, que deve ser avaliada no caso concreto."
+      ],
+      "itens": [
+        "Regra do STJ: reincidência [[afasta]] a insignificância.",
+        "Exceção do STJ: pode ser aplicada se a lesão for [[inexpressiva]].",
+        "STF: reincidência, [[por si só]], não impede o reconhecimento."
+      ],
+      "exemplo": "Réu reincidente que furta item de valor ínfimo, sem violência: o juiz analisa se a reprovabilidade é reduzidíssima.",
+      "juris": [
+        {
+          "t": "STF, HC 139503 (2019): a reincidência, por si só, não impede que o juiz da causa reconheça a insignificância penal à luz dos elementos do caso concreto.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search?base=acordaos&queryString=HC%20139503",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Confira o precedente do STF de 2019 e a tese do STJ antes de citar; a banca mistura as duas orientações."
+    },
+    {
+      "titulo": "K. Bagatela imprópria: crime que não merece pena",
+      "texto": [
+        "A bagatela imprópria não se confunde com a insignificância. Aqui o fato nasce típico, ilícito e culpável, mas circunstâncias posteriores tornam a pena desnecessária no caso concreto. O juiz pode deixar de aplicá-la, e isso extingue a punibilidade.",
+        "O fundamento usual é o art. 59 do CP, que exige a pena necessária e suficiente para reprovação e prevenção do crime."
+      ],
+      "lei": "CP, art. 59, caput: o juiz fixará a pena conforme seja necessária e suficiente para reprovação e prevenção do crime.",
+      "itens": [
+        "Bagatela imprópria: o crime [[existe]], mas a pena é desnecessária.",
+        "Efeito: [[extinção da punibilidade]] (causa supralegal).",
+        "Fundamento usual: [[art. 59]] do CP."
+      ],
+      "exemplo": "Quem subtrai um bem e depois o devolve, com reparação completa e pedido de desculpas, pode ter a pena considerada desnecessária.",
+      "juris": [],
+      "atencao": "Na insignificância o fato é atípico (absolvição). Na bagatela imprópria o fato é crime e a punibilidade se extingue. Essa diferença é a mais cobrada."
+    },
+    {
+      "titulo": "L. Consequência processual e fase policial",
+      "texto": [
+        "Reconhecida a insignificância, o fato é atípico e o réu é absolvido por não constituir o fato infração penal (CPP, art. 386, III). Em fase de rejeição da denúncia ou de absolvição sumária, aplica-se o art. 397, III, do CPP.",
+        "Na fase policial, a análise da insignificância para deixar de lavrar o flagrante cabe, em regra, ao Ministério Público e ao juiz. Confira o entendimento atual antes de aplicar."
+      ],
+      "lei": "CPP, art. 386, III: o juiz absolverá o réu quando não constituir o fato infração penal.\nCPP, art. 397, III: o juiz deve absolver sumariamente quando o fato narrado evidentemente não constitui crime.",
+      "itens": [
+        "Atípico: [[absolvição]] (CPP, art. 386, III).",
+        "Juiz pode [[rejeitar]] ou absolver sumariamente (CPP, art. 397, III).",
+        "Flagrante com base na insignificância: análise cabe ao [[MP e ao juiz]] (confira)."
+      ],
+      "exemplo": "Furto de valor irrisório: o juiz absolve sumariamente, por atipicidade, sem chegar à instrução.",
+      "juris": [],
+      "atencao": "Para a delegacia, o registro do fato, com a análise deixada ao MP e ao juiz, é a linha mais segura. Confira a orientação vigente."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Tipicidade formal × material",
+      "cor": "azul",
+      "linhas": [
+        "Formal: a conduta [[se encaixa no texto]] da lei",
+        "Material: [[lesão relevante]] ao bem jurídico",
+        "Insignificância: formal sim, [[material não]]",
+        "Não mexe em [[ilicitude e culpabilidade]]"
+      ],
+      "caiEmProva": "A banca cobra que a insignificância afasta a tipicidade material, nunca a ilicitude."
+    },
+    {
+      "titulo": "Vetores do STF (cumulativos)",
+      "cor": "verde",
+      "linhas": [
+        "Mínima [[ofensividade]] da conduta",
+        "Ausência de [[periculosidade social]]",
+        "Reduzido grau de [[reprovabilidade]]",
+        "Inexpressividade da [[lesão jurídica]]"
+      ],
+      "caiEmProva": "Basta faltar um vetor para não haver insignificância."
+    },
+    {
+      "titulo": "Onde NÃO cabe",
+      "cor": "vermelho",
+      "linhas": [
+        "Administração pública: [[Súmula 599]] do STJ",
+        "Violência doméstica contra a mulher: [[Súmula 589]]",
+        "Roubo e crime com violência ou [[grave ameaça]]",
+        "Tráfico de drogas e moeda falsa",
+        "Crimes contra a previdência social"
+      ],
+      "caiEmProva": "A lista de exclusões é a mais cobrada; memorize administração pública, violência e tráfico."
+    },
+    {
+      "titulo": "Furto: irrisório × pequeno valor",
+      "cor": "roxo",
+      "linhas": [
+        "Irrisório: [[fato atípico]]",
+        "Pequeno valor: [[furto privilegiado]] (CP, art. 155, §2º)",
+        "Privilégio exige [[réu primário]] e pequeno valor",
+        "Furto qualificado: em regra [[afasta]] a insignificância (STJ)"
+      ],
+      "caiEmProva": "Pequeno valor é privilégio; irrisório é atipicidade."
+    },
+    {
+      "titulo": "Descaminho e tributos",
+      "cor": "laranja",
+      "linhas": [
+        "Descaminho e tributo federal: teto de [[R$ 20 mil]]",
+        "Base: Tema 157 do STJ",
+        "Tributo estadual: vale [[lei local]], quando houver",
+        "Contrabando: regra [[inaplicável]]"
+      ],
+      "caiEmProva": "O número 20 mil é do descaminho; o contrabando é exceção."
+    },
+    {
+      "titulo": "Contrabando: exceções",
+      "cor": "azul",
+      "linhas": [
+        "Medicamento de uso próprio em [[pequena quantidade]]",
+        "Cigarros até [[1.000 maços]], sem reiteração",
+        "Arma de pressão: [[não cabe]]"
+      ],
+      "caiEmProva": "Cuidado com o número: mil maços, e a reiteração afasta a exceção."
+    },
+    {
+      "titulo": "Reincidência e antecedentes",
+      "cor": "verde",
+      "linhas": [
+        "STJ, regra: reincidência [[afasta]]",
+        "STJ, exceção: pode ser aplicada se a lesão for [[inexpressiva]]",
+        "STF: reincidência [[por si só não impede]]"
+      ],
+      "caiEmProva": "A banca mistura STJ e STF: o STJ admite exceção; o STF é mais permissivo."
+    },
+    {
+      "titulo": "Insignificância × bagatela imprópria",
+      "cor": "laranja",
+      "linhas": [
+        "Insignificância: fato [[atípico]] → absolvição",
+        "Bagatela imprópria: crime [[existe]], pena desnecessária",
+        "Efeito da bagatela: [[extinção da punibilidade]]",
+        "Base da bagatela: [[art. 59]] do CP"
+      ],
+      "caiEmProva": "Atipicidade gera absolvição; bagatela imprópria extingue a punibilidade."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Insignificância afasta a tipicidade material",
+      "banca": "Ambas",
+      "como": "A pegadinha é dizer que ela exclui a ilicitude ou a culpabilidade. Exclui só a tipicidade material."
+    },
+    {
+      "ponto": "Vetores do STF",
+      "banca": "Ambas",
+      "como": "Cobram a lista dos quatro requisitos cumulativos. A pegadinha é dizer que basta um."
+    },
+    {
+      "ponto": "Teto de R$ 20 mil no descaminho",
+      "banca": "AOCP",
+      "como": "Tema 157 do STJ. A pegadinha é aplicar o teto ao contrabando ou aos tributos estaduais sem lei local."
+    },
+    {
+      "ponto": "Contrabando: regra e exceções",
+      "banca": "Cebraspe",
+      "como": "Regra: inaplicável. Exceções: medicamento de uso próprio e cigarros até mil maços, sem reiteração."
+    },
+    {
+      "ponto": "Súmula 599 do STJ",
+      "banca": "Ambas",
+      "como": "Administração pública não admite insignificância. A exceção é a lesão ínfima, cobrada como pegadinha."
+    },
+    {
+      "ponto": "Súmula 589 do STJ",
+      "banca": "Cebraspe",
+      "como": "Violência doméstica contra a mulher não admite insignificância, em crimes e contravenções."
+    },
+    {
+      "ponto": "Tráfico, roubo e moeda falsa",
+      "banca": "Ambas",
+      "como": "Não cabe insignificância. A pegadinha é o roubo de pequeno valor, que continua não admitindo a figura."
+    },
+    {
+      "ponto": "Reincidência e insignificância",
+      "banca": "Cebraspe",
+      "como": "STJ: em regra afasta. STF: reincidência, por si só, não impede. Cobram a diferença entre as duas orientações."
+    },
+    {
+      "ponto": "Bagatela imprópria",
+      "banca": "AOCP",
+      "como": "O fato é crime, mas a pena é desnecessária; extingue a punibilidade. A pegadinha é chamar de atipicidade."
+    },
+    {
+      "ponto": "Absolvição por atipicidade",
+      "banca": "AOCP",
+      "como": "Reconhecida a insignificância, o réu é absolvido por não constituir o fato infração penal (CPP, art. 386, III)."
+    },
+    {
+      "ponto": "Furto privilegiado",
+      "banca": "Ambas",
+      "como": "Exige réu primário e coisa de pequeno valor (CP, art. 155, §2º). Não se confunde com valor irrisório."
+    },
+    {
+      "ponto": "Furto qualificado e insignificância",
+      "banca": "Cebraspe",
+      "como": "Em regra afasta; admite exceção em circunstâncias excepcionais. A pegadinha é dizer que nunca se aplica."
+    },
+    {
+      "ponto": "Apropriação previdenciária",
+      "banca": "Cebraspe",
+      "como": "Não admite insignificância: protege a subsistência da previdência. A pegadinha é aplicar o valor."
+    },
+    {
+      "ponto": "Tributo estadual e lei local",
+      "banca": "Ambas",
+      "como": "Vale o patamar da lei local que trate do tema; sem ela, o teto federal não se aplica por analogia."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Insignificância afasta qual parte da tipicidade?",
+      "v": "A tipicidade material. O fato continua formalmente típico."
+    },
+    {
+      "f": "Insignificância exclui a ilicitude?",
+      "v": "Não. Exclui a tipicidade material, não a ilicitude nem a culpabilidade."
+    },
+    {
+      "f": "Quem propôs a origem da insignificância?",
+      "v": "Claus Roxin."
+    },
+    {
+      "f": "Quais são os quatro vetores do STF?",
+      "v": "Mínima ofensividade, ausência de periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão jurídica."
+    },
+    {
+      "f": "Os vetores são cumulativos ou alternativos?",
+      "v": "Cumulativos: basta faltar um para não haver insignificância."
+    },
+    {
+      "f": "Qual o parâmetro de valor usado pelo STJ?",
+      "v": "10% do salário mínimo vigente na data do fato, como regra."
+    },
+    {
+      "f": "Caso: furto de bem de valor irrisório por réu primário, sem violência. Qual a solução?",
+      "v": "Insignificância: fato atípico, absolvição."
+    },
+    {
+      "f": "Caso: furto de bem de pequeno valor por réu primário. Qual a consequência?",
+      "v": "Furto privilegiado (CP, art. 155, §2º): pena reduzida, sem atipicidade."
+    },
+    {
+      "f": "Descaminho: qual o teto da insignificância?",
+      "v": "R$ 20 mil, pelo Tema 157 do STJ."
+    },
+    {
+      "f": "Tributo estadual no descaminho: qual parâmetro?",
+      "v": "O da lei local que trate do tema, se existir."
+    },
+    {
+      "f": "Contrabando admite insignificância?",
+      "v": "Em regra não. Há exceções para medicamento de uso próprio e cigarros até mil maços, sem reiteração."
+    },
+    {
+      "f": "Arma de pressão importada: insignificância?",
+      "v": "Não cabe, por configurar contrabando que protege a segurança."
+    },
+    {
+      "f": "Súmula 599 do STJ trata de quê?",
+      "v": "Veda a insignificância nos crimes contra a administração pública."
+    },
+    {
+      "f": "Súmula 589 do STJ trata de quê?",
+      "v": "Veda a insignificância nos crimes praticados contra a mulher no âmbito doméstico."
+    },
+    {
+      "f": "Tráfico de drogas admite insignificância?",
+      "v": "Não."
+    },
+    {
+      "f": "Roubo de valor pequeno admite insignificância?",
+      "v": "Não, por ser crime com violência ou grave ameaça à pessoa."
+    },
+    {
+      "f": "Moeda falsa admite insignificância?",
+      "v": "Não. O bem protegido é a fé pública."
+    },
+    {
+      "f": "Apropriação previdenciária admite insignificância?",
+      "v": "Não, por proteger a subsistência da previdência social."
+    },
+    {
+      "f": "Reincidência afasta a insignificância segundo o STJ?",
+      "v": "Em regra sim, mas admite exceção se a lesão for inexpressiva."
+    },
+    {
+      "f": "Reincidência, por si só, impede a insignificância segundo o STF?",
+      "v": "Não. O juiz analisa o caso concreto."
+    },
+    {
+      "f": "Bagatela imprópria: o fato é típico?",
+      "v": "Sim. Nasce típico, ilícito e culpável; a pena é que se torna desnecessária."
+    },
+    {
+      "f": "Efeito da bagatela imprópria?",
+      "v": "Extinção da punibilidade."
+    },
+    {
+      "f": "Qual o fundamento usual da bagatela imprópria?",
+      "v": "O art. 59 do CP: pena necessária e suficiente para reprovação e prevenção."
+    },
+    {
+      "f": "Insignificância reconhecida: que tipo de absolvição?",
+      "v": "Por atipicidade, por não constituir o fato infração penal (CPP, art. 386, III)."
+    },
+    {
+      "f": "Qual o dispositivo da absolvição sumária por fato que não é crime?",
+      "v": "CPP, art. 397, III."
+    },
+    {
+      "f": "Furto qualificado admite insignificância?",
+      "v": "Em regra, o STJ afasta; há exceção em circunstâncias excepcionais."
+    },
+    {
+      "f": "Insignificância, bagatela e privilégio: o que diferencia?",
+      "v": "Insignificância: atípico. Bagatela: crime sem pena. Privilégio: crime com pena reduzida."
+    },
+    {
+      "f": "Lesão ínfima contra a administração pública: qual a regra?",
+      "v": "Em regra não cabe; o STJ admite excepcionalmente afastar a Súmula 599."
+    },
+    {
+      "f": "Pequeno valor e irrisório são a mesma coisa?",
+      "v": "Não. Irrisório gera atipicidade; pequeno valor gera privilégio."
+    },
+    {
+      "f": "Quem decide a insignificância na fase de flagrante?",
+      "v": "A análise cabe, em regra, ao MP e ao juiz (confira a orientação atual)."
+    },
+    {
+      "f": "Qual o parâmetro da insignificância no STJ para a lesão?",
+      "v": "Inexpressividade da lesão, medida pelo valor e pelo caso concreto."
+    },
+    {
+      "f": "Insignificância pode ser reconhecida em qualquer crime?",
+      "v": "Em tese sim, mas há crimes em que a jurisprudência a veda, como os de violência e tráfico."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A insignificância penal afasta a tipicidade material da conduta, que é formalmente típica, mas não ofende de forma relevante o bem jurídico.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A tipicidade material exige lesão relevante. O fato formalmente típico, sem lesão relevante, é atípico por insignificância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A insignificância penal afasta a ilicitude do fato, por isso é causa legal de exclusão da ilicitude prevista no art. 23 do CP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A insignificância é causa supralegal que exclui a tipicidade material. O art. 23 do CP trata das causas legais de ilicitude, como legítima defesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para o STF, são requisitos concorrentes da insignificância a mínima ofensividade da conduta, a ausência de periculosidade social da ação, o reduzido grau de reprovabilidade e a inexpressividade da lesão jurídica.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Esses são os quatro vetores do STF, aplicados de forma cumulativa. Faltando um, não há insignificância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Basta que o agente seja reincidente para que se afaste a insignificância, pois a reincidência afasta sempre a aplicação do princípio, em qualquer tribunal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STF entende que a reincidência, por si só, não impede a insignificância (HC 139503). O STJ admite a regra com exceção, e não a aplica de modo absoluto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pelo entendimento consolidado do STJ, a insignificância não se aplica aos crimes contra a administração pública, salvo em situações excepcionais de lesão ínfima.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A Súmula 599 do STJ veda a insignificância nesses crimes, mas o próprio tribunal admite a exceção para lesão ínfima."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Aplica-se a insignificância ao crime de violência doméstica contra a mulher quando o valor da coisa for inferior a 10% do salário mínimo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 589 do STJ veda a insignificância nesses crimes, independentemente do valor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No descaminho, o STJ aplica a insignificância quando o débito tributário federal não ultrapassar R$ 20 mil, conforme o Tema 157.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o teto fixado no Tema 157 para crimes tributários federais e descaminho, com os acessórios incluídos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de contrabando é sempre passível de insignificância, pois protege apenas o interesse fiscal do Estado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "No contrabando, a regra é a inaplicabilidade, porque o crime protege também segurança e controle de fronteiras. Só há exceções pontuais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O roubo, por ser crime cometido com violência ou grave ameaça à pessoa, não admite a aplicação do princípio da insignificância.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Os crimes com violência ou grave ameaça à pessoa afastam a insignificância, e o roubo é o exemplo típico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A insignificância é aplicável ao crime de moeda falsa quando a quantidade de cédulas for pequena, por se tratar de valor irrisório.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A moeda falsa protege a fé pública, bem que não se mede pelo valor. A jurisprudência não admite a insignificância nesse crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A bagatela imprópria pressupõe que o fato seja típico, ilícito e culpável, mas que a pena se torne desnecessária no caso concreto, extinguindo a punibilidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a distinção essencial: na bagatela imprópria o crime existe, e a punibilidade se extingue. Na insignificância, o fato é atípico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A bagatela imprópria é reconhecida pelo juiz para afastar a tipicidade do fato, o que leva à absolvição do réu.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A bagatela imprópria não afasta a tipicidade. O fato continua crime, e a consequência é a extinção da punibilidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Reconhecida a insignificância, o réu é absolvido por atipicidade do fato, nos termos do art. 386, III, do CPP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O CPP, art. 386, III, prevê absolvição quando o fato não constitui infração penal, que é o caso da atipicidade por insignificância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na jurisprudência do STJ, a insignificância é aplicável ao furto qualificado sem qualquer exceção, porque o valor é o único critério de análise.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ afasta a insignificância, em regra, no furto qualificado, e admite exceção só em circunstâncias excepcionais. Valor não é o único critério."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o princípio ao qual se atribui a tese de que a tipicidade penal exige ofensa de gravidade aos bens jurídicos protegidos.",
+      "alternativas": [
+        "A) Insignificância.",
+        "B) Intervenção mínima.",
+        "C) Fragmentariedade.",
+        "D) Adequação social.",
+        "E) Humanidade."
+      ],
+      "gabarito": "A",
+      "comentario": "A tese é a base da insignificância, atribuída a Claus Roxin. As demais alternativas tratam de outros princípios do Direito Penal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o princípio da insignificância, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Exclui a culpabilidade do agente.",
+        "B) Exclui a tipicidade material do fato, que se mantém formalmente típico.",
+        "C) Exclui a punibilidade do agente por prescrição.",
+        "D) Exclui a ilicitude, por ser causa legal.",
+        "E) Aplica-se apenas a crimes de furto."
+      ],
+      "gabarito": "B",
+      "comentario": "A insignificância exclui a tipicidade material e mantém a tipicidade formal. Não atinge a culpabilidade, a punibilidade ou a ilicitude, e não se limita ao furto."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao descaminho, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O teto de R$ 20 mil para tributos federais, fixado pelo STJ no Tema 157, pode ser usado para reconhecer a insignificância.",
+        "B) Não se admite insignificância no descaminho em nenhuma hipótese.",
+        "C) O teto é de R$ 2 mil para qualquer tributo.",
+        "D) O descaminho é crime sem relação com tributo.",
+        "E) O teto só se aplica a tributos estaduais."
+      ],
+      "gabarito": "A",
+      "comentario": "O Tema 157 do STJ fixou o teto de R$ 20 mil para crimes tributários federais e descaminho. As demais alternativas erram o valor ou a natureza do crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a Súmula 599 do STJ, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admite insignificância em crimes contra a administração pública.",
+        "B) Veda a insignificância nos crimes contra a administração pública.",
+        "C) Trata de violência doméstica contra a mulher.",
+        "D) Aplica-se apenas ao contrabando.",
+        "E) É inexistente no ordenamento."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 599 veda a insignificância nos crimes contra a administração pública. A violência doméstica é tema da Súmula 589."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica crime em que não se aplica o princípio da insignificância, segundo a jurisprudência.",
+      "alternativas": [
+        "A) Furto de coisa de pequeno valor praticado por réu primário.",
+        "B) Tráfico de drogas.",
+        "C) Furto de bem de valor irrisório.",
+        "D) Importação de pequena quantidade de medicamento para uso próprio.",
+        "E) Furto de bem de valor irrisório por réu primário."
+      ],
+      "gabarito": "B",
+      "comentario": "O tráfico de drogas não admite insignificância. As demais alternativas descrevem hipóteses em que a jurisprudência admite o princípio, ou o privilégio."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre reincidência e insignificância, segundo o STF, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A reincidência sempre afasta a insignificância.",
+        "B) A reincidência é irrelevante para qualquer tribunal.",
+        "C) Reincidência e insignificância são institutos incompatíveis em qualquer hipótese.",
+        "D) A insignificância só se aplica aos réus primários.",
+        "E) A reincidência, por si só, não impede que o juiz reconheça a insignificância, devendo analisar o caso concreto."
+      ],
+      "gabarito": "E",
+      "comentario": "O STF entende que a reincidência não impede, por si só, o reconhecimento da insignificância. A análise é do caso concreto, e não há exclusão automática."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a bagatela imprópria, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Afasta a tipicidade material do fato.",
+        "B) Pressupõe a inexistência de crime.",
+        "C) Permite que o julgador deixe de aplicar a pena, por desnecessária no caso concreto, extinguindo a punibilidade.",
+        "D) Exige valor inferior a 10% do salário mínimo.",
+        "E) Tem previsão expressa no art. 386 do CPP."
+      ],
+      "gabarito": "C",
+      "comentario": "Na bagatela imprópria o crime existe, e a pena é dispensada por desnecessária, com extinção da punibilidade. A alternativa A e B confundem com a insignificância."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a consequência do reconhecimento da insignificância, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O réu é condenado com pena reduzida.",
+        "B) O réu é condenado à multa.",
+        "C) O réu tem a punibilidade extinta pela prescrição.",
+        "D) O réu é absolvido por atipicidade da conduta, por ausência de tipicidade material.",
+        "E) O réu responde por contravenção penal."
+      ],
+      "gabarito": "D",
+      "comentario": "Reconhecida a insignificância, o fato é atípico e o réu é absolvido, com fundamento no CPP, art. 386, III. As demais alternativas admitem condenação ou outra solução incompatível."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2017",
+      "cargo": "Técnico Judiciário (TJ AL)",
+      "tipo": "me",
+      "enunciado": "Julia, primária e de bons antecedentes, verificando a facilidade de acesso a determinados bens de uma banca de jornal, subtrai duas revistas de moda, totalizando o valor inicial do prejuízo em R$15,00 (quinze reais). Após ser presa em flagrante, é denunciada pela prática do crime de furto simples, vindo, porém, a ser absolvida sumariamente em razão do princípio da insignificância. De acordo com a situação narrada, o magistrado, ao reconhecer o princípio da insignificância, optou por absolver Julia em razão da:",
+      "alternativas": [
+        "A) atipicidade da conduta;",
+        "B) causa legal de exclusão da ilicitude;",
+        "C) causa de exclusão da culpabilidade;",
+        "D) causa supralegal de exclusão da ilicitude;",
+        "E) extinção da punibilidade."
+      ],
+      "gabarito": "A",
+      "comentario": "A insignificância retira a tipicidade material, por isso a absolvição é por atipicidade. As alternativas B e D falam de ilicitude, que não é o efeito da insignificância; C e E também não correspondem ao fundamento."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2018",
+      "cargo": "Defensoria Pública do RS (cargo não informado no arquivo)",
+      "tipo": "me",
+      "enunciado": "O afastamento da tipicidade, quando verificada lesão penalmente irrelevante decorrente de conduta formalmente incriminada, dá-se por:",
+      "alternativas": [
+        "A) princípio da adequação social.",
+        "B) princípio da intervenção mínima.",
+        "C) princípio da humanidade das sanções.",
+        "D) princípio da insignificância.",
+        "E) ineficácia absoluta do meio ou absoluta impropriedade do objeto (crime impossível)."
+      ],
+      "gabarito": "D",
+      "comentario": "A lesão irrelevante em conduta formalmente típica afasta a tipicidade material pelo princípio da insignificância. Adequação social e crime impossível têm fundamentos distintos."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Delegado de Polícia (PC SP)",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta o princípio que deve ser atribuído a Claus Roxin, defensor da tese de que a tipicidade penal exige uma ofensa de gravidade aos bens jurídicos protegidos.",
+      "alternativas": [
+        "A) Insignificância.",
+        "B) Intervenção mínima.",
+        "C) Fragmentariedade.",
+        "D) Adequação social.",
+        "E) Humanidade."
+      ],
+      "gabarito": "A",
+      "comentario": "A tese de que a tipicidade exige ofensa grave ao bem jurídico é a base da insignificância, atribuída a Roxin. Intervenção mínima e fragmentariedade tratam da seleção dos crimes pelo legislador."
+    }
+  ],
+  "lei": []
+}

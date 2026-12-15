@@ -1,0 +1,697 @@
+{
+  "id": "p1d",
+  "titulo": "Princípio da legalidade",
+  "resumo": [
+    {
+      "titulo": "A. Base constitucional e legal",
+      "texto": [
+        "A legalidade aparece em duas normas que se reforçam: a Constituição (art. 5º, XXXIX) e o Código Penal (art. 1º). Ela garante que ninguém responde por crime nem sofre pena sem que a lei já os tivesse definido antes do fato.",
+        "Na prática, é a regra que dá **segurança jurídica**: ninguém precisa adivinhar se uma conduta que pratica hoje será criminalizada amanhã. A legalidade se decompõe em **reserva legal** e **anterioridade**."
+      ],
+      "lei": "CF, art. 5º, XXXIX: não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.\nCP, art. 1º: não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.",
+      "itens": [
+        "Legalidade = [[reserva legal]] + [[anterioridade]] da lei penal.",
+        "Base dupla: [[CF, art. 5º, XXXIX]] e [[CP, art. 1º]].",
+        "A legalidade proíbe que o juiz crie crime; ele só [[aplica]] o que a lei definiu.",
+        "Garantia dirigida ao [[Estado]], para proteger o cidadão."
+      ],
+      "exemplo": "Quem pratica uma conduta que não era crime no dia do fato não pode ser condenado por ela, mesmo que uma lei posterior a criminalize.",
+      "juris": [],
+      "atencao": "Não confunda a base constitucional com a do CP: a prova pode citar qualquer uma, e ambas dizem a mesma coisa."
+    },
+    {
+      "titulo": "B. Reserva legal: só lei em sentido estrito cria crime e pena",
+      "texto": [
+        "Só lei em sentido estrito, produzida pelo Poder Legislativo segundo o processo constitucional, pode definir crime e fixar pena. Lei ordinária e lei complementar federal se enquadram; decreto, regulamento, portaria e medida provisória não.",
+        "A **medida provisória** é o caso que mais cai. A CF veda MP sobre direito penal (art. 62, §1º, I, b). A exceção discutida é a MP que favorece o réu, por exemplo para descriminalizar conduta: a posição que prevalece nos tribunais superiores a admite (confira o entendimento atual)."
+      ],
+      "lei": "CF, art. 62, §1º, I, b: é vedada a edição de medida provisória sobre direito penal, processual penal e processual civil.",
+      "itens": [
+        "Só [[lei em sentido estrito]] cria crime e pena.",
+        "Medida provisória: [[vedada]] em matéria penal.",
+        "MP que [[beneficia o réu]] é a exceção discutida; confira a posição atual.",
+        "Decreto e regulamento [[não criam crime]]."
+      ],
+      "exemplo": "Um decreto que proíbe determinada conduta não gera crime; quem define a conduta criminosa é a lei em sentido estrito.",
+      "juris": [],
+      "atencao": "Na prova, 'a MP pode criar crime desde que convertida em lei' é errado. A conversão não supre a vedação, que está na edição da norma."
+    },
+    {
+      "titulo": "C. Lei certa e escrita: costume e tipos vagos",
+      "texto": [
+        "O costume não cria crime, ainda que seja antigo e geral. Ele pode, no máximo, ajudar a interpretar um termo da lei, como “repouso noturno” ou “ato obsceno”.",
+        "A lei também precisa ser **certa** (taxatividade): o tipo deve descrever a conduta com clareza. Uma lei que criminalizasse condutas contrárias aos “bons costumes” seria vaga demais, porque deixaria ao juiz a escolha do que é crime."
+      ],
+      "itens": [
+        "Costume: [[não cria crime]]; serve, no máximo, para interpretar.",
+        "Taxatividade: tipo penal com [[descrição clara]] da conduta.",
+        "Expressão vaga em tipo penal viola a [[reserva legal]]."
+      ],
+      "exemplo": "Uma lei que punisse quem 'atentar contra os bons costumes' não diz qual conduta é proibida; por isso é inconstitucional nessa parte.",
+      "juris": [],
+      "atencao": "Vagueza não se corrige pela jurisprudência: se o tipo não descreve a conduta, o problema é da lei."
+    },
+    {
+      "titulo": "D. Normas penais em branco",
+      "texto": [
+        "Norma penal em branco é aquela que depende de outra norma para ser completa. Ela não viola a legalidade, porque o tipo já foi criado pela lei e o complemento apenas preenche o conteúdo.",
+        "A doutrina separa: **homogênea** (em sentido amplo), quando o complemento vem do mesmo órgão que editou a norma; **heterogênea** (em sentido estrito), quando o complemento vem de órgão diverso, em regra por ato infralegal."
+      ],
+      "itens": [
+        "Norma em branco: [[depende de outra norma]] para ser completa.",
+        "Homogênea: complemento do [[mesmo órgão]] que editou a norma.",
+        "Heterogênea: complemento de [[órgão diverso]], em regra ato infralegal."
+      ],
+      "exemplo": "A Lei de Drogas pune o tráfico de substâncias proibidas, e a lista dessas substâncias vem de ato infralegal da autoridade sanitária.",
+      "juris": [],
+      "atencao": "Não confunda norma penal em branco (legal) com tipo vago (ilegal). Na branca, a lei já criou o tipo; só o complemento é técnico."
+    },
+    {
+      "titulo": "E. Analogia e interpretação",
+      "texto": [
+        "**Analogia** é integrar uma lacuna: aplica-se a um caso não previsto a norma de outro caso semelhante. No Direito Penal, a analogia **in malam partem** (contra o réu) é vedada; a **in bonam partem** (a favor do réu) é admitida.",
+        "**Interpretação analógica** é diferente: a própria lei traz exemplos e fecha com uma fórmula genérica, como “ou outro meio insidioso ou cruel”. Ela é permitida, inclusive contra o réu, porque a hipótese já está na lei.",
+        "**Interpretação extensiva** amplia o sentido do texto sem sair dele. A doutrina diverge quando ela prejudica o réu; para prova objetiva, adote a orientação de admiti-la, mas confira antes de usar."
+      ],
+      "itens": [
+        "Analogia **contra** o réu: [[vedada]].",
+        "Analogia **a favor** do réu: [[admitida]].",
+        "Interpretação analógica tem [[fórmula genérica]] escrita na própria lei.",
+        "Interpretação extensiva contra o réu: [[doutrina divide]]."
+      ],
+      "exemplo": "O crime X tem causa de aumento por crise hídrica, e o crime Y não tem. Aplicar ao X a causa do Y, por semelhança, é analogia contra o réu, vedada.",
+      "juris": [],
+      "atencao": "Erro frequente: chamar de analogia uma interpretação analógica. Se a própria lei traz exemplos seguidos de fórmula genérica, é interpretação."
+    },
+    {
+      "titulo": "F. Anterioridade: o tempo do fato",
+      "texto": [
+        "A lei incriminadora precisa estar em vigor **na data do fato**. Lei posterior que cria crime ou agrava a pena não alcança fatos anteriores.",
+        "Para o CP, o crime se considera praticado no momento da ação ou omissão, ainda que o resultado ocorra depois. Se o Ministério Público oferece denúncia por fato anterior à lei incriminadora, a violação é da acusação, não do legislador."
+      ],
+      "lei": "CP, art. 4º: considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+      "itens": [
+        "Anterioridade: a lei deve ser [[anterior ao fato]].",
+        "CP, art. 4º: o tempo do crime é o da [[ação ou omissão]].",
+        "Lei que criminaliza fato já praticado é [[inconstitucional nessa parte]]."
+      ],
+      "exemplo": "Conduta praticada em 20/05, sem ser crime. Lei que a criminaliza entra em vigor em 26/05. Denúncia por esse fato é ilegal, porque o fato é anterior à lei.",
+      "juris": [],
+      "atencao": "Irretroatividade e anterioridade são o mesmo raciocínio: a lei gravosa não volta. Pense na anterioridade como a regra de que a lei precisa vir antes do fato."
+    },
+    {
+      "titulo": "G. Retroatividade benéfica e abolitio criminis",
+      "texto": [
+        "A lei nova que favorece o réu retroage e alcança fatos anteriores, inclusive os já julgados com sentença transitada em julgado. A Constituição diz o mesmo: a lei penal não retroage, salvo para beneficiar o réu.",
+        "Se a lei nova deixa de considerar o fato crime (**abolitio criminis**), cessam a execução e os efeitos penais da condenação. Se só reduz a pena, a lei nova retroage, mas o crime continua existindo."
+      ],
+      "lei": "CP, art. 2º, caput: ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.\nCP, art. 2º, parágrafo único: a lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.\nCF, art. 5º, XL: a lei penal não retroagirá, salvo para beneficiar o réu.",
+      "itens": [
+        "Abolitio criminis: cessam a [[execução e os efeitos penais]].",
+        "Lei mais benéfica retroage, [[mesmo após o trânsito]] em julgado.",
+        "Lei que só reduz a pena: retroage, mas [[o crime continua]]."
+      ],
+      "exemplo": "Réu condenado por conduta que uma lei nova deixa de prever: a execução da pena cessa, mesmo com sentença transitada em julgado.",
+      "juris": [],
+      "atencao": "Não confunda abolitio criminis (o fato deixa de ser crime) com redução de pena (o fato continua crime). Os efeitos são diferentes."
+    },
+    {
+      "titulo": "H. Lei intermediária, temporária e excepcional",
+      "texto": [
+        "A **lei intermediária** é a que vigorou entre o fato e a sentença. Ela pode ser aplicada se for mais favorável que a lei do tempo do fato e a lei da sentença.",
+        "A **lei temporária** ou **excepcional** continua a alcançar o fato praticado durante sua vigência, mesmo depois de terminado o prazo ou cessadas as circunstâncias que a motivaram. Essa ultratividade é prevista na própria lei."
+      ],
+      "lei": "CP, art. 3º: a lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+      "itens": [
+        "Lei temporária: [[ultra-ativa]] (CP, art. 3º).",
+        "Lei intermediária: aplicável se for [[mais benéfica]] que a do fato e a da sentença.",
+        "Ultratividade da temporária [[prejudica]] o réu; não a confunda com a retroatividade benéfica."
+      ],
+      "exemplo": "Lei temporária de dois anos. Crime praticado no segundo ano, julgado depois do fim do prazo: continua punível pela lei temporária.",
+      "juris": [],
+      "atencao": "A lei temporária é a exceção à regra de que a lei deixa de valer quando é revogada; a prova costuma cobrar justamente essa diferença."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Legalidade: as faces",
+      "cor": "azul",
+      "linhas": [
+        "Reserva legal: [[só lei em sentido estrito]] cria crime e pena",
+        "Anterioridade: a lei precisa existir [[antes do fato]]",
+        "Taxatividade: o tipo precisa ser [[claro]]",
+        "Legalidade = reserva legal + anterioridade"
+      ],
+      "caiEmProva": "Legalidade é o gênero; reserva legal e anterioridade são as espécies."
+    },
+    {
+      "titulo": "Quem não cria crime nem pena",
+      "cor": "vermelho",
+      "linhas": [
+        "Medida provisória (CF, art. 62, §1º, I, b)",
+        "Decreto e regulamento",
+        "Costume incriminador",
+        "Portaria, salvo como complemento de norma em branco"
+      ],
+      "caiEmProva": "Na dúvida sobre MP em matéria penal, a resposta é que ela não pode criar crime."
+    },
+    {
+      "titulo": "Analogia × interpretação",
+      "cor": "roxo",
+      "linhas": [
+        "Analogia: lacuna + caso semelhante",
+        "Analogia contra o réu: [[vedada]]",
+        "Analogia a favor do réu: [[admitida]]",
+        "Interpretação analógica: exemplos + fórmula genérica, [[permitida]]",
+        "Interpretação extensiva contra o réu: [[doutrina divide]]"
+      ],
+      "caiEmProva": "A banca troca analogia por interpretação analógica; confira se há fórmula genérica na lei."
+    },
+    {
+      "titulo": "Norma penal em branco",
+      "cor": "verde",
+      "linhas": [
+        "Homogênea: complemento do [[mesmo órgão]]",
+        "Heterogênea: complemento de [[órgão diverso]]",
+        "Não ofende a legalidade: o tipo já existe em lei",
+        "Exemplo: Lei de Drogas e lista de substâncias"
+      ],
+      "caiEmProva": "Heterogênea é a que mais aparece com exemplo da lei de drogas."
+    },
+    {
+      "titulo": "Tempo do crime e da lei",
+      "cor": "laranja",
+      "linhas": [
+        "Momento do crime: [[ação ou omissão]] (CP, art. 4º)",
+        "Lei nova que incrimina: [[não retroage]]",
+        "Lei nova mais benéfica: [[retroage]] (CP, art. 2º, parágrafo único)",
+        "Abolitio criminis: [[cessam execução e efeitos]] (CP, art. 2º, caput)"
+      ],
+      "caiEmProva": "Abolitio criminis faz cessar a execução; redução de pena não."
+    },
+    {
+      "titulo": "Temporária, excepcional e intermediária",
+      "cor": "azul",
+      "linhas": [
+        "Temporária ou excepcional: [[ultra-ativa]] (CP, art. 3º)",
+        "Intermediária: aplicável se [[mais benéfica]] que fato e sentença",
+        "Ultratividade da temporária prejudica o réu"
+      ],
+      "caiEmProva": "Quando a banca pergunta sobre lei que deixou de vigorar, a resposta depende de ser temporária."
+    },
+    {
+      "titulo": "Fontes do Direito Penal",
+      "cor": "verde",
+      "linhas": [
+        "Fonte formal imediata: [[lei em sentido estrito]]",
+        "Fontes mediatas: [[costumes e princípios gerais]], que não criam crime",
+        "Atos infralegais: decreto e portaria, só complementam"
+      ],
+      "caiEmProva": "Costume e princípio geral não criam crime, mesmo quando a prova fala em fonte do direito."
+    },
+    {
+      "titulo": "Anterioridade × irretroatividade",
+      "cor": "laranja",
+      "linhas": [
+        "Anterioridade: lei precisa existir [[antes do fato]]",
+        "Irretroatividade: lei gravosa [[não volta]]",
+        "Retroatividade benéfica: lei favorável [[volta]]",
+        "Mesma ideia, vista do lado do réu"
+      ],
+      "caiEmProva": "Irretroatividade e anterioridade são lidos juntos; a banca cobra o sentido de cada uma."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Legalidade decomposta em reserva legal e anterioridade",
+      "banca": "Ambas",
+      "como": "Cobram a definição e a pegadinha de dizer que só a lei em sentido estrito cria crime, sem excluir a lei complementar."
+    },
+    {
+      "ponto": "Medida provisória em matéria penal",
+      "banca": "Ambas",
+      "como": "A pegadinha é 'MP pode criar crime se convertida em lei'. A vedação está na edição (CF, art. 62, §1º, I, b)."
+    },
+    {
+      "ponto": "Costume como fonte de crime",
+      "banca": "AOCP",
+      "como": "Costume não cria crime; pode só ajudar a interpretar a lei. Erram os itens que dizem o contrário."
+    },
+    {
+      "ponto": "Norma penal em branco",
+      "banca": "Cebraspe",
+      "como": "Cobram a diferença entre homogênea (mesmo órgão) e heterogênea (órgão diverso). Lei de Drogas é o exemplo típico."
+    },
+    {
+      "ponto": "Analogia in malam partem e in bonam partem",
+      "banca": "Ambas",
+      "como": "A pegadinha é dizer que a analogia é sempre vedada. Só a que prejudica o réu é vedada."
+    },
+    {
+      "ponto": "Interpretação analógica",
+      "banca": "AOCP",
+      "como": "Exige a lista de exemplos seguida de fórmula genérica na própria lei. Sem a fórmula, não é interpretação analógica."
+    },
+    {
+      "ponto": "Tipo vago e taxatividade",
+      "banca": "Cebraspe",
+      "como": "Cobram que a expressão vaga viola a reserva legal, e que o juiz não supre a vagueza."
+    },
+    {
+      "ponto": "Anterioridade: fato praticado antes da lei",
+      "banca": "Ambas",
+      "como": "A denúncia por fato anterior à lei incriminadora é ilegal. Cobram também o momento do crime (CP, art. 4º)."
+    },
+    {
+      "ponto": "Abolitio criminis",
+      "banca": "AOCP",
+      "como": "Cessam a execução e os efeitos penais da condenação (CP, art. 2º, caput). A pegadinha é dizer que a coisa julgada impede o efeito."
+    },
+    {
+      "ponto": "Retroatividade da lei penal benéfica",
+      "banca": "Ambas",
+      "como": "Retroage mesmo após o trânsito em julgado (CP, art. 2º, parágrafo único; CF, art. 5º, XL). Lei gravosa não retroage."
+    },
+    {
+      "ponto": "Lei temporária e excepcional",
+      "banca": "AOCP",
+      "como": "Ultra-ativa (CP, art. 3º): continua a alcançar o fato praticado durante sua vigência. A pegadinha é dizer que cessa com o prazo."
+    },
+    {
+      "ponto": "Lei intermediária",
+      "banca": "Cebraspe",
+      "como": "Aplica-se se for mais benéfica que a do fato e a da sentença. Cobram a combinação das leis."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quais são as duas faces da legalidade penal?",
+      "v": "Reserva legal (só lei em sentido estrito cria crime e pena) e anterioridade (a lei existe antes do fato)."
+    },
+    {
+      "f": "MP pode criar tipo penal incriminador?",
+      "v": "Não. A CF veda MP sobre direito penal (art. 62, §1º, I, b). A exceção discutida é a MP que favorece o réu."
+    },
+    {
+      "f": "Quais atos não criam crime?",
+      "v": "Costume incriminador, decreto, regulamento e medida provisória. Portaria só complementa norma penal em branco."
+    },
+    {
+      "f": "Lei que criminaliza 'atentar contra os bons costumes' ofende qual princípio?",
+      "v": "A taxatividade, dentro da reserva legal: o tipo é vago e entrega ao juiz a escolha do que é crime."
+    },
+    {
+      "f": "A analogia contra o réu é permitida?",
+      "v": "Não. Analogia in malam partem é vedada, porque cria punição fora da lei."
+    },
+    {
+      "f": "A analogia a favor do réu é permitida?",
+      "v": "Sim. A analogia in bonam partem é admitida quando beneficia o réu."
+    },
+    {
+      "f": "Interpretação analógica se distingue da analogia como?",
+      "v": "A própria lei traz exemplos e fórmula genérica; na analogia, a lei é omissa e o juiz integra a lacuna."
+    },
+    {
+      "f": "Conduta praticada em 20/05, sem ser crime. Lei que a criminaliza entra em 26/05. Denúncia possível?",
+      "v": "Não. Viola a anterioridade: o fato é anterior à lei incriminadora."
+    },
+    {
+      "f": "Qual é o tempo do crime pelo CP?",
+      "v": "O momento da ação ou omissão, ainda que o resultado ocorra depois (CP, art. 4º)."
+    },
+    {
+      "f": "Lei nova deixa de considerar o fato crime. E a condenação transitada?",
+      "v": "Abolitio criminis: cessam a execução e os efeitos penais (CP, art. 2º, caput)."
+    },
+    {
+      "f": "Lei nova reduz a pena. Retroage?",
+      "v": "Sim, mesmo com sentença transitada em julgado (CP, art. 2º, parágrafo único). O crime continua existindo."
+    },
+    {
+      "f": "Lei nova agrava a pena. Retroage?",
+      "v": "Não. Só lei benéfica retroage (CF, art. 5º, XL)."
+    },
+    {
+      "f": "Lei temporária: crime praticado durante a vigência, julgado após o fim do prazo. É punível?",
+      "v": "Sim. A lei excepcional ou temporária continua a alcançar o fato praticado durante sua vigência (CP, art. 3º)."
+    },
+    {
+      "f": "Quando a lei intermediária pode ser aplicada?",
+      "v": "Quando for mais benéfica que a lei do tempo do fato e a lei da sentença."
+    },
+    {
+      "f": "Exemplo de norma penal em branco heterogênea?",
+      "v": "A Lei de Drogas, que remete a uma lista de substâncias de ato infralegal."
+    },
+    {
+      "f": "Por que a norma penal em branco não ofende a legalidade?",
+      "v": "Porque o tipo já foi criado por lei; o complemento só preenche o conteúdo."
+    },
+    {
+      "f": "Costume pode interpretar a lei penal?",
+      "v": "Sim, para esclarecer um termo como 'repouso noturno'. Não pode criar crime."
+    },
+    {
+      "f": "Juiz condena alguém por fato não previsto, aplicando tipo de caso semelhante, contra o réu. Válido?",
+      "v": "Não. Analogia in malam partem é vedada."
+    },
+    {
+      "f": "A lei dá exemplos (meio insidioso, cruel) e fecha com 'ou outro meio'. Qual figura é?",
+      "v": "Interpretação analógica, permitida, inclusive contra o réu."
+    },
+    {
+      "f": "Interpretação extensiva contra o réu: o que dizer?",
+      "v": "A doutrina divide. Confira a orientação antes de usar em prova."
+    },
+    {
+      "f": "Qual a base constitucional da legalidade penal?",
+      "v": "CF, art. 5º, XXXIX."
+    },
+    {
+      "f": "Qual artigo do CP repete a legalidade?",
+      "v": "CP, art. 1º."
+    },
+    {
+      "f": "Lei complementar federal pode definir crime?",
+      "v": "Sim, é lei em sentido estrito. O que não pode é ato sem força de lei."
+    },
+    {
+      "f": "Juiz pode suprir a vagueza de um tipo penal?",
+      "v": "Não. Vagueza viola a legalidade; cabe ao legislador descrever a conduta com clareza."
+    },
+    {
+      "f": "O que a CF veda no art. 62, §1º, I, b?",
+      "v": "Medida provisória sobre direito penal, processual penal e processual civil."
+    },
+    {
+      "f": "Lei temporária e lei benéfica: qual a diferença de efeito?",
+      "v": "A temporária continua a valer para fato ocorrido na vigência (ultra-atividade); a benéfica retroage para fatos anteriores."
+    },
+    {
+      "f": "Na norma penal em branco homogênea, quem complementa?",
+      "v": "O mesmo órgão que editou a norma."
+    },
+    {
+      "f": "Na norma penal em branco heterogênea, quem complementa?",
+      "v": "Órgão diverso, em regra por ato infralegal."
+    },
+    {
+      "f": "Analogia se usa quando?",
+      "v": "Quando a lei é omissa e o juiz integra a lacuna com norma de caso semelhante, a favor do réu."
+    },
+    {
+      "f": "Legalidade estrita proíbe o quê?",
+      "v": "Costume incriminador, analogia contra o réu, tipo vago e retroatividade gravosa."
+    },
+    {
+      "f": "Qual a diferença entre reserva legal e anterioridade?",
+      "v": "Reserva legal: quem cria o crime é a lei em sentido estrito. Anterioridade: a lei precisa existir antes do fato."
+    },
+    {
+      "f": "Lei nova mais grave para fato já praticado. Qual regra se aplica?",
+      "v": "Irretroatividade: a lei gravosa não alcança o fato anterior."
+    },
+    {
+      "f": "Medida provisória que descriminaliza conduta. Pode?",
+      "v": "A posição que prevalece nos tribunais superiores a admite, por favorecer o réu (confira)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A portaria que lista as substâncias proibidas da Lei de Drogas não viola a reserva legal, porque apenas complementa norma penal já criada por lei.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei define a conduta de tráfico e remete à lista de substâncias. Como o tipo já existe em lei, a portaria só completa o conteúdo, o que caracteriza norma penal em branco heterogênea."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Medida provisória pode criar crime, desde que seja convertida em lei pelo Congresso Nacional dentro do prazo constitucional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A CF (art. 62, §1º, I, b) veda medida provisória sobre direito penal. A conversão posterior não sana o vício, que está na edição da norma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A analogia in bonam partem, que favorece o réu, é admitida no Direito Penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A legalidade veda a analogia que cria crime ou agrava a pena. A que beneficia o réu não é alcançada por essa vedação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O juiz pode aplicar a um caso não previsto em lei o tipo penal de caso semelhante, para punir o agente, sempre que a conduta for igualmente reprovável.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Isso é analogia in malam partem, vedada pela reserva legal (CF, art. 5º, XXXIX; CP, art. 1º). A reprovabilidade não basta: a conduta precisa estar descrita em lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei nova que deixa de considerar determinado fato como crime faz cessar a execução e os efeitos penais de sentença condenatória transitada em julgado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a abolitio criminis prevista no CP, art. 2º, caput. A coisa julgada não impede o efeito porque a lei nova é mais benéfica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O costume reiterado e aceito pela sociedade pode criar tipo penal incriminador, desde que não contrarie a Constituição.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Costume não cria crime; no máximo auxilia a interpretação da lei. A exigência de lei em sentido estrito afasta essa criação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lei intermediária pode ser aplicada ao fato quando for mais benéfica ao réu que a lei vigente no momento do fato e a lei vigente na sentença.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei intermediária é aplicável quando favorece o réu em relação às duas leis que a cercam no tempo. A regra decorre da retroatividade benéfica (CP, art. 2º, parágrafo único)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei penal que agrava a pena do crime retroage para alcançar fatos praticados antes de sua entrada em vigor, desde que o réu ainda não tenha sido julgado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A CF (art. 5º, XL) só admite retroatividade para beneficiar o réu. Lei gravosa não retroage, mesmo antes do julgamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei temporária, mesmo depois de cessado o período de sua duração, continua a alcançar o fato praticado durante sua vigência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a ultratividade da lei excepcional ou temporária prevista no CP, art. 3º. A regra existe para impedir que o agente escape por ter atuado no período de vigência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O princípio da taxatividade permite que o legislador use expressões amplas, como 'bons costumes', desde que o juiz as interprete segundo a moral da época.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A taxatividade exige tipo claro. Expressão vaga viola a reserva legal, e a interpretação moral do juiz não corrige a vagueza."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A legalidade penal se decompõe em reserva legal e anterioridade da lei penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A reserva legal exige lei em sentido estrito; a anterioridade exige que a lei exista antes do fato. Juntas formam a legalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A Constituição Federal não prevê expressamente o princípio da legalidade em matéria penal, que decorre apenas do art. 1º do Código Penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A legalidade está no art. 5º, XXXIX, da CF, além do art. 1º do CP. A afirmação inverte o quadro normativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lei penal que cria tipo incriminador não pode alcançar fatos anteriores à sua vigência, ainda que o crime seja hediondo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A anterioridade vale para qualquer crime, inclusive os hediondos. Não há exceção no ordenamento para a criação retroativa de crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei temporária, depois de encerrado o prazo de vigência, deixa de se aplicar a fato praticado durante sua vigência, porque perde eficácia.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O CP, art. 3º, prevê a ultratividade da lei temporária. A perda de eficácia não alcança os fatos praticados enquanto ela vigorava."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o princípio da legalidade no Direito Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Somente lei ordinária federal pode criar crimes, sendo a lei complementar inidônea para isso.",
+        "B) Decreto do Poder Executivo pode fixar pena para contravenção, desde que haja autorização do Congresso.",
+        "C) A reserva legal exige que crimes e penas sejam definidos por lei em sentido estrito, anterior ao fato.",
+        "D) O costume incriminador é admitido quando reiterado e socialmente aceito pela comunidade.",
+        "E) Medida provisória pode definir crime quando a matéria for urgente e relevante."
+      ],
+      "gabarito": "C",
+      "comentario": "A reserva legal exige lei em sentido estrito, e a lei complementar federal também é desse tipo, o que torna A errada. Decreto não fixa pena (B), costume não cria crime (D) e a MP é vedada em matéria penal (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que trata corretamente da analogia no Direito Penal.",
+      "alternativas": [
+        "A) A analogia in malam partem é admitida quando a lei for omissa e o caso for semelhante.",
+        "B) A analogia in bonam partem, que beneficia o réu, é admitida.",
+        "C) A interpretação analógica equivale à analogia e é sempre vedada contra o réu.",
+        "D) A analogia pode criar agravante não prevista em lei, desde que a conduta seja grave.",
+        "E) A analogia pode ser usada para ampliar o alcance de um tipo penal incriminador."
+      ],
+      "gabarito": "B",
+      "comentario": "Só a analogia favorável é admitida. A in malam partem é vedada (A). A interpretação analógica não é analogia, porque a própria lei traz a fórmula genérica (C); agravante por analogia é vedada (D e E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre as normas penais em branco, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Violam a reserva legal, por dependerem de complemento infralegal.",
+        "B) Na norma homogênea, o complemento é feito por órgão diverso daquele que criou a norma.",
+        "C) Não violam a legalidade quando o complemento apenas preenche o conteúdo de tipo já criado por lei.",
+        "D) A complementação é privativa do Poder Legislativo em todos os casos.",
+        "E) São inconstitucionais por imprecisão do conteúdo."
+      ],
+      "gabarito": "C",
+      "comentario": "O tipo penal já foi criado pela lei, e o complemento só preenche seu conteúdo. B inverte a definição de homogênea, que é o complemento do mesmo órgão; D e E estão erradas pelo mesmo motivo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um fato ocorreu em 10 de março, quando não era crime. Em 20 de março entrou em vigor lei que o tipificou. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) A lei nova pode alcançar o fato, por se tratar de norma de reserva legal.",
+        "B) O fato não pode ser punido, pois a anterioridade exige lei anterior à conduta.",
+        "C) O fato pode ser punido se o Ministério Público oferecer denúncia dentro do prazo legal.",
+        "D) A conduta é punível pela lei nova, desde que o réu não tenha sido condenado.",
+        "E) A lei nova só se aplica se for mais branda que a anterior."
+      ],
+      "gabarito": "B",
+      "comentario": "A anterioridade proíbe punir fato anterior à lei incriminadora (CF, art. 5º, XXXIX; CP, art. 1º). O prazo do Ministério Público não supre a falta de lei, e a lei gravosa não retroage (CF, art. 5º, XL)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lei nova deixa de considerar crime determinada conduta. Um réu já condenado por essa conduta, com sentença transitada em julgado, deve ser tratado de que forma?",
+      "alternativas": [
+        "A) Permanece condenado, pois a coisa julgada não pode ser alterada.",
+        "B) Cessam a execução e os efeitos penais da condenação, por abolitio criminis.",
+        "C) Cumpre a pena, pois a lei nova não retroage quando há coisa julgada.",
+        "D) A lei nova só retroage se for editada antes da sentença.",
+        "E) Aplica-se a pena média entre a lei antiga e a nova."
+      ],
+      "gabarito": "B",
+      "comentario": "O CP, art. 2º, caput, faz cessar a execução e os efeitos penais quando a lei deixa de considerar o fato crime. A coisa julgada não impede esse efeito."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lei temporária vigorou por dois anos e depois foi revogada. Um fato praticado dentro desse prazo é julgado depois do fim da vigência. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) Não é punível, pois a lei perdeu vigência.",
+        "B) Pena reduzida pela metade, por força da revogação.",
+        "C) Depende de nova lei que expressamente restabeleça a punição.",
+        "D) É punível pela lei temporária, que se aplica ao fato praticado durante sua vigência, nos termos do CP, art. 3º.",
+        "E) Fica extinta a punibilidade pela prescrição automática."
+      ],
+      "gabarito": "D",
+      "comentario": "A lei temporária é ultra-ativa para o fato praticado na sua vigência (CP, art. 3º). A perda de vigência não elimina a punição pelo fato ocorrido no período."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O dispositivo constitucional que estabelece que a lei penal não retroagirá, salvo para beneficiar o réu, consagra qual princípio?",
+      "alternativas": [
+        "A) Individualização da pena.",
+        "B) Humanidade das penas.",
+        "C) Intranscendência da pena.",
+        "D) Insignificância.",
+        "E) Irretroatividade da lei penal mais gravosa, com retroatividade da mais benéfica."
+      ],
+      "gabarito": "E",
+      "comentario": "É o art. 5º, XL, da CF, que combina a irretroatividade da lei gravosa com a retroatividade da benéfica. As demais alternativas tratam de outros princípios."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre medida provisória e matéria penal, considerando a jurisprudência do STF, assinale a alternativa correta.",
+      "alternativas": [
+        "A) MP pode criar tipo penal incriminador, se convertida em lei no prazo constitucional.",
+        "B) MP pode aumentar a pena de crime existente, pois trata de matéria urgente.",
+        "C) MP que descriminalize conduta ou favoreça o réu é admitida, por beneficiar o réu.",
+        "D) MP pode instituir contravenção penal com efeito imediato.",
+        "E) MP não pode versar sobre nenhum tema de direito penal, nem para beneficiar o réu."
+      ],
+      "gabarito": "C",
+      "comentario": "A regra é a vedação (CF, art. 62, §1º, I, b). A posição que prevalece no STF admite a MP favorável ao réu; confira o entendimento atual antes de usar na prova."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2008",
+      "cargo": "Oficial de Polícia Civil (PC RJ)",
+      "tipo": "me",
+      "enunciado": "Relativamente aos princípios de direito penal, assinale a afirmativa incorreta.",
+      "alternativas": [
+        "A) Não há crime sem lei anterior que o defina.",
+        "B) Não há pena sem prévia cominação legal.",
+        "C) Crimes hediondos não estão sujeitos ao princípio da anterioridade da lei penal.",
+        "D) Ninguém pode ser punido por fato que a lei posterior deixa de considerar crime.",
+        "E) A lei posterior que de qualquer modo favorece o agente aplica-se aos casos anteriores."
+      ],
+      "gabarito": "C",
+      "comentario": "A alternativa C é a incorreta: a anterioridade vale também para crimes hediondos. As demais refletem o CP, arts. 1º e 2º, e a retroatividade benéfica. Quem marca A ou B costuma ter errado por não notar o sentido da pergunta."
+    },
+    {
+      "banca": "FAURGS",
+      "ano": "2012",
+      "cargo": "Conciliador Criminal (TJ RS)",
+      "tipo": "me",
+      "enunciado": "Em relação ao princípio da legalidade (artigo 1º do Código Penal), assinale a afirmação correta.",
+      "alternativas": [
+        "A) Estabelece que as condutas consideradas como imorais pelo corpo social podem ser penalmente sancionadas, diante da magnitude da lesão causada à coletividade.",
+        "B) Permite concluir que ninguém poderá ser punido por conduta praticada que não esteja previamente definida como crime na lei.",
+        "C) Autoriza o uso de normas penais vagas e imprecisas para permitir ao julgador ampla discricionariedade no momento de optar pela condenação ou pela absolvição.",
+        "D) Conforme a extensão do dano causado, pode ser flexibilizado para viabilizar a condenação de autores de fatos praticados antes da entrada em vigor da lei penal, desde que fundamentada a decisão pelo juiz.",
+        "E) Não há crime sem lei anterior que o defina, mas o juiz poderá determinar a pena sem prévia cominação legal."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B traduz o núcleo da legalidade: só responde quem praticou conduta prevista como crime em lei anterior. A moral e a extensão do dano não criam crime, normas vagas violam a taxatividade, e a pena sem cominação legal é vedada."
+    },
+    {
+      "banca": "OAB (Exame de Ordem)",
+      "ano": "2014",
+      "cargo": "Advogado (Exame XIV, 1ª fase)",
+      "tipo": "me",
+      "enunciado": "O Presidente da República, diante da nova onda de protestos, decide, por meio de medida provisória, criar um novo tipo penal para coibir os atos de vandalismo. A medida provisória foi convertida em lei, sem impugnações. Com base nos dados fornecidos, assinale a opção correta.",
+      "alternativas": [
+        "A) Não há ofensa ao princípio da reserva legal na criação de tipos penais por meio de medida provisória, quando convertida em lei.",
+        "B) Não há ofensa ao princípio da reserva legal na criação de tipos penais por meio de medida provisória, pois houve avaliação prévia do Congresso Nacional.",
+        "C) Há ofensa ao princípio da reserva legal, pois não é possível a criação de tipos penais por meio de medida provisória.",
+        "D) Há ofensa ao princípio da reserva legal, pois não cabe ao Presidente da República a iniciativa de lei em matéria penal."
+      ],
+      "gabarito": "C",
+      "comentario": "A vedação da CF à medida provisória em matéria penal se refere à edição, e a conversão posterior não a corrige. A alternativa C é a única que reconhece a ofensa sem apoiá-la na conversão ou no aval do Congresso."
+    }
+  ],
+  "lei": []
+}

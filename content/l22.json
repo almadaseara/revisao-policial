@@ -1,0 +1,686 @@
+{
+  "id": "l22",
+  "titulo": "Lei 8.078/1990 (CDC): infrações penais",
+  "resumo": [
+    {
+      "titulo": "A. Como o CDC trata o crime: perigo abstrato e sem pessoa jurídica",
+      "texto": [
+        "O CDC reúne **crimes contra as relações de consumo** nos arts. 63 a 74, sem prejuízo do Código Penal e de leis especiais (art. 61). Quase todos são de **perigo abstrato**: a lei presume o perigo e não exige que alguém tenha sofrido dano para o crime existir.",
+        "O código **não prevê responsabilidade penal da pessoa jurídica**. Quem responde é a pessoa física que praticou ou concorreu para o fato, além dos dirigentes do art. 75. Essa é a primeira coisa a lembrar quando a questão colocar uma empresa como autora."
+      ],
+      "itens": [
+        "Os crimes do CDC são, em regra, de [[perigo abstrato]].",
+        "A pessoa jurídica [[não responde penalmente]] pelos crimes do código.",
+        "Os crimes ficam nos arts. 63 a 74; as regras gerais, nos arts. 75 a 80.",
+        "O CP e as leis especiais continuam aplicáveis, [[sem prejuízo]] do CDC (art. 61)."
+      ],
+      "exemplo": "Uma empresa de eletrodomésticos anuncia um produto como sem riscos, sabendo que ele é perigoso. Quem responde é a pessoa física que criou ou aprovou a publicidade, e não a empresa como tal.",
+      "juris": [],
+      "atencao": "Não confunda \"responsabilidade penal da empresa\" com a responsabilidade penal do dirigente do art. 75. O dirigente responde pessoalmente, e só quando promove, permite ou aprova a conduta."
+    },
+    {
+      "titulo": "B. Concurso de pessoas e o dirigente (art. 75)",
+      "texto": [
+        "Quem concorre para os crimes responde **na medida da sua culpabilidade**. O art. 75 acrescenta o **diretor, administrador ou gerente** que promove, permite ou por qualquer modo aprova a oferta, a exposição à venda ou o depósito de produto, ou a prestação de serviço, nas condições que a lei proíbe.",
+        "Não existe responsabilidade objetiva por ocupar o cargo. O dirigente precisa ter tido conhecimento da conduta e o poder de evitá-la, e a sua participação precisa estar demonstrada na própria conduta proibida."
+      ],
+      "itens": [
+        "O art. 75 alcança o diretor, o administrador e o [[gerente]].",
+        "A conduta do dirigente é: [[promover, permitir ou aprovar]] a conduta proibida.",
+        "Ocupar o cargo [[não basta]] para a responsabilização.",
+        "Quem concorre responde [[na medida da culpabilidade]]."
+      ],
+      "exemplo": "O gerente de uma loja sabe que a rede mantém produtos vencidos à venda e autoriza a manutenção. Responde pelo art. 75. Já o gerente que não sabia nem tinha como saber não responde só pelo cargo.",
+      "juris": [],
+      "atencao": "A pegadinha clássica é afirmar que o gerente responde pelo simples fato de ocupar o cargo. O texto legal exige a conduta de promover, permitir ou aprovar."
+    },
+    {
+      "titulo": "C. Informação sobre periculosidade e serviços perigosos (arts. 63 a 65)",
+      "texto": [
+        "O art. 63 pune quem **omite dizeres ou sinais ostensivos** sobre a nocividade ou periculosidade do produto, na embalagem ou na publicidade. O §1º estende a regra ao serviço, exigindo recomendações escritas. O art. 64 pune quem deixa de comunicar às autoridades e aos consumidores a nocividade descoberta **depois** de o produto ter entrado no mercado, e quem deixa de retirá-lo quando a autoridade manda.",
+        "O art. 65 pune quem **executa serviço de alto grau de periculosidade contrariando determinação da autoridade**. Esse crime é de mera conduta, admite tentativa e não exclui os crimes de lesão corporal ou homicídio, que podem ser punidos em concurso (§1º)."
+      ],
+      "itens": [
+        "Art. 63: omitir [[dizeres ou sinais ostensivos]] sobre a periculosidade.",
+        "Art. 64: a nocividade é conhecida [[depois]] da colocação no mercado.",
+        "Art. 64, parágrafo único: deixar de [[retirar do mercado]] quando a autoridade determina.",
+        "Art. 65: o crime é de [[mera conduta]] e admite tentativa."
+      ],
+      "exemplo": "Um fabricante de aparelho de aquecimento descobre um defeito depois de vender os produtos e nada comunica. Responde pelo art. 64, e a retirada imediata, quando determinada, é obrigatória.",
+      "juris": [],
+      "atencao": "O art. 64 usa o conectivo \"e\" para exigir comunicação às autoridades e aos consumidores. Não basta avisar uma das partes."
+    },
+    {
+      "titulo": "D. Publicidade e afirmação falsa (arts. 66 a 69)",
+      "texto": [
+        "O art. 66 pune a **afirmação falsa ou enganosa**, ou a omissão de informação relevante, sobre natureza, qualidade, quantidade, preço ou garantia do produto ou serviço. O §1º alcança quem **patrocina a oferta**, e o §2º prevê a forma culposa.",
+        "Os arts. 67 e 68 tratam da **publicidade enganosa ou abusiva** e da publicidade capaz de induzir a comportamento perigoso à saúde ou à segurança. O art. 67 exige dolo direto (\"sabe\") ou eventual (\"deveria saber\"). O art. 69 pune quem deixa de organizar os dados técnicos que embasam a publicidade, e a conduta só é típica quando a peça chega a ser veiculada."
+      ],
+      "itens": [
+        "Art. 66: afirmação falsa ou [[omissão de informação relevante]].",
+        "Art. 66, §1º: também responde quem [[patrocina a oferta]].",
+        "Art. 67: publicidade enganosa ou abusiva, com dolo [[direto ou eventual]].",
+        "Art. 68: publicidade que induz comportamento [[prejudicial à saúde ou à segurança]]."
+      ],
+      "exemplo": "Uma operadora anuncia uma garantia de cinco anos que não existe. A conduta se encaixa no art. 66. Se a propaganda foi feita sabendo ou devendo saber que era enganosa, o caso vai ao art. 67.",
+      "juris": [],
+      "atencao": "O art. 68 é mais grave que o art. 67: o art. 68 tem pena de 6 meses a 2 anos, e o art. 67, de 3 meses a 1 ano."
+    },
+    {
+      "titulo": "E. Peça usada, cobrança, cadastros e termo de garantia (arts. 70 a 74)",
+      "texto": [
+        "O art. 70 pune quem emprega peça usada na reparação de produto **sem autorização do consumidor**. O art. 71 pune a cobrança de dívida com ameaça, coação, constrangimento ou exposição ao ridículo, e a interferência no trabalho, no descanso ou no lazer do devedor.",
+        "Os arts. 72 e 73 tratam de cadastros: o primeiro pune quem impede ou dificulta o acesso às próprias informações; o segundo, quem deixa de corrigir de imediato a informação inexata que sabe ou deveria saber ser errada. O art. 74 pune quem não entrega o termo de garantia adequadamente preenchido."
+      ],
+      "itens": [
+        "Art. 70: peça usada sem [[autorização do consumidor]].",
+        "Art. 71: a cobrança vexatória exige [[ameaça, coação ou constrangimento]] ou exposição ao ridículo.",
+        "Art. 72: impedir ou dificultar acesso aos [[próprios dados]] em cadastros.",
+        "Art. 74: termo de garantia [[adequadamente preenchido]]."
+      ],
+      "exemplo": "Uma financeira envia o nome do devedor ao cadastro de inadimplentes. Isso, por si só, não configura o crime do art. 71. Configura se houver ameaça, constrangimento ou exposição vexatória.",
+      "juris": [],
+      "atencao": "Negativar o consumidor em cadastro de inadimplentes não é crime. Quem perguntar sobre o art. 71 deve procurar a ameaça, a exposição ou a interferência no descanso."
+    },
+    {
+      "titulo": "F. Forma culposa e agravantes (arts. 63, §2º, 66, §2º e 76)",
+      "texto": [
+        "A forma **culposa** só aparece em duas hipóteses: o art. 63, §2º (omitir dizeres) e o art. 66, §2º (afirmação falsa ou enganosa). Nos demais tipos, a conduta só é punível se for dolosa. Também não há crime preterdoloso no CDC: no art. 65, lesão ou morte não qualificam o tipo, e as penas se somam às do crime de dano.",
+        "O art. 76 traz **agravantes** que valem para todos os crimes do código: crise econômica grave ou calamidade; grave dano individual ou coletivo; dissimulação da natureza ilícita; prática por servidor público ou por quem está em condição social muito superior à da vítima; vítima operário, rurícola, menor de 18 ou maior de 60 anos, ou deficiente mental; e operações com alimentos, medicamentos ou outros produtos essenciais."
+      ],
+      "itens": [
+        "Culposo apenas nos arts. 63, §2º e 66, §2º.",
+        "Não há [[privilegiada ou qualificada]] no CDC: o aumento vem das agravantes.",
+        "Art. 76: crise econômica ou [[calamidade]] é agravante.",
+        "Art. 76: vítima [[maior de 60 anos]] ou menor de 18 agrava o crime."
+      ],
+      "exemplo": "Um fabricante vende alimentos vencidos em período de calamidade e atinge idosos. Há mais de uma agravante do art. 76 aplicável ao mesmo fato.",
+      "juris": [],
+      "atencao": "Não existe \"crime culposo de periculosidade\" para todos os artigos. Só os dois citados admitem a forma culposa."
+    },
+    {
+      "titulo": "G. Penas: multa, restritivas e fiança (arts. 77 a 79)",
+      "texto": [
+        "A **multa** do art. 77 é fixada em **dias-multa**, e o número de dias fica entre o mínimo e o máximo da pena privativa de liberdade cominada ao crime. O juiz individualiza a multa com base no art. 60, §1º, do CP. Por isso a multa de um crime com pena de 1 a 6 meses pode chegar a 180 dias-multa, e não a um valor fixo.",
+        "O art. 78 prevê **penas restritivas de direitos**, aplicáveis cumulativa ou alternativamente: interdição temporária de direitos, publicação da condenação em grande circulação às expensas do condenado e prestação de serviços à comunidade. O art. 79 trata da fiança e, na redação do NEXO, a fixa em BTN, com redução até a metade ou aumento até vinte vezes. Confira a regra vigente, pois o NEXO avisa que hoje prevalece o regime do CPP."
+      ],
+      "itens": [
+        "Art. 77: multa em [[dias-multa]], entre o mínimo e o máximo da pena privativa.",
+        "Art. 78: publicação da condenação às [[expensas do condenado]].",
+        "Art. 78: interdição temporária de direitos e [[prestação de serviços à comunidade]].",
+        "Art. 79: fiança fixada entre cem e duzentas mil vezes o BTN, [[confira]] a regra vigente."
+      ],
+      "exemplo": "Um crime do art. 69, com pena de detenção de 1 a 6 meses, permite ao juiz fixar a multa entre o mínimo e o máximo de dias previstos, com base na situação econômica do réu.",
+      "juris": [],
+      "atencao": "O art. 68 tem o dobro da pena do art. 67 e o art. 77 não fixa valor em reais. Confira o valor da fiança, que o NEXO indica estar em BTN, antes de responder a uma questão sobre ele."
+    },
+    {
+      "titulo": "H. Assistência e ação penal (art. 80)",
+      "texto": [
+        "O art. 80 permite que os legitimados indicados no art. 82, incisos III e IV, intervenham como **assistentes do Ministério Público** no processo penal dos crimes do código. Esses mesmos legitimados podem propor **ação penal subsidiária**, caso a denúncia não seja oferecida no prazo legal.",
+        "A regra vale também para outros crimes e contravenções que envolvam relações de consumo. O ponto central é a possibilidade de intervenção e de propositura subsidiária, e não a substituição do Ministério Público como titular da ação."
+      ],
+      "itens": [
+        "A assistência é do art. 82, [[III e IV]], como assistentes do MP.",
+        "A ação penal [[subsidiária]] surge se a denúncia não é oferecida no prazo.",
+        "A regra também alcança [[outros crimes]] envolvendo relações de consumo."
+      ],
+      "exemplo": "Uma associação de defesa do consumidor acompanha o processo de um fornecedor como assistente do Ministério Público.",
+      "juris": [],
+      "atencao": "A ação penal subsidiária só cabe quando o Ministério Público deixa de oferecer a denúncia no prazo legal. Não é uma escolha livre de quem processa."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Penas dos crimes de informação e publicidade (arts. 63 a 69)",
+      "cor": "azul",
+      "linhas": [
+        "Art. 63 (omitir dizeres sobre periculosidade): detenção de 6 meses a 2 anos e multa",
+        "Art. 64 (comunicar nocividade e retirar do mercado): detenção de 6 meses a 2 anos e multa",
+        "Art. 65 (serviço de alto grau de periculosidade): detenção de 6 meses a 2 anos e multa",
+        "Art. 66 (afirmação falsa ou enganosa): detenção de 3 meses a 1 ano e multa",
+        "Art. 67 (publicidade enganosa ou abusiva): detenção de 3 meses a 1 ano e multa",
+        "Art. 68 (publicidade perigosa à saúde ou segurança): detenção de 6 meses a 2 anos e multa",
+        "Art. 69 (não organizar dados da publicidade): detenção de 1 a 6 meses ou multa"
+      ],
+      "caiEmProva": "Confundir a faixa de pena dos arts. 66 e 68 é a troca mais comum."
+    },
+    {
+      "titulo": "Penas dos crimes de cadastro, cobrança e garantia (arts. 70 a 74)",
+      "cor": "verde",
+      "linhas": [
+        "Art. 70 (peça usada sem autorização): detenção de 3 meses a 1 ano e multa",
+        "Art. 71 (cobrança vexatória): detenção de 3 meses a 1 ano e multa",
+        "Art. 72 (impedir acesso a cadastro): detenção de 6 meses a 1 ano ou multa",
+        "Art. 73 (não corrigir informação inexata): detenção de 1 a 6 meses ou multa",
+        "Art. 74 (não entregar termo de garantia): detenção de 1 a 6 meses ou multa",
+        "Nos arts. 72 a 74 há alternativa entre detenção e multa; no art. 70 e 71, a pena é cumulativa"
+      ],
+      "caiEmProva": "A alternativa \"ou multa\" nos arts. 72 a 74 costuma ser cobrada como pegadinha."
+    },
+    {
+      "titulo": "Forma culposa no CDC",
+      "cor": "vermelho",
+      "linhas": [
+        "Art. 63, §2º: culposo, detenção de 1 a 6 meses ou multa",
+        "Art. 66, §2º: culposo, detenção de 1 a 6 meses ou multa",
+        "Nos demais artigos (63 a 74), a conduta só é punível se dolosa",
+        "Não há crime preterdoloso: no art. 65 as penas somam-se às do crime de dano"
+      ],
+      "caiEmProva": "A questão afirma que \"todos os crimes admitem forma culposa\": errado."
+    },
+    {
+      "titulo": "Agravantes do art. 76",
+      "cor": "laranja",
+      "linhas": [
+        "Crise econômica grave ou calamidade",
+        "Grave dano individual ou coletivo",
+        "Dissimulação da natureza ilícita",
+        "Servidor público, ou quem tem condição social muito superior à da vítima",
+        "Vítima operário, rurícola, menor de 18, maior de 60 ou deficiente mental",
+        "Operações com alimentos, medicamentos ou outros produtos essenciais"
+      ],
+      "caiEmProva": "Os itens são cobrados como lista; a questão troca uma agravante por outra que não está no rol."
+    },
+    {
+      "titulo": "Quem responde (arts. 75 e 80)",
+      "cor": "roxo",
+      "linhas": [
+        "Quem concorre: responde na medida da culpabilidade",
+        "Diretor, administrador ou gerente: só se promover, permitir ou aprovar",
+        "Pessoa jurídica: não há responsabilidade penal no CDC",
+        "Assistentes do MP: legitimados do art. 82, III e IV",
+        "Ação penal subsidiária: se a denúncia não for oferecida no prazo legal"
+      ],
+      "caiEmProva": "Responsabilidade objetiva do dirigente é a armadilha mais frequente."
+    },
+    {
+      "titulo": "Penas aplicáveis além da privativa (arts. 77 a 78)",
+      "cor": "azul",
+      "linhas": [
+        "Multa: dias-multa entre o mínimo e o máximo da pena privativa cominada",
+        "Interdição temporária de direitos",
+        "Publicação da condenação em grande circulação, às expensas do condenado",
+        "Prestação de serviços à comunidade",
+        "Aplicação cumulativa ou alternativa, observados os arts. 44 a 47 do CP"
+      ],
+      "caiEmProva": "Publicação da condenação às expensas do condenado é a lista-chave do art. 78."
+    },
+    {
+      "titulo": "Fiança e regras de processo (arts. 79 e 80)",
+      "cor": "verde",
+      "linhas": [
+        "Fiança (art. 79), segundo o NEXO: entre 100 e 200 mil BTN",
+        "Redução: até a metade do valor mínimo, se a situação econômica recomendar",
+        "Aumento: até vinte vezes",
+        "Confira a regra vigente: o NEXO indica que hoje prevalece o CPP"
+      ],
+      "caiEmProva": "O valor em BTN é desatualizado; a questão pode cobrar o regime do CPP."
+    },
+    {
+      "titulo": "Perigo abstrato x crime de dano",
+      "cor": "vermelho",
+      "linhas": [
+        "Perigo abstrato: a lei presume o perigo, sem prova de dano concreto",
+        "Maior parte dos crimes do CDC (arts. 63 a 74)",
+        "Crime de dano: exige lesão efetiva, como as lesões e mortes do art. 65, §1º",
+        "Art. 65, §1º: as penas do perigo somam-se às do dano"
+      ],
+      "caiEmProva": "Afirmar que o CDC exige dano para a configuração do crime é errado na maior parte dos casos."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Responsabilidade penal da pessoa jurídica no CDC",
+      "banca": "Cebraspe",
+      "como": "Afirmação de que a empresa responde criminalmente. O CDC não prevê isso; respondem as pessoas físicas."
+    },
+    {
+      "ponto": "Dirigente (art. 75): promover, permitir ou aprovar",
+      "banca": "Ambas",
+      "como": "Trocam a exigência de conduta por responsabilidade objetiva pelo cargo."
+    },
+    {
+      "ponto": "Forma culposa: apenas arts. 63, §2º e 66, §2º",
+      "banca": "Cebraspe",
+      "como": "Afirmam que todos os tipos admitem culpa. Verifique sempre se o tipo cobrado tem o parágrafo culposo."
+    },
+    {
+      "ponto": "Penas do art. 66 x art. 67 x art. 68",
+      "banca": "AOCP",
+      "como": "Pedem a faixa de pena de um artigo, citando a de outro. O art. 68 tem a pena mais alta do bloco de publicidade."
+    },
+    {
+      "ponto": "Art. 69: dados técnicos da publicidade",
+      "banca": "Ambas",
+      "como": "Cobram a pena e a consumação. Sem veiculação da publicidade, o fato é atípico."
+    },
+    {
+      "ponto": "Art. 71: cobrança vexatória x inscrição em cadastro",
+      "banca": "Cebraspe",
+      "como": "Trazem caso de negativação e perguntam se configura o crime. A resposta depende da ameaça ou exposição, não do cadastro."
+    },
+    {
+      "ponto": "Art. 72: mera conduta sem tentativa",
+      "banca": "AOCP",
+      "como": "Perguntam sobre tentativa e natureza do crime. É mera conduta e não admite tentativa."
+    },
+    {
+      "ponto": "Art. 76: agravantes do crime",
+      "banca": "Ambas",
+      "como": "Trocam uma agravante por outra que não está no rol, como a reincidência, que não consta do art. 76."
+    },
+    {
+      "ponto": "Art. 77: dias-multa",
+      "banca": "Cebraspe",
+      "como": "Afirmam que a multa tem valor fixo em reais. O CDC usa dias-multa ligados à pena privativa."
+    },
+    {
+      "ponto": "Art. 78: penas restritivas",
+      "banca": "AOCP",
+      "como": "Listam penas que não estão no art. 78, como a prisão domiciliar."
+    },
+    {
+      "ponto": "Art. 79: fiança",
+      "banca": "Ambas",
+      "como": "Cobram o valor em BTN. Confira a regra vigente antes de responder."
+    },
+    {
+      "ponto": "Art. 80: assistência e ação penal subsidiária",
+      "banca": "Cebraspe",
+      "como": "Dizem que a associação substitui o MP. Ela é assistente, e a ação subsidiária depende da inércia do MP no prazo."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O CDC prevê responsabilidade penal da pessoa jurídica?",
+      "v": "Não. Respondem as pessoas físicas que concorreram e os dirigentes do art. 75."
+    },
+    {
+      "f": "Quais crimes do CDC admitem a forma culposa?",
+      "v": "Art. 63, §2º e art. 66, §2º: detenção de 1 a 6 meses ou multa."
+    },
+    {
+      "f": "Art. 63: pena do crime de omitir dizeres sobre periculosidade?",
+      "v": "Detenção de 6 meses a 2 anos e multa."
+    },
+    {
+      "f": "Art. 64: o que muda quando a nocividade é descoberta depois?",
+      "v": "O produto já está no mercado: é preciso comunicar autoridades e consumidores e retirar o produto quando a autoridade determinar."
+    },
+    {
+      "f": "Art. 65 admite tentativa?",
+      "v": "Sim. Trata-se de crime de mera conduta, sem prejuízo das penas de lesão corporal e morte."
+    },
+    {
+      "f": "Art. 66: pena de afirmação falsa ou enganosa?",
+      "v": "Detenção de 3 meses a 1 ano e multa. O §1º pune quem patrocina a oferta."
+    },
+    {
+      "f": "Art. 67 exige qual elemento subjetivo?",
+      "v": "Dolo direto (\"sabe\") ou eventual (\"deveria saber\")."
+    },
+    {
+      "f": "Art. 68: publicidade que induz comportamento perigoso, pena?",
+      "v": "Detenção de 6 meses a 2 anos e multa."
+    },
+    {
+      "f": "Art. 69: quando o fato é atípico?",
+      "v": "Quando a publicidade não chega a ser veiculada."
+    },
+    {
+      "f": "Art. 70: qual a exigência para usar peça usada no reparo?",
+      "v": "Autorização do consumidor, sob pena de detenção de 3 meses a 1 ano e multa."
+    },
+    {
+      "f": "Art. 71: a inscrição em cadastro de inadimplentes é crime?",
+      "v": "Não. O crime exige ameaça, coação, constrangimento ou exposição vexatória."
+    },
+    {
+      "f": "Art. 72: é crime de dano ou de mera conduta?",
+      "v": "Mera conduta, sem tentativa; pena de 6 meses a 1 ano ou multa."
+    },
+    {
+      "f": "Art. 73: é possível a forma culposa?",
+      "v": "Não. É omissivo puro, doloso, com pena de 1 a 6 meses ou multa."
+    },
+    {
+      "f": "Art. 74: qual é o crime?",
+      "v": "Não entregar o termo de garantia adequadamente preenchido: 1 a 6 meses ou multa."
+    },
+    {
+      "f": "Art. 75: o diretor responde só por ocupar o cargo?",
+      "v": "Não. Precisa promover, permitir ou aprovar a conduta proibida."
+    },
+    {
+      "f": "Art. 75: quem concorre responde como?",
+      "v": "Na medida da sua culpabilidade."
+    },
+    {
+      "f": "Art. 76: crise econômica grave é agravante?",
+      "v": "Sim, quando o crime é cometido em época de grave crise ou por ocasião de calamidade."
+    },
+    {
+      "f": "Art. 76: vítimas que agravam o crime?",
+      "v": "Operário, rurícola, menor de 18, maior de 60 e deficiente mental."
+    },
+    {
+      "f": "Art. 76: operações com produtos essenciais agravam?",
+      "v": "Sim: alimentos, medicamentos ou outros produtos ou serviços essenciais."
+    },
+    {
+      "f": "Art. 77: como se fixa a multa?",
+      "v": "Em dias-multa, entre o mínimo e o máximo de dias da pena privativa cominada."
+    },
+    {
+      "f": "Art. 78: publicação da condenação, às expensas de quem?",
+      "v": "Do condenado, em órgão de grande circulação."
+    },
+    {
+      "f": "Art. 78: penas restritivas listadas no código?",
+      "v": "Interdição temporária de direitos, publicação da condenação e prestação de serviços à comunidade."
+    },
+    {
+      "f": "Art. 79: fiança, em que unidade de valor?",
+      "v": "Entre cem e duzentas mil vezes o BTN, segundo o texto do NEXO. Confira a regra vigente."
+    },
+    {
+      "f": "Art. 79: pode a fiança ser reduzida?",
+      "v": "Sim, até a metade do valor mínimo; aumentada até vinte vezes, conforme a situação econômica."
+    },
+    {
+      "f": "Art. 80: quem pode ser assistente do MP?",
+      "v": "Os legitimados do art. 82, incisos III e IV."
+    },
+    {
+      "f": "Art. 80: quando cabe a ação penal subsidiária?",
+      "v": "Se a denúncia não for oferecida no prazo legal."
+    },
+    {
+      "f": "Art. 63 e 66 são de qual espécie de crime quanto ao perigo?",
+      "v": "Perigo abstrato, como a regra geral do CDC."
+    },
+    {
+      "f": "Art. 65 e o concurso com lesão ou morte?",
+      "v": "As penas são aplicadas sem prejuízo das de lesão corporal e morte (§1º)."
+    },
+    {
+      "f": "Art. 66, §1º: quem patrocina a oferta responde?",
+      "v": "Sim, nas mesmas penas do caput."
+    },
+    {
+      "f": "Art. 67: publicidade enganosa pune com pena de?",
+      "v": "Detenção de 3 meses a 1 ano e multa."
+    },
+    {
+      "f": "Art. 71: que tipo de cobrança é punida?",
+      "v": "A que usa ameaça, coação, constrangimento, afirmações falsas ou expõe o consumidor ao ridículo."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um fabricante que omite, na embalagem, dizeres ostensivos sobre a nocividade do produto comete o crime do art. 63 do CDC, punido com detenção de seis meses a dois anos e multa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O caput do art. 63 descreve exatamente essa omissão, com a pena indicada. A conduta é dolosa no caput, e a forma culposa só aparece no §2º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Como o CDC prevê responsabilidade penal da pessoa jurídica fornecedora, a empresa pode ser processada criminalmente pelos crimes dos arts. 63 a 74.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O código não prevê responsabilidade penal da pessoa jurídica. Respondem as pessoas físicas que concorreram para o fato, nos termos do art. 75."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O diretor de empresa que aprova a oferta de produtos em condições proibidas responde pelo crime, nos termos do art. 75, desde que tenha promovido, permitido ou aprovado a conduta.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 75 exige que o dirigente promova, permita ou aprove a conduta proibida. Não há responsabilidade objetiva pelo cargo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A forma culposa está prevista em todos os tipos penais dos arts. 63 a 74 do CDC.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A culpa aparece apenas no art. 63, §2º, e no art. 66, §2º. Nos demais artigos, a conduta só é punível se for dolosa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um fornecedor que deixa de retirar do mercado produto nocivo, quando a autoridade competente determina, comete o crime descrito no parágrafo único do art. 64.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 64 pune quem não retira do mercado o produto nocivo quando a autoridade competente determina a retirada imediata."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Executar serviço de alto grau de periculosidade, contrariando determinação da autoridade competente, é crime de mera conduta que não admite tentativa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O crime do art. 65 é de mera conduta, e por isso admite tentativa. A questão erra ao afirmar o contrário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A publicidade enganosa, veiculada por quem sabe ou deveria saber dessa característica, configura o crime do art. 67 do CDC.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 67 pune quem faz ou promove publicidade que sabe ou deveria saber ser enganosa ou abusiva, com dolo direto ou eventual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No crime de cobrança vexatória do art. 71, a simples inscrição do nome do devedor em cadastro de inadimplentes já configura o tipo penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A inscrição em cadastro é meio legítimo de cobrança. O tipo exige ameaça, coação, constrangimento, afirmações falsas ou exposição ao ridículo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de impedir ou dificultar o acesso do consumidor às informações do art. 72 é de mera conduta e não admite tentativa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 72 pune a própria conduta de impedir ou dificultar o acesso, sem exigir resultado. Por isso a tentativa não é admitida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem deixa de entregar o termo de garantia, nos termos do art. 74, responde por crime culposo, com pena de detenção de seis meses a dois anos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 74 é omissivo próprio, sem forma culposa, e a pena é de 1 a 6 meses ou multa. A questão trocou a pena e a modalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Entre as agravantes do art. 76 do CDC está a prática do crime em época de grave crise econômica ou por ocasião de calamidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O inciso I do art. 76 traz exatamente essa circunstância agravante, que vale para todos os crimes do código."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A fiança dos crimes do CDC é fixada em valor fixo de cem mil reais, sem possibilidade de redução ou aumento pelo juiz.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 79 fixa a fiança entre cem e duzentas mil vezes o BTN, com possibilidade de redução até a metade e aumento até vinte vezes. Confira a regra vigente, pois o NEXO sinaliza a aplicação do CPP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os legitimados do art. 82, incisos III e IV, do CDC podem atuar como assistentes do Ministério Público e propor ação penal subsidiária, caso a denúncia não seja oferecida no prazo legal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o que dispõe o art. 80, que permite a intervenção como assistentes e a propositura subsidiária da ação penal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na pena de multa do CDC, o dia-multa é fixado sem qualquer relação com a pena privativa de liberdade cominada ao crime.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 77 manda fixar os dias-multa entre o mínimo e o máximo de dias da pena privativa cominada, com individualização pelo art. 60, §1º, do CP."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre os crimes do Código de Defesa do Consumidor, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Todos os crimes do CDC admitem a forma culposa.",
+        "B) A forma culposa aparece apenas nos arts. 63, §2º e 66, §2º.",
+        "C) O CDC prevê responsabilidade penal objetiva dos diretores.",
+        "D) A fiança é fixada em salários mínimos pelo juiz.",
+        "E) Todos os crimes do CDC são de dano."
+      ],
+      "gabarito": "B",
+      "comentario": "A culpa aparece somente nos arts. 63, §2º e 66, §2º. As demais alternativas erram sobre a responsabilidade do dirigente, a unidade da fiança e a natureza dos crimes, que em regra são de perigo abstrato."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que traz circunstância agravante prevista no art. 76 do CDC.",
+      "alternativas": [
+        "A) Cometer o crime em época de grave crise econômica ou por ocasião de calamidade.",
+        "B) Ter o agente confessado espontaneamente o fato.",
+        "C) Ser o agente primário e de bons antecedentes.",
+        "D) Praticar o crime com arma de fogo.",
+        "E) Ser o agente reincidente em crime doloso."
+      ],
+      "gabarito": "A",
+      "comentario": "O inciso I do art. 76 traz a crise econômica grave e a calamidade. As demais alternativas trazem atenuantes ou circunstâncias que não estão no rol do art. 76."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à pena do crime do art. 65 do CDC, que trata da execução de serviço de alto grau de periculosidade contrariando determinação de autoridade, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Detenção de 1 a 6 meses ou multa.",
+        "B) Reclusão de 2 a 5 anos e multa.",
+        "C) Detenção de 3 meses a 1 ano e multa.",
+        "D) Detenção de 6 meses a 2 anos e multa.",
+        "E) Pena exclusivamente de multa."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 65 tem detenção de 6 meses a 2 anos e multa, aplicada sem prejuízo das penas de lesão corporal e morte. A pena de 1 a 6 meses é a da forma culposa dos arts. 63 e 66."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime do art. 69 do CDC, que trata de deixar de organizar dados fáticos, técnicos e científicos que dão base à publicidade, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A pena é de detenção de 3 meses a 1 ano e multa.",
+        "B) É crime comissivo, praticado por qualquer pessoa.",
+        "C) A pena é de detenção de 1 a 6 meses ou multa, e o fato só é típico se a publicidade for veiculada.",
+        "D) Admite pena privativa de reclusão de 2 a 5 anos.",
+        "E) É crime exclusivamente culposo."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 69 é crime próprio do fornecedor e omissivo, com pena de 1 a 6 meses ou multa. Sem a veiculação da publicidade, o fato é atípico. A alternativa A descreve a pena do art. 67."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de impedir ou dificultar o acesso do consumidor às informações constantes de cadastros (art. 72 do CDC), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admite tentativa, por ser crime de resultado.",
+        "B) Só pode ser cometido pelo próprio consumidor.",
+        "C) É crime de dano que exige prejuízo efetivo.",
+        "D) Tem pena de reclusão de 1 a 3 anos.",
+        "E) É crime de mera conduta, sem tentativa, com detenção de 6 meses a 1 ano ou multa."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 72 é de mera conduta e não admite tentativa. A pena é de detenção de 6 meses a 1 ano ou multa. A alternativa A erra ao falar em crime de resultado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a responsabilização prevista no art. 75 do CDC, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O diretor responde pela simples condição de ocupar o cargo.",
+        "B) Responde o diretor, administrador ou gerente que promover, permitir ou por qualquer modo aprovar a conduta proibida.",
+        "C) A responsabilidade do dirigente é objetiva.",
+        "D) Só responde quem concorre diretamente, nunca o dirigente.",
+        "E) A própria pessoa jurídica responde criminalmente."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 75 exige que o dirigente promova, permita ou aprove a conduta, na medida de sua culpabilidade. As demais alternativas erram ao afirmar responsabilidade objetiva ou penal da pessoa jurídica."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a pena de multa prevista no art. 77 do CDC, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É fixada em valores fixos em reais, sem relação com a pena privativa.",
+        "B) É fixada em dias-multa, entre o mínimo e o máximo de dias da pena privativa cominada.",
+        "C) É fixada entre 10 e 360 dias-multa, sempre.",
+        "D) É calculada como percentual da renda do réu.",
+        "E) É fixada em salários mínimos por dia."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 77 fixa dias-multa ligados à pena privativa cominada, com individualização pelo art. 60, §1º, do CP. A faixa de 10 a 360 dias não é a regra do CDC."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Entre as penas restritivas de direitos previstas no art. 78 do CDC, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Prisão domiciliar obrigatória.",
+        "B) Suspensão condicional da pena sem período de prova.",
+        "C) Perda de bens em favor do Estado.",
+        "D) Interdição temporária de direitos, publicação da condenação às expensas do condenado e prestação de serviços à comunidade.",
+        "E) Recolhimento domiciliar noturno."
+      ],
+      "gabarito": "D",
+      "comentario": "São essas as três penas do art. 78: interdição temporária de direitos, publicação da condenação às expensas do condenado e prestação de serviços à comunidade. As demais alternativas trazem institutos que não estão no artigo."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "Arts. 63 e 64",
+      "x": "Art. 63. Omitir dizeres ou sinais ostensivos sobre a nocividade ou periculosidade de produtos, nas embalagens, nos invólucros, recipientes ou publicidade: Pena - detenção de 6 meses a 2 anos e multa. § 1º Incorrerá nas mesmas penas quem deixar de alertar, mediante recomendações escritas ostensivas, sobre a periculosidade do serviço a ser prestado. § 2º Se o crime é culposo: Pena - detenção de 1 a 6 meses ou multa. Art. 64. Deixar de comunicar à autoridade competente e aos consumidores a nocividade ou periculosidade de produtos cujo conhecimento seja posterior à sua colocação no mercado: Pena - detenção de 6 meses a 2 anos e multa. Parágrafo único. Incorrerá nas mesmas penas quem deixar de retirar do mercado, imediatamente quando determinado pela autoridade competente, os produtos nocivos ou perigosos."
+    },
+    {
+      "a": "Arts. 65 a 66",
+      "x": "Art. 65. Executar serviço de alto grau de periculosidade, contrariando determinação de autoridade competente: Pena - detenção de 6 meses a 2 anos e multa. § 1º As penas deste artigo são aplicáveis sem prejuízo das correspondentes à lesão corporal e à morte. § 2º A prática do disposto no inciso XIV do art. 39 (permitir ingresso de número maior de consumidores que o fixado pela autoridade) também caracteriza o crime. Art. 66. Fazer afirmação falsa ou enganosa, ou omitir informação relevante sobre a natureza, característica, qualidade, quantidade, segurança, desempenho, durabilidade, preço ou garantia de produtos ou serviços: Pena - detenção de 3 meses a 1 ano e multa. § 1º Incorrerá nas mesmas penas quem patrocinar a oferta. § 2º Se o crime é culposo: Pena - detenção de 1 a 6 meses ou multa."
+    },
+    {
+      "a": "Arts. 67 a 69",
+      "x": "Art. 67. Fazer ou promover publicidade que sabe ou deveria saber ser enganosa ou abusiva: Pena - detenção de 3 meses a 1 ano e multa. Art. 68. Fazer ou promover publicidade que sabe ou deveria saber ser capaz de induzir o consumidor a se comportar de forma prejudicial ou perigosa à sua saúde ou segurança: Pena - detenção de 6 meses a 2 anos e multa. Art. 69. Deixar de organizar dados fáticos, técnicos e científicos que dão base à publicidade: Pena - detenção de 1 a 6 meses ou multa."
+    },
+    {
+      "a": "Arts. 70 a 71",
+      "x": "Art. 70. Empregar na reparação de produtos, peça ou componentes de reposição usados, sem autorização do consumidor: Pena - detenção de 3 meses a 1 ano e multa. Art. 71. Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral, afirmações falsas incorretas ou enganosas ou de qualquer outro procedimento que exponha o consumidor, injustificadamente, a ridículo ou interfira com seu trabalho, descanso ou lazer: Pena - detenção de 3 meses a 1 ano e multa."
+    },
+    {
+      "a": "Arts. 72 a 74",
+      "x": "Art. 72. Impedir ou dificultar o acesso do consumidor às informações que sobre ele constem em cadastros, banco de dados, fichas e registros: Pena - detenção de 6 meses a 1 ano ou multa. Art. 73. Deixar de corrigir imediatamente informação sobre consumidor constante de cadastro, banco de dados, fichas ou registros que sabe ou deveria saber ser inexata: Pena - detenção de 1 a 6 meses ou multa. Art. 74. Deixar de entregar ao consumidor o termo de garantia adequadamente preenchido e com especificação clara de seu conteúdo: Pena - detenção de 1 a 6 meses ou multa."
+    },
+    {
+      "a": "Art. 75",
+      "x": "Quem, de qualquer forma, concorrer para os crimes referidos neste código, incide as penas a esses cominadas na medida de sua culpabilidade, bem como o diretor, administrador ou gerente da pessoa jurídica que promover, permitir ou por qualquer modo aprovar o fornecimento, oferta, exposição à venda ou manutenção em depósito de produtos ou a oferta e prestação de serviços nas condições por ele proibidas."
+    },
+    {
+      "a": "Art. 76",
+      "x": "São circunstâncias agravantes dos crimes tipificados neste código: I - serem cometidos em época de grave crise econômica ou por ocasião de calamidade; II - ocasionarem grave dano individual ou coletivo; III - dissimular-se a natureza ilícita do procedimento; IV - quando cometidos: a) por servidor público, ou por pessoa cuja condição econômico-social seja manifestamente superior à da vítima; b) em detrimento de operário ou rurícola; de menor de dezoito ou maior de sessenta anos ou de pessoas portadoras de deficiência mental interditadas ou não; V - serem praticados em operações que envolvam alimentos, medicamentos ou quaisquer outros produtos ou serviços essenciais."
+    },
+    {
+      "a": "Arts. 77 e 78",
+      "x": "Art. 77. A pena pecuniária prevista nesta Seção será fixada em dias-multa, correspondente ao mínimo e ao máximo de dias de duração da pena privativa da liberdade cominada ao crime. Na individualização desta multa, o juiz observará o disposto no art. 60, §1º, do Código Penal. Art. 78. Além das penas privativas de liberdade e de multa, podem ser impostas, cumulativa ou alternadamente, observado o disposto nos arts. 44 a 47 do CP: I - a interdição temporária de direitos; II - a publicação em órgãos de comunicação de grande circulação ou audiência, às expensas do condenado, de notícia sobre os fatos e a condenação; III - a prestação de serviços à comunidade."
+    },
+    {
+      "a": "Arts. 79 e 80",
+      "x": "Art. 79. O valor da fiança, nas infrações de que trata este código, será fixado pelo juiz, ou pela autoridade que presidir o inquérito, entre cem e duzentas mil vezes o valor do Bônus do Tesouro Nacional (BTN), ou índice equivalente. Parágrafo único. Se assim recomendar a situação econômica do indiciado ou réu, a fiança poderá ser: a) reduzida até a metade do seu valor mínimo; b) aumentada pelo juiz até vinte vezes. Art. 80. No processo penal atinente aos crimes previstos neste código, bem como a outros crimes e contravenções que envolvam relações de consumo, poderão intervir, como assistentes do Ministério Público, os legitimados indicados no art. 82, incisos III e IV, aos quais também é facultado propor ação penal subsidiária, se a denúncia não for oferecida no prazo legal."
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "id": "es01",
+  "titulo": "Estatística descritiva e análise exploratória",
+  "resumo": [
+    {
+      "titulo": "A. Tipos de variável e tabelas de frequência",
+      "texto": [
+        "Toda análise começa por saber **o que** está sendo medido. Variável **qualitativa** descreve categorias (nominal, sem ordem; ordinal, com ordem). Variável **quantitativa** é numérica (discreta, contável; contínua, medida).",
+        "A tabela de frequências organiza os dados: **frequência absoluta** (contagem), **relativa** (fração do total) e **acumulada**. Em intervalos de classe, usa-se o ponto médio da classe nos cálculos aproximados."
+      ],
+      "itens": [
+        "Variável qualitativa não recebe média: a média de cores não existe.",
+        "[[Nominal]] não tem ordem; [[ordinal]] tem ordem, mas a distância entre categorias não é definida."
+      ],
+      "exemplo": "Em uma pesquisa, o número de filhos é quantitativa discreta, e a escolaridade (fundamental, médio, superior) é qualitativa ordinal.",
+      "atencao": "Pegadinha: tratar um código numérico (ex.: número de matrícula) como quantitativa. Código é rótulo, não medida."
+    },
+    {
+      "titulo": "B. Medidas de tendência central",
+      "texto": [
+        "**Média aritmética** é a soma dos valores dividida pelo número de observações. Ela é o centro de equilíbrio dos dados, mas é **sensível a valores extremos**.",
+        "**Mediana** é o valor central depois de ordenar os dados (média dos dois centrais, se n for par). É **resistente** a extremos. **Moda** é o valor mais frequente; pode não existir, ou haver mais de uma (bimodal, multimodal)."
+      ],
+      "itens": [
+        "Média: [[soma ÷ n]], sensível a extremos.",
+        "Mediana: [[posição central]] após ordenar, resistente.",
+        "Moda: [[valor mais frequente]], pode não existir."
+      ],
+      "exemplo": "Em {1, 1, 2, 2, 19}, a média é 5, a mediana é 2 e há duas modas (1 e 2). O 19 puxa a média para cima.",
+      "atencao": "Confira o cálculo da mediana com n par: ela é a média dos dois valores centrais, não um deles."
+    },
+    {
+      "titulo": "C. Medidas de dispersão",
+      "texto": [
+        "**Amplitude** é máximo menos mínimo. A **variância** é a média dos quadrados dos desvios em relação à média. O **desvio padrão** é a raiz quadrada da variância e tem a mesma unidade dos dados.",
+        "Na **população**, divide-se por N. Na **amostra**, divide-se por n - 1 (correção de Bessel), o que torna a variância amostral um estimador não viesado da variância populacional. O **coeficiente de variação** (CV = dp ÷ média) é a dispersão relativa, útil para comparar variáveis com unidades diferentes."
+      ],
+      "itens": [
+        "Variância populacional: soma dos desvios² ÷ [[N]].",
+        "Variância amostral: soma dos desvios² ÷ [[n - 1]].",
+        "CV = dp ÷ média, [[adimensional]], em percentual."
+      ],
+      "exemplo": "Em {4, 6, 6, 8, 10}, a média é 6,8 e a variância amostral é 5,2 (soma dos desvios² = 20,8, dividida por 4).",
+      "atencao": "Pegadinha: a questão diz 'amostra' e você divide por N. Se o enunciado fala em amostra, use n - 1."
+    },
+    {
+      "titulo": "D. Quartis, IQR e boxplot",
+      "texto": [
+        "Os **quartis** dividem os dados ordenados em quatro partes: Q1 (25%), Q2 (mediana, 50%) e Q3 (75%). A **amplitude interquartil** é IQR = Q3 - Q1 e mede a dispersão da metade central dos dados.",
+        "No método da mediana das metades, Q1 é a mediana da metade inferior e Q3 a mediana da metade superior. Em n ímpar, o valor central não entra em nenhuma metade. Os softwares podem usar outras regras, por isso o enunciado costuma informar o método."
+      ],
+      "itens": [
+        "Q2 = [[mediana]] do conjunto todo.",
+        "Q1 = mediana da [[metade inferior]].",
+        "IQR = [[Q3 - Q1]]."
+      ],
+      "exemplo": "Em {10, 12, 14, 15, 18, 20, 22, 30}, Q1 = 13, Q3 = 21 e IQR = 8.",
+      "atencao": "Confira o método: pelo critério das metades, Q1 = 13 e Q3 = 21; outros métodos dão valores diferentes."
+    },
+    {
+      "titulo": "E. Outliers: a regra do 1,5 IQR",
+      "texto": [
+        "Valores **atípicos** (outliers) são os que ficam fora dos limites: limite inferior = Q1 - 1,5 × IQR e limite superior = Q3 + 1,5 × IQR. No boxplot, os bigodes vão até o último valor dentro desses limites, e os pontos além deles aparecem isolados."
+      ],
+      "itens": [
+        "Limite superior = [[Q3 + 1,5·IQR]].",
+        "Limite inferior = [[Q1 - 1,5·IQR]].",
+        "Fora dos limites = [[outlier]]."
+      ],
+      "exemplo": "Com Q1 = 10 e Q3 = 18 (IQR = 8), o limite superior é 18 + 12 = 30.",
+      "atencao": "Pegadinha: outlier não é todo valor acima da média. A regra depende de Q1, Q3 e IQR."
+    },
+    {
+      "titulo": "F. Assimetria e posição de média, mediana e moda",
+      "texto": [
+        "Em distribuição **simétrica**, média, mediana e moda coincidem ou ficam muito próximas. Na **assimetria positiva** (cauda à direita), a ordem usual é moda < mediana < média. Na **assimetria negativa** (cauda à esquerda), a ordem usual é média < mediana < moda.",
+        "A cauda indica o lado dos valores extremos. Um valor muito alto deixa a média maior que a mediana."
+      ],
+      "itens": [
+        "Simétrica: [[média ≈ mediana ≈ moda]].",
+        "Cauda à direita: [[moda < mediana < média]].",
+        "Cauda à esquerda: [[média < mediana < moda]]."
+      ],
+      "exemplo": "Com {1, 2, 3, 4, 100}, a média é 22 e a mediana é 3: a assimetria é positiva.",
+      "atencao": "Pegadinha: a cauda indica o lado da assimetria. Não confunda o sinal com o lado onde a maioria dos dados se concentra."
+    },
+    {
+      "titulo": "G. Transformações lineares",
+      "texto": [
+        "Ao transformar os dados por Y = a + bX: a média de Y é a + b vezes a média de X; o desvio padrão de Y é |b| vezes o de X; a variância de Y é b² vezes a de X. Somar uma constante **não altera** a dispersão."
+      ],
+      "itens": [
+        "Média_Y = [[a + b·média_X]].",
+        "dp_Y = [[|b|·dp_X]].",
+        "Var_Y = [[b²·Var_X]]."
+      ],
+      "exemplo": "Se a média de X é 10 e o dp é 2, para Y = 3X + 5: média 35, dp 6 e variância 36.",
+      "atencao": "Pegadinha: somar 10 a todos os valores não muda o desvio padrão, mas muda a média."
+    },
+    {
+      "titulo": "H. Gráficos e quando usar cada um",
+      "texto": [
+        "**Histograma** mostra a distribuição de variável quantitativa por intervalos de classe. **Gráfico de barras** serve para categorias. **Gráfico de setores** só faz sentido para poucas categorias que compõem um total. **Boxplot** resume mediana, quartis, dispersão e outliers, e permite comparar grupos lado a lado. **Gráfico de dispersão** relaciona duas variáveis quantitativas."
+      ],
+      "itens": [
+        "Histograma: [[quantitativa, por intervalos]].",
+        "Barras: [[categorias]].",
+        "Boxplot: [[mediana, quartis e outliers]]."
+      ],
+      "exemplo": "Para comparar a renda de três bairros, use boxplots lado a lado, que mostram mediana e dispersão de cada um.",
+      "atencao": "Pegadinha: o traço central do boxplot é a mediana, não a média."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Tendência central",
+      "cor": "azul",
+      "linhas": [
+        "Média: soma ÷ n, sensível a extremos",
+        "Mediana: centro após ordenar, resistente",
+        "Moda: mais frequente; pode não existir ou haver várias"
+      ],
+      "caiEmProva": "Qual medida muda com um valor extremo? A média."
+    },
+    {
+      "titulo": "Dispersão",
+      "cor": "vermelho",
+      "linhas": [
+        "Amplitude: máximo - mínimo",
+        "Variância populacional: ÷ N",
+        "Variância amostral: ÷ (n - 1)",
+        "Desvio padrão: raiz da variância",
+        "CV = dp ÷ média"
+      ],
+      "caiEmProva": "Diferença entre dividir por N e por n - 1."
+    },
+    {
+      "titulo": "Quartis e IQR",
+      "cor": "verde",
+      "linhas": [
+        "Q2 = mediana",
+        "Q1 = mediana da metade inferior",
+        "Q3 = mediana da metade superior",
+        "IQR = Q3 - Q1"
+      ],
+      "caiEmProva": "Cálculo de Q1 e Q3 pelo método das metades."
+    },
+    {
+      "titulo": "Outliers (boxplot)",
+      "cor": "roxo",
+      "linhas": [
+        "Limite superior: Q3 + 1,5·IQR",
+        "Limite inferior: Q1 - 1,5·IQR",
+        "Fora dos limites: outlier",
+        "Bigodes vão até o último valor dentro dos limites"
+      ],
+      "caiEmProva": "Cálculo do limite superior com os dados."
+    },
+    {
+      "titulo": "Assimetria",
+      "cor": "laranja",
+      "linhas": [
+        "Simétrica: média ≈ mediana ≈ moda",
+        "Cauda à direita: moda < mediana < média",
+        "Cauda à esquerda: média < mediana < moda"
+      ],
+      "caiEmProva": "Identificar o tipo de assimetria pela ordem das medidas."
+    },
+    {
+      "titulo": "Transformação Y = a + bX",
+      "cor": "azul",
+      "linhas": [
+        "média_Y = a + b·média_X",
+        "dp_Y = |b|·dp_X",
+        "Var_Y = b²·Var_X",
+        "Somar constante não muda o dp"
+      ],
+      "caiEmProva": "Efeito de multiplicar ou somar constantes."
+    },
+    {
+      "titulo": "Tipo de variável e gráfico",
+      "cor": "vermelho",
+      "linhas": [
+        "Qualitativa nominal: barras ou setores",
+        "Qualitativa ordinal: barras",
+        "Quantitativa contínua: histograma",
+        "Dispersão: duas quantitativas"
+      ],
+      "caiEmProva": "Escolher o gráfico adequado ao tipo de variável."
+    },
+    {
+      "titulo": "Boxplot",
+      "cor": "verde",
+      "linhas": [
+        "Caixa: Q1 a Q3",
+        "Traço central: mediana",
+        "Pontos isolados: outliers",
+        "Comparar grupos: caixas lado a lado"
+      ],
+      "caiEmProva": "Leitura de boxplot e comparação entre grupos."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Medidas de tendência central e efeito de outliers",
+      "banca": "Cebraspe",
+      "como": "Cobra a sensibilidade da média e a resistência da mediana, com uma afirmação do tipo 'a mediana não se altera quando um valor extremo muda'. Pegadinha: a moda pode não existir."
+    },
+    {
+      "ponto": "Moda: existência e multiplicidade",
+      "banca": "Cebraspe",
+      "como": "Afirmações que dizem que todo conjunto tem moda ou que ela é sempre única. Errado: pode não haver moda, ou haver várias."
+    },
+    {
+      "ponto": "Variância e desvio padrão: N × n - 1",
+      "banca": "Cebraspe",
+      "como": "Cobra se a fórmula muda com 'população' ou 'amostra' no enunciado. Pegadinha: calcular a variância amostral dividindo por N."
+    },
+    {
+      "ponto": "Coeficiente de variação",
+      "banca": "Cebraspe",
+      "como": "Comparação de dispersão entre variáveis de unidades diferentes. Pegadinha: comparar dp sem usar CV."
+    },
+    {
+      "ponto": "Quartis e IQR",
+      "banca": "Cebraspe",
+      "como": "Cálculo de Q1, Q3 e IQR com um método declarado. Pegadinha: trocar Q1 e Q3 ou usar a amplitude total no lugar do IQR."
+    },
+    {
+      "ponto": "Regra do 1,5 IQR para outliers",
+      "banca": "Cebraspe",
+      "como": "Limites de outliers com números dados. Pegadinha: tratar como outlier qualquer valor distante da média, sem usar o IQR."
+    },
+    {
+      "ponto": "Assimetria pela posição de média, mediana e moda",
+      "banca": "Cebraspe",
+      "como": "Identificar o sentido da assimetria a partir de uma afirmação sobre a ordem das medidas. Pegadinha: confundir cauda à direita com assimetria negativa."
+    },
+    {
+      "ponto": "Transformações lineares",
+      "banca": "Cebraspe",
+      "como": "Efeito de somar e multiplicar constantes na média, na variância e no desvio padrão. Pegadinha: somar constante altera a média, mas não o dp."
+    },
+    {
+      "ponto": "Tipos de variável e escolha do gráfico",
+      "banca": "Cebraspe",
+      "como": "Associar a variável ao gráfico adequado. Pegadinha: usar histograma para variável qualitativa nominal."
+    },
+    {
+      "ponto": "Boxplot: mediana, quartis e bigodes",
+      "banca": "Cebraspe",
+      "como": "Leitura do traço central, da caixa e dos bigodes. Pegadinha: o traço central é a mediana, não a média."
+    },
+    {
+      "ponto": "Tabelas de frequência e frequências relativas",
+      "banca": "Cebraspe",
+      "como": "Cálculo da frequência relativa a partir da absoluta e do total. Pegadinha: confundir percentual com frequência absoluta."
+    },
+    {
+      "ponto": "Média ponderada de grupos",
+      "banca": "Cebraspe",
+      "como": "Média geral a partir das médias e tamanhos dos grupos, e não média simples das médias. Pegadinha: fazer a média das médias sem ponderar."
+    },
+    {
+      "ponto": "Dados agrupados e ponto médio",
+      "banca": "Cebraspe",
+      "como": "Estimativa da média em intervalos de classe usando o ponto médio. Pegadinha: usar o limite do intervalo no lugar do ponto médio."
+    },
+    {
+      "ponto": "Correlação e dispersão",
+      "banca": "Cebraspe",
+      "como": "Interpretação de gráficos de dispersão e de relações entre duas quantitativas. Pegadinha: afirmar causalidade a partir de correlação."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Média × mediana: qual sofre com um valor de 1000 em 10 dados pequenos?",
+      "v": "A média. A mediana é resistente a extremos."
+    },
+    {
+      "f": "Mediana de 8 valores ordenados",
+      "v": "Média dos 4º e 5º valores."
+    },
+    {
+      "f": "Moda de {2, 4, 6, 8}",
+      "v": "Não existe moda: nenhum valor se repete."
+    },
+    {
+      "f": "Moda de {1, 1, 2, 2, 3}",
+      "v": "Bimodal: 1 e 2."
+    },
+    {
+      "f": "Variância amostral: divisor",
+      "v": "n - 1."
+    },
+    {
+      "f": "Variância populacional: divisor",
+      "v": "N."
+    },
+    {
+      "f": "Desvio padrão: unidade",
+      "v": "Mesma unidade dos dados (a variância tem unidade ao quadrado)."
+    },
+    {
+      "f": "CV = ?",
+      "v": "Desvio padrão ÷ média, em percentual."
+    },
+    {
+      "f": "Q1 e Q3 de {2, 4, 6, 8, 10, 12} pelo método das metades",
+      "v": "Q1 = 4 e Q3 = 10."
+    },
+    {
+      "f": "IQR é",
+      "v": "Q3 - Q1."
+    },
+    {
+      "f": "Limite superior para outlier",
+      "v": "Q3 + 1,5 × IQR."
+    },
+    {
+      "f": "Limite inferior para outlier",
+      "v": "Q1 - 1,5 × IQR."
+    },
+    {
+      "f": "Cauda à direita: ordem das medidas",
+      "v": "Moda < mediana < média."
+    },
+    {
+      "f": "Cauda à esquerda: ordem das medidas",
+      "v": "Média < mediana < moda."
+    },
+    {
+      "f": "Somar 10 a todos os dados muda o desvio padrão?",
+      "v": "Não. Muda a média, não a dispersão."
+    },
+    {
+      "f": "Multiplicar todos os dados por 3: efeito no dp",
+      "v": "Multiplica o dp por 3 (a variância por 9)."
+    },
+    {
+      "f": "Gráfico adequado para variável qualitativa nominal",
+      "v": "Barras ou setores."
+    },
+    {
+      "f": "Gráfico adequado para variável contínua agrupada em classes",
+      "v": "Histograma."
+    },
+    {
+      "f": "Traço central do boxplot",
+      "v": "Mediana."
+    },
+    {
+      "f": "Caixa do boxplot",
+      "v": "De Q1 a Q3."
+    },
+    {
+      "f": "Bigodes do boxplot",
+      "v": "Até o último valor dentro dos limites de 1,5 IQR."
+    },
+    {
+      "f": "Frequência relativa",
+      "v": "Frequência absoluta dividida pelo total de observações."
+    },
+    {
+      "f": "Frequência acumulada",
+      "v": "Soma das frequências até a classe considerada."
+    },
+    {
+      "f": "Variável ordinal",
+      "v": "Qualitativa com ordem entre categorias (ex.: escolaridade)."
+    },
+    {
+      "f": "Número de matrícula é quantitativa?",
+      "v": "Não: é código, um rótulo."
+    },
+    {
+      "f": "Coeficiente de variação permite comparar?",
+      "v": "Sim: dispersão relativa de variáveis com unidades ou médias diferentes."
+    },
+    {
+      "f": "Dispersão mais simples",
+      "v": "Amplitude: máximo - mínimo."
+    },
+    {
+      "f": "Média ponderada de 2 grupos (10 de média 6; 20 de média 9)",
+      "v": "(10·6 + 20·9) ÷ 30 = 8."
+    },
+    {
+      "f": "Boxplot compara",
+      "v": "Distribuições de grupos, lado a lado."
+    },
+    {
+      "f": "Correlação não prova",
+      "v": "Causalidade."
+    },
+    {
+      "f": "Ponto médio de uma classe [10; 20)",
+      "v": "15."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto X = {3, 5, 5, 7, 8, 10}, com os itens a seguir. I) a média de X é 6,33. II) a mediana de X é 6. III) a moda de X é 5. IV) a amplitude de X é 8. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Média = 38/6 = 6,33; mediana = (5+7)/2 = 6; moda = 5; amplitude = 10 - 3 = 7, e não 8. Logo, três itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto Y = {2, 4, 6, 8, 10}, com os itens a seguir. I) a média de Y é 6. II) a variância amostral de Y é 10. III) a variância populacional de Y é 10. IV) a mediana de Y é 8. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Desvios: -4, -2, 0, 2, 4; soma dos quadrados = 40. Amostral: 40/4 = 10. Populacional: 40/5 = 8. Mediana = 6."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto V = {1, 2, 3, 4, 100}. Assinale a opção correta.",
+      "alternativas": [
+        "A) A média é 22 e a mediana é 3, e a cauda à direita indica assimetria positiva.",
+        "B) A média é a medida mais adequada, pois não sofre influência do valor 100.",
+        "C) A mediana é 22 e a média é 3.",
+        "D) A moda é única e igual a 100.",
+        "E) O desvio padrão amostral é zero."
+      ],
+      "gabarito": "A",
+      "comentario": "A média (22) é puxada pelo 100; a mediana (3) é resistente. A cauda à direita e média > mediana indicam assimetria positiva. As demais afirmações são falsas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto N = {4, 6, 6, 8, 10}, com os itens a seguir. I) a média de N é 6,8. II) a mediana de N é 7. III) a moda de N é 6. IV) a variância populacional de N é 5,2. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Média = 34/5 = 6,8; mediana = 6 (não 7); moda = 6; variância populacional = 20,8/5 = 4,16 (5,2 é a amostral)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os dados Z = {10, 12, 14, 15, 18, 20, 22, 30}, com o método da mediana das metades, e os itens a seguir. I) o primeiro quartil Q1 é 12. II) o terceiro quartil Q3 é 21. III) o IQR é 9. IV) o valor 30 é outlier. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "Metade inferior {10,12,14,15}: Q1 = 13 (não 12). Metade superior {18,20,22,30}: Q3 = 21. IQR = 8. Limite superior = 21 + 12 = 33; 30 não é outlier."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um conjunto de dados tem média 50 e desvio padrão 10. Considere os itens a seguir. I) o coeficiente de variação é 20%. II) um conjunto com média 20 e desvio padrão 10 tem CV de 5%. III) o CV mede a dispersão relativa. IV) o CV pode ser calculado quando a média é zero. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "CV = 10/50 = 20%. Com média 20, CV = 10/20 = 50%, e não 5%. O CV não existe com média zero."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um conjunto tem média 6 e variância 4. Os dados são transformados por Y = 3X + 5. Considere os itens a seguir. I) a média de Y é 23. II) a variância de Y é 12. III) o desvio padrão de Y é 6. IV) a média de X/2 é 6. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Média de Y = 3·6 + 5 = 23. Var(Y) = 9·4 = 36 (não 12). dp(Y) = 3·2 = 6. Média de X/2 = 3, não 6."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto W = {2, 3, 3, 4, 5, 5, 5, 6, 7, 8}, com os itens a seguir. I) a média de W é 4,8. II) a mediana de W é 5. III) a moda de W é 5. IV) a amplitude de W é 5. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Soma = 48, média = 4,8. Mediana = (5+5)/2 = 5. Moda = 5 (três vezes). Amplitude = 8 - 2 = 6, não 5."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto K = {5, 5, 5, 5, 5}, com os itens a seguir. I) a variância é zero. II) o desvio padrão é 1. III) o conjunto não tem moda. IV) o coeficiente de variação é zero. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Sem dispersão: variância e dp são zero, e CV = 0. A moda é 5. Dp não é 1."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto T = {4, 7, 9, 12}, com os itens a seguir. I) a média de T é 7. II) a mediana de T é 8. III) a variância populacional de T é 8,5. IV) a variância amostral de T é 8,5. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Média = 32/4 = 8 (não 7). Mediana = (7+9)/2 = 8. Variância populacional = 34/4 = 8,5. Amostral = 34/3 = 11,33."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto R = {1, 3, 5, 7}, com os itens a seguir. I) a média de R é 5. II) a mediana de R é 5. III) a variância amostral de R é 6,67. IV) a variância populacional de R é 6,67. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "Média = 4 (não 5). Mediana = (3+5)/2 = 4, não 5. Soma dos quadrados = 20: amostral 20/3 = 6,67; populacional 20/4 = 5."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o conjunto S = {0, 2, 4, 6, 8}, com os itens a seguir. I) a média de S é 4. II) a mediana de S é 4. III) o conjunto não tem moda. IV) o desvio padrão populacional é 2,83. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "E",
+      "comentario": "Média = 20/5 = 4; mediana = 4; nenhum valor se repete, logo não há moda; variância = 40/5 = 8 e dp = 2,83."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Renda, em mil R$, de cinco pessoas: {1, 1, 2, 2, 19}. Assinale a opção correta.",
+      "alternativas": [
+        "A) A mediana (2) é menor que a média (5), o que indica assimetria positiva causada pelo valor extremo 19.",
+        "B) A moda é única e igual a 1.",
+        "C) A amplitude é 19.",
+        "D) O desvio padrão amostral é zero.",
+        "E) A média é a medida mais resistente a valores extremos."
+      ],
+      "gabarito": "A",
+      "comentario": "A média é 5 e a mediana é 2: a cauda à direita (19) puxa a média para cima. Há duas modas (1 e 2), a amplitude é 18 e o dp não é zero."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o boxplot, assinale a opção correta.",
+      "alternativas": [
+        "A) A caixa vai do primeiro ao terceiro quartil, e sua altura é a amplitude interquartil.",
+        "B) O traço central representa sempre a média.",
+        "C) Os bigodes sempre vão até o maior e o menor valor do conjunto.",
+        "D) Todo valor acima da média é outlier.",
+        "E) O boxplot não permite comparar distribuições."
+      ],
+      "gabarito": "A",
+      "comentario": "A caixa vai de Q1 a Q3 (IQR). O traço é a mediana. Os bigodes vão até o último valor dentro de 1,5 IQR. Outlier depende do IQR, não da média."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre gráficos, assinale a opção correta.",
+      "alternativas": [
+        "A) O histograma é indicado para variável quantitativa, mostrando a distribuição das frequências por intervalos de classe.",
+        "B) O gráfico de setores é o mais indicado para variável quantitativa contínua.",
+        "C) O histograma é adequado para variável qualitativa nominal.",
+        "D) O gráfico de barras serve apenas para variáveis contínuas.",
+        "E) O boxplot mostra a frequência absoluta de cada categoria."
+      ],
+      "gabarito": "A",
+      "comentario": "Histograma é para quantitativa, por intervalos. Setores e barras servem a categorias. Boxplot mostra resumo de quartis, não frequências."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre variância, desvio padrão e população × amostra, assinale a opção correta.",
+      "alternativas": [
+        "A) A variância amostral divide a soma dos quadrados dos desvios por n.",
+        "B) O desvio padrão amostral é a raiz quadrada da variância populacional.",
+        "C) A variância populacional é sempre maior que a amostral.",
+        "D) A média amostral é sempre igual à média populacional.",
+        "E) A variância amostral divide a soma dos quadrados dos desvios por n - 1, como correção para estimar a população."
+      ],
+      "gabarito": "E",
+      "comentario": "Na amostra usa-se n - 1 para corrigir o viés. A variância amostral não é sempre menor ou maior; a média amostral varia de amostra para amostra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um conjunto tem média 40 e desvio padrão 8. O coeficiente de variação desse conjunto é:",
+      "alternativas": [
+        "A) 5%",
+        "B) 20%",
+        "C) 8%",
+        "D) 32%",
+        "E) 40%"
+      ],
+      "gabarito": "B",
+      "comentario": "CV = dp ÷ média = 8 ÷ 40 = 0,20, ou 20%."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um conjunto com Q1 = 10 e Q3 = 18, o limite superior para outlier pelo critério de 1,5 IQR é:",
+      "alternativas": [
+        "A) 22",
+        "B) 24",
+        "C) 26",
+        "D) 30",
+        "E) 28"
+      ],
+      "gabarito": "D",
+      "comentario": "IQR = 8; 1,5 × 8 = 12; limite superior = 18 + 12 = 30."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Grupo 1: 10 pessoas com média 6. Grupo 2: 20 pessoas com média 9. A média geral é:",
+      "alternativas": [
+        "A) 7",
+        "B) 7,5",
+        "C) 7,8",
+        "D) 8",
+        "E) 9"
+      ],
+      "gabarito": "D",
+      "comentario": "Média ponderada = (10·6 + 20·9) ÷ 30 = (60 + 180) ÷ 30 = 8. Não se faz a média simples de 6 e 9, que daria 7,5."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um conjunto com desvio padrão 4, somam-se 10 a todos os valores. Assinale a opção correta.",
+      "alternativas": [
+        "A) O desvio padrão passa a ser 14.",
+        "B) O desvio padrão passa a ser 40.",
+        "C) A média permanece a mesma.",
+        "D) A variância passa a ser 4.",
+        "E) O desvio padrão permanece 4."
+      ],
+      "gabarito": "E",
+      "comentario": "Somar constante não muda a dispersão: dp continua 4. A média aumenta 10. A variância é 16, não 4."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em {10, 12, 14, 16, 18}, o último valor passa de 18 para 180. Assinale a opção correta.",
+      "alternativas": [
+        "A) A mediana também passa a 180.",
+        "B) A mediana permanece 14, enquanto a média aumenta.",
+        "C) A média não se altera, pois só um valor mudou.",
+        "D) A moda passa a ser 180.",
+        "E) A amplitude diminui."
+      ],
+      "gabarito": "B",
+      "comentario": "Mediana = 14 antes e depois (valor central). A média passa de 14 para 46,4. A amplitude aumenta de 8 para 170."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma amostra de 20 observações, uma classe tem frequência absoluta 5. A frequência relativa dessa classe é:",
+      "alternativas": [
+        "A) 5%",
+        "B) 20%",
+        "C) 10%",
+        "D) 0,5%",
+        "E) 25%"
+      ],
+      "gabarito": "E",
+      "comentario": "Frequência relativa = 5 ÷ 20 = 0,25 = 25%."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

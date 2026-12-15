@@ -1,0 +1,724 @@
+{
+  "id": "rl02",
+  "titulo": "Equações e inequações de 1º e 2º graus, sistemas lineares e funções",
+  "resumo": [
+    {
+      "titulo": "A. Equação do 1º grau",
+      "texto": [
+        "Uma equação do 1º grau tem a forma **ax + b = 0**, com a diferente de zero. Resolve-se isolando a incógnita: x = −b/a. Toda operação feita em um lado da igualdade deve ser feita no outro, para que a igualdade se mantenha.",
+        "Quando a equação tem a incógnita dos dois lados, agrupe os termos em x de um lado e os números do outro. Se o resultado for uma igualdade verdadeira sem x (como 0 = 0), a equação tem infinitas soluções; se for falsa (como 0 = 5), não tem solução."
+      ],
+      "itens": [
+        "Solução de ax + b = 0 para a ≠ 0: x = [[−b/a]].",
+        "Equação com x dos dois lados que fica 0 = 0: [[infinitas soluções]].",
+        "Equação que fica 0 = 5: [[sem solução]].",
+        "Multiplicar os dois lados por um mesmo número não nulo preserva a igualdade; por zero, não."
+      ],
+      "exemplo": "2x + 5 = 17 → 2x = 12 → x = 6. Confere: 2 · 6 + 5 = 17.",
+      "atencao": "Não passe um termo para o outro lado sem trocar o sinal. Em provas, a pegadinha é trocar o sinal de apenas um dos termos."
+    },
+    {
+      "titulo": "B. Inequação do 1º grau",
+      "texto": [
+        "Uma inequação do 1º grau se resolve como uma equação, com uma regra a mais: ao **multiplicar ou dividir ambos os lados por um número negativo**, o sinal da desigualdade se inverte.",
+        "O conjunto solução é um intervalo com extremidade aberta (< ou >) ou fechada (≤ ou ≥). Teste sempre um valor dentro e outro fora do intervalo, se houver dúvida."
+      ],
+      "itens": [
+        "Ao dividir por número negativo, a desigualdade [[inverte]] o sentido.",
+        "Em 3x − 7 < 5, a solução é [[x < 4]].",
+        "Desigualdade com ≤ ou ≥ inclui o [[extremo]]; com < ou > exclui o extremo.",
+        "Em −2x > 6, a solução é x < −3 (o sentido muda ao dividir por −2)."
+      ],
+      "exemplo": "3x − 7 < 5 → 3x < 12 → x < 4. Teste x = 0: 0 − 7 = −7 < 5, verdadeiro. Teste x = 5: 15 − 7 = 8 < 5, falso, coerente com o intervalo.",
+      "atencao": "A pegadinha clássica é esquecer de inverter o sinal ao dividir por número negativo, como em −2x > 6."
+    },
+    {
+      "titulo": "C. Equação do 2º grau",
+      "texto": [
+        "A forma geral é **ax² + bx + c = 0**, com a diferente de zero. O **discriminante** é Δ = b² − 4ac. Se Δ > 0, há duas raízes reais distintas; se Δ = 0, há uma raiz real dupla; se Δ < 0, não há raízes reais.",
+        "As raízes são x = (−b ± √Δ)/(2a). Há também as relações de **Soma = −b/a** e **Produto = c/a**, úteis para conferir o resultado ou para resolver mentalmente quando as raízes são inteiras."
+      ],
+      "itens": [
+        "Discriminante: Δ = [[b² − 4ac]].",
+        "Δ > 0 significa [[duas raízes reais distintas]].",
+        "Δ < 0 significa [[nenhuma raiz real]].",
+        "Soma das raízes: [[−b/a]]; produto: [[c/a]].",
+        "Equações com coeficiente a = 0 deixam de ser do 2º grau."
+      ],
+      "exemplo": "x² − 5x + 6 = 0: Δ = 25 − 24 = 1; x = (5 ± 1)/2, logo x = 3 ou x = 2. Soma 5 = −(−5)/1 e produto 6 = 6/1, confirmando.",
+      "atencao": "Δ negativo não é erro de conta: significa ausência de raiz real. Em Cebraspe, afirmar que a equação tem 'duas raízes reais' para Δ < 0 está errado."
+    },
+    {
+      "titulo": "D. Inequação do 2º grau e estudo do sinal",
+      "texto": [
+        "Para resolver uma inequação do 2º grau, encontre as raízes e observe o sinal de a. Se a > 0, a parábola tem concavidade para cima e é negativa entre as raízes; se a < 0, é positiva entre as raízes.",
+        "Desenhe a reta, marque as raízes e preencha os intervalos alternando os sinais, ou use o quadro do sinal. Quando Δ < 0 e a > 0, o trinômio é sempre positivo, sem raízes."
+      ],
+      "itens": [
+        "Com a > 0, o trinômio é [[negativo entre as raízes]] e positivo fora delas.",
+        "Com a < 0, o trinômio é [[positivo entre as raízes]].",
+        "Se Δ < 0 e a > 0, o trinômio é [[sempre positivo]].",
+        "Para ≥ 0 ou ≤ 0, incluem-se as raízes na solução."
+      ],
+      "exemplo": "x² − 5x + 6 ≤ 0: raízes 2 e 3; a = 1 > 0, então é negativo entre as raízes. Solução: 2 ≤ x ≤ 3.",
+      "atencao": "O erro típico é inverter o intervalo: para a > 0, a solução de 'menor que zero' é o intervalo entre as raízes, não o externo."
+    },
+    {
+      "titulo": "E. Sistemas lineares 2 × 2",
+      "texto": [
+        "Um sistema linear 2 × 2 tem duas equações do 1º grau e duas incógnitas. Resolve-se por **substituição** (isole uma incógnita e substitua na outra) ou por **adição** (combine as equações para eliminar uma incógnita).",
+        "Quanto ao número de soluções, o sistema é **possível e determinado** (SPD), com uma única solução; **possível e indeterminado** (SPI), com infinitas soluções, quando uma equação é múltipla da outra; ou **impossível** (SI), quando as retas são paralelas, sem interseção."
+      ],
+      "itens": [
+        "Equações proporcionais e com termos independentes não proporcionais geram um sistema [[impossível]].",
+        "Sistema em que uma equação é múltipla da outra (mesma reta) é [[possível e indeterminado]].",
+        "Sistema com solução única é [[possível e determinado]].",
+        "Confira a solução substituindo (x, y) nas duas equações originais."
+      ],
+      "exemplo": "x + y = 10 e x − y = 2: somando, 2x = 12, x = 6; então y = 4. Confere: 6 + 4 = 10 e 6 − 4 = 2.",
+      "atencao": "Verifique a classificação antes de resolver. Em x + y = 5 e 2x + 2y = 8, a segunda equação dá x + y = 4, o que contradiz a primeira: o sistema é impossível."
+    },
+    {
+      "titulo": "F. Funções: conceito e função afim",
+      "texto": [
+        "Uma função associa a cada valor de x do domínio um único valor y. A função **afim** tem a forma **f(x) = ax + b**. O coeficiente a é o coeficiente angular: se a > 0, a função é crescente; se a < 0, é decrescente. O coeficiente b é o valor de f(0).",
+        "O **zero** da função é o valor de x com f(x) = 0. Para f(x) = ax + b, com a ≠ 0, o zero é x = −b/a. Duas funções são iguais quando têm o mesmo valor em todo o domínio."
+      ],
+      "itens": [
+        "Zero de f(x) = ax + b, com a ≠ 0: [[x = −b/a]].",
+        "Com a < 0, a função afim é [[decrescente]].",
+        "O valor de b é f([[0]]).",
+        "Para achar a função afim a partir de dois pontos, resolva o sistema formado por f(x₁) = y₁ e f(x₂) = y₂."
+      ],
+      "exemplo": "f(1) = 3 e f(3) = 7. Como f(x) = ax + b: a + b = 3 e 3a + b = 7, logo a = 2 e b = 1. Então f(x) = 2x + 1 e f(5) = 11.",
+      "atencao": "Uma função com a < 0 é decrescente mesmo quando b é grande e positivo. Não confunda o sinal de b com a monotonia."
+    },
+    {
+      "titulo": "G. Função do 2º grau (quadrática)",
+      "texto": [
+        "A função **quadrática** tem a forma f(x) = ax² + bx + c, com a ≠ 0. Seu gráfico é uma parábola com concavidade para cima se a > 0 e para baixo se a < 0. As raízes são os zeros da função.",
+        "O **vértice** tem coordenadas xv = −b/(2a) e yv = −Δ/(4a). Se a > 0, o vértice é o ponto de **mínimo** da função; se a < 0, é o ponto de **máximo**. O valor do vértice em y é o mínimo ou o máximo."
+      ],
+      "itens": [
+        "Abscissa do vértice: xv = [[−b/(2a)]].",
+        "Com a < 0, a função tem [[valor máximo]] igual a yv.",
+        "Com a > 0, a concavidade é [[para cima]].",
+        "Para f(x) = x² − 4x + 3, xv = 2 e yv = −1."
+      ],
+      "exemplo": "f(x) = −x² + 6x − 5: xv = −6/(2·(−1)) = 3; f(3) = −9 + 18 − 5 = 4. Como a < 0, o valor máximo da função é 4.",
+      "atencao": "Não confunda o vértice (ponto) com o valor do vértice (ordenada). Em questões, pergunte sempre se o enunciado pede xv, yv ou o máximo/mínimo."
+    },
+    {
+      "titulo": "H. Aplicações: custo, receita e ponto de equilíbrio",
+      "texto": [
+        "Em problemas econômicos, o custo total é formado por custo fixo mais custo variável por unidade, e a receita é o preço multiplicado pela quantidade vendida. O **ponto de equilíbrio** é a quantidade em que a receita é igual ao custo total, isto é, o lucro é zero.",
+        "Para achar o ponto de equilíbrio, monte a equação receita = custo e resolva para a quantidade x. Quando a equação é do 1º grau, há uma única solução."
+      ],
+      "itens": [
+        "Ponto de equilíbrio: receita = [[custo total]].",
+        "Lucro = receita − custo; no ponto de equilíbrio, o lucro é [[zero]].",
+        "Se o custo é 200 + 15x e a receita é 40x, então x = [[8]] unidades."
+      ],
+      "exemplo": "Custo = 200 + 15x e receita = 40x. Igualando: 40x = 200 + 15x → 25x = 200 → x = 8. Confere: receita 320 e custo 320.",
+      "atencao": "Não confunda custo fixo com custo variável: o fixo não muda com a quantidade, e o variável é multiplicado por x."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Equação do 2º grau: discriminante",
+      "cor": "azul",
+      "linhas": [
+        "Δ = b² − 4ac",
+        "Δ > 0: duas raízes reais distintas",
+        "Δ = 0: uma raiz real (dupla)",
+        "Δ < 0: nenhuma raiz real",
+        "Raízes: x = (−b ± √Δ)/(2a)"
+      ],
+      "caiEmProva": "Δ negativo significa ausência de raiz real, e não erro de conta."
+    },
+    {
+      "titulo": "Relações de Girard",
+      "cor": "verde",
+      "linhas": [
+        "Soma das raízes: −b/a",
+        "Produto das raízes: c/a",
+        "Para x² − 5x + 6 = 0: soma 5, produto 6",
+        "Raízes 2 e 3",
+        "Útil para conferir a resposta"
+      ],
+      "caiEmProva": "Soma e produto servem para testar alternativas sem resolver a equação toda."
+    },
+    {
+      "titulo": "Inequações: sinal do trinômio",
+      "cor": "roxo",
+      "linhas": [
+        "a > 0: negativo entre as raízes",
+        "a > 0: positivo fora das raízes",
+        "a < 0: positivo entre as raízes",
+        "Δ < 0 e a > 0: sempre positivo",
+        "Inclua as raízes se a desigualdade for ≤ ou ≥"
+      ],
+      "caiEmProva": "Inverter o intervalo do sinal é a pegadinha mais comum em inequação do 2º grau."
+    },
+    {
+      "titulo": "Regra de sinal em inequações do 1º grau",
+      "cor": "laranja",
+      "linhas": [
+        "Somar ou subtrair mantém o sentido",
+        "Multiplicar ou dividir por positivo mantém o sentido",
+        "Multiplicar ou dividir por negativo inverte o sentido",
+        "Verifique a solução com um valor de teste"
+      ],
+      "caiEmProva": "Esquecer a inversão do sinal ao dividir por número negativo."
+    },
+    {
+      "titulo": "Classificação de sistemas lineares",
+      "cor": "vermelho",
+      "linhas": [
+        "SPD: solução única (retas concorrentes)",
+        "SPI: infinitas soluções (retas coincidentes)",
+        "SI: nenhuma solução (retas paralelas)",
+        "Compare as razões dos coeficientes e dos termos independentes",
+        "Confira substituindo na equação original"
+      ],
+      "caiEmProva": "Sistema com equações múltiplas é SPI; com lados proporcionais e termos independentes diferentes, é SI."
+    },
+    {
+      "titulo": "Função afim",
+      "cor": "azul",
+      "linhas": [
+        "f(x) = ax + b",
+        "a > 0: crescente",
+        "a < 0: decrescente",
+        "b = f(0)",
+        "Zero: x = −b/a (com a ≠ 0)"
+      ],
+      "caiEmProva": "O sinal de a define crescimento; o sinal de b não define."
+    },
+    {
+      "titulo": "Função quadrática",
+      "cor": "verde",
+      "linhas": [
+        "f(x) = ax² + bx + c",
+        "Concavidade: para cima se a > 0",
+        "Concavidade: para baixo se a < 0",
+        "Vértice: xv = −b/(2a), yv = −Δ/(4a)",
+        "a > 0: mínimo; a < 0: máximo"
+      ],
+      "caiEmProva": "Vértice como ponto e valor máximo ou mínimo são coisas diferentes; leia o enunciado."
+    },
+    {
+      "titulo": "Ponto de equilíbrio",
+      "cor": "laranja",
+      "linhas": [
+        "Custo total = custo fixo + custo variável",
+        "Receita = preço × quantidade",
+        "Ponto de equilíbrio: receita = custo total",
+        "Lucro no equilíbrio = zero",
+        "Exemplo: 40x = 200 + 15x resulta em x = 8"
+      ],
+      "caiEmProva": "Confundir custo fixo com custo variável, ou tratar o ponto de equilíbrio como lucro máximo."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Equação do 1º grau",
+      "banca": "Cebraspe",
+      "como": "Equação com x dos dois lados. Pegadinha: não concluir que toda equação tem uma única solução; pode ser 0 = 0 (infinitas) ou 0 = 5 (nenhuma)."
+    },
+    {
+      "ponto": "Inequação do 1º grau com número negativo",
+      "banca": "Cebraspe",
+      "como": "Divisão por número negativo. Pegadinha: esquecer de inverter o sentido."
+    },
+    {
+      "ponto": "Equação do 2º grau e discriminante",
+      "banca": "Cebraspe",
+      "como": "Determinar o número de raízes reais a partir de Δ. Pegadinha: afirmar que Δ < 0 tem raízes reais."
+    },
+    {
+      "ponto": "Relações de Girard",
+      "banca": "Cebraspe",
+      "como": "Soma e produto das raízes sem resolver a equação. Pegadinha: confundir o sinal de −b/a."
+    },
+    {
+      "ponto": "Inequação do 2º grau",
+      "banca": "Cebraspe",
+      "como": "Solução entre ou fora das raízes conforme o sinal de a. Pegadinha: inverter o intervalo."
+    },
+    {
+      "ponto": "Classificação de sistemas lineares",
+      "banca": "Cebraspe",
+      "como": "SPD, SPI ou SI sem resolver o sistema. Pegadinha: equação múltipla da outra indica infinitas soluções, não impossibilidade."
+    },
+    {
+      "ponto": "Resolução de sistemas 2 × 2",
+      "banca": "Cebraspe",
+      "como": "Substituição ou adição. Pegadinha: não conferir a solução nas duas equações originais."
+    },
+    {
+      "ponto": "Função afim: crescimento e zero",
+      "banca": "Cebraspe",
+      "como": "Classificar a função como crescente ou decrescente e achar o zero. Pegadinha: usar o sinal de b para decidir a monotonia."
+    },
+    {
+      "ponto": "Determinação de função afim por dois pontos",
+      "banca": "Cebraspe",
+      "como": "Montar e resolver o sistema com os valores dados. Pegadinha: trocar a e b."
+    },
+    {
+      "ponto": "Vértice da parábola",
+      "banca": "Cebraspe",
+      "como": "Coordenadas do vértice e máximo ou mínimo. Pegadinha: o sinal de a decide se o vértice é máximo ou mínimo."
+    },
+    {
+      "ponto": "Função quadrática: concavidade e raízes",
+      "banca": "Cebraspe",
+      "como": "Relacionar concavidade, raízes e sinal. Pegadinha: afirmar que a função tem raízes sem checar Δ."
+    },
+    {
+      "ponto": "Ponto de equilíbrio",
+      "banca": "Cebraspe",
+      "como": "Igualar receita e custo total. Pegadinha: tratar o ponto de equilíbrio como lucro máximo."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual é a solução de ax + b = 0 com a ≠ 0?",
+      "v": "x = −b/a."
+    },
+    {
+      "f": "Ao dividir os dois lados de uma inequação por −2, o que ocorre?",
+      "v": "O sentido da desigualdade se inverte."
+    },
+    {
+      "f": "Em 2x + 1 = 2x + 5, a equação tem solução?",
+      "v": "Não. Resulta em 1 = 5, falso, e não há solução."
+    },
+    {
+      "f": "Em 2x + 4 = 2(x + 2), a equação tem quantas soluções?",
+      "v": "Infinitas, pois resulta em 4 = 4."
+    },
+    {
+      "f": "Fórmula do discriminante?",
+      "v": "Δ = b² − 4ac."
+    },
+    {
+      "f": "Δ > 0 significa?",
+      "v": "Duas raízes reais distintas."
+    },
+    {
+      "f": "Δ = 0 significa?",
+      "v": "Uma raiz real dupla."
+    },
+    {
+      "f": "Δ < 0 significa?",
+      "v": "Nenhuma raiz real."
+    },
+    {
+      "f": "Soma das raízes de ax² + bx + c = 0?",
+      "v": "−b/a."
+    },
+    {
+      "f": "Produto das raízes de ax² + bx + c = 0?",
+      "v": "c/a."
+    },
+    {
+      "f": "Raízes de x² − 5x + 6 = 0?",
+      "v": "2 e 3."
+    },
+    {
+      "f": "Para a > 0, em que intervalo o trinômio do 2º grau é negativo?",
+      "v": "Entre as raízes."
+    },
+    {
+      "f": "Para a < 0, em que intervalo o trinômio é positivo?",
+      "v": "Entre as raízes."
+    },
+    {
+      "f": "Se a > 0 e Δ < 0, qual é o sinal do trinômio?",
+      "v": "Sempre positivo."
+    },
+    {
+      "f": "O que é um sistema possível e determinado?",
+      "v": "Sistema com uma única solução (SPD)."
+    },
+    {
+      "f": "O que é um sistema possível e indeterminado?",
+      "v": "Sistema com infinitas soluções (SPI)."
+    },
+    {
+      "f": "O que é um sistema impossível?",
+      "v": "Sistema sem solução (SI), com retas paralelas."
+    },
+    {
+      "f": "Sistema x + y = 5 e 2x + 2y = 8 é classificado como?",
+      "v": "Impossível (SI)."
+    },
+    {
+      "f": "Em função afim f(x) = ax + b, o que é b?",
+      "v": "O valor de f(0)."
+    },
+    {
+      "f": "Função afim com a > 0 é?",
+      "v": "Crescente."
+    },
+    {
+      "f": "Função afim com a < 0 é?",
+      "v": "Decrescente."
+    },
+    {
+      "f": "Zero da função f(x) = 2x − 4?",
+      "v": "x = 2."
+    },
+    {
+      "f": "Abscissa do vértice de ax² + bx + c?",
+      "v": "xv = −b/(2a)."
+    },
+    {
+      "f": "Parábola com a < 0 tem concavidade para onde?",
+      "v": "Para baixo, com valor máximo no vértice."
+    },
+    {
+      "f": "Parábola com a > 0 tem vértice de quê?",
+      "v": "Mínimo."
+    },
+    {
+      "f": "Vértice de x² − 4x + 3?",
+      "v": "(2, −1)."
+    },
+    {
+      "f": "Ponto de equilíbrio: qual igualdade?",
+      "v": "Receita = custo total."
+    },
+    {
+      "f": "Custo 200 + 15x e receita 40x: ponto de equilíbrio?",
+      "v": "x = 8 unidades."
+    },
+    {
+      "f": "No ponto de equilíbrio, qual é o lucro?",
+      "v": "Zero."
+    },
+    {
+      "f": "f(1) = 3 e f(3) = 7 em função afim: f(5)?",
+      "v": "11 (f(x) = 2x + 1)."
+    },
+    {
+      "f": "f(x) = 2x + 3: quanto vale f(f(1))?",
+      "v": "13 (f(1) = 5 e f(5) = 13)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Resolva a equação 2x + 5 = 17. A solução é:",
+      "alternativas": [
+        "A) x = 6",
+        "B) x = 11",
+        "C) x = 4",
+        "D) x = 12",
+        "E) x = 7"
+      ],
+      "gabarito": "A",
+      "comentario": "2x = 12, logo x = 6. A alternativa B (11) vem de 17 − 6, que não é a operação correta; E (7) vem de 12 − 5; D (12) esquece de dividir por 2."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O conjunto solução da inequação 3x − 7 < 5 é:",
+      "alternativas": [
+        "A) x > 4",
+        "B) x < 4",
+        "C) x < 2",
+        "D) x > 2",
+        "E) x ≤ 4"
+      ],
+      "gabarito": "B",
+      "comentario": "3x < 12 e x < 4. Não há divisão por número negativo, então o sentido se mantém. A alternativa E troca o sinal estrito pelo não estrito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "As raízes da equação x² − 5x + 6 = 0 são:",
+      "alternativas": [
+        "A) 1 e 6",
+        "B) −2 e −3",
+        "C) 2 e 3",
+        "D) 1 e 5",
+        "E) −2 e 3"
+      ],
+      "gabarito": "C",
+      "comentario": "Δ = 25 − 24 = 1, logo x = (5 ± 1)/2, com raízes 2 e 3. Confirmam a soma 5 e o produto 6. A alternativa A tem soma 7 e produto 6, e não confere."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O conjunto solução da inequação x² − 5x + 6 ≤ 0 é:",
+      "alternativas": [
+        "A) x ≤ 2 ou x ≥ 3",
+        "B) x < 2 ou x > 3",
+        "C) todo número real",
+        "D) 2 ≤ x ≤ 3",
+        "E) x ≥ 3"
+      ],
+      "gabarito": "D",
+      "comentario": "As raízes são 2 e 3, e a > 0. O trinômio é negativo ou nulo entre as raízes, com extremos incluídos. A alternativa A inverte o intervalo, e a B exclui os extremos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Resolva o sistema x + y = 10 e x − y = 2. A solução é:",
+      "alternativas": [
+        "A) (5, 5)",
+        "B) (8, 2)",
+        "C) (4, 6)",
+        "D) (7, 3)",
+        "E) (6, 4)"
+      ],
+      "gabarito": "E",
+      "comentario": "Somando as equações: 2x = 12, x = 6 e y = 4. Confere: 6 + 4 = 10 e 6 − 4 = 2. A alternativa A soma 10 mas não satisfaz x − y = 2."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Resolva o sistema 2x + 3y = 12 e x − y = 1. A solução é:",
+      "alternativas": [
+        "A) (3, 2)",
+        "B) (2, 3)",
+        "C) (4, 1)",
+        "D) (6, 0)",
+        "E) (1, 4)"
+      ],
+      "gabarito": "A",
+      "comentario": "Substituindo x = y + 1: 2y + 2 + 3y = 12, logo y = 2 e x = 3. Confere: 6 + 6 = 12 e 3 − 2 = 1. A alternativa B não satisfaz x − y = 1."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A equação x² + 2x + 5 = 0, considerada no conjunto dos números reais, tem:",
+      "alternativas": [
+        "A) duas raízes reais distintas",
+        "B) nenhuma raiz real",
+        "C) uma raiz real dupla, x = −1",
+        "D) raízes 1 e 5",
+        "E) raízes −1 e 5"
+      ],
+      "gabarito": "B",
+      "comentario": "Δ = 4 − 20 = −16 < 0, logo não há raiz real. A alternativa C vale apenas quando Δ = 0. As alternativas D e E não correspondem ao discriminante negativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para a função f(x) = 2x − 4, o zero da função é:",
+      "alternativas": [
+        "A) −2",
+        "B) 4",
+        "C) 2",
+        "D) −4",
+        "E) 0"
+      ],
+      "gabarito": "C",
+      "comentario": "f(x) = 0 leva a 2x = 4, logo x = 2. A alternativa D (−4) é f(0), o termo independente, e não o zero; E (0) confunde zero da função com o valor em x = 0."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. A função f(x) = 5x − 1 é crescente. II. A função f(x) = −3x + 6 é crescente. III. A função f(x) = −3x + 6 tem zero em x = 2. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) I, II e III estão corretas.",
+        "D) Apenas I e III estão corretas.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "I é verdadeira, pois a > 0. II é falsa, pois a < 0 torna a função decrescente. III é verdadeira, pois −3·2 + 6 = 0. A alternativa E inclui a falsa II."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para a função quadrática f(x) = x² − 4x + 3, o vértice da parábola é:",
+      "alternativas": [
+        "A) (2, 3)",
+        "B) (−2, −1)",
+        "C) o ponto de mínimo de valor 3",
+        "D) (4, 3)",
+        "E) (2, −1)"
+      ],
+      "gabarito": "E",
+      "comentario": "xv = −b/(2a) = 4/2 = 2 e yv = f(2) = 4 − 8 + 3 = −1. Como a > 0, o vértice é um mínimo de valor −1, não 3. A alternativa C erra o valor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem custo total de 200 + 15x reais para produzir x unidades e receita de 40x reais. O número de unidades do ponto de equilíbrio é:",
+      "alternativas": [
+        "A) 8",
+        "B) 10",
+        "C) 13",
+        "D) 5",
+        "E) 200"
+      ],
+      "gabarito": "A",
+      "comentario": "Igualando receita e custo: 40x = 200 + 15x, logo 25x = 200 e x = 8. Confere: receita 320 e custo 320. A alternativa E é o custo fixo, que não define o ponto de equilíbrio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dois números têm soma 30 e diferença 4. O maior deles é:",
+      "alternativas": [
+        "A) 13",
+        "B) 17",
+        "C) 15",
+        "D) 26",
+        "E) 14"
+      ],
+      "gabarito": "B",
+      "comentario": "x + y = 30 e x − y = 4 dão 2x = 34, logo x = 17 e y = 13. A alternativa A é o menor número."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O sistema formado pelas equações x + y = 5 e 2x + 2y = 8 é classificado como:",
+      "alternativas": [
+        "A) possível e determinado",
+        "B) possível e indeterminado",
+        "C) impossível",
+        "D) determinado, com solução (2, 3)",
+        "E) indeterminado, com infinitas soluções"
+      ],
+      "gabarito": "C",
+      "comentario": "A segunda equação equivale a x + y = 4, que contradiz x + y = 5. As retas são paralelas e não se cruzam, logo o sistema é impossível. A alternativa D não satisfaz 2x + 2y = 8."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A soma das raízes da equação 2x² − 8x + 6 = 0 é:",
+      "alternativas": [
+        "A) −4",
+        "B) 3",
+        "C) 6",
+        "D) 4",
+        "E) 8"
+      ],
+      "gabarito": "D",
+      "comentario": "Pela relação de Girard, a soma é −b/a = 8/2 = 4. As raízes são 1 e 3, o que confirma. A alternativa E é o coeficiente b, sem divisão por a."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O valor máximo da função f(x) = −x² + 6x − 5 é:",
+      "alternativas": [
+        "A) 5",
+        "B) 6",
+        "C) 3",
+        "D) 1",
+        "E) 4"
+      ],
+      "gabarito": "E",
+      "comentario": "Como a = −1 < 0, há máximo no vértice, com xv = 3. f(3) = −9 + 18 − 5 = 4. A alternativa A é o módulo do termo independente, que não corresponde ao máximo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma função afim f satisfaz f(1) = 3 e f(3) = 7. O valor de f(5) é:",
+      "alternativas": [
+        "A) 11",
+        "B) 9",
+        "C) 13",
+        "D) 10",
+        "E) 7"
+      ],
+      "gabarito": "A",
+      "comentario": "A variação é de 4 em 2 unidades, logo a = 2, e b = 1. Então f(x) = 2x + 1 e f(5) = 11. A alternativa C não corresponde à função que satisfaz as duas condições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O conjunto solução da inequação (x − 1)(x + 2) > 0 é:",
+      "alternativas": [
+        "A) −2 < x < 1",
+        "B) x < −2 ou x > 1",
+        "C) x > −2",
+        "D) −1 < x < 2",
+        "E) x ≥ 1"
+      ],
+      "gabarito": "B",
+      "comentario": "As raízes são −2 e 1, e a parábola tem a > 0, logo o produto é positivo fora das raízes. A alternativa A é o intervalo onde o produto é negativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O conjunto solução da inequação 3x − 2 ≥ x + 4 é:",
+      "alternativas": [
+        "A) x ≥ 2",
+        "B) x > 3",
+        "C) x ≥ 3",
+        "D) x ≤ 3",
+        "E) x ≥ 6"
+      ],
+      "gabarito": "C",
+      "comentario": "2x ≥ 6, logo x ≥ 3. Como a desigualdade não é estrita, o 3 entra na solução. A alternativa B exclui o extremo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para que o sistema x + ky = 3 e 2x + 4y = 6 seja possível e indeterminado, o valor de k deve ser:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) −2",
+        "D) 2",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "A segunda equação é 2(x + 2y = 3). Para que as equações sejam proporcionais, k = 2. A alternativa E não torna as equações proporcionais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Seja f(x) = 2x + 3. O valor de f(f(1)) é:",
+      "alternativas": [
+        "A) 5",
+        "B) 8",
+        "C) 9",
+        "D) 11",
+        "E) 13"
+      ],
+      "gabarito": "E",
+      "comentario": "f(1) = 5 e f(5) = 13. A alternativa D é f(4), o que não corresponde ao cálculo pedido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. Toda função afim com coeficiente angular negativo é decrescente. II. A parábola de f(x) = x² − 1 tem concavidade para baixo. III. A função f(x) = x² é injetora em ℝ. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) I e III estão corretas.",
+        "D) II e III estão corretas.",
+        "E) I, II e III estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "I é verdadeira. II é falsa, pois a = 1 > 0 e a concavidade é para cima. III é falsa, pois f(−1) = f(1) = 1. Apenas I está correta. A alternativa C inclui a falsa III."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma loja, 2 canetas e 3 lápis custam R$ 13,00. Uma caneta e 2 lápis custam R$ 7,50. O preço de uma caneta somado ao de um lápis é:",
+      "alternativas": [
+        "A) R$ 5,00",
+        "B) R$ 5,50",
+        "C) R$ 6,00",
+        "D) R$ 4,50",
+        "E) R$ 7,00"
+      ],
+      "gabarito": "B",
+      "comentario": "Sejam c e l os preços: 2c + 3l = 13 e c + 2l = 7,5. Resolvendo, c = 3,50 e l = 2,00, logo c + l = 5,50. Confere: 7 + 6 = 13 e 3,5 + 4 = 7,5."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

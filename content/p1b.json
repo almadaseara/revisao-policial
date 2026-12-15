@@ -1,0 +1,640 @@
+{
+  "id": "p1b",
+  "titulo": "Conceito e fontes do Direito Penal",
+  "resumo": [
+    {
+      "titulo": "A. Conceito e função do Direito Penal",
+      "texto": [
+        "O Direito Penal é o ramo do **Direito Público** que seleciona os bens jurídicos mais importantes para a sociedade, descreve as condutas que os ofendem como **infrações penais** e comina a elas uma **sanção** (pena ou medida de segurança). Além disso, traz as regras gerais e complementares para aplicar essas sanções de modo justo (Parte Geral do CP).",
+        "A palavra-chave é **seleção**: o legislador não pune tudo, escolhe os comportamentos mais graves e os bens mais valiosos (vida, liberdade, patrimônio, dignidade sexual, administração pública). Por isso se diz que o Direito Penal tem função de **proteção de bens jurídicos** e que é a **última** forma de controle social, só usada quando os outros ramos não bastam (subsidiariedade e fragmentariedade, vistas em p1a).",
+        "É ramo de Direito **Público** porque a relação jurídica é entre o Estado (titular do poder de punir) e o autor do fato. Mesmo nos crimes de ação penal privada, o Estado continua sendo o titular do direito de punir; o particular apenas recebe legitimidade para provocar a ação."
+      ],
+      "itens": [
+        "O Direito Penal é ramo do Direito [[Público]].",
+        "Função central: selecionar e proteger os [[bens jurídicos]] mais importantes.",
+        "A consequência do crime é a [[pena]] (ou a medida de segurança, para o inimputável ou semi-imputável).",
+        "O Estado é sempre o titular do [[jus puniendi]], inclusive na ação penal privada.",
+        "O Direito Penal cuida do que é crime e da pena; o [[Processo Penal]] cuida de como se apura e se aplica."
+      ],
+      "exemplo": "A vida é um bem jurídico de altíssima relevância: o CP descreve o homicídio (art. 121) e comina pena de reclusão. Já a dívida de aluguel não paga, em regra, é resolvida pelo Direito Civil, sem pena de prisão.",
+      "atencao": "Cuidado com a pegadinha de dizer que o Direito Penal é ramo do Direito Privado ou que a ação penal privada transfere o direito de punir à vítima. A vítima só tem a legitimidade para a ação; punir é sempre do Estado."
+    },
+    {
+      "titulo": "B. Direito Penal objetivo e subjetivo; do fato e do autor",
+      "texto": [
+        "**Direito Penal objetivo** é o conjunto de normas penais em vigor (leis que definem crimes, penas e regras gerais). **Direito Penal subjetivo** é o direito de punir do Estado, o **jus puniendi**, que surge concretamente com a prática da infração e é exercido por meio do processo penal.",
+        "Outra distinção importante: o Brasil adota o **Direito Penal do fato**: só se pune o que a pessoa **fez** (a conduta ofensiva a um bem jurídico), nunca o que ela **é** (modo de vida, aparência, origem). O **Direito Penal do autor** (punir a personalidade, a periculosidade abstrata) é incompatível com a Constituição.",
+        "A doutrina fala ainda em **velocidades** do Direito Penal (Silva Sánchez): 1ª velocidade, pena de prisão com todas as garantias processuais; 2ª velocidade, penas alternativas (restritivas de direitos, multa) com garantias flexibilizadas; 3ª velocidade, pena de prisão com garantias reduzidas, associada ao chamado **Direito Penal do inimigo** (Jakobs)."
+      ],
+      "itens": [
+        "Direito Penal objetivo = [[conjunto de normas]]; subjetivo = direito de punir do Estado.",
+        "O Brasil adota o Direito Penal do [[fato]], e não o do autor.",
+        "1ª velocidade: [[prisão]] com todas as garantias; 2ª: penas alternativas e garantias flexibilizadas.",
+        "3ª velocidade: prisão com garantias [[reduzidas]] (Direito Penal do inimigo, de Jakobs).",
+        "Punir alguém por ser quem é, e não pelo que fez, caracteriza Direito Penal do [[autor]]."
+      ],
+      "exemplo": "A antiga contravenção de “vadiagem” punia um estilo de vida e não um fato lesivo. É exemplo típico de tendência de Direito Penal do autor, hoje criticada como incompatível com o sistema constitucional.",
+      "atencao": "Quando a questão mencionar “velocidades”, relacione: quanto maior a velocidade, menor a garantia. A 3ª (inimigo) é a mais gravosa e a mais criticada."
+    },
+    {
+      "titulo": "C. Fontes do Direito Penal: material e formal",
+      "texto": [
+        "Fonte é a origem da norma. A **fonte material** (substancial ou de produção) responde à pergunta “quem cria o Direito Penal?”. A **fonte formal** (cognitiva ou de conhecimento) responde “por que meio a norma se apresenta?”.",
+        "No Brasil a fonte material é a **União**: compete **privativamente** a ela legislar sobre direito penal (CF, art. 22, I). Os Estados só podem legislar sobre **questões específicas** de direito penal se uma **lei complementar** federal os autorizar (CF, art. 22, parágrafo único), e ainda assim de interesse estritamente local. **Municípios** não legislam sobre matéria penal.",
+        "A fonte formal se divide em **imediata** (cria o direito de forma direta) e **mediata** (ajuda a formar e interpretar, de modo periférico). A única fonte formal imediata do Direito Penal brasileiro é a **lei** em sentido estrito, de origem do Poder Legislativo federal."
+      ],
+      "lei": "CF, art. 22. Compete privativamente à União legislar sobre:\nI - direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho;\nParágrafo único. Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.",
+      "itens": [
+        "Fonte material (de produção) = quem cria a norma: a [[União]].",
+        "Fonte formal (cognitiva) = o meio pelo qual a norma se [[exterioriza]].",
+        "Estados só legislam sobre questão penal específica se houver [[lei complementar]] autorizando.",
+        "Municípios [[não]] têm competência para legislar sobre Direito Penal.",
+        "Única fonte formal imediata: a [[lei]] em sentido estrito."
+      ],
+      "exemplo": "Um Estado edita lei estadual criando o crime de “pichação em prédio público estadual”. A lei é inconstitucional: a competência penal é da União, e não houve lei complementar autorizando o Estado.",
+      "atencao": "A pegadinha clássica troca “União” por “Estados e União concorrentemente”. Direito penal é competência **privativa** da União; a concorrente envolve, por exemplo, direito penitenciário (CF, art. 24, I)."
+    },
+    {
+      "titulo": "D. A lei como fonte formal imediata: o que pode e o que não pode criar crime",
+      "texto": [
+        "Lei em sentido estrito é o ato do Poder Legislativo federal produzido pelo processo legislativo. Pela doutrina, a lei **ordinária** é a espécie típica para criar crimes e penas. Já a **medida provisória** é vedada em matéria de direito penal pela CF (art. 62, §1º, I, b). O tema da MP **favorável ao réu** tem divergência, e prevalece no STF a possibilidade quando beneficia (ex.: descriminalização), situação que será aprofundada em p1d.",
+        "A **lei delegada** também não serve: a CF veda delegação sobre direitos individuais (art. 68, §1º, II), e o direito de liberdade é atingido por qualquer pena privativa. **Decretos, portarias, resoluções, instruções normativas e atos administrativos** em geral não criam crime nem pena. Eles só aparecem como **complemento** de uma lei já existente, nas **normas penais em branco**.",
+        "Um tratado internacional, sozinho, também não cria tipo penal para uso interno: é preciso lei interna que descreva o crime e a pena. Tratados de direitos humanos, porém, funcionam como **limite** ao poder punitivo e como parâmetro de interpretação."
+      ],
+      "lei": "CF, art. 62, §1º. É vedada a edição de medidas provisórias sobre matéria:\nI - relativa a:\nb) direito penal, processual penal e processual civil;\n\nCF, art. 68, §1º. Não serão objeto de delegação [...] a legislação sobre:\nII - nacionalidade, cidadania, direitos individuais, políticos e eleitorais;",
+      "itens": [
+        "Para a doutrina, a lei [[ordinária]] é a fonte típica de crimes e penas.",
+        "A CF veda medida provisória sobre [[direito penal]] (art. 62, §1º, I, b).",
+        "A lei delegada não pode tratar de [[direitos individuais]] (art. 68, §1º, II).",
+        "Decreto, portaria e resolução não criam crime; apenas [[complementam]] lei que já o criou.",
+        "Tratado internacional sozinho não cria tipo penal interno: exige [[lei]]."
+      ],
+      "exemplo": "A lista de drogas proibidas está numa portaria da autoridade sanitária. Isso é válido porque a Lei 11.343/2006 já criou o crime e remeteu ao ato infralegal só a definição das substâncias (norma penal em branco).",
+      "atencao": "Não responda que “decreto pode criar crime se o Presidente regulamentar lei”. Regulamento só detalha o que a lei já previu; não cria tipo nem pena."
+    },
+    {
+      "titulo": "E. Fontes formais mediatas: costumes, princípios gerais, doutrina e jurisprudência",
+      "texto": [
+        "As fontes mediatas (secundárias ou indiretas) **não criam crimes nem penas**. Elas ajudam a entender, integrar e aplicar a lei. As principais são os **costumes**, os **princípios gerais do Direito**, a **doutrina** e a **jurisprudência**, além dos atos administrativos quando complementam normas em branco.",
+        "O **costume** é prática reiterada e socialmente aceita. Pode **interpretar** elementos de um tipo (ex.: o que é “repouso noturno” no furto, ou “ato obsceno”), mas jamais **cria** crime e jamais **revoga** lei penal. O desuso não derroga a lei, de modo que a antiga contravenção do jogo do bicho continua em vigor mesmo que socialmente tolerada, até que outra lei a revogue.",
+        "**Princípios gerais do Direito** servem de base e de limite ao legislador e ao intérprete (por exemplo, o princípio de que ninguém se beneficia da própria torpeza). **Doutrina** (lições dos juristas) é fonte de interpretação, sem força vinculante. **Jurisprudência** é o conjunto de decisões reiteradas dos tribunais: orienta, mas em regra não vincula, salvo nos casos de efeito vinculante (súmulas vinculantes do STF e controle concentrado), tema em que há discussão doutrinária se seriam fonte imediata ou apenas mediata; em prova, siga o enunciado."
+      ],
+      "itens": [
+        "Fontes mediatas: [[costumes]], princípios gerais do Direito, doutrina e jurisprudência.",
+        "O costume pode [[interpretar]] um tipo, mas não cria crime nem revoga lei.",
+        "O desuso [[não revoga]] lei penal: só outra lei revoga (ou declara-se inconstitucional).",
+        "Doutrina e jurisprudência [[orientam]] a aplicação da norma, sem criar delito.",
+        "Princípios gerais do Direito são fonte formal [[mediata]]."
+      ],
+      "exemplo": "A prática socialmente difundida de “desconto por pagamento em dinheiro” não torna lícita uma conduta definida como crime. E uma expressão como “repouso noturno”, sem definição legal exata, é preenchida pelo costume local.",
+      "atencao": "Quando a questão disser que “o costume pode revogar lei penal” ou “criar crime”, está errada. O costume apenas auxilia a interpretação (segundo a lei, ou praeter legem); contra a lei não vale."
+    },
+    {
+      "titulo": "F. Esquema final de fontes e competências conexas",
+      "texto": [
+        "Monte o esquema na cabeça: **fonte material** = União (CF, art. 22, I; Estados só por LC e em questões específicas). **Fonte formal imediata** = lei. **Fontes formais mediatas** = costumes, princípios gerais do Direito (e, no ensino tradicional, doutrina e jurisprudência).",
+        "Há outras competências relacionadas que não se confundem com o Direito Penal propriamente dito. **Processo penal** também é privativo da União (art. 22, I). Já **direito penitenciário** é de competência **concorrente** (União, Estados e DF, CF, art. 24, I), e a criação de **juizados especiais** e procedimentos em matéria processual segue regras do art. 24. Os Estados também organizam sua **Justiça** e suas **polícias**, sem criar crimes.",
+        "Na hora da prova, associe pergunta e resposta: “Quem cria crime?” a União por lei federal; “Por qual instrumento?” a lei ordinária (nunca MP, decreto ou portaria); “O que ajuda a interpretar?” costumes, doutrina, jurisprudência e princípios gerais."
+      ],
+      "itens": [
+        "Quem cria crime: a [[União]], por lei federal.",
+        "Direito penitenciário: competência [[concorrente]] (CF, art. 24, I).",
+        "Processo penal: competência [[privativa]] da União.",
+        "Fontes mediatas só [[auxiliam]]; a imediata [[cria]].",
+        "Estados e Municípios [[não]] criam crimes."
+      ],
+      "juris": [
+        {
+          "t": "STF, ADO 26 e MI 4.733 (Plenário, 13/06/2019): reconhecida a omissão legislativa, a homofobia e a transfobia foram enquadradas, até lei do Congresso, nos tipos da Lei 7.716/89 (racismo). A decisão é debatida por tocar a reserva legal.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search?base=acordaos&queryString=ADO%2026",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Direito penitenciário (regime de presídios, por exemplo) pode ser legislado também pelos Estados. Já definir crime ou pena de prisão é só da União."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Fontes do Direito Penal em um olhar",
+      "cor": "azul",
+      "linhas": [
+        "Material (de produção): quem cria a norma, a União.",
+        "Formal (cognitiva): como a norma aparece.",
+        "Formal imediata: a lei (única).",
+        "Formal mediata: costumes e princípios gerais do Direito.",
+        "Doutrina e jurisprudência: orientam a interpretação."
+      ],
+      "caiEmProva": "Fonte material é quem cria (União); fonte formal é o meio, e a imediata é só a lei."
+    },
+    {
+      "titulo": "Competência legislativa conexa",
+      "cor": "verde",
+      "linhas": [
+        "Direito penal: privativa da União (CF, art. 22, I).",
+        "Processo penal: privativa da União.",
+        "Estados: só com LC e em questão específica (art. 22, parágrafo único).",
+        "Direito penitenciário: concorrente (art. 24, I).",
+        "Municípios: não legislam sobre matéria penal."
+      ],
+      "caiEmProva": "Crime e pena são da União; direito penitenciário é concorrente."
+    },
+    {
+      "titulo": "Instrumentos normativos x criar crime",
+      "cor": "vermelho",
+      "linhas": [
+        "Lei ordinária federal: pode.",
+        "Medida provisória: vedada (art. 62, §1º, I, b).",
+        "Lei delegada: não (direitos individuais, art. 68, §1º, II).",
+        "Decreto, portaria, resolução: não criam, só complementam norma em branco.",
+        "Tratado: precisa de lei interna que tipifique."
+      ],
+      "caiEmProva": "Só lei em sentido estrito cria crime; ato infralegal só complementa."
+    },
+    {
+      "titulo": "Costume: o que pode e o que não pode",
+      "cor": "laranja",
+      "linhas": [
+        "Pode interpretar elementos do tipo (repouso noturno, ato obsceno).",
+        "Não cria crime.",
+        "Não revoga lei penal (desuso não derroga).",
+        "É fonte formal mediata."
+      ],
+      "caiEmProva": "Costume ajuda a interpretar, mas não cria crime nem revoga lei."
+    },
+    {
+      "titulo": "Direito Penal objetivo x subjetivo",
+      "cor": "roxo",
+      "linhas": [
+        "Objetivo: conjunto de normas penais vigentes.",
+        "Subjetivo: jus puniendi, direito de punir do Estado.",
+        "Titular do jus puniendi: sempre o Estado.",
+        "Na ação penal privada: só a legitimidade para agir é do particular."
+      ],
+      "caiEmProva": "Subjetivo é o direito de punir, que pertence ao Estado, mesmo na ação privada."
+    },
+    {
+      "titulo": "Direito Penal do fato x do autor",
+      "cor": "azul",
+      "linhas": [
+        "Do fato: pune a conduta realizada (adotado no Brasil).",
+        "Do autor: pune a personalidade, o estilo de vida ou a periculosidade (rejeitado).",
+        "Base constitucional: legalidade e lesividade.",
+        "Reflete na culpabilidade pelo fato e na individualização da pena."
+      ],
+      "caiEmProva": "O Brasil adota o Direito Penal do fato, não do autor."
+    },
+    {
+      "titulo": "Velocidades do Direito Penal",
+      "cor": "laranja",
+      "linhas": [
+        "1ª: prisão, com todas as garantias.",
+        "2ª: penas alternativas, garantias flexibilizadas.",
+        "3ª: prisão, garantias reduzidas (inimigo, Jakobs).",
+        "Autor da teoria: Silva Sánchez."
+      ],
+      "caiEmProva": "A 3ª velocidade soma prisão com garantias reduzidas (Direito Penal do inimigo)."
+    },
+    {
+      "titulo": "Conceito: palavras-chave para marcar",
+      "cor": "verde",
+      "linhas": [
+        "Ramo do Direito Público.",
+        "Seleciona bens jurídicos mais importantes.",
+        "Descreve condutas como infração penal.",
+        "Comina pena (ou medida de segurança).",
+        "Estabelece regras gerais para aplicar as sanções."
+      ],
+      "caiEmProva": "Conceito de Direito Penal: seleção de bens jurídicos, tipificação de condutas e cominação de sanções."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Competência para legislar sobre Direito Penal",
+      "banca": "Ambas",
+      "como": "Dizem que é concorrente ou dos Estados. Correto: privativa da União (CF, art. 22, I); Estados só por LC e em questões específicas."
+    },
+    {
+      "ponto": "Estados e lei complementar",
+      "banca": "Cebraspe",
+      "como": "Cobra a exceção do parágrafo único do art. 22: LC pode autorizar Estados a legislar sobre questões específicas. A pegadinha é falar em lei ordinária ou ampla autorização."
+    },
+    {
+      "ponto": "Única fonte formal imediata",
+      "banca": "Ambas",
+      "como": "A resposta é a lei (em sentido estrito). A banca lista costume, jurisprudência ou doutrina como imediatas para derrubar o candidato."
+    },
+    {
+      "ponto": "Fonte material x formal",
+      "banca": "AOCP",
+      "como": "Pergunta o que é fonte material (quem cria, a União) e formal (como se manifesta). Cuidado com a troca de definições."
+    },
+    {
+      "ponto": "Costumes e revogação de lei penal",
+      "banca": "Cebraspe",
+      "como": "Afirma que o costume pode revogar ou criar crime. Errado: é fonte mediata, auxilia a interpretação, e o desuso não revoga."
+    },
+    {
+      "ponto": "Decreto ou portaria criando crime",
+      "banca": "Ambas",
+      "como": "Dizem que o ato administrativo pode definir crime. Errado; só complementa norma penal em branco já prevista em lei."
+    },
+    {
+      "ponto": "Medida provisória em matéria penal",
+      "banca": "Ambas",
+      "como": "Veda a CF (art. 62, §1º, I, b). Cebraspe pode cobrar a exceção admitida pelo STF para MP benéfica ao réu."
+    },
+    {
+      "ponto": "Direito Penal do fato x do autor",
+      "banca": "Cebraspe",
+      "como": "Assertiva que pune pelo modo de vida ou pela personalidade é Direito Penal do autor, vedado. O Brasil adota o do fato."
+    },
+    {
+      "ponto": "Direito Penal objetivo e subjetivo",
+      "banca": "AOCP",
+      "como": "Pede a definição: objetivo = normas; subjetivo = jus puniendi. Armadilha: dizer que o subjetivo pertence à vítima na ação privada."
+    },
+    {
+      "ponto": "Velocidades do Direito Penal",
+      "banca": "Cebraspe",
+      "como": "Relaciona a 3ª velocidade ao Direito Penal do inimigo e a prisão com garantias reduzidas. Inverte a ordem ou atribui a 2ª ao inimigo."
+    },
+    {
+      "ponto": "Natureza pública do Direito Penal",
+      "banca": "AOCP",
+      "como": "Conceito: ramo do Direito Público. Substitui por Direito Privado ou Misto."
+    },
+    {
+      "ponto": "Tratado internacional e criação de crime",
+      "banca": "Ambas",
+      "como": "Afirma que tratado ratificado já cria tipo penal. É preciso lei interna que descreva a conduta e a pena."
+    },
+    {
+      "ponto": "Direito penitenciário e competência",
+      "banca": "AOCP",
+      "como": "Troca a competência privativa (penal) pela concorrente (penitenciário). Memorize as duas."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quem é a fonte material do Direito Penal brasileiro?",
+      "v": "A União (CF, art. 22, I)."
+    },
+    {
+      "f": "Um Estado pode legislar sobre Direito Penal?",
+      "v": "Somente se lei complementar federal autorizar, em questões específicas (art. 22, parágrafo único)."
+    },
+    {
+      "f": "O Município pode criar crime?",
+      "v": "Não. Não tem competência para matéria penal."
+    },
+    {
+      "f": "Qual a única fonte formal imediata do Direito Penal?",
+      "v": "A lei em sentido estrito."
+    },
+    {
+      "f": "Fonte material × fonte formal.",
+      "v": "Material: quem produz a norma (União). Formal: o meio pelo qual ela se manifesta (lei, costume etc.)."
+    },
+    {
+      "f": "Fontes formais mediatas.",
+      "v": "Costumes, princípios gerais do Direito (e, no ensino tradicional, doutrina e jurisprudência), que auxiliam, mas não criam crime."
+    },
+    {
+      "f": "O costume pode revogar uma lei penal em desuso?",
+      "v": "Não. Só outra lei revoga; desuso não derroga."
+    },
+    {
+      "f": "O costume pode criar crime?",
+      "v": "Não. Pode apenas interpretar elementos do tipo."
+    },
+    {
+      "f": "Exemplo de costume que interpreta o tipo.",
+      "v": "A definição de “repouso noturno” (furto) ou de “ato obsceno”."
+    },
+    {
+      "f": "A MP pode criar crime?",
+      "v": "Não: art. 62, §1º, I, b da CF veda MP sobre direito penal. O STF admite MP que beneficie o réu."
+    },
+    {
+      "f": "CF, art. 62, §1º, I, b: é vedada MP sobre ______, ______ e processual civil.",
+      "v": "direito penal, processual penal"
+    },
+    {
+      "f": "Lei delegada pode tratar de direito penal?",
+      "v": "Não: a CF veda delegação sobre direitos individuais (art. 68, §1º, II)."
+    },
+    {
+      "f": "Uma portaria da autoridade sanitária lista as drogas. Isso é crime criado por portaria?",
+      "v": "Não. O crime está na Lei 11.343/2006; a portaria só complementa (norma penal em branco)."
+    },
+    {
+      "f": "O tratado internacional ratificado cria tipo penal sozinho?",
+      "v": "Não. Precisa de lei interna que descreva a conduta e a pena."
+    },
+    {
+      "f": "Direito Penal objetivo × subjetivo.",
+      "v": "Objetivo: conjunto de normas. Subjetivo: jus puniendi, o direito de punir do Estado."
+    },
+    {
+      "f": "Na ação penal privada, o direito de punir passa à vítima?",
+      "v": "Não. O Estado permanece titular do jus puniendi; a vítima só tem legitimidade para agir."
+    },
+    {
+      "f": "Direito Penal é ramo do Direito Público ou Privado?",
+      "v": "Público."
+    },
+    {
+      "f": "Conceito de Direito Penal em uma frase.",
+      "v": "Ramo do Direito Público que seleciona os bens jurídicos mais importantes, define como infração as condutas que os ofendem e comina sanções."
+    },
+    {
+      "f": "Pune-se alguém pela sua periculosidade abstrata, sem fato lesivo. Que modelo é esse?",
+      "v": "Direito Penal do autor, vedado. O Brasil adota o Direito Penal do fato."
+    },
+    {
+      "f": "1ª velocidade do Direito Penal.",
+      "v": "Pena de prisão com todas as garantias penais e processuais."
+    },
+    {
+      "f": "2ª velocidade do Direito Penal.",
+      "v": "Penas alternativas (não privativas de liberdade) com flexibilização de garantias."
+    },
+    {
+      "f": "3ª velocidade do Direito Penal.",
+      "v": "Pena de prisão com garantias reduzidas: Direito Penal do inimigo (Jakobs)."
+    },
+    {
+      "f": "Quem formulou a teoria das velocidades?",
+      "v": "Silva Sánchez."
+    },
+    {
+      "f": "Direito penitenciário: competência privativa ou concorrente?",
+      "v": "Concorrente entre União, Estados e DF (CF, art. 24, I)."
+    },
+    {
+      "f": "Processo penal: competência de quem?",
+      "v": "Privativa da União (CF, art. 22, I)."
+    },
+    {
+      "f": "CF, art. 22, parágrafo único: ______ poderá autorizar os Estados a legislar sobre ______ das matérias do artigo.",
+      "v": "lei complementar · questões específicas"
+    },
+    {
+      "f": "Resolução do CNJ define novo crime. Vale?",
+      "v": "Não. Resolução é ato infralegal e não cria crime nem pena."
+    },
+    {
+      "f": "A doutrina pode criar crime?",
+      "v": "Não. É fonte de interpretação, sem força normativa para tipificar condutas."
+    },
+    {
+      "f": "O que significa selecionar bens jurídicos?",
+      "v": "Escolher, entre todos os valores sociais, os mais importantes para receber a proteção penal, por meio de tipos e sanções."
+    },
+    {
+      "f": "Quando a banca diz “lei em sentido estrito” como fonte imediata, que espécie a doutrina cita como típica?",
+      "v": "A lei ordinária, de origem do Poder Legislativo federal."
+    },
+    {
+      "f": "O Estado edita lei estadual definindo contravenção própria. Constitucional?",
+      "v": "Não, salvo LC federal autorizando questão específica de interesse local. Regra: competência da União."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A competência para legislar sobre direito penal é privativa da União, mas lei complementar pode autorizar os Estados a legislar sobre questões específicas dessa matéria.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 22, I e parágrafo único da CF. A regra é a competência privativa da União; a exceção depende de lei complementar e de questão específica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em razão da autonomia federativa, a Assembleia Legislativa de um Estado pode, por lei ordinária estadual, criar novo tipo penal de interesse local.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Não pode. Penal é matéria privativa da União. Os Estados só legislam sobre questões específicas se uma lei complementar federal os autorizar (art. 22, parágrafo único)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No Direito Penal brasileiro, a única fonte formal imediata é a lei em sentido estrito; os costumes e os princípios gerais do Direito são fontes mediatas, que auxiliam a interpretação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Conforme a classificação tradicional. Só a lei cria crime e pena. Costumes e princípios gerais ajudam a formar e interpretar o Direito, sem criar tipos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se um costume local tolera determinada conduta definida como crime há décadas, a lei penal que a proíbe considera-se revogada pelo desuso.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O desuso não revoga lei penal. A revogação só ocorre por outra lei (ou por inconstitucionalidade). O costume não é fonte capaz de derrogar a norma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A portaria de uma agência reguladora que relaciona as substâncias consideradas drogas cria o crime de tráfico, razão pela qual há violação à reserva legal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O crime é criado pela Lei 11.343/2006. A portaria apenas complementa o conteúdo do tipo (norma penal em branco), o que não viola a legalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo a CF, é vedada a edição de medida provisória sobre direito penal; por isso, ainda que convertida em lei, a MP que cria crime padece de vício, sendo o STF, porém, mais flexível quando a MP beneficia o réu.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 62, §1º, I, b veda MP em direito penal. O entendimento majoritário do STF admite, por exceção, a MP favorável ao réu. A assertiva traz a regra e a exceção corretamente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O Direito Penal é ramo do Direito Público, e, nos crimes de ação penal privada, o direito de punir passa a ser titularizado pela vítima.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O primeiro trecho está certo. O segundo, errado: o jus puniendi é sempre do Estado; na ação privada o ofendido só tem legitimidade para propor a ação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Direito Penal objetivo é o conjunto de normas penais vigentes; direito penal subjetivo é o direito de punir do Estado, exercido diante da prática de uma infração.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Definição correta de ambos. O objetivo é o conjunto de normas; o subjetivo é o jus puniendi."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pune-se um indivíduo em razão de seu estilo de vida considerado perigoso, ainda que não tenha praticado nenhum fato que lese bem jurídico de terceiro. Esse modelo é compatível com o Direito Penal do fato, adotado no Brasil.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Punir pelo modo de ser, e não pelo fato, é Direito Penal do autor, incompatível com o sistema constitucional. O Brasil adota o Direito Penal do fato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um tratado internacional de que o Brasil é parte, mesmo depois de ratificado, não é suficiente, por si só, para criar crime no ordenamento interno, sendo necessária lei que descreva a conduta e comine a pena.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Pela legalidade, a criação de crimes depende de lei em sentido estrito. O tratado pode obrigar o Estado a criminalizar, mas a tipificação interna exige lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quanto às velocidades do Direito Penal, a terceira velocidade caracteriza-se pela imposição de pena de prisão com garantias penais e processuais reduzidas, associada ao chamado Direito Penal do inimigo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a classificação de Silva Sánchez: 1ª, prisão com garantias; 2ª, penas alternativas com garantias flexibilizadas; 3ª, prisão com garantias reduzidas (Jakobs)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em razão de a competência para legislar sobre direito penitenciário ser privativa da União, os Estados não podem editar normas sobre o assunto.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Direito penitenciário é de competência concorrente (CF, art. 24, I). Privativa da União é a matéria penal e processual (art. 22, I)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lei delegada pode ser utilizada para criar novos crimes, desde que o Congresso Nacional fixe os limites da delegação por resolução.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A CF veda delegação sobre direitos individuais (art. 68, §1º, II). Como a pena restringe direitos, a lei delegada não pode criar crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O costume, embora não possa criar crime, pode auxiliar o intérprete a delimitar o sentido de elementos do tipo penal, como o conceito de repouso noturno no crime de furto.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O costume é fonte mediata. Preenche o sentido de elementos normativos, mas não cria nem revoga crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma resolução de conselho profissional que descreva a conduta de exercer ilegalmente a atividade e comine pena de detenção cria crime válido, por ser fonte formal imediata do Direito Penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Resolução é ato infralegal, sem poder de criar crime ou pena. A única fonte formal imediata é a lei em sentido estrito."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "No tocante às fontes do Direito Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A fonte material do Direito Penal é o costume, pois a sociedade define o que é crime.",
+        "B) A fonte formal imediata do Direito Penal é a lei em sentido estrito.",
+        "C) A jurisprudência é fonte formal imediata, pois cria tipos penais incriminadores.",
+        "D) Os Estados detêm competência concorrente com a União para legislar sobre Direito Penal.",
+        "E) O costume revoga a lei penal que caiu em desuso."
+      ],
+      "gabarito": "B",
+      "comentario": "A lei em sentido estrito é a única fonte formal imediata. A) a fonte material é o órgão produtor (a União). C) jurisprudência não cria tipo. D) a competência penal é privativa da União. E) o desuso não revoga lei penal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a competência legislativa em matéria penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Compete privativamente à União, podendo lei complementar autorizar os Estados a legislar sobre questões específicas.",
+        "B) Compete concorrentemente à União e aos Estados, cabendo à União editar normas gerais.",
+        "C) Compete aos Municípios, em matéria de interesse local.",
+        "D) Compete aos Estados, que podem criar contravenções por lei ordinária.",
+        "E) Compete ao Poder Executivo, mediante decreto autônomo."
+      ],
+      "gabarito": "A",
+      "comentario": "É o art. 22, I e parágrafo único da CF. B) a concorrência existe para direito penitenciário, não para penal. C) Município não legisla sobre matéria penal. D) exigiria LC federal. E) Decreto não cria crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O Direito Penal pode ser conceituado como o ramo do Direito Público que",
+      "alternativas": [
+        "A) regula as relações patrimoniais entre particulares, impondo indenização.",
+        "B) seleciona os bens jurídicos mais importantes, descreve condutas ofensivas a eles como infrações e comina sanções.",
+        "C) disciplina exclusivamente o processo de apuração dos delitos.",
+        "D) trata das relações entre os Poderes da República.",
+        "E) pune a personalidade perigosa do agente, independentemente do fato."
+      ],
+      "gabarito": "B",
+      "comentario": "É o conceito tradicional. A) é Direito Civil. C) é Processo Penal. D) é Direito Constitucional. E) descreve Direito Penal do autor, vedado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação às fontes mediatas do Direito Penal, é correto afirmar que",
+      "alternativas": [
+        "A) criam crimes quando há costume reiterado.",
+        "B) incluem os costumes e os princípios gerais do Direito, que auxiliam a interpretação sem criar crime.",
+        "C) substituem a lei quando esta é omissa.",
+        "D) são apenas os decretos presidenciais.",
+        "E) incluem as medidas provisórias que criam crimes."
+      ],
+      "gabarito": "B",
+      "comentario": "Fontes mediatas auxiliam, não criam. A) costume não cria crime. C) não substituem a lei, por força da legalidade. D) decreto não é fonte penal criadora. E) MP é vedada em matéria penal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A teoria das “velocidades” do Direito Penal descreve que a 3ª velocidade é aquela em que há",
+      "alternativas": [
+        "A) penas alternativas com garantias flexibilizadas.",
+        "B) pena de prisão com todas as garantias do processo penal.",
+        "C) pena de prisão com garantias reduzidas, associada ao Direito Penal do inimigo.",
+        "D) ausência total de pena.",
+        "E) apenas sanções administrativas."
+      ],
+      "gabarito": "C",
+      "comentario": "A 3ª velocidade combina prisão e garantias reduzidas (Jakobs). A) descreve a 2ª velocidade. B) é a 1ª. D) e E) não correspondem à teoria."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao Direito Penal objetivo e subjetivo, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O Direito Penal subjetivo é o conjunto de normas penais.",
+        "B) O Direito Penal objetivo é o direito de punir do Estado.",
+        "C) O jus puniendi pertence ao Estado, mesmo nos crimes de ação penal privada.",
+        "D) Na ação privada, o jus puniendi passa à vítima.",
+        "E) O Direito Penal subjetivo é fonte formal mediata."
+      ],
+      "gabarito": "C",
+      "comentario": "O direito de punir sempre pertence ao Estado. A) e B) inverteram os conceitos. D) a vítima só tem legitimidade para agir. E) não é fonte."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que NÃO integra o rol de instrumentos que podem, por si sós, criar crimes e penas no Brasil.",
+      "alternativas": [
+        "A) Lei ordinária federal.",
+        "B) Medida provisória.",
+        "C) Decreto presidencial.",
+        "D) Portaria ministerial.",
+        "E) Todas as alternativas B, C e D."
+      ],
+      "gabarito": "E",
+      "comentario": "Somente a lei em sentido estrito cria crime e pena (a doutrina destaca a ordinária). Medida provisória, decreto e portaria não criam; portaria apenas complementa norma penal em branco. A) está no rol."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "É exemplo de aplicação do costume como fonte mediata, auxiliando o intérprete,",
+      "alternativas": [
+        "A) criar o crime de furto de energia por desuso.",
+        "B) definir o sentido de “repouso noturno” em tipo penal que o utiliza.",
+        "C) revogar a contravenção do jogo do bicho por tolerância social.",
+        "D) fixar a pena do homicídio simples.",
+        "E) autorizar o confisco de bens sem previsão legal."
+      ],
+      "gabarito": "B",
+      "comentario": "O costume preenche o sentido de elementos normativos do tipo. A) e C) o costume não cria nem revoga. D) e E) pena e confisco exigem lei."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

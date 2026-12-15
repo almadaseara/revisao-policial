@@ -1,0 +1,756 @@
+{
+  "id": "c2d",
+  "titulo": "Ofendido e prova testemunhal",
+  "resumo": [
+    {
+      "titulo": "A. Ofendido: quem é e por que não é testemunha",
+      "texto": [
+        "O ofendido é o titular do direito violado, ou seja, a vítima do crime. Ele participa do fato como sujeito passivo, e por isso toma partido na causa.",
+        "A testemunha é terceiro desinteressado e deve ser imparcial. Essa diferença explica boa parte das regras: o ofendido não presta compromisso de dizer a verdade, e não responde por falso testemunho se mentir, porque o art. 342 do CP alcança testemunha, perito e outros sujeitos da prova.",
+        "Se o ofendido inventar uma acusação contra alguém, a conduta pode configurar denunciação caluniosa (CP, art. 339), a depender das circunstâncias."
+      ],
+      "lei": "Art. 201. Sempre que possível, o ofendido será qualificado e perguntado sobre as circunstâncias da infração, quem seja ou presuma ser o seu autor, as provas que possa indicar, tomando-se por termo as suas declarações.",
+      "itens": [
+        "Ofendido: [[parte no aspecto material]]; toma partido na causa.",
+        "Testemunha: [[terceiro desinteressado]]; deve ser imparcial.",
+        "Mentira do ofendido: [[não configura falso testemunho]]; pode haver denunciação caluniosa.",
+        "Oitiva do ofendido: [[sempre que possível]], por isso não ocorre quando a vítima morreu."
+      ],
+      "exemplo": "Em homicídio doloso consumado, a vítima não pode ser ouvida. A expressão sempre que possível do art. 201 justamente abre espaço para esse caso.",
+      "juris": [],
+      "atencao": "Em prova, pergunte qual crime se configura: a mentira do ofendido não é falso testemunho. A pegadinha é tratar a vítima como testemunha compromissada."
+    },
+    {
+      "titulo": "B. Oitiva do ofendido e condução coercitiva",
+      "texto": [
+        "A oitiva deve ser determinada de ofício pelo juiz, mas as partes podem requerê-la se o juiz não o fizer.",
+        "Se intimado para comparecer e não o fizer sem motivo justo, o ofendido pode ser conduzido à presença da autoridade (art. 201, §1º).",
+        "Há divergência sobre o direito ao silêncio da vítima. A corrente que prevalece sustenta que ela não o tem, porque a própria lei prevê a condução coercitiva. O STF declarou inconstitucional a condução de réu para interrogatório (ADPF 395 e 444), mas isso não atinge a condução da vítima."
+      ],
+      "lei": "Art. 201, §1º. Se, intimado para esse fim, deixar de comparecer sem motivo justo, o ofendido poderá ser conduzido à presença da autoridade.",
+      "itens": [
+        "Oitiva: determinada de [[ofício]] pelo juiz, ou requerida pelas partes.",
+        "Ausência injustificada: [[condução coercitiva]] à presença da autoridade.",
+        "Silêncio da vítima: [[tema controvertido]] na doutrina.",
+        "Condução de réu para interrogatório: [[inconstitucional]] (ADPF 395 e 444)."
+      ],
+      "exemplo": "Vítima intimada para audiência não comparece e não apresenta justificativa. O juiz pode determinar a sua condução coercitiva.",
+      "juris": [
+        {
+          "t": "STF, ADPF 395 e 444 (14/06/2018): condução coercitiva de investigado ou réu para interrogatório viola a presunção de inocência e a não autoincriminação.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O item sobre o silêncio da vítima é polêmico. Em prova, responda conforme a banca cobra e saiba justificar pela condução coercitiva do art. 201, §1º."
+    },
+    {
+      "titulo": "C. Direitos do ofendido",
+      "texto": [
+        "O art. 201, §§2º a 6º, garante comunicação dos atos processuais (entrada e saída do preso, designação de audiência, sentença e acórdãos), espaço separado antes e durante a audiência e encaminhamento para atendimento multidisciplinar quando o juiz entender necessário.",
+        "O juiz deve preservar a intimidade, a vida privada, a honra e a imagem da vítima, podendo decretar segredo de justiça sobre dados e depoimentos para evitar exposição na mídia.",
+        "Fora do capítulo da prova, o ofendido tem outros poderes: requerer diligências no inquérito, requerer prisão preventiva quando for querelante ou assistente, oferecer queixa ou representação no prazo de seis meses e pedir a revisão do arquivamento no prazo de trinta dias. Também deve ser intimado sobre a homologação do ANPP e seu eventual descumprimento.",
+        "Como assistente de acusação, a vítima tem legitimidade recursal supletiva: só recorre do que o Ministério Público não recorreu."
+      ],
+      "lei": "Art. 201, §6º. O juiz tomará as providências necessárias à preservação da intimidade, vida privada, honra e imagem do ofendido, podendo, inclusive, determinar o segredo de justiça em relação aos dados, depoimentos e outras informações constantes dos autos a seu respeito para evitar sua exposição aos meios de comunicação.",
+      "itens": [
+        "Comunicação: ingresso e saída do preso, audiência e [[sentença]].",
+        "Espaço [[separado]] para o ofendido antes e durante a audiência.",
+        "Revisão do arquivamento pela vítima: [[30 dias]] (art. 28, §1º).",
+        "Acordo de não persecução penal: vítima deve ser [[intimada]] da homologação e do descumprimento (art. 28-A, §9º)."
+      ],
+      "exemplo": "Vítima de estupro pede para aguardar em sala separada do réu durante a audiência: é direito do art. 201, §4º, e pode ser solicitado ao juiz.",
+      "juris": [],
+      "atencao": "O assistente de acusação não recorre de forma autônoma; a legitimidade recursal dele é subsidiária à do MP."
+    },
+    {
+      "titulo": "D. Valor probante: a palavra da vítima",
+      "texto": [
+        "A doutrina clássica sustentava que a palavra do ofendido não bastava sozinha para condenar, por causa do interesse dele no desfecho do processo.",
+        "A jurisprudência do STJ tem dado especial relevância à palavra da vítima em delitos sexuais e em violência doméstica, porque costumam ser cometidos às ocultas e sem testemunhas. Essa força vale desde que a palavra esteja em consonância com as demais provas.",
+        "Em crimes sexuais contra criança e adolescente, o STJ admite o chamado depoimento sem dano, com oitiva por profissional preparado em ambiente diferenciado, medida excepcional prevista na Lei 13.431/2017 (escuta especializada e depoimento especial).",
+        "O valor de qualquer prova continua submetido ao livre convencimento motivado do juiz (CPP, art. 155)."
+      ],
+      "lei": "",
+      "itens": [
+        "Crimes às ocultas: palavra da vítima com [[especial relevância]], desde que em consonância com as outras provas.",
+        "Violência doméstica: palavra da vítima [[corroborada]] por outros elementos.",
+        "Criança e adolescente: [[depoimento sem dano]], medida excepcional (Lei 13.431/2017).",
+        "Valor probante: [[livre convencimento]] motivado (CPP, art. 155)."
+      ],
+      "exemplo": "Em processo por estupro de vulnerável, a palavra da vítima ganha peso especial, mas a condenação se apoia melhor quando há elementos que a confirmem, como laudos e depoimentos coerentes.",
+      "juris": [
+        {
+          "t": "STJ, Jurisprudência em Teses (edição 151, tese 2): em delitos sexuais praticados às ocultas, a palavra da vítima tem especial relevância, desde que em consonância com as demais provas. Número da edição a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, Jurisprudência em Teses (edição 153, tese 13): crimes sexuais contra criança e adolescente admitem a oitiva pelo depoimento sem dano. Número da edição a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não transforme especial relevância em valor absoluto. A banca cobra a exigência de consonância com as demais provas."
+    },
+    {
+      "titulo": "E. Testemunha: conceito e espécies",
+      "texto": [
+        "Toda pessoa pode ser testemunha (art. 202). Ela depõe sobre fatos e, por isso, tem grande valor no processo penal, já que muitos crimes não deixam documentos.",
+        "Quanto ao objeto, a testemunha pode ser própria, quando depõe sobre o fato da ação (direta, se presenciou; indireta, se apenas ouviu dizer), ou imprópria, quando depõe sobre outro fato que influencia o caso, como quem presenciou a apresentação do preso.",
+        "Quanto à origem, a testemunha pode ser arrolada pelas partes, judicial (ouvida pelo juiz sem ter sido arrolada, art. 209) ou referida (citada por outra testemunha e ouvida por determinação do juiz; não entra no limite de arrolamento).",
+        "Quanto ao compromisso, a testemunha pode ser compromissada (promete dizer a verdade, art. 203) ou não compromissada, também chamada de informante, como os menores de quatorze anos e os parentes do acusado (arts. 206 e 208). Mesmo a não compromissada não pode faltar com a verdade, segundo o STJ, mas seu depoimento tem menor valor."
+      ],
+      "lei": "Art. 202. Toda pessoa poderá ser testemunha.",
+      "itens": [
+        "Testemunha [[própria]] direta: presenciou o fato; indireta: ouviu dizer.",
+        "Testemunha [[imprópria]]: depõe sobre fato que influencia o caso, sem ser o fato principal.",
+        "Testemunha [[referida]] não entra no limite de arrolamento das partes.",
+        "Menor de [[14 anos]] e deficiente mental: sem compromisso (art. 208)."
+      ],
+      "exemplo": "Um vizinho que ouviu o grito e viu o agressor fugir é testemunha direta. Outra pessoa que só ouviu o relato do vizinho é testemunha indireta.",
+      "juris": [],
+      "atencao": "Limite de testemunhas: oito no procedimento comum (art. 401, §1º). O material cita cinco no rito sumário (art. 532); confira a redação vigente antes de cobrar o número."
+    },
+    {
+      "titulo": "F. Quem não deve, ou pode se recusar, a depor",
+      "texto": [
+        "Impedidos: quem deve guardar segredo em razão de função, ministério, ofício ou profissão não pode depor, salvo se a parte interessada o desobrigar e a pessoa quiser testemunhar (art. 207).",
+        "Podem recusar-se: ascendente ou descendente, afim em linha reta, cônjuge, irmão, pai, mãe ou filho adotivo do acusado (art. 206), salvo quando não for possível obter a prova de outro modo.",
+        "Fora dessas hipóteses, a testemunha não se exime de depor. Mesmo assim, não é obrigada a responder perguntas que possam incriminá-la, pelo princípio nemo tenetur se detegere.",
+        "A contradita (art. 214) é a impugnação feita antes do depoimento, por suspeita de parcialidade ou indignidade. Se a causa for o art. 207 ou o art. 208, a testemunha é excluída ou não recebe compromisso; nos demais casos, o juiz apenas atenta para o valor do depoimento."
+      ],
+      "lei": "Art. 206. A testemunha não poderá eximir-se da obrigação de depor. Poderão, entretanto, recusar-se a fazê-lo o ascendente ou descendente, o afim em linha reta, o cônjuge, ainda que desquitado, o irmão e o pai, a mãe, ou o filho adotivo do acusado, salvo quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias.",
+      "itens": [
+        "Sigilo profissional: [[impedido]], salvo desobrigação pela parte interessada.",
+        "Parentes próximos do acusado: podem [[recusar-se]] a depor (art. 206).",
+        "Testemunha não pode [[eximir-se]] de depor, salvo nas exceções legais.",
+        "Contradita: feita [[antes do depoimento]] (art. 214)."
+      ],
+      "exemplo": "Advogado que atendeu o réu só pode depor sobre o que sabe pelo sigilo profissional se o próprio réu o desobrigar e o advogado quiser depor.",
+      "juris": [],
+      "atencao": "A testemunha pode deixar de responder a perguntas que a incriminem, mesmo sendo compromissada. Não confunda isso com recusa total de depor."
+    },
+    {
+      "titulo": "G. Inquirição: perguntas, incomunicabilidade e ordem",
+      "texto": [
+        "As testemunhas são ouvidas individualmente, de modo que uma não ouça o depoimento da outra (art. 210). Há espaços separados antes e durante a audiência para garantir essa incomunicabilidade.",
+        "As perguntas são formuladas pelas partes diretamente à testemunha (art. 212). O juiz não admite perguntas que induzam a resposta, que não tenham relação com a causa ou que repitam pergunta já respondida. Depois, ele pode complementar a inquirição.",
+        "A ordem de oitiva é acusação primeiro e defesa depois. A inversão é tratada como nulidade relativa, que depende de demonstração de prejuízo.",
+        "O depoimento é oral, admitindo-se breve consulta a apontamentos (art. 204). Quem não fala a língua nacional tem intérprete (art. 223)."
+      ],
+      "lei": "Art. 212. As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz aquelas que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de outra já respondida.",
+      "itens": [
+        "Incomunicabilidade: testemunhas ouvidas [[individualmente]] (art. 210).",
+        "Perguntas: formuladas [[pelas partes]], diretamente à testemunha (art. 212).",
+        "Consulta a apontamentos: [[breve]] (art. 204, parágrafo único).",
+        "Inversão da ordem de oitiva: [[nulidade relativa]], com prova do prejuízo."
+      ],
+      "exemplo": "O juiz indefere a pergunta feita pelo promotor que já sugere a resposta ('não é verdade que o réu estava armado?'). Está dentro do art. 212.",
+      "juris": [],
+      "atencao": "O juiz indefere pergunta impertinente, repetida ou que induza resposta. Em prova, o fundamento é o art. 212; não o tratamento de perguntas ao acusado, que é outro regime."
+    },
+    {
+      "titulo": "H. Testemunha fora da comarca, faltosa e antecipação do depoimento",
+      "texto": [
+        "Se a testemunha mora fora da jurisdição, quem a ouve é o juiz do lugar da residência, por carta precatória, com prazo razoável e intimadas as partes. A expedição da precatória não suspende a instrução criminal (art. 222, §1º).",
+        "A falta de intimação das partes sobre a expedição da precatória gera nulidade relativa, segundo a Súmula 155 do STF. A oitiva também pode ser feita por videoconferência (art. 222, §3º).",
+        "Testemunha regularmente intimada e ausente sem motivo justificado pode ser conduzida (art. 218), além de sofrer multa e pagar custas (art. 219). Quem está impossibilitado por enfermidade ou velhice é ouvido onde estiver (art. 220).",
+        "Testemunha que vai se ausentar, ou cujo depoimento corre risco de perecer, pode ter o depoimento antecipado (art. 225), por requerimento de parte. Após a Lei 13.964/2019, o juiz não pode determinar a antecipação de ofício na fase pré-processual.",
+        "Autoridades do art. 221 (presidente, parlamentares, ministros, membros do Judiciário e outras) são ouvidas em local, dia e hora previamente ajustados com o juiz. O STF entendeu que a prerrogativa se perde quando, sem justa causa, a autoridade não indica data por mais de trinta dias."
+      ],
+      "lei": "Art. 222. A testemunha que morar fora da jurisdição do juiz será inquirida pelo juiz do lugar de sua residência, expedindo-se, para esse fim, carta precatória, com prazo razoável, intimadas as partes.",
+      "itens": [
+        "Carta precatória: [[não suspende]] a instrução criminal (art. 222, §1º).",
+        "Falta de intimação sobre a precatória: [[nulidade relativa]] (Súmula 155 do STF).",
+        "Antecipação do depoimento: por requerimento de parte, [[sem ofício]] na fase pré-processual.",
+        "Autoridades do art. 221: local, dia e hora [[ajustados]] com o juiz."
+      ],
+      "exemplo": "Testemunha reside em outro estado. O juiz da causa expede precatória, e o processo não para. Quando a precatória volta, é juntada aos autos.",
+      "juris": [
+        {
+          "t": "STF, Súmula 155: é relativa a nulidade do processo criminal por falta de intimação da expedição de precatória para inquirição de testemunha.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Questão de Ordem na AP 421 (Informativo 614): perde-se a prerrogativa de oitiva agendada quando a autoridade não indica dia, hora e local por mais de trinta dias. Redação a confirmar no acórdão.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "A redação do art. 225 e a vedação de atuação de ofício são frequentes em prova. Lembre que a Lei 13.964/2019 limitou a atuação do juiz na fase pré-processual."
+    },
+    {
+      "titulo": "I. Policiais como testemunhas",
+      "texto": [
+        "Policiais que prenderam o acusado ou participaram da investigação podem depor normalmente. O STJ entende que o depoimento deles é prova idônea, como o de qualquer testemunha não impedida nem suspeita, sobretudo quando colhido em juízo sob o contraditório.",
+        "A ressalva é a suspeição concreta. A simples condição de policial não basta para torná-lo suspeito, nem para dispensar o depoimento.",
+        "Em outro precedente citado no material, o STF entendeu que membro do Ministério Público que participou de força-tarefa, sem atuação na formação da opinio delicti, pode depor. Não pode, porém, atuar como acusador e testemunha ao mesmo tempo."
+      ],
+      "lei": "",
+      "itens": [
+        "Policial que prendeu o acusado: pode [[depor]] normalmente.",
+        "Depoimento policial: [[prova idônea]], salvo suspeição concreta.",
+        "Membro do MP em força-tarefa, sem atuação na opinio delicti: pode [[depor]] (STF)."
+      ],
+      "exemplo": "Policial que efetuou a prisão em flagrante é ouvido em juízo e seu relato é confrontado com as demais provas, como qualquer outra testemunha.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no AREsp 338.041/DF: os depoimentos dos policiais que efetuaram a prisão em flagrante constituem prova idônea, como a de qualquer testemunha não impedida ou suspeita. Dados do julgado a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STF, HC 112586: procurador que participou de força-tarefa, sem atuação na formação da opinio delicti, pode depor como testemunha. Dados a confirmar.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não presuma suspeição pela profissão. Em prova, a suspeição precisa estar demonstrada no caso concreto."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Ofendido × testemunha",
+      "cor": "azul",
+      "linhas": [
+        "Ofendido: vítima, parte no aspecto material, toma partido",
+        "Testemunha: terceiro desinteressado, deve ser imparcial",
+        "Ofendido não presta compromisso; mentira não é falso testemunho",
+        "Testemunha presta compromisso e responde por falso testemunho (CP, art. 342)"
+      ],
+      "caiEmProva": "A banca testa se o aluno confunde a vítima com testemunha compromissada."
+    },
+    {
+      "titulo": "Direitos do ofendido (art. 201, §§2º a 6º)",
+      "cor": "vermelho",
+      "linhas": [
+        "Comunicação do ingresso e da saída do preso, da audiência e da sentença",
+        "Espaço separado antes e durante a audiência",
+        "Atendimento multidisciplinar, se o juiz entender necessário",
+        "Preservação da intimidade e segredo de justiça, se for o caso"
+      ],
+      "caiEmProva": "Os direitos são devidos ao ofendido pela condição de vítima, mesmo sem ser assistente."
+    },
+    {
+      "titulo": "Quem não depõe ou pode se recusar",
+      "cor": "verde",
+      "linhas": [
+        "Impedidos: sigilo de função, ministério, ofício ou profissão (art. 207)",
+        "Podem recusar-se: parentes próximos do acusado (art. 206)",
+        "Sem compromisso: menores de quatorze anos e deficientes mentais (art. 208)",
+        "Militar: requisição à autoridade superior (art. 221, §2º)"
+      ],
+      "caiEmProva": "Pergunte quem pode recusar-se e quem apenas não presta compromisso."
+    },
+    {
+      "titulo": "Tipos de testemunha",
+      "cor": "roxo",
+      "linhas": [
+        "Própria: depõe sobre o fato; direta (presenciou) ou indireta (ouviu dizer)",
+        "Imprópria: depõe sobre fato que influencia o caso",
+        "Judicial: ouvida pelo juiz sem ter sido arrolada (art. 209)",
+        "Referida: citada por outra testemunha; não conta no limite de arrolamento"
+      ],
+      "caiEmProva": "A referida não entra no limite de testemunhas da parte; a banca sempre cobra."
+    },
+    {
+      "titulo": "Testemunha faltosa e autoridades",
+      "cor": "laranja",
+      "linhas": [
+        "Intimada e ausente: requisição ou condução por oficial de justiça (art. 218)",
+        "Multa e custas pela falta (art. 219)",
+        "Impossibilitada por enfermidade ou velhice: ouvida onde estiver (art. 220)",
+        "Autoridades do art. 221: local, dia e hora previamente ajustados"
+      ],
+      "caiEmProva": "A condução da testemunha faltosa é diferente da do ofendido (art. 201, §1º)."
+    },
+    {
+      "titulo": "Inquirição em audiência",
+      "cor": "azul",
+      "linhas": [
+        "Individual: uma testemunha não ouve a outra (art. 210)",
+        "Perguntas diretas das partes (art. 212)",
+        "Contradita antes do depoimento (art. 214)",
+        "Consulta breve a apontamentos (art. 204)"
+      ],
+      "caiEmProva": "Item que permite leitura integral do depoimento escrito está errado."
+    },
+    {
+      "titulo": "Precatória, antecipação e nulidade",
+      "cor": "vermelho",
+      "linhas": [
+        "Testemunha fora da comarca: carta precatória (art. 222)",
+        "Expedição da precatória: não suspende a instrução (art. 222, §1º)",
+        "Falta de intimação da precatória: nulidade relativa (Súmula 155 do STF)",
+        "Antecipação do depoimento (art. 225): por requerimento; sem ofício pré-processual"
+      ],
+      "caiEmProva": "A nulidade relativa é o ponto de maior cobrança da Súmula 155."
+    },
+    {
+      "titulo": "Depoimento sem dano (Lei 13.431/2017)",
+      "cor": "verde",
+      "linhas": [
+        "Criança e adolescente: escuta especializada e depoimento especial",
+        "Profissional preparado e ambiente diferenciado",
+        "Medida excepcional",
+        "Crimes sexuais contra criança e adolescente"
+      ],
+      "caiEmProva": "A banca cobra o caráter excepcional e o público específico do depoimento sem dano."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Ofendido não é testemunha e não presta compromisso",
+      "banca": "Ambas",
+      "como": "Pegadinha: a mentira do ofendido não configura falso testemunho; a responsabilidade seria por outro crime, se for o caso."
+    },
+    {
+      "ponto": "Condução coercitiva do ofendido (art. 201, §1º)",
+      "banca": "Cebraspe",
+      "como": "Ofendido intimado e ausente sem justo motivo pode ser conduzido; não confunda com o interrogatório do réu."
+    },
+    {
+      "ponto": "Direitos do ofendido (art. 201, §§2º a 6º)",
+      "banca": "AOCP",
+      "como": "Cobra o rol de direitos, sobretudo espaço separado, comunicação de atos e segredo de justiça."
+    },
+    {
+      "ponto": "Palavra da vítima em crimes às ocultas",
+      "banca": "Cebraspe",
+      "como": "Especial relevância desde que em consonância com as demais provas; o item que afirma valor absoluto está errado."
+    },
+    {
+      "ponto": "Depoimento sem dano (Lei 13.431/2017)",
+      "banca": "Cebraspe",
+      "como": "Medida excepcional para crimes sexuais contra criança e adolescente, com profissional preparado."
+    },
+    {
+      "ponto": "Espécies de testemunha (própria, imprópria, judicial, referida)",
+      "banca": "AOCP",
+      "como": "A referida não entra no limite de arrolamento; a judicial é ouvida pelo juiz sem ter sido arrolada."
+    },
+    {
+      "ponto": "Impedidos e dispensados de depor (arts. 206, 207 e 208)",
+      "banca": "AOCP",
+      "como": "Sigilo profissional impede; parentes podem recusar-se; menores de quatorze anos não prestam compromisso."
+    },
+    {
+      "ponto": "Compromisso e falso testemunho",
+      "banca": "Ambas",
+      "como": "Testemunha compromissada responde por falso; a não compromissada, segundo o STJ, também não deve faltar com a verdade, mas tem menor valor."
+    },
+    {
+      "ponto": "Contradita e arguição de defeito (art. 214)",
+      "banca": "Cebraspe",
+      "como": "A contradita é feita antes do depoimento; a arguição de defeito não exclui a testemunha, apenas reduz o valor do depoimento."
+    },
+    {
+      "ponto": "Ordem das oitivas e nulidade relativa",
+      "banca": "AOCP",
+      "como": "Acusação antes da defesa; a inversão é nulidade relativa, que depende de prejuízo demonstrado."
+    },
+    {
+      "ponto": "Perguntas diretas e indeferimento (art. 212)",
+      "banca": "Cebraspe",
+      "como": "As partes perguntam diretamente; o juiz indefere perguntas que induzam a resposta, sejam impertinentes ou repetidas."
+    },
+    {
+      "ponto": "Carta precatória e Súmula 155 do STF",
+      "banca": "Cebraspe",
+      "como": "Falta de intimação da expedição é nulidade relativa; a precatória não suspende a instrução."
+    },
+    {
+      "ponto": "Antecipação do depoimento (art. 225)",
+      "banca": "Ambas",
+      "como": "Por requerimento; a Lei 13.964/2019 impede a atuação de ofício na fase pré-processual."
+    },
+    {
+      "ponto": "Autoridades com prerrogativa de local (art. 221)",
+      "banca": "AOCP",
+      "como": "Local, dia e hora são ajustados com o juiz; a prerrogativa pode se perder pela inércia da autoridade."
+    },
+    {
+      "ponto": "Policiais como testemunhas",
+      "banca": "Ambas",
+      "como": "Podem depor; o depoimento é prova idônea, salvo suspeição concreta."
+    },
+    {
+      "ponto": "Testemunha faltosa: condução e multa (arts. 218 e 219)",
+      "banca": "AOCP",
+      "como": "A condução é por requisição ou oficial de justiça, com multa e custas pela falta."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O ofendido é testemunha?",
+      "v": "Não. É parte no aspecto material, toma partido e, por isso, não presta compromisso."
+    },
+    {
+      "f": "O ofendido mente em juízo: responde por falso testemunho?",
+      "v": "Não, pois falso testemunho é crime de testemunha, perito e outros sujeitos; pode haver denunciação caluniosa."
+    },
+    {
+      "f": "Vítima intimada e ausente sem justo motivo: o que pode ocorrer?",
+      "v": "Condução à presença da autoridade (art. 201, §1º)."
+    },
+    {
+      "f": "A oitiva do ofendido é obrigatória em todo caso?",
+      "v": "Não. Ocorre sempre que possível; em homicídio consumado, a vítima não pode ser ouvida."
+    },
+    {
+      "f": "Quem determina a oitiva do ofendido?",
+      "v": "O juiz, de ofício; as partes podem requerê-la se ele não o fizer."
+    },
+    {
+      "f": "Quando o ofendido tem direito a espaço separado?",
+      "v": "Antes do início e durante a realização da audiência (art. 201, §4º)."
+    },
+    {
+      "f": "Quais atos o ofendido deve ser comunicado?",
+      "v": "Ingresso e saída do acusado da prisão, designação de audiência, sentença e acórdãos (art. 201, §2º)."
+    },
+    {
+      "f": "Quem decreta o segredo de justiça para proteger a vítima?",
+      "v": "O juiz (art. 201, §6º)."
+    },
+    {
+      "f": "Prazo para a vítima pedir a revisão do arquivamento do inquérito?",
+      "v": "Trinta dias do recebimento da comunicação (art. 28, §1º)."
+    },
+    {
+      "f": "A vítima de ANPP tem direito a ser intimada?",
+      "v": "Sim, sobre a homologação e o eventual descumprimento (art. 28-A, §9º)."
+    },
+    {
+      "f": "Crimes sexuais às ocultas: qual o valor da palavra da vítima?",
+      "v": "Especial relevância, desde que em consonância com as demais provas (STJ)."
+    },
+    {
+      "f": "Depoimento sem dano: em que crimes e para quem?",
+      "v": "Crimes sexuais contra criança e adolescente, com profissional preparado (Lei 13.431/2017)."
+    },
+    {
+      "f": "Quem é a testemunha, em conceito?",
+      "v": "Toda pessoa, terceiro desinteressado que depõe sobre fatos (art. 202)."
+    },
+    {
+      "f": "Testemunha que presenciou o fato: qual o tipo?",
+      "v": "Própria direta."
+    },
+    {
+      "f": "Testemunha que só ouviu dizer: qual o tipo?",
+      "v": "Própria indireta."
+    },
+    {
+      "f": "Testemunha que depõe sobre fato que influencia o caso, como quem viu a apresentação do preso: qual o tipo?",
+      "v": "Imprópria ou instrumental."
+    },
+    {
+      "f": "Testemunha citada por outra e ouvida por determinação do juiz: entra no limite de arrolamento?",
+      "v": "Não; é testemunha referida."
+    },
+    {
+      "f": "Testemunha ouvida pelo juiz sem ter sido arrolada: qual o tipo?",
+      "v": "Judicial (art. 209)."
+    },
+    {
+      "f": "Menor de quatorze anos: presta compromisso?",
+      "v": "Não; é ouvido sem compromisso (art. 208)."
+    },
+    {
+      "f": "Advogado que só sabe fatos pelo sigilo profissional: pode depor?",
+      "v": "Não, salvo se a parte interessada o desobrigar e ele quiser (art. 207)."
+    },
+    {
+      "f": "Ascendente do acusado: pode se recusar a depor?",
+      "v": "Sim, em regra (art. 206), salvo quando não for possível obter a prova de outro modo."
+    },
+    {
+      "f": "Testemunha pode deixar de responder a perguntas que a incriminem?",
+      "v": "Sim, pelo princípio nemo tenetur se detegere."
+    },
+    {
+      "f": "Quando é feita a contradita?",
+      "v": "Antes do início do depoimento (art. 214)."
+    },
+    {
+      "f": "Testemunhas ouvidas separadamente: qual o princípio?",
+      "v": "Incomunicabilidade (art. 210)."
+    },
+    {
+      "f": "Quem formula as perguntas à testemunha?",
+      "v": "As partes, diretamente (art. 212)."
+    },
+    {
+      "f": "Testemunha que mora em outra comarca: como é ouvida?",
+      "v": "Por carta precatória (art. 222)."
+    },
+    {
+      "f": "A precatória suspende a instrução criminal?",
+      "v": "Não (art. 222, §1º)."
+    },
+    {
+      "f": "Falta de intimação da expedição da precatória: que nulidade?",
+      "v": "Relativa (Súmula 155 do STF)."
+    },
+    {
+      "f": "O juiz pode antecipar de ofício o depoimento de testemunha na fase pré-processual?",
+      "v": "Não, após a Lei 13.964/2019 (art. 225 e alterações)."
+    },
+    {
+      "f": "Testemunha faltosa intimada: que medidas o juiz pode tomar?",
+      "v": "Requisitar a apresentação ou determinar condução por oficial de justiça, com multa e custas (arts. 218 e 219)."
+    },
+    {
+      "f": "Testemunha impossibilitada por enfermidade ou velhice: onde é ouvida?",
+      "v": "Onde estiver (art. 220)."
+    },
+    {
+      "f": "Policial que prendeu o réu pode depor?",
+      "v": "Sim; o depoimento é prova idônea, salvo suspeição concreta (STJ)."
+    },
+    {
+      "f": "Ordem das oitivas em audiência: qual a regra?",
+      "v": "Acusação primeiro e defesa depois; a inversão é nulidade relativa."
+    },
+    {
+      "f": "Autoridade do art. 221: como é ouvida?",
+      "v": "Em local, dia e hora previamente ajustados com o juiz."
+    },
+    {
+      "f": "Testemunha pode consultar apontamentos durante o depoimento?",
+      "v": "Sim, breve consulta (art. 204, parágrafo único)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crimes sexuais praticados às ocultas, a palavra da vítima pode ter especial relevância, desde que esteja em consonância com as demais provas dos autos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A jurisprudência do STJ dá peso à palavra da vítima em delitos cometidos sem testemunhas, mas exige compatibilidade com o conjunto probatório. O item reproduz essa exigência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em homicídio doloso consumado, a oitiva do ofendido é obrigatória, ainda que a vítima tenha morrido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A regra do art. 201 aplica-se sempre que possível, e a vítima falecida não pode ser ouvida. O item transforma a ressalva legal em dever absoluto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Intimada a comparecer para ser ouvida e sem motivo justo para a ausência, a vítima pode ser conduzida à presença da autoridade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 201, §1º, autoriza a condução do ofendido nesse caso. A questão reproduz a previsão legal de forma direta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Antes e durante a audiência, o ofendido tem direito a espaço separado do acusado, conforme o CPP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 201, §4º, garante espaço separado para o ofendido antes do início e durante a audiência. O item é correto por reproduzir esse direito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se a testemunha for ouvida pelo juiz sem ter sido arrolada por qualquer das partes, será classificada como testemunha referida, não entrando no limite de arrolamento.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quem é ouvida pelo juiz sem ter sido arrolada é a testemunha judicial (art. 209). A referida é a citada por outra testemunha, e o item troca as duas classificações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Advogado que, em razão do exercício profissional, tome conhecimento de fatos protegidos por sigilo só pode depor sobre eles se a parte interessada o desobrigar e ele quiser testemunhar.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 207 proíbe o depoimento de quem deve guardar segredo, salvo se desobrigado pela parte interessada e se quiser testemunhar. O item reproduz essas duas condições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "As testemunhas responderão às perguntas formuladas diretamente pelas partes, e o juiz pode indeferir as que induzam a resposta.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 212 atribui às partes a formulação direta das perguntas e autoriza o juiz a indeferir as que induzam a resposta. O item descreve esse modelo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A expedição de carta precatória para a oitiva de testemunha que reside em outra comarca suspende a instrução criminal até o retorno da precatória.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 222, §1º, prevê que a expedição da precatória não suspende a instrução criminal. O item afirma o contrário do texto legal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os parentes próximos do acusado, como o pai e o irmão, são obrigados a depor como testemunhas, sem qualquer possibilidade de recusa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 206 autoriza ascendentes, descendentes, cônjuge, irmão, pai, mãe e filho adotivo do acusado a recusar-se a depor, salvo quando não houver outro meio de prova. O item ignora essa exceção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A contradita é a impugnação da testemunha feita antes do início do depoimento, por suspeita de parcialidade ou por indignidade, e fica consignada nos autos com a resposta da testemunha.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 214 fixa o momento da contradita, que é consignada juntamente com a resposta. O item reproduz esses elementos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Testemunha que mora em outra comarca será ouvida pelo juiz do processo, por meio de carta precatória expedida pelo juiz do local de sua residência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 222 atribui a oitiva ao juiz do lugar da residência, por carta precatória expedida pelo juízo do processo. O item inverte quem expede e quem ouve."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Policial que efetuou a prisão em flagrante do acusado não pode depor como testemunha, por haver interesse no resultado do processo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que o depoimento de policial que prendeu o acusado é prova idônea, salvo suspeição concreta. A simples condição de policial não o impede de depor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Crianças e adolescentes vítimas de crimes sexuais podem, em caráter excepcional, ser ouvidos por meio do depoimento sem dano, com oitiva por profissional preparado em ambiente diferenciado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O STJ admite o depoimento sem dano, previsto na Lei 13.431/2017, em caráter excepcional e com profissional preparado. O item reproduz essas condições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Intimado a comparecer para ser ouvido, o ofendido que deixa de comparecer sem motivo justo não pode ser conduzido, pois tem direito ao silêncio.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 201, §1º, prevê a condução do ofendido nessa hipótese, e a discussão sobre silêncio não afasta essa previsão expressa. O item ignora a regra do próprio artigo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a oitiva do ofendido, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O ofendido é testemunha e, por isso, deve prestar compromisso de dizer a verdade, sob pena de falso testemunho.",
+        "B) Intimado sem motivo justo, o ofendido não pode ser conduzido à presença da autoridade.",
+        "C) Sempre que possível, o ofendido será qualificado e perguntado sobre as circunstâncias da infração, tomando-se por termo as suas declarações.",
+        "D) O ofendido não tem direito de ser comunicado dos atos processuais, por não ser parte no processo.",
+        "E) A reserva de espaço separado para o ofendido é facultativa e depende de pedido do Ministério Público."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 201 manda qualificar e perguntar o ofendido sempre que possível, tomando-se termo de suas declarações. As demais alternativas negam a condição de não testemunha, a condução e os direitos de comunicação e espaço separado previstos em lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre as espécies de testemunha, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A testemunha referida é arrolada por uma das partes e entra no limite de testemunhas de cada parte.",
+        "B) A testemunha imprópria depõe sobre o fato principal objeto da ação penal.",
+        "C) O informante é testemunha compromissada, obrigada a dizer a verdade sob pena de falso testemunho.",
+        "D) A testemunha própria só pode depor sobre o que ouviu de terceiros.",
+        "E) A testemunha judicial é ouvida pelo juiz, sem ter sido arrolada por qualquer das partes."
+      ],
+      "gabarito": "E",
+      "comentario": "A testemunha judicial é a ouvida pelo juiz sem ter sido arrolada (art. 209). As demais alternativas invertem a referida, a imprópria, o informante e a própria, cujas definições estão no conteúdo do tópico."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Acerca das pessoas que não podem ou não precisam depor, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Ascendentes, descendentes, cônjuge e irmãos do acusado podem recusar-se a depor, salvo quando não for possível obter a prova de outro modo.",
+        "B) O advogado pode depor sobre fatos protegidos pelo sigilo profissional, sem qualquer condição.",
+        "C) O menor de quatorze anos presta compromisso de dizer a verdade, como qualquer testemunha.",
+        "D) O afim em linha colateral do acusado pode recusar-se a depor.",
+        "E) Os parentes do acusado não podem recusar-se a depor em nenhuma hipótese."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 206 dá o direito de recusa aos parentes indicados e ressalva os casos em que a prova não pode ser obtida de outro modo. As demais alternativas ignoram o sigilo do art. 207, a dispensa de compromisso do art. 208 ou a limitação do afim em linha reta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a ordem de inquirição das testemunhas em audiência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A ordem é livre, pois cabe ao juiz decidir a sequência de oitiva sem vinculação.",
+        "B) A inversão da ordem é sempre nulidade absoluta, independentemente de prejuízo.",
+        "C) O interrogatório do acusado precede todas as testemunhas, por ser o primeiro ato da instrução.",
+        "D) As testemunhas de acusação são ouvidas antes das de defesa, e a inversão dessa ordem é tratada como nulidade relativa, que depende de prejuízo.",
+        "E) As testemunhas de defesa somente podem ser ouvidas na fase de diligências."
+      ],
+      "gabarito": "D",
+      "comentario": "A acusação é ouvida antes da defesa, e a inversão é tratada, segundo a doutrina e a jurisprudência majoritárias, como nulidade relativa. As demais alternativas negam a ordem ou tratam a inversão como nulidade absoluta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a carta precatória para a oitiva de testemunha, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A expedição da precatória suspende a instrução criminal até a sua devolução.",
+        "B) A falta de intimação das partes sobre a expedição da precatória gera nulidade relativa, segundo a Súmula 155 do STF.",
+        "C) A intimação das partes sobre a expedição da precatória é dispensável.",
+        "D) A testemunha que mora fora da jurisdição é ouvida pelo juiz do processo, sem precatória.",
+        "E) A precatória não admite a oitiva por videoconferência."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 155 do STF trata a falta de intimação da expedição da precatória como nulidade relativa. As demais alternativas contrariam o art. 222 (não suspensão, intimação e oitiva pelo juiz do local) ou seu §3º (videoconferência)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a contradita e a arguição de defeito da testemunha, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A contradita só pode ser feita pelo Ministério Público.",
+        "B) A contradita sempre exclui a testemunha do processo.",
+        "C) A contradita é feita antes do início do depoimento e é consignada pelo juiz, junto com a resposta da testemunha.",
+        "D) A contradita só cabe contra testemunha arrolada pelo ofendido.",
+        "E) A contradita é feita somente após a sentença."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 214 fixa o momento da contradita e a exigência de consignação do questionamento e da resposta. As demais alternativas atribuem legitimidade exclusiva, efeito de exclusão automático ou momento posterior à sentença, o que não consta da lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A respeito da incomunicabilidade das testemunhas, assinale a alternativa correta.",
+      "alternativas": [
+        "A) As testemunhas depõem em conjunto, para que se confirmem os fatos.",
+        "B) As testemunhas não podem ser ouvidas em juízo, apenas por escrito.",
+        "C) As testemunhas são ouvidas exclusivamente por videoconferência.",
+        "D) O juiz não precisa advertir as testemunhas das penas do falso testemunho.",
+        "E) As testemunhas são inquiridas individualmente, de modo que uma não ouça o depoimento da outra."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 210 determina que as testemunhas sejam inquiridas cada uma de per si, sem que ouçam as outras, e que o juiz as advirta das penas do falso testemunho. As demais alternativas contrariam essa regra ou a forma oral do depoimento."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o depoimento de autoridade com prerrogativa de local e data (art. 221 do CPP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Local, dia e hora são previamente ajustados entre a autoridade e o juiz.",
+        "B) A autoridade é obrigatoriamente ouvida em sua sede, sem possibilidade de ajuste.",
+        "C) A autoridade é ouvida pelo chefe da polícia, e não pelo juiz da causa.",
+        "D) A prerrogativa não se perde em nenhuma circunstância, ainda que a autoridade não indique data.",
+        "E) A autoridade é ouvida por carta precatória obrigatoriamente, ainda que resida na mesma comarca."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 221 manda que a oitiva seja feita em local, dia e hora previamente ajustados entre a autoridade e o juiz. As demais alternativas criam regras que não constam do dispositivo, e a perda da prerrogativa por inércia foi reconhecida pelo STF."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

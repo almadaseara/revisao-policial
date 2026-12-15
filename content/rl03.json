@@ -1,0 +1,748 @@
+{
+  "id": "rl03",
+  "titulo": "Contagem e probabilidade",
+  "resumo": [
+    {
+      "titulo": "A. Princípio multiplicativo (fundamental da contagem)",
+      "texto": [
+        "Quando uma decisão se divide em etapas **independentes**, o total de caminhos é o **produto** do número de opções de cada etapa. A palavra-chave é **e**: escolher uma opção **e** outra.",
+        "A ordem das etapas não muda o total, mas as restrições mudam tudo. Se uma etapa tem limite (por exemplo, o primeiro algarismo não pode ser zero), ela deve ser contada primeiro para não errar."
+      ],
+      "lei": "",
+      "itens": [
+        "Etapas independentes se [[multiplicam]].",
+        "Com repetição permitida, cada etapa mantém todas as opções.",
+        "Sem repetição, cada escolha [[reduz em 1]] o número de opções da etapa seguinte.",
+        "Restrição de primeiro algarismo: [[conte primeiro]] a posição restrita."
+      ],
+      "exemplo": "Placa com 3 letras e 4 algarismos, repetição permitida: 26 x 26 x 26 x 10 x 10 x 10 x 10 = 175.760.000. Senha de 4 algarismos distintos: 10 x 9 x 8 x 7 = 5.040.",
+      "juris": [],
+      "atencao": "Errar a conta por somar em vez de multiplicar. Cuidado com o zero à esquerda: três algarismos distintos, sem zero na frente, dá 9 x 9 x 8 = 648 (e não 10 x 9 x 8 = 720)."
+    },
+    {
+      "titulo": "B. Princípio aditivo e a interseção",
+      "texto": [
+        "Quando as possibilidades são **alternativas** (ou uma, ou outra), e os grupos não se sobrepõem, os totais **somam**. A palavra-chave é **ou**.",
+        "Se os conjuntos se sobrepõem, a soma conta duas vezes os elementos da interseção. Por isso a fórmula correta é n(A) + n(B) - n(A e B)."
+      ],
+      "lei": "",
+      "itens": [
+        "Alternativas disjuntas: [[somam]].",
+        "Com interseção: n(A ou B) = n(A) + n(B) - [[n(A e B)]].",
+        "Dois grupos de alunos com quem faz os dois cursos: [[subtraia]] os que estão nos dois.",
+        "Misturar etapas (e) com alternativas (ou) exige [[multiplicar]] as etapas e [[somar]] as alternativas."
+      ],
+      "exemplo": "Em um grupo de 30 policiais, 18 fazem curso de tiro, 15 fazem curso de direito e 8 fazem os dois. Quem faz pelo menos um: 18 + 15 - 8 = 25.",
+      "juris": [],
+      "atencao": "A pegadinha clássica é esquecer de subtrair a interseção. Quando o enunciado diz 'pelo menos um', a conta é a união."
+    },
+    {
+      "titulo": "C. Fatorial, permutação simples e circular",
+      "texto": [
+        "O fatorial de n, escrito n!, é o produto de todos os inteiros de 1 até n. Por convenção, 0! = 1. Ele conta as maneiras de ordenar n elementos distintos: a permutação simples é P(n) = n!.",
+        "Na permutação circular, em uma mesa redonda, a rotação do grupo inteiro não gera uma disposição nova. Por isso o total é (n - 1)!."
+      ],
+      "lei": "",
+      "itens": [
+        "Permutação simples de n elementos distintos: P(n) = [[n!]].",
+        "Permutação circular de n pessoas: [[(n - 1)!]].",
+        "Por convenção, 0! = [[1]].",
+        "Fatorial cresce muito rápido: 10! = [[3.628.800]]."
+      ],
+      "exemplo": "Cinco pessoas em uma mesa redonda: (5 - 1)! = 4! = 24 disposições distintas. Se a mesa fosse em fila, seriam 5! = 120.",
+      "juris": [],
+      "atencao": "Na mesa redonda, não use n!. Confira se o enunciado fala em mesa redonda ou em fila reta."
+    },
+    {
+      "titulo": "D. Permutação com elementos repetidos",
+      "texto": [
+        "Quando alguns elementos se repetem, as trocas entre iguais não geram anagramas novos. Divide-se o fatorial total pelo fatorial de cada repetição: n! / (a! x b! x ...).",
+        "É a regra usada para anagramas de palavras com letras repetidas."
+      ],
+      "lei": "",
+      "itens": [
+        "Fórmula: n! / ([[a! x b! x ...]]), em que a, b... são as repetições.",
+        "Palavra sem letras repetidas: [[n!]] anagramas.",
+        "Quanto mais repetições, [[menos]] anagramas distintos."
+      ],
+      "exemplo": "MATEMATICA tem 10 letras: M (2), A (3), T (2), E, I, C. Anagramas: 10! / (2! x 3! x 2!) = 3.628.800 / 24 = 151.200. Já PERNAMBUCO tem 10 letras distintas: 10! = 3.628.800.",
+      "juris": [],
+      "atencao": "Não esqueça de dividir por todos os fatoriais das repetições, e não só por um deles."
+    },
+    {
+      "titulo": "E. Arranjo: ordem importa",
+      "texto": [
+        "Arranjo simples é a escolha de p elementos de um total de n, em que a **ordem importa**. A fórmula é A(n, p) = n! / (n - p)!, que equivale ao produto de p fatores decrescendo a partir de n.",
+        "O pódio é o exemplo típico: ouro, prata e bronze são cargos diferentes, então a troca de dois candidatos muda o resultado."
+      ],
+      "lei": "",
+      "itens": [
+        "Arranjo: a ordem [[importa]].",
+        "A(n, p) = n! / [[(n - p)!]].",
+        "A(8, 3) = 8 x 7 x 6 = [[336]].",
+        "Cargos diferentes indicam [[arranjo]]; grupo sem cargo indica combinação."
+      ],
+      "exemplo": "Pódio com 8 candidatos para 1º, 2º e 3º lugares: A(8, 3) = 8 x 7 x 6 = 336.",
+      "juris": [],
+      "atencao": "Se os lugares são nomeados (presidente, secretário, tesoureiro), é arranjo. Se o grupo é apenas um conjunto (comissão de 3 membros iguais), é combinação."
+    },
+    {
+      "titulo": "F. Combinação: a ordem não importa",
+      "texto": [
+        "Combinação simples é a escolha de p elementos de n em que a **ordem não importa**. A fórmula é C(n, p) = n! / (p! x (n - p)!). Como a ordem não conta, o resultado de C é sempre menor ou igual ao de A para os mesmos n e p, e a razão entre eles é p!.",
+        "Em problemas com restrição de grupos, conte as combinações de cada grupo e multiplique, pelo princípio multiplicativo."
+      ],
+      "lei": "",
+      "itens": [
+        "Combinação: a ordem [[não importa]].",
+        "C(n, p) = n! / (p! x [[(n - p)!]]).",
+        "C(8, 3) = 56, e A(8, 3) = 336. Razão: 336 / 56 = [[6 = 3!]].",
+        "Comissão com 1 de 3 mulheres e 2 de 5 homens: C(3, 1) x C(5, 2) = [[30]]."
+      ],
+      "exemplo": "Comissão de 3 pessoas entre 8: C(8, 3) = 8! / (3! x 5!) = 56. Com exatamente 1 mulher (de 3) e 2 homens (de 5): 3 x 10 = 30.",
+      "juris": [],
+      "atencao": "A troca de quem está na comissão não muda a comissão. Já a troca de cargos muda o resultado. Essa distinção é o que mais derruba candidatos."
+    },
+    {
+      "titulo": "G. Probabilidade: espaço amostral, evento e complementar",
+      "texto": [
+        "Em um espaço amostral equiprovável, a probabilidade de um evento A é P(A) = n(A) / n(S), em que n(A) é o número de casos favoráveis e n(S) o total de casos possíveis. O valor fica sempre entre 0 e 1.",
+        "O evento complementar de A (o evento \"não A\") tem P(A complementar) = 1 - P(A). Essa é a ferramenta para 'pelo menos um', porque o contrário de 'pelo menos um' é 'nenhum'."
+      ],
+      "lei": "",
+      "itens": [
+        "P(A) = n(A) / [[n(S)]].",
+        "0 ≤ P(A) ≤ 1 e a soma dos eventos complementares dá [[1]].",
+        "'Pelo menos um' se calcula pelo complementar: 1 - P([[nenhum]]).",
+        "Espaço amostral é o conjunto de [[todos os resultados possíveis]]."
+      ],
+      "exemplo": "Três lançamentos de moeda honesta: o complementar de 'pelo menos uma cara' é 'nenhuma cara' (1/8). Logo P = 1 - 1/8 = 7/8.",
+      "juris": [],
+      "atencao": "Probabilidade de 'pelo menos um' feita na conta direta gera erro. Use o complementar."
+    },
+    {
+      "titulo": "H. União, condicional e extração sem reposição",
+      "texto": [
+        "Para dois eventos, P(A ou B) = P(A) + P(B) - P(A e B). A soma direta só vale se os eventos forem mutuamente excludentes, ou seja, se não ocorrerem juntos.",
+        "A probabilidade condicional P(A | B) é a chance de A considerando que B já ocorreu. Ela usa apenas o espaço reduzido pelo evento B. Na extração sem reposição, cada retirada altera o total e os casos favoráveis."
+      ],
+      "lei": "",
+      "itens": [
+        "P(A ou B) = P(A) + P(B) - [[P(A e B)]].",
+        "P(A | B) = n(A e B) / [[n(B)]].",
+        "Sem reposição, o denominador da segunda extração [[diminui em 1]].",
+        "Eventos mutuamente excludentes têm P(A e B) = [[0]]."
+      ],
+      "exemplo": "Urna com 3 bolas vermelhas e 2 azuis, duas retiradas sem reposição: P(duas vermelhas) = 3/5 x 2/4 = 3/10. Com reposição, seria 3/5 x 3/5 = 9/25.",
+      "juris": [],
+      "atencao": "O caso sem reposição é a pegadinha mais frequente em probabilidade do Cebraspe. Não use a mesma fração duas vezes."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Multiplicativo × aditivo",
+      "cor": "azul",
+      "linhas": [
+        "E (etapas independentes): [[multiplica]]",
+        "OU (alternativas disjuntas): [[soma]]",
+        "OU com interseção: soma e [[subtrai a interseção]]",
+        "Primeiro algarismo sem zero: conte [[primeiro]] essa posição"
+      ],
+      "caiEmProva": "Enunciados com 'e' e 'ou' na mesma questão, para testar a combinação das duas regras."
+    },
+    {
+      "titulo": "Arranjo × combinação × permutação",
+      "cor": "verde",
+      "linhas": [
+        "Permutação: usa todos os n elementos, [[ordem importa]]",
+        "Arranjo: escolhe p de n, [[ordem importa]]",
+        "Combinação: escolhe p de n, [[ordem não importa]]",
+        "Mesa redonda: [[(n - 1)!]]"
+      ],
+      "caiEmProva": "Comissão (combinação) versus pódio ou cargos nomeados (arranjo)."
+    },
+    {
+      "titulo": "Fórmulas essenciais",
+      "cor": "roxo",
+      "linhas": [
+        "P(n) = [[n!]]",
+        "A(n, p) = [[n! / (n - p)!]]",
+        "C(n, p) = [[n! / (p! (n - p)!)]]",
+        "Permutação com repetição: n! / ([[a! b! ...]])"
+      ],
+      "caiEmProva": "Cálculo de A e C em uma mesma questão, com a razão p! entre eles."
+    },
+    {
+      "titulo": "Pegadinhas de palavra",
+      "cor": "vermelho",
+      "linhas": [
+        "'Pelo menos um': use o [[complementar]]",
+        "'No máximo' ou 'pelo menos dois': confira os casos separadamente",
+        "'Dois elementos distintos' sem ordem: [[combinação]]",
+        "Zero à esquerda: não é [[algarismo válido]] na primeira posição"
+      ],
+      "caiEmProva": "Afirmações que trocam 'arranjo' por 'combinação' para derrubar o candidato."
+    },
+    {
+      "titulo": "Probabilidade básica",
+      "cor": "laranja",
+      "linhas": [
+        "P(A) = n(A) / [[n(S)]]",
+        "P(A complementar) = [[1 - P(A)]]",
+        "Espaço equiprovável: todos os resultados têm [[a mesma chance]]",
+        "Probabilidade de evento impossível: [[0]]"
+      ],
+      "caiEmProva": "Probabilidade de soma em dados e de carta em baralho, em que se conta o total de casos."
+    },
+    {
+      "titulo": "União de eventos",
+      "cor": "azul",
+      "linhas": [
+        "P(A ou B) = P(A) + P(B) - [[P(A e B)]]",
+        "Excludentes: P(A e B) = [[0]]",
+        "Carta de baralho, ás ou copas: 4/52 + 13/52 - 1/52 = [[16/52 = 4/13]]"
+      ],
+      "caiEmProva": "Esquecer de subtrair a interseção em questões de carta, dado ou grupo de alunos."
+    },
+    {
+      "titulo": "Condicional e sem reposição",
+      "cor": "verde",
+      "linhas": [
+        "P(A | B) = n(A e B) / [[n(B)]]",
+        "Sem reposição: o total [[diminui]] a cada retirada",
+        "Com reposição: as probabilidades são [[independentes]]",
+        "Duas vermelhas sem reposição (3 de 5): 3/5 x [[2/4]]"
+      ],
+      "caiEmProva": "Urnas e grupos de aprovados, em que o enunciado restringe o universo."
+    },
+    {
+      "titulo": "Casos com total e grupos",
+      "cor": "roxo",
+      "linhas": [
+        "Subconjuntos de um conjunto de n elementos: [[2^n]]",
+        "Mesa redonda com n pessoas: [[(n - 1)!]]",
+        "Anagrama com repetição: n! / [[produto dos fatoriais das repetições]]",
+        "Comissão com exatamente k de um grupo: [[produto de combinações]]"
+      ],
+      "caiEmProva": "Número de subconjuntos e de anagramas com letras repetidas."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Princípio multiplicativo com restrição de zero",
+      "banca": "Cebraspe",
+      "como": "Números de três algarismos distintos. A pegadinha é contar o zero na primeira posição (720 em vez de 648)."
+    },
+    {
+      "ponto": "Princípio aditivo com interseção",
+      "banca": "Cebraspe",
+      "como": "Grupos que se sobrepõem. Quem não subtrai a interseção marca a alternativa com soma simples."
+    },
+    {
+      "ponto": "Permutação com repetição",
+      "banca": "Cebraspe",
+      "como": "Anagramas de palavras com letras repetidas. Cobra o divisor por todos os fatoriais das repetições."
+    },
+    {
+      "ponto": "Permutação circular",
+      "banca": "Cebraspe",
+      "como": "Pessoas em mesa redonda. Quem usa n! em vez de (n - 1)! erra a alternativa."
+    },
+    {
+      "ponto": "Arranjo versus combinação",
+      "banca": "Cebraspe",
+      "como": "Cargos nomeados versus grupo sem função. A questão costuma trazer as duas contagens nas afirmativas, e a banca testa a troca."
+    },
+    {
+      "ponto": "Combinação com restrição de grupos",
+      "banca": "Cebraspe",
+      "como": "Comissões com número fixo de membros de cada grupo. Multiplique as combinações de cada grupo."
+    },
+    {
+      "ponto": "Probabilidade em espaço equiprovável",
+      "banca": "Cebraspe",
+      "como": "Dados, moedas e cartas. A banca exige contar os casos favoráveis e o total com cuidado."
+    },
+    {
+      "ponto": "Probabilidade do evento complementar",
+      "banca": "Cebraspe",
+      "como": "'Pelo menos um' é o caso típico. A alternativa com a conta direta costuma ser o distrator."
+    },
+    {
+      "ponto": "Probabilidade da união",
+      "banca": "Cebraspe",
+      "como": "Carta de baralho ou dado com dois eventos. Quem esquece a interseção cai na alternativa errada."
+    },
+    {
+      "ponto": "Probabilidade condicional",
+      "banca": "Cebraspe",
+      "como": "O enunciado restringe o universo. Confira se o denominador é o número de elementos de B, e não o total."
+    },
+    {
+      "ponto": "Extração sem reposição",
+      "banca": "Cebraspe",
+      "como": "Urna com bolas. O distrator é o cálculo com reposição, que dá outra fração."
+    },
+    {
+      "ponto": "Afirmativas com contagem de itens certos",
+      "banca": "Cebraspe",
+      "como": "Três afirmativas, e a banca pede quantas estão certas. Cada uma deve ser verificada separadamente."
+    },
+    {
+      "ponto": "Número de subconjuntos",
+      "banca": "Cebraspe",
+      "como": "Conjunto de n elementos tem 2^n subconjuntos. Cuidado com a diferença entre subconjuntos e subconjuntos não vazios."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Etapas independentes com 'e': como se conta?",
+      "v": "Multiplica-se o número de opções de cada etapa."
+    },
+    {
+      "f": "Alternativas disjuntas com 'ou': como se conta?",
+      "v": "Soma-se o número de opções."
+    },
+    {
+      "f": "Fórmula de n(A ou B) com interseção.",
+      "v": "n(A) + n(B) - n(A e B)."
+    },
+    {
+      "f": "Placas de 3 letras e 4 algarismos, com repetição.",
+      "v": "26 x 26 x 26 x 10 x 10 x 10 x 10 = 175.760.000."
+    },
+    {
+      "f": "Senha de 4 algarismos distintos.",
+      "v": "10 x 9 x 8 x 7 = 5.040."
+    },
+    {
+      "f": "Três algarismos distintos, sem zero na frente.",
+      "v": "9 x 9 x 8 = 648."
+    },
+    {
+      "f": "Permutação simples de n elementos distintos.",
+      "v": "n!"
+    },
+    {
+      "f": "Permutação circular de 5 pessoas.",
+      "v": "(5 - 1)! = 24."
+    },
+    {
+      "f": "Valor de 0!.",
+      "v": "1, por convenção."
+    },
+    {
+      "f": "Fórmula do arranjo A(n, p).",
+      "v": "n! / (n - p)!"
+    },
+    {
+      "f": "Fórmula da combinação C(n, p).",
+      "v": "n! / (p! (n - p)!)"
+    },
+    {
+      "f": "Pódio de 1º, 2º e 3º com 8 candidatos.",
+      "v": "A(8, 3) = 336, porque a ordem importa."
+    },
+    {
+      "f": "Comissão de 3 entre 8 pessoas.",
+      "v": "C(8, 3) = 56, porque a ordem não importa."
+    },
+    {
+      "f": "Anagramas de ARARA.",
+      "v": "5! / (3! x 2!) = 10."
+    },
+    {
+      "f": "Anagramas de PERNAMBUCO.",
+      "v": "10! = 3.628.800, pois não há letras repetidas."
+    },
+    {
+      "f": "Anagramas de MATEMATICA.",
+      "v": "10! / (2! x 3! x 2!) = 151.200."
+    },
+    {
+      "f": "Número de subconjuntos de um conjunto de 5 elementos.",
+      "v": "2^5 = 32."
+    },
+    {
+      "f": "Probabilidade de soma 7 em dois dados honestos.",
+      "v": "6/36 = 1/6."
+    },
+    {
+      "f": "Probabilidade de carta ás ou copas em baralho de 52.",
+      "v": "16/52 = 4/13, descontando o ás de copas."
+    },
+    {
+      "f": "Probabilidade de 'pelo menos uma cara' em 3 lançamentos.",
+      "v": "1 - 1/8 = 7/8, pelo complementar."
+    },
+    {
+      "f": "Valores possíveis de uma probabilidade.",
+      "v": "Entre 0 e 1, inclusive."
+    },
+    {
+      "f": "Probabilidade do complementar de A.",
+      "v": "1 - P(A)."
+    },
+    {
+      "f": "Duas vermelhas sem reposição em urna de 3 vermelhas e 2 azuis.",
+      "v": "3/5 x 2/4 = 3/10."
+    },
+    {
+      "f": "Mesma urna, mas com reposição.",
+      "v": "3/5 x 3/5 = 9/25."
+    },
+    {
+      "f": "Fórmula da probabilidade condicional P(A | B).",
+      "v": "n(A e B) / n(B)."
+    },
+    {
+      "f": "P(A e B) para eventos mutuamente excludentes.",
+      "v": "Zero, porque não ocorrem juntos."
+    },
+    {
+      "f": "Fórmula do anagrama com repetição.",
+      "v": "n! / (a! x b! x ...), uma para cada letra repetida."
+    },
+    {
+      "f": "Como traduzir 'pelo menos um' em contagem?",
+      "v": "Calcule o total e subtraia o caso em que nenhum ocorre."
+    },
+    {
+      "f": "Número de comissões com exatamente 1 mulher de 3 e 2 homens de 5.",
+      "v": "C(3, 1) x C(5, 2) = 3 x 10 = 30."
+    },
+    {
+      "f": "Quantos trajetos ida e volta com 7 opções de ida e 4 de volta.",
+      "v": "7 x 4 = 28."
+    },
+    {
+      "f": "Pegadinha de arranjo versus combinação.",
+      "v": "Cargos nomeados indicam arranjo. Grupo sem função indica combinação."
+    },
+    {
+      "f": "Relação entre A(n, p) e C(n, p).",
+      "v": "A(n, p) = C(n, p) x p!."
+    },
+    {
+      "f": "Fatorial de n com n igual a 10.",
+      "v": "10! = 3.628.800."
+    },
+    {
+      "f": "Probabilidade de evento certo.",
+      "v": "1, pois ocorre em todos os casos possíveis."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma placa de veículo tem 3 letras seguidas de 4 algarismos, com repetição permitida. Considerando o alfabeto de 26 letras e os dígitos de 0 a 9, assinale a opção correta quanto ao número de placas distintas possíveis.",
+      "alternativas": [
+        "A) 175.760.000",
+        "B) 6.760.000",
+        "C) 3.120",
+        "D) 456.976",
+        "E) 17.576.000"
+      ],
+      "gabarito": "A",
+      "comentario": "São 3 letras e 4 algarismos, cada posição independente. Assim, 26 x 26 x 26 x 10 x 10 x 10 x 10 = 175.760.000. A alternativa B (26² x 10⁴) usa só 2 letras, D (26⁴) usa 4 letras e nenhum algarismo, e E (26³ x 10³) usa só 3 algarismos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma senha bancária é formada por 4 algarismos distintos, de 0 a 9. Assinale a opção que indica o número de senhas possíveis.",
+      "alternativas": [
+        "A) 10.000",
+        "B) 5.040",
+        "C) 6.561",
+        "D) 210",
+        "E) 3.628.800"
+      ],
+      "gabarito": "B",
+      "comentario": "A primeira posição tem 10 opções, a segunda 9, a terceira 8 e a quarta 7. Logo, 10 x 9 x 8 x 7 = 5.040. A alternativa A admite repetição, e D é a combinação C(10, 4), que ignora a ordem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos números de três algarismos distintos podem ser formados com os dígitos de 0 a 9, sem que o zero ocupe a primeira posição? Assinale a opção correta.",
+      "alternativas": [
+        "A) 720",
+        "B) 504",
+        "C) 648",
+        "D) 729",
+        "E) 900"
+      ],
+      "gabarito": "C",
+      "comentario": "A primeira posição tem 9 opções (não zero). A segunda tem 9, pois inclui o zero, mas exclui o primeiro algarismo. A terceira tem 8. Logo 9 x 9 x 8 = 648. A alternativa A conta o zero na primeira posição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A palavra PERNAMBUCO tem 10 letras, todas distintas. Quantos anagramas distintos ela possui, sem exigência de sentido? Assinale a opção correta.",
+      "alternativas": [
+        "A) 362.880",
+        "B) 1.814.400",
+        "C) 100",
+        "D) 3.628.800",
+        "E) 10.000.000"
+      ],
+      "gabarito": "D",
+      "comentario": "Como não há letras repetidas, o total é a permutação simples de 10 elementos: 10! = 3.628.800. A alternativa B é 10!/2, que só faria sentido se houvesse uma repetição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos anagramas distintos tem a palavra ARARA? Assinale a opção correta.",
+      "alternativas": [
+        "A) 5",
+        "B) 20",
+        "C) 60",
+        "D) 120",
+        "E) 10"
+      ],
+      "gabarito": "E",
+      "comentario": "A palavra tem 5 letras, com 3 A e 2 R. Logo, 5! / (3! x 2!) = 120 / 12 = 10. A alternativa D é 5!, que ignora as repetições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Oito candidatos disputam os cargos de 1º, 2º e 3º lugares de um concurso, sem empates. Assinale a opção correta quanto ao número de resultados possíveis.",
+      "alternativas": [
+        "A) 336",
+        "B) 56",
+        "C) 512",
+        "D) 168",
+        "E) 40.320"
+      ],
+      "gabarito": "A",
+      "comentario": "Cada lugar é um cargo distinto, então a ordem importa e temos um arranjo: A(8, 3) = 8 x 7 x 6 = 336. A alternativa B é a combinação C(8, 3), que ignora a ordem dos lugares."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Deve-se formar uma comissão de 3 membros, sem funções diferenciadas, entre 8 servidores. Assinale a opção que indica o número de comissões distintas.",
+      "alternativas": [
+        "A) 336",
+        "B) 56",
+        "C) 24",
+        "D) 112",
+        "E) 512"
+      ],
+      "gabarito": "B",
+      "comentario": "Como os membros não têm cargos, a ordem não importa e temos uma combinação: C(8, 3) = 8! / (3! x 5!) = 56. A alternativa A é o arranjo, que só vale quando há cargos diferentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um grupo tem 3 mulheres e 5 homens. Deseja-se formar uma comissão de 3 pessoas com exatamente 1 mulher. Assinale a opção correta quanto ao número de comissões.",
+      "alternativas": [
+        "A) 56",
+        "B) 15",
+        "C) 30",
+        "D) 60",
+        "E) 10"
+      ],
+      "gabarito": "C",
+      "comentario": "Escolhe-se 1 mulher de 3, C(3, 1) = 3, e 2 homens de 5, C(5, 2) = 10. Pelo princípio multiplicativo, 3 x 10 = 30. A alternativa A conta todas as comissões de 3, sem a restrição de sexo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. Para escolher, entre 8 candidatos, um presidente e um vice distintos, há 56 possibilidades. II. Para formar uma comissão de 2 pessoas entre 8, há 56 possibilidades. III. O número de senhas de 3 letras distintas do alfabeto de 26 letras é 15.600. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 3",
+        "D) 2",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "I está certa: cargos distintos, então 8 x 7 = 56. II está errada: a comissão de 2 é C(8, 2) = 28, e 56 é o arranjo. III está certa: 26 x 25 x 24 = 15.600. São 2 itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para ir ao trabalho, um servidor pode usar 4 linhas de ônibus ou 3 linhas de metrô. Para voltar, só pode usar as 4 linhas de ônibus. Assinale a opção que indica o número de maneiras distintas de fazer o trajeto de ida e volta.",
+      "alternativas": [
+        "A) 7",
+        "B) 28",
+        "C) 11",
+        "D) 14",
+        "E) 12"
+      ],
+      "gabarito": "B",
+      "comentario": "A ida tem 4 + 3 = 7 opções, pelo princípio aditivo, pois são alternativas. A volta tem 4 opções. Pelo princípio multiplicativo, 7 x 4 = 28. A alternativa A (7) só considera a ida, C (11) soma 7 + 4 e D (14) multiplica a ida por 2 em vez de pela volta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 30 policiais, 18 fazem curso de tiro, 15 fazem curso de direito e 8 fazem os dois cursos. Assinale a opção que indica quantos policiais fazem pelo menos um dos cursos.",
+      "alternativas": [
+        "A) 33",
+        "B) 23",
+        "C) 25",
+        "D) 30",
+        "E) 7"
+      ],
+      "gabarito": "C",
+      "comentario": "Pelo princípio aditivo com interseção: 18 + 15 - 8 = 25. A alternativa A soma os grupos sem descontar os que fazem os dois cursos, que foram contados duas vezes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Cinco pessoas sentam-se em torno de uma mesa redonda, sem distinção de lugar de cabeceira. Assinale a opção que indica o número de disposições distintas.",
+      "alternativas": [
+        "A) 120",
+        "B) 60",
+        "C) 12",
+        "D) 24",
+        "E) 5"
+      ],
+      "gabarito": "D",
+      "comentario": "Em mesa redonda, a rotação do grupo inteiro não gera disposição nova. Logo, (5 - 1)! = 4! = 24. A alternativa A é 5!, que vale para fila reta, não para mesa redonda."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um conjunto tem 5 elementos distintos. Assinale a opção que indica o número total de subconjuntos desse conjunto, incluindo o conjunto vazio.",
+      "alternativas": [
+        "A) 10",
+        "B) 25",
+        "C) 31",
+        "D) 120",
+        "E) 32"
+      ],
+      "gabarito": "E",
+      "comentario": "Cada elemento está ou não está em cada subconjunto, o que dá 2 escolhas por elemento: 2^5 = 32. A alternativa C conta apenas os subconjuntos não vazios."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos anagramas distintos tem a palavra MATEMATICA? Considere que ela tem 10 letras, com M, A, T repetidos, e assinale a opção correta.",
+      "alternativas": [
+        "A) 151.200",
+        "B) 3.628.800",
+        "C) 75.600",
+        "D) 302.400",
+        "E) 907.200"
+      ],
+      "gabarito": "A",
+      "comentario": "A palavra tem M 2 vezes, A 3 vezes e T 2 vezes. Logo, 10! / (2! x 3! x 2!) = 3.628.800 / 24 = 151.200. A alternativa B ignora as repetições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um dado honesto é lançado duas vezes. Assinale a opção que indica a probabilidade de a soma dos resultados ser igual a 7.",
+      "alternativas": [
+        "A) 1/36",
+        "B) 1/6",
+        "C) 1/12",
+        "D) 7/36",
+        "E) 1/2"
+      ],
+      "gabarito": "B",
+      "comentario": "Há 36 resultados igualmente prováveis e 6 que somam 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Logo, P = 6/36 = 1/6."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma carta é retirada ao acaso de um baralho de 52 cartas, sem curingas. Assinale a opção que indica a probabilidade de a carta ser um ás ou uma carta de copas.",
+      "alternativas": [
+        "A) 4/13",
+        "B) 17/52",
+        "C) 1/13",
+        "D) 5/13",
+        "E) 1/4"
+      ],
+      "gabarito": "A",
+      "comentario": "Há 4 ases e 13 cartas de copas, com 1 carta em comum (o ás de copas). Logo, 4 + 13 - 1 = 16 casos e P = 16/52 = 4/13. A alternativa B esquece de descontar o ás de copas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma urna tem 3 bolas vermelhas e 2 azuis. Duas bolas são retiradas uma após a outra, sem reposição. Assinale a opção que indica a probabilidade de as duas serem vermelhas.",
+      "alternativas": [
+        "A) 9/25",
+        "B) 1/5",
+        "C) 1/2",
+        "D) 3/10",
+        "E) 3/5"
+      ],
+      "gabarito": "D",
+      "comentario": "Na primeira retirada, P = 3/5. Sem reposição, restam 4 bolas, das quais 2 vermelhas: P = 2/4. Logo, 3/5 x 2/4 = 6/20 = 3/10. A alternativa A considera a reposição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma moeda honesta é lançada três vezes. Assinale a opção que indica a probabilidade de sair pelo menos uma cara.",
+      "alternativas": [
+        "A) 1/8",
+        "B) 3/8",
+        "C) 1/2",
+        "D) 6/8",
+        "E) 7/8"
+      ],
+      "gabarito": "E",
+      "comentario": "O espaço tem 8 resultados. O único caso sem cara é coroa-coroa-coroa, com probabilidade 1/8. Pelo complementar, P = 1 - 1/8 = 7/8. A alternativa D soma errado os casos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. Para todo evento A, 0 ≤ P(A) ≤ 1. II. Para quaisquer eventos A e B, P(A ou B) = P(A) + P(B). III. P(A complementar) = 1 - P(A). Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 2",
+        "B) 0",
+        "C) 1",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "A",
+      "comentario": "I e III estão certas. II está errada: a soma só vale para eventos mutuamente excludentes; em geral é P(A) + P(B) - P(A e B). São 2 itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 40 candidatos, 16 foram aprovados e 4 dos aprovados são mulheres. Ao todo, 25 candidatos são mulheres. Escolhido ao acaso um aprovado, assinale a opção que indica a probabilidade de ele ser mulher.",
+      "alternativas": [
+        "A) 1/10",
+        "B) 1/4",
+        "C) 4/25",
+        "D) 1/2",
+        "E) 2/5"
+      ],
+      "gabarito": "B",
+      "comentario": "O universo é reduzido aos 16 aprovados (condicionante). Entre eles, 4 são mulheres. Logo, P = 4/16 = 1/4. A alternativa C usa 25 (mulheres no total) como denominador, o que não corresponde ao enunciado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dez atletas disputam um revezamento com 4 posições distintas, sendo cada posição uma função diferente. Assinale a opção que indica o número de formações possíveis.",
+      "alternativas": [
+        "A) 210",
+        "B) 24",
+        "C) 5.040",
+        "D) 10.000",
+        "E) 40"
+      ],
+      "gabarito": "C",
+      "comentario": "Como as posições são diferentes, a ordem importa e temos um arranjo: A(10, 4) = 10 x 9 x 8 x 7 = 5.040. A alternativa A é C(10, 4), que ignora a ordem das posições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um curso, o aluno deve cursar 2 disciplinas entre 5 optativas, sem distinção de ordem. Assinale a opção que indica o número de escolhas possíveis.",
+      "alternativas": [
+        "A) 10",
+        "B) 20",
+        "C) 25",
+        "D) 5",
+        "E) 120"
+      ],
+      "gabarito": "A",
+      "comentario": "Não há ordem nem função diferente, então temos uma combinação: C(5, 2) = 5! / (2! x 3!) = 10. A alternativa B é o arranjo A(5, 2), que conta a ordem."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

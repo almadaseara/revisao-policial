@@ -1,0 +1,972 @@
+{
+  "id": "k08",
+  "titulo": "Poder Legislativo e processo legislativo (CF, arts. 44 a 75)",
+  "resumo": [
+    {
+      "titulo": "A. Composição da Câmara e do Senado",
+      "texto": [
+        "O Congresso Nacional é bicameral. A **Câmara dos Deputados** representa o povo, é eleita pelo **sistema proporcional** e tem mandato de 4 anos. Cada Estado elege de **8 a 70 deputados**, e cada Território elege 4.",
+        "O **Senado Federal** representa os Estados e o DF, é eleito pelo **sistema majoritário** e tem **3 senadores** por unidade, com mandato de **8 anos**. A renovação ocorre de 4 em 4 anos, alternadamente, por um terço e por dois terços. Cada senador tem dois suplentes."
+      ],
+      "itens": [
+        "Câmara: sistema [[proporcional]], mandato de [[4 anos]].",
+        "Senado: [[3 senadores]] por Estado e DF, mandato de [[8 anos]], dois suplentes.",
+        "Deputados por Estado: no mínimo [[8]] e no máximo [[70]].",
+        "**Pegadinha:** mandato de senador é de 8 anos; legislatura é de 4 anos."
+      ],
+      "exemplo": "Um Estado com 3 senadores renova 2 vagas em 2026 e 1 vaga em 2030, se a renovação for alternada conforme a regra do art. 46, §2º.",
+      "juris": [],
+      "atencao": "Não confunda o mandato do senador (8 anos) com o da legislatura (4 anos)."
+    },
+    {
+      "titulo": "B. Quórum de deliberação e sessão legislativa",
+      "texto": [
+        "Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas comissões são tomadas por **maioria dos votos, presente a maioria absoluta** dos membros (art. 47). Esse é o quórum geral, e as exceções devem ser lembradas caso a caso.",
+        "A sessão legislativa vai de **2 de fevereiro a 17 de julho** e de **1º de agosto a 22 de dezembro** (art. 57). A sessão conjunta inaugura a sessão legislativa, elabora o regimento comum, recebe o compromisso do Presidente e do Vice e conhece do veto, deliberando sobre ele."
+      ],
+      "itens": [
+        "Quórum geral: [[maioria dos votos]], presente a [[maioria absoluta]] dos membros.",
+        "Sessão legislativa: de [[2 de fevereiro]] a [[17 de julho]]; e de [[1º de agosto]] a [[22 de dezembro]].",
+        "Sessão conjunta: [[conhece do veto]] e recebe o compromisso do Presidente.",
+        "**Pegadinha:** o quórum da Câmara e do Senado é o mesmo; o que muda são as matérias de exceção."
+      ],
+      "exemplo": "Projeto que é votado com presença de 250 de 513 deputados: não atinge a maioria absoluta, e a deliberação não pode ocorrer.",
+      "juris": [],
+      "atencao": "A sessão legislativa é diferente da legislatura. Em dezembro, o recesso começa no dia 23."
+    },
+    {
+      "titulo": "C. Competências exclusivas e privativas",
+      "texto": [
+        "O **Congresso Nacional** tem competências exclusivas do art. 49, que se fazem por **decreto legislativo**, sem sanção do Presidente. Também cabe a ele sustar atos normativos do Executivo que exorbitem o poder regulamentar ou os limites da delegação legislativa (art. 49, V). Pela EC 142/2026, também cabe a ele **sustar atos normativos do CNJ e do CNMP** que exorbitem o poder regulamentar em matéria de segurança pública, direito penal, processual penal e penitenciário (art. 49, V-A), e **fiscalizar e controlar a atividade de inteligência** (art. 49, X-A).",
+        "A **Câmara** autoriza, por **2/3**, a instauração de processo contra o Presidente, o Vice e os Ministros (art. 51, I). O **Senado** processa e julga o Presidente e o Vice nos crimes de responsabilidade, e também os Ministros do STF, membros do CNJ e do CNMP, o PGR e o AGU (art. 52, II), além de aprovar autoridades e suspender lei declarada inconstitucional pelo STF."
+      ],
+      "itens": [
+        "Competência do Congresso (art. 49): [[decreto legislativo]], sem sanção.",
+        "Câmara: autoriza por [[2/3]] a instauração de processo contra o Presidente.",
+        "Senado: [[processa e julga]] o Presidente nos crimes de responsabilidade.",
+        "Crime comum de Ministro do STF: é julgado pelo [[STF]], e não pelo Senado."
+      ],
+      "exemplo": "Presidente acusado de crime de responsabilidade: a Câmara admite a acusação por 2/3, e o Senado processa e julga.",
+      "juris": [],
+      "atencao": "A banca troca a Casa que autoriza pela que julga. Câmara autoriza; Senado processa e julga."
+    },
+    {
+      "titulo": "D. Imunidade material e imunidade formal (art. 53)",
+      "texto": [
+        "Deputados e senadores são **invioláveis, civil e penalmente**, por quaisquer de suas opiniões, palavras e votos (imunidade material). Dentro do Congresso, presume-se a ligação das palavras e dos votos com o mandato; fora dele, é preciso demonstrar o nexo com a função.",
+        "A imunidade formal começa com a **diplomação**. Desde então, o parlamentar só pode ser preso em **flagrante de crime inafiançável**, e os autos devem ser remetidos à Casa em 24 horas, que decide sobre a prisão pelo voto da maioria de seus membros."
+      ],
+      "itens": [
+        "Imunidade material: protege [[opiniões, palavras e votos]].",
+        "Imunidade formal: começa na [[diplomação]].",
+        "Prisão: só em flagrante de [[crime inafiançável]]; autos à Casa em [[24 horas]].",
+        "**Pegadinha:** vereador tem imunidade material na circunscrição do Município, e não tem imunidade formal."
+      ],
+      "exemplo": "Deputado flagrado em furto simples (afiançável) não pode ser preso, porque a prisão exige crime inafiançável.",
+      "juris": [],
+      "atencao": "A imunidade material não se confunde com a formal: a primeira protege a palavra, a segunda protege a pessoa."
+    },
+    {
+      "titulo": "E. Sustação do processo e foro por prerrogativa",
+      "texto": [
+        "Recebida a denúncia contra o parlamentar por crime **cometido após a diplomação**, o STF dá ciência à Casa. Por iniciativa de partido político representado nela e pelo voto da maioria de seus membros, a Casa pode **sustar o andamento da ação**, decidindo no prazo improrrogável de 45 dias. A sustação suspende a prescrição enquanto durar o mandato.",
+        "O foro por prerrogativa no STF começa com a diplomação (art. 53, §1º). Em 2025, o STF entendeu que o foro subsiste após o afastamento do cargo, para crimes praticados no cargo e em razão dele. Esse entendimento está marcado para conferência e deve ser checado na redação final da tese."
+      ],
+      "itens": [
+        "Sustação: só para crime [[posterior à diplomação]].",
+        "Prazo da Casa para decidir o pedido de sustação: [[45 dias]].",
+        "Sustação [[suspende a prescrição]] enquanto durar o mandato.",
+        "Foro no STF: para crimes [[no cargo e em razão dele]]."
+      ],
+      "exemplo": "Senador denunciado por crime cometido antes da diplomação: a Casa não pode sustar a ação, porque a sustação só vale para crime posterior.",
+      "juris": [
+        {
+          "t": "HC 232.627 e Inq 4.787 (2025): o foro por prerrogativa subsiste após o afastamento do cargo, para crimes no cargo e em razão dele.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "O entendimento de 2025 sobre o foro está marcado para conferência. Confira a tese final antes de cobrar."
+    },
+    {
+      "titulo": "F. Perda do mandato (art. 55)",
+      "texto": [
+        "A perda do mandato é **decidida pela própria Casa**, por maioria absoluta, nos casos de infringência a incompatibilidades, quebra de decoro e condenação criminal transitada em julgado. É **declarada pela Mesa** nos casos de faltas a um terço das sessões ordinárias, perda ou suspensão dos direitos políticos e decretação pela Justiça Eleitoral.",
+        "A renúncia apresentada após aberto processo que vise à perda do mandato fica suspensa até a decisão final, conforme o §4º do art. 55."
+      ],
+      "itens": [
+        "Decidida pela Casa, por maioria absoluta: [[decoro]], [[incompatibilidade]] e [[condenação criminal transitada]].",
+        "Declarada pela Mesa: faltas a [[1/3]] das sessões e perda dos direitos políticos.",
+        "Renúncia durante processo de perda do mandato fica [[suspensa]] até a decisão final.",
+        "**Pegadinha:** condenação criminal transitada em julgado é decidida pela Casa, e não declarada pela Mesa."
+      ],
+      "exemplo": "Deputado que perde os direitos políticos por decisão da Justiça Eleitoral: a Mesa declara a perda do mandato.",
+      "juris": [],
+      "atencao": "No art. 55, § 2º, a perda do mandato por maioria absoluta é decidida pela Casa (incisos I, II e VI); no § 3º, a perda dos incisos III a V é declarada pela Mesa."
+    },
+    {
+      "titulo": "G. Comissões parlamentares de inquérito (art. 58, §3º)",
+      "texto": [
+        "A CPI tem **poderes de investigação próprios das autoridades judiciais**. É criada por requerimento de **um terço** dos membros da Casa, para apurar **fato determinado** e por **prazo certo**. Suas conclusões, se for o caso, são encaminhadas ao Ministério Público, para a responsabilização civil ou criminal dos infratores.",
+        "Pode quebrar sigilo bancário, fiscal e de dados, inclusive registros telefônicos, convocar testemunhas e investigados e requisitar documentos, sempre de forma fundamentada. Não pode interceptar comunicações telefônicas, determinar busca domiciliar, decretar prisão (salvo flagrante) ou proibir a saída do País."
+      ],
+      "itens": [
+        "Requerimento de [[um terço]] dos membros.",
+        "Objeto: [[fato determinado]] e [[prazo certo]].",
+        "Conclusões: encaminhadas ao [[Ministério Público]].",
+        "CPI pode quebrar [[sigilo de registros telefônicos]], mas não interceptar."
+      ],
+      "exemplo": "CPI que determina busca e apreensão na casa do investigado: a medida é inválida, porque está sob reserva de jurisdição.",
+      "juris": [
+        {
+          "t": "HC 174.326 (confira o número e a tese no site do STF): o investigado convocado por CPI pode não comparecer compulsoriamente e, se comparecer, permanecer em silêncio com assistência de advogado.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "A CPI não julga nem pune: ela encaminha as conclusões ao MP."
+    },
+    {
+      "titulo": "H. Tribunal de Contas da União e controle externo (arts. 71 e 75)",
+      "texto": [
+        "O controle externo, a cargo do Congresso, é exercido com auxílio do TCU. Ele **aprecia** as contas do Presidente por parecer prévio elaborado em 60 dias, mas quem **julga** essas contas é o Congresso. Já as contas dos demais administradores são **julgadas** pelo próprio TCU.",
+        "A SV 3 assegura contraditório e ampla defesa nos processos do TCU quando a decisão puder anular ato que beneficie o interessado, excetuada a apreciação inicial de aposentadoria, reforma e pensão. O art. 75 veda a extinção, a criação ou a instalação de Tribunais de Contas. A EC 139/2026 deu nova redação ao art. 75 e ao art. 31, §1º, reafirmando que os Tribunais de Contas são instituições permanentes e essenciais ao controle externo."
+      ],
+      "itens": [
+        "TCU aprecia as contas do Presidente por [[parecer prévio]] em [[60 dias]].",
+        "Quem julga as contas do Presidente é o [[Congresso Nacional]].",
+        "TCU julga as contas dos [[demais administradores]].",
+        "SV 3: contraditório, exceto na apreciação inicial de [[aposentadoria, reforma e pensão]]."
+      ],
+      "exemplo": "Assembleia que extingue Tribunal de Contas municipal: a medida é inválida, porque o art. 75 veda extinguir, criar ou instalar Tribunais de Contas.",
+      "juris": [
+        {
+          "t": "SV 3: nos processos do TCU asseguram-se o contraditório e a ampla defesa quando a decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a concessão inicial de aposentadoria, reforma e pensão.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A redação atual do art. 75 e do art. 31, § 1º, é da EC 139/2026."
+    },
+    {
+      "titulo": "I. Espécies normativas e emendas à Constituição",
+      "texto": [
+        "O art. 59 lista as espécies normativas: emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções. A **PEC** pode ser proposta por um terço, no mínimo, dos membros da Câmara ou do Senado, pelo Presidente da República ou por mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros.",
+        "A emenda é aprovada em cada Casa, em **dois turnos**, por **três quintos** dos votos, e é **promulgada pelas Mesas** da Câmara e do Senado, sem sanção nem veto. Não se emenda a Constituição na vigência de intervenção federal, estado de defesa ou estado de sítio. Proposta rejeitada ou prejudicada não pode ser reapresentada na mesma sessão legislativa."
+      ],
+      "itens": [
+        "Iniciativa de PEC: [[1/3]] de uma Casa; [[Presidente]]; mais da metade das Assembleias.",
+        "Aprovação: [[dois turnos]] e [[3/5]] em cada Casa.",
+        "Promulgação pelas [[Mesas]], sem sanção nem veto.",
+        "Não há [[iniciativa popular]] federal para PEC."
+      ],
+      "exemplo": "PEC votada durante intervenção federal: é inválida, porque há limite circunstancial.",
+      "juris": [],
+      "atencao": "Não há iniciativa popular para emenda constitucional federal. Iniciativa popular existe só para projeto de lei."
+    },
+    {
+      "titulo": "J. Iniciativa, sanção, veto e medidas provisórias",
+      "texto": [
+        "O projeto de lei de **iniciativa popular** exige assinatura de 1% do eleitorado nacional, distribuído por pelo menos cinco Estados, com no mínimo 0,3% dos eleitores de cada um deles, e é apresentado à Câmara. O Presidente tem **15 dias úteis** para sancionar ou vetar; o silêncio importa sanção tácita.",
+        "O veto é total ou parcial, e o parcial só alcança texto integral de artigo, parágrafo, inciso ou alínea. Ele é apreciado em sessão conjunta, em 30 dias, e só pode ser derrubado por maioria absoluta. A **medida provisória** tem força de lei, vale 60 dias prorrogáveis por mais 60, não corre no recesso e tranca a pauta a partir do 45º dia. É vedada sobre nacionalidade, direito penal, processual penal e processual civil, entre outros temas do art. 62, §1º."
+      ],
+      "itens": [
+        "Iniciativa popular: [[1%]] do eleitorado nacional, em [[5 Estados]], com 0,3% em cada.",
+        "Sanção ou veto: [[15 dias úteis]]; silêncio é sanção tácita.",
+        "Veto derrubado por [[maioria absoluta]] em sessão conjunta, em 30 dias.",
+        "MP: [[60 + 60]] dias, suspensos no recesso; tranca a pauta a partir do [[45º dia]]."
+      ],
+      "exemplo": "Presidente que edita MP sobre direito penal: a medida é inconstitucional, porque o art. 62, §1º, I, b, veda a matéria.",
+      "juris": [
+        {
+          "t": "ADI 5.127: é incompatível com a Constituição a emenda sem pertinência temática com a medida provisória (jabuti).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        },
+        {
+          "t": "ADI 4.029: o parecer da comissão mista é fase obrigatória do processo de conversão da MP.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O veto parcial não atinge palavra isolada. A MP rejeitada não pode ser reeditada na mesma sessão legislativa."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Câmara x Senado",
+      "cor": "azul",
+      "linhas": [
+        "Câmara: representantes do povo, sistema proporcional, mandato de 4 anos",
+        "Senado: representantes dos Estados e do DF, sistema majoritário",
+        "Senado: 3 senadores por unidade, mandato de 8 anos, 2 suplentes",
+        "Quórum geral: maioria dos votos, presente a maioria absoluta"
+      ],
+      "caiEmProva": "A banca troca o mandato de senador (8 anos) pelo de deputado (4 anos)."
+    },
+    {
+      "titulo": "Impeachment do Presidente",
+      "cor": "vermelho",
+      "linhas": [
+        "Câmara: autoriza por 2/3 a instauração do processo",
+        "Senado: processa e julga o crime de responsabilidade",
+        "Crime comum: julgado pelo STF",
+        "Condenação no Senado: 2/3 dos votos"
+      ],
+      "caiEmProva": "Questão típica: a Câmara julga o Presidente. Errado, porque ela só autoriza."
+    },
+    {
+      "titulo": "Imunidade material x formal",
+      "cor": "roxo",
+      "linhas": [
+        "Material: opiniões, palavras e votos; civil e penal",
+        "Formal: prisão e processo, desde a diplomação",
+        "Prisão: só flagrante de crime inafiançável",
+        "Sustação: só para crime posterior à diplomação, em 45 dias",
+        "Vereador: só material, na circunscrição do Município"
+      ],
+      "caiEmProva": "Vereador não tem imunidade formal. Certo ou errado é sempre errado nesse caso."
+    },
+    {
+      "titulo": "Prisão, sustação e foro do parlamentar",
+      "cor": "verde",
+      "linhas": [
+        "Prisão: flagrante de crime inafiançável",
+        "Autos à Casa: em 24 horas",
+        "Decisão sobre a prisão: maioria dos membros",
+        "Sustação: 45 dias, suspende a prescrição",
+        "Foro no STF: crimes no cargo e em razão dele"
+      ],
+      "caiEmProva": "Cobra-se o prazo de 24 horas e os 45 dias de sustação."
+    },
+    {
+      "titulo": "CPI: pode e não pode",
+      "cor": "laranja",
+      "linhas": [
+        "Pode: quebrar sigilo bancário, fiscal e de registros telefônicos",
+        "Pode: convocar testemunhas e investigados",
+        "Não pode: interceptação telefônica",
+        "Não pode: busca domiciliar nem prisão, salvo flagrante",
+        "Investigado: pode não comparecer e ficar em silêncio"
+      ],
+      "caiEmProva": "Certo ou errado com interceptação telefônica é sempre errado."
+    },
+    {
+      "titulo": "TCU: contas do Presidente x administradores",
+      "cor": "azul",
+      "linhas": [
+        "Contas do Presidente: TCU aprecia, por parecer prévio em 60 dias",
+        "Quem julga as contas do Presidente: Congresso",
+        "Contas dos administradores: TCU julga",
+        "SV 3: contraditório, exceto aposentadoria inicial",
+        "TCU: 9 ministros"
+      ],
+      "caiEmProva": "Troca de quem aprecia com quem julga."
+    },
+    {
+      "titulo": "Espécies normativas e emendas",
+      "cor": "verde",
+      "linhas": [
+        "PEC: 1/3 de uma Casa, Presidente ou mais da metade das Assembleias",
+        "PEC: dois turnos e 3/5 em cada Casa",
+        "PEC: promulgada pelas Mesas, sem sanção",
+        "Lei complementar: maioria absoluta",
+        "Limites: intervenção, estado de defesa e de sítio"
+      ],
+      "caiEmProva": "Pegadinha: PEC passa pelo Presidente. Errado, porque não há sanção nem veto."
+    },
+    {
+      "titulo": "Sanção, veto e promulgação",
+      "cor": "roxo",
+      "linhas": [
+        "Sanção ou veto: 15 dias úteis",
+        "Silêncio: sanção tácita",
+        "Veto parcial: só texto integral de artigo, parágrafo, inciso ou alínea",
+        "Apreciação do veto: sessão conjunta, em 30 dias",
+        "Derrubada: maioria absoluta"
+      ],
+      "caiEmProva": "Veto de palavra isolada é errado."
+    },
+    {
+      "titulo": "Medidas provisórias",
+      "cor": "vermelho",
+      "linhas": [
+        "Prazo: 60 + 60 dias, suspensos no recesso",
+        "Trancamento de pauta: a partir do 45º dia",
+        "Vedadas: nacionalidade, direito penal, processual e orçamento",
+        "Reedição: vedada na mesma sessão legislativa",
+        "Jabuti: inconstitucional (ADI 5.127)"
+      ],
+      "caiEmProva": "Trocam os prazos: 60 e 45 dias, e não 30 dias."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Composição e mandato da Câmara e do Senado",
+      "banca": "Cebraspe",
+      "como": "Câmara: proporcional, 4 anos. Senado: majoritário, 8 anos, 3 por unidade."
+    },
+    {
+      "ponto": "Quórum geral de deliberação (art. 47)",
+      "banca": "Cebraspe",
+      "como": "Maioria dos votos, presente a maioria absoluta. Cobra-se a troca com o quórum de PEC."
+    },
+    {
+      "ponto": "Impeachment: Câmara autoriza, Senado processa e julga",
+      "banca": "Cebraspe",
+      "como": "Câmara por 2/3; Senado processa e julga. Errado se a Câmara julgar."
+    },
+    {
+      "ponto": "Imunidade material e formal",
+      "banca": "Cebraspe",
+      "como": "Material: palavras e votos. Formal: prisão em flagrante inafiançável e processo, desde a diplomação."
+    },
+    {
+      "ponto": "Vereador e imunidades",
+      "banca": "Cebraspe",
+      "como": "Só imunidade material na circunscrição do Município. Vereador não tem imunidade formal."
+    },
+    {
+      "ponto": "Sustação do processo penal",
+      "banca": "Cebraspe",
+      "como": "Só para crime posterior à diplomação. Prazo de 45 dias; suspende a prescrição."
+    },
+    {
+      "ponto": "Perda do mandato (art. 55)",
+      "banca": "Cebraspe",
+      "como": "Casa decide com maioria absoluta; Mesa declara faltas e perda de direitos políticos."
+    },
+    {
+      "ponto": "CPI: poderes e limites",
+      "banca": "Cebraspe",
+      "como": "Quebra de sigilo sim; interceptação e busca domiciliar não (reserva de jurisdição)."
+    },
+    {
+      "ponto": "TCU e contas do Presidente",
+      "banca": "Cebraspe",
+      "como": "TCU aprecia por parecer prévio em 60 dias; Congresso julga. Pegadinha: TCU julga as contas dos administradores."
+    },
+    {
+      "ponto": "Emenda constitucional: iniciativa, quórum e promulgação",
+      "banca": "Cebraspe",
+      "como": "1/3 de uma Casa, Presidente ou mais da metade das Assembleias; 3/5 em dois turnos; sem sanção."
+    },
+    {
+      "ponto": "Veto e sanção tácita",
+      "banca": "Cebraspe",
+      "como": "15 dias úteis; silêncio é sanção; veto parcial só de texto integral; derrubada por maioria absoluta."
+    },
+    {
+      "ponto": "Medida provisória: prazos e trancamento",
+      "banca": "Cebraspe",
+      "como": "60 + 60 dias, suspensos no recesso; trancamento no 45º dia. Muito cobrada em troca de algarismos."
+    },
+    {
+      "ponto": "Vedações materiais à MP",
+      "banca": "Cebraspe",
+      "como": "Nacionalidade, direitos políticos, direito penal e processual, orçamento e matéria de LC."
+    },
+    {
+      "ponto": "Reedição de MP e leis delegadas",
+      "banca": "Cebraspe",
+      "como": "MP rejeitada ou que perdeu eficácia não pode ser reeditada na mesma sessão legislativa; lei delegada não pode tratar de matéria de LC."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual é o mandato de um deputado federal?",
+      "v": "4 anos (legislatura)."
+    },
+    {
+      "f": "Qual é o mandato de um senador?",
+      "v": "8 anos, com renovação alternada de um terço e dois terços."
+    },
+    {
+      "f": "Quantos senadores cada Estado elege?",
+      "v": "3, com 2 suplentes."
+    },
+    {
+      "f": "Qual é o número mínimo e máximo de deputados por Estado?",
+      "v": "Mínimo de 8 e máximo de 70."
+    },
+    {
+      "f": "Qual é o quórum geral de deliberação?",
+      "v": "Maioria dos votos, presente a maioria absoluta dos membros (art. 47)."
+    },
+    {
+      "f": "Quem autoriza a instauração de processo contra o Presidente?",
+      "v": "A Câmara, por 2/3 de seus membros."
+    },
+    {
+      "f": "Quem processa e julga o Presidente por crime de responsabilidade?",
+      "v": "O Senado Federal, presidido pelo Presidente do STF."
+    },
+    {
+      "f": "Quem julga o Presidente por crime comum?",
+      "v": "O STF."
+    },
+    {
+      "f": "Quando começa a imunidade formal?",
+      "v": "Desde a diplomação."
+    },
+    {
+      "f": "Em que caso o parlamentar pode ser preso desde a diplomação?",
+      "v": "Somente em flagrante de crime inafiançável."
+    },
+    {
+      "f": "Em quanto tempo os autos de prisão de parlamentar devem ser remetidos à Casa?",
+      "v": "Em 24 horas."
+    },
+    {
+      "f": "Qual é o prazo para a Casa decidir sobre a sustação do processo?",
+      "v": "45 dias, a contar do recebimento pela Mesa."
+    },
+    {
+      "f": "A sustação do processo suspende a prescrição?",
+      "v": "Sim, enquanto durar o mandato."
+    },
+    {
+      "f": "A sustação vale para crime cometido antes da diplomação?",
+      "v": "Não. Só vale para crime após a diplomação."
+    },
+    {
+      "f": "O vereador tem imunidade formal?",
+      "v": "Não. Tem apenas imunidade material, na circunscrição do Município."
+    },
+    {
+      "f": "Quais são as hipóteses de perda do mandato decididas pela Casa?",
+      "v": "Infringência de incompatibilidades, quebra de decoro e condenação criminal transitada em julgado, por maioria absoluta."
+    },
+    {
+      "f": "Quais são as hipóteses de perda do mandato declaradas pela Mesa?",
+      "v": "Faltas a um terço das sessões ordinárias e perda ou suspensão dos direitos políticos."
+    },
+    {
+      "f": "Quantos membros são necessários para criar uma CPI?",
+      "v": "Requerimento de um terço dos membros da Casa."
+    },
+    {
+      "f": "Quais são os requisitos da CPI?",
+      "v": "Fato determinado e prazo certo; conclusões encaminhadas ao Ministério Público."
+    },
+    {
+      "f": "A CPI pode interceptar comunicações telefônicas?",
+      "v": "Não. Está sob reserva de jurisdição."
+    },
+    {
+      "f": "A CPI pode quebrar sigilo bancário?",
+      "v": "Sim, de forma fundamentada, assim como o fiscal e o de registros telefônicos."
+    },
+    {
+      "f": "Quem aprecia as contas do Presidente?",
+      "v": "O TCU, por parecer prévio em 60 dias."
+    },
+    {
+      "f": "Quem julga as contas do Presidente?",
+      "v": "O Congresso Nacional."
+    },
+    {
+      "f": "Quem julga as contas dos demais administradores?",
+      "v": "O TCU."
+    },
+    {
+      "f": "Quais são os iniciadores de PEC?",
+      "v": "1/3 de uma Casa, o Presidente da República ou mais da metade das Assembleias Legislativas."
+    },
+    {
+      "f": "Qual é o quórum de aprovação de PEC em cada Casa?",
+      "v": "Dois turnos e 3/5 dos votos."
+    },
+    {
+      "f": "Quem promulga a emenda constitucional?",
+      "v": "As Mesas da Câmara e do Senado, sem sanção nem veto."
+    },
+    {
+      "f": "Qual é o prazo para o Presidente sancionar ou vetar?",
+      "v": "15 dias úteis; o silêncio é sanção tácita."
+    },
+    {
+      "f": "Qual é o quórum para derrubar veto?",
+      "v": "Maioria absoluta, em sessão conjunta, em 30 dias."
+    },
+    {
+      "f": "Qual é o prazo de vigência de uma medida provisória?",
+      "v": "60 dias, prorrogáveis uma vez por igual período; suspensos no recesso."
+    },
+    {
+      "f": "Quando a MP tranca a pauta da Casa em que estiver?",
+      "v": "A partir do 45º dia de sua publicação, em regime de urgência."
+    },
+    {
+      "f": "A MP rejeitada pode ser reeditada no mesmo ano legislativo?",
+      "v": "Não. É vedada a reedição na mesma sessão legislativa."
+    },
+    {
+      "f": "A MP pode tratar de direito penal?",
+      "v": "Não. É vedada (art. 62, §1º, I, b)."
+    },
+    {
+      "f": "O que a EC 142/2026 acrescentou à competência do Congresso no art. 49?",
+      "v": "V-A: sustar atos normativos do CNJ e do CNMP que exorbitem o poder regulamentar em segurança pública, direito penal, processual penal e penitenciário; X-A: fiscalizar e controlar a atividade de inteligência."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um especialista comparou as duas Casas do Congresso Nacional. Avalie: I. A Câmara é composta por representantes do povo, eleitos pelo sistema proporcional, e o Senado representa os Estados e o DF pelo sistema majoritário. II. O senador tem mandato de 4 anos, renovado de quatro em quatro anos. III. As deliberações exigem, em regra, maioria dos votos, presente a maioria absoluta dos membros. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 2 itens certos",
+        "B) 1 item certo",
+        "C) 0 item certo",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "A",
+      "comentario": "I e III estão certos. O item II erra: o senador tem mandato de 8 anos, com renovação alternada de um terço e dois terços (art. 46, §§1º e 2º). Dois itens certos, letra A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um processo por crime de responsabilidade contra o Presidente da República, avalie: I. A Câmara dos Deputados autoriza a instauração do processo, por 2/3 de seus membros. II. O Senado Federal autoriza a instauração do processo contra o Presidente. III. O Senado Federal processa e julga Ministros do STF nos crimes comuns. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e III estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item I está certo, conforme o art. 51, I. O Senado processa e julga, mas não autoriza a instauração. Os crimes comuns de Ministro do STF são julgados pelo próprio STF, e não pelo Senado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um vereador foi denunciado e a banca avalia o regime de imunidades do parlamentar. Avalie: I. Desde a diplomação, deputados e senadores só podem ser presos em flagrante de crime inafiançável. II. O vereador tem imunidade formal e não pode ser preso senão em flagrante de crime inafiançável. III. A sustação do processo pela Casa alcança apenas crime posterior à diplomação, decidida pela maioria de seus membros. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens I e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos (art. 53, §§2º e 3º). O item II erra: o vereador tem apenas imunidade material, na circunscrição do Município."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma CPI foi instaurada para apurar fato determinado. Avalie: I. A CPI pode quebrar sigilo bancário, fiscal e de registros telefônicos, de forma fundamentada. II. A CPI pode determinar busca e apreensão domiciliar. III. A CPI pode decretar prisão de testemunha que falte a depoimento. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 1 item certo",
+        "B) 0 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item I está certo. Busca domiciliar está sob reserva de jurisdição, e a prisão de testemunha, fora do flagrante, não é competência da CPI."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a proposta de emenda à Constituição, avalie: I. Pode ser proposta por um terço, no mínimo, dos membros da Câmara ou do Senado. II. Exige aprovação, em cada Casa, em dois turnos e por três quintos dos votos. III. É promulgada pelas Mesas da Câmara e do Senado, sem sanção ou veto do Presidente. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Todos os itens estão certos, conforme o art. 60, I a III e §§2º e 3º. A PEC não passa pelo Presidente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um projeto de lei aprovado pelo Congresso foi remetido ao Presidente da República. Avalie: I. O silêncio do Presidente, por 15 dias úteis, importa sanção tácita. II. O veto parcial pode alcançar palavra isolada do texto. III. O veto é apreciado em sessão conjunta e pode ser derrubado por maioria absoluta. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 2 itens certos",
+        "B) 1 item certo",
+        "C) 0 item certo",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e III estão certos (art. 66, §§3º e 4º). O item II erra: o veto parcial só abrange texto integral de artigo, parágrafo, inciso ou alínea (art. 66, §2º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre medidas provisórias, avalie: I. Podem tratar de direito penal, desde que haja urgência. II. Após 45 dias de sua publicação, entram em regime de urgência e trancam a pauta da Casa em que estiverem. III. Podem ser reeditadas no mesmo ano legislativo, depois de perder eficácia por decurso de prazo. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item II está certo.",
+        "B) apenas o item I está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Apenas o item II está certo (art. 62, §6º). O item I erra: a MP é vedada sobre direito penal, ainda que haja urgência. O item III erra: a reedição é vedada na mesma sessão legislativa (art. 62, §10)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma medida provisória foi editada pelo Presidente da República. Avalie que matérias são vedadas à edição de MP: I. Nacionalidade. II. Matéria reservada a lei complementar. III. Direito penal. IV. Criação de cargos públicos federais. Quantos itens são vedados?",
+      "alternativas": [
+        "A) 0 item",
+        "B) 1 item",
+        "C) 2 itens",
+        "D) 3 itens",
+        "E) 4 itens"
+      ],
+      "gabarito": "D",
+      "comentario": "São vedados os itens I, II e III, conforme o art. 62, §1º, I, a e b, e III. A criação de cargos públicos federais não está na lista de vedações do §1º, então o item IV não é vedado. Três itens, letra D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um grupo pretende apresentar projeto de lei de iniciativa popular para a Câmara dos Deputados. Avalie: I. Exige assinatura de 1% do eleitorado nacional, distribuído por pelo menos cinco Estados. II. Deve ser apresentado ao Senado Federal. III. Exige assinatura de 2% do eleitorado nacional. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item I está certo (art. 61, §2º). O projeto é apresentado à Câmara, e não ao Senado. O requisito é de 1%, e não de 2%."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a lei delegada, avalie: I. A matéria reservada a lei complementar não pode ser delegada. II. O Congresso Nacional não pode sustar lei delegada que exorbite a delegação. III. A nacionalidade pode ser delegada ao Presidente. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item I está certo. O Congresso pode sustar a lei delegada que exorbite a delegação (art. 49, V). A nacionalidade é matéria que não pode ser delegada, por constar da lista de vedações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um projeto de lei de iniciativa de um deputado criou cargos no Poder Executivo federal, e o Presidente da República o sancionou. Assinale a opção correta.",
+      "alternativas": [
+        "A) O vício de iniciativa foi sanado pela sanção do Presidente.",
+        "B) O vício de iniciativa é sanado se o Congresso aprovar a lei por maioria absoluta.",
+        "C) A lei é válida, desde que promulgada pelo Presidente da Câmara.",
+        "D) A criação de cargos é de iniciativa comum, e não há vício.",
+        "E) O vício de iniciativa é insanável, e a lei é inconstitucional."
+      ],
+      "gabarito": "E",
+      "comentario": "O vício de iniciativa privativa do Presidente não é sanado pela sanção, por ser insanável; a Súmula 5/STF, que admitia a convalidação pela sanção, está superada pela jurisprudência do STF. A alternativa E é a única correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o veto presidencial e a apreciação do Congresso, avalie: I. O veto deve ser fundamentado e comunicado ao Presidente do Senado, com os motivos, em 48 horas. II. O veto parcial pode alcançar palavra ou expressão isolada. III. O veto é derrubado por maioria simples em sessão conjunta. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item I está certo (art. 66, §1º). O veto parcial não alcança palavra isolada (§2º). A derrubada exige maioria absoluta, e não maioria simples (§4º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o trâmite de projetos e a sua promulgação, avalie: I. A lei complementar é aprovada por maioria absoluta. II. A lei ordinária é aprovada por maioria simples. III. A lei ordinária exige maioria absoluta. IV. O decreto legislativo não é submetido à sanção do Presidente. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I, II e IV estão certos (art. 69 e art. 49). O item III erra: a lei ordinária é aprovada por maioria simples. Três itens certos, letra D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma CPI pretende ouvir um investigado. Avalie: I. O investigado convocado por CPI tem direito de não comparecer compulsoriamente. II. Se comparecer, pode permanecer em silêncio e ser assistido por advogado. III. Testemunha pode recusar-se a dizer a verdade, sem consequência. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos, conforme o HC 174.326. O item III erra: a testemunha é obrigada a comparecer e a dizer a verdade, com direito de não se autoincriminar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a CPI, avalie: I. O requerimento exige a assinatura de um terço dos membros da Casa. II. Ela deve apurar fato determinado. III. Deve funcionar por prazo certo. IV. Suas conclusões, se for o caso, são encaminhadas ao Ministério Público. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "E",
+      "comentario": "Todos os itens estão certos, conforme o art. 58, §3º. A CPI não julga nem pune: encaminha as conclusões ao MP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o Tribunal de Contas da União e as contas do Presidente, assinale a opção correta.",
+      "alternativas": [
+        "A) O TCU julga as contas do Presidente em decisão definitiva.",
+        "B) O TCU emite parecer prévio sobre as contas do Presidente em 60 dias, cabendo ao Congresso Nacional julgá-las.",
+        "C) O TCU tem 11 ministros e julga as contas dos administradores.",
+        "D) A decisão do TCU que imputa débito não tem eficácia de título executivo.",
+        "E) Os municípios podem criar novo Tribunal de Contas municipal."
+      ],
+      "gabarito": "B",
+      "comentario": "O TCU aprecia as contas do Presidente por parecer prévio em 60 dias (art. 71, I), e o Congresso as julga. A alternativa C erra no número de ministros (são 9). A D erra, porque a decisão de débito tem eficácia de título executivo. A E erra: os arts. 31, §§1º e 4º, e 75 vedam novos tribunais ou conselhos de contas municipais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um vereador ofendeu um adversário em discurso na Câmara Municipal e, depois, foi preso em flagrante por crime afiançável. Assinale a opção correta.",
+      "alternativas": [
+        "A) O vereador não tem imunidade material, por não ser parlamentar federal.",
+        "B) O vereador tem imunidade formal, e por isso não pode ser preso.",
+        "C) O vereador tem imunidade material pelas opiniões, na circunscrição do Município, mas não tem imunidade formal.",
+        "D) O vereador tem foro especial no STF por ser agente político.",
+        "E) O vereador tem as mesmas imunidades de deputado federal."
+      ],
+      "gabarito": "C",
+      "comentario": "O vereador tem imunidade material, na circunscrição do Município (art. 29, VIII), e não tem imunidade formal. A prisão em flagrante por crime afiançável, portanto, não está vedada pela imunidade formal. As demais alternativas trazem garantias que a Constituição não concede ao vereador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a sessão legislativa, avalie: I. O primeiro período da sessão legislativa vai de 2 de fevereiro a 17 de julho. II. O segundo período vai de 1º de agosto a 22 de dezembro. III. A sessão legislativa começa em 1º de janeiro. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos (art. 57). O item III erra: a sessão legislativa começa em 2 de fevereiro. Dois itens certos, letra C."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as imunidades e o foro do parlamentar, avalie: I. Desde a diplomação, o parlamentar é julgado pelo STF. II. O foro por prerrogativa vale para qualquer crime, mesmo fora do cargo. III. Deputados estaduais têm as mesmas imunidades que os deputados federais. IV. As imunidades subsistem durante o estado de sítio. Quantos itens estão certos?",
+      "alternativas": [
+        "A) 0 item certo",
+        "B) 1 item certo",
+        "C) 2 itens certos",
+        "D) 3 itens certos",
+        "E) 4 itens certos"
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I, III e IV estão certos (art. 53, §1º; art. 27, §1º; art. 53, §8º). O item II erra: o STF entendeu que o foro vale para crimes praticados no cargo e em razão dele."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o controle externo e a Súmula Vinculante 3, avalie: I. A SV 3 assegura contraditório em todo processo do TCU, sem exceção. II. A SV 3 excetua a apreciação inicial de aposentadoria, reforma e pensão. III. O TCU tem 11 ministros. Assinale a opção correta.",
+      "alternativas": [
+        "A) apenas o item I está certo.",
+        "B) apenas o item II está certo.",
+        "C) apenas os itens I e II estão certos.",
+        "D) apenas os itens II e III estão certos.",
+        "E) todos os itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Apenas o item II está certo. O item I erra: a própria súmula excetua a apreciação inicial de aposentadoria, reforma e pensão. O item III erra: o TCU tem 9 ministros."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a organização do processo legislativo, assinale a opção correta.",
+      "alternativas": [
+        "A) PEC pode ser proposta por iniciativa popular federal.",
+        "B) O veto parcial pode alcançar palavra isolada.",
+        "C) A medida provisória pode tratar de direito penal.",
+        "D) O decreto legislativo é submetido à sanção do Presidente.",
+        "E) Projeto rejeitado pode ser reapresentado na mesma sessão legislativa, por proposta da maioria absoluta de qualquer das Casas."
+      ],
+      "gabarito": "E",
+      "comentario": "Conforme o art. 67, o projeto rejeitado só pode ser reapresentado na mesma sessão legislativa por proposta da maioria absoluta de qualquer das Casas. As demais alternativas trazem erros: não há iniciativa popular para PEC, o veto parcial não alcança palavra isolada, a MP é vedada sobre direito penal e o decreto legislativo não passa por sanção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o impeachment do Presidente da República, assinale a opção correta.",
+      "alternativas": [
+        "A) O Senado autoriza a instauração do processo, e a Câmara processa e julga.",
+        "B) A Câmara processa e julga o Presidente por crime de responsabilidade.",
+        "C) A Câmara autoriza a instauração por 2/3, e o Senado processa e julga o crime de responsabilidade.",
+        "D) O STF julga os crimes de responsabilidade do Presidente.",
+        "E) O Senado é presidido pelo Vice-Presidente da República no julgamento."
+      ],
+      "gabarito": "C",
+      "comentario": "A Câmara autoriza por 2/3 e o Senado processa e julga os crimes de responsabilidade (art. 51, I, e art. 52, I). Os crimes comuns são julgados pelo STF. O Senado é presidido pelo Presidente do STF, e não pelo Vice."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "No que se refere ao processo legislativo, assinale a opção correta de acordo com o disposto na CF.",
+      "alternativas": [
+        "A) A iniciativa popular pode ser exercida pela apresentação ao Congresso Nacional de projeto de lei subscrito por, no mínimo, 1% do eleitorado nacional, distribuído por, pelo menos, nove estados da Federação.",
+        "B) É de competência do Senado Federal examinar as medidas provisórias e emitir parecer sobre elas, antes que sejam apreciadas pelo plenário de cada uma das Casas do Congresso Nacional.",
+        "C) Leis ordinárias e complementares são espécies do processo legislativo federal que, aprovadas pelo Congresso Nacional, prescindem da sanção do presidente da República.",
+        "D) É de competência exclusiva da Câmara dos Deputados sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.",
+        "E) A iniciativa de leis complementares e ordinárias cabe ao presidente da República, ao Supremo Tribunal Federal, aos tribunais superiores, ao procurador-geral da República e aos cidadãos, entre outros."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 61 da CF dá iniciativa das leis complementares e ordinárias ao presidente, ao STF, aos tribunais superiores, ao PGR e aos cidadãos, além de parlamentares e comissões. A) A iniciativa popular exige 1% do eleitorado nacional distribuído por, pelo menos, cinco estados, com não menos de 0,3% em cada um (art. 61, § 2º). B) Quem examina as MPs e emite parecer é uma comissão mista de deputados e senadores (art. 62, § 9º). C) Leis ordinárias e complementares passam por sanção ou veto do presidente (art. 66). D) A competência para sustar atos normativos do Executivo que exorbitem é exclusiva do Congresso Nacional (art. 49, V), não só da Câmara."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Art. 44",
+      "x": "Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal.\nParágrafo único. Cada legislatura terá a duração de quatro anos."
+    },
+    {
+      "a": "Art. 45",
+      "x": "Art. 45. A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal.\n§ 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, será estabelecido por lei complementar, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados.\n§ 2º Cada Território elegerá quatro Deputados."
+    },
+    {
+      "a": "Art. 46",
+      "x": "Art. 46. O Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário.\n§ 1º Cada Estado e o Distrito Federal elegerão três Senadores, com mandato de oito anos.\n§ 2º A representação de cada Estado e do Distrito Federal será renovada de quatro em quatro anos, alternadamente, por um e dois terços.\n§ 3º Cada Senador será eleito com dois suplentes."
+    },
+    {
+      "a": "Art. 47",
+      "x": "Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros."
+    },
+    {
+      "a": "Art. 48",
+      "x": "Art. 48. Cabe ao Congresso Nacional, com a sanção do Presidente da República, não exigida esta para o especificado nos arts. 49, 51 e 52, dispor sobre todas as matérias de competência da União, especialmente sobre:\nI - sistema tributário, arrecadação e distribuição de rendas;\nII - plano plurianual, diretrizes orçamentárias, orçamento anual, operações de crédito, dívida pública e emissões de curso forçado;\nIII - fixação e modificação do efetivo das Forças Armadas;\nIV - planos e programas nacionais, regionais e setoriais de desenvolvimento;\nV - limites do território nacional, espaço aéreo e marítimo e bens do domínio da União;\nVI - incorporação, subdivisão ou desmembramento de áreas de Territórios ou Estados, ouvidas as respectivas Assembléias Legislativas;\nVII - transferência temporária da sede do Governo Federal;\nVIII - concessão de anistia;\nIX - organização administrativa, judiciária, do Ministério Público e da Defensoria Pública da União e dos Territórios e organização judiciária e do Ministério Público do Distrito Federal;\nX - criação, transformação e extinção de cargos, empregos e funções públicas, observado o que estabelece o art. 84, VI, b;\nXI - criação e extinção de Ministérios e órgãos da administração pública;\nXII - telecomunicações e radiodifusão;\nXIII - matéria financeira, cambial e monetária, instituições financeiras e suas operações;\nXIV - moeda, seus limites de emissão, e montante da dívida mobiliária federal.\nXV - fixação do subsídio dos Ministros do Supremo Tribunal Federal, observado o que dispõem os arts. 39, § 4º; 150, II; 153, III; e 153, § 2º, I."
+    },
+    {
+      "a": "Art. 49",
+      "x": "Art. 49. É da competência exclusiva do Congresso Nacional:\nI - resolver definitivamente sobre tratados, acordos ou atos internacionais que acarretem encargos ou compromissos gravosos ao patrimônio nacional;\nII - autorizar o Presidente da República a declarar guerra, a celebrar a paz, a permitir que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente, ressalvados os casos previstos em lei complementar;\nIII - autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a quinze dias;\nIV - aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio, ou suspender qualquer uma dessas medidas;\nV - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;\nV-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário;\nVI - mudar temporariamente sua sede;\nVII - fixar idêntico subsídio para os Deputados Federais e os Senadores, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I;\nVIII - fixar os subsídios do Presidente e do Vice-Presidente da República e dos Ministros de Estado, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I;\nIX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;\nX - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;\nX-A - fiscalizar e controlar a atividade de inteligência;\nXI - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;\nXII - apreciar os atos de concessão e renovação de concessão de emissoras de rádio e televisão;\nXIII - escolher dois terços dos membros do Tribunal de Contas da União;\nXIV - aprovar iniciativas do Poder Executivo referentes a atividades nucleares;\nXV - autorizar referendo e convocar plebiscito;\nXVI - autorizar, em terras indígenas, a exploração e o aproveitamento de recursos hídricos e a pesquisa e lavra de riquezas minerais;\nXVII - aprovar, previamente, a alienação ou concessão de terras públicas com área superior a dois mil e quinhentos hectares.\nXVIII - decretar o estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição."
+    },
+    {
+      "a": "Art. 50",
+      "x": "Art. 50. A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, poderão convocar Ministro de Estado, quaisquer titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços para prestarem, pessoalmente, informações sobre assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada.\n§ 1º Os Ministros de Estado poderão comparecer ao Senado Federal, à Câmara dos Deputados, ou a qualquer de suas Comissões, por sua iniciativa e mediante entendimentos com a Mesa respectiva, para expor assunto de relevância de seu Ministério.\n§ 2º As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo, importando em crime de responsabilidade a recusa, ou o não-atendimento, no prazo de trinta dias, bem como a prestação de informações falsas."
+    },
+    {
+      "a": "Art. 51",
+      "x": "Art. 51. Compete privativamente à Câmara dos Deputados:\nI - autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado;\nII - proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa;\nIII - elaborar seu regimento interno;\nIV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;\nV - eleger membros do Conselho da República, nos termos do art. 89, VII."
+    },
+    {
+      "a": "Art. 52",
+      "x": "Art. 52. Compete privativamente ao Senado Federal:\nI - processar e julgar o Presidente e o Vice-Presidente da República nos crimes de responsabilidade, bem como os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica nos crimes da mesma natureza conexos com aqueles;\nII - processar e julgar os Ministros do Supremo Tribunal Federal, os membros do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público, o Procurador-Geral da República e o Advogado-Geral da União nos crimes de responsabilidade;\nIII - aprovar previamente, por voto secreto, após argüição pública, a escolha de:\na) Magistrados, nos casos estabelecidos nesta Constituição;\nb) Ministros do Tribunal de Contas da União indicados pelo Presidente da República;\nc) Governador de Território;\nd) Presidente e diretores do banco central;\ne) Procurador-Geral da República;\nf) titulares de outros cargos que a lei determinar;\nIV - aprovar previamente, por voto secreto, após argüição em sessão secreta, a escolha dos chefes de missão diplomática de caráter permanente;\nV - autorizar operações externas de natureza financeira, de interesse da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios;\nVI - fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios;\nVII - dispor sobre limites globais e condições para as operações de crédito externo e interno da União, dos Estados, do Distrito Federal e dos Municípios, de suas autarquias e demais entidades controladas pelo Poder Público federal;\nVIII - dispor sobre limites e condições para a concessão de garantia da União em operações de crédito externo e interno;\nIX - estabelecer limites globais e condições para o montante da dívida mobiliária dos Estados, do Distrito Federal e dos Municípios;\nX - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;\nXI - aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral da República antes do término de seu mandato;\nXII - elaborar seu regimento interno;\nXIII - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;\nXIV - eleger membros do Conselho da República, nos termos do art. 89, VII.\nXV - avaliar periodicamente a funcionalidade do Sistema Tributário Nacional, em sua estrutura e seus componentes, e o desempenho das administrações tributárias da União, dos Estados e do Distrito Federal e dos Municípios.\nParágrafo único. Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis."
+    },
+    {
+      "a": "Art. 53",
+      "x": "Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.\n§ 1º Os Deputados e Senadores, desde a expedição do diploma, serão submetidos a julgamento perante o Supremo Tribunal Federal.\n§ 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão.\n§ 3º Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação.\n§ 4º O pedido de sustação será apreciado pela Casa respectiva no prazo improrrogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora.\n§ 5º A sustação do processo suspende a prescrição, enquanto durar o mandato.\n§ 6º Os Deputados e Senadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.\n§ 7º A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva.\n§ 8º As imunidades de Deputados ou Senadores subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa respectiva, nos casos de atos praticados fora do recinto do Congresso Nacional, que sejam incompatíveis com a execução da medida."
+    },
+    {
+      "a": "Art. 54",
+      "x": "Art. 54. Os Deputados e Senadores não poderão:\nI - desde a expedição do diploma:\na) firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;\nb) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis \"ad nutum\", nas entidades constantes da alínea anterior;\nII - desde a posse:\na) ser proprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, ou nela exercer função remunerada;\nb) ocupar cargo ou função de que sejam demissíveis \"ad nutum\", nas entidades referidas no inciso I, \"a\";\nc) patrocinar causa em que seja interessada qualquer das entidades a que se refere o inciso I, \"a\";\nd) ser titulares de mais de um cargo ou mandato público eletivo."
+    },
+    {
+      "a": "Art. 55",
+      "x": "Art. 55. Perderá o mandato o Deputado ou Senador:\nI - que infringir qualquer das proibições estabelecidas no artigo anterior;\nII - cujo procedimento for declarado incompatível com o decoro parlamentar;\nIII - que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias da Casa a que pertencer, salvo licença ou missão por esta autorizada;\nIV - que perder ou tiver suspensos os direitos políticos;\nV - quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição;\nVI - que sofrer condenação criminal em sentença transitada em julgado.\n§ 1º É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro do Congresso Nacional ou a percepção de vantagens indevidas.\n§ 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional, assegurada ampla defesa.\n§ 3º Nos casos previstos nos incisos III a V, a perda será declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação de qualquer de seus membros, ou de partido político representado no Congresso Nacional, assegurada ampla defesa.\n§ 4º A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, terá seus efeitos suspensos até as deliberações finais de que tratam os §§ 2º e 3º."
+    },
+    {
+      "a": "Art. 56",
+      "x": "Art. 56. Não perderá o mandato o Deputado ou Senador:\nI - investido no cargo de Ministro de Estado, Governador de Território, Secretário de Estado, do Distrito Federal, de Território, de Prefeitura de Capital ou chefe de missão diplomática temporária;\nII - licenciado pela respectiva Casa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa.\n§ 1º O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a cento e vinte dias.\n§ 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato.\n§ 3º Na hipótese do inciso I, o Deputado ou Senador poderá optar pela remuneração do mandato."
+    },
+    {
+      "a": "Art. 57",
+      "x": "Art. 57. O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.\n§ 1º As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subseqüente, quando recaírem em sábados, domingos ou feriados.\n§ 2º A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias.\n§ 3º Além de outros casos previstos nesta Constituição, a Câmara dos Deputados e o Senado Federal reunir-se-ão em sessão conjunta para:\nI - inaugurar a sessão legislativa;\nII - elaborar o regimento comum e regular a criação de serviços comuns às duas Casas;\nIII - receber o compromisso do Presidente e do Vice-Presidente da República;\nIV - conhecer do veto e sobre ele deliberar.\n§ 4º Cada uma das Casas reunir-se-á em sessões preparatórias, a partir de 1º de fevereiro, no primeiro ano da legislatura, para a posse de seus membros e eleição das respectivas Mesas, para mandato de 2 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente.\n§ 5º A Mesa do Congresso Nacional será presidida pelo Presidente do Senado Federal, e os demais cargos serão exercidos, alternadamente, pelos ocupantes de cargos equivalentes na Câmara dos Deputados e no Senado Federal.\n§ 6º A convocação extraordinária do Congresso Nacional far-se-á:\nI - pelo Presidente do Senado Federal, em caso de decretação de estado de defesa ou de intervenção federal, de pedido de autorização para a decretação de estado de sítio e para o compromisso e a posse do Presidente e do Vice-Presidente da República;\nII - pelo Presidente da República, pelos Presidentes da Câmara dos Deputados e do Senado Federal ou a requerimento da maioria dos membros de ambas as Casas, em caso de urgência ou interesse público relevante, em todas as hipóteses deste inciso com a aprovação da maioria absoluta de cada uma das Casas do Congresso Nacional.\n§ 7º Na sessão legislativa extraordinária, o Congresso Nacional somente deliberará sobre a matéria para a qual foi convocado, ressalvada a hipótese do § 8º deste artigo, vedado o pagamento de parcela indenizatória, em razão da convocação.\n§ 8º Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação."
+    },
+    {
+      "a": "Art. 58",
+      "x": "Art. 58. O Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.\n§ 1º Na constituição das Mesas e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da respectiva Casa.\n§ 2º Às comissões, em razão da matéria de sua competência, cabe:\nI - discutir e votar projeto de lei que dispensar, na forma do regimento, a competência do Plenário, salvo se houver recurso de um décimo dos membros da Casa;\nII - realizar audiências públicas com entidades da sociedade civil;\nIII - convocar Ministros de Estado para prestar informações sobre assuntos inerentes a suas atribuições;\nIV - receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas;\nV - solicitar depoimento de qualquer autoridade ou cidadão;\nVI - apreciar programas de obras, planos nacionais, regionais e setoriais de desenvolvimento e sobre eles emitir parecer.\n§ 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.\n§ 4º Durante o recesso, haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo, com atribuições definidas no regimento comum, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação partidária."
+    },
+    {
+      "a": "Art. 59",
+      "x": "Art. 59. O processo legislativo compreende a elaboração de:\nI - emendas à Constituição;\nII - leis complementares;\nIII - leis ordinárias;\nIV - leis delegadas;\nV - medidas provisórias;\nVI - decretos legislativos;\nVII - resoluções.\nParágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis."
+    },
+    {
+      "a": "Art. 60",
+      "x": "Art. 60. A Constituição poderá ser emendada mediante proposta:\nI - de um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal;\nII - do Presidente da República;\nIII - de mais da metade das Assembléias Legislativas das unidades da Federação, manifestando-se, cada uma delas, pela maioria relativa de seus membros.\n§ 1º A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.\n§ 2º A proposta será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros.\n§ 3º A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem.\n§ 4º Não será objeto de deliberação a proposta de emenda tendente a abolir:\nI - a forma federativa de Estado;\nII - o voto direto, secreto, universal e periódico;\nIII - a separação dos Poderes;\nIV - os direitos e garantias individuais.\n§ 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa."
+    },
+    {
+      "a": "Art. 61",
+      "x": "Art. 61. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao Presidente da República, ao Supremo Tribunal Federal, aos Tribunais Superiores, ao Procurador-Geral da República e aos cidadãos, na forma e nos casos previstos nesta Constituição.\n§ 1º São de iniciativa privativa do Presidente da República as leis que:\nI - fixem ou modifiquem os efetivos das Forças Armadas;\nII - disponham sobre:\na) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração;\nb) organização administrativa e judiciária, matéria tributária e orçamentária, serviços públicos e pessoal da administração dos Territórios;\nc) servidores públicos da União e Territórios, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria;\nd) organização do Ministério Público e da Defensoria Pública da União, bem como normas gerais para a organização do Ministério Público e da Defensoria Pública dos Estados, do Distrito Federal e dos Territórios;\ne) criação e extinção de Ministérios e órgãos da administração pública, observado o disposto no art. 84, VI;\nf) militares das Forças Armadas, seu regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva.\n§ 2º A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles."
+    },
+    {
+      "a": "Art. 62",
+      "x": "Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.\n§ 1º É vedada a edição de medidas provisórias sobre matéria:\nI - relativa a:\na) nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral;\nb) direito penal, processual penal e processual civil;\nc) organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;\nd) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o previsto no art. 167, § 3º;\nII - que vise a detenção ou seqüestro de bens, de poupança popular ou qualquer outro ativo financeiro;\nIII - reservada a lei complementar;\nIV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República.\n§ 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada.\n§ 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes.\n§ 4º O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso do Congresso Nacional.\n§ 5º A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais.\n§ 6º Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação, entrará em regime de urgência, subseqüentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando.\n§ 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional.\n§ 8º As medidas provisórias terão sua votação iniciada na Câmara dos Deputados.\n§ 9º Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional.\n§ 10. É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo.\n§ 11. Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas.\n§ 12. Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto."
+    },
+    {
+      "a": "Art. 63",
+      "x": "Art. 63. Não será admitido aumento da despesa prevista:\nI - nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, § 3º e § 4º;\nII - nos projetos sobre organização dos serviços administrativos da Câmara dos Deputados, do Senado Federal, dos Tribunais Federais e do Ministério Público."
+    },
+    {
+      "a": "Art. 64",
+      "x": "Art. 64. A discussão e votação dos projetos de lei de iniciativa do Presidente da República, do Supremo Tribunal Federal e dos Tribunais Superiores terão início na Câmara dos Deputados.\n§ 1º O Presidente da República poderá solicitar urgência para apreciação de projetos de sua iniciativa.\n§ 2º Se, no caso do § 1º, a Câmara dos Deputados e o Senado Federal não se manifestarem sobre a proposição, cada qual sucessivamente, em até quarenta e cinco dias, sobrestar-se-ão todas as demais deliberações legislativas da respectiva Casa, com exceção das que tenham prazo constitucional determinado, até que se ultime a votação.\n§ 3º A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior.\n§ 4º Os prazos do § 2º não correm nos períodos de recesso do Congresso Nacional, nem se aplicam aos projetos de código."
+    },
+    {
+      "a": "Art. 65",
+      "x": "Art. 65. O projeto de lei aprovado por uma Casa será revisto pela outra, em um só turno de discussão e votação, e enviado à sanção ou promulgação, se a Casa revisora o aprovar, ou arquivado, se o rejeitar.\nParágrafo único. Sendo o projeto emendado, voltará à Casa iniciadora."
+    },
+    {
+      "a": "Art. 66",
+      "x": "Art. 66. A Casa na qual tenha sido concluída a votação enviará o projeto de lei ao Presidente da República, que, aquiescendo, o sancionará.\n§ 1º Se o Presidente da República considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, e comunicará, dentro de quarenta e oito horas, ao Presidente do Senado Federal os motivos do veto.\n§ 2º O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.\n§ 3º Decorrido o prazo de quinze dias, o silêncio do Presidente da República importará sanção.\n§ 4º O veto será apreciado em sessão conjunta, dentro de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores.\n§ 5º Se o veto não for mantido, será o projeto enviado, para promulgação, ao Presidente da República.\n§ 6º Esgotado sem deliberação o prazo estabelecido no § 4º, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.\n§ 7º Se a lei não for promulgada dentro de quarenta e oito horas pelo Presidente da República, nos casos dos § 3º e § 5º, o Presidente do Senado a promulgará, e, se este não o fizer em igual prazo, caberá ao Vice-Presidente do Senado fazê-lo."
+    },
+    {
+      "a": "Art. 67",
+      "x": "Art. 67. A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros de qualquer das Casas do Congresso Nacional."
+    },
+    {
+      "a": "Art. 68",
+      "x": "Art. 68. As leis delegadas serão elaboradas pelo Presidente da República, que deverá solicitar a delegação ao Congresso Nacional.\n§ 1º Não serão objeto de delegação os atos de competência exclusiva do Congresso Nacional, os de competência privativa da Câmara dos Deputados ou do Senado Federal, a matéria reservada à lei complementar, nem a legislação sobre:\nI - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;\nII - nacionalidade, cidadania, direitos individuais, políticos e eleitorais;\nIII - planos plurianuais, diretrizes orçamentárias e orçamentos.\n§ 2º A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício.\n§ 3º Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará em votação única, vedada qualquer emenda."
+    },
+    {
+      "a": "Art. 69",
+      "x": "Art. 69. As leis complementares serão aprovadas por maioria absoluta."
+    },
+    {
+      "a": "Art. 70",
+      "x": "Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.\nParágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária."
+    },
+    {
+      "a": "Art. 71",
+      "x": "Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:\nI - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;\nII - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público;\nIII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;\nIV - realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;\nV - fiscalizar as contas nacionais das empresas supranacionais de cujo capital social a União participe, de forma direta ou indireta, nos termos do tratado constitutivo;\nVI - fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município;\nVII - prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas, ou por qualquer das respectivas Comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de auditorias e inspeções realizadas;\nVIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;\nIX - assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;\nX - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;\nXI - representar ao Poder competente sobre irregularidades ou abusos apurados.\n§ 1º No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.\n§ 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.\n§ 3º As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.\n§ 4º O Tribunal encaminhará ao Congresso Nacional, trimestral e anualmente, relatório de suas atividades."
+    },
+    {
+      "a": "Art. 72",
+      "x": "Art. 72. A Comissão mista permanente a que se refere o art. 166, §1º, diante de indícios de despesas não autorizadas, ainda que sob a forma de investimentos não programados ou de subsídios não aprovados, poderá solicitar à autoridade governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.\n§ 1º Não prestados os esclarecimentos, ou considerados estes insuficientes, a Comissão solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias.\n§ 2º Entendendo o Tribunal irregular a despesa, a Comissão, se julgar que o gasto possa causar dano irreparável ou grave lesão à economia pública, proporá ao Congresso Nacional sua sustação."
+    },
+    {
+      "a": "Art. 73",
+      "x": "Art. 73. O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.\n§ 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:\nI - mais de trinta e cinco e menos de setenta anos de idade;\nII - idoneidade moral e reputação ilibada;\nIII - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;\nIV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.\n§ 2º Os Ministros do Tribunal de Contas da União serão escolhidos:\nI - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;\nII - dois terços pelo Congresso Nacional.\n§ 3º Os Ministros do Tribunal de Contas da União terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 40.\n§ 4º O auditor, quando em substituição a Ministro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de Tribunal Regional Federal."
+    },
+    {
+      "a": "Art. 74",
+      "x": "Art. 74. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:\nI - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos da União;\nII - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração federal, bem como da aplicação de recursos públicos por entidades de direito privado;\nIII - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres da União;\nIV - apoiar o controle externo no exercício de sua missão institucional.\n§ 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.\n§ 2º Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União."
+    },
+    {
+      "a": "Art. 75",
+      "x": "Art. 75. Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, vedada sua extinção, criação ou instalação.\nParágrafo único. As Constituições estaduais disporão sobre os Tribunais de Contas respectivos, que serão integrados por sete Conselheiros."
+    }
+  ]
+}

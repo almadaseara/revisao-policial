@@ -1,0 +1,716 @@
+{
+  "id": "ct02",
+  "titulo": "Contabilidade: contas, débitos e créditos, partidas dobradas e plano de contas",
+  "resumo": [
+    {
+      "titulo": "A. Conta: a unidade básica da escrituração",
+      "texto": [
+        "A **conta** é a unidade básica de registro do patrimônio. Cada conta representa um elemento específico, como caixa, estoque, fornecedores ou receita de vendas, e recebe os lançamentos que alteram esse elemento. Na prática, costuma-se representar a conta pelo **razonete**, um esquema em formato de T com um lado para débitos e outro para créditos.",
+        "O saldo de uma conta é a diferença entre a soma dos débitos e a soma dos créditos. Quando há mais débitos, o saldo é devedor; quando há mais créditos, o saldo é credor."
+      ],
+      "itens": [
+        "Conta é a [[unidade básica]] de registro do patrimônio.",
+        "Razonete é a representação em forma de [[T]] com débitos de um lado e créditos do outro.",
+        "Saldo devedor ocorre quando [[débitos superam créditos]]."
+      ],
+      "exemplo": "Caixa com débitos de 25.000 e créditos de 18.000 tem saldo devedor de 7.000 apenas nesse período, sem considerar o saldo inicial.",
+      "atencao": "Débito e crédito não significam aumento ou diminuição, nem bom ou ruim. Sua função depende da natureza da conta, como se verá adiante."
+    },
+    {
+      "titulo": "B. O que são débito e crédito",
+      "texto": [
+        "Débito e crédito são os dois lados de um lançamento contábil. O débito fica do lado esquerdo do razonete e o crédito do lado direito. Eles não são termos de valor: a palavra débito não indica que algo foi pago, nem crédito indica que algo foi recebido.",
+        "Todo lançamento tem, obrigatoriamente, um débito e um crédito de mesmo valor, porque é isso que mantém a equação fundamental em equilíbrio."
+      ],
+      "itens": [
+        "Débito fica do lado [[esquerdo]] do razonete; crédito, do lado [[direito]].",
+        "Todo lançamento registra um débito e um crédito de [[mesmo valor]].",
+        "Débito e crédito [[não indicam]] por si só aumento ou diminuição."
+      ],
+      "exemplo": "Compra de mercadoria à vista: débito em estoque e crédito em caixa. O débito não significa que o estoque foi pago, e sim que ele aumentou.",
+      "atencao": "A banca costuma trocar débito e crédito de lado nas alternativas. Confira sempre se a regra vale para a natureza da conta em questão."
+    },
+    {
+      "titulo": "C. Regras de débito e crédito por natureza da conta",
+      "texto": [
+        "Para saber se um lançamento vai a débito ou a crédito, é preciso conhecer a natureza da conta. Contas de **ativo** aumentam com débito e diminuem com crédito. Contas de **passivo** e de **patrimônio líquido** aumentam com crédito e diminuem com débito. Contas de **receita** aumentam com crédito, e contas de **despesa** aumentam com débito.",
+        "Essa regra decorre da equação fundamental: como o ativo fica do lado oposto ao do passivo e do PL, o efeito de um lançamento precisa ser inverso nesses dois grupos para manter o equilíbrio."
+      ],
+      "itens": [
+        "Aumento de ativo: [[débito]]; diminuição de ativo: [[crédito]].",
+        "Aumento de passivo ou de PL: [[crédito]]; diminuição: [[débito]].",
+        "Aumento de receita: [[crédito]]; aumento de despesa: [[débito]]."
+      ],
+      "exemplo": "Pagamento de dívida com fornecedor reduz o passivo, por isso lança-se a débito em fornecedores e a crédito em caixa.",
+      "atencao": "A pegadinha é inverter as regras de ativo e passivo. Lembre que o ativo começa pelo débito e o passivo pelo crédito."
+    },
+    {
+      "titulo": "D. Natureza do saldo e cálculo do saldo final",
+      "texto": [
+        "Cada conta tem uma **natureza** de saldo, que é o lado em que ela normalmente fica: ativo e despesa têm natureza devedora; passivo, patrimônio líquido e receita têm natureza credora. Quando o saldo fica no lado oposto ao natural, ele indica um fato excepcional ou um erro.",
+        "Para calcular o saldo final de uma conta, parte-se do saldo inicial, soma-se ao lado da natureza e subtrai-se o lado oposto. Essa é a conta que a banca pede com mais frequência em razonetes."
+      ],
+      "itens": [
+        "Natureza devedora: [[ativo e despesa]].",
+        "Natureza credora: [[passivo, patrimônio líquido e receita]].",
+        "Saldo final de conta devedora = saldo inicial + débitos − [[créditos]]."
+      ],
+      "exemplo": "Caixa com saldo inicial devedor de 10.000, débitos de 25.000 e créditos de 18.000: saldo final = 10.000 + 25.000 − 18.000 = 17.000, devedor.",
+      "atencao": "Verifique o lado do saldo inicial antes de calcular. Um saldo credor inicial em conta de ativo, por exemplo, muda todo o resultado."
+    },
+    {
+      "titulo": "E. Método das partidas dobradas",
+      "texto": [
+        "O método das **partidas dobradas** determina que todo fato contábil seja registrado em pelo menos duas contas, com débito e crédito de mesmo valor. Por isso, a soma de todos os débitos lançados é sempre igual à soma de todos os créditos.",
+        "A verificação das partidas dobradas é a principal forma de conferir se a escrituração está correta. Se a soma dos débitos for diferente da soma dos créditos, há erro de lançamento ou de valor."
+      ],
+      "itens": [
+        "Soma dos débitos = soma dos [[créditos]], em todo o conjunto de lançamentos.",
+        "Todo fato contábil atinge pelo menos [[duas contas]].",
+        "Lançamento com valores diferentes a débito e a crédito indica [[erro]]."
+      ],
+      "exemplo": "Compra de mercadoria à vista por 6.000, venda à vista por 9.000 com custo de 5.000 e pagamento de salários de 3.000. Débitos: 6.000 + 9.000 + 5.000 + 3.000 = 23.000. Créditos: 6.000 + 9.000 + 5.000 + 3.000 = 23.000.",
+      "atencao": "Partidas dobradas não significa que cada conta tem o mesmo saldo. O equilíbrio é entre o total dos débitos e o total dos créditos."
+    },
+    {
+      "titulo": "F. Plano de contas",
+      "texto": [
+        "O **plano de contas** é o conjunto ordenado de todas as contas utilizadas pela entidade. Ele é organizado em grupos, como ativo, passivo, patrimônio líquido, receitas e despesas, e cada conta recebe um código. Em geral, usa-se a codificação decimal, em que cada nível acrescenta um número após um ponto.",
+        "O plano de contas padroniza o registro, facilita a consolidação e permite que os lançamentos sejam agrupados nas demonstrações contábeis."
+      ],
+      "itens": [
+        "Plano de contas é o conjunto [[ordenado]] de todas as contas da entidade.",
+        "Na codificação decimal usual, 1 indica [[ativo]], 2 indica [[passivo]], e 3 indica [[patrimônio líquido]] (convenção, não norma).",
+        "Contas patrimoniais aparecem no [[balanço patrimonial]]; contas de resultado aparecem na [[DRE]]."
+      ],
+      "exemplo": "Em um plano de contas, 1.1.01 pode ser a conta caixa, dentro do grupo ativo circulante, identificado por 1.1.",
+      "atencao": "O código não é o valor. Não existe codificação oficial única: 1 ativo, 2 passivo, 3 PL, 4 receitas e 5 despesas é uma convenção usual, e cada entidade define o seu plano (confira o enunciado, que normalmente informa os códigos). A banca troca o significado de cada nível, por isso confira o grupo antes de responder."
+    },
+    {
+      "titulo": "G. Contas retificadoras",
+      "texto": [
+        "Uma **conta retificadora** reduz o saldo de outra conta do mesmo grupo sem ser ela mesma um elemento independente. A depreciação acumulada, por exemplo, reduz o valor do imobilizado. Como a retificadora tem efeito oposto ao da conta que retifica, sua natureza é contrária à natureza do grupo a que pertence.",
+        "Por isso, a depreciação acumulada, que é retificadora do ativo, tem natureza credora, embora o ativo tenha natureza devedora."
+      ],
+      "itens": [
+        "Depreciação acumulada tem natureza [[credora]], por reduzir o ativo imobilizado.",
+        "Conta retificadora tem efeito [[oposto]] ao da conta que retifica.",
+        "Retificadoras aparecem no balanço [[subtraindo]] da conta principal."
+      ],
+      "exemplo": "Imobilizado de 100.000 com depreciação acumulada de 20.000 apresenta valor líquido de 80.000.",
+      "atencao": "Não confunda retificadora com despesa de depreciação. A despesa é de resultado, e a depreciação acumulada é conta patrimonial."
+    },
+    {
+      "titulo": "H. Escrituração: lançamentos, diário e razão",
+      "texto": [
+        "Os lançamentos são primeiro registrados no **diário**, em ordem cronológica, com a data, as contas debitadas e creditadas, o valor e o histórico. Depois, são transportados para o **razão**, que organiza os lançamentos por conta e permite calcular o saldo de cada uma.",
+        "A escrituração deve seguir o regime de competência, em que o fato é registrado quando ocorre, e não quando o dinheiro entra ou sai. Esse ponto é a base das questões que comparam competência e caixa."
+      ],
+      "itens": [
+        "O diário registra os lançamentos em ordem [[cronológica]].",
+        "O razão organiza os lançamentos [[por conta]] e permite calcular o saldo.",
+        "Pelo regime de competência, o fato é registrado no momento em que [[ocorre]]."
+      ],
+      "exemplo": "Venda a prazo em dezembro, com recebimento em janeiro, é registrada em dezembro, no regime de competência, e não em janeiro.",
+      "atencao": "Não confunda o diário com o razão. O diário é cronológico; o razão é por conta."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Regras de débito e crédito",
+      "cor": "azul",
+      "linhas": [
+        "Aumento de ativo: [[débito]]",
+        "Diminuição de ativo: [[crédito]]",
+        "Aumento de passivo: [[crédito]]",
+        "Diminuição de passivo: [[débito]]"
+      ],
+      "caiEmProva": "Inverter ativo e passivo é a pegadinha mais frequente nas alternativas de lançamento."
+    },
+    {
+      "titulo": "Natureza das contas",
+      "cor": "verde",
+      "linhas": [
+        "Ativo: natureza [[devedora]]",
+        "Passivo: natureza [[credora]]",
+        "Patrimônio líquido: natureza [[credora]]",
+        "Receita: natureza [[credora]]; despesa: natureza [[devedora]]"
+      ],
+      "caiEmProva": "Receita tem natureza credora e despesa tem natureza devedora, e a banca troca essas duas."
+    },
+    {
+      "titulo": "Cálculo do saldo de uma conta devedora",
+      "cor": "vermelho",
+      "linhas": [
+        "Saldo final = saldo inicial + débitos − [[créditos]]",
+        "Exemplo: 10.000 + 25.000 − 18.000 = [[17.000 devedor]]",
+        "Se o saldo fica credor, indica [[excepcionalidade ou erro]]"
+      ],
+      "caiEmProva": "A conta é feita pelo lado da natureza; confirme antes se o resultado é devedor ou credor."
+    },
+    {
+      "titulo": "Partidas dobradas",
+      "cor": "laranja",
+      "linhas": [
+        "Todo lançamento tem débito e crédito de [[mesmo valor]]",
+        "Soma dos débitos = [[soma dos créditos]]",
+        "Todo fato atinge pelo menos [[duas contas]]",
+        "Diferença entre totais indica [[erro]]"
+      ],
+      "caiEmProva": "Se a alternativa afirmar que os totais são diferentes em um conjunto correto, ela está errada."
+    },
+    {
+      "titulo": "Plano de contas (codificação decimal)",
+      "cor": "roxo",
+      "linhas": [
+        "1 = [[ativo]]; 1.1 = [[ativo circulante]]",
+        "2 = [[passivo]]; 3 = [[patrimônio líquido]]",
+        "4 = [[receitas]]; 5 = [[despesas]]",
+        "Código identifica a conta, não o valor"
+      ],
+      "caiEmProva": "A banca troca os números de grupo, por isso decore a ordem usual do plano de contas."
+    },
+    {
+      "titulo": "Lançamentos típicos",
+      "cor": "verde",
+      "linhas": [
+        "Compra à vista de mercadoria: D [[estoque]] / C [[caixa]]",
+        "Venda à vista: D [[caixa]] / C [[receita de vendas]]",
+        "Pagamento de salários: D [[despesa com salários]] / C [[caixa]]",
+        "Integralização de capital em dinheiro: D [[caixa]] / C [[capital social]]"
+      ],
+      "caiEmProva": "A alternativa com a conta de resultado no crédito, como despesa, costuma estar errada."
+    },
+    {
+      "titulo": "Conta retificadora",
+      "cor": "azul",
+      "linhas": [
+        "Depreciação acumulada: [[retifica o imobilizado]]",
+        "Natureza: [[credora]], oposta ao ativo",
+        "Valor líquido = bem − [[depreciação acumulada]]",
+        "Não é despesa: [[é conta patrimonial]]"
+      ],
+      "caiEmProva": "Retificadora tem natureza contrária à do grupo, e a banca cobra essa inversão."
+    },
+    {
+      "titulo": "Pegadinhas de escrituração",
+      "cor": "vermelho",
+      "linhas": [
+        "Débito e crédito não são aumento ou diminuição: [[depende da natureza]]",
+        "Diário é [[cronológico]]; razão é [[por conta]]",
+        "Competência: registro no [[momento do fato]]",
+        "Partidas dobradas: total de débitos = total de [[créditos]]"
+      ],
+      "caiEmProva": "Confundir diário com razão e competência com caixa são os erros típicos da prova."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Regras de débito e crédito para ativo e passivo",
+      "banca": "Cebraspe",
+      "como": "A alternativa inverte as duas regras. Relembre que o ativo aumenta a débito e o passivo aumenta a crédito."
+    },
+    {
+      "ponto": "Regras de débito e crédito para receita e despesa",
+      "banca": "Cebraspe",
+      "como": "A receita aumenta a crédito e a despesa aumenta a débito. A banca troca esses lados."
+    },
+    {
+      "ponto": "Cálculo do saldo final de uma conta de ativo",
+      "banca": "Cebraspe",
+      "como": "O saldo final soma débitos e subtrai créditos. A pegadinha é o sinal, ou usar a natureza errada."
+    },
+    {
+      "ponto": "Lançamento de compra à vista e de venda à vista",
+      "banca": "Cebraspe",
+      "como": "A banca troca a conta debitada e a creditada. Verifique se o caixa está no lado certo."
+    },
+    {
+      "ponto": "Partidas dobradas: igualdade entre débitos e créditos",
+      "banca": "Cebraspe",
+      "como": "A questão dá um conjunto de lançamentos e pede os totais. A alternativa errada apresenta totais diferentes, mas parecidos."
+    },
+    {
+      "ponto": "Plano de contas e codificação decimal",
+      "banca": "Cebraspe",
+      "como": "A banca troca o significado dos grupos (1 ativo, 2 passivo, 3 PL, 4 receita, 5 despesa). A alternativa correta cita o grupo certo."
+    },
+    {
+      "ponto": "Natureza de saldo de receita e despesa",
+      "banca": "Cebraspe",
+      "como": "Receita é credora e despesa é devedora. A banca inverte a natureza para testar o conceito."
+    },
+    {
+      "ponto": "Depreciação acumulada como conta retificadora",
+      "banca": "Cebraspe",
+      "como": "A retificadora tem natureza credora, oposta à do ativo. A alternativa errada diz que a natureza é devedora."
+    },
+    {
+      "ponto": "Diário e razão",
+      "banca": "Cebraspe",
+      "como": "O diário é cronológico e o razão é por conta. A alternativa errada troca essas funções."
+    },
+    {
+      "ponto": "Regime de competência na escrituração",
+      "banca": "Cebraspe",
+      "como": "A banca compara o registro pela competência com o registro pelo caixa. O fato é registrado quando ocorre."
+    },
+    {
+      "ponto": "Contagem de itens certos sobre lançamentos",
+      "banca": "Cebraspe",
+      "como": "A questão pede o número de itens certos. Marque cada item separadamente, pois a afirmação sobre totais de partidas dobradas costuma estar certa."
+    },
+    {
+      "ponto": "Conta de resultado versus conta patrimonial",
+      "banca": "Cebraspe",
+      "como": "Despesa e receita aparecem na DRE, e caixa e passivo aparecem no balanço. A alternativa errada troca os dois grupos."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O que é conta?",
+      "v": "Unidade básica de registro de um elemento do patrimônio."
+    },
+    {
+      "f": "O que é razonete?",
+      "v": "Representação em T da conta, com débitos à esquerda e créditos à direita."
+    },
+    {
+      "f": "Lado do débito e lado do crédito no razonete",
+      "v": "Débito à esquerda, crédito à direita."
+    },
+    {
+      "f": "Débito significa aumento ou diminuição?",
+      "v": "Depende da natureza da conta."
+    },
+    {
+      "f": "Aumento de ativo é lançado a",
+      "v": "Débito."
+    },
+    {
+      "f": "Diminuição de ativo é lançada a",
+      "v": "Crédito."
+    },
+    {
+      "f": "Aumento de passivo é lançado a",
+      "v": "Crédito."
+    },
+    {
+      "f": "Diminuição de passivo é lançada a",
+      "v": "Débito."
+    },
+    {
+      "f": "Aumento de patrimônio líquido é lançado a",
+      "v": "Crédito."
+    },
+    {
+      "f": "Aumento de receita é lançado a",
+      "v": "Crédito."
+    },
+    {
+      "f": "Aumento de despesa é lançado a",
+      "v": "Débito."
+    },
+    {
+      "f": "Natureza devedora são de quais grupos?",
+      "v": "Ativo e despesa."
+    },
+    {
+      "f": "Natureza credora são de quais grupos?",
+      "v": "Passivo, patrimônio líquido e receita."
+    },
+    {
+      "f": "Saldo final de conta devedora",
+      "v": "Saldo inicial + débitos − créditos."
+    },
+    {
+      "f": "Caixa com saldo inicial devedor de 10.000, débitos 25.000 e créditos 18.000. Saldo final?",
+      "v": "17.000 devedor."
+    },
+    {
+      "f": "Fornecedores com saldo inicial credor de 12.000, débitos 9.000 e créditos 15.000. Saldo final?",
+      "v": "18.000 credor."
+    },
+    {
+      "f": "O que são partidas dobradas?",
+      "v": "Registro de todo fato em duas ou mais contas, com débito e crédito de mesmo valor."
+    },
+    {
+      "f": "Soma dos débitos de um conjunto correto de lançamentos é igual a quê?",
+      "v": "À soma dos créditos."
+    },
+    {
+      "f": "Compra à vista de mercadoria: qual é o lançamento?",
+      "v": "Débito em estoque e crédito em caixa."
+    },
+    {
+      "f": "Venda à vista: qual é o lançamento?",
+      "v": "Débito em caixa e crédito em receita de vendas."
+    },
+    {
+      "f": "Pagamento de salários à vista: qual é o lançamento?",
+      "v": "Débito em despesa com salários e crédito em caixa."
+    },
+    {
+      "f": "Integralização de capital em dinheiro: qual é o lançamento?",
+      "v": "Débito em caixa e crédito em capital social."
+    },
+    {
+      "f": "Plano de contas",
+      "v": "Conjunto ordenado de todas as contas da entidade, organizado em grupos com código."
+    },
+    {
+      "f": "Na codificação decimal, o grupo 1 indica qual elemento?",
+      "v": "Ativo."
+    },
+    {
+      "f": "Na codificação decimal, o grupo 4 indica qual elemento?",
+      "v": "Receitas."
+    },
+    {
+      "f": "Na codificação decimal, o grupo 5 indica qual elemento?",
+      "v": "Despesas."
+    },
+    {
+      "f": "O que é conta retificadora?",
+      "v": "Conta que reduz o saldo de outra conta do mesmo grupo."
+    },
+    {
+      "f": "Natureza da depreciação acumulada",
+      "v": "Credora, oposta à do ativo imobilizado."
+    },
+    {
+      "f": "Diário é organizado por qual critério?",
+      "v": "Ordem cronológica."
+    },
+    {
+      "f": "Razão é organizado por qual critério?",
+      "v": "Por conta."
+    },
+    {
+      "f": "Regime de competência registra o fato quando?",
+      "v": "Quando ocorre, e não quando há entrada ou saída de caixa."
+    },
+    {
+      "f": "Conta de despesa é de resultado ou patrimonial?",
+      "v": "De resultado, aparece na DRE."
+    },
+    {
+      "f": "Conta de caixa é de resultado ou patrimonial?",
+      "v": "Patrimonial, aparece no balanço."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta corretamente as regras de lançamento para aumentos de ativo e de passivo.",
+      "alternativas": [
+        "A) Aumento de ativo: crédito; aumento de passivo: débito.",
+        "B) Aumento de ativo: débito; aumento de passivo: crédito.",
+        "C) Aumento de receita: débito.",
+        "D) Diminuição de ativo: débito.",
+        "E) Aumento de despesa: crédito."
+      ],
+      "gabarito": "B",
+      "comentario": "O ativo aumenta a débito e o passivo aumenta a crédito, o que mantém o equilíbrio da equação. A alternativa A inverte as duas regras. As alternativas C, D e E também trocam o lado de receita, diminuição de ativo e despesa, respectivamente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A empresa compra mercadoria à vista por R$ 6.000,00. Assinale a opção que apresenta o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 6.000 / C Estoque 6.000",
+        "B) D Despesa 6.000 / C Caixa 6.000",
+        "C) D Estoque 6.000 / C Caixa 6.000",
+        "D) D Fornecedores 6.000 / C Caixa 6.000",
+        "E) D Caixa 6.000 / C Receita 6.000"
+      ],
+      "gabarito": "C",
+      "comentario": "O estoque, que é ativo, aumenta a débito, e o caixa, também ativo, diminui a crédito. A alternativa A inverte as contas. A alternativa B lança uma despesa que não ocorreu, e as alternativas D e E usam contas que não estão envolvidas na compra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A conta Caixa apresenta saldo inicial devedor de R$ 10.000,00, débitos de R$ 25.000,00 e créditos de R$ 18.000,00 no período. Assinale a opção que indica o saldo final.",
+      "alternativas": [
+        "A) R$ 53.000,00 devedor",
+        "B) R$ 17.000,00 credor",
+        "C) R$ 7.000,00 devedor",
+        "D) R$ 17.000,00 devedor",
+        "E) R$ 35.000,00 credor"
+      ],
+      "gabarito": "D",
+      "comentario": "Como o caixa tem natureza devedora, o saldo final é 10.000 + 25.000 − 18.000 = 17.000, devedor. A alternativa A soma débitos e créditos ao saldo inicial (10.000 + 25.000 + 18.000). A alternativa C ignora o saldo inicial (25.000 − 18.000)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A conta Fornecedores apresenta saldo inicial credor de R$ 12.000,00, débitos de R$ 9.000,00 e créditos de R$ 15.000,00 no período. Assinale a opção que indica o saldo final.",
+      "alternativas": [
+        "A) R$ 18.000,00 credor",
+        "B) R$ 27.000,00 credor",
+        "C) R$ 9.000,00 devedor",
+        "D) R$ 3.000,00 credor",
+        "E) R$ 24.000,00 devedor"
+      ],
+      "gabarito": "A",
+      "comentario": "Fornecedores tem natureza credora. O saldo final é 12.000 + 15.000 − 9.000 = 18.000, credor. A alternativa B soma os créditos sem considerar os débitos. A alternativa E inverte a natureza da conta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa realizou compra à vista de mercadoria de R$ 6.000,00, venda à vista de R$ 9.000,00 com custo de R$ 5.000,00 e pagamento de salários de R$ 3.000,00, todos com registro pelas partidas dobradas. Assinale a opção que indica a soma dos débitos e a soma dos créditos.",
+      "alternativas": [
+        "A) Débitos 17.000 e créditos 23.000.",
+        "B) Débitos 23.000 e créditos 20.000.",
+        "C) Débitos 23.000 e créditos 17.000.",
+        "D) Débitos 9.000 e créditos 14.000.",
+        "E) Débitos 23.000 e créditos 23.000."
+      ],
+      "gabarito": "E",
+      "comentario": "Débitos: 6.000 (estoque) + 9.000 (caixa) + 5.000 (CMV) + 3.000 (despesa) = 23.000. Créditos: 6.000 (caixa) + 9.000 (receita) + 5.000 (estoque) + 3.000 (caixa) = 23.000. Nas partidas dobradas, os totais devem ser iguais. As demais alternativas apresentam totais diferentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A entidade paga à vista R$ 1.500,00 de aluguel. Assinale a opção que apresenta o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 1.500 / C Despesa 1.500",
+        "B) D Receita 1.500 / C Caixa 1.500",
+        "C) D Aluguel 1.500 / C Passivo 1.500",
+        "D) D Despesa de aluguel 1.500 / C Caixa 1.500",
+        "E) D Caixa 1.500 / C Receita 1.500"
+      ],
+      "gabarito": "D",
+      "comentario": "A despesa aumenta a débito, e o caixa diminui a crédito. A alternativa A inverte as duas regras. A alternativa E trata o pagamento como recebimento de receita, e a C lança um passivo que não existe."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um plano de contas codificado, o código 1 indica ativo, 2 indica passivo, 3 indica patrimônio líquido, 4 indica receitas e 5 indica despesas. Assinale a opção correta.",
+      "alternativas": [
+        "A) A conta 2.1.01 é conta do ativo circulante.",
+        "B) A conta 4 é conta de despesa.",
+        "C) A conta 3 é conta de passivo.",
+        "D) A conta 5 é conta de receita.",
+        "E) A conta 1.1.01 é conta do ativo circulante."
+      ],
+      "gabarito": "E",
+      "comentario": "Pela codificação, o grupo 1 é o ativo, e 1.1 indica o ativo circulante. A conta 2.1.01 pertence ao passivo. As alternativas B e D trocam receitas e despesas, e a C confunde patrimônio líquido com passivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Os sócios integralizam capital em dinheiro de R$ 50.000,00. Assinale a opção que apresenta o lançamento correto.",
+      "alternativas": [
+        "A) D Capital social 50.000 / C Caixa 50.000",
+        "B) D Caixa 50.000 / C Capital social 50.000",
+        "C) D Caixa 50.000 / C Receita 50.000",
+        "D) D Caixa 50.000 / C Passivo 50.000",
+        "E) D Despesa 50.000 / C Caixa 50.000"
+      ],
+      "gabarito": "B",
+      "comentario": "O caixa é ativo e aumenta a débito. O capital social, que é patrimônio líquido, aumenta a crédito. A alternativa A inverte as duas contas. A alternativa C registra receita que não existe, e a D registra passivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. Aumento de ativo é lançado a débito. II. Diminuição de passivo é lançada a crédito. III. Aumento de receita é lançado a crédito. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certa.",
+        "B) Apenas III está certa.",
+        "C) I e III estão certas.",
+        "D) II e III estão certas.",
+        "E) I, II e III estão certas."
+      ],
+      "gabarito": "C",
+      "comentario": "I está certa, pois o ativo aumenta a débito. III está certa, pois a receita aumenta a crédito. II está errada, porque a diminuição de passivo é lançada a débito, e não a crédito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A depreciação acumulada é conta retificadora do ativo imobilizado. Assinale a opção que indica corretamente sua natureza de saldo.",
+      "alternativas": [
+        "A) Devedora, como os demais ativos.",
+        "B) Credora, por reduzir o valor do ativo.",
+        "C) Credora, por ser uma despesa.",
+        "D) Devedora, por ser uma despesa.",
+        "E) Indiferente, pois depende do período."
+      ],
+      "gabarito": "B",
+      "comentario": "A retificadora tem efeito oposto ao da conta que retifica. Como reduz o ativo imobilizado, sua natureza é credora. A alternativa A ignora a função retificadora. A alternativa C atribui a ela a natureza de despesa, que é outra conta do resultado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A entidade recebe um empréstimo bancário de R$ 20.000,00 em dinheiro. Assinale a opção que apresenta o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 20.000 / C Receita 20.000",
+        "B) D Empréstimos a pagar 20.000 / C Caixa 20.000",
+        "C) D Caixa 20.000 / C Despesa financeira 20.000",
+        "D) D Despesa financeira 20.000 / C Caixa 20.000",
+        "E) D Caixa 20.000 / C Empréstimos a pagar 20.000"
+      ],
+      "gabarito": "E",
+      "comentario": "O caixa aumenta a débito e o passivo de empréstimos aumenta a crédito. A alternativa B inverte o sentido do lançamento. As alternativas C e D envolvem despesa financeira, que não ocorre no recebimento do empréstimo, e a A registra receita indevida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A conta Caixa tem saldo inicial devedor de R$ 4.000,00, débitos de R$ 12.000,00 e créditos de R$ 9.500,00 no período. Assinale a opção que indica o saldo final.",
+      "alternativas": [
+        "A) R$ 6.500,00 devedor",
+        "B) R$ 6.500,00 credor",
+        "C) R$ 25.500,00 devedor",
+        "D) R$ 2.500,00 devedor",
+        "E) R$ 16.000,00 devedor"
+      ],
+      "gabarito": "A",
+      "comentario": "O saldo final é 4.000 + 12.000 − 9.500 = 6.500, devedor, pois o caixa tem natureza devedora. A alternativa C soma débitos e créditos ao saldo inicial. A alternativa D ignora o saldo inicial (12.000 − 9.500)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A conta Duplicatas a Receber tem saldo inicial devedor de R$ 30.000,00, vendas a prazo de R$ 14.000,00 lançadas a débito e recebimentos de R$ 21.000,00 lançados a crédito. Assinale a opção que indica o saldo final.",
+      "alternativas": [
+        "A) R$ 23.000,00 credor",
+        "B) R$ 65.000,00 devedor",
+        "C) R$ 44.000,00 devedor",
+        "D) R$ 23.000,00 devedor",
+        "E) R$ 7.000,00 devedor"
+      ],
+      "gabarito": "D",
+      "comentario": "Duplicatas a receber é ativo, com natureza devedora. O saldo final é 30.000 + 14.000 − 21.000 = 23.000, devedor. A alternativa A inverte a natureza. A alternativa C ignora os recebimentos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A entidade paga R$ 9.000,00 a fornecedor com dinheiro do caixa. Assinale a opção que apresenta o lançamento correto.",
+      "alternativas": [
+        "A) D Caixa 9.000 / C Fornecedores 9.000",
+        "B) D Fornecedores 9.000 / C Caixa 9.000",
+        "C) D Despesa 9.000 / C Caixa 9.000",
+        "D) D Fornecedores 9.000 / C Receita 9.000",
+        "E) D Caixa 9.000 / C Despesa 9.000"
+      ],
+      "gabarito": "B",
+      "comentario": "A dívida com fornecedores, que é passivo, diminui a débito, e o caixa diminui a crédito. A alternativa A registra o recebimento de dívida, o que inverte o fato. As demais alternativas criam despesa ou receita que não ocorreram."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a conta de resultado entre as listadas.",
+      "alternativas": [
+        "A) Caixa",
+        "B) Fornecedores",
+        "C) Capital social",
+        "D) Despesa com salários",
+        "E) Imóveis"
+      ],
+      "gabarito": "D",
+      "comentario": "Despesas e receitas são contas de resultado, que aparecem na DRE. Caixa, fornecedores, capital social e imóveis são contas patrimoniais, que aparecem no balanço patrimonial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. Em cada lançamento, o total debitado é igual ao total creditado. II. Lançamento simples dispensa contrapartida, desde que haja controle. III. O plano de contas pode ser organizado em grupos com código decimal. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 3",
+        "D) 4",
+        "E) 2"
+      ],
+      "gabarito": "E",
+      "comentario": "I está certo, pois é o princípio das partidas dobradas. III está certo, pois a codificação decimal é usual em planos de contas. II está errado, porque o método exige contrapartida em todo lançamento. Portanto, há 2 itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A empresa vende a prazo mercadoria por R$ 7.000,00, cujo custo é de R$ 4.000,00. Considerando o registro pelas partidas dobradas, assinale a opção que indica a soma dos débitos lançados nessas duas operações.",
+      "alternativas": [
+        "A) R$ 4.000,00",
+        "B) R$ 7.000,00",
+        "C) R$ 11.000,00",
+        "D) R$ 14.000,00",
+        "E) R$ 3.000,00"
+      ],
+      "gabarito": "C",
+      "comentario": "A venda gera débito em duplicatas a receber de 7.000 e o custo gera débito em CMV de 4.000. A soma dos débitos é 11.000. A alternativa D (14.000) soma os dois lados da venda (débito e crédito de 7.000) e não corresponde aos débitos, e a B considera apenas um dos lançamentos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A conta Caixa tem saldo devedor de R$ 17.000,00 e a conta Bancos tem saldo devedor de R$ 8.000,00. Assinale a opção que indica o saldo somado dessas duas contas.",
+      "alternativas": [
+        "A) R$ 25.000,00 devedor",
+        "B) R$ 9.000,00 devedor",
+        "C) R$ 8.000,00 devedor",
+        "D) R$ 17.000,00 devedor",
+        "E) R$ 33.000,00 devedor"
+      ],
+      "gabarito": "A",
+      "comentario": "Ambas são contas de ativo, com natureza devedora. Somadas, 17.000 + 8.000 = 25.000, devedor. A alternativa B subtrai os saldos. A alternativa E soma o dobro de um dos saldos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Ao lançar o recebimento em caixa de uma receita de aluguel de R$ 2.500,00, assinale a opção que indica a natureza do saldo da conta Receita de Aluguel.",
+      "alternativas": [
+        "A) Devedor de R$ 2.500,00.",
+        "B) Credor de R$ 2.500,00.",
+        "C) Credor de R$ 5.000,00.",
+        "D) Zero.",
+        "E) Devedor de R$ 5.000,00."
+      ],
+      "gabarito": "B",
+      "comentario": "A receita tem natureza credora e aumenta a crédito. Como o lançamento foi de 2.500, o saldo é credor de 2.500. A alternativa C dobra o valor sem motivo, e a alternativa A inverte a natureza."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a natureza do saldo de uma conta de despesa.",
+      "alternativas": [
+        "A) Credora.",
+        "B) Zero.",
+        "C) Indefinida, pois depende do período.",
+        "D) Devedora.",
+        "E) Mista."
+      ],
+      "gabarito": "D",
+      "comentario": "A despesa aumenta a débito, por isso sua natureza é devedora. As demais alternativas não correspondem à natureza da despesa. A alternativa A seria a natureza da receita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Ao final de um período, a soma dos débitos registrados em um conjunto de lançamentos pelas partidas dobradas é de R$ 150.000,00. Assinale a opção que indica a soma dos créditos desse mesmo conjunto.",
+      "alternativas": [
+        "A) R$ 150.000,00",
+        "B) R$ 75.000,00",
+        "C) R$ 300.000,00",
+        "D) R$ 0,00",
+        "E) Depende do plano de contas."
+      ],
+      "gabarito": "A",
+      "comentario": "Pelo método das partidas dobradas, todo lançamento tem débito e crédito de mesmo valor, então a soma dos créditos é igual à dos débitos. A alternativa C dobra o valor como se os dois lados fossem somados, o que não ocorre."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A entidade integraliza capital de R$ 100.000,00 em duas partes: R$ 60.000,00 em caixa e R$ 40.000,00 em imóveis. Assinale a opção que indica a soma dos débitos lançados nessa operação.",
+      "alternativas": [
+        "A) R$ 40.000,00",
+        "B) R$ 60.000,00",
+        "C) R$ 100.000,00",
+        "D) R$ 160.000,00",
+        "E) R$ 200.000,00"
+      ],
+      "gabarito": "C",
+      "comentario": "Os débitos são caixa de 60.000 e imóveis de 40.000, que somam 100.000. O crédito a capital social também é de 100.000, o que confirma as partidas dobradas. As alternativas A e B consideram apenas uma parte, e D e E somam valores que não aparecem no registro."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

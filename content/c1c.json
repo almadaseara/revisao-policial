@@ -1,0 +1,999 @@
+{
+ "id": "c1c",
+ "titulo": "Tramitação do inquérito policial: diligências, interrogatório, identificação, sigilo e requisição de dados",
+ "resumo": [
+  {
+   "titulo": "A. Diligências do art. 6º: o roteiro mínimo do delegado",
+   "texto": [
+    "Logo que toma conhecimento da infração, a autoridade policial tem um **roteiro mínimo** de providências. A lista do art. 6º serve de guia, e a prova cobra sobretudo a ordem lógica: primeiro proteger o local, depois colher provas e ouvir as pessoas.",
+    "O inciso I manda o delegado ir ao local e **preservar o estado das coisas** até a chegada dos peritos. Já a apreensão de objetos (inciso II) só deve ocorrer **depois** que os peritos os liberarem. O erro típico é inverter essa sequência.",
+    "Os incisos V a X tratam de pessoas: ouvir o indiciado (com as regras do interrogatório judicial, no que couber), fazer reconhecimentos e acareações, pedir perícias, identificar o investigado, levantar a vida pregressa e, desde 2016 (Lei 13.257), colher informações sobre a existência de filhos, suas idades, se possuem deficiência e o nome e contato de eventual responsável pelos cuidados deles, indicado pela pessoa presa (inciso X)."
+   ],
+   "lei": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\nV - ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII, deste Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;\nVI - proceder a reconhecimento de pessoas e coisas e a acareações;\nVII - determinar, se for caso, que se proceda a exame de corpo de delito e a quaisquer outras perícias;\nVIII - ordenar a identificação do indiciado pelo processo datiloscópico, se possível, e fazer juntar aos autos sua folha de antecedentes;\nIX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter.\nX - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa.",
+   "itens": [
+    "Primeiro ato no local: [[preservar o estado das coisas]] até a chegada dos peritos.",
+    "Apreensão de objetos só [[após a liberação pelos peritos]].",
+    "A lista do art. 6º é um roteiro: o delegado [[não fica limitado]] a ele, mas deve cumprir o mínimo.",
+    "Oitiva do indiciado segue o interrogatório judicial [[no que for aplicável]].",
+    "Inciso X (filhos da pessoa presa) foi incluído pela Lei 13.257/2016: [[tema de prova recente]].",
+    "Vida pregressa (inciso IX): condição individual, familiar e social, condição econômica, atitude e estado de ânimo antes, durante e depois do crime, e [[temperamento e caráter]].",
+    "Inciso X: filhos, idades, deficiência e contato do [[responsável indicado pela pessoa presa]]."
+   ],
+   "exemplo": "Homicídio com corpo no chão de uma casa. O delegado chega, isola o local, não mexe na arma, aguarda os peritos e só depois apreende a arma já liberada.",
+   "juris": [],
+   "atencao": "Não confunda ‘apreender’ com ‘preservar’. Preservar é imediato. Apreender depende da liberação pelos peritos."
+  },
+  {
+   "titulo": "B. Reprodução simulada e interrogatório policial",
+   "texto": [
+    "A **reprodução simulada** dos fatos (a famosa reconstituição) é permitida pelo art. 7º, desde que não contrarie a moralidade ou a ordem pública. O exemplo clássico de vedação é a reprodução de um estupro. O ponto que mais cai é este: o investigado **não é obrigado a participar**, porque ninguém é obrigado a produzir prova contra si.",
+    "O **interrogatório policial** segue, no que for cabível, as regras do interrogatório judicial. O indiciado tem direito ao silêncio e deve ser **advertido** dele antes de falar. Se o delegado não fizer a advertência, o STJ fala em nulidade relativa, conforme sua jurisprudência consolidada (confira o entendimento atual).",
+    "A presença de advogado no interrogatório policial é o ponto mais disputado. Antes da Lei 13.245/2016, a regra era que o indiciado deveria ser alertado do direito de ter advogado presente, e o interrogatório sem ele seria válido se o próprio indiciado quisesse falar. Depois da lei, o Estatuto da OAB passou a falar em nulidade absoluta quando o advogado é impedido de assistir, e há duas correntes sobre a indispensabilidade. Se a questão cobrar a posição da banca, leia o enunciado com atenção."
+   ],
+   "lei": "Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública.",
+   "itens": [
+    "Reprodução simulada: permitida, mas [[o investigado não é obrigado a participar]].",
+    "Vedação expressa: [[moralidade e ordem pública]].",
+    "Interrogatório policial: aplica-se o interrogatório judicial, [[no que for cabível]].",
+    "Advertência do silêncio: sua falta gera [[nulidade relativa]] (confira a jurisprudência atual).",
+    "Termo de confissão policial deve ser assinado por [[duas testemunhas]] que ouviram a leitura.",
+    "Estatuto da OAB (art. 7º, XXI): assistir o cliente investigado, sob pena de [[nulidade absoluta]] do interrogatório."
+   ],
+   "exemplo": "Um indiciado confessa em sede policial sem que o delegado tenha lhe informado o direito ao silêncio. A defesa alega nulidade. A resposta depende de a questão cobrar a posição do STJ (nulidade relativa) ou a regra geral do IP.",
+   "juris": [],
+   "atencao": "Não diga que o interrogatório policial exige advogado de forma pacífica. A banca costuma cobrar que a questão ainda é debatida, com duas correntes. Responda sempre pela regra do enunciado."
+  },
+  {
+   "titulo": "C. Requerimento de diligências e perícias obrigatórias",
+   "texto": [
+    "O ofendido, seu representante legal e o indiciado **podem requerer qualquer diligência**. Quem decide é a autoridade: a diligência será feita ou não, a juízo dela. O delegado não é obrigado a atender o pedido, mas precisa **fundamentar a recusa**, dizendo por que a diligência é desnecessária ou incabível.",
+    "Há uma exceção que não se negocia. Quando a infração deixa vestígios, o **exame de corpo de delito é indispensável** (art. 158), e a confissão do acusado não pode substituí-lo. O art. 184 completa a ideia: a perícia requerida pode ser negada, salvo o exame de corpo de delito, quando não for necessária ao esclarecimento da verdade."
+   ],
+   "lei": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade.\nArt. 158. Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",
+   "itens": [
+    "Quem pode requerer diligência: [[ofendido, representante legal e indiciado]].",
+    "A diligência requerida é realizada ou não, [[a juízo da autoridade]].",
+    "Indeferimento deve ser [[fundamentado]].",
+    "Crime que deixa vestígios: exame de corpo de delito [[indispensável]].",
+    "Confissão [[não supre]] o exame de corpo de delito.",
+    "Art. 184: fora o exame de corpo de delito, a perícia pode ser [[negada]] se não for necessária."
+   ],
+   "exemplo": "Vítima de estupro pede ao delegado que seja feito exame de corpo de delito. O delegado pode negar a perícia de outra coisa irrelevante, mas não pode deixar de fazer o exame, ainda que o acusado confesse.",
+   "juris": [],
+   "atencao": "Ter o pedido indeferido não é nulidade. O que a lei exige é a fundamentação. A ausência do exame de corpo de delito em crime com vestígio, sim, prejudica a prova."
+  },
+  {
+   "titulo": "D. Inquérito contra agentes de segurança por uso de força letal (art. 14-A)",
+   "texto": [
+    "A Lei 13.964/2019 criou o art. 14-A para os casos em que policiais e outros agentes do art. 144 da Constituição figuram como investigados por **uso de força letal** no exercício da função, consumado ou tentado. Isso vale também para militares das Forças Armadas em operações de Garantia da Lei e da Ordem (GLO), conforme o § 6º.",
+    "O investigado deve ser **citado da instauração** e tem 48 horas para constituir defensor. Não o fazendo, a autoridade intima a instituição a que ele pertencia à época dos fatos, que tem outras 48 horas para indicar defensor. A defesa cabe **preferencialmente à Defensoria Pública**; onde ela não estiver instalada, a União ou o Estado deve disponibilizar profissional para a defesa administrativa.",
+    "Há um detalhe de prova: os §§ 3º a 5º foram vetados pelo Presidente, mas o Congresso derrubou o veto em 2021, e eles integram o CPP. O custo da defesa, na falta da Defensoria, fica com o orçamento da instituição do investigado."
+   ],
+   "lei": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem.",
+   "itens": [
+    "Investigado citado da instauração: prazo de [[48 horas]] para constituir defensor.",
+    "Sem defensor constituído, a instituição tem [[mais 48 horas]] para indicar um.",
+    "Defesa cabe [[preferencialmente à Defensoria Pública]].",
+    "Aplica-se a agentes do art. 144 e, em GLO, a militares das Forças Armadas (§ 6º).",
+    "Os §§ 3º a 5º foram [[vetados e depois reincorporados]] pela derrubada do veto em 2021.",
+    "Não se confunde com a regra geral do indiciado, que [[não tem essa citação obrigatória]]."
+   ],
+   "exemplo": "Um policial civil age em cumprimento de mandado e atinge fatalmente um criminoso. Instaurado o IP, ele é citado para constituir defensor em 48 horas. Se não o fizer, a instituição indica defensor.",
+   "juris": [],
+   "atencao": "Cuidado com os prazos: são dois de 48 horas, um para o investigado e outro para a instituição. A defesa é preferencial da Defensoria, mas o Estado pode ter que fornecer profissional quando ela não atua."
+  },
+  {
+   "titulo": "E. Identificação criminal (Lei 12.037/2009)",
+   "texto": [
+    "A regra constitucional é que o **civilmente identificado** não será submetido à identificação criminal, salvo nas hipóteses previstas em lei. Documentos civis incluem carteira de identidade, carteira de trabalho, passaporte, carteira funcional e outro documento público que permita a identificação.",
+    "A Lei 12.037/2009 traz as exceções (art. 3º). Entre elas: documento com rasura ou indício de falsificação (I), documento insuficiente (II), documentos de identidade distintos com informações conflitantes (III), identificação essencial às investigações, segundo despacho da autoridade judiciária (IV), uso de outros nomes ou qualificações nos registros policiais (V) e estado de conservação ou distância temporal ou de localidade da expedição do documento que impeça a identificação completa (VI).",
+    "A **Lei 15.295/2025** acrescentou o **inciso VII** ao art. 3º: pode haver identificação criminal, mesmo com documento apresentado, quando houver **recebimento da denúncia pelo juiz** por (a) crime praticado com grave violência contra a pessoa; (b) crime contra a liberdade sexual ou crime sexual contra vulnerável; (c) crimes contra criança ou adolescente previstos nos arts. 240, 241, 241-A, 241-B e 241-C do ECA; ou (d) crime do art. 2º da Lei 12.850/2013, quando a organização criminosa utilizar ou tiver à sua disposição armas de fogo. Nas hipóteses dos incisos IV e VII, a identificação criminal inclui a **coleta de material biológico para obtenção do perfil genético** (art. 5º, §1º). Note o gatilho: é o recebimento da denúncia, não a prisão ou o indiciamento."
+   ],
+   "lei": "Art. 5º, LVIII, CF: o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.\nLei 12.037/2009, art. 3º: Embora apresentado documento de identificação, poderá ocorrer identificação criminal quando:\nI - o documento apresentar rasura ou tiver indício de falsificação;\nII - o documento apresentado for insuficiente para identificar cabalmente o indiciado;\nIII - o indiciado portar documentos de identidade distintos, com informações conflitantes entre si;\nIV - a identificação criminal for essencial às investigações policiais, segundo despacho da autoridade judiciária competente;\nV - constar de registros policiais o uso de outros nomes ou diferentes qualificações;\nVI - o estado de conservação ou a distância temporal ou da localidade da expedição do documento apresentado impossibilite a completa identificação dos caracteres essenciais;\nVII - houver recebimento da denúncia pelo juiz por: a) crime praticado com grave violência contra a pessoa; b) crime contra a liberdade sexual ou crime sexual contra vulnerável; c) crimes contra criança ou adolescente previstos nos arts. 240, 241, 241-A, 241-B e 241-C da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente); d) crime previsto no art. 2º da Lei nº 12.850, de 2 de agosto de 2013, quando a organização criminosa utilizar ou tiver à sua disposição armas de fogo.\nArt. 5º, § 1º Nas hipóteses dos incisos IV e VII do caput do art. 3º, a identificação criminal incluirá a coleta de material biológico para a obtenção do perfil genético.",
+   "itens": [
+    "Regra: civilmente identificado [[não passa por identificação criminal]].",
+    "Exceção: documento com [[rasura ou indício de falsificação]].",
+    "Exceção: [[uso de outros nomes]] ou qualificações nos registros policiais.",
+    "Identificação criminal por despacho [[da autoridade judiciária]] quando essencial às investigações.",
+    "Identificação criminal inclui [[processo datiloscópico e fotográfico]] (art. 5º da lei).",
+    "Inciso VII (Lei 15.295/2025): identificação criminal após o [[recebimento da denúncia]] por grave violência contra a pessoa, crime sexual, crimes dos arts. 240 a 241-C do ECA ou art. 2º da Lei 12.850 com armas.",
+    "Nos incisos IV e VII, a identificação inclui o [[perfil genético]] (art. 5º, §1º)."
+   ],
+   "exemplo": "Pessoa apresenta carteira de identidade com rasura visível. Pode haver identificação criminal, porque a exceção do art. 3º, I, se aplica.",
+   "juris": [],
+   "atencao": "Não é porque o indiciado não tem documento que ele será identificado criminalmente. A exceção depende de uma das hipóteses da lei. A banca gosta de trocar ‘civilmente identificado’ por ‘identificado sem documento’."
+  },
+  {
+   "titulo": "F. Requisição de dados cadastrais e de localização (arts. 13-A e 13-B)",
+   "texto": [
+    "Os arts. 13-A e 13-B, incluídos pela Lei 13.344/2016, criaram dois regimes. O primeiro trata de **dados cadastrais** (nome, filiação, endereço) de vítimas e suspeitos, em crimes como sequestro, cárcere privado, redução à condição análoga à de escravo, tráfico de pessoas, extorsão mediante restrição da liberdade, extorsão mediante sequestro e envio ilegal de criança ao exterior. Nesse caso, o delegado ou o membro do MP requisita **sem ordem judicial**, a órgãos públicos ou empresas privadas.",
+    "O segundo trata de **sinais e informações para localizar** a vítima ou o suspeito em curso do crime. Exige **autorização judicial**. Se o juiz não se manifestar em 12 horas, a autoridade pode exigir a entrega de modo direto, comunicando imediatamente o juízo, e a medida fica sujeita a controle posterior. O prazo é de até 30 dias, renovável uma vez por igual período.",
+    "O STF, ao julgar a ADI 5.642, considerou os dois dispositivos constitucionais. O STF também deixou claro que a previsão do art. 13-A não dá ao MP o poder de pedir diretamente dados fiscais à Receita Federal. Isso é outra questão, que cai em tramitação e sigilo fiscal.",
+    "Detalhes literais: a requisição do art. 13-A é atendida no prazo de **24 horas** e deve conter o nome da autoridade requisitante, o número do inquérito policial e a identificação da unidade de polícia judiciária responsável. No art. 13-B, \"sinal\" significa posicionamento da estação de cobertura, setorização e intensidade de radiofrequência (§ 1º); o sinal não permite acesso ao conteúdo da comunicação (§ 2º, I) e, para períodos superiores a 30 dias, exige ordem judicial (§ 2º, III); o inquérito deve ser instaurado em até **72 horas** do registro da ocorrência (§ 3º)."
+   ],
+   "lei": "",
+   "itens": [
+    "13-A: dados cadastrais, [[sem ordem judicial]], a órgãos públicos ou empresas privadas.",
+    "13-B: sinais e localização exigem [[autorização judicial]].",
+    "Sem resposta do juiz em [[12 horas]], a autoridade pode exigir de modo direto, com comunicação ao juízo.",
+    "Prazo do 13-B: até [[30 dias]], renovável uma vez.",
+    "Acesso ao [[conteúdo da comunicação]] continua dependendo de autorização judicial.",
+    "A expressão ‘crimes relacionados ao tráfico de pessoas’ do 13-B corresponde ao rol do 13-A, [[segundo o STF]].",
+    "Requisição do art. 13-A: atendida em [[24 horas]].",
+    "13-B: inquérito instaurado em até [[72 horas]] do registro da ocorrência (§ 3º)."
+   ],
+   "exemplo": "Em um caso de extorsão mediante sequestro, o delegado pede à operadora os dados cadastrais de um suspeito. Não precisa de juiz. Se quiser a localização em tempo real pelo sinal do celular, precisa de autorização judicial.",
+   "juris": [
+    {
+     "t": "STF, ADI 5.642: constitucionais os arts. 13-A e 13-B do CPP, com a regra de 12 horas e controle judicial posterior.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Dado cadastral é sem juiz. Sinal de localização é com juiz. A banca costuma misturar os dois regimes. Confira também a diferença entre a requisição do 13-A e o acesso ao conteúdo da comunicação."
+  },
+  {
+   "titulo": "G. Sigilo, acesso do advogado e a Súmula Vinculante 14",
+   "texto": [
+    "O inquérito é **sigiloso** em relação ao público em geral, mas não em relação aos envolvidos (ofendido, indiciado e seus advogados). O sigilo é o necessário à elucidação do fato ou exigido pelo interesse da sociedade (art. 20). A autoridade pode decretar sigilo de peças específicas, como um pedido de prisão que ainda não foi cumprido.",
+    "O Estatuto da OAB (art. 7º, XIV) garante ao advogado o direito de examinar autos de investigação, mesmo sem procuração, e copiar peças. A **Súmula Vinculante 14** resolveu a controvérsia: o defensor tem acesso amplo aos elementos de prova **já documentados** que digam respeito ao exercício da defesa.",
+    "Na prática, o advogado não tem acesso a diligências ainda em curso e não documentadas. Um mandado de prisão temporária, por exemplo, não deve ser juntado aos autos antes do cumprimento, sob pena de frustrar a medida."
+   ],
+   "lei": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nEstatuto da OAB, art. 7º, XIV: examinar, em qualquer instituição responsável por conduzir investigação, mesmo sem procuração, autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, ainda que conclusos à autoridade, podendo copiar peças e tomar apontamentos, em meio físico ou digital;",
+   "itens": [
+    "IP é sigiloso para o [[público em geral]], mas não para os envolvidos.",
+    "O advogado acessa o que já foi [[documentado]] nos autos.",
+    "Sigilo pode recair sobre [[peças específicas]], como pedido de prisão ainda não cumprido.",
+    "Súmula Vinculante 14: acesso amplo aos elementos de prova que digam respeito ao [[direito de defesa]].",
+    "O advogado examina autos [[mesmo sem procuração]] (EOAB, art. 7º, XIV).",
+    "Diligência em curso e não documentada [[pode ser restringida]]."
+   ],
+   "exemplo": "O delegado pede prisão temporária do investigado e a decisão fica nos autos. Se a cópia estiver juntada, o advogado teria acesso antes da prisão. Por isso, o mandado de prisão deve ficar fora dos autos até o cumprimento.",
+   "juris": [
+    {
+     "t": "STF, Súmula Vinculante 14: a defesa tem acesso amplo aos elementos de prova já documentados no inquérito que digam respeito ao exercício do direito de defesa.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Sigilo não é sinônimo de negar acesso ao advogado. A regra é o contrário: o advogado acessa o que já está documentado. Qualquer resposta que diga que o advogado não pode ver o IP, em regra, está errada."
+  },
+  {
+   "titulo": "H. Dispositivos especiais: curador, incomunicabilidade e recepção",
+   "texto": [
+    "O art. 15 manda o delegado nomear **curador** ao indiciado menor. A regra perdeu utilidade: a maioridade civil passou de 21 para 18 anos com o Código Civil de 2002, e a maioridade penal também é aos 18. Assim, não há mais indiciado civilmente menor que penalmente maior.",
+    "O art. 21 trata da **incomunicabilidade** do preso. Pela letra, ela depende sempre de despacho nos autos e só é permitida quando o interesse da sociedade ou a conveniência da investigação o exigir; não excede três dias, é decretada por despacho fundamentado do juiz, a requerimento da autoridade policial ou do MP, e respeita sempre o direito do advogado (art. 21, parágrafo único). Parte da doutrina entende que o dispositivo não foi recepcionado pela Constituição, por causa do art. 136, § 3º, IV, que trata do estado de defesa. Por isso, a prova cobra cautela ao tratar do tema.",
+    "O art. 19 cuida dos crimes em que não cabe ação pública: os autos vão ao juízo e aguardam a iniciativa do ofendido, ou são entregues ao requerente, se ele pedir, mediante traslado. Já o art. 23 manda a autoridade oficiar ao órgão de identificação ao remeter os autos ao juiz."
+   ],
+   "lei": "Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial.\nArt. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)",
+   "itens": [
+    "Art. 15 (curador): sem utilidade desde o [[Código Civil de 2002]].",
+    "Art. 21: incomunicabilidade depende de [[despacho nos autos]].",
+    "Prazo máximo da incomunicabilidade: [[três dias]].",
+    "Parte da doutrina: art. 21 [[não recepcionado]] pela Constituição.",
+    "Crimes sem ação pública: autos aguardam [[a iniciativa do ofendido]] no juízo (art. 19).",
+    "Art. 23: ao remeter os autos, a autoridade oficia ao [[órgão de identificação]]."
+   ],
+   "exemplo": "Um indiciado de 19 anos não precisa de curador: o art. 15 só alcança o indiciado menor, e a maioridade civil e a penal são aos 18 anos.",
+   "juris": [],
+   "atencao": "Não confunda 'menor' com 'menos de 21 anos': o art. 15 fala apenas em indiciado menor, e hoje a menoridade vai até os 18 anos. A banca cobra a leitura atualizada."
+  },
+  {
+   "titulo": "I. Remessa, devolução e outras diligências de tramitação",
+   "texto": [
+    "Concluída a investigação, a autoridade remete os autos ao juiz competente com relatório minucioso (art. 10). Os instrumentos do crime e os objetos que interessem à prova **acompanham os autos** do inquérito. A regra é que o inquérito não acompanha a denúncia, a não ser que sirva de base para ela, como prevê o art. 12.",
+    "O Ministério Público pode devolver os autos à autoridade policial, mas só para novas diligências imprescindíveis ao oferecimento da denúncia. A autoridade policial, por sua vez, **não pode mandar arquivar** o inquérito (art. 17), porque o arquivamento é ato do MP.",
+    "O delegado pode fazer novas pesquisas depois de um arquivamento, se tiver notícia de outras provas (art. 18). Essa é a porta que se abre para reabrir a investigação, e ela se conecta ao tema da coisa julgada, que está no próximo capítulo."
+   ],
+   "lei": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.\nArt. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.",
+   "itens": [
+    "Relatório final: a autoridade faz [[minucioso relatório]] do que foi apurado.",
+    "Instrumentos do crime [[acompanham os autos]] do inquérito.",
+    "Devolução pelo MP: só para [[diligências imprescindíveis]] à denúncia.",
+    "Delegado [[não arquiva]] o inquérito (art. 17).",
+    "Novas pesquisas após arquivamento: só com [[notícia de outras provas]] (art. 18).",
+    "O inquérito [[não acompanha]] a denúncia, salvo se servir de base para ela."
+   ],
+   "exemplo": "O promotor devolve o IP ao delegado para ouvir uma testemunha indispensável à denúncia. Isso é válido. Se o promotor pedir devolução só para investigar algo sem relação com a denúncia, o pedido perde o fundamento.",
+   "juris": [],
+   "atencao": "Quem arquiva é o MP. Quem pode pedir novas diligências é o MP, mas com um fim certo: a denúncia. O delegado só investiga de novo com prova nova."
+  }
+ ],
+ "mnem": [
+  {
+   "sigla": "IDOSO",
+   "significado": "Inquisitivo, Dispensável, Oficial, Sigiloso, Obrigatório (oficioso) e Indisponível: as características do IP (macete do NEXO, para a seção de natureza; útil para lembrar o conjunto)"
+  }
+ ],
+ "quadros": [
+  {
+   "titulo": "Diligências do art. 6º (sequência prática)",
+   "cor": "azul",
+   "linhas": [
+    "Local: [[preservar]] o estado das coisas",
+    "Objetos: apreender [[depois da liberação]] dos peritos",
+    "Provas: colher tudo que esclareça o fato",
+    "Pessoas: ouvir ofendido e indiciado",
+    "Perícias: determinar exame de corpo de delito e demais perícias",
+    "Identificação: datiloscópica e folha de antecedentes",
+    "Vida pregressa e informações sobre filhos da pessoa presa"
+   ],
+   "caiEmProva": "A ordem do art. 6º e a diferença entre preservar e apreender."
+  },
+  {
+   "titulo": "Interrogatório policial × judicial",
+   "cor": "vermelho",
+   "linhas": [
+    "Regra: aplica-se o interrogatório judicial, [[no que for cabível]]",
+    "Silêncio: deve ser advertido, sob risco de [[nulidade relativa]]",
+    "Termo de confissão: [[duas testemunhas]] ouvem a leitura",
+    "Advogado: tema com [[duas correntes]] após a Lei 13.245/2016",
+    "No judicial, a presença do defensor é [[indispensável]] (art. 185, § 1º)"
+   ],
+   "caiEmProva": "A comparação entre o interrogatório policial e o judicial, com a pegadinha do advogado."
+  },
+  {
+   "titulo": "Requerimento de diligências x perícia obrigatória",
+   "cor": "verde",
+   "linhas": [
+    "Ofendido e indiciado: [[podem requerer]] qualquer diligência",
+    "Decisão: [[a juízo da autoridade]]",
+    "Recusa: deve ser [[fundamentada]]",
+    "Crime com vestígio: exame de corpo de delito [[indispensável]]",
+    "Confissão não [[supre]] o exame de corpo de delito",
+    "Art. 184: demais perícias podem ser [[negadas]] se desnecessárias"
+   ],
+   "caiEmProva": "A confissão nunca substitui o exame de corpo de delito."
+  },
+  {
+   "titulo": "Uso de força letal por agentes (art. 14-A)",
+   "cor": "roxo",
+   "linhas": [
+    "Citação do investigado na instauração",
+    "Prazo do investigado: [[48 horas]] para constituir defensor",
+    "Prazo da instituição: [[48 horas]] para indicar defensor",
+    "Preferência de defesa: [[Defensoria Pública]]",
+    "Militares das Forças Armadas: [[apenas em GLO]]"
+   ],
+   "caiEmProva": "Os dois prazos de 48 horas e a defesa preferencial da Defensoria."
+  },
+  {
+   "titulo": "Identificação criminal: regra e exceções",
+   "cor": "laranja",
+   "linhas": [
+    "Regra: civilmente identificado [[não é submetido]] à identificação criminal",
+    "Exceção: documento com [[rasura ou falsificação]]",
+    "Exceção: documentos diferentes com [[informações conflitantes]]",
+    "Exceção: [[outros nomes]] nos registros policiais",
+    "Por despacho do juiz, quando essencial às investigações (inciso IV)",
+    "Inciso VII (Lei 15.295/2025): [[recebimento da denúncia]] por crime grave (violência, sexual, ECA, organização armada)",
+    "Incisos IV e VII: coleta de [[perfil genético]]"
+   ],
+   "caiEmProva": "A exceção por documento com rasura e o despacho judicial."
+  },
+  {
+   "titulo": "Requisição de dados: 13-A × 13-B",
+   "cor": "azul",
+   "linhas": [
+    "13-A: dados cadastrais, [[sem juiz]]",
+    "13-B: localização por sinal, [[com juiz]]",
+    "13-B: juiz não responde em [[12 horas]] → requisição direta com comunicação",
+    "13-B: até [[30 dias]], renovável uma vez",
+    "Conteúdo da comunicação: [[sempre]] depende de juiz"
+   ],
+   "caiEmProva": "Dado cadastral é sem juiz; sinal de localização é com juiz."
+  },
+  {
+   "titulo": "Sigilo x acesso do advogado",
+   "cor": "verde",
+   "linhas": [
+    "Público em geral: IP [[sigiloso]]",
+    "Envolvidos e advogados: [[em regra, têm acesso]]",
+    "Sigilo pode recair sobre [[peças específicas]]",
+    "SV 14: acesso ao que já está [[documentado]]",
+    "Diligência em curso e não documentada: [[pode ser restringida]]"
+   ],
+   "caiEmProva": "A distinção entre sigilo externo e o acesso do advogado ao que já está documentado."
+  },
+  {
+   "titulo": "Dispositivos que a banca usa como pegadinha",
+   "cor": "vermelho",
+   "linhas": [
+    "Art. 15 (curador): [[sem utilidade]] após o Código Civil de 2002",
+    "Art. 21 (incomunicabilidade): [[três dias]] no máximo, por despacho do juiz",
+    "Parte da doutrina: art. 21 [[não recepcionado]]",
+    "Art. 17: delegado [[não arquiva]]",
+    "Art. 18: novas pesquisas só com [[notícia de outras provas]]"
+   ],
+   "caiEmProva": "A incomunicabilidade é por despacho do juiz, não do delegado."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Roteiro do art. 6º: preservar local, apreender após liberação dos peritos",
+   "banca": "Ambas",
+   "como": "A banca troca a ordem das providências. Quem apreende antes da liberação dos peritos está errado."
+  },
+  {
+   "ponto": "Requerimento de diligências pelo ofendido e pelo indiciado",
+   "banca": "Ambas",
+   "como": "A decisão é a juízo da autoridade, mas deve ser fundamentada. A pegadinha é dizer que o pedido é obrigatório."
+  },
+  {
+   "ponto": "Exame de corpo de delito indispensável (art. 158)",
+   "banca": "Ambas",
+   "como": "A confissão não supre o exame. Se o enunciado trouxer confissão e pedir a dispensa da perícia, a resposta é a de que não é possível."
+  },
+  {
+   "ponto": "Reprodução simulada: vedação e não obrigatoriedade de participar",
+   "banca": "AOCP",
+   "como": "A questão costuma dizer que o investigado é obrigado a participar. Está errado: ele não é obrigado a produzir prova contra si."
+  },
+  {
+   "ponto": "Interrogatório policial e advertência do silêncio",
+   "banca": "Ambas",
+   "como": "Sem a advertência, a banca fala em nulidade relativa. A pegadinha é afirmar que sempre há nulidade absoluta."
+  },
+  {
+   "ponto": "Art. 14-A: 48 horas para o investigado e 48 para a instituição",
+   "banca": "Cebraspe",
+   "como": "Troque os prazos ou a ordem e a questão cai. Lembre que a defesa preferencial é da Defensoria."
+  },
+  {
+   "ponto": "Identificação criminal e exceções do art. 3º da Lei 12.037/2009",
+   "banca": "AOCP",
+   "como": "A banca cobra o civilmente identificado sem exceção. Se houver rasura ou documentos conflitantes, a exceção se aplica."
+  },
+  {
+   "ponto": "Dados cadastrais (13-A) sem juiz; localização por sinal (13-B) com juiz",
+   "banca": "Ambas",
+   "como": "A questão mistura os dois regimes. Verifique sempre se o enunciado pede dado cadastral ou localização."
+  },
+  {
+   "ponto": "Prazo de 12 horas do juiz no 13-B e requisição direta",
+   "banca": "Cebraspe",
+   "como": "O prazo é de 12 horas, não 24. A comunicação ao juízo é imediata."
+  },
+  {
+   "ponto": "Súmula Vinculante 14 e acesso do advogado",
+   "banca": "Ambas",
+   "como": "A questão diz que o IP é sigiloso para o advogado. O correto é que o advogado acessa o que já está documentado."
+  },
+  {
+   "ponto": "Sigilo do IP para o público em geral, não para os envolvidos",
+   "banca": "AOCP",
+   "como": "A pegadinha é dizer que o sigilo se opõe ao advogado. A regra é o contrário, com a exceção das diligências em curso."
+  },
+  {
+   "ponto": "Art. 15: curador ao indiciado menor sem utilidade",
+   "banca": "Cebraspe",
+   "como": "A banca cobra que a idade civil é 18 anos. Diga que o dispositivo perdeu a utilidade."
+  },
+  {
+   "ponto": "Art. 21: incomunicabilidade por despacho do juiz, até três dias",
+   "banca": "AOCP",
+   "como": "O delegado não decreta a incomunicabilidade. Se o enunciado disser que sim, está errado."
+  },
+  {
+   "ponto": "Art. 17 e art. 18: delegado não arquiva; novas pesquisas com prova nova",
+   "banca": "Ambas",
+   "como": "A questão troca o arquivamento pelo delegado com o do MP. O art. 18 exige notícia de outras provas."
+  },
+  {
+   "ponto": "Devolução do IP pelo MP só para diligências imprescindíveis à denúncia",
+   "banca": "AOCP",
+   "como": "A questão diz que o MP pode pedir diligências livremente. A devolução tem finalidade certa, a denúncia."
+  },
+  {
+   "ponto": "Denúncia anônima: possível a instauração após verificar a procedência",
+   "banca": "Ambas",
+   "como": "A banca testa se o anonimato, sozinho, basta para instaurar. Não basta: exige verificação de procedência."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Após a notícia de um crime, o delegado vai ao local. Qual a primeira providência sobre o local?",
+   "v": "Preservar o estado das coisas até a chegada dos peritos (art. 6º, I). Só depois apreende os objetos, já liberados pelos peritos (art. 6º, II)."
+  },
+  {
+   "f": "Um investigado é ouvido no IP sem ter sido advertido do direito ao silêncio. Qual a consequência pela posição do STJ?",
+   "v": "Nulidade relativa do interrogatório, conforme a jurisprudência do STJ (confira o entendimento atual)."
+  },
+  {
+   "f": "O delegado pode simular os fatos com o investigado sem o consentimento dele?",
+   "v": "A reprodução simulada é permitida, mas o investigado não é obrigado a participar, porque não é obrigado a produzir prova contra si."
+  },
+  {
+   "f": "Qual o único limite explícito à reprodução simulada?",
+   "v": "Não contrariar a moralidade ou a ordem pública (art. 7º)."
+  },
+  {
+   "f": "Vítima de estupro pede exame de corpo de delito. O acusado confessa. O exame pode ser dispensado?",
+   "v": "Não. O exame é indispensável em crime que deixa vestígios, e a confissão não o substitui (art. 158)."
+  },
+  {
+   "f": "Um pedido de diligência feito pelo indiciado foi recusado pelo delegado. Qual é o requisito da recusa?",
+   "v": "A diligência é feita a juízo da autoridade (art. 14), mas a recusa deve ser fundamentada."
+  },
+  {
+   "f": "Policial mata criminoso em confronto. Quantos dias tem o investigado para constituir defensor?",
+   "v": "48 horas a contar do recebimento da citação (art. 14-A, § 1º). Sem defensor, a instituição tem mais 48 horas para indicar um."
+  },
+  {
+   "f": "Na falta de defensor constituído, quem indica defensor ao policial investigado por força letal?",
+   "v": "A instituição a que ele estava vinculado na época dos fatos, em 48 horas (art. 14-A, § 2º)."
+  },
+  {
+   "f": "Qual a defesa preferencial de agentes investigados por força letal?",
+   "v": "A Defensoria Pública, e, onde ela não estiver instalada, profissional disponibilizado pela União ou pelo Estado (art. 14-A, § 3º)."
+  },
+  {
+   "f": "Um cidadão com carteira de identidade sem rasura nem conflito de nomes pode ser submetido à identificação criminal?",
+   "v": "Não, em regra. O civilmente identificado não será submetido à identificação criminal, salvo as hipóteses legais (art. 5º, LVIII, CF)."
+  },
+  {
+   "f": "Qual a exceção de identificação criminal quando o documento apresenta sinais de adulteração?",
+   "v": "Rasura ou indício de falsificação (Lei 12.037/2009, art. 3º, I)."
+  },
+  {
+   "f": "Para obter dados cadastrais de vítima de extorsão mediante sequestro, o delegado precisa de juiz?",
+   "v": "Não. A requisição de dados cadastrais (art. 13-A) independe de ordem judicial."
+  },
+  {
+   "f": "Para obter a localização por sinal de celular de suspeito de tráfico de pessoas, o delegado precisa de juiz?",
+   "v": "Sim. A localização por sinal exige autorização judicial (art. 13-B). Sem resposta em 12 horas, a autoridade pode exigir de modo direto, com comunicação ao juízo."
+  },
+  {
+   "f": "Por quanto tempo pode durar a requisição de localização por sinal do art. 13-B?",
+   "v": "Até 30 dias, renovável uma vez por igual período."
+  },
+  {
+   "f": "Qual o alcance do acesso ao conteúdo de uma comunicação na requisição do art. 13-B?",
+   "v": "Não se estende ao conteúdo, que depende de autorização judicial específica."
+  },
+  {
+   "f": "O advogado pode examinar os autos do IP sem procuração?",
+   "v": "Sim. O Estatuto da OAB (art. 7º, XIV) permite o exame mesmo sem procuração."
+  },
+  {
+   "f": "Qual o alcance da Súmula Vinculante 14?",
+   "v": "Acesso amplo aos elementos de prova já documentados que digam respeito ao direito de defesa."
+  },
+  {
+   "f": "Um mandado de prisão temporária ainda não cumprido pode ficar nos autos do IP acessíveis ao advogado?",
+   "v": "Não. Deve ficar fora dos autos até o cumprimento, para não frustrar a medida."
+  },
+  {
+   "f": "O sigilo do IP pode ser oposto ao advogado do investigado?",
+   "v": "Em regra, não. O sigilo protege contra o público em geral; o advogado tem acesso ao que já está documentado."
+  },
+  {
+   "f": "Qual a utilidade atual do curador do art. 15 do CPP?",
+   "v": "Quase nenhuma: o art. 15 manda nomear curador ao indiciado menor, mas, com a maioridade civil aos 18 anos (Código Civil de 2002), não há mais indiciado civilmente menor e penalmente imputável."
+  },
+  {
+   "f": "Quanto tempo pode durar a incomunicabilidade do indiciado?",
+   "v": "No máximo três dias (art. 21, parágrafo único)."
+  },
+  {
+   "f": "Quem decreta a incomunicabilidade do indiciado?",
+   "v": "O juiz, por despacho fundamentado, a requerimento da autoridade ou do MP (art. 21, parágrafo único)."
+  },
+  {
+   "f": "O delegado pode mandar arquivar o inquérito por falta de provas?",
+   "v": "Não. O arquivamento é do MP (art. 17 do CPP), e o delegado pode apenas pedi-lo."
+  },
+  {
+   "f": "Um promotor devolve o IP ao delegado para novas diligências. Em que condição isso é válido?",
+   "v": "Só para diligências imprescindíveis ao oferecimento da denúncia (art. 16)."
+  },
+  {
+   "f": "Depois de um arquivamento por falta de base para a denúncia, quando o delegado pode fazer novas pesquisas?",
+   "v": "Quando tiver notícia de outras provas (art. 18)."
+  },
+  {
+   "f": "Os instrumentos do crime e os objetos de interesse à prova onde ficam após o inquérito?",
+   "v": "Acompanham os autos do inquérito (art. 11)."
+  },
+  {
+   "f": "Qual a diferença entre o relatório do delegado e o arquivamento?",
+   "v": "O relatório descreve o que foi apurado e vai ao juiz; o arquivamento é ato do MP, a partir da análise do relatório."
+  },
+  {
+   "f": "Denúncia anônima: basta para instaurar o IP?",
+   "v": "Não de forma automática. A autoridade deve verificar a procedência das informações antes de instaurar (art. 5º, § 3º)."
+  },
+  {
+   "f": "Em crime de ação privada, o IP pode ser instaurado de ofício?",
+   "v": "Não. Só a requerimento de quem pode propor a queixa (art. 5º, § 5º)."
+  },
+  {
+   "f": "Em crime de ação pública condicionada, o IP pode começar sem representação da vítima?",
+   "v": "Não. Sem representação, o IP não pode começar (art. 5º, § 4º)."
+  },
+  {
+   "f": "Em crime de ação pública condicionada, a representação tem qual prazo decadencial?",
+   "v": "Seis meses da data em que a vítima souber quem é o autor (art. 38); na violência doméstica e familiar contra a mulher, 12 meses (art. 38, § 2º)."
+  },
+  {
+   "f": "Qual a diferença entre a requisição do MP e o requerimento do ofendido para o IP?",
+   "v": "A requisição do MP é ordem, cumprida salvo manifesta ilegalidade. O requerimento do ofendido é pedido, que o delegado pode indeferir."
+  },
+  {
+   "f": "O exame de corpo de delito é dispensável se houver confissão do acusado?",
+   "v": "Não. A confissão não pode suprir o exame, que é indispensável em crime com vestígio (art. 158)."
+  },
+  {
+   "f": "Qual a principal função do interrogatório policial, conforme a lei?",
+   "v": "Ouvir o indiciado com as regras do interrogatório judicial no que for cabível (art. 6º, V), respeitando o direito ao silêncio."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Caso: em crime de ação penal pública condicionada à representação, a vítima de lesão corporal leve não quis representar. Nessa situação, o delegado pode instaurar o inquérito de ofício, desde que comunique o fato ao Ministério Público.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Sem representação não há inquérito em crime condicionado (art. 5º, § 4º). A comunicação ao Ministério Público não supre a condição de procedibilidade, e por isso o item está errado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em crime de ação penal privada, a autoridade policial pode instaurar inquérito de ofício, bastando que a notícia do fato chegue ao seu conhecimento de forma anônima e seja verificada.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Na ação privada o inquérito só se inicia a requerimento de quem pode propor a queixa (art. 5º, § 5º). A notícia anônima, mesmo verificada, não substitui esse requerimento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em investigação de tráfico de pessoas, o delegado requer ao juiz a localização de suspeito por sinal de celular. Se o juiz não se manifestar em 12 horas, a autoridade poderá exigir a entrega do material de modo direto, comunicando imediatamente o juízo competente.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O art. 13-B prevê essa regra de 12 horas, com comunicação imediata ao juízo e controle posterior. O STF considerou o dispositivo constitucional na ADI 5.642."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em caso de extorsão mediante sequestro, o delegado de polícia pode requisitar diretamente a empresas privadas os dados cadastrais de um suspeito, independentemente de autorização judicial.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Os dados cadastrais de vítima e suspeito, nos crimes do art. 13-A, podem ser requisitados sem ordem judicial. A exigência de juiz vale para a localização por sinal, e não para os dados cadastrais."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Caso: o delegado quer obter a localização em tempo real de um suspeito de sequestro, por meio do sinal de seu celular. Ele pode fazer a requisição diretamente à operadora, sem autorização judicial, desde que a medida não ultrapasse trinta dias.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A localização por sinal depende de autorização judicial, mesmo com prazo curto. O limite de trinta dias não dispensa o juiz, por isso o item está errado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos casos de crimes que deixam vestígios, o exame de corpo de delito é indispensável, e a confissão do acusado não pode suprir a sua ausência.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O art. 158 exige o exame para crimes que deixam vestígios, sem possibilidade de substituição pela confissão. A banca cobra essa regra com frequência."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na reprodução simulada dos fatos, o investigado é obrigado a participar, desde que o ato não contrarie a moralidade ou a ordem pública.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A reprodução simulada é permitida por lei, mas o investigado não é obrigado a participar, porque não pode ser forçado a produzir prova contra si. A condição da moralidade vale, mas não cria o dever de participar."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A identificação criminal de pessoa civilmente identificada é vedada, salvo nas hipóteses previstas em lei, como no caso de o documento apresentado conter rasura.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A Constituição veda a identificação do civilmente identificado, salvo nos casos da lei. A Lei 12.037/2009, art. 3º, I, prevê a rasura como exceção."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O defensor do investigado tem direito de acesso amplo aos elementos de prova já documentados no inquérito que digam respeito ao exercício do direito de defesa.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É o conteúdo da Súmula Vinculante 14 do STF. O sigilo do inquérito não impede esse acesso ao que já está documentado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A Lei n.º 13.964/2019 incluiu no Código de Processo Penal o art. 14-A, que determina a citação do investigado, em inquérito por uso de força letal por agente de segurança, para constituir defensor no prazo de quarenta e oito horas.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A regra está no art. 14-A, § 1º, com o prazo de 48 horas a contar do recebimento da citação. A pegadinha é trocar o prazo por outro número."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quanto ao curador do art. 15 do CPP, destinado ao indiciado menor, a norma mantém plena utilidade prática após a entrada em vigor do Código Civil de 2002, que fixou a maioridade civil em dezoito anos.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Com a maioridade civil em 18 anos, deixa de existir o indiciado civilmente menor e penalmente maior. Por isso, o dispositivo perdeu sua utilidade."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Caso: o delegado de polícia decreta a incomunicabilidade de indiciado preso por tempo indeterminado, por meio de despacho próprio, sem o concurso de juiz. Nesse caso, a medida é válida.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A incomunicabilidade depende de despacho fundamentado do juiz, a requerimento da autoridade ou do MP, com limite de três dias. O despacho do delegado e o prazo indeterminado não são válidos."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Ao receber denúncia anônima sobre crime de ação pública, a autoridade policial pode instaurar inquérito, desde que verifique previamente a procedência das informações.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O art. 5º, § 3º, do CPP exige a verificação da procedência antes da instauração. O anonimato, sozinho, não basta, mas a notícia verificada pode suscitar o inquérito."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O inquérito policial é indispensável para a propositura de qualquer ação penal pública, ainda que o titular da ação já disponha de elementos suficientes para oferecer a denúncia por outros meios.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O inquérito é dispensável, e não indispensável: o titular pode denunciar com outros elementos (art. 39, § 5º, para a representação). A banca costuma cobrar essa diferença entre dispensável e indispensável."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa correta sobre a instauração do inquérito policial.",
+   "alternativas": [
+    "A) Pode ser instaurado de ofício em qualquer espécie de ação penal.",
+    "B) Em crime de ação penal privada, depende de requerimento de quem pode propor a queixa.",
+    "C) Em crime de ação penal condicionada, dispensa representação quando houver prisão em flagrante.",
+    "D) Pode ser arquivado pelo delegado quando ele não encontrar provas de autoria.",
+    "E) Com indiciado solto, o prazo de conclusão é sempre de dez dias."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 5º, § 5º, do CPP exige requerimento de quem pode propor a queixa em ação privada. A alternativa A é errada, porque o de ofício só vale para ação pública incondicionada; a C ignora a exigência de representação; a D viola o art. 17; e a E confunde o prazo do preso com o do solto (art. 10)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "De acordo com o art. 10 do CPP, o inquérito policial deve terminar no prazo indicado, quando o indiciado estiver preso, na regra geral.",
+   "alternativas": [
+    "A) Cinco dias, prorrogáveis pelo juiz.",
+    "B) Dez dias, não prorrogáveis na regra geral.",
+    "C) Trinta dias, prorrogáveis pelo delegado.",
+    "D) Quinze dias, prorrogáveis pelo Ministério Público.",
+    "E) Noventa dias, prorrogáveis pelo juiz."
+   ],
+   "gabarito": "B",
+   "comentario": "A regra geral é de 10 dias para o preso, e o prazo não é prorrogável nesse caso. Os demais números correspondem a leis especiais, como a Justiça Federal e a Lei de Drogas, ou a prazos inventados."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a identificação criminal, nos termos da Lei nº 12.037/2009, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O civilmente identificado sempre será submetido à identificação criminal.",
+    "B) A identificação criminal é vedada em qualquer hipótese, mesmo com documento rasurado.",
+    "C) O civilmente identificado só é submetido à identificação criminal nas hipóteses previstas em lei, como documento com rasura.",
+    "D) A identificação criminal depende da concordância expressa do indiciado.",
+    "E) A identificação criminal é obrigatória para todos os indiciados, independentemente de documento."
+   ],
+   "gabarito": "C",
+   "comentario": "A Constituição, no art. 5º, LVIII, veda a identificação do civilmente identificado, salvo nas hipóteses legais. A Lei 12.037/2009, art. 3º, traz essas hipóteses, entre elas a rasura. As demais alternativas invertem a regra ou criam requisitos que não existem."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto à reprodução simulada dos fatos prevista no art. 7º do CPP, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O investigado é obrigado a participar, sob pena de desobediência.",
+    "B) É vedada em qualquer hipótese, por afetar o direito ao silêncio.",
+    "C) É permitida, desde que não contrarie a moralidade ou a ordem pública, e o investigado não é obrigado a participar.",
+    "D) Depende sempre de autorização judicial prévia.",
+    "E) Só pode ser realizada pelo Ministério Público."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 7º permite a reprodução simulada, com o limite da moralidade e da ordem pública. A não obrigatoriedade de participar decorre do direito ao silêncio e da vedação de produzir prova contra si. A alternativa D inventa uma exigência que a lei não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o acesso do advogado aos autos do inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O inquérito é totalmente sigiloso para o advogado do investigado.",
+    "B) O advogado tem acesso amplo aos elementos já documentados que digam respeito ao direito de defesa.",
+    "C) O advogado só tem acesso mediante procuração, mesmo que a peça já esteja documentada.",
+    "D) O acesso só é permitido após o relatório final do delegado.",
+    "E) O acesso restringe-se aos elementos produzidos após o indiciamento."
+   ],
+   "gabarito": "B",
+   "comentario": "É a Súmula Vinculante 14, que garante o acesso ao que já está documentado e relacionado à defesa. O Estatuto da OAB dispensa a procuração para o exame. As demais alternativas criam restrições que a lei não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Segundo o art. 14 do CPP, o ofendido e o indiciado poderão requerer diligências. Assinale a alternativa correta.",
+   "alternativas": [
+    "A) O delegado é obrigado a realizar todas as diligências requeridas.",
+    "B) A diligência requerida é realizada ou não a juízo da autoridade, que deve fundamentar a recusa.",
+    "C) Somente o indiciado pode requerer diligências, nunca o ofendido.",
+    "D) O requerimento só pode ser feito pelo Ministério Público.",
+    "E) O pedido só é admitido após a conclusão do relatório final."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 14 deixa a decisão à autoridade, mas a recusa exige fundamentação. A alternativa A contraria o texto, e a C ignora que a lei fala em ofendido e indiciado. A D e a E inventam limites que não existem."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a remessa dos autos do inquérito e a atuação do Ministério Público, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O Ministério Público pode devolver os autos ao delegado para diligências quaisquer, sem finalidade específica.",
+    "B) O Ministério Público pode devolver os autos ao delegado, mas só para diligências imprescindíveis ao oferecimento da denúncia.",
+    "C) A autoridade policial pode mandar arquivar o inquérito quando não houver provas.",
+    "D) O inquérito deve sempre acompanhar a denúncia, ainda que não sirva de base para ela.",
+    "E) Os instrumentos do crime não acompanham os autos do inquérito."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 16 do CPP limita a devolução a diligências imprescindíveis à denúncia. O art. 17 veda ao delegado arquivar. Os erros das outras alternativas estão nos arts. 11 e 12, que tratam dos instrumentos e da denúncia."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o interrogatório do indiciado na fase policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Aplicam-se, no que couber, as regras do interrogatório judicial, e o indiciado tem direito ao silêncio.",
+    "B) O indiciado é obrigado a responder a todas as perguntas, sob pena de desobediência.",
+    "C) O interrogatório policial dispensa qualquer advertência, pois não há processo.",
+    "D) A confissão policial, por si só, basta para a condenação, sem outras provas.",
+    "E) O termo de interrogatório dispensa a assinatura de testemunhas em qualquer hipótese."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 6º, V, remete às regras do interrogatório judicial no que for cabível, e o silêncio é direito do indiciado. A alternativa B contraria esse direito; a C ignora a advertência; a D contraria a regra do art. 155; e a E erra quanto ao termo de confissão, que exige duas testemunhas."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2026",
+   "cargo": "Oficial Investigador de Polícia (PC PI)",
+   "tipo": "me",
+   "enunciado": "Texto de apoio: Se necessário à prevenção e à repressão dos crimes relacionados ao tráfico de pessoas, o membro do Ministério Público ou o delegado de polícia poderão requisitar, mediante autorização judicial, às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso. Enunciado: De acordo com a narrativa e considerando as disposições do Código de Processo Penal, analise as afirmativas a seguir: I. O inquérito policial deverá ser instaurado no prazo máximo de quarenta e oito horas, contado do registro da respectiva ocorrência policial. II. Não havendo manifestação judicial no prazo de doze horas, a autoridade competente requisitará às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso, com imediata comunicação ao juiz. III. O sinal permitirá acesso ao conteúdo da comunicação de qualquer natureza, que independerá de autorização judicial, conforme disposto em lei. Está correto o que se afirma em",
+   "alternativas": [
+    "A) I, apenas.",
+    "B) II, apenas.",
+    "C) III, apenas.",
+    "D) I e III, apenas.",
+    "E) I, II e III."
+   ],
+   "gabarito": "B",
+   "comentario": "Só a afirmativa II reproduz o art. 13-B, com o prazo de doze horas e a comunicação imediata ao juízo. A afirmativa I troca o prazo do IP, e a III afirma o contrário da regra, porque o acesso ao conteúdo sempre depende de autorização judicial."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ PE)",
+   "tipo": "me",
+   "enunciado": "João Paulo, advogado, caluniou seu desafeto, Rubens, empresário de renome na comarca, imputando-lhe falsamente fato definido como crime. Relativamente à investigação do crime de calúnia, com vistas a se determinar a sua existência e autoria, é correto afirmar que o inquérito policial poderá ser iniciado:",
+   "alternativas": [
+    "A) mediante requisição do juiz, caso não o faça o Ministério Público;",
+    "B) por requisição do Ministério Público, caso não o faça o ofendido;",
+    "C) por requisição do Ministro da Justiça, caso não o faça o juiz;",
+    "D) pela autoridade policial, mediante requerimento do ofendido;",
+    "E) de ofício pela autoridade policial."
+   ],
+   "gabarito": "D",
+   "comentario": "A calúnia é de ação penal privada, e por isso o inquérito depende de requerimento de quem pode oferecer a queixa. As alternativas que falam em requisição do juiz ou do Ministério Público, e em início de ofício, não se aplicam à ação privada."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2025",
+   "cargo": "Analista Jurídico do MP-SP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa que apresenta o requisito indispensável para início do inquérito policial no caso de crime cuja ação penal é pública condicionada.",
+   "alternativas": [
+    "A) Individualização do indiciado.",
+    "B) Requisição do Ministério Público.",
+    "C) Exame de corpo de delito.",
+    "D) Representação da vítima.",
+    "E) Indicação de rol de testemunhas."
+   ],
+   "gabarito": "D",
+   "comentario": "Em crime de ação pública condicionada, sem a representação da vítima, o inquérito não pode começar (art. 5º, § 4º). A requisição do MP não substitui essa condição, e os demais itens não são pressupostos para instaurar o procedimento."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2025",
+   "cargo": "Analista de Defensoria Pública (DPE SP)",
+   "tipo": "me",
+   "enunciado": "Sobre as disposições legais acerca do inquérito policial:",
+   "alternativas": [
+    "A) o prazo para o encerramento do inquérito policial no caso de tráfico de drogas e estando o investigado preso será de 45 dias corridos, sem prorrogação.",
+    "B) a decisão que determina o arquivamento dos autos investigativos diante da manifestação acusatória pela ausência de provas de autoria faz coisa julgada formal e material.",
+    "C) é dever da autoridade policial, ao final das investigações, fazer minucioso relatório do que tiver sido apurado, tecendo opinião concreta e fundamentada acerca da culpabilidade do investigado.",
+    "D) nos crimes de calúnia praticados contra sujeito passivo comum, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentar a respectiva queixa-crime.",
+    "E) do arquivamento realizado pelo Delegado de Polícia, caberá recurso em sentido estrito, no prazo de 5 dias contados da intimação pessoal do Defensor Público."
+   ],
+   "gabarito": "D",
+   "comentario": "Na calúnia, que é de ação privada, o inquérito depende de requerimento de quem pode oferecer a queixa (art. 5º, § 5º). A alternativa A erra o prazo; a B ignora que o arquivamento por falta de provas não faz coisa julgada material; a C prevê opinião sobre culpabilidade, o que a lei não exige; e a E atribui ao delegado um arquivamento que não lhe cabe."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Guarda Civil Municipal (Pref. Vitória/ES)",
+   "tipo": "me",
+   "enunciado": "Texto de apoio: Durante um encontro entre amigos de infância, todos formados em Direito, João, Delegado de Polícia, foi indagado sobre o dia-adia da atividade desempenhada. Desta forma, o agente público acabou por tecer comentários sobre a presidência do inquérito policial, atraindo a atenção de todos os presentes. Enunciado: Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que",
+   "alternativas": [
+    "A) o inquérito deverá terminar no prazo de cinco dias, se o indiciado tiver sido preso em flagrante ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de quinze dias, quando estiver solto, mediante fiança ou sem ela.",
+    "B) qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública ou privada, poderá, por escrito, comunicá-la à autoridade policial, a qual deverá instaurar inquérito policial para apurar os fatos.",
+    "C) quando o fato for de difícil elucidação, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo máximo de cinco dias, se o indiciado estiver preso.",
+    "D) a autoridade policial fará minucioso relatório do que tiver sido apurado, enviando cópia dos autos ao juiz competente, ao Ministério Público, à Defensoria Pública ou ao advogado constituído pelo indiciado.",
+    "E) os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 11 do CPP manda que os instrumentos do crime e os objetos de interesse à prova acompanhem os autos. A alternativa A erra os prazos (10 e 30 dias, art. 10); a B erra ao incluir ação privada na comunicação obrigatória; a C e a D trocam regras do art. 10 e do art. 10, § 3º, por atos que a lei não prevê."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Guarda Civil Municipal (Pref. Vitória/ES)",
+   "tipo": "me",
+   "enunciado": "Texto de apoio: Após ser cientificado sobre a existência de uma investigação em curso em seu desfavor, Caio entrou em contato com João, amigo de longa data e advogado atuante na seara criminal, o qual lhe orientou tecnicamente, informando-o sobre os regramentos aplicáveis ao inquérito policial e os desdobramentos daí decorrentes. Enunciado: Nesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que",
+   "alternativas": [
+    "A) nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao Ministério Público, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado.",
+    "B) o Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia.",
+    "C) a autoridade policial poderá mandar arquivar autos de inquérito, desde que não haja prova da materialidade delitiva e indícios suficientes de autoria.",
+    "D) depois de arquivado o inquérito policial, por falta de base para a denúncia, a autoridade policial somente poderá desarquivá-lo se obtiver provas novas.",
+    "E) a autoridade policial assegurará, no inquérito, a publicidade inerente aos atos públicos, salvo decisão judicial em sentido contrário."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 16 do CPP limita a devolução dos autos ao MP a diligências imprescindíveis à denúncia. A alternativa A troca o destinatário dos autos (é a autoridade judiciária, nos crimes de ação privada, art. 19); a C e a D violam o art. 17; e a E contraria o sigilo do art. 20."
+  },
+  {
+   "banca": "CEBRASPE",
+   "ano": "2021",
+   "cargo": "Escrivão (PC DF)",
+   "tipo": "ce",
+   "enunciado": "A respeito da prisão em flagrante e dos vários aspectos relacionados a esse assunto, julgue o item que se segue. Em razão da existência das audiências de custódia, não pode o delegado relaxar o flagrante realizado por policiais militares, ainda que eivado de vícios.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O delegado pode, e deve, avaliar a legalidade do flagrante e relaxá-lo quando houver vício, sem prejuízo da audiência de custódia. A existência dessa audiência não tira a competência de controle do delegado sobre o auto que ele lavra."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2016",
+   "cargo": "Agente de Polícia (PC PE)",
+   "tipo": "me",
+   "enunciado": "Um policial encontrou, no interior de um prédio abandonado, um cadáver que apresentava sinais aparentes de violência, com afundamento do crânio, o que indicava provável ação de instrumento contundente.\n\nNesse caso, cabe à autoridade policial,",
+   "alternativas": [
+    "A) providenciar a imediata remoção do cadáver e o seu encaminhamento ao necrotério e aguardar o eventual reconhecimento por parentes.",
+    "B) comunicar o fato à autoridade judiciária se o local estiver fora da circunscrição da delegacia onde esteja lotado, devendo-se manter afastado e não podendo impedir o fluxo de pessoas.",
+    "C) promover a realização de perícia somente depois de autorizado pelo Ministério Público ou pelo juiz de direito.",
+    "D) comunicar o fato imediatamente ao Ministério Público, que determinará as providências a serem adotadas.",
+    "E) providenciar para que não se alterem o estado e o local até a chegada dos peritos criminais e ordenar a realização das perícias necessárias à identificação do cadáver e à determinação da causa da morte."
+   ],
+   "gabarito": "E",
+   "comentario": "Ao tomar conhecimento de crime que deixa vestígios, a autoridade policial deve preservar o estado e a conservação do local até a chegada dos peritos e determinar o exame de corpo de delito e demais perícias (art. 6º, I e VII, do CPP). A) Remover o corpo antes da perícia destrói vestígios. B) A autoridade deve agir, inclusive para isolar o local, e não se manter afastada. C) A perícia não depende de autorização do MP ou do juiz. D) O delegado tem o dever de agir de imediato, sem aguardar determinação do MP."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 4º",
+   "x": "Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função."
+  },
+  {
+   "a": "Art. 5º",
+   "x": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\n§ 1º O requerimento a que se refere o nº II conterá sempre que possível:\na) a narração do fato, com todas as circunstâncias;\nb) a individualização do indiciado ou seus sinais característicos e as razões de convicção ou de presunção de ser ele o autor da infração, ou os motivos de impossibilidade de o fazer;\nc) a nomeação das testemunhas, com indicação de sua profissão e residência.\n§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.\n§ 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito.\n§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.\n§ 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la."
+  },
+  {
+   "a": "Art. 6º",
+   "x": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\nV - ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII, deste Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;\nVI - proceder a reconhecimento de pessoas e coisas e a acareações;\nVII - determinar, se for caso, que se proceda a exame de corpo de delito e a quaisquer outras perícias;\nVIII - ordenar a identificação do indiciado pelo processo datiloscópico, se possível, e fazer juntar aos autos sua folha de antecedentes;\nIX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter.\nX - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa."
+  },
+  {
+   "a": "Art. 7º",
+   "x": "Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública."
+  },
+  {
+   "a": "Art. 8º",
+   "x": "Art. 8º Havendo prisão em flagrante, será observado o disposto no Capítulo II do Título IX deste Livro."
+  },
+  {
+   "a": "Art. 9º",
+   "x": "Art. 9º Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade."
+  },
+  {
+   "a": "Art. 10",
+   "x": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+  },
+  {
+   "a": "Art. 11",
+   "x": "Art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito."
+  },
+  {
+   "a": "Art. 12",
+   "x": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+  },
+  {
+   "a": "Art. 13",
+   "x": "Art. 13. Incumbirá ainda à autoridade policial:\nI - fornecer às autoridades judiciárias as informações necessárias à instrução e julgamento dos processos;\nII - realizar as diligências requisitadas pelo juiz ou pelo Ministério Público;\nIII - cumprir os mandados de prisão expedidos pelas autoridades judiciárias;\nIV - representar acerca da prisão preventiva."
+  },
+  {
+   "a": "Art. 13-A",
+   "x": "Art. 13-A. Nos crimes previstos nos arts. 148, 149 e 149-A, no § 3º do art. 158 e no art. 159 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e no art. 239 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), o membro do Ministério Público ou o delegado de polícia poderá requisitar, de quaisquer órgãos do poder público ou de empresas da iniciativa privada, dados e informações cadastrais da vítima ou de suspeitos.\nParágrafo único. A requisição, que será atendida no prazo de 24 (vinte e quatro) horas, conterá:\nI - o nome da autoridade requisitante;\nII - o número do inquérito policial; e\nIII - a identificação da unidade de polícia judiciária responsável pela investigação."
+  },
+  {
+   "a": "Art. 13-B",
+   "x": "Art. 13-B. Se necessário à prevenção e à repressão dos crimes relacionados ao tráfico de pessoas, o membro do Ministério Público ou o delegado de polícia poderão requisitar, mediante autorização judicial, às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso.\n§ 1º Para os efeitos deste artigo, sinal significa posicionamento da estação de cobertura, setorização e intensidade de radiofrequência.\n§ 2º Na hipótese de que trata o caput, o sinal:\nI - não permitirá acesso ao conteúdo da comunicação de qualquer natureza, que dependerá de autorização judicial, conforme disposto em lei;\nII - deverá ser fornecido pela prestadora de telefonia móvel celular por período não superior a 30 (trinta) dias, renovável por uma única vez, por igual período;\nIII - para períodos superiores àquele de que trata o inciso II, será necessária a apresentação de ordem judicial.\n§ 3º Na hipótese prevista neste artigo, o inquérito policial deverá ser instaurado no prazo máximo de 72 (setenta e duas) horas, contado do registro da respectiva ocorrência policial.\n§ 4º Não havendo manifestação judicial no prazo de 12 (doze) horas, a autoridade competente requisitará às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso, com imediata comunicação ao juiz."
+  },
+  {
+   "a": "Art. 14",
+   "x": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade."
+  },
+  {
+   "a": "Art. 14-A",
+   "x": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem."
+  },
+  {
+   "a": "Art. 15",
+   "x": "Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial."
+  },
+  {
+   "a": "Art. 16",
+   "x": "Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+  },
+  {
+   "a": "Art. 17",
+   "x": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "a": "Art. 18",
+   "x": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia."
+  },
+  {
+   "a": "Art. 19",
+   "x": "Art. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado."
+  },
+  {
+   "a": "Art. 20",
+   "x": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nParágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes."
+  },
+  {
+   "a": "Art. 21",
+   "x": "Art. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)"
+  },
+  {
+   "a": "Art. 22",
+   "x": "Art. 22. No Distrito Federal e nas comarcas em que houver mais de uma circunscrição policial, a autoridade com exercício em uma delas poderá, nos inquéritos a que esteja procedendo, ordenar diligências em circunscrição de outra, independentemente de precatórias ou requisições, e bem assim providenciará, até que compareça a autoridade competente, sobre qualquer fato que ocorra em sua presença, noutra circunscrição."
+  },
+  {
+   "a": "Art. 23",
+   "x": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado."
+  },
+  {
+   "a": "Art. 28",
+   "x": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial."
+  },
+  {
+   "a": "Art. 155",
+   "x": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nParágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil."
+  },
+  {
+   "a": "Art. 158",
+   "x": "Art. 158. Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.\nParágrafo único. Dar-se-á prioridade à realização do exame de corpo de delito quando se tratar de crime que envolva:\nI - violência doméstica e familiar contra mulher;\nII - violência contra criança, adolescente, idoso ou pessoa com deficiência."
+  },
+  {
+   "a": "Art. 184",
+   "x": "Art. 184. Salvo o caso de exame de corpo de delito, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade."
+  },
+  {
+   "a": "Art. 185",
+   "x": "Art. 185. O acusado que comparecer perante a autoridade judiciária, no curso do processo penal, será qualificado e interrogado na presença de seu defensor, constituído ou nomeado. o § 1 O interrogatório do réu preso será realizado, em sala própria, no estabelecimento em que estiver recolhido, desde que estejam garantidas a segurança do juiz, do membro do Ministério Público e dos auxiliares bem como a presença do defensor e a publicidade do ato.\n§ 2º Excepcionalmente, o juiz, por decisão fundamentada, de ofício ou a requerimento das partes, poderá realizar o interrogatório do réu preso por sistema de videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, desde que a medida seja necessária para atender a uma das seguintes finalidades:\nI - prevenir risco à segurança pública, quando exista fundada suspeita de que o preso integre organização criminosa ou de que, por outra razão, possa fugir durante o deslocamento;\nII - viabilizar a participação do réu no referido ato processual, quando haja relevante dificuldade para seu comparecimento em juízo, por enfermidade ou outra circunstância pessoal;\nIII - impedir a influência do réu no ânimo de testemunha ou da vítima, desde que não seja possível colher o depoimento destas por videoconferência, nos termos do art. 217 deste Código;\nIV - responder à gravíssima questão de ordem pública.\n§ 3º Da decisão que determinar a realização de interrogatório por videoconferência, as partes serão intimadas com 10 (dez) dias de antecedência.\n§ 4º Antes do interrogatório por videoconferência, o preso poderá acompanhar, pelo mesmo sistema tecnológico, a realização de todos os atos da audiência única de instrução e julgamento de que tratam os arts. 400, 411 e 531 deste Código.\n§ 5º Em qualquer modalidade de interrogatório, o juiz garantirá ao réu o direito de entrevista prévia e reservada com o seu defensor; se realizado por videoconferência, fica também garantido o acesso a canais telefônicos reservados para comunicação entre o defensor que esteja no presídio e o advogado presente na sala de audiência do Fórum, e entre este e o preso.\n§ 6º A sala reservada no estabelecimento prisional para a realização de atos processuais por sistema de videoconferência será fiscalizada pelos corregedores e pelo juiz de cada causa, como também pelo Ministério Público e pela Ordem dos Advogados do Brasil.\n§ 7º Será requisitada a apresentação do réu preso em juízo nas hipóteses em que o interrogatório não se realizar na forma prevista nos §§ 1º e 2º deste artigo.\n§ 8º Aplica-se o disposto nos §§ 2º, 3º, 4º e 5º deste artigo, no que couber, à realização de outros atos processuais que dependam da participação de pessoa que esteja presa, como acareação, reconhecimento de pessoas e coisas, e inquirição de testemunha ou tomada de declarações do ofendido.\n§ 9º Na hipótese do § 8º deste artigo, fica garantido o acompanhamento do ato processual pelo acusado e seu defensor.\n§ 10. Do interrogatório deverá constar a informação sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa"
+  },
+  {
+   "a": "Art. 186",
+   "x": "Art. 186. Depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo juiz, antes de iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que lhe forem formuladas.\nParágrafo único. O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa."
+  }
+ ]
+}

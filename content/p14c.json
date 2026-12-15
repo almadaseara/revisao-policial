@@ -1,0 +1,821 @@
+{
+ "id": "p14c",
+ "titulo": "Exercício arbitrário, fraude processual, favorecimentos e demais crimes contra a Justiça",
+ "resumo": [
+  {
+   "titulo": "A. Exercício arbitrário das próprias razões (art. 345)",
+   "texto": [
+    "O crime está em fazer justiça com as próprias mãos para satisfazer uma pretensão, mesmo quando ela é legítima. O agente tem razão no fundo, mas não pode resolver o problema sozinho, porque o monopólio da jurisdição é do Estado. A conduta pode ser qualquer ato que demonstre essa intenção.",
+    "Para o crime existir, a pretensão precisa ser, ao menos na cabeça do agente, passível de ser obtida em juízo. Se a pretensão for de matar, por exemplo, o fato deixa de ser exercício arbitrário e passa a ser outro crime. Já se a dívida estiver prescrita, mas o agente acreditar de boa-fé que ela é devida, a pretensão é vista como aparentemente legítima e o crime do art. 345 continua possível.",
+    "A ação penal depende da violência. Com violência, é pública incondicionada. Sem violência, só se procede mediante queixa. O STJ entende que o crime é formal: basta praticar os atos executórios para o fato consumar-se, mesmo sem alcançar a satisfação."
+   ],
+   "lei": "CP, art. 345: Fazer justiça pelas próprias mãos, para satisfazer pretensão, embora legítima, salvo quando a lei o permite: Pena - detenção, de quinze dias a um mês, ou multa, além da pena correspondente à violência. Parágrafo único - Se não há emprego de violência, somente se procede mediante queixa.",
+   "itens": [
+    "Pretensão [[legítima]] não afasta o crime; a legitimidade é o que o agente acredita.",
+    "Com violência: ação penal [[pública incondicionada]].",
+    "Sem violência: ação penal [[privada]], por queixa.",
+    "Consumação: com o emprego dos meios, mesmo sem a satisfação (crime [[formal]])."
+   ],
+   "exemplo": "O dono de um restaurante, cansado de clientes que não pagam, subtrai o dinheiro das carteiras à força. Ele tem o direito de receber, mas não pode usar a força. Responde pelo art. 345, com violência, e a ação é pública.",
+   "juris": [
+    {
+     "t": "STJ, REsp 1.860.791/DF: para o art. 345, basta que os atos praticados visem à pretensão; a satisfação é mero exaurimento, e o crime é formal.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A legitimidade da pretensão é avaliada pelo que o agente acredita. Se ele age achando que tem direito, o crime é o do art. 345, e não furto."
+  },
+  {
+   "titulo": "B. Subtração ou dano de coisa própria em poder de terceiro (art. 346)",
+   "texto": [
+    "Este crime é um primo do exercício arbitrário. O agente é dono da coisa, mas ela está com um terceiro por decisão judicial ou por convenção. Ao tirar, suprimir, destruir ou danificar o bem, ele pratica o crime, que não tem nome próprio.",
+    "O sujeito passivo é o Estado e a pessoa que tinha a posse. O dono não é vítima, pois ele mesmo é o infrator. A consumação exige o resultado naturalístico (retirada ou dano efetivo), por isso é crime material, e a tentativa é possível."
+   ],
+   "lei": "CP, art. 346: Tirar, suprimir, destruir ou danificar coisa própria, que se acha em poder de terceiro por determinação judicial ou convenção: Pena - detenção, de seis meses a dois anos, e multa.",
+   "itens": [
+    "Objeto: coisa do próprio agente, em poder de [[terceiro]] por ordem judicial ou convenção.",
+    "Pena: detenção de [[seis meses a dois anos]], e multa.",
+    "Crime [[material]]: exige o resultado; a tentativa é possível.",
+    "Ação penal: sempre [[pública incondicionada]]."
+   ],
+   "exemplo": "Um veículo penhorado é entregue a um depositário até o leilão. O dono danifica o carro para evitar a venda. Responde pelo art. 346, e não pelo art. 345, porque não há pretensão legítima a salvaguardar.",
+   "juris": [],
+   "atencao": "Não é a mesma coisa que o art. 345. Aqui não há pretensão a satisfazer; o foco é a coisa que está sob decisão judicial."
+  },
+  {
+   "titulo": "C. Fraude processual (art. 347)",
+   "texto": [
+    "A fraude processual consiste em inovar artificiosamente o estado de lugar, de coisa ou de pessoa, com a finalidade de enganar o juiz ou o perito. A alteração pode ser feita por qualquer pessoa, tenha ou não interesse no processo, e exige dolo específico: a intenção de induzir em erro.",
+    "A lei exige que o fato ocorra na pendência de processo civil ou administrativo. Mas, se a inovação se destina a produzir efeito em processo penal, mesmo que ele ainda não exista, a pena é dobrada. O crime é formal, porque basta o ato capaz de enganar, mesmo que o juiz ou o perito não seja efetivamente enganado.",
+    "O STJ entende que o direito à autodefesa não ampara a alteração da cena do crime para enganar perito ou juiz. Mesmo quem se defende pode responder por fraude processual."
+   ],
+   "lei": "CP, art. 347: Inovar artificiosamente, na pendência de processo civil ou administrativo, o estado de lugar, de coisa ou de pessoa, com o fim de induzir a erro o juiz ou o perito: Pena - detenção, de três meses a dois anos, e multa. Parágrafo único - Se a inovação se destina a produzir efeito em processo penal, ainda que não iniciado, as penas aplicam-se em dobro.",
+   "itens": [
+    "Núcleo: [[inovar artificiosamente]] lugar, coisa ou pessoa.",
+    "Dolo específico: intenção de [[induzir a erro]] o juiz ou o perito.",
+    "Processo penal, mesmo [[não iniciado]]: pena em dobro.",
+    "Crime [[formal]]: basta o ato capaz de enganar."
+   ],
+   "exemplo": "Após um homicídio, o autor muda a posição do cadáver para simular acidente e enganar os peritos. Responde por fraude processual, com a pena dobrada se o fato se destinar a processo penal.",
+   "juris": [
+    {
+     "t": "STJ, HC 834.126/RS: o direito ao silêncio e à autodefesa não autoriza a fraude processual; a lei atribui relevância penal ao encobrimento.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A fraude processual é crime formal e exige dolo específico. A pena dobrada vale quando o efeito for processo penal, mesmo que ele ainda não tenha começado."
+  },
+  {
+   "titulo": "D. Favorecimento pessoal (art. 348)",
+   "texto": [
+    "O favorecimento pessoal ajuda o autor de um crime a escapar da autoridade. O crime depende de um crime antecedente, por isso é um crime parasitário. A pena é mais alta quando o crime antecedente é punido com reclusão, e mais baixa quando é punido com detenção.",
+    "Se houver combinação prévia entre o favorecedor e o criminoso, o favorecedor responde como partícipe do crime antecedente. Só há favorecimento pessoal quando o auxílio é posterior e não combinado. Há ainda uma escusa absolutória: ascendentes, descendentes, cônjuge e irmão não são punidos pelo auxílio."
+   ],
+   "lei": "CP, art. 348: Auxiliar a subtrair-se à ação de autoridade pública autor de crime a que é cominada pena de reclusão: Pena - detenção, de um a seis meses, e multa. § 1º - Se ao crime não é cominada pena de reclusão: Pena - detenção, de quinze dias a três meses, e multa. § 2º - Se quem presta o auxílio é ascendente, descendente, cônjuge ou irmão do criminoso, fica isento de pena.",
+   "itens": [
+    "Pena-base: detenção de [[um a seis meses]], e multa.",
+    "Se o crime antecedente não tem reclusão: detenção de [[quinze dias a três meses]].",
+    "Escusa absolutória: ascendente, descendente, cônjuge ou irmão ficam [[isentos de pena]].",
+    "Combinação prévia: o favorecedor responde como [[partícipe]] do crime antecedente."
+   ],
+   "exemplo": "José, após lesão corporal leve, foge e pede a um amigo que o esconda. O amigo responde por favorecimento pessoal na forma privilegiada, porque a lesão tem pena de detenção. Se fosse o irmão de José, estaria isento de pena.",
+   "juris": [
+    {
+     "t": "STJ, Súmula 522: a conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A isenção do § 2º alcança só o rol legal: ascendente, descendente, cônjuge e irmão. Tio, primo ou amigo não são isentos."
+  },
+  {
+   "titulo": "E. Favorecimento real (art. 349) e celular em presídio (art. 349-A)",
+   "texto": [
+    "No favorecimento real, o auxílio visa tornar seguro o proveito do crime, isto é, o bem ou a vantagem obtidos. O objeto é a coisa, não a pessoa. O auxílio é posterior ao crime e não foi combinado antes, pois, se foi, o favorecedor é coautor ou partícipe. Também não pode haver receptação: se o agente adquire o proveito para si, o fato é receptação.",
+    "A consumação ocorre com a prestação do auxílio, mesmo que o proveito não fique seguro. A escusa absolutória do § 2º do art. 348 não se aplica aqui. O art. 349-A pune quem leva celular a presídio sem autorização, e é crime formal."
+   ],
+   "lei": "CP, art. 349: Prestar a criminoso, fora dos casos de co-autoria ou de receptação, auxílio destinado a tornar seguro o proveito do crime: Pena - detenção, de um a seis meses, e multa.\nCP, art. 349-A: Ingressar, promover, intermediar, auxiliar ou facilitar a entrada de aparelho telefônico de comunicação móvel, de rádio ou similar, sem autorização legal, em estabelecimento prisional. Pena: detenção, de 3 (três) meses a 1 (um) ano.",
+   "itens": [
+    "Objeto: o [[proveito do crime]], não a pessoa.",
+    "Fora da coautoria e da [[receptação]].",
+    "Escusa absolutória do art. 348, § 2º: [[não se aplica]].",
+    "Art. 349-A: detenção de [[3 meses a 1 ano]]; crime formal."
+   ],
+   "exemplo": "Um carro furtado é guardado na garagem de um amigo para que a polícia não o encontre. O amigo responde por favorecimento real, pois o auxílio visa tornar seguro o proveito do crime.",
+   "juris": [],
+   "atencao": "O favorecimento real exige que o agente não adquira o proveito para si. Se adquirir, pode ser receptação (art. 180 do CP)."
+  },
+  {
+   "titulo": "F. Fuga de pessoa presa (art. 351)",
+   "texto": [
+    "Pune-se quem promove ou facilita a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva. Promove quem dá causa à fuga; facilita quem ajuda a concretizá-la. O preso que foge não responde por este crime. Basta a custódia do Estado; a pessoa não precisa estar dentro da cela.",
+    "A pena aumenta quando o crime é praticado à mão armada, por mais de uma pessoa ou mediante arrombamento. Também aumenta quando quem facilita tem a custódia do preso. Há ainda a forma culposa, própria do funcionário responsável pela custódia. Se a prisão for ilegal, quem facilita a fuga age em legítima defesa de terceiro, e não comete crime."
+   ],
+   "lei": "CP, art. 351: Promover ou facilitar a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva: Pena - detenção, de seis meses a dois anos. § 1º - Se o crime é praticado a mão armada, ou por mais de uma pessoa, ou mediante arrombamento, a pena é de reclusão, de 2 (dois) a 6 (seis) anos. § 3º - A pena é de reclusão, de um a quatro anos, se o crime é praticado por pessoa sob cuja custódia ou guarda está o preso ou o internado. § 4º - No caso de culpa do funcionário incumbido da custódia ou guarda, aplica-se a pena de detenção, de 3 (três) meses a 1 (um) ano, ou multa.",
+   "itens": [
+    "Caput: detenção de [[seis meses a dois anos]].",
+    "Mão armada, mais de uma pessoa ou arrombamento: reclusão de [[dois a seis anos]].",
+    "Quem tem a custódia do preso: reclusão de [[um a quatro anos]].",
+    "Culpa do funcionário: detenção de [[3 meses a 1 ano]], ou multa."
+   ],
+   "exemplo": "Dois homens armados libertam um preso de um fórum. A pena é de reclusão de dois a seis anos, pela forma qualificada do § 1º.",
+   "juris": [],
+   "atencao": "Não se exige que a pessoa esteja dentro da prisão. Basta a custódia do Estado, mesmo que ela esteja sendo conduzida."
+  },
+  {
+   "titulo": "G. Evasão mediante violência, arrebatamento e motim (arts. 352 a 354)",
+   "texto": [
+    "Na evasão mediante violência, o preso ou o internado foge ou tenta fugir usando violência contra a pessoa. O crime é de atentado: a simples tentativa já consuma o delito, porque tentar fugir é um dos núcleos do tipo. Violência contra coisa, como quebrar grade, não basta.",
+    "No arrebatamento, o agente retira o preso da custódia do Estado para maltratá-lo, por isso o especial fim de agir. É crime formal, e a tentativa é admitida. No motim, os presos se reúnem para perturbar a ordem ou a disciplina da prisão. O crime é próprio, pois só presos podem cometê-lo, e exige número expressivo de presos, para a doutrina pelo menos quatro."
+   ],
+   "lei": "CP, art. 352: Evadir-se ou tentar evadir-se o preso ou o indivíduo submetido a medida de segurança detentiva, usando de violência contra a pessoa: Pena - detenção, de três meses a um ano, além da pena correspondente à violência.\nCP, art. 353: Arrebatar preso, a fim de maltratá-lo, do poder de quem o tenha sob custódia ou guarda: Pena - reclusão, de um a quatro anos, além da pena correspondente à violência.\nCP, art. 354: Amotinarem-se presos, perturbando a ordem ou disciplina da prisão: Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.",
+   "itens": [
+    "Evasão com violência: crime de [[atentado]]; a tentativa já consuma.",
+    "Evasão: violência [[contra a pessoa]]; contra coisa não basta.",
+    "Arrebatamento: reclusão de [[um a quatro anos]], com especial fim de maltratar.",
+    "Motim: crime [[próprio]], praticado só por presos."
+   ],
+   "exemplo": "Um preso, durante a visita, agride um policial penal para fugir, mas não consegue. Responde pelo art. 352 na forma consumada, porque a violência contra a pessoa já consuma o crime.",
+   "juris": [],
+   "atencao": "Na evasão, a violência deve ser contra a pessoa. Quebrar grade e fugir não configura o art. 352."
+  },
+  {
+   "titulo": "H. Patrocínio infiel e patrocínio simultâneo (arts. 355 e 356)",
+   "texto": [
+    "O advogado ou procurador pratica patrocínio infiel quando trai o dever profissional e prejudica o interesse de quem lhe confiou a causa. É preciso dolo: a mera negligência, como perder o prazo de um recurso, não configura o crime. O crime é material, pois exige prejuízo à parte, e a tentativa é possível.",
+    "O parágrafo único trata de duas condutas. No patrocínio simultâneo, o advogado defende partes contrárias na mesma causa. Na tergiversação, ele renuncia ao mandato de uma parte e passa a defender a outra. Essa modalidade é formal. A causa pode mudar de número, pois vale a mesma causa, e não o mesmo processo."
+   ],
+   "lei": "CP, art. 355: Trair, na qualidade de advogado ou procurador, o dever profissional, prejudicando interesse, cujo patrocínio, em juízo, lhe é confiado: Pena - detenção, de seis meses a três anos, e multa. Parágrafo único - Incorre na pena deste artigo o advogado ou procurador judicial que defende na mesma causa, simultânea ou sucessivamente, partes contrárias.\nCP, art. 356: Inutilizar, total ou parcialmente, ou deixar de restituir autos, documento ou objeto de valor probatório, que recebeu na qualidade de advogado ou procurador: Pena - detenção, de seis meses a três anos, e multa.",
+   "itens": [
+    "Patrocínio infiel: exige [[dolo]] de trair; negligência não basta.",
+    "Crime [[material]]: consuma-se com o prejuízo à parte.",
+    "Patrocínio simultâneo: partes contrárias na mesma [[causa]].",
+    "Sonegação: crime [[próprio]], só de advogado ou procurador; a forma culposa não é punida."
+   ],
+   "exemplo": "Um advogado recebe dois clientes com interesses opostos na mesma causa e atua para ambos. Responde pelo parágrafo único do art. 355, crime formal que dispensa o prejuízo.",
+   "juris": [],
+   "atencao": "Não confunda negligência com o crime de patrocínio infiel. Só a traição deliberada, com prejuízo, configura o tipo do caput."
+  },
+  {
+   "titulo": "I. Exploração de prestígio (art. 357)",
+   "texto": [
+    "Na exploração de prestígio, o agente solicita ou recebe dinheiro ou outra vantagem a pretexto de influir em juiz, jurado, membro do MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha. O agente não pretende influenciar ninguém de verdade: quer enganar a vítima e obter a vantagem.",
+    "Se o agente alega ou insinua que a vantagem também se destina a uma dessas pessoas, a pena aumenta um terço. Na solicitação, o crime é formal; no recebimento, sem solicitação prévia, é material. O STJ entende que o comprador da suposta influência não é sujeito ativo do crime."
+   ],
+   "lei": "CP, art. 357: Solicitar ou receber dinheiro ou qualquer outra utilidade, a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha: Pena - reclusão, de um a cinco anos, e multa. Parágrafo único - As penas aumentam-se de um terço, se o agente alega ou insinua que o dinheiro ou utilidade também se destina a qualquer das pessoas referidas neste artigo.",
+   "itens": [
+    "Pena: reclusão de [[um a cinco anos]], e multa.",
+    "Causa de aumento: alegar que a vantagem também vai para o [[agente público]]; aumento de [[um terço]].",
+    "Solicitar: crime [[formal]]; receber sem solicitação: crime [[material]].",
+    "O comprador da suposta influência não é [[sujeito ativo]]."
+   ],
+   "exemplo": "Um réu paga a um suposto conhecido do juiz; o intermediário, que não conhece o juiz, responde por exploração de prestígio, e a pena sobe um terço se ele disse que parte iria ao juiz.",
+   "juris": [
+    {
+     "t": "STJ, RHC 55.940/SP: o comprador da suposta influência não é sujeito ativo do crime de exploração de prestígio.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "O agente não precisa ter influência real. A pegadinha é achar que, sem influência, não há crime."
+  },
+  {
+   "titulo": "J. Violência ou fraude em arrematação judicial (art. 358)",
+   "texto": [
+    "Este crime protege a regularidade dos leilões judiciais. Pune-se quem impede, perturba ou fraude a arrematação, ou quem afasta concorrente ou licitante por violência, grave ameaça, fraude ou oferecimento de vantagem. O crime é comum, e o sujeito passivo é o Estado e o particular lesado.",
+    "Na primeira parte, o crime se consuma com o impedimento, a perturbação ou a fraude, e a tentativa é possível. Na segunda parte, a simples tentativa de afastar o concorrente já consuma o crime, pois ela é um dos núcleos do tipo. Não se confunde com o art. 335, que trata de licitação pública."
+   ],
+   "lei": "CP, art. 358: Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: Pena - detenção, de dois meses a um ano, ou multa, além da pena correspondente à violência.",
+   "itens": [
+    "Pena: detenção de [[dois meses a um ano]], ou multa.",
+    "Primeira parte: pode haver [[tentativa]].",
+    "Segunda parte: a tentativa de afastar concorrente já é [[consumação]] (crime de atentado).",
+    "Diferença com o art. 335: aqui é arrematação [[judicial]]; no art. 335, licitação pública."
+   ],
+   "exemplo": "Um devedor, para que o próprio imóvel seja arrematado pelo menor preço, oferece dinheiro a um concorrente para ele desistir. Responde pela segunda parte do art. 358, já consumado com a oferta de vantagem.",
+   "juris": [],
+   "atencao": "Não confunda com licitação. O art. 358 cuida de leilão judicial, enquanto a licitação administrativa tem tipos próprios na Lei 14.133/2021."
+  },
+  {
+   "titulo": "K. Desobediência à decisão judicial sobre perda ou suspensão de direito (art. 359)",
+   "texto": [
+    "Pune-se quem, após ter sido suspenso ou privado de um direito, função, atividade, autoridade ou múnus por decisão judicial, passa a exercê-lo. O crime é próprio: somente quem sofreu a decisão pode praticá-lo, embora haja divergência minoritária.",
+    "A consumação ocorre com o início do exercício da atividade proibida. Não é preciso nenhum resultado, como vantagem ou prejuízo; por isso o crime é formal, e a tentativa é plenamente admitida."
+   ],
+   "lei": "CP, art. 359: Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial: Pena - detenção, de três meses a dois anos, ou multa.",
+   "itens": [
+    "Pena: detenção de [[três meses a dois anos]], ou multa.",
+    "Crime [[próprio]]: só quem sofreu a decisão judicial.",
+    "Consumação: com o início do exercício da atividade [[proibida]]; crime formal.",
+    "Exemplo: dirigir veículo durante suspensão judicial do direito de dirigir."
+   ],
+   "exemplo": "Um administrador, afastado de um conselho por decisão judicial, continua a participar das reuniões e a assinar documentos. Em tese, pratica o crime do art. 359.",
+   "juris": [],
+   "atencao": "A pegadinha é confundir com o art. 330 (desobediência comum). Quando há decisão de perda ou suspensão de direito, o correto é o art. 359."
+  },
+  {
+   "titulo": "L. Reingresso de estrangeiro expulso e descumprimento de medidas protetivas (arts. 338 e 338-A)",
+   "texto": [
+    "O art. 338 pune o estrangeiro que volta ao território nacional depois de ter sido expulso. A pena é de reclusão de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena.",
+    "O art. 338-A foi incluído pela Lei 15.280/2025 (publicada em 08/12/2025, em vigor na publicação) e pune quem descumpre decisão judicial que defere medidas protetivas de urgência. A pena é de reclusão de dois a cinco anos, e multa. O §1º diz que a configuração independe da competência civil ou criminal do juiz que as deferiu; o §2º, que na prisão em flagrante só a autoridade judicial pode conceder fiança; e o §3º, que o artigo não exclui outras sanções cabíveis."
+   ],
+   "lei": "CP, art. 338: Reingressar no território nacional o estrangeiro que dele foi expulso: Pena - reclusão, de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena.\nCP, art. 338-A: Descumprir decisão judicial que defere medidas protetivas de urgência: Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas.\n§ 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial pode conceder fiança.\n§ 3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis.",
+   "itens": [
+    "Art. 338: reclusão de [[um a quatro anos]], sem prejuízo de nova expulsão.",
+    "Art. 338-A: reclusão de [[dois a cinco anos]], e multa.",
+    "Fiança no flagrante do art. 338-A: só a [[autoridade judicial]].",
+    "A competência civil ou criminal do juiz [[não]] altera a configuração.",
+    "Art. 338-A, §1º: independe da competência [[civil ou criminal]] do juiz que deferiu as medidas."
+   ],
+   "exemplo": "Um estrangeiro expulso volta ao país sem autorização. Responde pelo art. 338, com pena de reclusão de um a quatro anos.",
+   "juris": [],
+   "atencao": "O art. 338-A é recente (Lei 15.280/2025). Pegadinha de prova: a fiança no flagrante só pode ser concedida pela autoridade judicial (§2º), e não pelo delegado."
+  }
+ ],
+ "mnem": [
+  {
+   "sigla": "Favorecimento PESSOAL = PESSOA; Favorecimento REAL = Res (coisa, do latim)",
+   "significado": "O pessoal ajuda a esconder a pessoa do criminoso; o real protege a coisa, isto é, o proveito do crime."
+  }
+ ],
+ "quadros": [
+  {
+   "titulo": "Favorecimento pessoal × real × receptação",
+   "cor": "azul",
+   "linhas": [
+    "Pessoal: auxilia o criminoso a se subtrair à autoridade (a pessoa)",
+    "Real: auxilia a tornar seguro o proveito do crime (a coisa)",
+    "Receptação: o agente adquire ou guarda o proveito para si",
+    "Prévia combinação: o agente responde como partícipe ou coautor"
+   ],
+   "caiEmProva": "A banca troca pessoa e coisa e costuma apresentar a receptação como alternativa."
+  },
+  {
+   "titulo": "Escusa absolutória do favorecimento pessoal",
+   "cor": "verde",
+   "linhas": [
+    "Isento: ascendente",
+    "Isento: descendente",
+    "Isento: cônjuge",
+    "Isento: irmão",
+    "Não isento: tio, primo, amigo ou companheiro sem vínculo do rol"
+   ],
+   "caiEmProva": "O rol é fechado: quem não está listado responde pelo crime."
+  },
+  {
+   "titulo": "Exercício arbitrário (art. 345): pública × privada",
+   "cor": "vermelho",
+   "linhas": [
+    "Com violência: ação pública incondicionada",
+    "Sem violência: ação privada, por queixa",
+    "Pretensão deve ser, ao menos na visão do agente, passível de ser obtida em juízo",
+    "Consumação: com o emprego dos meios (crime formal)"
+   ],
+   "caiEmProva": "A banca cobra se a ação é pública ou privada conforme haja violência."
+  },
+  {
+   "titulo": "Crimes de atentado ou empreendimento",
+   "cor": "roxo",
+   "linhas": [
+    "Evasão com violência (art. 352): tentar fugir já consuma",
+    "Afastar concorrente em arrematação (art. 358, 2ª parte): tentar já consuma",
+    "Não admitem tentativa, porque a tentativa é o próprio núcleo do tipo"
+   ],
+   "caiEmProva": "O erro comum é aceitar tentativa nesses casos."
+  },
+  {
+   "titulo": "Fuga de pessoa presa (art. 351): penas",
+   "cor": "laranja",
+   "linhas": [
+    "Caput: detenção de 6 meses a 2 anos",
+    "Mão armada, mais de uma pessoa ou arrombamento: reclusão de 2 a 6 anos",
+    "Quem tem a custódia do preso: reclusão de 1 a 4 anos",
+    "Culpa do funcionário: detenção de 3 meses a 1 ano, ou multa"
+   ],
+   "caiEmProva": "Cobra-se a qualificadora pelo meio e a forma culposa."
+  },
+  {
+   "titulo": "Advogado e patrocínio (arts. 355 e 356)",
+   "cor": "verde",
+   "linhas": [
+    "Patrocínio infiel: detenção de 6 meses a 3 anos, e multa; exige dolo",
+    "Patrocínio simultâneo: partes contrárias na mesma causa",
+    "Tergiversação: renúncia de uma parte para defender a outra",
+    "Sonegação de autos ou documentos: detenção de 6 meses a 3 anos, e multa"
+   ],
+   "caiEmProva": "Diferencie o caput do parágrafo único, que é crime autônomo."
+  },
+  {
+   "titulo": "Exploração de prestígio (art. 357)",
+   "cor": "azul",
+   "linhas": [
+    "Pena: reclusão de 1 a 5 anos, e multa",
+    "Aumento de 1/3 se alega que a vantagem também vai para o agente público",
+    "Solicitar: crime formal",
+    "Receber sem solicitação: crime material",
+    "Comprador da influência não é sujeito ativo (STJ)"
+   ],
+   "caiEmProva": "A pegadinha é o comprador responder pelo crime."
+  },
+  {
+   "titulo": "Penas de crimes contra a administração da Justiça (arts. 346 a 359)",
+   "cor": "vermelho",
+   "linhas": [
+    "Art. 346: detenção de 6 meses a 2 anos, e multa",
+    "Art. 347: detenção de 3 meses a 2 anos, e multa; dobra se para processo penal",
+    "Art. 353: reclusão de 1 a 4 anos, além da violência",
+    "Art. 358: detenção de 2 meses a 1 ano, ou multa",
+    "Art. 359: detenção de 3 meses a 2 anos, ou multa"
+   ],
+   "caiEmProva": "A banca costuma trocar detenção por reclusão nos tipos do capítulo."
+  },
+  {
+   "titulo": "Crime formal × material (nos tipos deste tópico)",
+   "cor": "roxo",
+   "linhas": [
+    "Formal: exercício arbitrário (345), fraude processual (347), arrebatamento (353), exploração de prestígio (solicitar)",
+    "Material: subtração de coisa própria (346), evasão com violência (352) quanto à violência, patrocínio infiel (355)",
+    "Atentado: evasão com violência (352) e afastar concorrente (358)",
+    "Dolo específico: fraude processual (347); arrebatamento (353)"
+   ],
+   "caiEmProva": "Confira o núcleo do tipo antes de decidir se há consumação."
+  },
+  {
+   "titulo": "Medidas protetivas e reingresso (arts. 338 e 338-A)",
+   "cor": "laranja",
+   "linhas": [
+    "Art. 338: reclusão de 1 a 4 anos, sem prejuízo de nova expulsão",
+    "Art. 338-A (Lei 15.280/2025): reclusão de 2 a 5 anos, e multa",
+    "Competência do juiz que deferiu a medida: não altera a configuração",
+    "Fiança em flagrante do art. 338-A: só autoridade judicial"
+   ],
+   "caiEmProva": "Cobra-se a pena (2 a 5 anos), a regra de fiança do §2º e a irrelevância da competência do juiz (§1º)."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Exercício arbitrário das próprias razões: pública com violência e privada sem violência",
+   "banca": "Ambas",
+   "como": "Cobra-se se a ação é pública ou privada conforme haja violência; a pegadinha é inverter."
+  },
+  {
+   "ponto": "Pretensão legítima no art. 345 e a dívida prescrita",
+   "banca": "Cebraspe",
+   "como": "Caso da dívida prescrita: o crime continua possível se o agente acredita que a dívida é devida."
+  },
+  {
+   "ponto": "Fraude processual: dolo específico e pena dobrada para processo penal",
+   "banca": "Ambas",
+   "como": "A pegadinha é dizer que a pena é dobrada só se o processo penal já estiver em curso."
+  },
+  {
+   "ponto": "Favorecimento pessoal: escusa absolutória do art. 348, § 2º",
+   "banca": "Ambas",
+   "como": "A banca troca o rol de isentos, incluindo tio ou amigo."
+  },
+  {
+   "ponto": "Favorecimento real (art. 349) × receptação (art. 180)",
+   "banca": "AOCP",
+   "como": "Pergunta se o agente adquiriu o proveito para si; se sim, é receptação."
+  },
+  {
+   "ponto": "Fuga de pessoa presa: qualificadoras (mão armada, mais de uma pessoa, arrombamento)",
+   "banca": "Ambas",
+   "como": "A questão troca a pena de detenção pela de reclusão nas qualificadoras."
+  },
+  {
+   "ponto": "Evasão mediante violência contra a pessoa (art. 352) como crime de atentado",
+   "banca": "AOCP",
+   "como": "Pegadinha: exigir a fuga efetiva para a consumação, quando a tentativa já consuma."
+  },
+  {
+   "ponto": "Arrebatamento de preso (art. 353) com especial fim de maltratar",
+   "banca": "Cebraspe",
+   "como": "A questão troca o fim de maltratar por outro qualquer, ou a pena de reclusão por detenção."
+  },
+  {
+   "ponto": "Motim de presos (art. 354): crime próprio e número de presos",
+   "banca": "Cebraspe",
+   "como": "Cobra-se que o crime só pode ser praticado por presos e exige concurso de pessoas."
+  },
+  {
+   "ponto": "Patrocínio infiel (art. 355, caput): exige dolo e prejuízo",
+   "banca": "Ambas",
+   "como": "A mera negligência, como perder um prazo, não configura o crime."
+  },
+  {
+   "ponto": "Patrocínio simultâneo e tergiversação (art. 355, parágrafo único)",
+   "banca": "AOCP",
+   "como": "Pegadinha: exigir o mesmo processo; a lei fala em mesma causa, e o crime é formal."
+  },
+  {
+   "ponto": "Exploração de prestígio (art. 357): aumento de um terço e comprador",
+   "banca": "Ambas",
+   "como": "A banca cobra o aumento pela alegação de que a vantagem vai para o agente público e a não punição do comprador."
+  },
+  {
+   "ponto": "Violência ou fraude em arrematação judicial (art. 358) e segunda parte como atentado",
+   "banca": "Cebraspe",
+   "como": "Pegadinha: confundir com licitação do art. 337 ou com o art. 335."
+  },
+  {
+   "ponto": "Desobediência à decisão judicial sobre perda ou suspensão de direito (art. 359)",
+   "banca": "Ambas",
+   "como": "A banca oferece o art. 330 como alternativa quando a decisão é de perda ou suspensão."
+  },
+  {
+   "ponto": "Medidas protetivas: art. 338-A (Lei 15.280/2025) e fiança no flagrante",
+   "banca": "Cebraspe",
+   "como": "Cobra-se a pena de reclusão de 2 a 5 anos e a fiança apenas pela autoridade judicial."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Um devedor, cuja dívida já prescreveu, subtrai à força o celular do credor porque acredita que a dívida ainda é devida. Qual crime?",
+   "v": "Exercício arbitrário das próprias razões (art. 345). A pretensão não é mais exigível, mas o agente acredita que é legítima."
+  },
+  {
+   "f": "Exercício arbitrário com violência: qual a ação penal?",
+   "v": "Pública incondicionada. Sem violência, a ação é privada, por queixa."
+  },
+  {
+   "f": "No art. 345, o crime é formal ou material, segundo o STJ?",
+   "v": "Formal: basta o emprego dos meios para a pretensão, e a satisfação é mero exaurimento."
+  },
+  {
+   "f": "Quem destrói um carro penhorado, que está com um depositário, pratica qual crime?",
+   "v": "Art. 346 (subtração ou dano de coisa própria em poder de terceiro): detenção de seis meses a dois anos, e multa."
+  },
+  {
+   "f": "Fraude processual: qual o dolo exigido?",
+   "v": "Dolo específico: a intenção de induzir em erro o juiz ou o perito."
+  },
+  {
+   "f": "Após um homicídio, o autor muda a cena para enganar os peritos. Qual crime e qual a pena se o fato se destinar a processo penal?",
+   "v": "Fraude processual (art. 347). Se a inovação se destinar a processo penal, mesmo não iniciado, as penas são dobradas."
+  },
+  {
+   "f": "O autor de um crime pode alegar autodefesa para alterar a cena e enganar o perito?",
+   "v": "Não. O STJ entende que a autodefesa não ampara a fraude processual."
+  },
+  {
+   "f": "Favorecimento pessoal: qual a pena se o crime antecedente não tem reclusão?",
+   "v": "Detenção de quinze dias a três meses, e multa (art. 348, § 1º)."
+  },
+  {
+   "f": "Quem está isento de pena no favorecimento pessoal?",
+   "v": "Ascendente, descendente, cônjuge ou irmão do criminoso (art. 348, § 2º)."
+  },
+  {
+   "f": "Um primo ajuda o autor de um crime a se esconder. Ele está isento?",
+   "v": "Não. O rol de isenção é fechado: primo não está nele."
+  },
+  {
+   "f": "Combinação prévia para ajudar o criminoso a fugir: o favorecedor responde por favorecimento pessoal?",
+   "v": "Não. Com combinação prévia ele responde como partícipe do crime antecedente."
+  },
+  {
+   "f": "Favorecimento real: qual o objeto do auxílio?",
+   "v": "O proveito do crime, isto é, a coisa, e não a pessoa."
+  },
+  {
+   "f": "Quem guarda o carro furtado para tornar seguro o proveito do crime responde por qual crime?",
+   "v": "Favorecimento real (art. 349), salvo se ficar com o carro para si, o que seria receptação."
+  },
+  {
+   "f": "Levar celular para dentro de presídio sem autorização: qual pena?",
+   "v": "Art. 349-A: detenção de três meses a um ano."
+  },
+  {
+   "f": "Fuga de preso com arma de fogo: qual a pena?",
+   "v": "Reclusão de dois a seis anos (art. 351, § 1º)."
+  },
+  {
+   "f": "Quem tem a custódia do preso e facilita a fuga responde com qual pena?",
+   "v": "Reclusão de um a quatro anos (art. 351, § 3º)."
+  },
+  {
+   "f": "Um preso tenta fugir e agride um policial penal, mas não consegue sair. Qual crime?",
+   "v": "Evasão mediante violência contra a pessoa (art. 352), consumada: a violência já consuma o crime."
+  },
+  {
+   "f": "Um preso quebra a grade e foge sem usar violência contra a pessoa. Há crime do art. 352?",
+   "v": "Não. Não houve violência contra a pessoa; violência contra coisa não basta."
+  },
+  {
+   "f": "Arrebatamento de preso: qual o elemento subjetivo especial?",
+   "v": "A intenção de maltratar o preso."
+  },
+  {
+   "f": "Motim de presos: quem pode praticar o crime?",
+   "v": "Somente presos; o crime é próprio e exige número expressivo, para a doutrina, pelo menos quatro."
+  },
+  {
+   "f": "Advogado que atua para partes contrárias na mesma causa: qual crime?",
+   "v": "Patrocínio simultâneo (art. 355, parágrafo único), crime formal."
+  },
+  {
+   "f": "Advogado que, por negligência, perde o prazo de recurso: configura patrocínio infiel?",
+   "v": "Não. É preciso dolo e a traição deliberada; a mera negligência não configura o crime."
+  },
+  {
+   "f": "Sonegação de autos: a forma culposa é punida?",
+   "v": "Não. O crime do art. 356 não pune a forma culposa, embora haja sanção da OAB."
+  },
+  {
+   "f": "Exploração de prestígio: qual o aumento de pena e em que hipótese?",
+   "v": "Um terço, se o agente alega ou insinua que a vantagem também se destina a uma das pessoas do art. 357."
+  },
+  {
+   "f": "Alguém compra suposta influência sobre um juiz. Responde por exploração de prestígio?",
+   "v": "Não. O STJ entende que o comprador não é sujeito ativo do crime."
+  },
+  {
+   "f": "Ofertar dinheiro a um concorrente para ele desistir de um leilão judicial: qual crime?",
+   "v": "Violência ou fraude em arrematação judicial (art. 358), na segunda parte, já consumado com a oferta."
+  },
+  {
+   "f": "Uma pessoa suspensa judicialmente do direito de dirigir continua dirigindo. Qual crime?",
+   "v": "Desobediência à decisão judicial sobre perda ou suspensão de direito (art. 359), detenção de três meses a dois anos, ou multa."
+  },
+  {
+   "f": "O crime do art. 359 é formal ou material?",
+   "v": "Formal: consuma-se com o início do exercício da atividade proibida, sem resultado."
+  },
+  {
+   "f": "Qual é a pena do art. 338 (reingresso de estrangeiro expulso)?",
+   "v": "Reclusão de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena."
+  },
+  {
+   "f": "Descumprir medida protetiva de urgência (art. 338-A): qual a pena?",
+   "v": "Reclusão de dois a cinco anos, e multa (art. 338-A, Lei 15.280/2025)."
+  },
+  {
+   "f": "No flagrante do art. 338-A, quem pode conceder fiança?",
+   "v": "Apenas a autoridade judicial."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quem faz justiça com as próprias mãos para satisfazer pretensão legítima não responde criminalmente, desde que a pretensão seja realmente exigível em juízo, ainda que o agente use a força.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O art. 345 pune a justiça pelas próprias mãos mesmo com pretensão legítima, salvo quando a lei permite. Usar a força é justamente o que caracteriza o crime."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "No crime de exercício arbitrário das próprias razões praticado sem emprego de violência, a ação penal é pública incondicionada.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Sem violência, a ação é privada, por queixa, conforme o parágrafo único do art. 345."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Segundo o STJ, o crime de exercício arbitrário das próprias razões é formal, bastando o emprego dos meios para a pretensão, ainda que não se alcance a satisfação.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O STJ acolheu a corrente de que a satisfação é mero exaurimento; o crime se consuma com os atos executórios."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na fraude processual, a inovação artificiosa do estado de lugar, de coisa ou de pessoa deve ocorrer na pendência de processo civil ou administrativo, e não há hipótese de pena dobrada quando a inovação se destina a processo penal ainda não iniciado.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O parágrafo único do art. 347 dobra a pena quando a inovação se destina a processo penal, ainda que não iniciado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um estudante de medicina, que é irmão de um criminoso, oculta-o em sua casa após um roubo, sem combinação prévia; por ser irmão, fica isento de pena pelo favorecimento pessoal.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A escusa absolutória do art. 348, § 2º isenta ascendente, descendente, cônjuge ou irmão do criminoso."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O favorecimento real consiste em auxiliar o criminoso a tornar seguro o proveito do crime, e a escusa absolutória do favorecimento pessoal alcança também o favorecimento real.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A escusa do art. 348, § 2º não se aplica ao favorecimento real, conforme o material de estudo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A fuga de pessoa presa praticada com emprego de arma de fogo e por mais de uma pessoa é punida com a pena de reclusão de dois a seis anos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O art. 351, § 1º prevê reclusão de dois a seis anos quando o crime é praticado a mão armada, por mais de uma pessoa ou mediante arrombamento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O preso que tenta fugir e agride um policial penal, sem conseguir a fuga, pratica o crime de evasão mediante violência contra a pessoa na forma consumada, pois a violência já consuma o crime.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O art. 352 é crime de atentado: a violência contra a pessoa na tentativa de fuga já consuma o delito."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um advogado que, por negligência, deixa de apresentar recurso no prazo e prejudica o cliente pratica o crime de patrocínio infiel.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O patrocínio infiel exige dolo de trair o dever profissional; a mera negligência não configura o crime."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O crime de exploração de prestígio prevê causa de aumento de um terço da pena quando o agente alega ou insinua que a vantagem também se destina a juiz, jurado ou outra pessoa do art. 357.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É o parágrafo único do art. 357. Além disso, o comprador da suposta influência não é sujeito ativo do crime, segundo o STJ."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "No crime de violência ou fraude em arrematação judicial, a consumação da primeira modalidade exige que o bem seja efetivamente arrematado pelo agente, sendo a simples perturbação do ato insuficiente.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Na primeira modalidade o crime se consuma com o impedimento, a perturbação ou a fraude da arrematação; não é preciso que o agente arremate o bem."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "No crime de arrebatamento de preso, admite-se a tentativa, e a consumação ocorre com a retirada do preso da custódia, independentemente da ocorrência dos maus-tratos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O arrebatamento é crime formal, consumado com a retirada do preso; se houver maus-tratos, aplica-se também a pena da violência, e a tentativa é admitida."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O crime de desobediência à decisão judicial sobre perda ou suspensão de direito exige a produção de resultado, como a obtenção de vantagem ou prejuízo, para se consumar.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O art. 359 é formal: consuma-se com o início do exercício da atividade proibida, sem resultado naturalístico."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "No flagrante do crime de descumprimento de medidas protetivas de urgência, somente a autoridade judicial pode conceder fiança, conforme o art. 338-A, § 2º do Código Penal.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É o que diz o §2º do art. 338-A, incluído pela Lei 15.280/2025: no flagrante, apenas a autoridade judicial pode conceder fiança."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de fraude processual, é correto afirmar que:",
+   "alternativas": [
+    "A) exige dolo genérico, bastando a intenção de alterar o lugar ou a coisa.",
+    "B) é crime material, que só se consuma quando o juiz ou o perito é efetivamente enganado.",
+    "C) é crime formal e exige dolo específico de induzir em erro o juiz ou o perito.",
+    "D) não admite a pena dobrada, ainda que a inovação se destine a processo penal.",
+    "E) pode ser praticado somente por advogado ou procurador da parte."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 347 exige dolo específico, a intenção de induzir em erro, e é formal, porque basta o ato capaz de enganar. A (dolo genérico) e B (crime material) estão erradas, D contraria o parágrafo único, e E cria restrição que a lei não prevê, pois qualquer pessoa pode praticar o crime."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa correta sobre o favorecimento pessoal e o favorecimento real.",
+   "alternativas": [
+    "A) No favorecimento real, o auxílio é prestado à pessoa, para que ela se esconda da autoridade.",
+    "B) No favorecimento pessoal, o auxílio é prestado para tornar seguro o proveito do crime.",
+    "C) Havendo combinação prévia para o auxílio, o favorecedor responde pelo favorecimento pessoal, e não como partícipe.",
+    "D) O favorecimento pessoal auxilia o criminoso a se subtrair à autoridade, e o real auxilia a tornar seguro o proveito do crime.",
+    "E) A escusa absolutória do favorecimento pessoal se aplica também ao favorecimento real."
+   ],
+   "gabarito": "D",
+   "comentario": "No pessoal, o auxílio é para a pessoa se esconder; no real, para tornar seguro o proveito. A (troca de objetos) e B estão erradas, C é errada porque a combinação prévia torna o favorecedor partícipe, e E é incorreta, pois a escusa do § 2º não alcança o favorecimento real."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de patrocínio infiel, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Basta a negligência do advogado, como deixar de cumprir um prazo, para configurar o crime.",
+    "B) O crime é formal, consumando-se com a mera conduta, sem prejuízo à parte.",
+    "C) O crime exige dolo e prejuízo à parte, sendo material, e não se pune a forma culposa.",
+    "D) O parágrafo único trata de crime de patrocínio infiel, e não de conduta autônoma.",
+    "E) Somente o advogado de causa criminal pode cometer o crime."
+   ],
+   "gabarito": "C",
+   "comentario": "O caput do art. 355 exige traição deliberada com prejuízo, por isso é material. A (negligência) está errada, e B confunde o caput com o parágrafo único, que é formal. D está errada, pois o parágrafo único é crime autônomo, e E é incorreta, porque a lei fala em advogado ou procurador judicial, em qualquer causa em juízo."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a exploração de prestígio, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O comprador da suposta influência responde pelo mesmo crime que o vendedor.",
+    "B) O crime é de ação privada, procedendo-se mediante queixa.",
+    "C) Solicitar a vantagem consuma o crime, que é formal, pois não depende de recebimento.",
+    "D) A pena aumenta de metade se o agente alega que a vantagem também se destina ao jurado.",
+    "E) O crime só se configura se houver influência real sobre o juiz da causa."
+   ],
+   "gabarito": "C",
+   "comentario": "Na solicitação, a consumação ocorre com a mera solicitação (crime formal). A (comprador responde) é erro apontado pelo STJ, B está errada porque a ação é pública incondicionada, D errada porque o aumento é de um terço, e E errada porque o agente pode não ter influência alguma."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de evasão mediante violência contra a pessoa, assinale a alternativa correta.",
+   "alternativas": [
+    "A) A violência contra coisa, como a quebra de grades, é suficiente para configurar o crime.",
+    "B) A tentativa de fuga não consuma o crime, que exige a fuga efetiva.",
+    "C) Só o preso que consegue fugir pode ser responsabilizado pelo crime.",
+    "D) O crime é de atentado, pois a violência contra a pessoa na tentativa de fuga já o consuma.",
+    "E) O crime pode ser praticado de forma culposa pelo funcionário responsável pela custódia."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 352 pune evadir-se ou tentar evadir-se usando violência contra a pessoa; a tentativa já é núcleo do tipo, por isso o crime é de atentado. A (violência contra coisa) é erro expressamente apontado pelo material, B e C estão erradas, e E descreve a culpa do art. 351, § 4º, não o art. 352."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de motim de presos (art. 354 do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) Pode ser praticado por qualquer pessoa, inclusive por funcionário da prisão.",
+    "B) Basta a participação de dois presos para a configuração do crime, em qualquer situação.",
+    "C) É crime próprio, consumando-se com a efetiva perturbação da ordem ou da disciplina da prisão por tempo relevante.",
+    "D) Admite forma culposa, punida com detenção.",
+    "E) Não se aplica a presos que estejam em veículo de transporte, por não ser ambiente prisional."
+   ],
+   "gabarito": "C",
+   "comentario": "O motim é crime próprio de presos e exige a efetiva perturbação da ordem ou disciplina por tempo relevante, sendo material. A (qualquer pessoa) e D (forma culposa) são erradas, B não corresponde ao número que a doutrina exige, e E é incorreta, pois a doutrina admite a prática em veículo de transporte de presos."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de violência ou fraude em arrematação judicial (art. 358 do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) É crime próprio, praticado somente por servidor do juízo que conduz o leilão.",
+    "B) Na segunda modalidade, a tentativa de afastar concorrente ou licitante já consuma o crime.",
+    "C) Admite forma culposa, punida com detenção.",
+    "D) Não se confunde com o crime de licitação, pois este exige arrematação judicial.",
+    "E) Na primeira modalidade, não é possível a tentativa."
+   ],
+   "gabarito": "B",
+   "comentario": "Na segunda modalidade, a tentativa de afastar concorrente já é um dos núcleos do tipo, por isso consuma o crime. A (crime próprio) está errada, pois qualquer pessoa pode praticá-lo; C é errada porque não se prevê culpa; D inverte a distinção, já que a licitação administrativa é outro crime; E é erro, porque na primeira modalidade a tentativa é possível."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o crime de desobediência à decisão judicial sobre perda ou suspensão de direito (art. 359 do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) Pode ser praticado por qualquer pessoa, pois a decisão de suspensão pode atingir qualquer um.",
+    "B) Consuma-se somente com a obtenção de vantagem indevida pelo agente.",
+    "C) A pena é de reclusão de um a quatro anos, sem multa.",
+    "D) Consuma-se com o início do exercício da atividade de que o agente foi suspenso.",
+    "E) Não admite tentativa em nenhuma hipótese."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 359 é crime formal, consumado com o início do exercício da atividade proibida. A (qualquer pessoa) é a posição minoritária apontada pelo material, B exige resultado que não é necessário, C erra a pena (detenção, de três meses a dois anos, ou multa), e E está errada, porque a tentativa é plenamente admitida."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Procurador (Assembleia Legislativa do Estado do Paraná)",
+   "tipo": "me",
+   "enunciado": "O juízo da 1ª Vara Criminal da Comarca Alfa iniciou o julgamento, em sessão plenária, de um homicídio triplamente qualificado que marcou sobremaneira a diminuta municipalidade. Durante os debates entre a acusação e a defesa, Tício percebeu que a família da ofendida estava muito receosa com o deslinde da relação processual. Em assim sendo, o indivíduo se aproximou da genitora da vítima e, após se apresentar, afirmou ser muito próximo do jurado João, integrante do Conselho de Sentença. Em seguida, Tício solicitou a entrega de R$ 1.000,00, a pretexto de influir no seu voto por ocasião da quesitação, afirmando que ele e João dividiriam este valor. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Tício responderá pelo crime de exploração de prestígio com a incidência de uma causa de aumento de pena, pois o agente alegou que o dinheiro",
+   "alternativas": [
+    "A) também se destinava ao jurado.",
+    "B) tráfico de influência com a incidência de uma causa de aumento de pena, pois o agente alegou que o dinheiro também se destinava ao jurado.",
+    "C) tráfico de influência qualificado, pois o agente alegou que o dinheiro também se destinava ao jurado.",
+    "D) advocacia administrativa, sem qualificadoras ou causas de aumento de pena.",
+    "E) exploração de prestígio, sem qualificadoras ou causas de aumento de pena."
+   ],
+   "gabarito": "A",
+   "comentario": "A alternativa A traz a solução do art. 357, parágrafo único: a alegação de que a vantagem também se destina a jurado faz incidir o aumento de um terço. As demais opções trocam o crime por tráfico de influência ou advocacia administrativa, ou ignoram a causa de aumento."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2023",
+   "cargo": "Escrevente Técnico Judiciário (TJ SP)",
+   "tipo": "me",
+   "enunciado": "Mévio, administrador, por decisão judicial, em ação penal, foi afastado do conselho deliberativo da empresa da qual é sócio. Não obstante a decisão, Mévio continua participando das reuniões do conselho, fazendo uso da palavra, tomando parte nas deliberações e assinando documentos. Diante da situação hipotética, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Mévio, em tese, praticou o crime de usurpação de função pública, previsto no artigo 328, do Código Penal.",
+    "B) Mévio, em tese, praticou o crime de desobediência, previsto no artigo 330, do Código Penal.",
+    "C) Mévio não incorreu em qualquer crime, haja vista a conduta imputada ser atípica penalmente.",
+    "D) Mévio, em tese, praticou o crime de desobediência à decisão judicial sobre perda e suspensão de direito, previsto no artigo 359, do Código Penal.",
+    "E) Mévio incorreu no crime de fraude processual, previsto no artigo 347, do Código Penal."
+   ],
+   "gabarito": "D",
+   "comentario": "Mévio foi privado de exercer função por decisão judicial e continuou a exercê-la, o que se enquadra no art. 359 (crime formal, consumado com o início do exercício). A usurpação (art. 328) e a fraude processual (art. 347) não descrevem a conduta, e a desobediência comum (art. 330) é subsidiária diante do tipo específico."
+  }
+ ],
+ "lei": []
+}

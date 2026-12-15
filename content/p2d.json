@@ -1,0 +1,761 @@
+{
+  "id": "p2d",
+  "titulo": "Disposições preliminares do CP (prazos, frações, eficácia de sentença estrangeira)",
+  "resumo": [
+    {
+      "titulo": "A. Pena cumprida no estrangeiro (art. 8º)",
+      "texto": [
+        "Quando o agente já foi punido lá fora pelo mesmo fato, o Brasil não ignora essa punição. O Código manda descontar o que foi cumprido fora: se as penas são da **mesma natureza**, a pena estrangeira é computada na brasileira; se são de **natureza diferente**, ela só serve para atenuar a pena daqui.",
+        "A razão é evitar que a pessoa sofra punição excessiva pelo mesmo fato. Como não há conta aritmética entre prisão e multa, a regra da atenuação resolve a diferença de natureza."
+      ],
+      "lei": "Art. 8º - A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+      "itens": [
+        "Pena de **mesma natureza** (ex.: prisão lá e prisão aqui) é [[computada]] na pena brasileira.",
+        "Pena de natureza diversa apenas [[atenua]] a pena brasileira.",
+        "O desconto vale para o **mesmo crime**; outro crime não se compensa por esse artigo.",
+        "Cumprir pena no exterior não impede, em tese, nova punição aqui quando a lei brasileira continua aplicável (ex.: art. 7º)."
+      ],
+      "exemplo": "Renan é condenado no exterior a dois anos de prisão pelo mesmo fato e cumpre tudo lá. No Brasil, a pena de três anos de reclusão é reduzida para um ano, porque o tempo cumprido fora é computado.",
+      "juris": [],
+      "atencao": "Não aplique o desconto aritmético quando as penas forem de naturezas diversas: nesse caso o efeito é de atenuação, e a prova costuma explorar essa troca."
+    },
+    {
+      "titulo": "B. Eficácia da sentença penal estrangeira (art. 9º)",
+      "texto": [
+        "Uma condenação dada em outro país só produz efeitos aqui nas hipóteses do art. 9º, e apenas quando a aplicação da lei brasileira levaria, no caso, às mesmas consequências. São dois efeitos possíveis: obrigar o condenado a reparar o dano (e outros efeitos civis) e sujeitá-lo a medida de segurança.",
+        "Para o efeito civil, a homologação depende de pedido da parte interessada, em regra a vítima ou seus sucessores. Para a medida de segurança, é preciso tratado de extradição com o país que proferiu a sentença ou, na falta de tratado, requisição do Ministro da Justiça. A competência para homologar é do STJ, conforme a CF, art. 105, I, i.",
+        "A pena privativa de liberdade não é homologada para ser cumprida no Brasil. Aplicar pena criminal é ato de soberania, e o Estado brasileiro não executa pena imposta por outro país; se for o caso de punir, a autoridade daqui julga o fato."
+      ],
+      "lei": "Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas consequências, pode ser homologada no Brasil para: I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis; II - sujeitá-lo a medida de segurança. Parágrafo único - A homologação depende: a) para os efeitos previstos no inciso I, de pedido da parte interessada; b) para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça.",
+      "itens": [
+        "Efeito civil (inciso I) depende de [[pedido da parte interessada]].",
+        "Medida de segurança (inciso II) exige [[tratado de extradição]] ou, na falta, requisição do [[Ministro da Justiça]].",
+        "A homologação compete ao [[STJ]] (CF, art. 105, I, i).",
+        "Pena privativa de liberdade **não** se homologa para cumprimento no Brasil.",
+        "Reincidência e reflexos em sursis e livramento condicional: a condenação estrangeira pode ser considerada como fato jurídico, sem homologação."
+      ],
+      "exemplo": "Uma sentença estrangeira que condena alguém a indenizar a vítima só ganha execução no Brasil se a vítima pedir a homologação. Já uma condenação a prisão lá fora não é executada aqui, mas pode contar como antecedente para reincidência, desde que haja prova do trânsito em julgado.",
+      "juris": [
+        {
+          "t": "STF, Súmula 420: não se homologa sentença proferida no estrangeiro sem prova do trânsito em julgado.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Confira antes de responder: há corrente dizendo que a Súmula 420 está superada pelo CPC, art. 963, III (eficácia no país de origem). Não diga que a homologação é sempre exigida para reincidência; ela não é."
+    },
+    {
+      "titulo": "C. Contagem de prazos (art. 10)",
+      "texto": [
+        "O art. 10 traz duas regras. Primeira: o dia do começo entra na contagem, como dia inteiro. Segunda: dias, meses e anos seguem o calendário comum, sem considerar se o mês tem 28, 30 ou 31 dias.",
+        "Essas regras valem para prazos penais, como pena, prescrição e decadência (ex.: decadência do direito de queixa), porque afetam diretamente a punibilidade. Por isso, a contagem começa no próprio dia do fato, e não no dia útil seguinte."
+      ],
+      "lei": "Art. 10 - O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum.",
+      "itens": [
+        "O dia do começo [[conta]] como dia inteiro.",
+        "Meses e anos seguem o [[calendário comum]], não o número real de dias.",
+        "Prescrição e decadência são **prazos penais** e seguem o art. 10.",
+        "Pena de um mês iniciada no dia 5 termina no dia 4 do mês seguinte."
+      ],
+      "exemplo": "Crime consumado em 10/05/2022, com prescrição de 8 anos e sem causas interruptivas: a contagem começa em 10/05/2022 e o último dia do prazo é 09/05/2030.",
+      "juris": [],
+      "atencao": "Não aplique a regra do dia útil seguinte às contagens penais. O erro mais comum é começar a contar no dia seguinte ao fato."
+    },
+    {
+      "titulo": "D. Frações não computáveis (art. 11)",
+      "texto": [
+        "O art. 11 manda desprezar as frações de dia nas penas privativas de liberdade e nas restritivas de direitos. Assim, horas não entram no resultado final da pena.",
+        "Na pena de multa, desprezam-se as frações da moeda. O texto fala em cruzeiro, expressão superada, mas hoje a leitura é de centavos: ninguém é condenado a fração de centavo."
+      ],
+      "lei": "Art. 11 - Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro.",
+      "itens": [
+        "Pena privativa de liberdade: [[desprezam-se as horas]] da fixação final.",
+        "Restritiva de direitos: a mesma regra das [[frações de dia]].",
+        "Multa: desprezam-se os [[centavos]], já que o texto fala em cruzeiro (superado).",
+        "Pena fixada em 6 anos, 2 meses, 15 dias e 12 horas vira 6 anos, 2 meses e 15 dias."
+      ],
+      "exemplo": "Multa calculada em R$ 1.500,50 é fixada em R$ 1.500,00.",
+      "juris": [],
+      "atencao": "O art. 11 não trata do dia inicial, que é matéria do art. 10. Aqui o que sai é a fração, e não o primeiro dia."
+    },
+    {
+      "titulo": "E. Regras gerais e leis especiais (art. 12)",
+      "texto": [
+        "O art. 12 diz que as regras gerais do Código (como concurso de pessoas, causas de exclusão e tempo do crime) valem para os fatos incriminados por lei especial, desde que a própria lei especial não disponha de modo diverso.",
+        "Trata-se de aplicação subsidiária: se a lei especial regula o assunto, ela prevalece; se silencia, a parte geral do Código entra. Isso não resolve conflito entre tipos, que é tema do conflito aparente de normas."
+      ],
+      "lei": "Art. 12 - As regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso.",
+      "itens": [
+        "Regra geral: o Código atua de forma [[subsidiária]] nas leis especiais.",
+        "Se a lei especial dispuser **de modo diverso**, ela prevalece.",
+        "Se a lei especial silencia sobre o tempo do crime, vale o [[art. 4º]] do CP.",
+        "O art. 12 **não** resolve conflito entre dois tipos; isso é função do conflito aparente."
+      ],
+      "exemplo": "Uma lei especial que cria um crime mas não diz nada sobre tentativa: aplica-se a regra geral do Código sobre tentativa.",
+      "juris": [],
+      "atencao": "Não confunda o art. 12 com o princípio da especialidade. O primeiro é aplicação subsidiária; o segundo resolve conflito aparente."
+    },
+    {
+      "titulo": "F. Interpretação da lei penal",
+      "texto": [
+        "Interpretar é extrair o sentido do texto da lei. Quanto ao sujeito, a interpretação é autêntica quando feita pelo próprio legislador (como o art. 327, que define funcionário público para fins penais), doutrinária quando feita por estudiosos (sem força obrigatória) ou judicial quando feita pelos tribunais (em regra sem força vinculante, salvo súmula vinculante e coisa julgada).",
+        "Quanto ao método, a gramatical lê as palavras; a lógica ou teleológica busca a finalidade da norma; a sistemática observa o conjunto do ordenamento; a histórica recupera o contexto em que a lei foi criada; a progressiva acompanha a evolução social.",
+        "Quanto ao resultado, a interpretação pode ser declaratória (a lei disse exatamente o que queria), extensiva (a lei disse menos do que queria e o alcance é ampliado) ou restritiva (a lei disse mais do que queria e o alcance é reduzido)."
+      ],
+      "itens": [
+        "Autêntica: feita pelo [[próprio legislador]], como no art. 327.",
+        "A interpretação [[gramatical]] pode gerar absurdos; no art. 141, III, ela levaria a punir a injúria na presença de bebês.",
+        "Restritiva: o alcance é reduzido; exemplo: arma de fogo inapta não justifica a majorante do roubo, conforme parte da jurisprudência.",
+        "Extensiva: a lei disse [[menos]] do que queria; a doutrina cita a extorsão mediante sequestro abrangendo o cárcere privado.",
+        "Teleológica: busca a [[finalidade]] da norma, mesmo que ela não esteja explícita no texto."
+      ],
+      "exemplo": "No art. 141, III, o aumento vale quando a ofensa é feita na presença de várias pessoas capazes de entender a ofensa. A leitura literal incluiria bebês; a teleológica não.",
+      "juris": [],
+      "atencao": "Interpretação não é analogia: a interpretação extrai o sentido de um texto existente; a analogia preenche uma lacuna. A jurisprudência sobre arma inapta varia; confira antes de afirmar em prova."
+    },
+    {
+      "titulo": "G. Analogia e interpretação analógica",
+      "texto": [
+        "Analogia é técnica de integração: usa-se quando não há norma para o caso, aplicando uma norma de caso semelhante. Por isso não é técnica de interpretação. A analogia legis usa norma prevista para caso semelhante; a analogia juris usa princípio geral do Direito. Nas duas, exige-se semelhança essencial entre os casos.",
+        "A analogia nunca pode prejudicar o réu (in malam partem). Já a analogia in bonam partem é admitida. Exemplo típico: o aborto do art. 128, II, aplicado a gravidez resultante de ato libidinoso diverso da conjunção carnal, conduta que só passou a ser estupro com a Lei 12.015/2009.",
+        "Interpretação analógica é outra coisa: a própria lei traz fórmula casuística seguida de fórmula genérica, e o intérprete aplica a genérica a casos semelhantes. O exemplo é o homicídio qualificado por paga ou promessa de recompensa, seguido de outro motivo torpe (art. 121, §2º, I)."
+      ],
+      "itens": [
+        "Analogia serve para [[suprir lacuna]], e não para interpretar o texto.",
+        "**In malam partem** é [[vedada]]; **in bonam partem** é admitida.",
+        "Analogia legis usa [[norma]] de caso semelhante; analogia juris usa [[princípio geral]] do Direito.",
+        "Interpretação analógica: fórmula casuística (ex.: paga) seguida de fórmula genérica (ex.: outro motivo torpe)."
+      ],
+      "exemplo": "Antes da Lei 12.015/2009, ato libidinoso diverso da conjunção carnal que resultasse em gravidez não era estupro. Como a conduta é parecida com a prevista no art. 128, II, a analogia in bonam partem permite o aborto legal nesse caso.",
+      "juris": [],
+      "atencao": "Analogia não cria crime nem agrava pena. Quando a prova trocar analogia por interpretação analógica, verifique se a própria lei trouxe a fórmula genérica."
+    },
+    {
+      "titulo": "H. Conflito aparente: especialidade e subsidiariedade",
+      "texto": [
+        "Há conflito aparente quando um mesmo fato parece se encaixar em duas ou mais normas vigentes, mas só uma deve ser aplicada. Os requisitos são unidade de fato e pluralidade de normas. O conflito é só aparente, porque o ordenamento é harmônico: uma análise mais detida mostra qual norma incide.",
+        "Pela especialidade, a norma especial contém todos os elementos da geral e mais algum elemento especializante. Ela prevalece mesmo que tenha pena menor, como ocorre com o infanticídio em relação ao homicídio. Exemplo: subtrair com destreza o celular de alguém é furto qualificado pela destreza (art. 155, §4º, II), que afasta o furto simples.",
+        "Pela subsidiariedade, não há relação de gênero e espécie, mas de abrangência. A norma principal, mais grave, afasta a subsidiária. A subsidiariedade é expressa quando o próprio tipo diz que só se aplica se o fato não constituir crime mais grave (como o art. 314), e tácita quando a conduta integra outro crime, como o constrangimento ilegal absorvido pelo roubo."
+      ],
+      "itens": [
+        "Especialidade: a norma especial tem todos os elementos da geral **e** [[algum elemento a mais]].",
+        "A especial prevalece [[mesmo com pena menor]].",
+        "Subsidiariedade expressa: o tipo diz que se aplica [[se o fato não constituir crime mais grave]].",
+        "Subsidiariedade tácita: constrangimento ilegal integra o [[roubo]] e fica afastado.",
+        "A comparação entre especialidade e subsidiariedade é feita entre tipos, em abstrato."
+      ],
+      "exemplo": "Dano (art. 163) e furto qualificado pelo rompimento de obstáculo (art. 155, §4º, I): quem quebra a porta para furtar responde só pelo furto qualificado, e não pelo dano.",
+      "juris": [],
+      "atencao": "Especialidade compara tipos em abstrato, não o caso concreto. Não diga que a norma especial só prevalece quando a pena é maior."
+    },
+    {
+      "titulo": "I. Consunção e alternatividade",
+      "texto": [
+        "Na consunção (absorção), um fato mais amplo absorve os demais, e o agente responde só por ele. No crime progressivo, o agente quer o crime final desde o início e pratica um crime menos grave como meio. Na progressão criminosa, o dolo muda no mesmo contexto fático e o agente responde pelo crime final.",
+        "O antefato impunível é o ato anterior, na mesma linha causal, que não recebe punição própria (ex.: invadir uma casa para furtar responde só pelo furto). O pós-fato impunível é o desdobramento natural do crime, como quebrar o celular furtado dias depois, que não é punido separadamente.",
+        "A alternatividade é aceita apenas por parte da doutrina. Num tipo misto alternativo, praticar mais de uma das condutas descritas no mesmo contexto fático gera um único crime. O exemplo do material é o estupro: constranger à conjunção carnal e a outro ato libidinoso na mesma empreitada configura um só delito."
+      ],
+      "itens": [
+        "Crime progressivo: o [[meio]] é absorvido pelo fim pretendido desde o início.",
+        "Progressão criminosa: o dolo muda no mesmo contexto e o agente responde pelo [[crime final]].",
+        "Se a mudança de dolo ocorre dias depois, não há progressão: responde pelos [[dois crimes]].",
+        "Pós-fato impunível: [[exaurimento]] do crime, sem punição própria."
+      ],
+      "exemplo": "Renan agride a vítima com um cano e, no mesmo ataque, decide matá-la e o faz: responde só por homicídio, porque a lesão foi absorvida na progressão criminosa.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 17: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Na consunção, um fato absorve outro dentro do mesmo contexto. Na especialidade, compara-se a norma. Não misture os dois critérios."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Pena cumprida no estrangeiro (art. 8º)",
+      "cor": "azul",
+      "linhas": [
+        "Mesma natureza: a pena estrangeira é [[computada]] na brasileira.",
+        "Natureza diversa: a pena estrangeira [[atenua]] a brasileira.",
+        "Vale só para o **mesmo crime**."
+      ],
+      "caiEmProva": "A prova troca 'computada' por 'atenuada' para testar a natureza das penas."
+    },
+    {
+      "titulo": "Sentença estrangeira: o que exige homologação",
+      "cor": "vermelho",
+      "linhas": [
+        "Efeito civil (art. 9º, I): [[pedido da parte]] interessada.",
+        "Medida de segurança (art. 9º, II): tratado de extradição ou requisição do [[Ministro da Justiça]].",
+        "Pena privativa de liberdade: [[não se homologa]].",
+        "Competência: [[STJ]]."
+      ],
+      "caiEmProva": "Sentença estrangeira só produz efeito civil ou medida de segurança, e nunca execução de pena."
+    },
+    {
+      "titulo": "Contagem de prazos (art. 10)",
+      "cor": "verde",
+      "linhas": [
+        "O [[dia do começo]] entra na contagem.",
+        "Calendário [[comum]]: mês não é contado pelo número de dias.",
+        "Prazos penais: pena, prescrição e decadência.",
+        "Pena de 1 mês iniciada no dia 5 termina no dia 4 do mês seguinte."
+      ],
+      "caiEmProva": "Pergunta-se o último dia do prazo, e a pegadinha é contar a partir do dia seguinte."
+    },
+    {
+      "titulo": "Frações não computáveis (art. 11)",
+      "cor": "laranja",
+      "linhas": [
+        "Pena privativa e restritiva: desprezam-se as [[frações de dia]].",
+        "Multa: desprezam-se os [[centavos]].",
+        "Exemplo: 6 anos, 2 meses, 15 dias e 12 horas viram 6 anos, 2 meses e 15 dias."
+      ],
+      "caiEmProva": "Costuma cobrar a diferença entre fração de dia (pena) e fração de valor (multa)."
+    },
+    {
+      "titulo": "Interpretação quanto ao sujeito",
+      "cor": "roxo",
+      "linhas": [
+        "Autêntica: feita pelo [[próprio legislador]] (ex.: art. 327).",
+        "Doutrinária: dos estudiosos, [[sem força obrigatória]].",
+        "Judicial: dos tribunais, em regra sem força vinculante, salvo súmula vinculante."
+      ],
+      "caiEmProva": "A exposição de motivos do Código é tratada como interpretação doutrinária."
+    },
+    {
+      "titulo": "Interpretação quanto ao método",
+      "cor": "azul",
+      "linhas": [
+        "Gramatical: lê as [[palavras]].",
+        "Lógica ou teleológica: busca a [[finalidade]] da norma.",
+        "Sistemática: considera o [[ordenamento]] como um todo.",
+        "Histórica: contexto de criação da lei.",
+        "Progressiva: [[evolução social]] no momento da aplicação."
+      ],
+      "caiEmProva": "Pegadinha: a interpretação gramatical não é a única admitida, e nem sempre a mais correta."
+    },
+    {
+      "titulo": "Interpretação quanto ao resultado",
+      "cor": "verde",
+      "linhas": [
+        "Declaratória: lei disse o que queria dizer.",
+        "Extensiva: lei disse [[menos]] do que queria; amplia-se o alcance.",
+        "Restritiva: lei disse [[mais]] do que queria; reduz-se o alcance."
+      ],
+      "caiEmProva": "Costuma aparecer com exemplo concreto e pede a classificação do resultado."
+    },
+    {
+      "titulo": "Analogia × interpretação analógica",
+      "cor": "vermelho",
+      "linhas": [
+        "Analogia: [[integra]] lacuna; não interpreta.",
+        "Analogia in malam partem: [[vedada]].",
+        "Analogia in bonam partem: [[admitida]].",
+        "Interpretação analógica: fórmula casuística + fórmula [[genérica]] prevista na própria lei."
+      ],
+      "caiEmProva": "A troca entre analogia e interpretação analógica é a pegadinha mais comum."
+    },
+    {
+      "titulo": "Especialidade × subsidiariedade",
+      "cor": "roxo",
+      "linhas": [
+        "Especialidade: a norma especial tem todos os elementos da geral e [[mais um]].",
+        "Especialidade: prevalece [[mesmo com pena menor]].",
+        "Subsidiariedade expressa: o tipo avisa [[se não for crime mais grave]].",
+        "Subsidiariedade tácita: a conduta integra [[outro crime]] mais grave."
+      ],
+      "caiEmProva": "Pede-se o critério aplicável a um caso de furto com quebra de obstáculo ou de constrangimento absorvido pelo roubo."
+    },
+    {
+      "titulo": "Consunção: antefato, progressão e pós-fato",
+      "cor": "laranja",
+      "linhas": [
+        "Crime progressivo: o [[meio]] é absorvido pelo fim.",
+        "Progressão criminosa: dolo muda no [[mesmo contexto]]; responde pelo crime final.",
+        "Antefato impunível: invadir para furtar; responde pelo furto.",
+        "Pós-fato impunível: [[exaurimento]] do crime, sem punição própria."
+      ],
+      "caiEmProva": "A pegadinha é tratar a mudança de dolo dias depois como progressão, o que não é."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Pena cumprida no estrangeiro: computada (mesma natureza) ou atenuante (natureza diversa)",
+      "banca": "Ambas",
+      "como": "Caso concreto com duas penas de naturezas diferentes; a pegadinha é aplicar desconto aritmético."
+    },
+    {
+      "ponto": "Sentença estrangeira: efeito civil depende de pedido; medida de segurança depende de tratado ou requisição",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado com enunciado do art. 9º trocado; a pegadinha é exigir homologação para pena privativa."
+    },
+    {
+      "ponto": "Competência para homologar sentença estrangeira: STJ",
+      "banca": "Ambas",
+      "como": "Aparece como alternativa errada que cita o STF; a CF, art. 105, I, i, atribui ao STJ."
+    },
+    {
+      "ponto": "Reincidência a partir de condenação estrangeira: sem necessidade de homologação",
+      "banca": "Cebraspe",
+      "como": "Cobra-se a distinção entre efeito civil e mera consideração como fato; a pegadinha é exigir homologação em todos os casos."
+    },
+    {
+      "ponto": "Art. 10: dia do começo incluído e calendário comum",
+      "banca": "Ambas",
+      "como": "Cálculo de prazo com datas; a pegadinha é começar a contar no dia seguinte ao fato."
+    },
+    {
+      "ponto": "Art. 11: frações de dia desprezadas na pena e centavos desprezados na multa",
+      "banca": "Ambas",
+      "como": "Valor final com horas ou centavos; a pegadinha é desprezar frações de dia na multa ou o contrário."
+    },
+    {
+      "ponto": "Art. 12: regras gerais do CP aplicam-se às leis especiais se estas não dispuserem de modo diverso",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado com lei especial silenciosa; a pegadinha é dizer que a lei especial sempre prevalece."
+    },
+    {
+      "ponto": "Interpretação quanto ao sujeito: autêntica, doutrinária e judicial",
+      "banca": "Ambas",
+      "como": "Classificação de exemplos; a pegadinha é tratar a interpretação judicial como sempre vinculante."
+    },
+    {
+      "ponto": "Interpretação quanto ao método e ao resultado (extensiva e restritiva)",
+      "banca": "Ambas",
+      "como": "Exemplo concreto pede a classificação; a pegadinha é confundir extensiva com analogia."
+    },
+    {
+      "ponto": "Analogia in malam partem vedada e in bonam partem admitida",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado com caso de benefício ao réu; a pegadinha é permitir analogia para agravar a pena."
+    },
+    {
+      "ponto": "Interpretação analógica: fórmula casuística seguida de fórmula genérica",
+      "banca": "Ambas",
+      "como": "Cobra-se a diferença para a analogia; o exemplo típico é o art. 121, §2º, I."
+    },
+    {
+      "ponto": "Especialidade e subsidiariedade (expressa e tácita)",
+      "banca": "Ambas",
+      "como": "Caso de furto com quebra de obstáculo ou de constrangimento absorvido pelo roubo."
+    },
+    {
+      "ponto": "Consunção: crime progressivo, progressão criminosa, antefato e pós-fato impunível",
+      "banca": "Cebraspe",
+      "como": "Enunciados com duas ou três condutas; a pegadinha é aplicar concurso material quando há absorção."
+    },
+    {
+      "ponto": "Súmula 17 do STJ: falso absorvido pelo estelionato",
+      "banca": "Ambas",
+      "como": "Caso de falsificação usada como meio para estelionato; a pegadinha é aplicar concurso."
+    },
+    {
+      "ponto": "Alternatividade: tipo misto alternativo gera um só crime",
+      "banca": "AOCP",
+      "como": "Cobra-se se duas condutas do mesmo tipo no mesmo contexto geram um ou dois crimes; a doutrina não é unânime."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Mesma natureza, pena cumprida no estrangeiro: o que acontece com a pena brasileira?",
+      "v": "É computada (descontada) na pena brasileira (art. 8º)."
+    },
+    {
+      "f": "Natureza diversa, pena cumprida no estrangeiro: qual efeito?",
+      "v": "Atenua a pena brasileira; não há desconto aritmético (art. 8º)."
+    },
+    {
+      "f": "Efeito civil de sentença estrangeira depende de quê?",
+      "v": "De pedido da parte interessada (art. 9º, parágrafo único, a)."
+    },
+    {
+      "f": "Medida de segurança por sentença estrangeira depende de quê?",
+      "v": "De tratado de extradição ou, na falta, requisição do Ministro da Justiça (art. 9º, parágrafo único, b)."
+    },
+    {
+      "f": "Quem homologa sentença estrangeira?",
+      "v": "O STJ (CF, art. 105, I, i)."
+    },
+    {
+      "f": "Pena privativa de liberdade de sentença estrangeira é homologada para cumprimento no Brasil?",
+      "v": "Não; aplicar pena é ato de soberania."
+    },
+    {
+      "f": "Condenação estrangeira pode gerar reincidência sem homologação?",
+      "v": "Sim, basta prova do trânsito em julgado (art. 63 e entendimento citado)."
+    },
+    {
+      "f": "Sentença estrangeira e sursis: precisa de homologação?",
+      "v": "Não; a condenação pode ser considerada como fato jurídico que desabona o agente."
+    },
+    {
+      "f": "Súmula 420 do STF diz o quê?",
+      "v": "Não se homologa sentença estrangeira sem prova do trânsito em julgado (confira a superação pelo CPC)."
+    },
+    {
+      "f": "Pena de 1 mês começa em 10 de junho. Qual é o último dia?",
+      "v": "9 de julho (o dia do começo entra na contagem)."
+    },
+    {
+      "f": "Prazo de prescrição consumado em 10/05/2022, de 8 anos: qual o último dia?",
+      "v": "09/05/2030 (art. 10, prazo penal)."
+    },
+    {
+      "f": "O prazo penal começa no dia útil seguinte?",
+      "v": "Não; começa no próprio dia do começo (art. 10)."
+    },
+    {
+      "f": "Pena privativa final de 6 anos, 2 meses, 15 dias e 12 horas: como fica?",
+      "v": "6 anos, 2 meses e 15 dias (art. 11 desprezou as horas)."
+    },
+    {
+      "f": "Multa de R$ 1.500,50: valor final?",
+      "v": "R$ 1.500,00 (os centavos são desprezados)."
+    },
+    {
+      "f": "Art. 12: o que se aplica quando a lei especial é silenciosa?",
+      "v": "As regras gerais do Código (aplicação subsidiária)."
+    },
+    {
+      "f": "Interpretação feita pelo próprio legislador é qual?",
+      "v": "Autêntica (ex.: art. 327, conceito de funcionário público)."
+    },
+    {
+      "f": "Interpretação feita pelos estudiosos tem força obrigatória?",
+      "v": "Não; é doutrinária."
+    },
+    {
+      "f": "Art. 141, III: a leitura literal de 'várias pessoas' inclui bebês?",
+      "v": "Sim na literalidade, mas a teleológica exclui, porque a ofensa precisa ser entendida."
+    },
+    {
+      "f": "Interpretação extensiva: a lei disse...?",
+      "v": "Menos do que queria; amplia-se o alcance."
+    },
+    {
+      "f": "Interpretação restritiva: a lei disse...?",
+      "v": "Mais do que queria; reduz-se o alcance."
+    },
+    {
+      "f": "Analogia pode prejudicar o réu?",
+      "v": "Não; é vedada in malam partem."
+    },
+    {
+      "f": "Analogia in bonam partem: exemplo clássico do material?",
+      "v": "Aborto do art. 128, II aplicado à gravidez por ato libidinoso diverso antes de 2009."
+    },
+    {
+      "f": "Analogia legis: usa qual base?",
+      "v": "Norma prevista para caso semelhante."
+    },
+    {
+      "f": "Analogia juris: usa qual base?",
+      "v": "Princípio geral do Direito."
+    },
+    {
+      "f": "Interpretação analógica depende de quê na lei?",
+      "v": "Fórmula casuística seguida de fórmula genérica (ex.: art. 121, §2º, I)."
+    },
+    {
+      "f": "Especialidade: a norma especial prevalece mesmo com pena menor?",
+      "v": "Sim (ex.: infanticídio sobre homicídio)."
+    },
+    {
+      "f": "Subsidiariedade expressa: o tipo diz o quê?",
+      "v": "Que só se aplica se o fato não constituir crime mais grave (ex.: art. 314)."
+    },
+    {
+      "f": "Constrangimento ilegal absorvido pelo roubo é que tipo de subsidiariedade?",
+      "v": "Tácita."
+    },
+    {
+      "f": "Crime progressivo: quem é absorvido?",
+      "v": "O crime-meio (ex.: lesão), absorvido pelo crime-fim (homicídio)."
+    },
+    {
+      "f": "Progressão criminosa: quando ocorre?",
+      "v": "Quando o dolo muda no mesmo contexto fático; responde pelo crime final."
+    },
+    {
+      "f": "Invadir casa para furtar: a invasão é o que?",
+      "v": "Antefato impunível; responde só pelo furto."
+    },
+    {
+      "f": "Quebrar o celular furtado dias depois: é punido como dano?",
+      "v": "Não; é pós-fato impunível (exaurimento do furto)."
+    },
+    {
+      "f": "Alternatividade: estupro com conjunção carnal e ato libidinoso no mesmo contexto gera quantos crimes?",
+      "v": "Um só (exemplo do material; a doutrina não é unânime)."
+    },
+    {
+      "f": "Súmula 17 do STJ: o falso exaurido no estelionato é...?",
+      "v": "Absorvido pelo estelionato."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Renan foi condenado no exterior a dois anos de prisão pelo mesmo fato que, no Brasil, daria pena de três anos de reclusão, e cumpriu a pena lá. Segundo o Código Penal, no Brasil ele deverá cumprir, em regra, um ano de reclusão.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Como as penas são da mesma natureza, a pena cumprida no estrangeiro é computada na pena brasileira (art. 8º). Restam três menos dois, ou seja, um ano."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Sentença penal estrangeira que condenou alguém a prisão pode ser homologada pelo Superior Tribunal de Justiça para que a pena privativa de liberdade seja cumprida no Brasil.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A homologação de sentença estrangeira compete ao STJ, mas a pena privativa de liberdade não se homologa para cumprimento aqui. Aplicar pena criminal é ato de soberania do Estado que a impôs."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma pena de um mês de detenção que começa a ser cumprida no dia 5 de março termina no dia 4 de abril, porque o dia do começo é incluído na contagem e os meses seguem o calendário comum.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O art. 10 do CP inclui o dia do começo no cômputo e conta os meses pelo calendário comum, sem olhar o número de dias de cada mês. O último dia cai no dia 4 do mês seguinte."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nos prazos prescricionais, a contagem começa no dia útil seguinte à consumação do crime, conforme o calendário forense.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Os prazos penais, como a prescrição, seguem o art. 10 do CP: a contagem começa no próprio dia do começo, e o calendário é o comum. O dia útil seguinte não se aplica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na fixação da pena privativa de liberdade, as frações de dia são desprezadas, conforme o art. 11 do CP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O art. 11 manda desprezar as frações de dia nas penas privativas de liberdade e restritivas de direitos. Na multa, o desprezo recai sobre as frações de moeda."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma lei especial que trata de determinado crime e silencia sobre a tentativa faz com que as regras gerais do Código Penal sobre o tema não possam ser aplicadas, pois a lei especial sempre prevalece sobre o Código.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O art. 12 do CP manda aplicar as regras gerais às leis especiais quando estas não dispuserem de modo diverso. O silêncio da lei especial atrai a regra geral, e não o afastamento dela."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na interpretação extensiva, o intérprete conclui que a lei disse menos do que pretendia, de modo que o alcance da norma é ampliado para além do sentido literal das palavras.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Esse é o conceito de interpretação extensiva quanto ao resultado. A restritiva faria o oposto, reduzindo o alcance porque a lei teria dito mais do que queria."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A analogia pode ser utilizada para prejudicar o réu quando houver semelhança essencial entre o caso não regulado e o caso previsto em norma.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A analogia in malam partem é vedada, e a semelhança essencial é requisito da analogia em geral, mas não a torna admissível contra o réu. Ela só é aceita para beneficiar o acusado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A interpretação analógica pressupõe que a lei contenha uma fórmula casuística seguida de uma fórmula genérica, como ocorre no homicídio qualificado por paga ou promessa de recompensa e por outro motivo torpe.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O art. 121, §2º, I, traz exemplo expresso (paga ou promessa de recompensa) e fórmula genérica (outro motivo torpe). Esse é o modelo clássico de interpretação analógica, que se distingue da analogia."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No conflito aparente de normas, a especialidade só prevalece quando a norma especial prevê pena mais grave do que a norma geral.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A norma especial prevalece por conter todos os elementos da geral mais um elemento especializante, independentemente de a pena ser maior ou menor. O infanticídio é exemplo de especial com pena mais branda que o homicídio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na subsidiariedade expressa, o próprio tipo penal afirma que só se aplica se o fato não constituir crime mais grave.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. A subsidiariedade expressa aparece no texto do tipo, como no art. 314. Já a tácita decorre do caso concreto, quando a conduta integra outro crime mais grave."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na progressão criminosa, o agente que, após lesionar a vítima, decide matá-la no mesmo contexto fático responde por lesão corporal e por homicídio, em concurso material.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Na progressão criminosa a alteração do dolo ocorre no mesmo contexto, e a lesão é absorvida pelo homicídio. O agente responde só pelo crime final; o concurso material seria para fatos separados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem invade uma casa para furtar responde apenas pelo furto, pois a invasão de domicílio é antefato impunível que se encaixa na mesma linha causal do crime principal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O antefato impunível é o ato anterior na mesma linha causal que não recebe punição própria, por ser absorvido pelo crime principal. A consunção impede o concurso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Após furtar um celular, o agente o quebra dois dias depois, porque o aparelho não funcionava. Nesse caso, a quebra é punida separadamente como dano, em concurso com o furto.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A quebra posterior é pós-fato impunível, desdobramento natural ou exaurimento do furto, e não é punida separadamente. A tese de concurso ignora a consunção."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Caio foi condenado no exterior a quatro anos de prisão pelo mesmo fato que, no Brasil, daria pena de quatro anos de reclusão. Cumpriu integralmente a pena no estrangeiro. Segundo o Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Deverá cumprir a pena integral no Brasil, pois a pena estrangeira nunca é computada.",
+        "B) A pena cumprida no exterior é computada na pena brasileira de mesma natureza, de modo que nada mais resta a cumprir.",
+        "C) A pena estrangeira apenas atenua a pena brasileira, mesmo quando as penas são idênticas.",
+        "D) A sentença estrangeira deve ser homologada pelo STF para produzir qualquer efeito.",
+        "E) A pena estrangeira só produz efeito se houver absolvição no Brasil."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B aplica o art. 8º: penas da mesma natureza são computadas. A alternativa A contraria a regra de desconto, a C confunde a atenuação (natureza diversa) com a computação, a D erra o tribunal competente (STJ) e a E inventa condição inexistente."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Uma pena de um mês iniciada no dia 10 de junho, sem qualquer interrupção, tem o último dia de cumprimento em qual data, de acordo com o Código Penal?",
+      "alternativas": [
+        "A) 8 de julho",
+        "B) 10 de julho",
+        "C) 9 de julho",
+        "D) 11 de julho",
+        "E) 30 de junho"
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 10 inclui o dia do começo, de modo que 10 de junho é o primeiro dia e o prazo de um mês termina em 9 de julho. As demais datas contam o dia inicial de outra forma ou erram o calendário."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A multa fixada por determinado juiz em R$ 1.500,50, após o cálculo da pena, deve ser expressa, para fins de execução, em qual valor?",
+      "alternativas": [
+        "A) R$ 1.500,50",
+        "B) R$ 1.500,00",
+        "C) R$ 1.501,00",
+        "D) R$ 1.000,00",
+        "E) R$ 1.500,05"
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 11 manda desprezar as frações de moeda na pena de multa. Os centavos são a fração desprezada, e o valor final é R$ 1.500,00. As demais alternativas arredondam para cima, para baixo ou alteram o valor inteiro."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a eficácia da sentença penal estrangeira no Brasil, assinale a alternativa correta, conforme o art. 9º do Código Penal.",
+      "alternativas": [
+        "A) O efeito de reparação do dano dispensa qualquer pedido da parte interessada.",
+        "B) A medida de segurança exige tratado de extradição com o país da sentença ou, na falta, requisição do Ministro da Justiça.",
+        "C) A pena privativa de liberdade pode ser homologada para cumprimento no Brasil, sem outras exigências.",
+        "D) A homologação compete ao Supremo Tribunal Federal em qualquer caso.",
+        "E) Basta a existência da sentença, sem qualquer exigência para os efeitos penais."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B reproduz o parágrafo único, b, do art. 9º. A alternativa A inverte a exigência do inciso I, a C contraria a regra de que pena não se homologa, a D erra o tribunal competente e a E ignora as exigências legais."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "No Código Penal, a interpretação que amplia o alcance da lei porque o legislador disse menos do que pretendia é denominada:",
+      "alternativas": [
+        "A) declaratória.",
+        "B) restritiva.",
+        "C) extensiva.",
+        "D) analógica.",
+        "E) progressiva."
+      ],
+      "gabarito": "C",
+      "comentario": "Quanto ao resultado, a interpretação extensiva amplia o alcance porque a lei disse menos do que queria. A declaratória confirma a lei, a restritiva reduz o alcance, e a progressiva leva em conta a evolução social, que é critério de método."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a analogia no Direito Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É técnica de interpretação do texto legal.",
+        "B) Pode criar incriminação nova ou agravar a pena do acusado.",
+        "C) É vedada em favor do réu e admitida para agravar a pena.",
+        "D) Pode ser utilizada para beneficiar o réu, sendo chamada in bonam partem.",
+        "E) Equivale à interpretação analógica, que deriva de fórmula genérica."
+      ],
+      "gabarito": "D",
+      "comentario": "A analogia é técnica de integração e só pode beneficiar o réu (in bonam partem). A alternativa A confunde integração com interpretação, a B e a C afirmam o oposto do princípio, e a E mistura analogia com interpretação analógica."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Entre o crime de dano (art. 163 do CP) e o furto qualificado pelo rompimento de obstáculo (art. 155, §4º, I), quando alguém quebra uma porta para furtar, aplica-se:",
+      "alternativas": [
+        "A) os dois crimes em concurso material.",
+        "B) somente o furto qualificado, pois o dano é subsidiário e fica afastado.",
+        "C) somente o dano, pois é crime mais grave.",
+        "D) os dois crimes em concurso formal.",
+        "E) nenhum dos dois, pois o rompimento de obstáculo é atípico."
+      ],
+      "gabarito": "B",
+      "comentario": "O dano é norma subsidiária, que funciona como reserva, e é afastado pela norma principal mais grave, o furto qualificado. Os critérios de concurso não se aplicam porque há um só fato regido por uma norma principal. As demais alternativas contrariam o princípio da subsidiariedade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um agente invade uma casa para furtar e, no interior, subtrai bens. O Código Penal, quanto à invasão de domicílio, considera-a:",
+      "alternativas": [
+        "A) crime autônomo, em concurso material com o furto.",
+        "B) crime autônomo, em concurso formal com o furto.",
+        "C) crime continuado com o furto.",
+        "D) antefato impunível, respondendo o agente apenas pelo furto.",
+        "E) pós-fato impunível, punido após a subtração."
+      ],
+      "gabarito": "D",
+      "comentario": "A invasão é o ato anterior na mesma linha causal do furto, sendo absorvida pelo crime principal como antefato impunível. A alternativa E confunde antefato com pós-fato, que ocorre depois da consumação. As alternativas de concurso desconsideram a consunção."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Auditor do Estado - Direito (CGE SC)",
+      "tipo": "me",
+      "enunciado": "Luiza é servidora pública federal e presta seus serviços no Consulado Geral Brasileiro localizado em determinado país estrangeiro. Neste país, uma investigação concluiu que Luiza e outros trabalhadores, de diversos consulados, em conjunto, formaram organização criminosa que fraudava contratos de empresas locais com consulados, gerando prejuízo aos cofres públicos dos respectivos países.\nPor tais fatos, Luiza foi condenada a uma pena de prisão, cumpriu a sentença no respectivo País, e, posteriormente, retornou ao Brasil. Os fatos relatados constituem crime perante a lei brasileira, sujeitando os infratores às penas de reclusão.\nSobre a hipótese narrada, e de acordo com o Código Penal, assinale a afirmativa correta.",
+      "alternativas": [
+        "A) Luiza não poderá ser punida no Brasil pelos fatos praticados no estrangeiro, pois a lei penal brasileira tem uma limitação territorial, sendo inaplicável aos fatos ocorridos no exterior.",
+        "B) Luiza não poderá ser punida no Brasil pelos mesmos fatos, desde que Luiza postule a homologação da sentença penal estrangeira no Brasil.",
+        "C) Luiza poderá ser punida no Brasil em razão dos mesmos fatos praticados no exterior, desconsiderando-se as penas aplicadas pelo estado estrangeiro.",
+        "D) Luiza poderá ser punida no Brasil em razão dos mesmos fatos praticados no exterior, computando-se, contudo, as penas cumpridas no estrangeiro.",
+        "E) Luiza somente poderia ser punida no Brasil caso houvesse sido absolvida no Estado Estrangeiro, em razão dos mesmos fatos."
+      ],
+      "gabarito": "D",
+      "comentario": "A extraterritorialidade é incondicionada, porque o crime é contra a Administração Pública praticado por servidora, de modo que a condenação lá fora não impede novo julgamento no Brasil. A pena cumprida no exterior deve ser computada no cálculo aqui, nos termos do art. 8º. A alternativa B confunde o efeito de bis in idem com homologação, que não é necessária para esse efeito."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Consultor Legislativo (AL CAM DEP, Área V)",
+      "tipo": "me",
+      "enunciado": "No tocante às normas gerais do Direito Penal, analise as afirmações a seguir.\nI. A pena cumprida no estrangeiro não atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.\nII. Considera-se praticado o crime no momento da ação ou omissão, mesmo que outro seja o momento do resultado.\nIII. Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, não cessando, porém, em virtude dela a execução e os efeitos penais da sentença condenatória.\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "A) I, II e III.",
+        "B) II, apenas.",
+        "C) I e II, apenas.",
+        "D) II e III, apenas.",
+        "E) I, apenas."
+      ],
+      "gabarito": "B",
+      "comentario": "Só a afirmativa II está correta, porque o art. 4º adota a teoria da atividade para o tempo do crime. A afirmativa I inverte o art. 8º, que atenua ou computa a pena estrangeira. A afirmativa III contraria o art. 2º, caput, pois a abolitio criminis cessa a execução e os efeitos penais."
+    }
+  ],
+  "lei": []
+}

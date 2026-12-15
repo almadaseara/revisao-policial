@@ -1,0 +1,350 @@
+{
+  "id": "in02",
+  "titulo": "Word e PowerPoint (Microsoft 365)",
+  "resumo": [
+    {
+      "titulo": "A. Interface do Word e formatação direta",
+      "texto": [
+        "No Word 365 os comandos ficam em **guias** da **faixa de opções** (Arquivo, Página Inicial, Inserir, Design, Layout, Referências, Correspondências, Revisão, Exibir). Quando não souber onde está um comando, use a caixa de **Pesquisar** (nas versões anteriores, **Diga-me o que você deseja fazer**), acessível por Alt+Q.",
+        "**Formatação direta** é a aplicação manual de fonte, tamanho, negrito, alinhamento ou recuo em um trecho. Ela resolve um caso isolado, mas não gera estrutura: o Word não sabe que aquele trecho é um título. Para documentos longos, a regra é usar **estilos**."
+      ],
+      "lei": "",
+      "itens": [
+        "Guia **Página Inicial** concentra fonte, parágrafo, listas e [[estilos]].",
+        "Formatação direta não cria [[estrutura]] para sumário nem para navegação.",
+        "Pincel de formatação copia a [[formatação]] de um trecho para outro.",
+        "Alinhar à esquerda, centralizar, justificar e alinhar à direita são opções de [[parágrafo]], não de caractere."
+      ],
+      "exemplo": "Um relatório tem títulos só em negrito e tamanho 16. Ao gerar o sumário, nenhum título aparece, porque nenhum deles tem estilo de título.",
+      "juris": [],
+      "atencao": "Negrito e tamanho grande parecem título para quem lê, mas não para o Word. A banca cobra essa diferença entre aparência e estrutura."
+    },
+    {
+      "titulo": "B. Estilos, títulos e sumário automático",
+      "texto": [
+        "Um **estilo** é um conjunto de formatações com nome (Normal, Título 1, Título 2, Legenda etc.). Ao alterar a definição de um estilo, todos os parágrafos que o usam são atualizados de uma vez. Isso economiza tempo e mantém a consistência do documento.",
+        "O **sumário automático** é montado a partir dos parágrafos com estilo de título (Título 1 a Título 9). Ele fica na guia **Referências**, e ao atualizar o campo o Word recalcula páginas e títulos. Se um título mudar de página, basta atualizar o sumário."
+      ],
+      "lei": "",
+      "itens": [
+        "Sumário automático usa os estilos [[Título 1 a 9]] como base.",
+        "Atualizar o campo recalcula a [[numeração de páginas]] do sumário.",
+        "Alterar a definição de um estilo muda todos os parágrafos que o usam, desde que não tenham [[formatação direta]] sobreposta.",
+        "Para criar um estilo a partir de um trecho formatado, use Novo Estilo a partir da [[seleção]]."
+      ],
+      "exemplo": "Em um trabalho com 40 títulos de seção, aplicar Título 1 e Título 2 a cada um permite gerar o sumário em um clique e atualizá-lo depois de incluir uma seção nova.",
+      "juris": [],
+      "atencao": "Sumário não reconhece títulos formatados manualmente. Se a banca descrever um título em negrito e pedir que ele apareça no sumário, a resposta depende de aplicar estilo de título."
+    },
+    {
+      "titulo": "C. Layout, quebras, cabeçalho, rodapé e numeração",
+      "texto": [
+        "As configurações de página (margens, orientação, colunas, tamanho do papel) ficam na guia **Layout**. Quebras de página e de seção também. A **quebra de página** começa uma nova página no mesmo fluxo; a **quebra de seção** permite trocar margens, orientação ou cabeçalho só a partir de determinado ponto.",
+        "Cabeçalho e rodapé são editados por **Inserir**, e a numeração de páginas também. Se o cabeçalho deve aparecer diferente na primeira página ou em páginas pares e ímpares, use a opção de página diferente na guia do cabeçalho. Cuidado: a numeração pode começar em outro número em uma seção nova, mas isso precisa ser configurado."
+      ],
+      "lei": "",
+      "itens": [
+        "Margens, orientação e colunas ficam na guia [[Layout]].",
+        "Quebra de página ([[Ctrl+Enter]]) não cria seção nova.",
+        "Quebra de seção permite mudar [[margens]] ou orientação só a partir de um ponto.",
+        "Cabeçalho e rodapé são inseridos pela guia [[Inserir]]."
+      ],
+      "exemplo": "Uma folha em paisagem no meio de um relatório exige quebra de seção, pois a quebra de página simples mantém a mesma orientação.",
+      "juris": [],
+      "atencao": "A banca costuma confundir quebra de página com quebra de seção. A pergunta sobre trocar a orientação de uma única página pede quebra de seção."
+    },
+    {
+      "titulo": "D. Revisão: controle de alterações e comentários",
+      "texto": [
+        "O recurso **Controlar Alterações** registra inserções e exclusões feitas por cada revisor, com cores e marcas na margem. Quem recebe o documento pode aceitar ou rejeitar cada alteração. Ele fica na guia **Revisão**, e o atalho para ligar e desligar é **Ctrl+Shift+E**.",
+        "**Comentários** são notas vinculadas a um trecho. Eles não alteram o texto e são removidos separadamente. A verificação ortográfica e gramatical também fica em Revisão."
+      ],
+      "lei": "",
+      "itens": [
+        "Controlar Alterações é ativado com [[Ctrl+Shift+E]].",
+        "Aceitar ou rejeitar alterações é feito na guia [[Revisão]].",
+        "Comentário não altera o [[texto]] do documento.",
+        "Proteger o documento com senha de edição restringe quem pode [[modificar]]."
+      ],
+      "exemplo": "Um revisor marca uma frase com controle de alterações. O autor pode aceitar a exclusão ou rejeitá-la, e o texto original volta.",
+      "juris": [],
+      "atencao": "Comentário e controle de alterações são recursos diferentes. Um comentário não grava uma mudança no texto."
+    },
+    {
+      "titulo": "E. Mala direta (Correspondências)",
+      "texto": [
+        "A **mala direta** gera vários documentos personalizados a partir de um modelo e de uma **lista de destinatários** (geralmente uma planilha do Excel). O modelo recebe **campos de mesclagem**, que são substituídos pelos dados de cada linha. O fluxo fica na guia **Correspondências**: Iniciar Mala Direta, Selecionar Destinatários, Inserir Campo de Mesclagem, Visualizar Resultados e Concluir e Mesclar.",
+        "É possível filtrar destinatários, ordenar a lista e usar **Regras** (Se, Então, Senão) para mudar um trecho conforme um dado. A opção **Concluir e Mesclar** pode gerar um documento único ou enviar diretamente por e-mail."
+      ],
+      "lei": "",
+      "itens": [
+        "Fonte de dados típica é uma [[planilha]] do Excel.",
+        "Campo de mesclagem é substituído pelo valor de cada [[linha]] da lista.",
+        "Visualizar Resultados mostra a mesclagem antes de [[concluir]].",
+        "Regras de mala direta usam a lógica [[Se, Então, Senão]]."
+      ],
+      "exemplo": "Para enviar 200 cartas com o nome de cada aluno, o modelo tem o campo Nome na saudação e a planilha tem uma linha por aluno.",
+      "juris": [],
+      "atencao": "A ordem importa: a mesclagem só funciona depois de selecionar a lista de destinatários e inserir os campos no modelo."
+    },
+    {
+      "titulo": "F. PowerPoint: modos de exibição, slides e layouts",
+      "texto": [
+        "No PowerPoint 365, os principais **modos de exibição** são Normal (edição), Classificação de Slides (visão geral em miniatura), Anotações (espaço para notas do apresentador) e Apresentação de Slides (exibição ao público). O modo de Leitura permite ver a apresentação sem tela cheia.",
+        "Cada slide usa um **layout** (Título, Título e Conteúdo, Seção, Em Branco). Usar o layout certo mantém as caixas de texto alinhadas e faz o título aparecer na visão de estrutura."
+      ],
+      "lei": "",
+      "itens": [
+        "Modo de exibição de edição padrão é o [[Normal]].",
+        "Classificação de Slides mostra os slides em [[miniaturas]].",
+        "Layout define as caixas de [[título]] e de conteúdo de cada slide.",
+        "Notas do apresentador aparecem no modo [[Anotações]]."
+      ],
+      "exemplo": "Para uma apresentação de 20 slides, reorganizar a ordem é mais rápido na Classificação de Slides do que na exibição Normal.",
+      "juris": [],
+      "atencao": "Não confunda Apresentação de Slides, que mostra ao público, com o modo Anotações, que exibe a página de notas do slide. Durante a apresentação, quem vê as notas é o palestrante, no Modo do Apresentador."
+    },
+    {
+      "titulo": "G. Mestre de slides, temas e variantes",
+      "texto": [
+        "O **Mestre de Slides** (guia Exibir) define o layout base de todos os slides: fontes, cores, logotipo e posição de rodapé. Alterar o mestre muda todos os slides que usam aquele layout. É a forma correta de manter uma identidade visual sem formatar slide por slide.",
+        "Um **tema** é um pacote de cores, fontes e efeitos aplicado à apresentação. Variantes são versões de cores do mesmo tema. A guia **Design** concentra temas e variantes, e o tamanho do slide também pode ser alterado ali."
+      ],
+      "lei": "",
+      "itens": [
+        "Mestre de Slides fica na guia [[Exibir]].",
+        "Alterar o mestre atualiza todos os slides que usam o [[layout]].",
+        "Temas e variantes ficam na guia [[Design]].",
+        "Formatar slide por slide é mais [[trabalhoso]] e menos consistente."
+      ],
+      "exemplo": "Para incluir o logotipo em 30 slides, coloque a imagem no mestre de slides, em vez de copiá-la em cada slide.",
+      "juris": [],
+      "atencao": "Um elemento adicionado no slide não vai para o mestre. Para aparecer em todos os slides, ele precisa estar no mestre."
+    },
+    {
+      "titulo": "H. Transições e animações",
+      "texto": [
+        "**Transições** controlam a passagem de um slide para o próximo. Elas ficam na guia **Transições** e podem ser sutis, empolgantes ou dinâmicas. **Animações** controlam o aparecimento, a ênfase ou a saída de objetos dentro de um slide, e ficam na guia **Animações**.",
+        "Na guia **Transições** também se define quando o slide avança: ao clicar ou após um tempo. O **Painel de Animação** mostra a ordem das animações, e o **Painel de Seleção** lista os objetos do slide e permite ocultá-los."
+      ],
+      "lei": "",
+      "itens": [
+        "Transição atua na passagem [[entre slides]].",
+        "Animação atua sobre [[objetos]] dentro do slide.",
+        "Animações têm categorias de [[entrada]], ênfase e saída.",
+        "Avanço automático usa a opção de [[tempo]] na guia Transições."
+      ],
+      "exemplo": "Para que uma imagem apareça apenas depois do título, aplique uma animação de entrada à imagem, e não uma transição ao slide.",
+      "juris": [],
+      "atencao": "Transições em excesso distraem. Em prova, a resposta correta costuma ser o uso moderado e consistente, não o efeito mais chamativo."
+    },
+    {
+      "titulo": "I. Iniciar e controlar a apresentação",
+      "texto": [
+        "**F5** inicia a apresentação desde o primeiro slide. **Shift+F5** inicia a partir do slide selecionado. **Esc** encerra a apresentação. Dentro da exibição, as setas ou a tecla de espaço avançam, e a tecla B escurece a tela enquanto a apresentação continua.",
+        "O **modo apresentador** mostra ao palestrante o slide atual, o próximo e as anotações, enquanto o público vê só o slide. Ele é ativado nas configurações de exibição de slides, com a tela de projeção configurada."
+      ],
+      "lei": "",
+      "itens": [
+        "Iniciar do primeiro slide: [[F5]].",
+        "Iniciar do slide atual: [[Shift+F5]].",
+        "Encerrar a apresentação: [[Esc]].",
+        "Modo apresentador mostra as [[anotações]] só ao palestrante."
+      ],
+      "exemplo": "O palestrante está no slide 7 e quer começar dali. Shift+F5 inicia a exibição nele, sem voltar ao início.",
+      "juris": [],
+      "atencao": "F5 não é o mesmo que Shift+F5. A pegadinha é pedir o início da apresentação quando a questão indica o slide atual."
+    },
+    {
+      "titulo": "J. Atalhos essenciais do Word e do PowerPoint",
+      "texto": [
+        "Atalhos de caractere e parágrafo economizam cliques. No Word em português, **Ctrl+N** aplica negrito, **Ctrl+I** itálico e **Ctrl+S** sublinhado; **Ctrl+B** é Salvar. Para alinhamento, **Ctrl+E** centraliza, **Ctrl+J** justifica, **Ctrl+Q** alinha à esquerda e **Ctrl+G** à direita. **Ctrl+Z** desfaz e **Ctrl+Y** refaz a última ação.",
+        "Os atalhos de estilo do Word são **Ctrl+Alt+1** para Título 1, **Ctrl+Shift+N** para Normal e **Ctrl+1**, **Ctrl+2** ou **Ctrl+5** para espaçamento simples, duplo ou 1,5. Ctrl+1 não aplica estilo, só altera o espaçamento entre linhas."
+      ],
+      "lei": "",
+      "itens": [
+        "Negrito, itálico e sublinhado: [[Ctrl+N]], [[Ctrl+I]], [[Ctrl+S]].",
+        "Ctrl+B no Word em português é [[Salvar]], e não negrito.",
+        "Desfazer é [[Ctrl+Z]]; refazer é [[Ctrl+Y]].",
+        "Título 1 pelo teclado: [[Ctrl+Alt+1]].",
+        "Espaçamento entre linhas 1,5 é [[Ctrl+5]]."
+      ],
+      "exemplo": "Um texto deve ser centralizado e em negrito. Selecionar o trecho e pressionar Ctrl+E e Ctrl+N faz as duas mudanças sem usar o mouse.",
+      "juris": [],
+      "atencao": "Os atalhos de letra seguem o idioma do Office: no Word em português, negrito é Ctrl+N e sublinhado é Ctrl+S (em inglês seriam Ctrl+B e Ctrl+U). Confira o atalho antes de responder."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Guias principais do Word 365",
+      "cor": "azul",
+      "linhas": [
+        "Página Inicial: [[fonte, parágrafo, estilos]]",
+        "Inserir: [[cabeçalho, rodapé, tabela, imagem]]",
+        "Layout: [[margens, orientação, colunas, quebras]]",
+        "Referências: [[sumário, notas de rodapé]]",
+        "Correspondências: [[mala direta]]",
+        "Revisão: [[controlar alterações, comentários]]",
+        "Exibir: [[Modo de leitura, zoom, régua]]"
+      ],
+      "caiEmProva": "A banca trocou a guia do sumário, que fica em Referências, e não em Inserir."
+    },
+    {
+      "titulo": "Estilo x formatação direta",
+      "cor": "vermelho",
+      "linhas": [
+        "Estilo: [[estrutura]] reconhecida pelo sumário",
+        "Formatação direta: [[aparência]] sem estrutura",
+        "Alterar estilo atualiza [[todos]] os parágrafos que o usam",
+        "Formatação direta precisa ser [[refeita]] trecho a trecho"
+      ],
+      "caiEmProva": "Negrito e tamanho grande não fazem um título aparecer no sumário."
+    },
+    {
+      "titulo": "Quebra de página x quebra de seção",
+      "cor": "laranja",
+      "linhas": [
+        "Quebra de página: [[nova página]] no mesmo fluxo",
+        "Quebra de seção: muda [[margens, orientação]] ou cabeçalho",
+        "Ctrl+Enter: quebra de [[página]]",
+        "Mudar a orientação de uma só página exige quebra de [[seção]]"
+      ],
+      "caiEmProva": "A pergunta sobre paisagem em uma única página é sobre quebra de seção."
+    },
+    {
+      "titulo": "Mala direta: sequência",
+      "cor": "roxo",
+      "linhas": [
+        "1. Iniciar Mala Direta: escolher o [[tipo]] de documento",
+        "2. Selecionar Destinatários: usar [[lista existente]]",
+        "3. Inserir Campo de Mesclagem no modelo",
+        "4. Visualizar Resultados",
+        "5. Concluir e Mesclar: documento ou [[e-mail]]"
+      ],
+      "caiEmProva": "Concluir antes de selecionar a lista não gera nada. A ordem é a pegadinha."
+    },
+    {
+      "titulo": "Modos de exibição do PowerPoint",
+      "cor": "verde",
+      "linhas": [
+        "Normal: [[edição]] do slide",
+        "Classificação de Slides: [[miniaturas]] para reordenar",
+        "Anotações: notas do [[apresentador]]",
+        "Apresentação de Slides: exibição ao [[público]]"
+      ],
+      "caiEmProva": "Anotações não aparece para a plateia; é o modo do apresentador."
+    },
+    {
+      "titulo": "Transição x animação",
+      "cor": "azul",
+      "linhas": [
+        "Transição: passagem [[entre slides]]",
+        "Animação: [[objeto]] dentro do slide",
+        "Transições: guia [[Transições]]",
+        "Animações: guia [[Animações]]",
+        "Avanço por clique ou por [[tempo]]"
+      ],
+      "caiEmProva": "Efeito em imagem dentro do slide é animação, não transição."
+    },
+    {
+      "titulo": "Iniciar e encerrar a apresentação",
+      "cor": "vermelho",
+      "linhas": [
+        "F5: do [[primeiro]] slide",
+        "Shift+F5: do slide [[atual]]",
+        "Esc: [[encerra]] a apresentação",
+        "B: escurece a [[tela]] durante a exibição"
+      ],
+      "caiEmProva": "Trocar F5 por Shift+F5 é a pegadinha mais comum sobre apresentação."
+    },
+    {
+      "titulo": "Mestre de slides x slide comum",
+      "cor": "roxo",
+      "linhas": [
+        "Mestre: define o layout [[base]] de todos os slides",
+        "Alteração no mestre atinge os slides que usam o [[layout]]",
+        "Logotipo fixo deve ficar no [[mestre]]",
+        "Formatar slide por slide é [[menos]] consistente"
+      ],
+      "caiEmProva": "Para mudar a fonte de todos os slides, o caminho é o mestre, não a edição manual."
+    }
+  ],
+  "prova": [
+    {"ponto": "Sumário automático depende de estilos de título, e não de formatação manual", "banca": "Cebraspe", "como": "Apresenta um título em negrito e pergunta se ele aparece no sumário. A resposta é não, porque falta o estilo de título."},
+    {"ponto": "Atalhos de formatação de caracteres (Ctrl+N, Ctrl+I, Ctrl+S)", "banca": "Cebraspe", "como": "No Word em português, negrito é Ctrl+N, itálico é Ctrl+I e sublinhado é Ctrl+S; Ctrl+B é Salvar. A banca troca um atalho por outro; memorize pelo nome da ação em português (N de negrito, S de sublinhado)."},
+    {"ponto": "Atalho Ctrl+Alt+1 para Título 1", "banca": "Cebraspe", "como": "Confunde com Ctrl+1, que altera espaçamento, e não aplica estilo."},
+    {"ponto": "Ordem da mala direta: selecionar destinatários antes de inserir campos", "banca": "Cebraspe", "como": "Apresenta uma sequência com a mesclagem antes da lista. A sequência correta começa pela escolha do tipo de documento e da lista."},
+    {"ponto": "Controlar Alterações e comentários são recursos diferentes", "banca": "Cebraspe", "como": "Afirma que um comentário altera o texto original. A afirmação é errada, porque o comentário é só uma nota."},
+    {"ponto": "Quebra de seção para mudar orientação ou margens de parte do documento", "banca": "Cebraspe", "como": "Pergunta como mudar a orientação de uma página. A quebra de página simples não resolve; é preciso quebra de seção."},
+    {"ponto": "Modos de exibição do PowerPoint: Anotações x Apresentação de Slides", "banca": "Cebraspe", "como": "Atribui ao público um recurso que só o apresentador vê. Anotações é do apresentador."},
+    {"ponto": "F5 x Shift+F5 para iniciar a apresentação", "banca": "Cebraspe", "como": "Pede a inicialização a partir do slide atual e oferece F5 como opção. A resposta é Shift+F5."},
+    {"ponto": "Mestre de Slides mantém a identidade visual e atualiza todos os slides", "banca": "Cebraspe", "como": "Apresenta a alteração slide por slide como a forma mais eficiente. A forma correta é o mestre."},
+    {"ponto": "Transição se aplica entre slides; animação, a objetos do slide", "banca": "Cebraspe", "como": "Troca os dois conceitos para testar se o candidato conhece o alvo de cada efeito."},
+    {"ponto": "Alteração de um estilo atualiza todos os parágrafos que o usam", "banca": "Cebraspe", "como": "Afirma que cada parágrafo deve ser alterado manualmente. A consistência do estilo é justamente o que evita isso."},
+    {"ponto": "Atalho Ctrl+Z desfaz e Ctrl+Y refaz no Word", "banca": "Cebraspe", "como": "Inverte as funções. Lembre que Z é voltar e Y refaz."},
+    {"ponto": "Atalho Ctrl+Shift+E liga e desliga o controle de alterações", "banca": "Cebraspe", "como": "Apresenta o atalho de outra função como sendo o de controle de alterações. Confira a letra exata do atalho."}
+  ],
+  "flash": [
+    {"f": "O título aparece no sumário automático, mas o trecho está só em negrito e tamanho 16. Ele entra no sumário?", "v": "Não. O sumário lista parágrafos com estilo de título (Título 1 a 9), não formatação direta."},
+    {"f": "Qual a diferença entre estilo e formatação direta?", "v": "Estilo é um conjunto de formatações com nome, reaplicável e atualizável de uma vez. Formatação direta é aplicada manualmente a um trecho."},
+    {"f": "Qual atalho aplica Título 1 no Word?", "v": "Ctrl+Alt+1."},
+    {"f": "Qual atalho aplica o estilo Normal no Word?", "v": "Ctrl+Shift+N."},
+    {"f": "O que Ctrl+1 faz no Word?", "v": "Aplica espaçamento simples entre linhas. Não aplica estilo."},
+    {"f": "Qual a função de Ctrl+E e de Ctrl+J no Word?", "v": "Ctrl+E centraliza e Ctrl+J justifica o parágrafo."},
+    {"f": "O que é a quebra de seção?", "v": "Divisão que permite trocar margens, orientação ou cabeçalho a partir de um ponto, sem depender da quebra de página."},
+    {"f": "Qual atalho insere quebra de página no Word?", "v": "Ctrl+Enter."},
+    {"f": "Onde ficam o sumário e as notas de rodapé no Word?", "v": "Na guia Referências."},
+    {"f": "Onde fica o controle de alterações no Word?", "v": "Na guia Revisão. Ativar ou desativar: Ctrl+Shift+E."},
+    {"f": "Um comentário altera o texto do documento?", "v": "Não. Ele é uma nota vinculada a um trecho, removida separadamente."},
+    {"f": "Quais são as quatro etapas centrais da mala direta?", "v": "Selecionar destinatários, inserir campos de mesclagem, visualizar resultados e concluir e mesclar."},
+    {"f": "O que é um campo de mesclagem?", "v": "Espaço reservado no modelo que é substituído pelo valor de cada linha da lista de destinatários."},
+    {"f": "Qual é a fonte de dados mais comum na mala direta?", "v": "Uma planilha do Excel, com uma linha por destinatário."},
+    {"f": "Que função cumpre a regra Se, Então, Senão na mala direta?", "v": "Altera um trecho do documento conforme um dado de cada destinatário."},
+    {"f": "Quais são os modos de exibição de edição do PowerPoint?", "v": "Normal, Classificação de Slides, Anotações e modo de Leitura."},
+    {"f": "O que é o modo Anotações do PowerPoint?", "v": "Espaço para notas do apresentador, que o público não vê."},
+    {"f": "Qual a função do Mestre de Slides?", "v": "Definir o layout base de todos os slides, com fontes, cores e logotipo."},
+    {"f": "Onde ficam temas e variantes no PowerPoint?", "v": "Na guia Design."},
+    {"f": "Uma imagem deve aparecer depois do título. Qual recurso usar?", "v": "Animação de entrada aplicada à imagem. Transição atua entre slides."},
+    {"f": "Onde ficam as transições no PowerPoint?", "v": "Na guia Transições. Elas podem ser sutis, empolgantes ou dinâmicas."},
+    {"f": "Onde ficam as animações no PowerPoint?", "v": "Na guia Animações, com categorias de entrada, ênfase, saída e trajetórias."},
+    {"f": "Como o avanço automático de slides é configurado?", "v": "Pela opção de tempo na guia Transições."},
+    {"f": "Qual atalho inicia a apresentação do primeiro slide?", "v": "F5."},
+    {"f": "Qual atalho inicia a apresentação a partir do slide atual?", "v": "Shift+F5."},
+    {"f": "Qual atalho encerra a apresentação?", "v": "Esc."},
+    {"f": "Para que serve o modo apresentador?", "v": "Mostrar ao palestrante o slide atual, o próximo e as anotações, enquanto o público vê só o slide."},
+    {"f": "Qual atalho desfaz a última ação no Word?", "v": "Ctrl+Z."},
+    {"f": "Qual atalho refaz a última ação no Word?", "v": "Ctrl+Y."},
+    {"f": "Qual atalho copia a formatação de um trecho no Word?", "v": "Ctrl+Shift+C, seguido de Ctrl+Shift+V para colar a formatação."},
+    {"f": "Onde fica a caixa Diga-me o que você deseja fazer?", "v": "Na faixa de opções. O atalho é Alt+Q."},
+    {"f": "O que é a guia Correspondências no Word?", "v": "A guia da mala direta: iniciar, selecionar destinatários, inserir campos e concluir e mesclar."},
+    {"f": "Qual o atalho para negrito no Word em português?", "v": "Ctrl+N (negrito). Ctrl+B é o atalho de Salvar no Word em português."},
+    {"f": "Qual o atalho para itálico no Word?", "v": "Ctrl+I."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um servidor redige um relatório de 60 páginas no Word 365. Os títulos das seções foram formatados manualmente com negrito e tamanho 16, sem aplicar estilo. Ao gerar o sumário automático, o que ocorre?", "alternativas": ["A) Nenhum título aparece, porque o sumário só lista parágrafos com estilo de título.", "B) Todos os títulos aparecem, porque o Word reconhece negrito e tamanho grande.", "C) Os títulos aparecem somente se estiverem em caixas de texto.", "D) Os títulos aparecem, mas sem os números de página.", "E) Os títulos aparecem apenas em maiúsculas."], "gabarito": "A", "comentario": "A) Correta: o sumário usa parágrafos com estilos de título, e não a aparência. B) Errada: formatação manual não é reconhecida como título. C) Errada: caixa de texto não é critério do sumário. D) Errada: o sumário inclui os números de página por padrão. E) Errada: capitalização não influencia o sumário."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Uma secretaria precisa enviar 200 cartas personalizadas, com nome e endereço de uma planilha do Excel. Assinale a opção que apresenta a sequência correta no Word 365.", "alternativas": ["A) Revisão, Ortografia, Concluir e Mesclar, Selecionar Destinatários.", "B) Correspondências, Iniciar Mala Direta, Cartas, Selecionar Destinatários, Inserir Campo de Mesclagem, Concluir e Mesclar.", "C) Inserir, Tabela, Campo de Mesclagem, Concluir e Mesclar.", "D) Layout, Quebras, Selecionar Destinatários, Concluir e Mesclar.", "E) Referências, Sumário, Inserir Campo, Visualizar Resultados."], "gabarito": "B", "comentario": "B) Correta: é a sequência da guia Correspondências, com a lista selecionada antes da mesclagem. A) Errada: a mesclagem vem antes da revisão e sem lista. C) Errada: Inserir não tem o fluxo de mala direta. D) Errada: Quebras não participa do fluxo. E) Errada: Sumário não serve para mala direta."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os atalhos do Word 365 em português: I) Ctrl+N aplica negrito; II) Ctrl+Y desfaz a última ação; III) Ctrl+Alt+1 aplica o estilo Título 1. Assinale a opção correta.", "alternativas": ["A) Todos os itens estão certos.", "B) Apenas o item I está certo.", "C) Apenas os itens I e III estão certos.", "D) Apenas o item III está certo.", "E) Nenhum item está certo."], "gabarito": "C", "comentario": "C) Correta: I e III estão certos. II está errado, porque Ctrl+Y refaz e Ctrl+Z desfaz. A) Errada: II está errado. B) Errada: III também está certo. D) Errada: I também está certo. E) Errada: I e III estão certos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Uma apostila com 80 páginas precisa de uma única página em orientação paisagem no meio do documento. Assinale a opção que indica o recurso adequado no Word 365.", "alternativas": ["A) Quebra de página simples, com mudança de orientação na guia Página Inicial.", "B) Quebra de seção, com a mudança de orientação na guia Layout.", "C) Cabeçalho diferente, configurado em Inserir.", "D) Numeração de páginas em outro formato, pela guia Referências.", "E) Estilo Normal aplicado à página inteira."], "gabarito": "B", "comentario": "B) Correta: a quebra de seção permite trocar a orientação de parte do documento, e a orientação fica em Layout. A) Errada: quebra de página não altera a orientação, e Página Inicial não tem esse comando. C) Errada: cabeçalho não muda orientação. D) Errada: numeração não muda orientação. E) Errada: estilo de parágrafo não altera a orientação da página."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um técnico precisa que todos os 25 slides de uma apresentação no PowerPoint 365 exibam o logotipo no mesmo lugar, com a mesma fonte. Assinale a opção mais adequada.", "alternativas": ["A) Copiar o logotipo e colar em cada slide, ajustando a fonte manualmente.", "B) Inserir o logotipo em uma caixa de texto em cada slide.", "C) Aplicar uma animação de entrada ao logotipo em cada slide.", "D) Inserir o logotipo e definir a fonte no Mestre de Slides, na guia Exibir.", "E) Alterar o tamanho da apresentação separadamente em cada slide."], "gabarito": "D", "comentario": "D) Correta: o Mestre de Slides aplica o layout base a todos os slides que usam aquele layout. A) Errada: a cópia manual não garante consistência. B) Errada: caixa de texto em cada slide repete o trabalho. C) Errada: animação é efeito de aparecimento, não mantém o logotipo fixo. E) Errada: o tamanho do slide vale para a apresentação inteira, não por slide."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica corretamente a função da visualização Anotações no PowerPoint 365.", "alternativas": ["A) Exibir a apresentação em tela cheia para o público.", "B) Reordenar os slides em miniaturas.", "C) Aplicar temas e variantes ao conjunto de slides.", "D) Gravar o áudio narrado de cada slide.", "E) Mostrar notas do apresentador, que o público não vê."], "gabarito": "E", "comentario": "E) Correta: Anotações exibe espaço para notas do apresentador. A) Errada: isso é Apresentação de Slides. B) Errada: isso é Classificação de Slides. C) Errada: temas ficam na guia Design. D) Errada: gravação de narração não é o modo Anotações."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre o sumário automático no Word 365.", "alternativas": ["A) O sumário pode ser atualizado, pelo comando de atualizar campo, após a inclusão de novos títulos com estilo.", "B) O sumário só reconhece títulos digitados em letras maiúsculas.", "C) O sumário é gerado a partir de trechos em negrito, mesmo sem estilo.", "D) Cada atualização do sumário apaga os números de página.", "E) O sumário deve ficar obrigatoriamente na primeira página."], "gabarito": "A", "comentario": "A) Correta: o sumário é um campo que se recalcula quando os títulos mudam. B) Errada: capitalização não é critério. C) Errada: negrito sem estilo não entra no sumário. D) Errada: a atualização recalcula as páginas. E) Errada: o sumário pode ficar em outra página."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens: I) Ctrl+I aplica itálico no Word; II) Ctrl+Z refaz a última ação; III) Ctrl+E centraliza o parágrafo. Quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "C", "comentario": "C) Correta: I e III estão certos, e II está errado, porque Ctrl+Z desfaz e Ctrl+Y refaz. A) Errada: há dois itens certos. B) Errada: há dois itens certos. D) Errada: II está errado. E) Errada: II está errado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um documento de 120 páginas usa o estilo Título 2 em 60 subtítulos. O autor altera a cor de Título 2 na definição do estilo. Assinale a opção correta.", "alternativas": ["A) Somente o primeiro subtítulo muda de cor.", "B) Nenhum subtítulo muda, pois a cor deve ser alterada um a um.", "C) Todos os subtítulos com Título 2 mudam, salvo os que tiverem formatação direta sobreposta.", "D) O sumário é apagado.", "E) O estilo passa a valer apenas para a página atual."], "gabarito": "C", "comentario": "C) Correta: a alteração de estilo se propaga, e a formatação direta sobreposta prevalece. A) Errada: a mudança é global. B) Errada: a propriedade do estilo existe para evitar isso. D) Errada: alterar estilo não apaga o sumário. E) Errada: o estilo vale para todo o documento."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens: I) Ctrl+Shift+E liga e desliga o controle de alterações; II) Um comentário altera o texto original do documento; III) Aceitar ou rejeitar alterações é feito na guia Revisão. Quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 3", "D) 2", "E) 4"], "gabarito": "D", "comentario": "D) Correta: I e III estão certos. II está errado, porque o comentário é uma nota e não altera o texto. A) Errada: há dois certos. B) Errada: há dois certos. C) Errada: II está errado. E) Errada: II está errado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma mala direta no Word 365, o campo de mesclagem é substituído por:", "alternativas": ["A) o valor correspondente da linha da lista de destinatários, em cada documento gerado.", "B) um texto fixo digitado uma única vez no modelo.", "C) o conteúdo do cabeçalho da página.", "D) o estilo de título do documento.", "E) o número da página em que o campo está."], "gabarito": "A", "comentario": "A) Correta: cada documento recebe os dados da sua linha. B) Errada: texto fixo não é campo de mesclagem. C) Errada: cabeçalho não tem relação com o campo. D) Errada: estilo não substitui dados. E) Errada: número de página é outro recurso."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um slide deve exibir um texto somente após o clique do apresentador, sem alterar a passagem entre slides. Assinale a opção que indica o recurso adequado no PowerPoint 365.", "alternativas": ["A) Transição aplicada ao slide, na guia Design.", "B) Animação de entrada aplicada ao texto, na guia Animações.", "C) Mestre de Slides, na guia Exibir.", "D) Quebra de seção, na guia Layout.", "E) Estilo Normal, na guia Página Inicial."], "gabarito": "B", "comentario": "B) Correta: animação atua sobre objetos dentro do slide, e a guia é Animações. A) Errada: transição atua entre slides e fica em Transições. C) Errada: o mestre define o layout base, não o aparecimento. D) Errada: quebra de seção é recurso do Word. E) Errada: estilo Normal não controla aparecimento."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o atalho correto, no Word 365 em português, para justificar o parágrafo atual.", "alternativas": ["A) Ctrl+Q", "B) Ctrl+G", "C) Ctrl+J", "D) Ctrl+E", "E) Ctrl+S"], "gabarito": "C", "comentario": "C) Correta: Ctrl+J justifica. A) Errada: Ctrl+Q alinha à esquerda. B) Errada: Ctrl+G alinha à direita. D) Errada: Ctrl+E centraliza. E) Errada: Ctrl+S sublinha."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens sobre atalhos no Word 365: I) Ctrl+1 aplica o estilo Título 1; II) Ctrl+2 define espaçamento duplo entre linhas; III) Ctrl+Enter insere quebra de página; IV) Ctrl+Shift+N aplica o estilo Normal. Quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "D", "comentario": "D) Correta: II, III e IV estão certos. I está errado, porque Ctrl+1 define espaçamento simples, e o estilo Título 1 é Ctrl+Alt+1. A) Errada: há três certos. B) Errada: há três certos. C) Errada: há três certos. E) Errada: I está errado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Qual modo de exibição do PowerPoint 365 é o mais indicado para reordenar muitos slides de uma só vez?", "alternativas": ["A) Anotações", "B) Apresentação de Slides", "C) Modo de Leitura", "D) Mestre de Slides", "E) Classificação de Slides"], "gabarito": "E", "comentario": "E) Correta: a Classificação de Slides mostra todos os slides em miniatura, o que facilita reordenar. A) Errada: mostra notas. B) Errada: exibe ao público. C) Errada: visualização para leitura, sem reorganização. D) Errada: define layout, não reordena."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre formatação direta e estilos no Word 365.", "alternativas": ["A) Formatação direta não cria estrutura para o sumário, enquanto o estilo cria.", "B) Formatação direta é sempre atualizada quando o estilo é alterado.", "C) Estilo só pode ser aplicado a uma palavra por vez.", "D) Estilo elimina a necessidade de salvar o documento.", "E) Formatação direta é a forma recomendada para documentos longos."], "gabarito": "A", "comentario": "A) Correta: o sumário reconhece estilos de título. B) Errada: a formatação direta sobreposta não muda com o estilo. C) Errada: estilo se aplica a parágrafos. D) Errada: salvar continua necessário. E) Errada: para documentos longos, o recomendado é usar estilos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens, no Word 365 em português: I) Ctrl+N aplica negrito; II) Ctrl+I aplica sublinhado; III) Ctrl+S aplica itálico; IV) Ctrl+Z desfaz a última ação. Quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 2", "C) 3", "D) 4", "E) 0"], "gabarito": "B", "comentario": "B) Correta: I e IV estão certos. II e III estão errados, porque Ctrl+I é itálico e Ctrl+S é sublinhado. A) Errada: há dois certos. C) Errada: há dois certos. D) Errada: II e III estão errados. E) Errada: I e IV estão certos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em um relatório, o cabeçalho da primeira página deve ser diferente do restante. Assinale a opção correta sobre onde configurar isso no Word 365.", "alternativas": ["A) Na guia Revisão, com o comando Controlar Alterações.", "B) Na guia Correspondências, com Iniciar Mala Direta.", "C) Na área de cabeçalho, pela opção de primeira página diferente, acessada a partir da guia Inserir.", "D) Na guia Exibir, com o modo de leitura.", "E) Na guia Layout, com a cor da página."], "gabarito": "C", "comentario": "C) Correta: o cabeçalho é inserido pela guia Inserir, e a opção de primeira página diferente fica na área de edição do cabeçalho. A) Errada: Revisão trata de alterações. B) Errada: mala direta não configura cabeçalho. D) Errada: Exibir muda a visualização. E) Errada: cor da página não define cabeçalho."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens sobre transições e animações no PowerPoint 365: I) a transição atua na passagem entre slides; II) a animação de entrada atua sobre um objeto dentro do slide; III) o avanço automático por tempo é definido na guia Transições; IV) o Mestre de Slides altera apenas um slide específico. Quantidade de itens certos é igual a:", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "D", "comentario": "D) Correta: I, II e III estão certos. IV está errado, porque o Mestre de Slides altera todos os slides que usam o layout, e não apenas um. A) Errada: há três itens certos. B) Errada: há três itens certos. C) Errada: há três itens certos. E) Errada: IV está errado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Qual recurso do PowerPoint 365 lista os objetos de um slide e permite ocultá-los ou exibi-los?", "alternativas": ["A) Aplicar um tema e suas variantes ao conjunto de slides.", "B) Gravar a narração do slide.", "C) Alterar as margens do slide.", "D) Criar um sumário automático.", "E) Painel de Seleção."], "gabarito": "E", "comentario": "E) Correta: o Painel de Seleção lista os objetos do slide e permite ocultá-los (a ordem das animações aparece no Painel de Animação). A) Errada: temas ficam na guia Design. B) Errada: narração é outro recurso. C) Errada: margens não são do slide nesse sentido. D) Errada: sumário é recurso do Word."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica corretamente o atalho do Word 365 para copiar a formatação de um trecho.", "alternativas": ["A) Ctrl+Shift+C", "B) Ctrl+C", "C) Ctrl+Shift+F", "D) Ctrl+Alt+C", "E) Ctrl+P"], "gabarito": "A", "comentario": "A) Correta: Ctrl+Shift+C copia a formatação, e Ctrl+Shift+V a cola. B) Errada: Ctrl+C copia o conteúdo. C) Errada: Ctrl+Shift+F não copia formatação. D) Errada: não é o atalho padrão. E) Errada: Ctrl+P abre a impressão."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um apresentador deseja, no PowerPoint 365, exibir a apresentação do primeiro slide, e não do slide atual. Assinale a opção correta.", "alternativas": ["A) Shift+F5 inicia do primeiro slide.", "B) F5 inicia do primeiro slide.", "C) Esc inicia do primeiro slide.", "D) Ctrl+Z inicia do primeiro slide.", "E) B inicia do primeiro slide."], "gabarito": "B", "comentario": "B) Correta: F5 inicia do primeiro slide. A) Errada: Shift+F5 inicia do slide atual. C) Errada: Esc encerra a apresentação. D) Errada: Ctrl+Z desfaz ações. E) Errada: B escurece a tela durante a exibição."}
+  ],
+  "ofic": [],
+  "lei": []
+}

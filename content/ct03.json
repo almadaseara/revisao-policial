@@ -1,0 +1,711 @@
+{
+  "id": "ct03",
+  "titulo": "Escrituração, competência e caixa, juros, tributos, aluguéis, câmbio e folha",
+  "resumo": [
+    {
+      "titulo": "A. Fato contábil e partidas dobradas",
+      "texto": [
+        "Fato contábil é todo evento que altera o patrimônio e pode ser mensurado em moeda. Ele se classifica em **permutativo** (troca elementos do ativo e do passivo e deixa o patrimônio líquido igual), **modificativo** (aumenta ou diminui o PL, como receita e despesa) e **misto** (combina os dois efeitos).",
+        "Toda escrituração segue a **partida dobrada**: cada lançamento tem débito e crédito de mesmo valor, de modo que a soma dos débitos iguala a soma dos créditos. Essa igualdade é condição de equilíbrio, não prova de que o registro está certo."
+      ],
+      "itens": [
+        "Fato permutativo não altera o [[patrimônio líquido]].",
+        "Fato modificativo aumenta ou diminui o [[PL]] por meio de receita ou despesa.",
+        "Fato misto combina [[permuta]] com modificação do PL.",
+        "Ativo aumenta por [[débito]]; passivo e PL aumentam por [[crédito]].",
+        "Lançamento com débito e crédito de **valores diferentes** não existe na [[partida dobrada]]."
+      ],
+      "exemplo": "Compra de mercadoria à vista por R$ 500 é permutativa: Caixa cai e Estoque sobe. Pagamento de salário de R$ 500 é modificativo: Caixa cai e Despesa com salários sobe, reduzindo o PL.",
+      "atencao": "Não confunda fato contábil com ato administrativo. Só o que altera o patrimônio gera lançamento como fato contábil; uma contratação, por si, é ato administrativo."
+    },
+    {
+      "titulo": "B. Regime de competência x regime de caixa",
+      "texto": [
+        "No **regime de competência**, a receita é reconhecida quando gerada, isto é, quando o serviço é prestado ou a mercadoria é entregue, e a despesa quando incorrida, independentemente do recebimento ou do pagamento. Esse é o regime base das demonstrações contábeis, com exceção da demonstração dos fluxos de caixa.",
+        "No **regime de caixa**, o resultado só é reconhecido quando há entrada ou saída de dinheiro. Ele serve para controles de gestão de caixa, mas não é a base das demonstrações contábeis gerais."
+      ],
+      "itens": [
+        "Pela competência, a [[receita]] é reconhecida quando gerada.",
+        "Pelo caixa, a despesa é reconhecida no [[pagamento]].",
+        "A demonstração dos fluxos de caixa é a [[exceção]] ao regime de competência.",
+        "O regime de competência independe do [[recebimento]]."
+      ],
+      "exemplo": "Serviço prestado em 28/12 de R$ 5.000, recebido em 05/01: em dezembro, D Clientes a receber 5.000 / C Receita de serviços 5.000. Em janeiro, D Caixa 5.000 / C Clientes a receber 5.000.",
+      "atencao": "O cliente pagar depois não adia a receita. Pagamento antecipado também não gera despesa do mês do pagamento: ela cai no período a que se refere."
+    },
+    {
+      "titulo": "C. Juros: apropriação pro rata e juros a apropriar",
+      "texto": [
+        "Juros devidos são despesa financeira, e juros recebidos são receita financeira. Eles são apropriados em função do tempo, no período a que se referem, e não no dia do pagamento.",
+        "Quando o contrato já fixa o total de juros, é comum registrar o total no passivo e destacar os juros em uma conta retificadora, **juros a apropriar**, que vai sendo baixada à medida que o tempo passa. Pelo método linear (pro rata), cada mês recebe a fração do total correspondente ao período."
+      ],
+      "itens": [
+        "Juros devidos são [[despesa financeira]] do período a que se referem.",
+        "Juros a apropriar são conta [[retificadora]] do passivo.",
+        "Pelo pro rata linear, cada mês recebe [[1/n]] dos juros totais.",
+        "Juros vencidos e não pagos no fechamento exigem [[provisão]] ou juros a pagar."
+      ],
+      "exemplo": "Empréstimo de R$ 12.000 com juros de R$ 1.200 em 12 meses: ao contratar, D Caixa 12.000 e D Juros a apropriar 1.200, com C Empréstimos 13.200. Cada mês, D Despesa de juros 100 / C Juros a apropriar 100.",
+      "atencao": "Pagar os juros em parcela única no fim do ano não muda a competência: a despesa dos 12 meses é apropriada mês a mês. Atenção: a apropriação linear (pro rata) é a simplificação usual de prova; na prática, o CPC exige o método da taxa efetiva de juros, e o enunciado costuma dizer qual usar (confira)."
+    },
+    {
+      "titulo": "D. Tributos retidos, a recolher e recuperáveis",
+      "texto": [
+        "Quando a empresa retém tributo de terceiros, como o imposto de renda retido sobre um serviço contratado, o valor retido não é despesa dela: fica no passivo como obrigação a recolher até o pagamento ao fisco.",
+        "Tributo recuperável, aquele que pode ser compensado com tributos devidos depois, é ativo. Tributo não recuperável integra o custo do bem ou a despesa do período."
+      ],
+      "itens": [
+        "Tributo retido de terceiros fica no [[passivo]] até o recolhimento.",
+        "Tributo recuperável é registrado como [[ativo]] (crédito a compensar).",
+        "Tributo não recuperável integra o [[custo]] do bem ou a despesa.",
+        "A contribuição patronal ao INSS é [[despesa]] da empresa."
+      ],
+      "exemplo": "Pagamento de serviço de R$ 1.000 com IRRF retido de 15% (alíquota hipotética): D Despesa com serviços 1.000 / C IRRF a recolher 150 / C Caixa 850.",
+      "atencao": "O tributo retido do empregado ou de terceiro não é despesa de quem reteve; o tributo patronal, sim. Essa é a pegadinha mais comum."
+    },
+    {
+      "titulo": "E. Aluguéis pagos ou recebidos antecipadamente",
+      "texto": [
+        "Aluguel é despesa do locatário e receita do locador pelo regime de competência, apropriado mês a mês pelo período de ocupação, qualquer que seja a data do pagamento.",
+        "O locatário que paga 12 meses de uma vez registra o valor como despesa antecipada no ativo e a baixa mensalmente. O locador que recebe antecipado registra passivo e reconhece a receita a cada mês em que o aluguel é devido. Para arrendamentos sob o CPC 06 (R2), o tratamento é outro, com direito de uso e passivo de arrendamento; confira o enunciado."
+      ],
+      "itens": [
+        "Aluguel pago antecipadamente é [[despesa antecipada]] no ativo.",
+        "Aluguel recebido antecipadamente pelo locador é [[passivo]] até a competência.",
+        "A despesa de aluguel é apropriada [[mês a mês]].",
+        "Aluguel devido e não pago gera [[aluguel a pagar]] no passivo."
+      ],
+      "exemplo": "Aluguel anual de R$ 1.200 pago em janeiro: D Despesas antecipadas 1.200 / C Caixa 1.200. Todo mês, D Despesa de aluguel 100 / C Despesas antecipadas 100. Em 31/03, a despesa acumulada é 300 e o saldo antecipado, 900.",
+      "atencao": "O pagamento em janeiro não gera despesa de janeiro pelo valor total. O que vai para o resultado é o custo do período de ocupação."
+    },
+    {
+      "titulo": "F. Variação cambial",
+      "texto": [
+        "Ativos e passivos em moeda estrangeira são convertidos em reais pela taxa de câmbio da data do balanço. A diferença entre a taxa inicial e a taxa de fechamento é a **variação cambial**, reconhecida no resultado do período, em regra como receita ou despesa financeira.",
+        "A direção do câmbio define o sinal do efeito, e a natureza do item, ativo ou passivo, define o lado. Um passivo em dólar, quando o dólar sobe, aumenta em reais e gera despesa; um ativo em dólar, nas mesmas condições, gera receita."
+      ],
+      "itens": [
+        "Dólar sobe e o passivo em moeda estrangeira gera [[despesa]] cambial.",
+        "Dólar sobe e o ativo em moeda estrangeira gera [[receita]] cambial.",
+        "Dólar cai e o passivo em moeda estrangeira gera [[receita]] cambial.",
+        "A taxa usada no fechamento é a da [[data do balanço]]."
+      ],
+      "exemplo": "Empréstimo de US$ 2.000: taxa inicial R$ 5,00 (passivo de R$ 10.000) e taxa de fechamento R$ 5,30 (passivo de R$ 10.600). Lançamento: D Despesa de variação cambial 600 / C Empréstimos em moeda estrangeira 600.",
+      "atencao": "Não inverta o sinal. Passivo que sobe é despesa; ativo que sobe é receita. Se a questão menciona um ativo e um passivo na mesma moeda e com o mesmo valor, o efeito líquido tende a zero."
+    },
+    {
+      "titulo": "G. Folha de pagamento e provisões trabalhistas",
+      "texto": [
+        "O salário bruto é despesa de competência do mês. Os descontos do empregado, como INSS e IRRF, são obrigações a recolher, e o líquido é pago ao empregado. Os encargos patronais, como INSS da empresa e FGTS, são despesa, com passivo até o recolhimento.",
+        "Férias e 13º salário são direitos adquiridos mês a mês, por isso a empresa provisiona, em cada mês, 1/12 do salário para o 13º e 1/12 acrescido de 1/3 constitucional para as férias. A provisão é despesa e passivo, e não pagamento."
+      ],
+      "itens": [
+        "Salário bruto é [[despesa]] de competência do mês.",
+        "Desconto do INSS do empregado é [[obrigação a recolher]], não despesa da empresa.",
+        "A provisão de férias mensal acrescenta [[1/3]] constitucional à fração de 1/12.",
+        "O 13º salário se provisiona à razão de [[1/12]] por mês."
+      ],
+      "exemplo": "Salário bruto de R$ 4.000, INSS do empregado de 9% (R$ 360, alíquota hipotética) e líquido de R$ 3.640: D Despesa com salários 4.000 / C INSS a recolher 360 / C Salários a pagar 3.640. Com INSS patronal de 20% (R$ 800) e FGTS de 8% (R$ 320), a despesa do mês soma R$ 5.120.",
+      "atencao": "O INSS descontado do empregado não é despesa da empresa, e o INSS patronal é. Provisão de férias não é pagamento de férias."
+    },
+    {
+      "titulo": "H. Conferência do registro: o que o balancete não revela",
+      "texto": [
+        "O balancete de verificação confirma que a soma dos saldos devedores é igual à dos credores. Essa igualdade não garante que o registro esteja certo, porque erros de conta, omissões e lançamentos no período errado mantêm o equilíbrio.",
+        "Por isso a conferência do balancete é necessária, mas não suficiente. A revisão do lançamento, com documento, conta e período, é o que controla a qualidade da escrituração."
+      ],
+      "itens": [
+        "Balancete equilibrado [[não detecta]] lançamento na conta errada.",
+        "Fato omitido também passa despercebido no [[balancete]].",
+        "Lançamento no período errado afeta a [[competência]] do resultado."
+      ],
+      "exemplo": "Lançar R$ 300 de aluguel como despesa de salários mantém o balancete equilibrado, mas o resultado de cada grupo sai errado.",
+      "atencao": "Balancete equilibrado não significa demonstração correta."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Fatos contábeis",
+      "cor": "azul",
+      "linhas": [
+        "**Permutativo**: troca no ativo ou no passivo; PL [[não muda]]",
+        "**Modificativo**: receita ou despesa; PL [[muda]]",
+        "**Misto**: permuta e efeito no PL ao mesmo tempo"
+      ],
+      "caiEmProva": "Classificar um fato como permutativo ou modificativo, com o PL como critério."
+    },
+    {
+      "titulo": "Competência x caixa",
+      "cor": "verde",
+      "linhas": [
+        "Competência: receita quando [[gerada]]; despesa quando [[incorrida]]",
+        "Caixa: receita quando [[recebida]]; despesa quando [[paga]]",
+        "A DFC é a exceção: é elaborada pelo [[caixa]]"
+      ],
+      "caiEmProva": "Pedir o momento do reconhecimento de uma receita já prestada e ainda não recebida."
+    },
+    {
+      "titulo": "Juros",
+      "cor": "laranja",
+      "linhas": [
+        "Juros devidos: despesa financeira no [[período]] a que se referem",
+        "Juros a apropriar: retificadora do [[passivo]]",
+        "Pro rata linear: parcela mensal igual a [[total / meses]]"
+      ],
+      "caiEmProva": "Calcular a parcela mensal de juros e o saldo de juros a apropriar após certo número de meses."
+    },
+    {
+      "titulo": "Tributos",
+      "cor": "roxo",
+      "linhas": [
+        "Retido de terceiro: [[passivo]] até o recolhimento",
+        "Recuperável: [[ativo]], crédito a compensar",
+        "Não recuperável: integra o [[custo]] ou a despesa"
+      ],
+      "caiEmProva": "Diferenciar tributo retido de terceiros de tributo patronal."
+    },
+    {
+      "titulo": "Aluguéis",
+      "cor": "azul",
+      "linhas": [
+        "Pago antecipado (locatário): [[despesa antecipada]] no ativo",
+        "Recebido antecipado (locador): [[passivo]] até a competência",
+        "Despesa ou receita: [[mês a mês]], pelo período de ocupação"
+      ],
+      "caiEmProva": "Calcular a despesa acumulada e o saldo antecipado em uma data intermediária."
+    },
+    {
+      "titulo": "Variação cambial",
+      "cor": "vermelho",
+      "linhas": [
+        "Passivo em US$ e dólar sobe: [[despesa]]",
+        "Ativo em US$ e dólar sobe: [[receita]]",
+        "Passivo em US$ e dólar cai: [[receita]]",
+        "Taxa de fechamento: da [[data do balanço]]"
+      ],
+      "caiEmProva": "Combinar natureza do item (ativo ou passivo) com o sentido do câmbio."
+    },
+    {
+      "titulo": "Folha de pagamento",
+      "cor": "verde",
+      "linhas": [
+        "Salário bruto: [[despesa]] do mês",
+        "INSS e IRRF do empregado: [[obrigação a recolher]]",
+        "INSS e FGTS patronais: [[despesa]], com passivo até o recolhimento",
+        "Férias: 1/12 mais [[1/3]]; 13º: [[1/12]] por mês"
+      ],
+      "caiEmProva": "Somar encargos patronais e identificar qual desconto é despesa da empresa."
+    },
+    {
+      "titulo": "Lado do lançamento",
+      "cor": "laranja",
+      "linhas": [
+        "Ativo aumenta: [[débito]]; ativo diminui: [[crédito]]",
+        "Passivo e PL aumentam: [[crédito]]",
+        "Receita aumenta: [[crédito]]; despesa aumenta: [[débito]]"
+      ],
+      "caiEmProva": "Identificar o lado de um lançamento em cada conta envolvida."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Regime de competência x regime de caixa",
+      "banca": "Cebraspe",
+      "como": "Cobra-se que a receita é reconhecida quando gerada e não quando recebida. A pegadinha é colocar a data do recebimento como marco."
+    },
+    {
+      "ponto": "DFC como exceção ao regime de competência",
+      "banca": "Cebraspe",
+      "como": "Afirmativa que diz que todas as demonstrações seguem o caixa é errada. A exceção é a DFC."
+    },
+    {
+      "ponto": "Partida dobrada e balancete",
+      "banca": "Cebraspe",
+      "como": "Balancete equilibrado não prova ausência de erro. A banca usa a frase 'confirma que não há erros' como item errado."
+    },
+    {
+      "ponto": "Fato permutativo x modificativo",
+      "banca": "Cebraspe",
+      "como": "Compra à vista é permutativa. Pagamento de despesa é modificativo, porque reduz o PL."
+    },
+    {
+      "ponto": "Juros a apropriar",
+      "banca": "Cebraspe",
+      "como": "A conta é retificadora do passivo. A banca troca a natureza para ativo."
+    },
+    {
+      "ponto": "Juros pro rata",
+      "banca": "Cebraspe",
+      "como": "Juros são reconhecidos pelo período, e não no pagamento. O item 'lança-se tudo no vencimento' é errado."
+    },
+    {
+      "ponto": "Aluguel pago antecipadamente",
+      "banca": "Cebraspe",
+      "como": "Cobra-se o saldo em data intermediária: despesa acumulada e despesa antecipada somam o total pago."
+    },
+    {
+      "ponto": "Aluguel recebido antecipadamente pelo locador",
+      "banca": "Cebraspe",
+      "como": "Não é receita no ato do recebimento. Pegadinha: tratar como receita integral."
+    },
+    {
+      "ponto": "Variação cambial em passivo e ativo",
+      "banca": "Cebraspe",
+      "como": "Sentido do câmbio e natureza do item. Errar um dos dois troca receita por despesa."
+    },
+    {
+      "ponto": "Provisão de férias e de 13º",
+      "banca": "Cebraspe",
+      "como": "Cobra-se o acréscimo de 1/3 sobre a fração de 1/12 das férias, mas não no 13º."
+    },
+    {
+      "ponto": "INSS do empregado x INSS patronal",
+      "banca": "Cebraspe",
+      "como": "O desconto do empregado é obrigação a recolher. A patronal é despesa. Trocar as duas é a pegadinha."
+    },
+    {
+      "ponto": "Tributo retido de terceiros",
+      "banca": "Cebraspe",
+      "como": "Não é despesa de quem reteve. A afirmativa 'é despesa do retentor' é errada."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Fato permutativo afeta o quê?",
+      "v": "Apenas elementos do ativo ou do passivo; o PL permanece igual."
+    },
+    {
+      "f": "Fato modificativo é aquele que…",
+      "v": "…aumenta ou diminui o PL por meio de receita ou despesa."
+    },
+    {
+      "f": "Compra de mercadoria à vista é que tipo de fato?",
+      "v": "Permutativo: Caixa cai e Estoque sobe."
+    },
+    {
+      "f": "Pagamento de salário é que tipo de fato?",
+      "v": "Modificativo: reduz o PL por meio de despesa."
+    },
+    {
+      "f": "Fato misto combina o quê?",
+      "v": "Permuta com modificação do PL."
+    },
+    {
+      "f": "Em partidas dobradas, débito e crédito devem ser…",
+      "v": "De mesmo valor, para que a soma dos débitos iguale a dos créditos."
+    },
+    {
+      "f": "O que o balancete confirma?",
+      "v": "Igualdade entre a soma dos saldos devedores e a dos credores; não prova ausência de erro."
+    },
+    {
+      "f": "Regime de competência reconhece a receita quando…",
+      "v": "…é gerada, sem depender do recebimento."
+    },
+    {
+      "f": "Regime de caixa reconhece a despesa quando…",
+      "v": "…é paga."
+    },
+    {
+      "f": "Qual demonstração é exceção ao regime de competência?",
+      "v": "A demonstração dos fluxos de caixa (DFC)."
+    },
+    {
+      "f": "Juros a apropriar é…",
+      "v": "Conta retificadora do passivo, baixada à medida que o tempo passa."
+    },
+    {
+      "f": "Juros de R$ 1.200 em 12 meses, pro rata: despesa mensal?",
+      "v": "R$ 100, linear."
+    },
+    {
+      "f": "Juros não pagos ao fim do período exigem…",
+      "v": "Provisão ou juros a pagar, para cumprir a competência."
+    },
+    {
+      "f": "Aluguel anual pago em janeiro vai para…",
+      "v": "Despesas antecipadas no ativo, baixadas mês a mês."
+    },
+    {
+      "f": "Aluguel de R$ 1.200 pago em janeiro: despesa acumulada em março?",
+      "v": "R$ 300, três meses de R$ 100."
+    },
+    {
+      "f": "Aluguel recebido antecipado pelo locador é…",
+      "v": "Passivo até a competência de cada mês."
+    },
+    {
+      "f": "Dólar sobe, passivo em moeda estrangeira gera…",
+      "v": "Despesa de variação cambial."
+    },
+    {
+      "f": "Dólar sobe, ativo em moeda estrangeira gera…",
+      "v": "Receita de variação cambial."
+    },
+    {
+      "f": "Dólar cai, passivo em moeda estrangeira gera…",
+      "v": "Receita de variação cambial."
+    },
+    {
+      "f": "Qual taxa de câmbio se usa no fechamento?",
+      "v": "A taxa da data do balanço."
+    },
+    {
+      "f": "Tributo retido de terceiros (IRRF sobre serviço) é…",
+      "v": "Passivo a recolher, não despesa de quem reteve."
+    },
+    {
+      "f": "INSS descontado do empregado é…",
+      "v": "Obrigação a recolher, não despesa da empresa."
+    },
+    {
+      "f": "INSS patronal é…",
+      "v": "Despesa da empresa, com passivo até o recolhimento."
+    },
+    {
+      "f": "Provisão mensal de férias é calculada como…",
+      "v": "1/12 do salário acrescido de 1/3 desse valor."
+    },
+    {
+      "f": "Provisão mensal de 13º salário é…",
+      "v": "1/12 do salário."
+    },
+    {
+      "f": "Salário de R$ 3.600: provisões mensais de férias e 13º?",
+      "v": "R$ 400 de férias e R$ 300 de 13º, total de R$ 700."
+    },
+    {
+      "f": "Tributo recuperável é classificado como…",
+      "v": "Ativo, crédito a compensar."
+    },
+    {
+      "f": "Adiantamento de cliente recebido sem serviço prestado é…",
+      "v": "Passivo, obrigação de entregar o serviço ou o bem."
+    },
+    {
+      "f": "Por que o balancete não prova a ausência de erro?",
+      "v": "Porque lançamento em conta errada ou omitido mantém o equilíbrio."
+    },
+    {
+      "f": "Regime de caixa para demonstração contábil geral é…",
+      "v": "Não é a regra; a base é a competência."
+    },
+    {
+      "f": "Empréstimo de US$ 2.000, câmbio de R$ 5,00 para R$ 5,30: efeito?",
+      "v": "Despesa de R$ 600."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre regimes contábeis. I. Pelo regime de competência, a receita é reconhecida quando gerada, ainda que não recebida. II. Pelo regime de caixa, a despesa é reconhecida quando incorrida. III. Em regra, as demonstrações contábeis são elaboradas pelo regime de competência. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas I e III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "C",
+      "comentario": "O item I está certo, pois a receita é reconhecida na geração. O item II está errado, porque no caixa a despesa é reconhecida no pagamento, e não na incorrência. O item III está certo, com a exceção da DFC."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa presta um serviço em 28/12 no valor de R$ 5.000 e recebe em 05/01 do ano seguinte. Assinale a opção correta com base no regime de competência.",
+      "alternativas": [
+        "A) A receita é reconhecida em janeiro, no recebimento.",
+        "B) Em dezembro não há qualquer lançamento.",
+        "C) A receita é reconhecida em dezembro, com débito em Caixa.",
+        "D) A receita só se reconhece quando o valor entra no caixa.",
+        "E) Em dezembro, D Clientes a receber e C Receita de serviços, de R$ 5.000."
+      ],
+      "gabarito": "E",
+      "comentario": "A receita é reconhecida quando o serviço é prestado, em dezembro, com a contrapartida em Clientes a receber. O caixa só é debitado em janeiro, na baixa do crédito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre juros. I. Juros devidos por financiamento são despesa financeira do período a que se referem. II. Em um contrato de juros totais de R$ 1.200 em 12 meses, a despesa mensal é de R$ 100, lançada no pagamento final. III. Juros a apropriar é conta redutora do passivo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e III.",
+        "C) Apenas II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e III estão certos. O item II está errado: a despesa é apropriada mês a mês, independentemente da data do pagamento, pois a competência é do período."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em 2 de janeiro, uma empresa paga o aluguel anual de R$ 1.200 à vista. Assinale a opção correta quanto aos saldos em 31/03 do mesmo ano.",
+      "alternativas": [
+        "A) Despesa acumulada de R$ 1.200 e nenhum saldo antecipado.",
+        "B) Despesa acumulada de R$ 1.200 e saldo antecipado de R$ 0.",
+        "C) Despesa acumulada de R$ 900 e saldo antecipado de R$ 300.",
+        "D) Despesa acumulada de R$ 300 e saldo de despesas antecipadas de R$ 900.",
+        "E) Despesa acumulada de zero, pois o pagamento foi feito em janeiro."
+      ],
+      "gabarito": "D",
+      "comentario": "Em três meses, a despesa é de 3 x R$ 100 = R$ 300. O saldo ainda no ativo, como despesa antecipada, é de R$ 1.200 - R$ 300 = R$ 900."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a folha de pagamento. I. O salário bruto é despesa de competência do mês. II. O INSS descontado do empregado é despesa da empresa empregadora. III. A provisão mensal de férias corresponde a 1/12 do salário acrescido de 1/3 desse valor. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas II e III.",
+        "E) Apenas I e III."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque o desconto do empregado é obrigação a recolher; a despesa da empresa é o INSS patronal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um empréstimo de R$ 12.000 tem juros totais de R$ 1.200 apropriados linearmente em 12 meses. Após 4 meses, qual é o saldo de juros ainda a apropriar?",
+      "alternativas": [
+        "A) R$ 400.",
+        "B) R$ 800.",
+        "C) R$ 1.200.",
+        "D) R$ 1.000.",
+        "E) R$ 600."
+      ],
+      "gabarito": "B",
+      "comentario": "Foram apropriados 4 x R$ 100 = R$ 400, restando R$ 1.200 - R$ 400 = R$ 800 a apropriar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre tributos na escrituração. I. Tributo retido de terceiros é despesa de quem o reteve. II. Tributo recuperável é registrado como ativo. III. Tributo não recuperável integra o custo do bem ou a despesa do período. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas I e II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens II e III estão certos. O item I está errado: o valor retido de terceiros é passivo até o recolhimento, não despesa de quem reteve."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o balancete de verificação. I. Um balancete com soma de débitos igual à soma de créditos confirma que não houve erro de registro. II. Um lançamento em conta errada não altera a igualdade do balancete. III. Um lançamento de juros no período errado afeta a competência do resultado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens II e III estão certos. O item I está errado, porque o equilíbrio não prova ausência de erro, como a conta errada mostra no item II."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa compra mercadoria à vista por R$ 500, e um pagamento de salário de R$ 500 é realizado no mesmo mês. Assinale a opção correta sobre os fatos.",
+      "alternativas": [
+        "A) A compra à vista é modificativa, pois reduz o caixa.",
+        "B) O pagamento de salário é permutativo, pois apenas troca caixa por obrigação.",
+        "C) O pagamento de salário não altera o patrimônio líquido.",
+        "D) A venda de mercadoria com lucro é permutativa.",
+        "E) A compra à vista é permutativa, pois troca caixa por estoque e o PL não muda."
+      ],
+      "gabarito": "E",
+      "comentario": "A compra à vista troca um elemento do ativo por outro e não altera o PL, por isso é permutativa. O pagamento de salário reduz o PL por meio de despesa e é modificativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a folha de pagamento de um empregado com salário bruto de R$ 4.000. I. Com INSS patronal de 20% e FGTS de 8%, os encargos patronais somam R$ 1.120. II. Com INSS do empregado de 9% (alíquota hipotética), o líquido é R$ 3.640. III. A despesa da empresa é o salário bruto, mais os encargos patronais e os descontos do empregado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e II.",
+        "E) Apenas II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos: 20% de R$ 4.000 é R$ 800 e 8% é R$ 320, somando R$ 1.120. O item III está errado, porque os descontos do empregado não são despesa da empresa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um empréstimo de R$ 12.000 tem juros de R$ 1.200 apropriados mês a mês. Julgue os itens. I. A conta juros a apropriar é retificadora do passivo. II. Cada mês recebe R$ 100 de despesa de juros. III. A despesa de juros só é reconhecida no pagamento final. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos. O item III está errado, porque a competência exige a apropriação mensal, e não a espera pelo pagamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem um passivo em moeda estrangeira de US$ 1.000, contraído quando o dólar valia R$ 5,00. No fechamento, o dólar vale R$ 4,50. Julgue os itens. I. Gera receita de variação cambial de R$ 500. II. Reduz o passivo em reais. III. Gera despesa de R$ 500. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) I, II e III.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Com a queda do dólar, o passivo cai de R$ 5.000 para R$ 4.500, gerando receita de R$ 500 e reduzindo o passivo em reais. O item III está errado, porque o efeito é receita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa paga R$ 1.000 a um prestador de serviços e retém IRRF de 15%, alíquota hipotética. Assinale a opção correta quanto aos lançamentos.",
+      "alternativas": [
+        "A) A despesa do retentor é de R$ 1.000 e os R$ 150 são despesa de IRRF.",
+        "B) O caixa sai R$ 1.000 e o IRRF não aparece nos registros.",
+        "C) O IRRF retido é receita da empresa retentora.",
+        "D) O caixa sai R$ 850, e R$ 150 ficam no passivo como IRRF a recolher.",
+        "E) O caixa sai R$ 150 e a despesa é de R$ 850."
+      ],
+      "gabarito": "D",
+      "comentario": "O caixa é debitado pelo valor líquido de R$ 850. Os R$ 150 retidos são obrigação a recolher ao fisco, e não despesa nem receita da empresa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o regime de caixa e a DFC. I. O regime de caixa é a regra geral para as demonstrações contábeis. II. A demonstração dos fluxos de caixa é a exceção ao regime de competência. III. Pelo regime de caixa, a receita é reconhecida no recebimento. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas II e III.",
+        "D) Apenas I e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens II e III estão certos. O item I está errado: a regra geral das demonstrações é a competência, e o caixa é exceção na DFC."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa recebe em janeiro R$ 2.400 de aluguel adiantado, referente a 12 meses. Julgue os itens. I. Registra passivo até a competência de cada mês. II. Em janeiro reconhece R$ 200 de receita. III. Lança R$ 2.400 como receita no ato do recebimento. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II.",
+        "B) Apenas I e III.",
+        "C) Apenas II e III.",
+        "D) Apenas III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e II estão certos, pois R$ 2.400 / 12 = R$ 200 por mês. O item III está errado, porque o recebimento antecipado não é receita naquele momento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa paga R$ 600 de aluguel antecipado para 6 meses, e dois meses já se passaram. Assinale a opção correta sobre a despesa e o saldo antecipado.",
+      "alternativas": [
+        "A) Despesa de R$ 600 e nenhum saldo antecipado.",
+        "B) Despesa de R$ 400 e saldo antecipado de R$ 200.",
+        "C) Despesa de R$ 200 e saldo antecipado de R$ 600.",
+        "D) Despesa de R$ 200 e saldo antecipado de R$ 400.",
+        "E) Despesa de zero e passivo de R$ 600."
+      ],
+      "gabarito": "D",
+      "comentario": "Cada mês custa R$ 100. Em dois meses, a despesa é de R$ 200, e o saldo que ainda está no ativo como despesa antecipada é de R$ 400."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a provisão de 13º e de férias de um empregado com salário de R$ 3.600. I. A provisão mensal de férias é de R$ 400. II. A provisão mensal de 13º é de R$ 300. III. A provisão mensal total é de R$ 500. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II.",
+        "B) Apenas I e III.",
+        "C) Apenas II.",
+        "D) Apenas III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "As provisões são R$ 400 de férias (R$ 300 mais 1/3 de R$ 300, que é R$ 100) e R$ 300 de 13º, totalizando R$ 700 por mês. Assim, o item III está errado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o pagamento de um 13º salário, depois de provisionado mês a mês. ",
+      "alternativas": [
+        "A) O pagamento não tem efeito sobre a provisão já constituída.",
+        "B) O pagamento baixa a provisão acumulada, com a contrapartida em caixa.",
+        "C) O pagamento é receita, pois o empregado devolve o valor.",
+        "D) O pagamento reconhece nova despesa de 13º sem baixa na provisão.",
+        "E) O pagamento é permutativo e não afeta o caixa."
+      ],
+      "gabarito": "B",
+      "comentario": "Ao pagar, a provisão acumulada é debitada e o caixa é creditado. Não há nova despesa, pois ela já foi reconhecida mês a mês."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem caixa de US$ 1.000, que vale R$ 5,00 e passa a valer R$ 4,80. Assinale a opção correta quanto ao efeito cambial.",
+      "alternativas": [
+        "A) Receita de R$ 200.",
+        "B) Receita de R$ 4.800.",
+        "C) Despesa de R$ 200.",
+        "D) Despesa de R$ 4.800.",
+        "E) Não há variação, pois o ativo está em caixa."
+      ],
+      "gabarito": "C",
+      "comentario": "O ativo em dólar cai de R$ 5.000 para R$ 4.800, o que gera despesa de variação cambial de R$ 200. O caixa em moeda estrangeira também sofre a variação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o balancete e a escrituração. I. Fato omitido também passa despercebido no balancete. II. O balancete prova que o lançamento está na conta certa. III. Erros de período afetam a competência do resultado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas I e III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e III estão certos. O item II está errado, porque o balancete não identifica a conta correta do lançamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem ativo e passivo em dólar, ambos de US$ 1.000, e o câmbio sobe de R$ 5,00 para R$ 5,30. Assinale a opção correta quanto ao efeito líquido no resultado.",
+      "alternativas": [
+        "A) Despesa de R$ 300.",
+        "B) Receita de R$ 300.",
+        "C) Despesa de R$ 600.",
+        "D) Receita de R$ 600.",
+        "E) Efeito nulo."
+      ],
+      "gabarito": "E",
+      "comentario": "O passivo gera despesa de R$ 300 e o ativo gera receita de R$ 300, de modo que o efeito líquido é zero, pois os valores e a moeda são iguais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a escrituração por partidas dobradas. I. Em cada lançamento, a soma dos débitos é igual à soma dos créditos. II. Ativo aumenta por crédito. III. Receita aumenta por crédito. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e II.",
+        "E) Apenas I e III."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e III estão certos. O item II está errado: o aumento do ativo é lançado a débito, e a receita aumenta a crédito."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

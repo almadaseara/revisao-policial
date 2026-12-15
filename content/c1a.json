@@ -1,0 +1,1106 @@
+{
+ "id": "c1a",
+ "titulo": "Natureza e características do IP",
+ "resumo": [
+  {
+   "titulo": "A. Conceito, finalidade e polícia judiciária",
+   "texto": [
+    "O **inquérito policial (IP)** é o conjunto de diligências feitas pela **polícia judiciária** para apurar uma infração penal e sua autoria, de modo que o **titular da ação penal** (MP, ou o ofendido na ação privada) tenha elementos para ingressar em juízo. Em uma frase: investiga-se **materialidade e autoria**.",
+    "Polícia judiciária, no Brasil, é a **Polícia Civil** (estadual) e a **Polícia Federal**. A Polícia Militar exerce **polícia administrativa ostensiva**, voltada à **prevenção**; ela não preside inquérito policial comum. Ser polícia judiciária **não** significa fazer parte do Poder Judiciário: o delegado é autoridade **administrativa**, sem poder jurisdicional.",
+    "O IP é a **forma mais comum** de investigação, mas não é a única: existem o inquérito policial militar, as CPIs, o procedimento investigatório do MP e inquéritos de outros órgãos. Por isso o inquérito é **dispensável** (veremos adiante) e a investigação não é monopólio da polícia judiciária."
+   ],
+   "lei": "Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função.",
+   "itens": [
+    "IP = [[procedimento]] investigatório conduzido pela polícia judiciária.",
+    "Finalidade: apurar [[infração penal e autoria]] para formar a opinião do titular da ação.",
+    "Polícia judiciária: Polícia [[Civil]] e Polícia [[Federal]].",
+    "Polícia Militar: polícia [[administrativa/ostensiva]], voltada à prevenção.",
+    "Polícia judiciária [[não integra]] o Poder Judiciário.",
+    "A competência do art. 4º [[não exclui]] outras autoridades com função investigatória prevista em lei."
+   ],
+   "exemplo": "Após um homicídio, o delegado da Polícia Civil abre inquérito, ouve testemunhas e requisita perícia. O PM que atendeu a ocorrência apenas preservou o local e conduziu o suspeito: sua atividade é preventiva e de apoio, não presidência da investigação.",
+   "atencao": "Cuidado com a assertiva “a polícia judiciária será exercida pelo MP e pelas Polícias Militares”: é falsa. O art. 4º fala em **autoridades policiais** nas respectivas circunscrições."
+  },
+  {
+   "titulo": "B. Natureza jurídica: procedimento administrativo, pré-processual e informativo",
+   "texto": [
+    "O IP é **procedimento administrativo**, **pré-processual** e **informativo**. Não é processo e não é fase do processo: é uma etapa **anterior**. Quem o conduz é a autoridade policial, órgão da Administração sem poder de julgar. Por isso, não há acusação, não há sentença e não existe “réu”; há **investigado** e, depois do ato formal, **indiciado**.",
+    "Consequência prática muito cobrada: **vícios do inquérito não anulam a ação penal**. A peça é meramente informativa, serve de base para a denúncia e nela não se produzem provas no sentido técnico, apenas **elementos informativos**. Uma irregularidade (por exemplo, falha numa oitiva) pode, no máximo, fragilizar o elemento colhido, sem contaminar o processo que vier depois.",
+    "Como o IP é ato administrativo, os atos do delegado podem ser controlados por **habeas corpus** (por exemplo, para trancar inquérito sobre fato atípico) e por mandado de segurança, e não por recurso no processo penal."
+   ],
+   "lei": "",
+   "itens": [
+    "Natureza: procedimento [[administrativo]].",
+    "É [[pré-processual]]: não é fase do processo.",
+    "Produz [[elementos informativos]], não prova plena.",
+    "Irregularidade no IP [[não anula]] a ação penal posterior.",
+    "O delegado não tem poder [[jurisdicional]].",
+    "Inquérito sobre fato atípico pode ser trancado por [[habeas corpus]]."
+   ],
+   "exemplo": "A defesa descobre que o termo de depoimento de uma testemunha no IP não foi assinado por duas pessoas. Pede a nulidade da ação penal. O pedido não prospera: o vício do inquérito não contamina o processo.",
+   "juris": [
+    {
+     "t": "STJ (AgRg no RHC 181.767/MG, 5ª Turma, j. 3/10/2023, conforme o material do curso): vícios da fase investigativa não maculam nem inviabilizam a ação penal, porque o inquérito é peça meramente informativa.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "“A irregularidade no IP gera nulidade da ação penal” é afirmação **errada**. Já a irregularidade pode, sim, **reduzir o valor** do elemento colhido."
+  },
+  {
+   "titulo": "C. Inquisitivo: sem contraditório pleno e valor probatório",
+   "texto": [
+    "A característica **inquisitiva** (ou inquisitorial) decorre da natureza pré-processual: a autoridade **conduz** a investigação, e não há partes em igualdade. Por isso **não vigoram, em sua plenitude, o contraditório e a ampla defesa**. Isso não transforma o investigado em objeto: ele tem direitos (silêncio, assistência de advogado, acesso aos elementos já documentados).",
+    "Pela mesma razão, o valor probatório do IP é limitado. O art. 155 do CPP proíbe o juiz de fundamentar a condenação **exclusivamente** nos elementos informativos colhidos na investigação, **ressalvadas as provas cautelares, não repetíveis e antecipadas**. O inquérito serve para o MP formar a **opinio delicti** e, no processo, como reforço, nunca como base única.",
+    "Reflexo sumulado: **inquéritos e ações penais em curso não podem agravar a pena-base** (Súmula 444 do STJ), ligada à presunção de não culpabilidade."
+   ],
+   "lei": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+   "itens": [
+    "IP é [[inquisitivo]]: contraditório e ampla defesa plenos não se aplicam.",
+    "Condenação [[exclusivamente]] no IP: proibida (art. 155).",
+    "Exceções: provas [[cautelares, não repetíveis e antecipadas]].",
+    "Confissão só do inquérito [[não basta]] para condenar.",
+    "Súmula 444 do STJ: IP e ação em curso [[não agravam]] a pena-base.",
+    "No IP há [[investigado/indiciado]], não acusado."
+   ],
+   "exemplo": "Réu confessou na delegacia, mas em juízo nenhuma prova foi produzida pelo MP. O juiz não pode condenar baseado só na confissão policial.",
+   "juris": [
+    {
+     "t": "STJ, Súmula 444: é vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "“Inquisitivo” **não** significa que o investigado não tenha direito a advogado ou ao silêncio, nem que o sigilo valha contra o defensor."
+  },
+  {
+   "titulo": "D. Oficiosidade e oficialidade (e o TCO)",
+   "texto": [
+    "**Oficiosidade**: nos crimes de **ação penal pública incondicionada**, a autoridade policial tem o **dever de instaurar o IP de ofício**, sem precisar de provocação (CPP, art. 5º, I). A instauração depende de indícios mínimos de infração e de utilidade do procedimento, mas não da vontade da vítima.",
+    "**Oficialidade**: o IP é conduzido por **órgão oficial do Estado**, a polícia judiciária, **mesmo nos crimes de ação privada**. Na ação privada, o ofendido só provoca (requerimento); quem investiga continua sendo a polícia.",
+    "Exceção à instauração: nas **infrações de menor potencial ofensivo** (todas as contravenções e crimes com pena máxima **não superior a 2 anos**, Lei 9.099/95, art. 61), em regra lavra-se o **TCO (termo circunstanciado de ocorrência)**, e não o IP. Mas, se o fato ocorrer em **violência doméstica e familiar contra a mulher**, a Lei 9.099 **não se aplica** (Lei 11.340, art. 41): não há TCO, e sim inquérito."
+   ],
+   "lei": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\nArt. 61 da Lei 9.099/95: Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa.",
+   "itens": [
+    "Oficiosidade: IP instaurado [[de ofício]] na ação pública incondicionada.",
+    "Oficialidade: IP é conduzido por [[órgão oficial]], inclusive na ação privada.",
+    "Menor potencial ofensivo: pena máxima até [[2 anos]] e todas as contravenções.",
+    "Em regra, menor potencial ofensivo gera [[TCO]], não IP.",
+    "Violência doméstica contra a mulher: [[não há TCO]], há inquérito.",
+    "TCO é peça [[informativa]] com dinâmica dos fatos e envolvidos."
+   ],
+   "exemplo": "Furto simples (pena máxima 4 anos) noticiado no jornal: delegado instaura IP de ofício. Ameaça (pena máxima 6 meses) contra vizinho: em regra, TCO. Ameaça contra a ex-companheira (Maria da Penha): IP.",
+   "atencao": "Oficiosidade vale para ação **pública incondicionada**. Na condicionada, exige-se representação; na privada, requerimento. Não confunda **oficioso** (de ofício) com **oficial** (órgão do Estado)."
+  },
+  {
+   "titulo": "E. Escrito, formal e sigiloso: o art. 9º e o art. 20",
+   "texto": [
+    "O IP é **procedimento escrito**: todas as peças são reduzidas a escrito (ou datilografadas e rubricadas pela autoridade), inclusive os atos orais, como depoimentos e interrogatório, que viram termos. Daí a lembrança de que o inquérito não é oral. Alguns autores chamam isso de **formalidade**, mas a banca costuma listar “escrito” como característica.",
+    "**Sigilo**: o art. 20 manda a autoridade assegurar o sigilo **necessário à elucidação do fato ou exigido pelo interesse da sociedade**. O sigilo é **externo**: opõe-se ao público e à imprensa. Em relação ao ofendido, ao indiciado e aos seus advogados, o IP **não é, em regra, sigiloso** quanto aos elementos já documentados.",
+    "Parágrafo único do art. 20: nos **atestados de antecedentes** que lhe forem solicitados, a autoridade policial **não poderá mencionar** anotações sobre a instauração de inquérito contra o requerente."
+   ],
+   "lei": "Art. 9º Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade.\nArt. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nParágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes.",
+   "itens": [
+    "IP é [[escrito]]: atos orais são reduzidos a termo.",
+    "Peças datilografadas devem ser [[rubricadas]] pela autoridade.",
+    "Sigilo do art. 20: necessário à [[elucidação do fato]] ou exigido pelo interesse da sociedade.",
+    "Sigilo é sempre oponível ao [[público em geral]].",
+    "Atestado de antecedentes: [[não menciona]] instauração de inquérito.",
+    "Procedimento sem rito fixo: não há [[forma única]] de conduzir as diligências."
+   ],
+   "atencao": "Uma questão pode dizer que o IP “pode ser oral”: errado. E outra pode dizer que o sigilo é “absoluto, inclusive para o advogado”: também errado (SV 14)."
+  },
+  {
+   "titulo": "F. Indisponibilidade e dispensabilidade",
+   "texto": [
+    "**Indisponibilidade**: uma vez instaurado, a autoridade policial **não pode arquivar** o inquérito, mesmo diante de atipicidade evidente ou extinção da punibilidade. Ela pode, no relatório, **sugerir** o arquivamento; quem decide é o MP (art. 28 do CPP, com a sistemática da Lei 13.964/2019, estudada no tópico de arquivamento).",
+    "**Dispensabilidade**: o IP **não é indispensável** para a ação penal. Se o titular já dispõe de elementos suficientes (peças de informação, inquérito civil, CPI, representação instruída), pode denunciar sem inquérito. O art. 39, § 5º, permite ao MP dispensar o inquérito quando a representação já vem com elementos que o habilitem a promover a ação; nesse caso o prazo para denunciar é de **15 dias**.",
+    "Atenção à diferença: **dispensável** (a denúncia pode existir sem ele) × **indisponível** (a autoridade que o instaurou não pode abrir mão dele). Uma característica fala da necessidade do procedimento; a outra, do poder da autoridade sobre ele.",
+    "Quando o inquérito existir e servir de base à denúncia, ele **acompanha a denúncia ou a queixa** (art. 12)."
+   ],
+   "lei": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra.\nArt. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.\nArt. 39, § 5º O órgão do Ministério Público dispensará o inquérito, se com a representação forem oferecidos elementos que o habilitem a promover a ação penal, e, neste caso, oferecerá a denúncia no prazo de quinze dias.",
+   "itens": [
+    "Delegado [[não pode]] arquivar o IP (art. 17).",
+    "Pode [[sugerir]] o arquivamento no relatório.",
+    "IP é [[dispensável]]: denúncia pode ser oferecida sem ele.",
+    "Art. 39, § 5º: denúncia em [[15 dias]] se o MP dispensa o inquérito.",
+    "IP que serve de base [[acompanha]] a denúncia (art. 12).",
+    "Indisponível = autoridade [[não dispõe]] do inquérito; dispensável = ação [[não depende]] dele."
+   ],
+   "exemplo": "O MP instaura inquérito civil para apurar improbidade e conclui que houve também crime. Os elementos são suficientes: pode denunciar sem abrir inquérito policial.",
+   "atencao": "Não caia em “indisponível = indispensável”. Trocar essas duas palavras é uma pegadinha clássica."
+  },
+  {
+   "titulo": "G. Discricionariedade na condução",
+   "texto": [
+    "A autoridade policial conduz a investigação **como entender mais eficaz**, sem seguir um roteiro rígido. Isso explica o art. 14: o ofendido e o indiciado **podem requerer diligências**, mas a autoridade as realiza **“a juízo da autoridade”**; pode indeferi-las, desde que **fundamentadamente** (e sem desvio de finalidade).",
+    "A discricionariedade é sobre a **condução**, não sobre a **instauração**: havendo elementos mínimos de crime de ação pública incondicionada, o IP deve ser instaurado. E não é arbítrio: as diligências devem perseguir o interesse público de reunir autoria e materialidade, não perseguir o investigado.",
+    "Limite importante: o **exame de corpo de delito** é obrigatório nas infrações que deixam vestígios (art. 158); o delegado não pode indeferi-lo. Já as demais perícias requeridas pelas partes podem ser negadas quando desnecessárias ao esclarecimento da verdade (art. 184)."
+   ],
+   "lei": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade.\nArt. 158. Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.\nArt. 184. Salvo o caso de exame de corpo de delito, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade.",
+   "itens": [
+    "Discricionariedade: relativa à [[condução]] das investigações.",
+    "Art. 14: diligência requerida é realizada ou não a [[juízo da autoridade]].",
+    "Indeferimento deve ser [[fundamentado]].",
+    "Exame de corpo de delito é [[obrigatório]] se a infração deixa vestígios.",
+    "Discricionariedade [[não é]] arbitrariedade.",
+    "Instaurar o IP, havendo elementos, [[não é]] discricionário."
+   ],
+   "atencao": "“O delegado pode negar qualquer diligência, inclusive o exame de corpo de delito”: errado. A exceção do art. 184 é exatamente o corpo de delito."
+  },
+  {
+   "titulo": "H. Sigilo e acesso do advogado (SV 14 e Estatuto da OAB)",
+   "texto": [
+    "A **Súmula Vinculante 14** resolveu a velha polêmica: o defensor tem **acesso amplo aos elementos de prova já documentados** no procedimento investigatório de polícia judiciária, **no que digam respeito ao exercício da defesa**. Não pode o delegado negar vista dos depoimentos, laudos e demais peças já juntadas.",
+    "O que a defesa **não alcança** são as **diligências em andamento ou ainda não documentadas**, cuja ciência possa frustrar a investigação (interceptação telefônica em curso, pedido de prisão ou de busca ainda não cumprido). Por isso o pedido de prisão temporária, por exemplo, não é juntado aos autos antes de cumprido.",
+    "Pelo Estatuto da Advocacia (art. 7º, XIV), o advogado pode examinar autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, **mesmo sem procuração**. Se foi decretado **sigilo específico** (segredo de justiça), exige-se a **procuração** (art. 7º, § 10)."
+   ],
+   "lei": "Súmula Vinculante 14: É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.\nEstatuto da OAB (Lei 8.906/94), art. 7º, XIV: examinar, em qualquer instituição responsável por conduzir investigação, mesmo sem procuração, autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, ainda que conclusos à autoridade, podendo copiar peças e tomar apontamentos, em meio físico ou digital;",
+   "itens": [
+    "SV 14: acesso aos elementos [[já documentados]].",
+    "Diligências [[em curso]] não precisam ser mostradas à defesa.",
+    "Estatuto da OAB, art. 7º, XIV: acesso [[sem procuração]] em regra.",
+    "Sigilo decretado: advogado precisa de [[procuração]] (art. 7º, § 10).",
+    "Sigilo do IP é [[externo]] (público/imprensa).",
+    "Nega-se o acesso a peças como [[interceptação em andamento]]."
+   ],
+   "juris": [
+    {
+     "t": "STF, Súmula Vinculante 14 (aprovada em 2009): acesso do defensor aos elementos de prova já documentados em procedimento investigatório de polícia judiciária.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Se a questão disser que o delegado pode negar acesso a **qualquer** peça “para preservar o sigilo”, está errada. A restrição só atinge diligências em curso ou não documentadas."
+  },
+  {
+   "titulo": "I. Quem mais investiga: MP, Receita e limites",
+   "texto": [
+    "O **Ministério Público pode promover investigações penais** por autoridade própria (procedimento investigatório criminal), por prazo razoável, respeitados os direitos do investigado e a reserva de jurisdição (STF, RE 593.727, Tema 184). Mas o MP **não preside o inquérito policial**: o IP é da autoridade policial; o MP o acompanha, requisita diligências e fiscaliza.",
+    "A **Receita Federal** só atua na apuração de incidentes tributários e aduaneiros e dos ilícitos penais **diretamente relacionados** a eles; deve comunicar os órgãos de persecução. Segundo o STJ (Informativo, edição extraordinária 16, conforme o material do curso), investigar delito sem repercussão direta na relação tributária gera **nulidade** dos elementos produzidos.",
+    "Outro ponto da prova: o compartilhamento de relatórios de inteligência financeira (UIF) e do procedimento fiscalizatório da Receita com os órgãos de persecução, **sem prévia autorização judicial**, foi considerado constitucional pelo STF no Tema 990, preservado o sigilo (confira o texto da tese)."
+   ],
+   "lei": "",
+   "itens": [
+    "MP pode investigar: Tema [[184]] do STF.",
+    "MP [[não preside]] o inquérito policial.",
+    "Receita Federal: só ilícitos [[ligados à relação tributária]].",
+    "Tema 990: compartilhamento de RIF da UIF [[sem autorização judicial]].",
+    "Investigação pelo MP exige respeito aos [[direitos do investigado]].",
+    "Reserva de [[jurisdição]] continua valendo para o MP."
+   ],
+   "juris": [
+    {
+     "t": "STF, RE 593.727 (Tema 184): o MP tem competência para promover, por autoridade própria e por prazo razoável, investigações de natureza penal, respeitados os direitos e garantias do investigado e a reserva constitucional de jurisdição.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    },
+    {
+     "t": "STF, RE 1.055.941 (Tema 990, Plenário, 28/11/2019; tese aprovada em 04/12/2019): é constitucional o compartilhamento dos relatórios de inteligência financeira da UIF e da íntegra do procedimento fiscalizatório da Receita Federal com os órgãos de persecução penal, para fins criminais, sem prévia autorização judicial, resguardado o sigilo em procedimentos formalmente instaurados e sujeitos a posterior controle jurisdicional. O repasse deve ser feito só por comunicações formais, com garantia de sigilo, certificação do destinatário e instrumentos de apuração e correção de desvios.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "“Só a polícia judiciária pode investigar crimes”: errado. Mas “o MP pode presidir o inquérito policial”: também errado."
+  },
+  {
+   "titulo": "J. Quadro final: as características do IP e como cobram",
+   "texto": [
+    "Resumo operacional para a prova. As características mais citadas são: **administrativo, inquisitivo, escrito, sigiloso (externo), oficioso, oficial, indisponível, dispensável e discricionário**. Algumas bancas acrescentam **formal** (escrito) e **temporário** (tem prazo para ser concluído).",
+    "Para memorizar sem erro, associe cada característica a **um artigo ou súmula**: escrito, art. 9º; sigilo, art. 20 e SV 14; indisponível, art. 17; dispensável, art. 39, § 5º e art. 12; discricionário, art. 14; oficioso, art. 5º, I.",
+    "Contraposições clássicas: **inquisitivo** (sem contraditório pleno) × **sigilo relativo** (defensor acessa o que já está documentado); **oficioso** (ação pública incondicionada) × **requerimento** (privada) × **representação** (condicionada)."
+   ],
+   "lei": "",
+   "itens": [
+    "Administrativo + [[pré-processual]] + informativo.",
+    "Inquisitivo = sem [[contraditório pleno]].",
+    "Sigilo = [[externo]]; defensor acessa o documentado.",
+    "Indisponível = autoridade [[não arquiva]].",
+    "Dispensável = denúncia [[sem IP]] é possível.",
+    "Discricionário = [[condução]], não instauração."
+   ],
+   "atencao": "Banca gosta de trocar o adjetivo: “o IP é indispensável”, “o IP é contraditório”, “o IP é oral”. Todas erradas."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Natureza do IP",
+   "cor": "azul",
+   "linhas": [
+    "Procedimento [[administrativo]] e [[pré-processual]]",
+    "Peça [[informativa]]: elementos, não prova plena",
+    "Vício no IP [[não anula]] a ação penal",
+    "Condutor: autoridade policial (Civil ou Federal)",
+    "PM: polícia [[ostensiva]], prevenção",
+    "Polícia judiciária não é do Poder [[Judiciário]]"
+   ],
+   "caiEmProva": "A banca diz que a irregularidade no inquérito anula a ação penal: errado."
+  },
+  {
+   "titulo": "Características: lista-mestra",
+   "cor": "verde",
+   "linhas": [
+    "[[Administrativo]]",
+    "[[Inquisitivo]]",
+    "[[Escrito]] (art. 9º)",
+    "[[Sigiloso]] (art. 20), sigilo externo",
+    "[[Oficioso]] e [[oficial]]",
+    "[[Indisponível]] (art. 17)",
+    "[[Dispensável]] (art. 39, § 5º)",
+    "[[Discricionário]] (art. 14)"
+   ],
+   "caiEmProva": "Pedem a característica que NÃO integra a lista; a palavra intrusa costuma ser “indispensável” ou “contraditório”."
+  },
+  {
+   "titulo": "Indisponível × dispensável",
+   "cor": "vermelho",
+   "linhas": [
+    "Indisponível: delegado [[não arquiva]] (art. 17)",
+    "Dispensável: denúncia [[sem IP]] é possível",
+    "Dispensa pelo MP (art. 39, § 5º): denunciar em [[15 dias]]",
+    "Quem arquiva: o [[MP]], não o delegado",
+    "Delegado pode [[sugerir]] arquivamento no relatório"
+   ],
+   "caiEmProva": "Troca de “indisponível” por “indispensável” para induzir o erro."
+  },
+  {
+   "titulo": "Sigilo e advogado",
+   "cor": "roxo",
+   "linhas": [
+    "Sigilo é [[externo]] (público e imprensa)",
+    "SV 14: acesso ao que já está [[documentado]]",
+    "Diligência em curso: [[sem acesso]] da defesa",
+    "Estatuto da OAB, art. 7º, XIV: [[sem procuração]]",
+    "Sigilo decretado: exige [[procuração]] (§ 10)"
+   ],
+   "caiEmProva": "“O sigilo do inquérito pode ser oposto ao advogado” é afirmação errada, salvo quanto a diligências em curso."
+  },
+  {
+   "titulo": "Oficiosidade × oficialidade",
+   "cor": "laranja",
+   "linhas": [
+    "Oficioso: IP [[de ofício]] na ação pública incondicionada",
+    "Oficial: conduzido por [[órgão do Estado]]",
+    "Na ação privada o IP também é [[oficial]]",
+    "Na ação privada a instauração é por [[requerimento]]",
+    "Na condicionada: [[representação]]"
+   ],
+   "caiEmProva": "Dizer que o IP na ação privada é conduzido pelo ofendido: errado."
+  },
+  {
+   "titulo": "TCO × IP",
+   "cor": "azul",
+   "linhas": [
+    "Menor potencial: contravenções + pena máxima até [[2 anos]]",
+    "Em regra: [[TCO]]",
+    "Violência doméstica contra a mulher: [[IP]], sem Lei 9.099",
+    "TCO é peça [[informativa]]",
+    "Base: Lei [[9.099/95]], art. 61"
+   ],
+   "caiEmProva": "Lesão corporal doméstica contra a mulher resolvida por TCO: errado."
+  },
+  {
+   "titulo": "Valor probatório",
+   "cor": "vermelho",
+   "linhas": [
+    "Art. 155: não condenar [[exclusivamente]] com base no IP",
+    "Exceções: provas [[cautelares, não repetíveis e antecipadas]]",
+    "Confissão só do IP: [[insuficiente]]",
+    "Súmula 444 STJ: IP em curso [[não agrava]] pena-base",
+    "IP serve para a [[opinio delicti]]"
+   ],
+   "caiEmProva": "Condenação com base exclusiva na confissão policial é apresentada como válida: errado."
+  },
+  {
+   "titulo": "Discricionariedade (art. 14)",
+   "cor": "verde",
+   "linhas": [
+    "Ofendido e indiciado [[podem requerer]] diligências",
+    "Delegado realiza ou não a [[seu juízo]]",
+    "Indeferimento [[fundamentado]]",
+    "Exceção: exame de [[corpo de delito]] obrigatório",
+    "Discricionária é a [[condução]], não a instauração"
+   ],
+   "caiEmProva": "O delegado indefere o corpo de delito por “desnecessidade”: errado."
+  },
+  {
+   "titulo": "Quem pode investigar",
+   "cor": "roxo",
+   "linhas": [
+    "IP: [[autoridade policial]] (Civil/Federal)",
+    "MP: investigação própria (Tema [[184]] STF)",
+    "MP [[não preside]] o IP",
+    "Receita: só ilícitos [[tributários/aduaneiros]]",
+    "PM: apura crimes [[militares]] em IPM, não IP comum"
+   ],
+   "caiEmProva": "“Somente a polícia judiciária investiga”: errado. “MP preside o IP”: também errado."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Natureza administrativa e vício no IP",
+   "banca": "Ambas",
+   "como": "Afirma que o IP é fase do processo ou que vício nele anula a ação penal; ambas erradas. Correto: procedimento pré-processual e informativo."
+  },
+  {
+   "ponto": "Inquisitivo e ausência de contraditório pleno",
+   "banca": "Cebraspe",
+   "como": "Diz que o contraditório e a ampla defesa se aplicam plenamente ao IP. A resposta correta é não, mas o investigado tem direitos."
+  },
+  {
+   "ponto": "Indisponibilidade (art. 17)",
+   "banca": "Ambas",
+   "como": "O delegado “pode arquivar por atipicidade ou falta de provas”. Errado: art. 17; arquivamento é do MP."
+  },
+  {
+   "ponto": "Dispensabilidade",
+   "banca": "Ambas",
+   "como": "Afirma que o MP “não pode denunciar sem IP”. Errado. Pegadinha: confundir dispensável com indisponível."
+  },
+  {
+   "ponto": "SV 14 e sigilo",
+   "banca": "Cebraspe",
+   "como": "Sigilo oponível ao defensor quanto a elementos já documentados é errado; diligências em curso não precisam ser mostradas."
+  },
+  {
+   "ponto": "Oficiosidade e ação pública incondicionada",
+   "banca": "Ambas",
+   "como": "Caso concreto: crime de ação pública incondicionada noticiado na imprensa; delegado instaura de ofício."
+  },
+  {
+   "ponto": "TCO e Lei 9.099",
+   "banca": "AOCP",
+   "como": "Pena máxima até 2 anos gera TCO, exceto violência doméstica contra a mulher, em que há IP."
+  },
+  {
+   "ponto": "Art. 14: diligências do ofendido e do indiciado",
+   "banca": "Ambas",
+   "como": "O delegado “é obrigado” a realizar. Errado, salvo o corpo de delito, que é obrigatório."
+  },
+  {
+   "ponto": "Art. 155 e valor probatório",
+   "banca": "Ambas",
+   "como": "Condenação baseada somente em elementos do IP; as exceções são provas cautelares, não repetíveis e antecipadas."
+  },
+  {
+   "ponto": "Quem exerce polícia judiciária",
+   "banca": "AOCP",
+   "como": "Atribui polícia judiciária à PM ou ao MP; o correto é Polícia Civil e Federal (art. 4º)."
+  },
+  {
+   "ponto": "Investigação pelo MP (Tema 184)",
+   "banca": "Cebraspe",
+   "como": "Pergunta se o MP pode investigar diretamente: sim, com limites; mas não preside o IP."
+  },
+  {
+   "ponto": "Característica escrita (art. 9º)",
+   "banca": "AOCP",
+   "como": "IP “oral”, ou que dispensa rubrica: errado."
+  },
+  {
+   "ponto": "Sigilo e antecedentes (art. 20, p. único)",
+   "banca": "AOCP",
+   "como": "A autoridade pode mencionar inquéritos em atestados de antecedentes? Não pode."
+  }
+ ],
+ "flash": [
+  {
+   "f": "O delegado conclui que o fato é atípico. Ele pode mandar arquivar o inquérito?",
+   "v": "Não. Art. 17: a autoridade policial não pode mandar arquivar. Pode sugerir o arquivamento no relatório; quem decide é o MP."
+  },
+  {
+   "f": "Indisponível × dispensável: qual a diferença?",
+   "v": "Indisponível: o delegado não pode arquivar o IP já instaurado. Dispensável: a ação penal pode ser proposta sem IP, se houver elementos suficientes."
+  },
+  {
+   "f": "Qual a natureza jurídica do inquérito policial?",
+   "v": "Procedimento administrativo, pré-processual e informativo."
+  },
+  {
+   "f": "Uma testemunha foi ouvida de modo irregular no IP. A ação penal posterior é nula?",
+   "v": "Não. O IP é peça informativa; vícios dele não anulam a ação penal. Só fragilizam o elemento colhido."
+  },
+  {
+   "f": "A PM pode presidir IP de crime comum?",
+   "v": "Não. A PM exerce polícia ostensiva (administrativa); polícia judiciária é Civil e Federal."
+  },
+  {
+   "f": "O que é o TCO e quando substitui o IP?",
+   "v": "Termo Circunstanciado de Ocorrência. Nas infrações de menor potencial ofensivo (contravenções e crimes de pena máxima até 2 anos), em regra."
+  },
+  {
+   "f": "Lesão corporal leve contra a esposa (Lei Maria da Penha): TCO ou IP?",
+   "v": "IP. A Lei 9.099 não se aplica à violência doméstica e familiar contra a mulher (Lei 11.340, art. 41)."
+  },
+  {
+   "f": "Art. 9º do CPP: como são as peças do inquérito?",
+   "v": "Reduzidas a escrito ou datilografadas e, nesse caso, rubricadas pela autoridade."
+  },
+  {
+   "f": "O sigilo do art. 20 vale contra o advogado do investigado?",
+   "v": "Não quanto aos elementos já documentados (SV 14). Vale contra o público e quanto a diligências em curso."
+  },
+  {
+   "f": "Qual o conteúdo da Súmula Vinculante 14?",
+   "v": "É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova já documentados em procedimento de polícia judiciária, relativos ao exercício da defesa."
+  },
+  {
+   "f": "A interceptação telefônica em curso pode ser negada ao advogado?",
+   "v": "Sim. A SV 14 só garante acesso ao que já está documentado, não a diligências em andamento."
+  },
+  {
+   "f": "Segundo o Estatuto da OAB, o advogado precisa de procuração para examinar o IP?",
+   "v": "Em regra não (art. 7º, XIV). Se houver sigilo decretado, sim (art. 7º, § 10)."
+  },
+  {
+   "f": "Nos crimes de ação pública incondicionada, a autoridade precisa de provocação para instaurar IP?",
+   "v": "Não. Atua de ofício (art. 5º, I). É a oficiosidade."
+  },
+  {
+   "f": "Na ação penal privada, quem conduz o IP?",
+   "v": "A polícia judiciária (oficialidade). O ofendido só requer a instauração."
+  },
+  {
+   "f": "O delegado é obrigado a cumprir diligência requerida pelo indiciado?",
+   "v": "Não. Art. 14: realizada ou não a juízo da autoridade (indeferimento fundamentado). Exceção: exame de corpo de delito."
+  },
+  {
+   "f": "Art. 158 do CPP: infração que deixa vestígios.",
+   "v": "Exame de corpo de delito, direto ou indireto, é indispensável e não pode ser suprido pela confissão."
+  },
+  {
+   "f": "O juiz pode condenar apenas com base no IP?",
+   "v": "Não (art. 155), salvo provas cautelares, não repetíveis e antecipadas."
+  },
+  {
+   "f": "Réu confessou só na delegacia; em juízo nada foi produzido. Condenação?",
+   "v": "Não é possível condenar exclusivamente com base na confissão policial."
+  },
+  {
+   "f": "Súmula 444 do STJ.",
+   "v": "Inquéritos e ações penais em curso não podem agravar a pena-base."
+  },
+  {
+   "f": "O MP pode investigar diretamente? E presidir o IP?",
+   "v": "Pode investigar (Tema 184 STF, por prazo razoável e respeitando garantias). Não preside o IP, que é da autoridade policial."
+  },
+  {
+   "f": "Delegado abre IP depois de ler uma notícia de jornal sobre roubo. Está correto?",
+   "v": "Sim. Roubo é de ação pública incondicionada; instauração de ofício."
+  },
+  {
+   "f": "O MP dispensa o IP quando a representação já traz elementos suficientes. Em quanto tempo denuncia?",
+   "v": "Quinze dias (art. 39, § 5º)."
+  },
+  {
+   "f": "Cabe habeas corpus contra inquérito policial?",
+   "v": "Sim, por exemplo para trancar inquérito sobre fato atípico."
+  },
+  {
+   "f": "O IP integra a ação penal?",
+   "v": "Não. Quando serve de base, apenas a acompanha (art. 12)."
+  },
+  {
+   "f": "Qual o foco da discricionariedade do delegado: instaurar ou conduzir?",
+   "v": "Conduzir as investigações. Havendo elementos para a ação pública incondicionada, o IP deve ser instaurado."
+  },
+  {
+   "f": "Atestado de antecedentes pode mencionar IP instaurado contra o requerente?",
+   "v": "Não (art. 20, parágrafo único)."
+  },
+  {
+   "f": "A Receita Federal pode investigar qualquer crime?",
+   "v": "Não. Só ilícitos diretamente ligados à relação tributária e aduaneira; fora disso, os elementos são nulos (STJ)."
+  },
+  {
+   "f": "Sigilo do IP: interno ou externo?",
+   "v": "Externo: protege a investigação perante o público e a imprensa."
+  },
+  {
+   "f": "Por que o IP é inquisitivo?",
+   "v": "Por ser pré-processual: não há acusação nem partes; a autoridade conduz e não vigoram contraditório e ampla defesa plenos."
+  },
+  {
+   "f": "A autoridade pode alterar a ordem das diligências do art. 6º?",
+   "v": "Sim. O art. 6º é roteiro e não ordem rígida; há discricionariedade na condução."
+  },
+  {
+   "f": "A que característica se liga o prazo do IP para conclusão?",
+   "v": "Temporariedade: o IP tem prazo para conclusão (art. 10), assunto de outro tópico."
+  },
+  {
+   "f": "Diferença entre oficioso e oficial.",
+   "v": "Oficioso: instaurado de ofício (ação pública incondicionada). Oficial: conduzido por órgão do Estado, mesmo na ação privada."
+  },
+  {
+   "f": "Uma questão fala em “IP indispensável para a denúncia”. Certo ou errado?",
+   "v": "Errado. O IP é dispensável."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em crime de roubo noticiado apenas pela imprensa, o delegado de polícia instaurou inquérito de ofício. Essa conduta é manifestação da característica da oficiosidade, aplicável aos crimes de ação penal pública incondicionada.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Nos crimes de ação pública incondicionada, o IP é instaurado de ofício (CPP, art. 5º, I), sem provocação. A notícia pela imprensa configura notitia criminis de cognição imediata."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Convencido de que o fato investigado era atípico, o delegado, por despacho fundamentado, determinou o arquivamento do inquérito. A medida foi regular, pois a discricionariedade da autoridade policial alcança o arquivamento.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Art. 17 do CPP: a autoridade policial não pode mandar arquivar autos de inquérito (indisponibilidade). A discricionariedade refere-se à condução das diligências, não ao arquivamento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O advogado de investigado em inquérito por furto pediu cópia dos depoimentos já juntados aos autos, e o delegado negou o acesso alegando sigilo do inquérito. A negativa é válida, porque o sigilo do IP é oponível também ao defensor.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A SV 14 garante ao defensor acesso amplo aos elementos já documentados. O sigilo é externo e só alcança diligências em curso e não documentadas."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O defensor do investigado não tem direito de acessar o conteúdo de uma interceptação telefônica ainda em andamento no inquérito, pois a ciência prévia poderia frustrar a investigação.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A SV 14 abrange elementos já documentados. Diligências em curso, cuja ciência possa prejudicar a investigação, podem ser mantidas em sigilo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O inquérito policial é dispensável: se o titular da ação penal já dispuser de elementos suficientes, pode oferecer a denúncia sem que tenha havido investigação policial prévia.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O IP é dispensável. O art. 39, § 5º, do CPP e o art. 12 mostram que o inquérito só acompanha a denúncia quando servir de base."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos crimes de ação penal privada, o inquérito policial é conduzido pelo próprio ofendido ou por seu advogado, o que decorre do fato de a titularidade da ação ser particular.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Pela oficialidade, o IP é sempre conduzido pela polícia judiciária, mesmo na ação privada; o ofendido apenas requer a instauração (art. 5º, § 5º)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O delegado de polícia pode indeferir, de forma fundamentada, diligência requerida pelo indiciado, exceto quando se tratar de exame de corpo de delito em infração que deixou vestígios.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 14 do CPP deixa a diligência à discricionariedade da autoridade. Os arts. 158 e 184 excetuam o exame de corpo de delito, que é obrigatório quando há vestígios."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Por se tratar de lesão corporal leve praticada no âmbito doméstico contra a mulher, cuja pena máxima é inferior a dois anos, deve ser lavrado termo circunstanciado de ocorrência, e não instaurado inquérito.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A Lei 9.099/95 não se aplica à violência doméstica e familiar contra a mulher (Lei 11.340, art. 41); por isso não há TCO e deve-se instaurar o inquérito."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Com base apenas na confissão feita pelo acusado na delegacia, sem produção de prova em juízo, o juiz pode condená-lo, já que a confissão extrajudicial é prova oficial produzida pela polícia.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 155 do CPP veda a condenação fundada exclusivamente em elementos informativos do inquérito, salvo provas cautelares, não repetíveis e antecipadas."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O Ministério Público pode promover, por autoridade própria, investigações de natureza penal, respeitados os direitos do investigado e a reserva de jurisdição, sem que isso o torne presidente do inquérito policial.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Tema 184 do STF (RE 593.727). O inquérito policial permanece presidido pela autoridade policial."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A Polícia Militar, por exercer polícia ostensiva, integra a polícia judiciária e pode presidir inquérito policial para apurar crimes comuns ocorridos em sua área de atuação.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Polícia judiciária é a Polícia Civil e a Federal. A PM faz polícia administrativa ostensiva, voltada à prevenção."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A irregularidade praticada na fase do inquérito policial não gera, por si só, a nulidade da ação penal posterior, uma vez que o IP é peça meramente informativa.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Entendimento pacífico do STF e do STJ. O vício pode apenas enfraquecer o valor do elemento colhido."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Como regra, o inquérito policial pode ser oral, desde que o delegado certifique ao final o conteúdo dos atos praticados, dispensada a rubrica.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Art. 9º do CPP: as peças são reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade. O IP é procedimento escrito."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Mesmo quando o sigilo foi decretado de forma específica sobre peças do inquérito, o advogado do investigado só poderá examiná-las se apresentar procuração.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 7º, § 10, do Estatuto da OAB: nos autos sujeitos a sigilo, o advogado deve apresentar procuração. Sem sigilo decretado, o acesso independe de procuração (art. 7º, XIV)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a natureza e as características do inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) É fase do processo penal e, por isso, os vícios nele ocorridos anulam a ação penal.",
+    "B) É procedimento administrativo, pré-processual e informativo, e as irregularidades nele ocorridas não anulam a ação penal.",
+    "C) É indispensável ao oferecimento da denúncia em qualquer caso.",
+    "D) É presidido pelo Ministério Público ou pelo juiz.",
+    "E) Submete-se plenamente ao contraditório e à ampla defesa."
+   ],
+   "gabarito": "B",
+   "comentario": "O IP é procedimento administrativo, pré-processual e informativo; vício dele não anula a ação (A errada). É dispensável (C), presidido pela autoridade policial (D) e inquisitivo, sem contraditório pleno (E)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "O delegado de polícia, após esgotar as diligências sem identificar a autoria, conclui pela ausência de justa causa. Nesse caso, de acordo com o CPP:",
+   "alternativas": [
+    "A) pode determinar o arquivamento dos autos, por discricionariedade.",
+    "B) não pode mandar arquivar o inquérito, devendo relatar e remeter os autos ao titular da ação.",
+    "C) pode arquivar, desde que o ofendido concorde.",
+    "D) pode arquivar, desde que fundamente por escrito.",
+    "E) deve aguardar a prescrição para arquivar."
+   ],
+   "gabarito": "B",
+   "comentario": "Art. 17: a autoridade policial não pode mandar arquivar autos de inquérito (indisponibilidade). A, C e D contrariam o artigo; E inventa regra inexistente."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "O advogado de investigado em inquérito policial foi impedido de ter acesso aos depoimentos já juntados aos autos. De acordo com a Súmula Vinculante 14 do STF:",
+   "alternativas": [
+    "A) agiu corretamente a autoridade, pois o inquérito é sigiloso em relação ao defensor.",
+    "B) a negativa só seria possível com autorização judicial.",
+    "C) a negativa é ilegal quanto aos elementos já documentados, embora possam ser sonegadas diligências em curso.",
+    "D) o advogado só tem acesso após o oferecimento da denúncia.",
+    "E) o acesso depende sempre de procuração com poderes especiais."
+   ],
+   "gabarito": "C",
+   "comentario": "SV 14: acesso amplo ao que já está documentado. Diligências em andamento e não documentadas podem permanecer sigilosas. A, B e D são falsas; E contraria o art. 7º, XIV, do Estatuto da OAB."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Considerando as características do inquérito policial, a afirmação de que “o delegado instaura o inquérito de ofício nos crimes de ação pública incondicionada” refere-se à:",
+   "alternativas": [
+    "A) discricionariedade.",
+    "B) oficialidade.",
+    "C) oficiosidade.",
+    "D) dispensabilidade.",
+    "E) indisponibilidade."
+   ],
+   "gabarito": "C",
+   "comentario": "A oficiosidade é a instauração de ofício, nos crimes de ação pública incondicionada. A oficialidade (B) diz respeito ao órgão estatal que conduz o IP, e a discricionariedade (A) à condução das diligências."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação aos limites à realização de diligências no inquérito policial, é correto afirmar que:",
+   "alternativas": [
+    "A) o ofendido e o indiciado podem requerer diligências, mas a autoridade as realiza ou não a seu juízo, salvo o exame de corpo de delito nas infrações que deixam vestígios.",
+    "B) o delegado é obrigado a realizar toda diligência requerida pelo indiciado.",
+    "C) o delegado pode dispensar o exame de corpo de delito se houver confissão.",
+    "D) apenas o ofendido pode requerer diligências.",
+    "E) o indeferimento de diligência dispensa fundamentação."
+   ],
+   "gabarito": "A",
+   "comentario": "Art. 14 e arts. 158 e 184 do CPP. B e D contrariam o art. 14; C, o art. 158 (a confissão não supre o corpo de delito); E, o dever de fundamentar."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto à infração de menor potencial ofensivo e ao inquérito policial, assinale a correta.",
+   "alternativas": [
+    "A) Em toda infração com pena máxima de até 2 anos instaura-se obrigatoriamente inquérito.",
+    "B) Nas contravenções penais e nos crimes com pena máxima de até 2 anos, em regra lavra-se TCO; na violência doméstica contra a mulher não se aplica a Lei 9.099.",
+    "C) O TCO é peça de natureza judicial.",
+    "D) O TCO dispensa a identificação do autor do fato.",
+    "E) A Lei Maria da Penha permite TCO em lesão corporal leve."
+   ],
+   "gabarito": "B",
+   "comentario": "Lei 9.099/95, art. 61, e Lei 11.340, art. 41. O TCO é peça informativa policial, não judicial (C). A, D e E são falsas."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "A respeito do valor probatório do inquérito policial, assinale a correta.",
+   "alternativas": [
+    "A) O juiz pode fundamentar a condenação exclusivamente nos elementos do inquérito.",
+    "B) O IP tem valor de prova plena por ter sido produzido por autoridade pública.",
+    "C) Não se admite uso dos elementos do IP em nenhuma hipótese.",
+    "D) O juiz não pode fundamentar a condenação exclusivamente nos elementos informativos do IP, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+    "E) A confissão policial é suficiente se corroborada pelo MP."
+   ],
+   "gabarito": "D",
+   "comentario": "Art. 155 do CPP. A e B ignoram o art. 155; C é exagero (os elementos servem como reforço e as provas cautelares, não repetíveis e antecipadas valem); E contraria a exigência de prova em contraditório."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre quem pode investigar, segundo o STF (Tema 184), assinale a correta.",
+   "alternativas": [
+    "A) Somente a polícia judiciária pode investigar infrações penais.",
+    "B) O MP pode promover investigações penais por autoridade própria, observados os direitos do investigado, mas não preside o inquérito policial.",
+    "C) O MP preside o inquérito policial em todos os crimes de ação pública.",
+    "D) O MP só investiga com autorização judicial prévia.",
+    "E) A investigação pelo MP é vedada pela Constituição."
+   ],
+   "gabarito": "B",
+   "comentario": "RE 593.727. A, D e E são falsas; C confunde investigação própria do MP com a presidência do IP, que é da autoridade policial."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "A respeito do sigilo no inquérito policial, é correto afirmar que:",
+   "alternativas": [
+    "A) o sigilo impede o acesso do advogado ao que já foi documentado.",
+    "B) o sigilo é absoluto e atinge o ofendido, o indiciado e seus advogados.",
+    "C) o sigilo do art. 20 é necessário à elucidação do fato ou exigido pelo interesse da sociedade e, em regra, não impede o acesso do defensor ao que já foi documentado.",
+    "D) é permitido ao delegado informar à imprensa todos os detalhes das investigações.",
+    "E) o sigilo cessa com a instauração do inquérito."
+   ],
+   "gabarito": "C",
+   "comentario": "Art. 20 do CPP e SV 14. A e B contrariam a SV 14; D e E contrariam o sigilo externo, que protege a investigação."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "VUNESP",
+   "ano": "2023",
+   "cargo": "TJ-RJ (questão adaptada)",
+   "tipo": "ce",
+   "enunciado": "O princípio do contraditório e da ampla defesa não se aplicam à fase de investigação preliminar, na qual vigora a inquisitividade e o sigilo absoluto, imposto, inclusive, ao advogado do indiciado.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O sigilo do IP não é absoluto: a SV 14 e o Estatuto da OAB garantem ao defensor acesso aos elementos já documentados. Só diligências em curso podem ser mantidas em segredo. O contraditório pleno de fato não incide no inquérito, mas a assertiva exagera no sigilo."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2023",
+   "cargo": "TJ-RJ (questão adaptada)",
+   "tipo": "ce",
+   "enunciado": "O inquérito policial é instrumento indispensável para a dedução da ação penal, sendo a investigação prerrogativa exclusiva da polícia judiciária.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O IP é dispensável: o MP pode denunciar com outros elementos. Além disso, a investigação não é exclusiva da polícia judiciária (o MP pode investigar, por exemplo). As duas partes da assertiva estão erradas."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2023",
+   "cargo": "MPE-PB (questão adaptada)",
+   "tipo": "ce",
+   "enunciado": "O órgão do Ministério Público nunca poderá dispensar o inquérito policial, ainda que tenham sido, com a representação, oferecidos elementos que eventualmente o habilitasse a promover a ação penal.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 39, § 5º, do CPP permite ao MP dispensar o inquérito quando a representação vem com elementos suficientes para a ação penal. Dizer que nunca pode dispensar contraria a regra de dispensabilidade."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2021",
+   "cargo": "DPE-RJ (questão adaptada)",
+   "tipo": "ce",
+   "enunciado": "O desarquivamento do inquérito policial exige notícia de prova nova.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Pela Súmula 524 do STF e pelo art. 18 do CPP, arquivado o inquérito por falta de base, a investigação só pode ser retomada com notícia de provas novas. A afirmativa descreve exatamente essa regra."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2016",
+   "cargo": "Defensor Público DPE-BA (questão adaptada)",
+   "tipo": "ce",
+   "enunciado": "Tendo em vista o caráter administrativo do inquérito policial, o indiciado não poderá requerer perícias complexas durante a tramitação do expediente investigatório.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O caráter administrativo do IP não impede o indiciado de requerer diligências, inclusive perícias, nos termos do art. 14 do CPP; o que ocorre é que a autoridade as realiza ou não a seu juízo, indeferindo por decisão fundamentada. Não há vedação por ser perícia complexa."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2020",
+   "cargo": "Delegado PC-RN",
+   "tipo": "me",
+   "enunciado": "No curso de inquérito policial, a autoridade policial indiciou Napoleão pela prática do crime de homicídio qualificado, em que pese os elementos de informação colhidos demonstrassem de maneira clara que o investigado agiu em legítima defesa. Visando combater tal decisão e buscar o “trancamento” do inquérito policial, o advogado de Napoleão poderá:",
+   "alternativas": [
+    "A) interpor recurso para o chefe de polícia;",
+    "B) impetrar habeas corpus, sendo competente para julgamento um juiz de 1º grau;",
+    "C) impetrar habeas corpus, sendo competente para julgamento o Tribunal de Justiça respectivo;",
+    "D) interpor recurso em sentido estrito, sendo competente para julgamento um juiz de 1º grau;",
+    "E) impetrar habeas corpus para análise pelo chefe de polícia."
+   ],
+   "gabarito": "B",
+   "comentario": "O indiciamento ou a instauração sem justa causa podem ser combatidos por habeas corpus, que no caso do investigado em IP é de competência do juiz de primeiro grau; não há recurso para o chefe de polícia contra isso e não cabe RESE. A atipicidade ou excludente evidente permite o trancamento."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2008",
+   "cargo": "Procurador Pref. São Paulo/SP",
+   "tipo": "me",
+   "enunciado": "O inquérito policial",
+   "alternativas": [
+    "A) tem rito próprio.",
+    "B) interrompe o prazo para o oferecimento da queixa nos crimes de ação privada.",
+    "C) é passível de trancamento por meio de habeas corpus quando o fato investigado for atípico.",
+    "D) obedece ao contraditório.",
+    "E) é indispensável para a propositura da ação penal."
+   ],
+   "gabarito": "C",
+   "comentario": "O IP é peça de natureza administrativa e, por isso, pode ser trancado por habeas corpus quando o fato é atípico. Não obedece ao contraditório pleno (D) e não é indispensável (E); também não interrompe o prazo decadencial da queixa (B)."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2017",
+   "cargo": "Oficial de Polícia Civil PC-AP",
+   "tipo": "me",
+   "enunciado": "No âmbito do inquérito policial, incumbe à autoridade policial",
+   "alternativas": [
+    "A) arquivar o inquérito policial.",
+    "B) assegurar o sigilo necessário à elucidação do fato.",
+    "C) decretar a prisão preventiva.",
+    "D) presidir a audiência de custódia.",
+    "E) oferecer a denúncia."
+   ],
+   "gabarito": "B",
+   "comentario": "Cabe à autoridade policial assegurar o sigilo necessário à elucidação do fato (art. 20). Não arquiva o inquérito (art. 17), não decreta prisão preventiva, não preside audiência de custódia e não oferece denúncia."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2010",
+   "cargo": "Assessor Jurídico TJ-PI",
+   "tipo": "me",
+   "enunciado": "Segundo o estabelecido no Código de Processo Penal, no curso do inquérito policial,",
+   "alternativas": [
+    "A) por se tratar de peça informativa, não é permitido ao indiciado requerer diligência.",
+    "B) o ofendido não poderá requerer diligência, muito embora possa solicitar a instauração de inquérito policial.",
+    "C) o ofendido e o indiciado poderão requerer diligência.",
+    "D) o indiciado não poderá requerer diligência, medida reservada apenas para o ofendido.",
+    "E) somente o ofendido habilitado como assistente do Ministério Público poderá requerer diligência."
+   ],
+   "gabarito": "C",
+   "comentario": "Art. 14 do CPP: o ofendido e o indiciado podem requerer qualquer diligência, a juízo da autoridade. As demais alternativas criam vedações que o CPP não prevê."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2022",
+   "cargo": "Papiloscopista POLITEC-AP",
+   "tipo": "me",
+   "enunciado": "Arnaldo, indiciado pelo crime de roubo em procedimento conduzido pela polícia judiciária, confessou o crime em sede policial. Em juízo, embora nenhuma prova para a condenação tenha sido produzida pelo Ministério Público, o juiz resolveu condenar Arnaldo, com base estritamente na confissão produzida no inquérito. Nesse caso, é correto afirmar que",
+   "alternativas": [
+    "A) agiu corretamente o magistrado, diante da confissão prestada por Arnaldo.",
+    "B) a confissão só tem validade quando realizada em juízo.",
+    "C) a confissão deveria ser confrontada com outras provas produzidas no inquérito.",
+    "D) a confissão não possui validade em nenhuma hipótese.",
+    "E) a confissão em sede policial é válida; no entanto, somente poderá ensejar a condenação se corroborada com outros elementos de prova produzidos sob o crivo do contraditório."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 155 impede a condenação fundada exclusivamente em elementos colhidos no inquérito. A confissão policial é elemento informativo e só vale se confirmada por provas em contraditório judicial."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2020",
+   "cargo": "Escrivão PC-RN",
+   "tipo": "me",
+   "enunciado": "O inquérito policial é procedimento administrativo que possui características próprias destacadas pela doutrina e pela jurisprudência. Com relação ao tema, analise as afirmativas a seguir. I. Pode ser instaurado de ofício ou a requerimento, tanto nos crimes de ação pública quanto nos de ação privada, mas o oferecimento da ação penal dependerá da vontade da vítima nesse último caso. II. Contra a decisão que indefere o seu requerimento de abertura, cabe recurso ao Poder Judiciário. III. Pode ser requerida sua abertura, ainda que não seja possível identificar o autor do fato naquele momento. Está correto somente o que se afirma em:",
+   "alternativas": [
+    "A) II;",
+    "B) III;",
+    "C) I e II;",
+    "D) I e III;",
+    "E) II e III."
+   ],
+   "gabarito": "B",
+   "comentario": "Item III correto: o IP pode ser requerido ainda que não se saiba quem é o autor (art. 5º, § 1º, b, fala em individualização “sempre que possível”). O item I erra ao dizer que na ação privada o IP é de ofício; item II erra porque o recurso do art. 5º, § 2º, é para o chefe de Polícia, não para o Judiciário."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2008",
+   "cargo": "Juiz Substituto TJ-MS",
+   "tipo": "me",
+   "enunciado": "Relativamente ao inquérito policial, é correto afirmar que:",
+   "alternativas": [
+    "A) a autoridade assegurará no inquérito o sigilo necessário à elucidação do fato, aplicando, porém, em todas as suas manifestações, os princípios do contraditório e da ampla defesa.",
+    "B) a autoridade policial poderá mandar arquivar autos de inquérito por falta de base para a denúncia.",
+    "C) o inquérito deverá terminar no prazo de 30 dias, se o indiciado estiver preso, ou no prazo de 60 dias, quando estiver solto.",
+    "D) o inquérito policial não acompanhará a denúncia ou queixa quando servir de base a uma ou outra.",
+    "E) o indiciado poderá requerer à autoridade policial a realização de qualquer diligência."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 14 permite ao indiciado requerer diligências. As demais estão erradas: o IP é sigiloso e não aplica contraditório pleno (A); o delegado não arquiva (B); prazos de 10 e 30 dias (C); e o IP acompanha a denúncia quando serve de base (D)."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2018",
+   "cargo": "Procurador Legislativo CL-DF",
+   "tipo": "me",
+   "enunciado": "Sobre o inquérito policial, está de acordo com a legislação processual penal vigente e a jurisprudência dos Tribunais Superiores o que se afirma em:",
+   "alternativas": [
+    "A) É peça indispensável para que o Ministério Público ofereça denúncia em crimes praticados por particular contra a administração pública.",
+    "B) É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados nos autos, digam respeito ao exercício do direito de defesa.",
+    "C) Será concluído, em caso de investigação acerca de tráfico de drogas, no prazo de 45 (quarenta e cinco) dias, se o indiciado estiver preso, e de noventa dias, quando solto.",
+    "D) A autoridade policial, convencida da ausência de indícios suficientes de autoria, poderá mandar arquivar os autos de inquérito policial.",
+    "E) Em razão do princípio da divisibilidade da ação penal pública incondicionada, admite-se o arquivamento implícito de inquérito policial."
+   ],
+   "gabarito": "B",
+   "comentario": "A SV 14 é o que o item B reproduz. A erra ao dizer que o IP é indispensável; C aponta prazos de drogas que não são esses (30 e 90 dias, duplicáveis); D contraria o art. 17; E, o STF não aceita arquivamento implícito."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2013",
+   "cargo": "Promotor MP-ES",
+   "tipo": "me",
+   "enunciado": "Considerando o teor da Súmula vinculante n.º 14 do Supremo Tribunal Federal, no que diz respeito ao sigilo do inquérito policial, é correto afirmar que a autoridade policial.",
+   "alternativas": [
+    "A) não poderá, em hipótese alguma, negar vista ao advogado, com procuração com poderes específicos, dos dados probatórios formalmente anexados nos autos.",
+    "B) não poderá negar vista dos autos de inquérito policial ao advogado, entretanto a extração de cópias reprográficas fica vedada.",
+    "C) poderá negar vista dos autos ao advogado caso os ele mentos de prova do procedimento investigatório sejam sigilosos para a defesa.",
+    "D) poderá negar vista dos autos ao advogado caso haja no procedimento investigatório quebra de sigilo bancário ou degravação de conversas decorrentes de interceptação telefônica.",
+    "E) poderá negar vista dos autos ao advogado sempre que entender pertinente para o bom andamento das investigações."
+   ],
+   "gabarito": "A",
+   "comentario": "Segundo a SV 14, a autoridade não pode negar ao advogado vista dos elementos já documentados; ela pode, porém, negar o acesso a diligências em curso. O item A reproduz essa regra."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2024",
+   "cargo": "Procurador Pref. Lins/SP",
+   "tipo": "me",
+   "enunciado": "De acordo com o art. 17 do CPP, a autoridade policial não poderá mandar arquivar autos de inquérito,",
+   "alternativas": [
+    "A) salvo se a prova produzida demonstrar que o acusado é inimputável.",
+    "B) salvo se a prova produzida demonstrar que o fato foi praticado em legítima defesa.",
+    "C) salvo se a prova produzida demonstrar que o fato foi praticado em estado de necessidade",
+    "D) em nenhuma hipótese."
+   ],
+   "gabarito": "D",
+   "comentario": "Art. 17 do CPP não traz exceção: nem diante de excludente de ilicitude ou de culpabilidade a autoridade policial pode arquivar. Pode relatar sugerindo o arquivamento, mas quem decide é o MP."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 4º",
+   "x": "Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função."
+  },
+  {
+   "a": "Art. 5º",
+   "x": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\n§ 1º O requerimento a que se refere o nº II conterá sempre que possível:\na) a narração do fato, com todas as circunstâncias;\nb) a individualização do indiciado ou seus sinais característicos e as razões de convicção ou de presunção de ser ele o autor da infração, ou os motivos de impossibilidade de o fazer;\nc) a nomeação das testemunhas, com indicação de sua profissão e residência.\n§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.\n§ 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito.\n§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.\n§ 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la."
+  },
+  {
+   "a": "Art. 6º",
+   "x": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\nV - ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII, deste Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;\nVI - proceder a reconhecimento de pessoas e coisas e a acareações;\nVII - determinar, se for caso, que se proceda a exame de corpo de delito e a quaisquer outras perícias;\nVIII - ordenar a identificação do indiciado pelo processo datiloscópico, se possível, e fazer juntar aos autos sua folha de antecedentes;\nIX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter.\nX - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa."
+  },
+  {
+   "a": "Art. 7º",
+   "x": "Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública."
+  },
+  {
+   "a": "Art. 8º",
+   "x": "Art. 8º Havendo prisão em flagrante, será observado o disposto no Capítulo II do Título IX deste Livro."
+  },
+  {
+   "a": "Art. 9º",
+   "x": "Art. 9º Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade."
+  },
+  {
+   "a": "Art. 10",
+   "x": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+  },
+  {
+   "a": "Art. 11",
+   "x": "Art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito."
+  },
+  {
+   "a": "Art. 12",
+   "x": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+  },
+  {
+   "a": "Art. 13",
+   "x": "Art. 13. Incumbirá ainda à autoridade policial:\nI - fornecer às autoridades judiciárias as informações necessárias à instrução e julgamento dos processos;\nII - realizar as diligências requisitadas pelo juiz ou pelo Ministério Público;\nIII - cumprir os mandados de prisão expedidos pelas autoridades judiciárias;\nIV - representar acerca da prisão preventiva."
+  },
+  {
+   "a": "Art. 13-A",
+   "x": "Art. 13-A. Nos crimes previstos nos arts. 148, 149 e 149-A, no § 3º do art. 158 e no art. 159 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e no art. 239 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), o membro do Ministério Público ou o delegado de polícia poderá requisitar, de quaisquer órgãos do poder público ou de empresas da iniciativa privada, dados e informações cadastrais da vítima ou de suspeitos.\nParágrafo único. A requisição, que será atendida no prazo de 24 (vinte e quatro) horas, conterá:\nI - o nome da autoridade requisitante;\nII - o número do inquérito policial; e\nIII - a identificação da unidade de polícia judiciária responsável pela investigação."
+  },
+  {
+   "a": "Art. 13-B",
+   "x": "Art. 13-B. Se necessário à prevenção e à repressão dos crimes relacionados ao tráfico de pessoas, o membro do Ministério Público ou o delegado de polícia poderão requisitar, mediante autorização judicial, às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso.\n§ 1º Para os efeitos deste artigo, sinal significa posicionamento da estação de cobertura, setorização e intensidade de radiofrequência.\n§ 2º Na hipótese de que trata o caput, o sinal:\nI - não permitirá acesso ao conteúdo da comunicação de qualquer natureza, que dependerá de autorização judicial, conforme disposto em lei;\nII - deverá ser fornecido pela prestadora de telefonia móvel celular por período não superior a 30 (trinta) dias, renovável por uma única vez, por igual período;\nIII - para períodos superiores àquele de que trata o inciso II, será necessária a apresentação de ordem judicial.\n§ 3º Na hipótese prevista neste artigo, o inquérito policial deverá ser instaurado no prazo máximo de 72 (setenta e duas) horas, contado do registro da respectiva ocorrência policial.\n§ 4º Não havendo manifestação judicial no prazo de 12 (doze) horas, a autoridade competente requisitará às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso, com imediata comunicação ao juiz."
+  },
+  {
+   "a": "Art. 14",
+   "x": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade."
+  },
+  {
+   "a": "Art. 14-A",
+   "x": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem."
+  },
+  {
+   "a": "Art. 15",
+   "x": "Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial."
+  },
+  {
+   "a": "Art. 16",
+   "x": "Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+  },
+  {
+   "a": "Art. 17",
+   "x": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "a": "Art. 18",
+   "x": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia."
+  },
+  {
+   "a": "Art. 19",
+   "x": "Art. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado."
+  },
+  {
+   "a": "Art. 20",
+   "x": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nParágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes."
+  },
+  {
+   "a": "Art. 21",
+   "x": "Art. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)"
+  },
+  {
+   "a": "Art. 22",
+   "x": "Art. 22. No Distrito Federal e nas comarcas em que houver mais de uma circunscrição policial, a autoridade com exercício em uma delas poderá, nos inquéritos a que esteja procedendo, ordenar diligências em circunscrição de outra, independentemente de precatórias ou requisições, e bem assim providenciará, até que compareça a autoridade competente, sobre qualquer fato que ocorra em sua presença, noutra circunscrição."
+  },
+  {
+   "a": "Art. 23",
+   "x": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado."
+  },
+  {
+   "a": "Art. 28",
+   "x": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial."
+  },
+  {
+   "a": "Art. 39",
+   "x": "Art. 39. O direito de representação poderá ser exercido, pessoalmente ou por procurador com poderes especiais, mediante declaração, escrita ou oral, feita ao juiz, ao órgão do Ministério Público, ou à autoridade policial.\n§ 1º A representação feita oralmente ou por escrito, sem assinatura devidamente autenticada do ofendido, de seu representante legal ou procurador, será reduzida a termo, perante o juiz ou autoridade policial, presente o órgão do Ministério Público, quando a este houver sido dirigida.\n§ 2º A representação conterá todas as informações que possam servir à apuração do fato e da autoria.\n§ 3º Oferecida ou reduzida a termo a representação, a autoridade policial procederá a inquérito, ou, não sendo competente, remetê-lo-á à autoridade que o for.\n§ 4º A representação, quando feita ao juiz ou perante este reduzida a termo, será remetida à autoridade policial para que esta proceda a inquérito.\n§ 5º O órgão do Ministério Público dispensará o inquérito, se com a representação forem oferecidos elementos que o habilitem a promover a ação penal, e, neste caso, oferecerá a denúncia no prazo de quinze dias."
+  },
+  {
+   "a": "Art. 155",
+   "x": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.\nParágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil."
+  },
+  {
+   "a": "Art. 158",
+   "x": "Art. 158. Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.\nParágrafo único. Dar-se-á prioridade à realização do exame de corpo de delito quando se tratar de crime que envolva:\nI - violência doméstica e familiar contra mulher;\nII - violência contra criança, adolescente, idoso ou pessoa com deficiência."
+  },
+  {
+   "a": "Art. 184",
+   "x": "Art. 184. Salvo o caso de exame de corpo de delito, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade."
+  }
+ ]
+}

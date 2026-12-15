@@ -1,0 +1,815 @@
+{
+  "id": "a05",
+  "titulo": "Agentes públicos, cargos, empregos e funções",
+  "resumo": [
+    {
+      "titulo": "A. Espécies de agentes públicos",
+      "texto": [
+        "Agentes públicos são as pessoas que prestam serviço ao Estado. Dividem-se em **agentes políticos** (chefes do Executivo, parlamentares, ministros e secretários; para parte da doutrina, magistrados e membros do MP), **agentes administrativos** (servidores estatutários, empregados públicos e temporários), **particulares em colaboração** (jurados, mesários, concessionários, notários) e **militares**.",
+        "Jurado e mesário são agentes públicos, embora não ocupem cargo nem emprego. Para fins penais, o conceito de funcionário público é ainda mais amplo: abrange quem exerce função pública, ainda que transitoriamente e sem remuneração (CP, art. 327)."
+      ],
+      "lei": "CP, art. 327 (conceito penal de funcionário público; confira o texto oficial antes de citar).",
+      "itens": [
+        "Agentes [[políticos]]: chefes do Executivo, parlamentares, ministros e secretários.",
+        "Particulares em colaboração: [[jurados e mesários]], concessionários e notários.",
+        "Para fins penais, funcionário público é conceito [[amplo]] (CP, art. 327).",
+        "Jurado e mesário são agentes públicos, mesmo sem ocupar [[cargo]]."
+      ],
+      "exemplo": "Mesário, sem cargo e sem remuneração, pode responder por crime funcional como funcionário público, nos termos do conceito penal amplo.",
+      "juris": [],
+      "atencao": "A banca costuma afirmar que quem não tem cargo ou remuneração não é agente público. Essa afirmativa está errada."
+    },
+    {
+      "titulo": "B. Cargo, emprego e função",
+      "texto": [
+        "**Cargo** é o conjunto de atribuições criado por lei, com regime estatutário e provimento, em regra, por concurso. **Emprego** é o vínculo celetista, regido pela CLT. **Função** é a atribuição exercida sem cargo nem emprego, como a função de confiança e a exercida por temporários.",
+        "A EC 19/1998 acabou com a exigência do regime jurídico único. Uma cautelar do STF na ADI 2.135 (2007) havia suspendido a mudança, mas, no julgamento de mérito (6/11/2024), o STF, por maioria, declarou válida a EC 19/1998, com eficácia ex nunc e sem permitir a mudança de regime dos servidores atuais. Confira a lei de cada ente (em PE, o estatuto é a Lei 6.123/1968), porque o regime depende de lei local."
+      ],
+      "lei": "Sem dispositivo literal neste resumo.",
+      "itens": [
+        "Cargo: atribuições criadas por [[lei]], em regime estatutário.",
+        "Emprego: vínculo [[celetista]].",
+        "Função: atribuição [[sem cargo nem emprego]], como a do temporário.",
+        "Carreiras típicas de Estado (polícia, fisco, diplomacia) permanecem [[estatutárias]]."
+      ],
+      "exemplo": "Delegado de polícia ocupa cargo de regime estatutário. Servidor temporário, contratado para necessidade excepcional, exerce função.",
+      "juris": [],
+      "atencao": "Temporário não ocupa cargo nem emprego: exerce função. Antes de responder sobre regime de vínculo em PE, confira o Estatuto do Servidor (Lei 6.123/1968)."
+    },
+    {
+      "titulo": "C. Contratação temporária (CF, art. 37, IX)",
+      "texto": [
+        "A Constituição permite a contratação por tempo determinado para atender a **necessidade temporária de excepcional interesse público**, nos casos que a lei estabelecer.",
+        "A regra não autoriza preencher atividades permanentes e ordinárias. Contratar temporários, sucessivamente por dez anos, para funções permanentes de escola é inválido, porque a necessidade não é temporária."
+      ],
+      "lei": "CF, art. 37, IX.",
+      "itens": [
+        "Necessidade [[temporária]] e de [[excepcional interesse público]].",
+        "A contratação temporária não serve para atividade [[permanente e ordinária]].",
+        "Temporário exerce [[função]], e não cargo."
+      ],
+      "exemplo": "Município contrata temporários, sucessivamente por dez anos, para funções permanentes de escola: inválido, pelo art. 37, IX.",
+      "juris": [],
+      "atencao": "A banca troca 'temporária' por 'permanente' ou 'excepcional' por 'ordinária'. Leia o enunciado com atenção a esses termos."
+    },
+    {
+      "titulo": "D. Provimento originário e derivado",
+      "texto": [
+        "Provimento é o ato que coloca alguém em cargo. A **nomeação** é o provimento originário. Pelo modelo federal da Lei 8.112/1990, as formas derivadas são **promoção, readaptação, reversão, aproveitamento, reintegração e recondução** (art. 8º). Confira o rol do estatuto de PE.",
+        "**Ascensão** e **transferência** deixaram de existir. A Súmula Vinculante 43 declara inconstitucional qualquer provimento que permita ingressar em outra carreira sem concurso."
+      ],
+      "lei": "Lei 8.112/1990, art. 8º (modelo federal).",
+      "itens": [
+        "Provimento originário: [[nomeação]].",
+        "Formas derivadas: promoção, readaptação, reversão, aproveitamento, reintegração e [[recondução]].",
+        "Ascensão e transferência foram [[extintas]] (SV 43).",
+        "A [[reversão]] é o retorno do aposentado."
+      ],
+      "exemplo": "Servidor aposentado por invalidez que recupera a capacidade volta ao serviço por reversão.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 43: é inconstitucional toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público, em cargo que não integra a carreira na qual anteriormente investido.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Reintegração não é recondução. A primeira devolve o demitido; a segunda devolve quem perdeu a vaga ou foi inabilitado."
+    },
+    {
+      "titulo": "E. Posse, exercício, estabilidade e disponibilidade",
+      "texto": [
+        "Após a nomeação, o servidor tem **30 dias** da publicação do ato para tomar posse, sob pena de o ato de provimento ficar sem efeito. Depois da posse, tem **15 dias** para entrar em exercício; sem exercício, ocorre a exoneração (Lei 8.112, arts. 13, §§ 1º e 6º, e 15, §1º, modelo federal).",
+        "O servidor nomeado em concurso para cargo efetivo torna-se estável após **3 anos** de efetivo exercício e avaliação especial de desempenho (CF, art. 41). Se o cargo for extinto, o estável fica em **disponibilidade**, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento."
+      ],
+      "lei": "CF, art. 41, caput e §§ 2º e 3º; Lei 8.112/1990, arts. 13 e 15 (modelo federal).",
+      "itens": [
+        "Posse: [[30 dias]] da publicação do ato.",
+        "Exercício: [[15 dias]] da posse.",
+        "Estabilidade: [[3 anos]] de efetivo exercício e avaliação especial de desempenho.",
+        "Cargo do estável extinto: [[disponibilidade]] com remuneração proporcional."
+      ],
+      "exemplo": "Nomeado que não toma posse em 30 dias da publicação: o ato de provimento fica sem efeito.",
+      "juris": [],
+      "atencao": "Os prazos são os da Lei 8.112 (modelo). Confira os prazos do estatuto de PE antes de responder."
+    },
+    {
+      "titulo": "F. Reintegração × recondução",
+      "texto": [
+        "**Reintegração** é a volta do estável demitido, quando a demissão é invalidada por sentença judicial. O ocupante da vaga, se estável, é **reconduzido** ao cargo de origem, sem direito a indenização, ou aproveitado, ou posto em disponibilidade (CF, art. 41, §2º).",
+        "**Recondução** é também a volta do estável ao cargo anterior quando ele foi inabilitado no estágio probatório de outro cargo, ou quando o ocupante da vaga do reintegrado retorna ao cargo de origem."
+      ],
+      "lei": "CF, art. 41, §2º.",
+      "itens": [
+        "Reintegração: volta do estável [[demitido]], com demissão invalidada por sentença.",
+        "Recondução: volta ao cargo anterior por [[inabilitação em estágio]] de outro cargo.",
+        "O ocupante da vaga do reintegrado é [[reconduzido]] ao cargo de origem.",
+        "Reintegração e recondução são formas de [[provimento derivado]]."
+      ],
+      "exemplo": "Servidor demitido que vence ação com demissão anulada volta por reintegração. Quem ocupava sua vaga volta ao cargo de origem por recondução.",
+      "juris": [],
+      "atencao": "Pegadinha: confundir quem volta com quem sai da vaga. O ocupante reconduzido não recebe indenização."
+    },
+    {
+      "titulo": "G. Vacância, exoneração e demissão",
+      "texto": [
+        "Vacância é a perda do cargo, por exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável ou falecimento.",
+        "**Exoneração** não é punição: pode ser a pedido, de ofício por não aprovação no estágio, ou por não entrar em exercício. **Demissão** é sanção, aplicada depois de processo disciplinar."
+      ],
+      "lei": "Lei 8.112/1990, arts. 13 e 15 (modelo federal).",
+      "itens": [
+        "Exoneração [[não é punição]].",
+        "Demissão é [[sanção]] aplicada após processo disciplinar.",
+        "A vacância inclui [[falecimento]], aposentadoria e promoção.",
+        "Exoneração por não entrar em exercício é ato de [[ofício]] ou a pedido."
+      ],
+      "exemplo": "Servidor exonerado a pedido: vacância sem caráter punitivo. Servidor demitido após PAD: sanção.",
+      "juris": [],
+      "atencao": "Não dê caráter punitivo à exoneração. A pegadinha é justamente essa."
+    },
+    {
+      "titulo": "H. Acumulação remunerada de cargos",
+      "texto": [
+        "A CF (art. 37, XVI) veda a acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários e observado o teto remuneratório: a) dois cargos de professor; b) um cargo de professor com outro de qualquer natureza; c) dois cargos ou empregos privativos de profissionais da saúde, com profissões regulamentadas.",
+        "A alínea b teve nova redação dada pela EC 138/2025 (promulgada em 19/12/2025): antes, só era permitido professor com outro cargo técnico ou científico; agora, o outro cargo pode ser de qualquer natureza. Provas anteriores a dez/2025 e materiais antigos ainda trazem a redação antiga. Confira o texto no Planalto/DOU de 22/12/2025."
+      ],
+      "lei": "CF, art. 37, XVI, b (redação da EC 138/2025): a de um cargo de professor com outro de qualquer natureza.",
+      "itens": [
+        "Dois cargos de [[professor]] são acumuláveis.",
+        "Professor com outro cargo de [[qualquer natureza]] é acumulável (EC 138/2025; antes, só técnico ou científico).",
+        "Dois cargos de [[profissionais da saúde]] são acumuláveis.",
+        "Sempre com [[compatibilidade de horários]] e respeito ao teto."
+      ],
+      "exemplo": "Professor que acumula dois cargos de professor, com horários compatíveis e dentro do teto: acumulação admitida.",
+      "juris": [],
+      "atencao": "Questões antigas dizem que professor só acumula com cargo técnico ou científico. Desde a EC 138/2025 vale 'cargo de qualquer natureza' na alínea b; a compatibilidade de horários e o teto continuam exigidos."
+    },
+    {
+      "titulo": "I. PAD e prescrição disciplinar",
+      "texto": [
+        "O processo administrativo disciplinar deve ser concluído em **60 dias**, contados da publicação do ato que constitui a comissão, prorrogáveis por igual período quando as circunstâncias exigirem (Lei 8.112, art. 152). A sindicância tem prazo próprio, que deve ser conferido no estatuto de PE.",
+        "A ação disciplinar prescreve em **5 anos** para infrações puníveis com demissão, em **2 anos** para suspensão e em **180 dias** para advertência, contados da data em que o fato se tornou conhecido (art. 142). Se a infração também for crime, aplicam-se os prazos da lei penal (art. 142, §2º)."
+      ],
+      "lei": "Lei 8.112/1990, arts. 142 e 152 (modelo federal).",
+      "itens": [
+        "PAD: [[60 dias]], prorrogáveis por igual período.",
+        "Demissão: prescrição de [[5 anos]].",
+        "Suspensão: [[2 anos]]; advertência: [[180 dias]].",
+        "O prazo corre do [[conhecimento do fato]]; se houver crime, vale o prazo penal."
+      ],
+      "exemplo": "Chefia toma conhecimento de falta punível com advertência em 1º de março: o prazo prescricional é de 180 dias a partir daí.",
+      "juris": [],
+      "atencao": "A regra de 60 dias é da Lei 8.112. Confira o prazo do PAD e da sindicância no estatuto de PE."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Cargo × emprego × função",
+      "cor": "azul",
+      "linhas": [
+        "Cargo: atribuições criadas por [[lei]], regime estatutário",
+        "Emprego: vínculo [[celetista]]",
+        "Função: atribuição [[sem cargo nem emprego]]",
+        "Temporário: exerce [[função]]"
+      ],
+      "caiEmProva": "Temporário é sempre função, nunca cargo."
+    },
+    {
+      "titulo": "Espécies de agentes públicos",
+      "cor": "verde",
+      "linhas": [
+        "Políticos: chefes do Executivo, parlamentares, ministros e secretários",
+        "Administrativos: servidores estatutários, empregados e temporários",
+        "Particulares em colaboração: [[jurados, mesários]], concessionários e notários",
+        "Militares"
+      ],
+      "caiEmProva": "Jurado e mesário são agentes públicos."
+    },
+    {
+      "titulo": "Provimento originário × derivado",
+      "cor": "roxo",
+      "linhas": [
+        "Originário: [[nomeação]]",
+        "Derivado: promoção, readaptação, reversão, aproveitamento",
+        "Derivado: [[reintegração]] e [[recondução]]",
+        "Extintos: [[ascensão e transferência]] (SV 43)"
+      ],
+      "caiEmProva": "Ascensão e transferência não existem mais."
+    },
+    {
+      "titulo": "Reintegração × recondução",
+      "cor": "vermelho",
+      "linhas": [
+        "Reintegração: volta o [[demitido]], com demissão invalidada",
+        "Recondução: volta ao cargo anterior, por inabilitação ou por perda da vaga",
+        "Ocupante da vaga do reintegrado: é [[reconduzido]]",
+        "Cargo do estável extinto: [[disponibilidade]]"
+      ],
+      "caiEmProva": "Reintegra quem foi demitido; reconduz quem perdeu a vaga."
+    },
+    {
+      "titulo": "Prazos de posse e exercício",
+      "cor": "laranja",
+      "linhas": [
+        "Posse: [[30 dias]] da publicação",
+        "Sem posse: ato de provimento [[sem efeito]]",
+        "Exercício: [[15 dias]] da posse",
+        "Sem exercício: [[exoneração]]",
+        "Estabilidade: [[3 anos]] de efetivo exercício e avaliação"
+      ],
+      "caiEmProva": "Posse em 30 dias; exercício em 15 dias."
+    },
+    {
+      "titulo": "Prescrição disciplinar (Lei 8.112)",
+      "cor": "azul",
+      "linhas": [
+        "Demissão, cassação e destituição: [[5 anos]]",
+        "Suspensão: [[2 anos]]",
+        "Advertência: [[180 dias]]",
+        "Conta-se do [[conhecimento]] do fato",
+        "Se for crime: [[prazo penal]]"
+      ],
+      "caiEmProva": "Cinco, dois e 180 dias."
+    },
+    {
+      "titulo": "Exoneração × demissão",
+      "cor": "verde",
+      "linhas": [
+        "Exoneração: [[vacância]], a pedido ou de ofício",
+        "Exoneração: [[não é punição]]",
+        "Demissão: [[sanção]]",
+        "Demissão: após [[processo disciplinar]]"
+      ],
+      "caiEmProva": "Exoneração não é pena; demissão é."
+    },
+    {
+      "titulo": "Acumulação remunerada (CF, art. 37, XVI)",
+      "cor": "laranja",
+      "linhas": [
+        "Dois cargos de [[professor]]",
+        "Professor com outro cargo de [[qualquer natureza]] (EC 138/2025)",
+        "Dois cargos de [[saúde]]",
+        "Sempre com [[compatibilidade de horários]] e teto",
+        "Alínea b alterada pela EC 138/2025"
+      ],
+      "caiEmProva": "Fora dessas hipóteses, não há acumulação."
+    },
+    {
+      "titulo": "PAD e sindicância",
+      "cor": "roxo",
+      "linhas": [
+        "PAD: [[60 dias]], prorrogáveis por igual período",
+        "Prazo do PAD conta da publicação do ato que constitui a comissão",
+        "Sindicância: confira o prazo no estatuto de PE"
+      ],
+      "caiEmProva": "Prazo do PAD é de 60 dias, na Lei 8.112 (modelo)."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Contratação temporária (CF, art. 37, IX)",
+      "banca": "Cebraspe",
+      "como": "A banca apresenta contratação permanente disfarçada de temporária. A necessidade precisa ser temporária e excepcional."
+    },
+    {
+      "ponto": "Cargo, emprego e função",
+      "banca": "Cebraspe",
+      "como": "Cargo é estatutário e criado por lei; emprego é celetista; função é sem cargo nem emprego. Temporário exerce função."
+    },
+    {
+      "ponto": "Particulares em colaboração",
+      "banca": "Cebraspe",
+      "como": "A afirmativa de que jurado e mesário não são agentes públicos é erro clássico."
+    },
+    {
+      "ponto": "Provimento derivado e SV 43",
+      "banca": "Cebraspe",
+      "como": "A banca diz que ascensão e transferência continuam válidas. A SV 43 proíbe esse provimento sem concurso."
+    },
+    {
+      "ponto": "Posse (30 dias) e exercício (15 dias)",
+      "banca": "Cebraspe",
+      "como": "Os números são cobrados em alternativas com prazos trocados. Memorize 30 e 15 e a consequência de cada um."
+    },
+    {
+      "ponto": "Estabilidade e avaliação de desempenho",
+      "banca": "Cebraspe",
+      "como": "São 3 anos de efetivo exercício, com avaliação especial. A banca usa 2 ou 5 anos como distratores."
+    },
+    {
+      "ponto": "Reintegração × recondução",
+      "banca": "Cebraspe",
+      "como": "Reintegração devolve o demitido com demissão invalidada; recondução devolve quem perdeu a vaga. A banca troca os dois."
+    },
+    {
+      "ponto": "Disponibilidade do estável",
+      "banca": "Cebraspe",
+      "como": "Cargo extinto: disponibilidade com remuneração proporcional, até o aproveitamento. A demissão não é a consequência."
+    },
+    {
+      "ponto": "Exoneração × demissão",
+      "banca": "Cebraspe",
+      "como": "Exoneração é vacância, sem caráter punitivo. Demissão é sanção. A banca inverte os dois em uma mesma afirmativa."
+    },
+    {
+      "ponto": "Prescrição disciplinar (Lei 8.112)",
+      "banca": "Cebraspe",
+      "como": "Demissão 5 anos; suspensão 2 anos; advertência 180 dias, contados do conhecimento do fato. Se for crime, prazo penal."
+    },
+    {
+      "ponto": "PAD: prazo e prorrogação",
+      "banca": "Cebraspe",
+      "como": "60 dias, prorrogáveis por igual período. A banca altera o número para 90 ou 120 dias."
+    },
+    {
+      "ponto": "Acumulação remunerada (CF, art. 37, XVI)",
+      "banca": "Cebraspe",
+      "como": "Hipóteses taxativas, com compatibilidade de horários e teto. Desde a EC 138/2025, professor acumula com cargo de qualquer natureza."
+    },
+    {
+      "ponto": "Estatuto estadual x Lei 8.112",
+      "banca": "Cebraspe",
+      "como": "Em PE valem os estatutos estaduais. A Lei 8.112 é modelo didático. A banca pode cobrar a regra local."
+    },
+    {
+      "ponto": "Conceito penal de funcionário público (CP, art. 327)",
+      "banca": "Cebraspe",
+      "como": "É conceito amplo, que inclui quem exerce função pública, ainda que transitoriamente e sem remuneração."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quem são os agentes políticos?",
+      "v": "Chefes do Executivo, parlamentares, ministros e secretários; para parte da doutrina, magistrados e membros do MP."
+    },
+    {
+      "f": "Jurado e mesário são agentes públicos?",
+      "v": "Sim, como particulares em colaboração, mesmo sem cargo nem emprego."
+    },
+    {
+      "f": "Conceito penal de funcionário público",
+      "v": "Amplo: inclui quem exerce função pública, ainda que transitoriamente e sem remuneração (CP, art. 327)."
+    },
+    {
+      "f": "Cargo é o quê?",
+      "v": "Conjunto de atribuições criado por lei, em regime estatutário."
+    },
+    {
+      "f": "Emprego é o quê?",
+      "v": "Vínculo celetista."
+    },
+    {
+      "f": "Função é o quê?",
+      "v": "Atribuição exercida sem cargo nem emprego, como a de confiança ou a do temporário."
+    },
+    {
+      "f": "O temporário ocupa cargo ou emprego?",
+      "v": "Não. Exerce função."
+    },
+    {
+      "f": "Necessidade do art. 37, IX, da CF",
+      "v": "Temporária e de excepcional interesse público."
+    },
+    {
+      "f": "A contratação temporária serve a atividade permanente?",
+      "v": "Não. Não pode atender atividade permanente e ordinária."
+    },
+    {
+      "f": "Provimento originário",
+      "v": "Nomeação."
+    },
+    {
+      "f": "Formas de provimento derivado (Lei 8.112, modelo)",
+      "v": "Promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
+    },
+    {
+      "f": "Ascensão e transferência",
+      "v": "Extintas. A SV 43 veda provimento em outra carreira sem concurso."
+    },
+    {
+      "f": "Reversão",
+      "v": "Retorno do aposentado ao serviço."
+    },
+    {
+      "f": "Reintegração",
+      "v": "Volta do estável demitido, quando a demissão é invalidada por sentença."
+    },
+    {
+      "f": "Recondução",
+      "v": "Volta ao cargo anterior de quem perdeu a vaga ou foi inabilitado no estágio de outro cargo."
+    },
+    {
+      "f": "Quem ocupa a vaga do reintegrado?",
+      "v": "Se estável, é reconduzido ao cargo de origem, sem indenização."
+    },
+    {
+      "f": "Prazo de posse (modelo federal)",
+      "v": "30 dias da publicação do ato. Sem posse, o ato fica sem efeito."
+    },
+    {
+      "f": "Prazo de exercício (modelo federal)",
+      "v": "15 dias da posse. Sem exercício, exoneração."
+    },
+    {
+      "f": "Estabilidade do servidor efetivo",
+      "v": "3 anos de efetivo exercício, com avaliação especial de desempenho (CF, art. 41)."
+    },
+    {
+      "f": "Cargo do estável foi extinto. O que acontece?",
+      "v": "Disponibilidade, com remuneração proporcional, até o aproveitamento."
+    },
+    {
+      "f": "Exoneração é punição?",
+      "v": "Não. É vacância. Demissão é sanção."
+    },
+    {
+      "f": "Vacância inclui quais hipóteses?",
+      "v": "Exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento."
+    },
+    {
+      "f": "PAD: prazo de conclusão (Lei 8.112)",
+      "v": "60 dias, prorrogáveis por igual período."
+    },
+    {
+      "f": "Prescrição disciplinar: demissão",
+      "v": "5 anos, contados do conhecimento do fato."
+    },
+    {
+      "f": "Prescrição disciplinar: suspensão",
+      "v": "2 anos."
+    },
+    {
+      "f": "Prescrição disciplinar: advertência",
+      "v": "180 dias."
+    },
+    {
+      "f": "Se a infração disciplinar também é crime",
+      "v": "Aplicam-se os prazos da lei penal (Lei 8.112, art. 142, §2º)."
+    },
+    {
+      "f": "Acumulação de dois cargos de professor",
+      "v": "Permitida, com compatibilidade de horários e respeito ao teto (CF, art. 37, XVI)."
+    },
+    {
+      "f": "Acumulação de cargos de saúde",
+      "v": "Permitida em dois cargos de profissionais da saúde, com compatibilidade de horários."
+    },
+    {
+      "f": "Acumulação: professor com outro cargo",
+      "v": "Permitida, e desde a EC 138/2025 o outro cargo pode ser de qualquer natureza (antes: técnico ou científico)."
+    },
+    {
+      "f": "Agentes públicos: regime das carreiras típicas de Estado",
+      "v": "Estatutário (polícia, fisco, diplomacia)."
+    },
+    {
+      "f": "Em PE, qual norma prevalece para servidores?",
+      "v": "O estatuto estadual. A Lei 8.112 é apenas modelo didático."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quanto aos agentes públicos e à contratação temporária, considere os itens a seguir. I - Os temporários exercem função, sem ocupar cargo nem emprego. II - A contratação temporária pode ser usada para atividades permanentes e ordinárias, desde que haja interesse público. III - Jurados e mesários são agentes públicos, na categoria de particulares em colaboração. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certo.",
+        "B) Apenas I e III estão certos.",
+        "C) Apenas II e III estão certos.",
+        "D) I, II e III estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e III estão certos. O item II está errado, pois o art. 37, IX, exige necessidade temporária e excepcional, e não admite atividade permanente e ordinária. A alternativa B reúne os dois itens certos; as demais incluem o II ou negam o I e o III."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor nomeado para cargo efetivo deve observar os prazos de posse e de exercício previstos na Lei 8.112/1990, tomado como modelo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Posse em 15 dias da publicação do ato e exercício em 30 dias da posse.",
+        "B) Posse em 30 dias da publicação do ato e exercício em 30 dias da posse.",
+        "C) Posse em 60 dias da publicação do ato e exercício em 15 dias da posse.",
+        "D) Posse em 30 dias da publicação do ato e exercício em 15 dias da posse.",
+        "E) Posse em 90 dias da publicação do ato e exercício em 60 dias da posse."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 13, §1º, fixa a posse em 30 dias da publicação do ato, e o art. 15, §1º, fixa o exercício em 15 dias da posse. Apenas a alternativa D reproduz esses prazos. As demais trocam os números."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor estável foi demitido, e sentença judicial invalidou a demissão. O cargo está ocupado por outro servidor, que é estável. Assinale a opção correta conforme o art. 41, §2º, da CF.",
+      "alternativas": [
+        "A) O servidor demitido volta por reintegração, e o ocupante da vaga é reconduzido ao cargo de origem, sem direito a indenização.",
+        "B) O servidor demitido volta por recondução, e o ocupante da vaga é reintegrado.",
+        "C) O servidor demitido volta por reversão, e o ocupante da vaga é exonerado.",
+        "D) O servidor demitido volta por aproveitamento, com indenização ao ocupante da vaga.",
+        "E) O servidor demitido volta por promoção, sem alteração do ocupante da vaga."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 41, §2º, prevê a reintegração do demitido e a recondução do ocupante da vaga ao cargo de origem, sem direito a indenização. As demais alternativas trocam as formas de provimento ou atribuem indenização que a Constituição afasta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da prescrição disciplinar e do PAD, segundo a Lei 8.112/1990, considere os itens. I - A infração punível com demissão prescreve em 5 anos. II - A infração punível com suspensão prescreve em 2 anos. III - O prazo do PAD é de 120 dias, sem possibilidade de prorrogação. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certo.",
+        "B) Apenas III está certo.",
+        "C) Apenas I e II estão certos.",
+        "D) Apenas I e III estão certos.",
+        "E) I, II e III estão certos."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos, conforme o art. 142, I e II. O item III está errado, porque o art. 152 fixa 60 dias, prorrogáveis por igual período. Por isso a alternativa C."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito de exoneração e demissão, segundo a Lei 8.112/1990.",
+      "alternativas": [
+        "A) A exoneração é sanção aplicada após processo disciplinar.",
+        "B) A demissão é forma de vacância sem caráter punitivo.",
+        "C) A exoneração a pedido é penalidade disciplinar.",
+        "D) A exoneração de ofício por não entrar em exercício é punição.",
+        "E) A demissão é sanção, enquanto a exoneração não tem caráter punitivo."
+      ],
+      "gabarito": "E",
+      "comentario": "A demissão é sanção disciplinar, e a exoneração é forma de vacância, sem caráter punitivo. As alternativas A, B, C e D invertem ou confundem esses conceitos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor estável ocupa cargo efetivo, e o cargo foi extinto. Assinale a opção correta conforme o art. 41, §3º, da CF.",
+      "alternativas": [
+        "A) Fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
+        "B) É demitido automaticamente, sem direito a qualquer remuneração.",
+        "C) É exonerado com indenização integral de três meses de remuneração.",
+        "D) Permanece no cargo extinto até a aposentadoria, com remuneração integral.",
+        "E) É reintegrado ao cargo anterior, com remuneração integral."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 41, §3º, prevê a disponibilidade com remuneração proporcional até o adequado aproveitamento em outro cargo. As demais alternativas criam consequências que a Constituição não prevê."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a regra de acumulação remunerada de cargos prevista no art. 37, XVI, da CF. Assinale a opção correta.",
+      "alternativas": [
+        "A) É permitida a acumulação de dois cargos de técnico administrativo.",
+        "B) É permitida a acumulação de dois cargos de professor, desde que haja compatibilidade de horários.",
+        "C) É permitida a acumulação de um cargo de médico com um cargo de engenheiro.",
+        "D) É permitida a acumulação de dois cargos de professor, ainda que sem compatibilidade de horários.",
+        "E) É permitida a acumulação de quaisquer dois cargos, mesmo sem compatibilidade de horários."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 37, XVI, admite a acumulação de dois cargos de professor, sempre com compatibilidade de horários e respeito ao teto. A alternativa B reproduz essa regra. As demais admitem hipóteses fora do texto constitucional ou dispensam a compatibilidade de horários."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito dos agentes públicos.",
+      "alternativas": [
+        "A) Jurado e mesário são agentes públicos, na categoria de particulares em colaboração.",
+        "B) Jurado não é agente público, por não ter vínculo com a Administração.",
+        "C) Agentes políticos são apenas os servidores estatutários.",
+        "D) Militares não são agentes públicos.",
+        "E) Temporários ocupam cargo efetivo."
+      ],
+      "gabarito": "A",
+      "comentario": "Jurados e mesários são particulares em colaboração com o Estado, e por isso são agentes públicos. A B nega essa condição sem fundamento. A C e a E confundem categorias: agentes políticos não são servidores estatutários, e temporários exercem função. A D está errada, porque militares integram a categoria de agentes públicos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto a cargo, emprego e função.",
+      "alternativas": [
+        "A) Emprego público é regido por estatuto e criado por lei.",
+        "B) Cargo é o conjunto de atribuições criado por lei, com regime estatutário.",
+        "C) Função é sempre um cargo em comissão.",
+        "D) Emprego não admite regime celetista.",
+        "E) Cargo é regido pela CLT."
+      ],
+      "gabarito": "B",
+      "comentario": "Cargo é criado por lei e tem regime estatutário. Emprego é vínculo celetista, e não estatutário, o que torna falsa a alternativa A. Função é atribuição sem cargo nem emprego, e não se confunde com cargo em comissão. A D e a E invertem os regimes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um município contrata, por necessidade temporária de excepcional interesse público, um profissional para uma campanha de vacinação de três meses. Assinale a opção correta conforme o art. 37, IX, da CF.",
+      "alternativas": [
+        "A) A contratação é inválida, pois só concurso admite servidor.",
+        "B) A contratação é válida somente se houver concurso público.",
+        "C) A contratação é válida, pois atende à necessidade temporária e excepcional.",
+        "D) A contratação é inválida, pois a campanha é de interesse coletivo.",
+        "E) A contratação é válida apenas se o profissional for estatutário."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 37, IX, admite contratação por tempo determinado para necessidade temporária de excepcional interesse público, e a campanha de três meses atende a esse requisito. As alternativas A, B e E exigem concurso ou regime que a regra excepciona. A D confunde interesse coletivo com caráter permanente, que não é o caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto às formas de provimento.",
+      "alternativas": [
+        "A) Ascensão é forma atual de provimento derivado.",
+        "B) Transferência é forma válida de provimento derivado, desde que prevista em lei estadual.",
+        "C) Nomeação é provimento derivado.",
+        "D) Reversão é o retorno do aposentado ao serviço público, forma de provimento derivado.",
+        "E) Readaptação é forma de provimento originário."
+      ],
+      "gabarito": "D",
+      "comentario": "A reversão é forma derivada de provimento e corresponde ao retorno do aposentado. A ascensão e a transferência foram extintas (SV 43), o que torna erradas A e B. A nomeação é o provimento originário (C), e a readaptação é derivada (E)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das formas de provimento derivado.",
+      "alternativas": [
+        "A) Recondução é forma de provimento originário.",
+        "B) Reintegração ocorre quando o estável é aprovado em outro concurso.",
+        "C) Reversão é o retorno do servidor demitido após sentença.",
+        "D) Readaptação é forma de provimento originário, por se tratar de nomeação.",
+        "E) Aproveitamento é o retorno do servidor que estava em disponibilidade ao cargo."
+      ],
+      "gabarito": "E",
+      "comentario": "Aproveitamento é a volta do servidor em disponibilidade a um cargo. A recondução é derivada, e não originária (A). A reintegração decorre de demissão invalidada, e não de novo concurso (B). A reversão é o retorno do aposentado (C), e a readaptação é derivada (D)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Segundo a CF, art. 41, o servidor nomeado para cargo efetivo por concurso torna-se estável após:",
+      "alternativas": [
+        "A) 3 anos de efetivo exercício, com avaliação especial de desempenho.",
+        "B) 2 anos de efetivo exercício.",
+        "C) 5 anos de efetivo exercício.",
+        "D) 1 ano de estágio probatório, sem avaliação.",
+        "E) 4 anos de efetivo exercício."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 41 da CF exige 3 anos de efetivo exercício, com avaliação especial de desempenho. Os demais prazos não correspondem ao texto constitucional, e a dispensa de avaliação na alternativa D também está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor é nomeado por ato publicado em 2 de janeiro e não toma posse até 2 de fevereiro do mesmo ano. Considerando o modelo da Lei 8.112/1990, assinale a opção correta.",
+      "alternativas": [
+        "A) O ato permanece válido, pois a posse pode ocorrer a qualquer tempo.",
+        "B) O ato de provimento fica sem efeito, pois a posse não ocorreu no prazo de 30 dias da publicação.",
+        "C) Ocorre exoneração automática após 90 dias.",
+        "D) A posse pode ser feita por procuração, sem prazo.",
+        "E) O prazo de posse é de 60 dias, contados da posse."
+      ],
+      "gabarito": "B",
+      "comentario": "A posse deve ocorrer em 30 dias da publicação do ato (art. 13, §1º). Sem posse, o ato de provimento fica sem efeito (art. 13, §6º). A alternativa A nega o prazo, e a C fala de exoneração, que não é a consequência prevista. As alternativas D e E inventam regras inexistentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito de vacância, exoneração e demissão.",
+      "alternativas": [
+        "A) A exoneração é sempre penalidade disciplinar.",
+        "B) A demissão não é sanção, mas forma de vacância.",
+        "C) A exoneração de ofício, por não entrar em exercício, não tem caráter punitivo.",
+        "D) A exoneração só ocorre a pedido do servidor.",
+        "E) A demissão pode ser aplicada sem processo disciplinar."
+      ],
+      "gabarito": "C",
+      "comentario": "A exoneração de ofício por não entrar em exercício é vacância, e não sanção. As alternativas A e B invertem os conceitos, pois a demissão é sanção e a exoneração não é penalidade. A D restringe indevidamente a exoneração, que pode ser de ofício. A E nega a exigência de processo disciplinar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma infração punível com advertência prescreve em:",
+      "alternativas": [
+        "A) 5 anos.",
+        "B) 2 anos.",
+        "C) 60 dias.",
+        "D) 180 dias, contados do conhecimento do fato.",
+        "E) 1 ano, contado da prática."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 142, III, da Lei 8.112 fixa 180 dias para a advertência, contados do conhecimento do fato (§1º). Os demais prazos correspondem a outras hipóteses: 5 anos para demissão, 2 anos para suspensão e 60 dias é o prazo do PAD, e não de prescrição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto ao processo administrativo disciplinar (PAD), segundo a Lei 8.112/1990.",
+      "alternativas": [
+        "A) O PAD tem prazo de 120 dias, sem possibilidade de prorrogação.",
+        "B) O PAD tem prazo de 30 dias, prorrogável.",
+        "C) O prazo do PAD não pode ser prorrogado em nenhuma hipótese.",
+        "D) O PAD deve ser concluído em 60 dias, contados da publicação do ato que constitui a comissão, admitida prorrogação por igual prazo.",
+        "E) O prazo do PAD é de 90 dias, contados da instauração."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 152 fixa 60 dias, contados da publicação do ato que constitui a comissão, prorrogáveis por igual prazo. A alternativa B não corresponde ao prazo do PAD, e as demais alteram o número ou a forma de contagem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da acumulação remunerada de cargos.",
+      "alternativas": [
+        "A) Dois cargos de técnico administrativo são acumuláveis.",
+        "B) Dois cargos de professor são acumuláveis apenas sem compatibilidade de horários.",
+        "C) Professor e médico, em cargos quaisquer, são acumuláveis sem limite de teto.",
+        "D) Dois cargos de engenheiro são acumuláveis em qualquer hipótese.",
+        "E) Dois cargos de profissionais da saúde são acumuláveis, com compatibilidade de horários e respeito ao teto."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 37, XVI, admite a acumulação de dois cargos de profissionais da saúde, sempre com compatibilidade de horários e respeito ao teto. As alternativas A e D admitem hipóteses fora do texto constitucional; a B inverte a exigência de compatibilidade; a C dispensa o teto, que é requisito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "O retorno de servidor que estava em disponibilidade ao cargo, com seu adequado aproveitamento, chama-se:",
+      "alternativas": [
+        "A) reversão.",
+        "B) aproveitamento.",
+        "C) reintegração.",
+        "D) recondução.",
+        "E) readaptação."
+      ],
+      "gabarito": "B",
+      "comentario": "O aproveitamento é a forma de provimento que recoloca o servidor em disponibilidade em um cargo. A reversão é o retorno do aposentado (A). A reintegração decorre de demissão invalidada (C), e a recondução é o retorno ao cargo de origem (D). A readaptação (E) é a adequação do servidor a outro cargo por limitação de saúde."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor temporário, contratado para atender a necessidade excepcional, exerce:",
+      "alternativas": [
+        "A) cargo em comissão.",
+        "B) emprego público.",
+        "C) função.",
+        "D) cargo efetivo.",
+        "E) cargo vitalício."
+      ],
+      "gabarito": "C",
+      "comentario": "O temporário não ocupa cargo nem emprego: exerce função, conforme o art. 37, IX, e a classificação dos agentes. As alternativas A, D e E são espécies de cargo, e a B é o vínculo celetista, que não é o do temporário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto aos agentes políticos.",
+      "alternativas": [
+        "A) Vereador é agente administrativo estatutário.",
+        "B) Militar é agente político.",
+        "C) Secretário de Estado é agente administrativo.",
+        "D) Secretário de Estado integra a categoria de agente político.",
+        "E) Notário é agente político."
+      ],
+      "gabarito": "D",
+      "comentario": "Os secretários estão entre os agentes políticos, ao lado de chefes do Executivo, parlamentares e ministros. A alternativa A classifica o vereador de forma errada, pois ele é agente político. A B, a C e a E atribuem a categoria a quem não se enquadra nela: militares são agentes públicos e notários são particulares em colaboração."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para fins penais, o Código Penal considera funcionário público:",
+      "alternativas": [
+        "A) apenas o servidor estatutário efetivo.",
+        "B) apenas quem ocupa cargo de provimento efetivo.",
+        "C) somente quem recebe remuneração do Estado.",
+        "D) apenas o empregado de empresa privada.",
+        "E) quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 327 do CP adota conceito amplo: abrange quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração. As demais alternativas restringem o conceito, e a D inclui quem não exerce função pública."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "CF, art. 37, IX",
+      "x": "a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público;"
+    },
+    {
+      "a": "CF, art. 41, caput",
+      "x": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público."
+    },
+    {
+      "a": "CF, art. 41, §§ 2º e 3º",
+      "x": "§ 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.\n§ 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo."
+    },
+    {
+      "a": "Lei 8.112/1990, art. 8º (modelo federal)",
+      "x": "São formas de provimento de cargo público: I - nomeação; II - promoção; (...) V - readaptação; VI - reversão; VII - aproveitamento; VIII - reintegração; IX - recondução."
+    },
+    {
+      "a": "Lei 8.112/1990, art. 13, §§ 1º e 6º (modelo federal)",
+      "x": "§ 1º A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento. (...) § 6º Será tornado sem efeito o ato de provimento se a posse não ocorrer no prazo previsto no § 1º deste artigo."
+    },
+    {
+      "a": "Lei 8.112/1990, art. 15, §1º (modelo federal)",
+      "x": "É de quinze dias o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse."
+    },
+    {
+      "a": "Lei 8.112/1990, art. 142, I a III e §§ 1º e 2º (modelo federal)",
+      "x": "A ação disciplinar prescreverá: I - em 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; II - em 2 (dois) anos, quanto à suspensão; III - em 180 (cento e oitenta) dias, quanto à advertência.\n§ 1º O prazo de prescrição começa a correr da data em que o fato se tornou conhecido.\n§ 2º Os prazos de prescrição previstos na lei penal aplicam-se às infrações disciplinares capituladas também como crime."
+    },
+    {
+      "a": "Lei 8.112/1990, art. 152 (modelo federal)",
+      "x": "O prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias, contados da data de publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo, quando as circunstâncias o exigirem."
+    }
+  ]
+}

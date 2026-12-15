@@ -1,0 +1,695 @@
+{
+  "id": "p1e",
+  "titulo": "Princípio da presunção de inocência",
+  "resumo": [
+    {
+      "titulo": "A. Base constitucional e trânsito em julgado",
+      "texto": [
+        "A presunção de inocência (ou de não culpabilidade) impede tratar como culpado quem ainda não tem condenação definitiva. Ela vale durante todo o processo: a culpa precisa ser provada, não presumida.",
+        "**Trânsito em julgado** é o momento em que a sentença condenatória não pode mais ser alterada por recurso. Antes disso, o acusado não sofre as consequências da condenação."
+      ],
+      "lei": "CF, art. 5º, LVII: ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+      "itens": [
+        "Regra constitucional: [[CF, art. 5º, LVII]].",
+        "Culpado só após [[trânsito em julgado]] de sentença penal condenatória.",
+        "Vale durante todo o processo, [[inclusive]] na sentença."
+      ],
+      "exemplo": "Réu denunciado e ainda sem sentença definitiva não pode sofrer os efeitos de uma condenação, como se já fosse culpado.",
+      "juris": [],
+      "atencao": "Presunção de inocência é princípio constitucional: lei infraconstitucional que a contrarie é inconstitucional."
+    },
+    {
+      "titulo": "B. Regra probatória: ônus da prova e in dubio pro reo",
+      "texto": [
+        "Como **regra de julgamento**, o ônus de provar a culpa cabe à acusação (Ministério Público ou ofendido, na ação privada). O réu não precisa provar a própria inocência.",
+        "Se persiste dúvida razoável sobre autoria ou materialidade na sentença, aplica-se o **in dubio pro reo**: decide-se a favor do acusado."
+      ],
+      "itens": [
+        "O ônus da prova é da [[acusação]].",
+        "Dúvida razoável na sentença: decide-se a favor do [[réu]].",
+        "O acusado não precisa provar [[sua inocência]]."
+      ],
+      "exemplo": "Sem prova suficiente de que o réu disparou a arma, a sentença o absolve.",
+      "juris": [],
+      "atencao": "O in dubio pro reo vale para o mérito da condenação. Nas decisões de admissibilidade a lógica se inverte, como na seção seguinte."
+    },
+    {
+      "titulo": "C. In dubio pro societate: decisões de admissibilidade",
+      "texto": [
+        "Em algumas decisões o juiz decide contra o acusado com base em indícios: no recebimento da denúncia ou queixa, e na pronúncia no Tribunal do Júri, que exige prova da materialidade e indícios suficientes de autoria.",
+        "Essas decisões não impõem condenação. Apenas abrem a fase em que as provas serão produzidas, por isso não ofendem a presunção."
+      ],
+      "lei": "CPP, art. 413, caput: o juiz pronunciará o acusado se convencido da materialidade do fato e da existência de indícios suficientes de autoria ou de participação.",
+      "itens": [
+        "Recebimento da denúncia: [[indícios]] bastam para abrir o processo.",
+        "Pronúncia: [[indícios suficientes]] de autoria e prova da materialidade.",
+        "In dubio pro societate: decisão [[contra o réu]], sem condenação."
+      ],
+      "exemplo": "Pronúncia de réu acusado de homicídio, com indícios de autoria: o júri decidirá depois, com provas produzidas.",
+      "juris": [],
+      "atencao": "Não confunda: no juízo de admissibilidade basta indício; na sentença condenatória a prova precisa ser suficiente para afastar a dúvida."
+    },
+    {
+      "titulo": "D. Regra de tratamento: dimensão interna e externa",
+      "texto": [
+        "A **dimensão interna** exige tratar o acusado como inocente dentro do processo. Por isso o juiz não pode decretar prisão preventiva só porque ele responde a processo, pois isso equivaleria a presumir sua culpa.",
+        "A **dimensão externa** exige que, fora do processo, o simples fato de responder a ação penal não produza efeitos negativos automáticos na vida do acusado."
+      ],
+      "itens": [
+        "Dimensão interna: tratamento como [[inocente]] dentro do processo.",
+        "Dimensão externa: [[processo não gera efeito negativo automático]].",
+        "Prisão preventiva não pode ser decretada [[só pelo processo]]."
+      ],
+      "exemplo": "Candidato a concurso que responde a ação penal sem condenação não pode ser excluído só por isso, sem fundamento próprio.",
+      "juris": [],
+      "atencao": "Sem condenação definitiva, o simples fato de responder a processo não basta para excluir o candidato. Confira o edital e a jurisprudência do concurso."
+    },
+    {
+      "titulo": "E. Prisões cautelares: compatíveis com a presunção",
+      "texto": [
+        "A prisão cautelar, como a preventiva, não é pena e não presume culpa. Ela é válida quando fundamentada na necessidade concreta, como risco à instrução, à aplicação da lei penal ou à ordem pública.",
+        "O que não se admite é usar a prisão cautelar como antecipação da pena. Por isso ela exige fundamentação concreta e só vale enquanto necessária."
+      ],
+      "lei": "CPP, art. 312: a prisão preventiva pode ser decretada para garantir a ordem pública ou econômica, a conveniência da instrução criminal ou a aplicação da lei penal, havendo prova da existência do crime e indício suficiente de autoria.",
+      "itens": [
+        "Prisão cautelar: [[não é pena]].",
+        "Preventiva exige [[necessidade concreta]] (CPP, art. 312).",
+        "Prisão cautelar como [[antecipação de pena]] é vedada."
+      ],
+      "exemplo": "Réu que tenta destruir provas e ameaça testemunhas: prisão preventiva fundamentada, sem violar a presunção.",
+      "juris": [],
+      "atencao": "Prisão preventiva fundamentada não ofende a presunção. Prisão sem fundamento concreto, sim."
+    },
+    {
+      "titulo": "F. Processo em curso: maus antecedentes, regressão e sursis processual",
+      "texto": [
+        "Inquéritos e ações penais em curso não podem ser usados como **maus antecedentes** para agravar a pena-base. O STJ consolidou isso na Súmula 444.",
+        "Na **regressão de regime** (por exemplo, do semiaberto para o fechado), não é preciso trânsito em julgado do fato novo: basta novo crime doloso ou falta grave durante a execução. Na **suspensão condicional do processo**, a prática de novo crime leva à revogação do benefício, sem esperar o trânsito em julgado do crime novo."
+      ],
+      "lei": "LEP, art. 118, I: a pena privativa de liberdade pode ser transferida para regime mais rigoroso quando o condenado praticar fato definido como crime doloso ou falta grave.",
+      "itens": [
+        "Inquérito em curso não agrava a [[pena-base]] (Súmula 444 do STJ).",
+        "Regressão: basta [[novo crime doloso ou falta grave]].",
+        "Sursis processual: novo crime leva à [[revogação]] sem trânsito do crime novo."
+      ],
+      "exemplo": "Condenado no semiaberto que comete falta grave volta ao fechado, mesmo sem condenação pelo fato novo.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 444: é vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A regressão e a revogação do sursis não exigem trânsito do fato novo, mas a Súmula 444 continua valendo para a pena-base."
+    },
+    {
+      "titulo": "G. Execução provisória da pena: a orientação do STF",
+      "texto": [
+        "Por um período o STF admitiu executar a pena após a condenação em segundo grau. Em 2019, ao julgar as ADCs 43, 44 e 54, voltou ao entendimento clássico: sem trânsito em julgado, não há execução provisória de pena criminal.",
+        "Como a presunção de inocência só cede com a condenação definitiva, a execução da pena fica condicionada ao trânsito em julgado, salvo as exceções reconhecidas pelo próprio STF."
+      ],
+      "itens": [
+        "Execução provisória de pena: [[vedada]] pelo STF (ADCs 43, 44 e 54).",
+        "Condenação em segunda instância: [[não basta]] para executar a pena.",
+        "Exceção do júri: ver a seção seguinte (Tema 1068)."
+      ],
+      "exemplo": "Réu condenado em segundo grau, com recurso especial pendente no STJ: em regra, a pena não é executada antes do trânsito.",
+      "juris": [
+        {
+          "t": "STF, ADCs 43, 44 e 54 (2019): é vedada, em regra, a execução provisória de pena criminal antes do trânsito em julgado da condenação.",
+          "fonte": "https://portal.stf.jus.br/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não confunda a regra (vedada) com a exceção do júri, que tem fundamento próprio. Não estenda o Tema 1068 a outras condenações."
+    },
+    {
+      "titulo": "H. Tribunal do Júri: soberania dos veredictos (Tema 1068)",
+      "texto": [
+        "A Lei 13.964/2019 (pacote anticrime) alterou o CPP para permitir a execução provisória de pena igual ou superior a 15 anos. Ao julgar o Tema 1068, o STF deu interpretação conforme à Constituição e afastou esse piso para as condenações do júri.",
+        "A tese fixada diz que a soberania dos veredictos autoriza a execução imediata da condenação imposta pelo corpo de jurados, qualquer que seja o total da pena."
+      ],
+      "lei": "CPP, art. 492, I, e (redação da Lei 13.964/2019): determina a execução provisória de pena privativa de liberdade igual ou superior a 15 anos. O STF afastou esse piso no caso do júri.",
+      "itens": [
+        "Júri: execução imediata [[independentemente da pena]].",
+        "Tema 1068: [[soberania dos veredictos]] como fundamento.",
+        "Pacote anticrime: piso de [[15 anos]] afastado no júri."
+      ],
+      "exemplo": "Condenação pelo Conselho de Sentença a 8 anos: pode ser executada de imediato, sem trânsito em julgado.",
+      "juris": [
+        {
+          "t": "STF, Tema 1068 de repercussão geral: a soberania dos veredictos do Tribunal do Júri autoriza a imediata execução de condenação imposta pelo corpo de jurados, independentemente do total da pena aplicada.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pagina.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Fora do júri, a regra segue: sem trânsito em julgado, não se executa a pena."
+    },
+    {
+      "titulo": "I. Algemas e presunção de inocência",
+      "texto": [
+        "O uso de algemas é exceção. A Súmula Vinculante 11 do STF admite algemas apenas em caso de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita; fora disso, há responsabilidade e possível nulidade.",
+        "Algemas exibem o réu como culpado, o que pode influenciar os jurados no Tribunal do Júri. Por isso o uso indiscriminado pode ofender a presunção de inocência."
+      ],
+      "itens": [
+        "Algemas só em caso de [[resistência ou fundado receio de fuga]].",
+        "A excepcionalidade deve ser [[justificada por escrito]].",
+        "Uso indiscriminado pode ofender a [[presunção de inocência]] no júri."
+      ],
+      "exemplo": "Réu algemado diante do Conselho de Sentença, sem motivo concreto registrado: pode caracterizar violação.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 11: só é lícito o uso de algemas em casos de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita.",
+          "fonte": "https://portal.stf.jus.br/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A Súmula Vinculante 11 fala em justificativa escrita; a ausência dela torna o uso irregular."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Regra de julgamento × regra de tratamento",
+      "cor": "azul",
+      "linhas": [
+        "Julgamento: ônus da prova é da [[acusação]]",
+        "Julgamento: dúvida na sentença favorece o [[réu]]",
+        "Tratamento: acusado é tratado como [[inocente]] dentro e fora do processo"
+      ],
+      "caiEmProva": "Regra de julgamento fala de prova; regra de tratamento fala de conduta do Estado."
+    },
+    {
+      "titulo": "In dubio pro reo × in dubio pro societate",
+      "cor": "verde",
+      "linhas": [
+        "Sentença condenatória: dúvida decide a favor do [[réu]]",
+        "Recebimento da denúncia: [[indícios]] bastam",
+        "Pronúncia: [[indícios suficientes]] de autoria e materialidade",
+        "Decisão contra o réu, sem condenação"
+      ],
+      "caiEmProva": "Pronúncia e recebimento da denúncia são as hipóteses clássicas de in dubio pro societate."
+    },
+    {
+      "titulo": "Dimensões interna e externa",
+      "cor": "roxo",
+      "linhas": [
+        "Interna: não decretar [[preventiva só pelo processo]]",
+        "Externa: [[responder a processo]] não gera efeito negativo automático",
+        "Exemplo: candidato em concurso, sem condenação"
+      ],
+      "caiEmProva": "A pegadinha é dizer que o processo em curso basta para excluir o candidato."
+    },
+    {
+      "titulo": "Prisão cautelar × pena",
+      "cor": "laranja",
+      "linhas": [
+        "Cautelar: [[não é pena]]",
+        "Válida se fundamentada em [[necessidade concreta]]",
+        "Vedada como [[antecipação de pena]]"
+      ],
+      "caiEmProva": "Cautelar fundamentada não ofende a presunção; sem fundamento, ofende."
+    },
+    {
+      "titulo": "Execução da pena: evolução",
+      "cor": "vermelho",
+      "linhas": [
+        "Segunda instância: [[execução permitida]] por período",
+        "ADCs 43, 44 e 54 (2019): [[vedada]] antes do trânsito",
+        "Exceção do júri: Tema 1068, [[execução imediata]]"
+      ],
+      "caiEmProva": "A banca cobra a data e o resultado da mudança de 2019."
+    },
+    {
+      "titulo": "Processo em curso e efeitos",
+      "cor": "azul",
+      "linhas": [
+        "Inquérito em curso: [[não agrava]] pena-base (Súm. 444 STJ)",
+        "Regressão de regime: [[novo crime doloso ou falta grave]]",
+        "Sursis processual: novo crime leva à [[revogação]]"
+      ],
+      "caiEmProva": "Regressão e revogação não exigem trânsito do fato novo; a pena-base exige."
+    },
+    {
+      "titulo": "Tribunal do Júri",
+      "cor": "verde",
+      "linhas": [
+        "Soberania dos veredictos: [[execução imediata]]",
+        "Pacote anticrime: piso de [[15 anos]] afastado",
+        "Independe do [[total da pena]]"
+      ],
+      "caiEmProva": "Tema 1068: a execução no júri independe do total da pena."
+    },
+    {
+      "titulo": "Algemas",
+      "cor": "laranja",
+      "linhas": [
+        "Permitidas: [[resistência ou fundado receio de fuga]]",
+        "Exigem [[justificativa escrita]] (SV 11)",
+        "Uso indiscriminado pode ofender a [[presunção]]"
+      ],
+      "caiEmProva": "A banca cobra a justificativa escrita e a excepcionalidade."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Regra de julgamento e ônus da prova",
+      "banca": "Ambas",
+      "como": "A pegadinha é dizer que o réu deve provar a própria inocência. O ônus é da acusação."
+    },
+    {
+      "ponto": "In dubio pro reo na sentença",
+      "banca": "Cebraspe",
+      "como": "Cobram que a dúvida na sentença condenatória favorece o réu, sem confundir com a pronúncia."
+    },
+    {
+      "ponto": "In dubio pro societate na pronúncia",
+      "banca": "AOCP",
+      "como": "Pronúncia exige indícios suficientes de autoria e prova da materialidade; não exige condenação."
+    },
+    {
+      "ponto": "Dimensão externa da presunção",
+      "banca": "Cebraspe",
+      "como": "Responder a processo não gera exclusão automática de concurso; é preciso fundamento próprio e previsão no edital."
+    },
+    {
+      "ponto": "Prisão preventiva e presunção",
+      "banca": "Ambas",
+      "como": "Preventiva fundamentada não ofende a presunção. Cobram a diferença entre cautelar e pena."
+    },
+    {
+      "ponto": "Súmula 444 do STJ",
+      "banca": "Ambas",
+      "como": "Inquéritos e ações em curso não agravam a pena-base. A súmula trata de inquéritos e ações em curso, não de condenações anteriores."
+    },
+    {
+      "ponto": "Regressão de regime sem trânsito",
+      "banca": "Cebraspe",
+      "como": "Basta falta grave ou novo crime doloso durante a execução (LEP, art. 118, I). Cobram o erro de exigir trânsito."
+    },
+    {
+      "ponto": "Sursis processual e novo crime",
+      "banca": "Ambas",
+      "como": "Novo crime leva à revogação sem trânsito do crime novo, segundo a jurisprudência do STF e do STJ."
+    },
+    {
+      "ponto": "ADCs 43, 44 e 54 (2019)",
+      "banca": "Cebraspe",
+      "como": "Vedam, em regra, a execução provisória de pena antes do trânsito. A pegadinha é citar a orientação de 2016 como vigente."
+    },
+    {
+      "ponto": "Tema 1068 e o júri",
+      "banca": "Ambas",
+      "como": "A execução imediata no júri independe do total da pena. Cobram que isso não se estende a outras condenações."
+    },
+    {
+      "ponto": "Súmula Vinculante 11 (algemas)",
+      "banca": "AOCP",
+      "como": "Uso só em resistência ou fundado receio de fuga, com justificativa escrita. A pegadinha é dizer que o uso é livre."
+    },
+    {
+      "ponto": "Presunção de inocência e Constituição",
+      "banca": "AOCP",
+      "como": "Está no art. 5º, LVII, da CF. A pegadinha é citar o art. 1º do CP ou o art. 5º, XL, como fonte."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual a base constitucional da presunção de inocência?",
+      "v": "CF, art. 5º, LVII: ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória."
+    },
+    {
+      "f": "O que é trânsito em julgado?",
+      "v": "O momento em que a sentença condenatória não pode mais ser alterada por recurso."
+    },
+    {
+      "f": "Quem tem o ônus da prova no processo penal?",
+      "v": "A acusação (MP ou ofendido, na ação privada). O réu não precisa provar a inocência."
+    },
+    {
+      "f": "Dúvida razoável na sentença condenatória: o que o juiz faz?",
+      "v": "Aplica o in dubio pro reo e absolve, por não ter prova cabal da culpa."
+    },
+    {
+      "f": "Recebimento da denúncia: basta qual prova?",
+      "v": "Indícios. A decisão é contra o réu, mas não há condenação; é o in dubio pro societate."
+    },
+    {
+      "f": "Pronúncia no júri: o que exige o juiz?",
+      "v": "Prova da materialidade e indícios suficientes de autoria (CPP, art. 413)."
+    },
+    {
+      "f": "Caso: o juiz decreta preventiva só porque o réu responde a processo. Está certo?",
+      "v": "Não. Viola a dimensão interna: seria presumir a culpa."
+    },
+    {
+      "f": "Candidato responde a ação penal sem condenação. Pode ser excluído do concurso só por isso?",
+      "v": "Não, sem fundamento próprio e previsão no edital, por ofensa à dimensão externa."
+    },
+    {
+      "f": "Prisão cautelar é pena?",
+      "v": "Não. É medida de garantia, válida quando fundamentada na necessidade concreta."
+    },
+    {
+      "f": "Prisão cautelar pode servir como antecipação da pena?",
+      "v": "Não. Essa utilização é vedada."
+    },
+    {
+      "f": "Requisitos gerais da preventiva?",
+      "v": "Prova da existência do crime, indício suficiente de autoria e necessidade concreta (CPP, art. 312)."
+    },
+    {
+      "f": "Inquérito em curso pode aumentar a pena-base?",
+      "v": "Não. Súmula 444 do STJ veda o uso de inquéritos e ações em curso."
+    },
+    {
+      "f": "Réu em regime semiaberto comete falta grave. Pode regredir?",
+      "v": "Sim. Basta falta grave ou novo crime doloso (LEP, art. 118, I), sem trânsito do fato novo."
+    },
+    {
+      "f": "Sursis processual: novo crime durante o prazo. O que acontece?",
+      "v": "O benefício é revogado, sem esperar o trânsito em julgado do crime novo."
+    },
+    {
+      "f": "Qual a orientação do STF sobre execução provisória de pena (2019)?",
+      "v": "Vedada, em regra, antes do trânsito (ADCs 43, 44 e 54)."
+    },
+    {
+      "f": "Condenação em segunda instância basta para executar a pena?",
+      "v": "Não, pela orientação atual do STF. A orientação de 2016 foi superada."
+    },
+    {
+      "f": "O que é a soberania dos veredictos no júri?",
+      "v": "Permite a execução imediata da condenação do Conselho de Sentença (Tema 1068)."
+    },
+    {
+      "f": "O júri exige pena mínima para execução imediata?",
+      "v": "Não. O STF afastou o piso de 15 anos para o júri (Tema 1068)."
+    },
+    {
+      "f": "Algemas: quando são lícitas?",
+      "v": "Em caso de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita (SV 11)."
+    },
+    {
+      "f": "Pena de 8 anos no júri, sem trânsito. Pode executar?",
+      "v": "Sim, pela soberania dos veredictos, sem depender do total da pena."
+    },
+    {
+      "f": "Qual a diferença entre regra de julgamento e regra de tratamento?",
+      "v": "A primeira trata do ônus da prova e da dúvida; a segunda trata de como o acusado deve ser tratado."
+    },
+    {
+      "f": "A dúvida favorece quem na pronúncia?",
+      "v": "A sociedade (in dubio pro societate): basta indício para pronunciar."
+    },
+    {
+      "f": "Presunção de inocência vale fora do processo?",
+      "v": "Sim. Pela dimensão externa, ser processado não gera efeito negativo automático."
+    },
+    {
+      "f": "Prisão preventiva fundamentada ofende a presunção?",
+      "v": "Não. A prisão cautelar não se baseia em presunção de culpa."
+    },
+    {
+      "f": "Qual o efeito da Súmula 444 do STJ?",
+      "v": "Impede que inquéritos e ações em curso agravem a pena-base."
+    },
+    {
+      "f": "Regressão de regime exige trânsito do fato novo?",
+      "v": "Não. Basta novo crime doloso ou falta grave."
+    },
+    {
+      "f": "Qual a exceção à regra do trânsito em julgado para execução?",
+      "v": "A condenação do júri (Tema 1068), pela soberania dos veredictos."
+    },
+    {
+      "f": "Súmula Vinculante 11 trata de quê?",
+      "v": "Uso de algemas, admitido só em casos excepcionais, com justificativa escrita."
+    },
+    {
+      "f": "Algemas sem motivo concreto diante dos jurados. Qual o risco?",
+      "v": "Ofensa à presunção de inocência e possível nulidade do ato."
+    },
+    {
+      "f": "Ao réu se presume culpa pelo simples fato de existir processo?",
+      "v": "Não. A presunção de inocência afasta essa presunção."
+    },
+    {
+      "f": "Condenação transitada impede o réu de ser tratado como inocente?",
+      "v": "Sim, após o trânsito a culpa passa a ser admitida como definitiva."
+    },
+    {
+      "f": "Decisão de recebimento da denúncia condena o réu?",
+      "v": "Não. Apenas abre o processo, com produção de provas posterior."
+    },
+    {
+      "f": "Qual a principal pegadinha da presunção de inocência?",
+      "v": "Confundir prisão cautelar com antecipação de pena, ou exigir trânsito onde a lei não exige."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pela regra constitucional, o acusado só pode ser considerado culpado após o trânsito em julgado de sentença penal condenatória, o que impede que a prisão cautelar seja usada como antecipação de pena.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A CF, art. 5º, LVII, fixa o trânsito em julgado como marco. A prisão cautelar não é pena, mas não pode ser usada para antecipá-la."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Inquéritos policiais e ações penais em curso podem ser considerados maus antecedentes para elevar a pena-base do réu.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 444 do STJ veda essa utilização, porque não há condenação irrecorrível. Seria presumir a culpa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na pronúncia no Tribunal do Júri, o juiz decide com base em indícios suficientes de autoria e prova da materialidade, o que não ofende a presunção de inocência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O CPP, art. 413, exige materialidade e indícios de autoria. A decisão não condena, apenas abre a fase de produção de provas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No julgamento do mérito, havendo dúvida razoável sobre a autoria, o juiz deve condenar o réu, pois a dúvida favorece a sociedade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Na sentença condenatória vale o in dubio pro reo: a dúvida favorece o acusado. O in dubio pro societate só vale nas decisões de admissibilidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A prisão preventiva fundamentada na necessidade concreta, como o risco à instrução, não ofende a presunção de inocência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A prisão cautelar não se baseia em culpa presumida, mas na garantia do processo. Fundamentada, é válida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A prisão cautelar, por ter natureza penal, dispensa fundamentação concreta do juiz, bastando a existência do processo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A prisão cautelar exige fundamentação concreta (CPP, art. 312). Processo em curso, sozinho, não a justifica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O STF, ao julgar as ADCs 43, 44 e 54 em 2019, vedou, em regra, a execução provisória de pena criminal antes do trânsito em julgado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Foi o retorno ao entendimento clássico. A execução provisória só era permitida na orientação anterior, superada em 2019."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Desde 2019, a condenação em segundo grau autoriza a execução imediata da pena em qualquer caso, pois a presunção de inocência termina nas instâncias ordinárias.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Essa foi a orientação superada pelo STF nas ADCs 43, 44 e 54 (2019). Hoje, em regra, a execução depende do trânsito em julgado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A regressão de regime do cumprimento da pena pode ocorrer por falta grave ou novo crime doloso, sem necessidade de trânsito em julgado da condenação pelo novo fato.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A LEP, art. 118, I, basta para a regressão, e a jurisprudência do STF e do STJ entende que esse artigo não ofende a Constituição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A revogação do sursis processual, por cometimento de novo crime, depende do trânsito em julgado da condenação pelo crime novo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Basta a prática de novo crime, por descumprimento de condição. O STF e o STJ dispensam o trânsito do crime novo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No Tribunal do Júri, a soberania dos veredictos autoriza a execução imediata da condenação imposta pelo Conselho de Sentença, independentemente do total da pena aplicada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a tese do Tema 1068 do STF. A exceção é restrita ao júri e não se estende a outras condenações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pelo entendimento do STF no Tema 1068, a execução imediata da pena no júri depende de pena igual ou superior a 15 anos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STF afastou o piso de 15 anos para o júri. A execução imediata não depende do total da pena."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O uso de algemas é admitido em caso de resistência ou de fundado receio de fuga, com justificativa escrita.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o conteúdo da Súmula Vinculante 11 do STF. A justificativa escrita é requisito de validade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A Súmula Vinculante 11 admite o uso de algemas sempre que o juiz entender conveniente à segurança da audiência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A súmula exige caso de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita. Conveniência do juiz não basta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o princípio da presunção de inocência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admite que o acusado seja tratado como culpado após a sentença de primeiro grau.",
+        "B) Impõe que a culpa seja provada, cabendo à acusação o ônus da prova.",
+        "C) Autoriza a prisão preventiva decretada somente por ser o réu reincidente.",
+        "D) Permite a execução provisória da pena após condenação em segundo grau.",
+        "E) Exige que o réu prove sua inocência para ser absolvido."
+      ],
+      "gabarito": "B",
+      "comentario": "A culpa precisa ser provada pela acusação. A sentença de primeiro grau não basta, a reincidência não autoriza preventiva por si só, e não se exige prova de inocência pelo réu."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que trata corretamente da súmula do STJ sobre inquéritos e ações penais em curso.",
+      "alternativas": [
+        "A) Admite que inquéritos sejam usados para agravar a pena-base.",
+        "B) Admite o uso apenas de ações penais com sentença de primeiro grau.",
+        "C) Veda o uso de inquéritos e ações penais em curso para agravar a pena-base.",
+        "D) Trata de crimes contra a administração pública.",
+        "E) Autoriza o aumento da pena-base na hipótese de reincidência."
+      ],
+      "gabarito": "C",
+      "comentario": "A Súmula 444 do STJ veda a utilização de inquéritos e ações penais em curso para agravar a pena-base. As demais alternativas são incorretas, e a D trata da Súmula 599."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a prisão cautelar e a presunção de inocência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A prisão cautelar equivale à pena, por isso ofende a presunção.",
+        "B) A prisão cautelar é sempre vedada antes do trânsito em julgado.",
+        "C) A prisão cautelar só é válida se decretada após sentença de primeiro grau.",
+        "D) A prisão cautelar é válida quando fundamentada em necessidade concreta, não podendo servir de antecipação da pena.",
+        "E) A prisão cautelar pode ser decretada apenas para punir o acusado."
+      ],
+      "gabarito": "D",
+      "comentario": "A cautelar não é pena e é válida quando fundamentada (CPP, art. 312). É vedada como antecipação de pena, o que torna E e A erradas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o Tribunal do Júri e a execução de pena, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pela soberania dos veredictos, a condenação do Conselho de Sentença pode ser executada imediatamente, conforme o Tema 1068 do STF.",
+        "B) A condenação do júri exige trânsito em julgado para execução.",
+        "C) O júri somente executa penas iguais ou superiores a 20 anos.",
+        "D) A soberania dos veredictos não tem relação com a execução da pena.",
+        "E) Não existe execução imediata no júri em nenhuma hipótese."
+      ],
+      "gabarito": "A",
+      "comentario": "O Tema 1068 autoriza a execução imediata pela soberania dos veredictos, sem depender do total da pena. As demais alternativas contrariam esse entendimento."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o uso de algemas, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser usado livremente em todo ato processual.",
+        "B) É proibido em qualquer hipótese.",
+        "C) Só é lícito em casos de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa escrita.",
+        "D) Dispensa justificativa se o réu for condenado em primeiro grau.",
+        "E) Não tem relação com a presunção de inocência."
+      ],
+      "gabarito": "C",
+      "comentario": "É a Súmula Vinculante 11. A alternativa A contraria a excepcionalidade, e a E ignora que o uso indiscriminado pode ofender a presunção."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um candidato a concurso responde a ação penal sem condenação definitiva. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser eliminado do concurso por responder a processo, sem exceção.",
+        "B) Deve aguardar o trânsito em julgado para se inscrever no concurso.",
+        "C) Deve ser eliminado apenas se houver prisão preventiva.",
+        "D) Tem sua presunção de inocência afastada pela existência do processo.",
+        "E) Não pode ser excluído apenas por responder a processo, pois isso presumiria sua culpa."
+      ],
+      "gabarito": "E",
+      "comentario": "A dimensão externa da presunção impede efeitos negativos automáticos do processo em curso. A exclusão exige fundamento próprio e previsão no edital."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a regra de tratamento e a regra de julgamento da presunção de inocência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A regra de julgamento impõe ao réu o dever de provar sua inocência.",
+        "B) A regra de tratamento veda tratar o acusado como culpado dentro e fora do processo.",
+        "C) A dúvida razoável na sentença deve ser resolvida contra o réu.",
+        "D) A regra de julgamento não tem relação com o ônus da prova.",
+        "E) A regra de tratamento se aplica apenas ao processo, nunca fora dele."
+      ],
+      "gabarito": "B",
+      "comentario": "A regra de tratamento vale dentro e fora do processo. A regra de julgamento trata do ônus da prova e do in dubio pro reo na sentença."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a presunção de inocência e a Constituição, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Está prevista no art. 5º, LVII, que impede considerar culpado antes do trânsito em julgado de sentença penal condenatória.",
+        "B) Está prevista no art. 5º, XL, que trata da retroatividade da lei penal.",
+        "C) Está prevista no art. 1º do Código Penal.",
+        "D) Só se aplica a crimes hediondos.",
+        "E) Não tem previsão constitucional."
+      ],
+      "gabarito": "A",
+      "comentario": "É o art. 5º, LVII, da CF. O art. 5º, XL, trata da retroatividade, e o art. 1º do CP trata da legalidade."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2008",
+      "cargo": "Advogado (Senado Federal)",
+      "tipo": "me",
+      "enunciado": "Relativamente ao princípio da presunção de inocência, analise as afirmativas a seguir:\nI. O indiciado em inquérito policial ou acusado em processo criminal deve ser tratado como inocente, salvo quando preso em flagrante por crime hediondo, caso em que será vedada a concessão de liberdade provisória.\nII. Só é lícito o uso de algemas em caso de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e a nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do estado.\nIII. Milita em favor do indivíduo o benefício da dúvida no momento da prolação da sentença criminal: in dubio pro réu.\nIV. A presunção de inocência é incompatível com as prisões cautelares antes de transitada em julgado a sentença penal condenatória.\nAssinale:",
+      "alternativas": [
+        "A) se apenas as afirmativas I e II estiverem corretas.",
+        "B) se apenas as afirmativas II e III estiverem corretas.",
+        "C) se apenas as afirmativas III e IV estiverem corretas.",
+        "D) se apenas as afirmativas I, III e IV estiverem corretas.",
+        "E) se todas as afirmativas estiverem corretas."
+      ],
+      "gabarito": "B",
+      "comentario": "A afirmativa I está errada, porque a presunção não se afasta por ser o crime hediondo. A II e a III estão corretas, e a IV está errada, pois a prisão cautelar fundamentada não ofende a presunção."
+    }
+  ],
+  "lei": []
+}

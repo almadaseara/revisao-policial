@@ -1,0 +1,370 @@
+{
+  "id": "l21",
+  "titulo": "Lei 8.137/1990: crimes contra a ordem tributária e a ordem econômica",
+  "resumo": [
+    {
+      "titulo": "A. Art. 1º: supressão ou redução de tributo (crimes materiais e formais)",
+      "texto": [
+        "O art. 1º pune quem **suprime ou reduz tributo**, contribuição social ou acessório por uma das cinco condutas do texto: omitir informação ou prestar declaração falsa ao Fisco; fraudar a fiscalização; falsificar documento fiscal; usar documento falso ou inexato; e deixar de fornecer nota obrigatória. A pena é de **reclusão de 2 a 5 anos**, além de multa.",
+        "Os incisos **I a IV** são **crimes materiais**: só se consumam com o **lançamento definitivo** do tributo. O inciso **V**, que trata de nota fiscal não fornecida, é **crime formal**, assim como todo o art. 2º. A Súmula Vinculante 24 do STF fixa essa regra para os crimes materiais."
+      ],
+      "lei": "Art. 1º Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: I - omitir informação, ou prestar declaração falsa às autoridades fazendárias; II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal; III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável; IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato; V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação. Pena - reclusão de 2 a 5 anos, e multa.",
+      "itens": [
+        "Pena do art. 1º: [[reclusão de 2 a 5 anos]] e multa.",
+        "Incisos I a IV são [[crimes materiais]]: exigem o lançamento definitivo.",
+        "O inciso V e o art. 2º são [[crimes formais]].",
+        "A regra do lançamento definitivo está na [[Súmula Vinculante 24]]."
+      ],
+      "exemplo": "Empresário que emite nota fiscal falsa para reduzir o ICMS a pagar responde pelo art. 1º, inciso IV. Se o fisco ainda não concluiu o lançamento definitivo do tributo, a consumação não ocorre, pela SV 24.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 24: não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/90, antes do lançamento definitivo do tributo.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A SV 24 não alcança o inciso V do art. 1º, nem o art. 2º, porque são crimes formais. Não generalize a exigência do lançamento para todo o art. 1º."
+    },
+    {
+      "titulo": "B. Art. 2º: crimes de menor gravidade (detenção)",
+      "texto": [
+        "O art. 2º traz crimes da **mesma natureza**, mas com pena de **detenção de 6 meses a 2 anos e multa**. São condutas como fazer declaração falsa ou omitir declaração sobre rendas e bens para eximir-se de tributo; deixar de recolher tributo que o contribuinte **descontou ou cobrou** de terceiros; exigir percentagem sobre incentivo fiscal; e usar programa de processamento de dados que permita **contabilidade paralela** ao Fisco.",
+        "O inciso II trata da chamada **apropriação indébita tributária**: o valor do tributo foi descontado ou cobrado do terceiro, e deveria ter sido recolhido aos cofres públicos. Esses crimes são formais e não dependem do lançamento definitivo."
+      ],
+      "lei": "Art. 2º Constitui crime da mesma natureza: I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo; II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos; III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal; IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento; V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública. Pena - detenção, de 6 meses a 2 anos, e multa.",
+      "itens": [
+        "Pena do art. 2º: [[detenção de 6 meses a 2 anos]] e multa.",
+        "Deixar de recolher tributo descontado ou cobrado é [[apropriação indébita tributária]] (inciso II).",
+        "O art. 2º é um crime [[formal]], que não depende do lançamento definitivo.",
+        "Programa de dados que gera [[contabilidade diversa]] da fornecida ao Fisco é o inciso V."
+      ],
+      "exemplo": "Empresa que cobra ICMS do cliente na nota, mas não repassa o valor ao Estado, responde pelo art. 2º, inciso II, se houver dolo. A pena é de detenção, e não de reclusão.",
+      "juris": [],
+      "atencao": "O art. 2º tem pena de detenção; o art. 1º tem reclusão. Não confunda as duas penas em questões de múltipla escolha."
+    },
+    {
+      "titulo": "C. Crimes funcionais contra a ordem tributária (art. 3º)",
+      "texto": [
+        "O art. 3º cria **crimes funcionais** contra a ordem tributária, além dos previstos no Código Penal. O inciso I pune o servidor que extravia, sonega ou inutiliza livro, processo ou documento fiscal que tem a guarda em razão da função, causando pagamento indevido ou inexato. O inciso II pune a **corrupção** do servidor que pede ou aceita vantagem indevida para deixar de lançar ou de cobrar tributo, ou para cobrá-lo parcialmente.",
+        "O inciso III pune o servidor que **patrocina interesse privado** perante a administração fazendária, valendo-se da qualidade de funcionário público. A pena do inciso III é de **reclusão de 1 a 4 anos**, a menor entre os incisos do artigo."
+      ],
+      "lei": "Art. 3º Constitui crime funcional contra a ordem tributária, além dos previstos no Código Penal (Título XI, Capítulo I): I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social (pena de 3 a 8 anos, e multa); II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 a 8 anos, e multa; III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 a 4 anos, e multa.",
+      "itens": [
+        "Corrupção fiscal do servidor (inciso II): [[reclusão de 3 a 8 anos]].",
+        "Patrocínio de interesse privado (inciso III): [[reclusão de 1 a 4 anos]].",
+        "A vantagem pode ser pedida [[ainda que fora da função]], desde que em razão dela.",
+        "O servidor que extravia ou sonega documento fiscal responde pelo inciso [[I]]."
+      ],
+      "exemplo": "Fiscal que recebe propina para deixar de lançar um tributo responde pelo art. 3º, inciso II. Se apenas defende interesse privado junto à fazenda, valendo-se do cargo, responde pelo inciso III.",
+      "juris": [],
+      "atencao": "O art. 3º tem apenas três incisos. Ao trocar as faixas de pena dos incisos I e II, a questão fica errada. A condição de funcionário público é elementar no inciso III."
+    },
+    {
+      "titulo": "D. Multa, agravantes, concurso e delação (arts. 8º, 10, 11, 12 e 16)",
+      "texto": [
+        "Nos crimes dos arts. 1º a 3º, a multa vai de **10 a 360 dias-multa**. O juiz pode **diminuí-la até a décima parte** ou **elevá-la ao décuplo** quando a pena pecuniária for insuficiente ou excessivamente onerosa, considerados o ganho ilícito e a situação econômica do réu (art. 10).",
+        "O art. 11 responde quem **concorre** para os crimes, inclusive por meio de pessoa jurídica, na medida de sua culpabilidade. O art. 12 traz **agravantes**, que aumentam a pena em um terço até a metade e se aplicam só a particulares, conforme o material; confira o rol no Planalto. O art. 16 permite que **qualquer pessoa** provoque a iniciativa do Ministério Público por escrito e prevê a **delação** do coautor que confessa e revela toda a trama, com redução de **um a dois terços**."
+      ],
+      "lei": "Art. 8º Nos crimes definidos nos arts. 1º a 3º, a pena de multa será fixada entre 10 e 360 dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime. Art. 10 Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo.\nArt. 11 Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade.",
+      "itens": [
+        "A multa nos arts. 1º a 3º vai de [[10 a 360 dias-multa]].",
+        "O juiz pode diminuir a multa até a [[décima parte]] ou elevá-la ao [[décuplo]].",
+        "Pode provocar o MP [[qualquer pessoa]], por escrito (art. 16).",
+        "A delação do art. 16 tem redução de [[um a dois terços]]."
+      ],
+      "exemplo": "Pessoa jurídica que concorre para o crime por meio de seu representante legal responde na medida de sua culpabilidade, conforme o art. 11. A multa é fixada pelo juiz dentro da faixa do art. 8º.",
+      "juris": [],
+      "atencao": "O art. 10 permite reduzir a multa até a décima parte ou aumentá-la ao décuplo. Não confunda com a faixa de dias-multa do art. 8º."
+    },
+    {
+      "titulo": "E. Crimes contra a ordem econômica: cartel (art. 4º)",
+      "texto": [
+        "O art. 4º pune o **abuso do poder econômico** que domina o mercado ou elimina a concorrência, e o **acordo, convênio ou aliança entre ofertantes** para fixar preços ou quantidades, controlar regionalmente o mercado ou controlar redes de distribuição, em detrimento da concorrência. A pena é de **reclusão de 2 a 5 anos e multa**. O núcleo central é o **cartel**.",
+        "O cartel é **crime de mera conduta**: basta o ajuste, sem que o grupo alcance o objetivo pretendido. O monopólio, em si, não é crime. O dumping não tem tipo específico na lei, embora o inciso I possa alcançar casos concretos, segundo o material."
+      ],
+      "lei": "Art. 4º Constitui crime contra a ordem econômica: I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas; II - formar acordo, convênio, ajuste ou aliança entre ofertantes, visando: a) à fixação artificial de preços ou quantidades vendidas ou produzidas; b) ao controle regionalizado do mercado por empresa ou grupo de empresas; c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores. Pena - reclusão, de 2 a 5 anos e multa.",
+      "itens": [
+        "Cartel é crime de [[mera conduta]]: basta o ajuste.",
+        "Fixar preços ou quantidades artificialmente é uma das [[finalidades]] do inciso II.",
+        "Pena do art. 4º: [[reclusão de 2 a 5 anos]] e multa.",
+        "Monopólio, em si, [[não é crime]]."
+      ],
+      "exemplo": "Dois fabricantes concorrentes combinam os preços de venda do produto. Basta o ajuste para o crime do art. 4º, inciso II, ainda que o acordo não seja cumprido.",
+      "juris": [],
+      "atencao": "O cartel não exige que o acordo tenha atingido o objetivo. A pegadinha é dizer que o crime só se consuma com o aumento efetivo de preços."
+    },
+    {
+      "titulo": "F. Crimes contra as relações de consumo (art. 7º)",
+      "texto": [
+        "O art. 7º pune condutas que atingem o consumidor, como vender mercadoria fora das prescrições legais, misturar gêneros para vendê-los como puros, fraudar preços, induzir o consumidor a erro por publicidade enganosa e vender produto impróprio para consumo. A pena é de **detenção de 2 a 5 anos, ou multa**, o que dá alternativa ao juiz.",
+        "O parágrafo único admite a **modalidade culposa** apenas nos incisos **II, III e IX**, com redução da detenção de um terço ou da multa à quinta parte. O inciso IX é crime formal de perigo abstrato, mas exige **perícia**, porque deixa vestígios. Prazo de validade vencido ou falta de rótulo, sozinhos, não bastam, segundo o STJ."
+      ],
+      "lei": "Art. 7º Constitui crime contra as relações de consumo: I - favorecer ou preferir, sem justa causa, comprador ou freguês; II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais; III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los como puros; IV - fraudar preços (alteração sem modificação essencial, divisão ou junção de bens, aviso de insumo não empregado); V - elevar o valor cobrado nas vendas a prazo mediante comissão ou juros ilegais; VI - sonegar insumos ou bens, ou retê-los para especulação; VII - induzir o consumidor a erro por indicação ou afirmação falsa ou enganosa, inclusive publicitária; VIII - destruir ou danificar matéria-prima ou mercadoria para provocar alta de preço; IX - vender, ter em depósito para vender ou expor à venda mercadoria em condições impróprias ao consumo. Pena - detenção, de 2 a 5 anos, ou multa. Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena de detenção de 1/3 ou a de multa à quinta parte.",
+      "itens": [
+        "Pena do art. 7º: [[detenção de 2 a 5 anos, ou multa]].",
+        "A modalidade culposa vale só para os incisos [[II, III e IX]].",
+        "No inciso IX, a impropriedade exige [[perícia]].",
+        "Induzir o consumidor a erro por publicidade enganosa está no inciso [[VII]]."
+      ],
+      "exemplo": "Comerciante que vende produto com prazo de validade vencido, sem perícia que comprove a impropriedade, não se enquadra no inciso IX apenas por isso. É preciso prova da impropriedade do produto.",
+      "juris": [
+        {
+          "t": "STJ: o crime do art. 7º, IX, deixa vestígios materiais, e a perícia é indispensável para atestar a impropriedade do produto (CPP, art. 158). Prazo vencido ou falta de rótulo, sozinhos, não bastam.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "O número do precedente não foi confirmado: o material o transcreve com erro. Confira o acórdão no site do STJ antes de citar."
+    },
+    {
+      "titulo": "G. Extinção da punibilidade pelo pagamento e apropriação indébita tributária",
+      "texto": [
+        "O **pagamento integral** do tributo, inclusive dos acessórios, extingue a punibilidade dos crimes da lei tributária. Segundo o material, com a Lei 10.684/2003 esse efeito vale mesmo após o trânsito em julgado; confira o art. 9º dessa lei no Planalto. Pelo Refis (Lei 9.964/2000), a pretensão punitiva fica suspensa para empresa que aderiu antes do recebimento da denúncia.",
+        "A **apropriação indébita tributária** ocorre quando o contribuinte não recolhe o ICMS, em operações próprias ou em substituição tributária, que declarou e cobrou. É crime **se comprovado o dolo**. O STJ (HC 399.109/SC) trata o tema dessa forma, e o STF também o enfrenta, exigindo contumácia e dolo (confira o RHC 163.334)."
+      ],
+      "lei": "",
+      "itens": [
+        "O pagamento [[integral]], com acessórios, extingue a punibilidade.",
+        "Apropriação indébita tributária exige [[dolo comprovado]].",
+        "Pelo Refis, a pretensão punitiva fica [[suspensa]] para quem aderiu antes do recebimento da denúncia.",
+        "O ICMS declarado e não recolhido é o exemplo típico do [[art. 2º, II]]."
+      ],
+      "exemplo": "Empresa que declara o ICMS cobrado dos clientes e não o recolhe pode responder pelo art. 2º, inciso II, se houver dolo comprovado. Se paga o valor integralmente, a punibilidade pode ser extinta.",
+      "juris": [
+        {
+          "t": "STJ, HC 399.109/SC: não recolher ICMS em operações próprias ou em substituição tributária se enquadra no art. 2º, II, da Lei 8.137/90, desde que comprovado o dolo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Pagamento integral extingue a punibilidade; a suspensão pelo Refis é outra figura. Não troque uma pela outra. Confira a redação vigente das leis de parcelamento."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Art. 1º × art. 2º",
+      "cor": "azul",
+      "linhas": [
+        "**Art. 1º (reclusão 2 a 5 anos):** suprimir ou reduzir tributo, por fraude ou omissão",
+        "**Art. 2º (detenção 6 meses a 2 anos):** formas menos graves, como declaração falsa para eximir-se, apropriação de tributo descontado e caixa dois informatizado",
+        "**Multa:** 10 a 360 dias-multa (art. 8º)"
+      ],
+      "caiEmProva": "Art. 1º tem reclusão; art. 2º tem detenção."
+    },
+    {
+      "titulo": "Materiais × formais",
+      "cor": "vermelho",
+      "linhas": [
+        "**Materiais:** art. 1º, incisos I a IV, exigem lançamento definitivo (SV 24)",
+        "**Formais:** art. 1º, inciso V, e todo o art. 2º",
+        "**Consequência:** sem lançamento definitivo, não há consumação dos materiais"
+      ],
+      "caiEmProva": "A SV 24 alcança só os incisos I a IV do art. 1º."
+    },
+    {
+      "titulo": "Crimes funcionais (art. 3º)",
+      "cor": "roxo",
+      "linhas": [
+        "Inciso I: extraviar ou sonegar documento fiscal, 3 a 8 anos",
+        "Inciso II: vantagem para deixar de lançar ou cobrar tributo, 3 a 8 anos",
+        "Inciso III: patrocinar interesse privado, 1 a 4 anos",
+        "A vantagem pode ser pedida fora da função, desde que em razão dela"
+      ],
+      "caiEmProva": "O inciso III exige que o servidor use a qualidade de funcionário público."
+    },
+    {
+      "titulo": "Cartel (art. 4º) e relações de consumo (art. 7º)",
+      "cor": "verde",
+      "linhas": [
+        "**Art. 4º:** reclusão de 2 a 5 anos e multa; cartel é mera conduta",
+        "**Art. 7º:** detenção de 2 a 5 anos ou multa",
+        "**Culposo:** só incisos II, III e IX do art. 7º",
+        "**Perícia:** necessária no inciso IX, que deixa vestígios"
+      ],
+      "caiEmProva": "A modalidade culposa do art. 7º vale só para os incisos II, III e IX."
+    },
+    {
+      "titulo": "Delação e concurso",
+      "cor": "laranja",
+      "linhas": [
+        "Art. 11: quem concorre responde na medida de sua culpabilidade",
+        "Art. 16: qualquer pessoa pode provocar o MP por escrito",
+        "Art. 16, parágrafo único: delação com redução de 1 a 2/3",
+        "Requisito: confissão espontânea que revele toda a trama delituosa"
+      ],
+      "caiEmProva": "A delação exige revelar toda a trama, e não apenas parte dela."
+    },
+    {
+      "titulo": "Multa dos crimes dos arts. 1º a 3º",
+      "cor": "azul",
+      "linhas": [
+        "Faixa: 10 a 360 dias-multa (art. 8º)",
+        "Redução: até a décima parte (art. 10)",
+        "Aumento: até o décuplo (art. 10)",
+        "Critério: ganho ilícito e situação econômica do réu"
+      ],
+      "caiEmProva": "O art. 10 permite reduzir a multa até a décima parte ou aumentá-la ao décuplo."
+    },
+    {
+      "titulo": "Extinção da punibilidade",
+      "cor": "verde",
+      "linhas": [
+        "Pagamento integral do tributo, com acessórios, extingue a punibilidade",
+        "Lei 10.684/2003: efeito a qualquer tempo (confira art. 9º)",
+        "Refis (Lei 9.964/2000): pretensão punitiva suspensa, para adesão antes da denúncia"
+      ],
+      "caiEmProva": "Pagamento extingue a punibilidade; Refis apenas suspende a pretensão."
+    },
+    {
+      "titulo": "Apropriação indébita tributária",
+      "cor": "vermelho",
+      "linhas": [
+        "Conduta: tributo descontado ou cobrado e não recolhido (art. 2º, II)",
+        "Exemplo típico: ICMS declarado e não recolhido",
+        "Exigência: dolo comprovado (STJ, HC 399.109/SC)",
+        "Pena: detenção, por ser art. 2º"
+      ],
+      "caiEmProva": "A apropriação indébita tributária exige dolo comprovado."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Art. 1º: reclusão de 2 a 5 anos; art. 2º: detenção de 6 meses a 2 anos",
+      "banca": "Ambas",
+      "como": "A banca troca a espécie de pena entre os dois artigos. O art. 1º é reclusão e o art. 2º é detenção."
+    },
+    {
+      "ponto": "Lançamento definitivo: incisos I a IV do art. 1º são materiais (SV 24)",
+      "banca": "Cebraspe",
+      "como": "A questão estende a exigência a todo o art. 1º ou ao art. 2º. A SV 24 não alcança o inciso V nem o art. 2º."
+    },
+    {
+      "ponto": "Apropriação indébita tributária (art. 2º, II): dolo comprovado",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que basta a falta de recolhimento, sem o dolo. A exigência de dolo é o ponto central."
+    },
+    {
+      "ponto": "Crimes funcionais do art. 3º: penas de cada inciso",
+      "banca": "AOCP",
+      "como": "A banca troca a faixa de pena entre os incisos I, II e III, ou dá ao inciso III a pena do inciso II."
+    },
+    {
+      "ponto": "Art. 3º, inciso III: patrocínio de interesse privado",
+      "banca": "AOCP",
+      "como": "A questão omite a exigência de a conduta valer-se da qualidade de funcionário público."
+    },
+    {
+      "ponto": "Multa dos arts. 1º a 3º: 10 a 360 dias-multa e redução até a décima parte",
+      "banca": "Ambas",
+      "como": "A questão troca a faixa de dias-multa ou afirma que o juiz não pode reduzir a multa."
+    },
+    {
+      "ponto": "Cartel (art. 4º) é crime de mera conduta",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que o crime só se consuma com o efetivo controle do mercado. Basta o ajuste."
+    },
+    {
+      "ponto": "Monopólio, em si, não é crime; dumping não tem tipo específico",
+      "banca": "Cebraspe",
+      "como": "A questão diz que o monopólio é crime, ou que o dumping tem tipo próprio. Ambas as afirmações estão erradas."
+    },
+    {
+      "ponto": "Culposo nas relações de consumo: só incisos II, III e IX do art. 7º",
+      "banca": "AOCP",
+      "como": "A banca amplia a modalidade culposa a outros incisos. Só os incisos II, III e IX admitem culpa."
+    },
+    {
+      "ponto": "Art. 7º, inciso IX: perícia indispensável",
+      "banca": "AOCP",
+      "como": "A questão afirma que o prazo vencido ou a falta de rótulo bastam para a condenação. Não bastam, segundo o STJ."
+    },
+    {
+      "ponto": "Pagamento integral extingue a punibilidade",
+      "banca": "Ambas",
+      "como": "A banca confunde a extinção pelo pagamento com a suspensão pelo Refis, que não extingue a punibilidade."
+    },
+    {
+      "ponto": "Delação do art. 16: redução de um a dois terços",
+      "banca": "AOCP",
+      "como": "A questão omite a exigência de revelar toda a trama delituosa."
+    },
+    {
+      "ponto": "Art. 11: concurso de pessoas, inclusive por pessoa jurídica",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que a pessoa jurídica não pode concorrer para o crime. O art. 11 a inclui."
+    }
+  ],
+  "flash": [
+    {"f": "Pena do art. 1º da Lei 8.137?", "v": "Reclusão de 2 a 5 anos e multa."},
+    {"f": "Pena do art. 2º?", "v": "Detenção de 6 meses a 2 anos e multa."},
+    {"f": "Quais são os crimes materiais do art. 1º?", "v": "Incisos I a IV. Exigem lançamento definitivo do tributo (SV 24)."},
+    {"f": "Qual inciso do art. 1º é formal?", "v": "O inciso V, que trata de nota fiscal não fornecida."},
+    {"f": "Todo o art. 2º é formal?", "v": "Sim, por isso não depende do lançamento definitivo."},
+    {"f": "O que diz a Súmula Vinculante 24?", "v": "Não se tipifica crime material do art. 1º, I a IV, antes do lançamento definitivo."},
+    {"f": "Caso: fraude na declaração antes do lançamento definitivo. Há consumação do art. 1º, I?", "v": "Não, por ser crime material (SV 24)."},
+    {"f": "O que é apropriação indébita tributária?", "v": "Deixar de recolher tributo descontado ou cobrado de terceiro (art. 2º, II)."},
+    {"f": "Qual a exigência para a apropriação indébita tributária?", "v": "Dolo comprovado (STJ, HC 399.109/SC)."},
+    {"f": "Art. 2º, III: qual conduta?", "v": "Exigir, pagar ou receber percentagem sobre a parcela dedutível de incentivo fiscal."},
+    {"f": "Art. 2º, V: qual conduta?", "v": "Utilizar ou divulgar programa de dados que permita contabilidade diversa da fornecida ao Fisco."},
+    {"f": "Art. 3º, I: pena?", "v": "De 3 a 8 anos e multa, por extraviar ou sonegar documento fiscal que tem a guarda em razão da função."},
+    {"f": "Art. 3º, II: pena?", "v": "Reclusão de 3 a 8 anos e multa, por vantagem para deixar de lançar ou cobrar tributo."},
+    {"f": "Art. 3º, III: pena?", "v": "Reclusão de 1 a 4 anos e multa, por patrocinar interesse privado perante a fazenda."},
+    {"f": "A vantagem do art. 3º, II, pode ser pedida fora da função?", "v": "Sim, desde que em razão dela, ainda que antes de iniciar o exercício."},
+    {"f": "Multa nos crimes dos arts. 1º a 3º?", "v": "De 10 a 360 dias-multa (art. 8º)."},
+    {"f": "O juiz pode alterar a multa?", "v": "Sim: reduzi-la até a décima parte ou elevá-la ao décuplo (art. 10)."},
+    {"f": "Quem pode provocar o MP nos crimes da lei?", "v": "Qualquer pessoa, por escrito (art. 16)."},
+    {"f": "Delação do art. 16: efeito?", "v": "Redução de um a dois terços, com confissão espontânea de toda a trama."},
+    {"f": "Art. 11: quem responde por concurso?", "v": "Quem concorre para o crime, inclusive por pessoa jurídica, na medida de sua culpabilidade."},
+    {"f": "Art. 4º: pena do cartel?", "v": "Reclusão de 2 a 5 anos e multa."},
+    {"f": "Cartel é crime de mera conduta?", "v": "Sim: basta o ajuste, sem que o objetivo seja atingido."},
+    {"f": "Monopólio, em si, é crime pela lei?", "v": "Não."},
+    {"f": "Art. 7º: pena?", "v": "Detenção de 2 a 5 anos, ou multa."},
+    {"f": "Art. 7º: em quais incisos cabe modalidade culposa?", "v": "II, III e IX."},
+    {"f": "Art. 7º, IX: exige qual prova?", "v": "Perícia, porque o crime deixa vestígios."},
+    {"f": "Caso: comerciante vende produto com prazo vencido, sem perícia. Basta para o art. 7º, IX?", "v": "Não. O prazo vencido, sozinho, não basta (STJ)."},
+    {"f": "Pagamento integral do tributo tem efeito sobre a punibilidade?", "v": "Extingue a punibilidade, inclusive com acessórios."},
+    {"f": "Lei do Refis e efeito sobre a punibilidade?", "v": "Suspende a pretensão punitiva para adesão antes do recebimento da denúncia."},
+    {"f": "Caso: empresa declara ICMS e não recolhe. Qual dispositivo?", "v": "Art. 2º, II, se houver dolo comprovado."},
+    {"f": "Art. 4º: qual a pena do cartel?", "v": "Reclusão de 2 a 5 anos e multa, prevista no caput do art. 4º."},
+    {"f": "Art. 16: a delação do coautor reduz a pena em qual fração?", "v": "De um a dois terços, com confissão espontânea de toda a trama."},
+    {"f": "Qual a pena da modalidade culposa do art. 7º?", "v": "A detenção é reduzida de um terço, ou a multa é reduzida à quinta parte."},
+    {"f": "Art. 3º: servidor que defende interesse privado. Qual inciso?", "v": "Inciso III, com reclusão de 1 a 4 anos e multa."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um empresário que omite informações ao fisco para reduzir o imposto devido pratica o crime do art. 1º, inciso I, da Lei 8.137/1990, cuja consumação ocorre apenas com o lançamento definitivo do tributo.", "alternativas": [], "gabarito": "C", "comentario": "O inciso I é material, e a SV 24 exige o lançamento definitivo para a consumação. A questão reproduz essa regra, e a afirmação está correta."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime do art. 1º, inciso V, da Lei 8.137/1990, que trata de nota fiscal não fornecida, só se consuma com o lançamento definitivo do tributo, nos termos da Súmula Vinculante 24.", "alternativas": [], "gabarito": "E", "comentario": "O inciso V é crime formal, e a SV 24 não o alcança. A questão está errada ao exigir o lançamento definitivo para esse inciso."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A pena do art. 2º da Lei 8.137/1990, cujos crimes são formais, é de detenção de seis meses a dois anos e multa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 2º traz detenção de 6 meses a 2 anos e multa, e seus crimes são formais. A afirmação reproduz a pena legal."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A pena de reclusão prevista para o crime de cartel, no art. 4º da Lei 8.137/1990, é de dois a cinco anos, além de multa.", "alternativas": [], "gabarito": "C", "comentario": "O caput do art. 4º prevê reclusão de 2 a 5 anos e multa. A questão reproduz a pena legal."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem deixa de recolher ICMS que cobrou do consumidor, na qualidade de contribuinte, pratica apropriação indébita tributária, independentemente da comprovação de dolo.", "alternativas": [], "gabarito": "E", "comentario": "O art. 2º, II, exige dolo comprovado, segundo o STJ (HC 399.109/SC). A questão dispensa o dolo e está errada."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O servidor público que, em razão da função, solicita vantagem indevida para deixar de lançar tributo pratica crime funcional previsto no art. 3º, inciso II, da Lei 8.137/1990, com pena de reclusão de três a oito anos.", "alternativas": [], "gabarito": "C", "comentario": "O inciso II do art. 3º pune essa conduta com reclusão de 3 a 8 anos e multa. A questão reproduz a pena e o tipo do inciso."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No crime funcional de patrocínio de interesse privado perante a administração fazendária, previsto no art. 3º, inciso III, da Lei 8.137/1990, a conduta independe de o agente valer-se da qualidade de funcionário público.", "alternativas": [], "gabarito": "E", "comentario": "A qualidade de funcionário público é elementar do inciso III, que exige que o agente se valha dela. A questão está errada."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A multa prevista para os crimes dos arts. 1º a 3º da Lei 8.137/1990 é fixada entre dez e trezentos e sessenta dias-multa, podendo o juiz diminuí-la até a décima parte ou elevá-la ao décuplo.", "alternativas": [], "gabarito": "C", "comentario": "O art. 8º fixa a faixa de 10 a 360 dias-multa, e o art. 10 permite a redução até a décima parte ou o aumento ao décuplo. A questão está correta."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a configuração do crime de cartel, previsto no art. 4º da Lei 8.137/1990, é necessário que o acordo entre ofertantes tenha alcançado o objetivo de fixar preços artificialmente.", "alternativas": [], "gabarito": "E", "comentario": "O cartel é crime de mera conduta: basta o ajuste, sem que o objetivo seja alcançado. A questão está errada."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A simples existência de monopólio de mercado constitui crime contra a ordem econômica, nos termos da Lei 8.137/1990.", "alternativas": [], "gabarito": "E", "comentario": "O monopólio, em si, não é crime. O art. 4º pune o abuso do poder econômico e o ajuste entre empresas, e não a mera existência de monopólio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A modalidade culposa dos crimes contra as relações de consumo, prevista no art. 7º da Lei 8.137/1990, aplica-se aos incisos II, III e IX, com redução da pena de detenção de um terço ou da multa à quinta parte.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 7º prevê exatamente essa culpa limitada aos incisos II, III e IX, com a redução indicada. A questão reproduz a regra."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Comerciante que vende produto com prazo de validade vencido responde pelo art. 7º, inciso IX, da Lei 8.137/1990, independentemente de perícia, bastando a constatação do vencimento do prazo.", "alternativas": [], "gabarito": "E", "comentario": "O inciso IX deixa vestígios materiais, e a perícia é indispensável. Segundo o STJ, o prazo vencido, sozinho, não basta."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O pagamento integral do tributo, inclusive dos acessórios, extingue a punibilidade dos crimes contra a ordem tributária, e a adesão ao Refis, antes do recebimento da denúncia, apenas suspende a pretensão punitiva.", "alternativas": [], "gabarito": "C", "comentario": "O pagamento integral extingue a punibilidade, e o Refis suspende a pretensão punitiva, segundo o material de estudo. Confira a redação vigente das leis de parcelamento."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A pessoa jurídica não pode concorrer para os crimes da Lei 8.137/1990, pois o art. 11 só alcança pessoas físicas que atuem em nome da empresa.", "alternativas": [], "gabarito": "E", "comentario": "O art. 11 expressamente inclui a conduta por meio de pessoa jurídica. A questão restringe indevidamente o dispositivo e está errada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre os crimes contra a ordem tributária previstos na Lei 8.137/1990.", "alternativas": ["A) O art. 1º prevê detenção de seis meses a dois anos e multa.", "B) O art. 2º prevê reclusão de dois a cinco anos e multa.", "C) O art. 1º prevê reclusão de dois a cinco anos e multa, por meio de fraude à fiscalização ou omissão de informação.", "D) O art. 2º exige lançamento definitivo para a consumação, nos termos da SV 24.", "E) O art. 3º prevê pena de detenção para todos os incisos."], "gabarito": "C", "comentario": "O art. 1º prevê reclusão de 2 a 5 anos e multa, por meio das condutas dos seus incisos. A alternativa A troca as penas dos arts. 1º e 2º, B repete a troca, D atribui a SV 24 a um crime formal, e E afirma detenção para o art. 3º, que prevê reclusão."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica corretamente a pena do crime de apropriação indébita tributária, conforme o art. 2º, II, da Lei 8.137/1990.", "alternativas": ["A) Reclusão de dois a cinco anos e multa.", "B) Detenção de seis meses a dois anos e multa.", "C) Reclusão de três a oito anos e multa.", "D) Detenção de um a quatro anos, sem multa.", "E) Reclusão de dois a oito anos e multa."], "gabarito": "B", "comentario": "O art. 2º prevê detenção de seis meses a dois anos e multa, e o inciso II trata da apropriação de tributo descontado ou cobrado. As demais alternativas repetem faixas de outros artigos ou de outras leis."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre os crimes funcionais contra a ordem tributária do art. 3º da Lei 8.137/1990, assinale a alternativa correta.", "alternativas": ["A) O inciso III pune o servidor que patrocina interesse privado perante a fazenda, com reclusão de um a quatro anos e multa.", "B) O inciso I tem pena de reclusão de um a quatro anos.", "C) O inciso II pune a vantagem indevida apenas quando recebida no exercício da função.", "D) O inciso III não exige que o agente valha-se da qualidade de servidor.", "E) Todos os incisos têm a mesma pena de reclusão de três a oito anos."], "gabarito": "A", "comentario": "O inciso III prevê reclusão de 1 a 4 anos e multa, e o agente deve valer-se da qualidade de funcionário público. A alternativa B troca a pena do inciso I, C ignora que a vantagem pode ser pedida fora da função, D nega elementar e E iguala penas que são diferentes."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a multa nos crimes dos arts. 1º a 3º da Lei 8.137/1990.", "alternativas": ["A) A faixa é de cem a mil dias-multa, fixada pelo juiz.", "B) O juiz não pode alterar o valor da multa em nenhuma hipótese.", "C) A faixa é de 10 a 360 dias-multa, e o juiz pode diminuí-la até a décima parte ou elevá-la ao décuplo.", "D) A multa é de 2 a 5 anos, conforme a pena privativa de liberdade.", "E) A multa só pode ser elevada, nunca reduzida."], "gabarito": "C", "comentario": "O art. 8º fixa a faixa de 10 a 360 dias-multa, e o art. 10 permite a redução ou o aumento conforme o ganho ilícito e a situação econômica do réu. As demais alternativas trocam a faixa, negam a alteração ou confundem multa com pena privativa."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que descreve corretamente o crime de cartel do art. 4º da Lei 8.137/1990.", "alternativas": ["A) É crime de resultado, que só se consuma com a efetiva fixação de preços.", "B) Consiste na formação de acordo entre ofertantes para fixar preços ou quantidades artificialmente, com reclusão de dois a cinco anos e multa.", "C) É crime de detenção de seis meses a dois anos.", "D) Exige que o monopólio seja formalmente reconhecido pelo órgão de defesa da concorrência.", "E) Não se aplica a acordos entre empresas do mesmo grupo econômico."], "gabarito": "B", "comentario": "O inciso II do art. 4º pune o acordo entre ofertantes para fixar preços ou quantidades, com reclusão de 2 a 5 anos e multa. A alternativa A confunde com crime de resultado, C troca a pena, D cria requisito inexistente e E cria exceção que a lei não prevê."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre o art. 7º da Lei 8.137/1990, que trata dos crimes contra as relações de consumo.", "alternativas": ["A) A pena é de reclusão de dois a cinco anos, sem alternativa de multa.", "B) A modalidade culposa aplica-se a todos os incisos do artigo.", "C) A pena é de detenção de dois a cinco anos, ou multa, e a culpa vale apenas para os incisos II, III e IX.", "D) O inciso IX dispensa a perícia, bastando o prazo de validade vencido.", "E) O crime só se configura se houver dano efetivo ao consumidor."], "gabarito": "C", "comentario": "O caput prevê detenção de 2 a 5 anos ou multa, e o parágrafo único limita a culpa aos incisos II, III e IX. As demais alternativas trocam a espécie de pena, ampliam a culpa, dispensam a perícia ou criam requisito de dano."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a extinção da punibilidade e a suspensão nos crimes contra a ordem tributária.", "alternativas": ["A) O Refis extingue a punibilidade, mesmo após o recebimento da denúncia.", "B) O pagamento integral do tributo, com acessórios, extingue a punibilidade.", "C) O parcelamento de qualquer valor, por si só, extingue a punibilidade.", "D) A apropriação indébita tributária dispensa qualquer comprovação de dolo.", "E) A delação extingue a punibilidade do coautor que confessa parte da trama."], "gabarito": "B", "comentario": "O pagamento integral do tributo, com acessórios, extingue a punibilidade. O Refis apenas suspende a pretensão, a alternativa A confunde os efeitos, C ignora a exigência de pagamento integral, D dispensa o dolo, que é exigido, e E confunde com o perdão judicial."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o parágrafo único do art. 16 da Lei 8.137/1990, que trata da delação do coautor, assinale a alternativa correta.", "alternativas": ["A) Aplica-se a qualquer infração penal, inclusive contravenções.", "B) Prevê redução de pena de um a dois terços ao coautor que, por confissão espontânea, revelar toda a trama delituosa.", "C) Prevê a extinção da punibilidade do coautor que confessa parte dos fatos.", "D) Exige apenas que o coautor confesse parte dos fatos, sem revelar os demais envolvidos.", "E) Prevê aumento de pena para o coautor que colabora com a autoridade."], "gabarito": "B", "comentario": "O parágrafo único do art. 16 prevê redução de um a dois terços para o coautor que, por confissão espontânea, revela toda a trama delituosa. A alternativa A amplia indevidamente o alcance, C confunde com extinção da punibilidade, D reduz a exigência legal e E inverte o efeito da colaboração."}
+  ],
+  "ofic": [],
+  "lei": [
+    {"a": "Art. 1º", "x": "Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: I - omitir informação, ou prestar declaração falsa às autoridades fazendárias; II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal; III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável; IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato; V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação. Pena - reclusão de 2 a 5 anos, e multa."},
+    {"a": "Art. 2º", "x": "Constitui crime da mesma natureza: I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo; II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos; III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal; IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento; V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública. Pena - detenção, de 6 meses a 2 anos, e multa."},
+    {"a": "Art. 3º", "x": "Constitui crime funcional contra a ordem tributária, além dos previstos no Código Penal (Título XI, Capítulo I): I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social (pena de 3 a 8 anos, e multa); II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 a 8 anos, e multa; III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 a 4 anos, e multa."},
+    {"a": "Art. 4º", "x": "Constitui crime contra a ordem econômica: I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas; II - formar acordo, convênio, ajuste ou aliança entre ofertantes, visando: a) à fixação artificial de preços ou quantidades vendidas ou produzidas; b) ao controle regionalizado do mercado por empresa ou grupo de empresas; c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores. Pena - reclusão, de 2 a 5 anos e multa."},
+    {"a": "Art. 8º", "x": "Nos crimes definidos nos arts. 1º a 3º, a pena de multa será fixada entre 10 e 360 dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime."},
+    {"a": "Art. 10", "x": "Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo."},
+    {"a": "Art. 11", "x": "Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade."},
+    {"a": "Art. 16", "x": "Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção. Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou coautoria, o coautor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços."},
+    {"a": "Art. 7º", "x": "Constitui crime contra as relações de consumo: I - favorecer ou preferir, sem justa causa, comprador ou freguês; II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais; III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los como puros; IV - fraudar preços (alteração sem modificação essencial, divisão ou junção de bens, aviso de insumo não empregado); V - elevar o valor cobrado nas vendas a prazo mediante comissão ou juros ilegais; VI - sonegar insumos ou bens, ou retê-los para especulação; VII - induzir o consumidor a erro por indicação ou afirmação falsa ou enganosa, inclusive publicitária; VIII - destruir ou danificar matéria-prima ou mercadoria para provocar alta de preço; IX - vender, ter em depósito para vender ou expor à venda mercadoria em condições impróprias ao consumo. Pena - detenção, de 2 a 5 anos, ou multa. Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena de detenção de 1/3 ou a de multa à quinta parte."}
+  ]
+}

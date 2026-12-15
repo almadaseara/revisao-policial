@@ -1,0 +1,494 @@
+{
+  "id": "p9f",
+  "titulo": "Estelionato e outras fraudes",
+  "resumo": [
+    {
+      "titulo": "A. Estelionato (art. 171): estrutura do tipo",
+      "texto": [
+        "O estelionato é o crime patrimonial da **astúcia**: o agente não subtrai nem ameaça; ele **engana**. O tipo se monta em quatro passos encadeados: **fraude** (artifício, ardil ou qualquer meio fraudulento) → **erro** da vítima (induzida ou mantida em erro) → **vantagem ilícita** para o agente ou terceiro → **prejuízo alheio**.",
+        "**Induzir** em erro é criar o engano; **manter** em erro é aproveitar o engano espontâneo da vítima, sem desfazê-lo. Por isso até o **silêncio** proposital pode ser meio fraudulento (o troco a mais percebido na hora e silenciado).",
+        "Crime **comum**. O sujeito passivo pode ser tanto quem foi enganado quanto quem sofreu o prejuízo, e eles podem ser pessoas diferentes. Exige **dolo** e o especial fim de obter vantagem ilícita; para a maioria, a vantagem deve ser **econômica**. Pena: **reclusão de 1 a 5 anos e multa** (redação da Lei 15.397/2026, mesma pena de antes).",
+        "É tipo **genérico**: cede diante de norma especial (ex.: fraude em certame de interesse público, art. 311-A; fraude a credores na falência, Lei 11.101/2005; fraude com ativos virtuais, art. 171-A)."
+      ],
+      "lei": "Art. 171 - Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:\nPena – reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+      "itens": [
+        "Sequência do tipo: [[fraude]] → erro → vantagem ilícita → prejuízo alheio.",
+        "Pena do caput: reclusão de [[1 a 5 anos]] e multa.",
+        "O erro pode ser [[induzido]] (criado) ou [[mantido]] (aproveitado).",
+        "O [[silêncio]] proposital pode ser meio fraudulento.",
+        "Enganado e prejudicado podem ser pessoas diferentes.",
+        "Exige dolo + fim de obter vantagem ilícita; não há forma culposa.",
+        "Fraude em concurso público: hoje é o crime do [[art. 311-A]] do CP.",
+        "Fraude a credores na falência é crime falimentar, não estelionato (Cebraspe 2025)."
+      ],
+      "exemplo": "José, fingindo ser missionário, pede doações para uma \"missão na África\" que não existe; Maria doa R$ 100. Houve fraude, erro, vantagem e prejuízo: estelionato.",
+      "atencao": "Estelionato não exige vítima \"esperta\" ou fraude sofisticada: basta que o meio seja idôneo para enganar aquela vítima concreta."
+    },
+    {
+      "titulo": "B. Consumação, tentativa e a fronteira com o furto mediante fraude",
+      "texto": [
+        "O estelionato é **crime material de duplo resultado**: consuma-se com a **obtenção da vantagem** ilícita somada ao **prejuízo** alheio. A **tentativa é plenamente possível**. Se o agente obtém, por fraude, um **cheque** da vítima, o crime só se consuma quando ele **recebe o valor**; antes disso, há tentativa (posição majoritária).",
+        "A distinção mais cobrada é com o **furto mediante fraude** (art. 155, § 4º, II). No **furto**, a fraude serve para **diminuir a vigilância** da vítima e permitir a **subtração**; a vítima não quer entregar o bem. No **estelionato**, a fraude faz a vítima **entregar voluntariamente** o bem, acreditando no engano.",
+        "Casos de fronteira: o falso **manobrista** que recebe a chave e foge com o carro é, para a posição que prevalece, estelionato (a vítima entregou o carro enganada), embora haja corrente pelo furto qualificado (a entrega seria vigiada, só para estacionar). O falso **mecânico** que recebe o carro e dele se apropria também é estelionato (Cebraspe 2025). Já o mágico que **troca o relógio** por uma cópia, distraindo o vendedor, comete **furto qualificado pela fraude** (FGV 2024)."
+      ],
+      "itens": [
+        "Natureza: crime [[material]] de duplo resultado (vantagem + prejuízo).",
+        "Tentativa: [[admitida]].",
+        "Cheque obtido por fraude: consuma quando o agente [[recebe o valor]].",
+        "Fraude para a vítima [[entregar]] o bem = estelionato.",
+        "Fraude para [[distrair]] e subtrair = furto mediante fraude.",
+        "Falso mecânico que recebe o carro e foge: estelionato (Cebraspe 2025).",
+        "Troca de relógio por cópia com o vendedor distraído: furto qualificado pela fraude.",
+        "Gato de energia: furto; medidor adulterado para registrar menos: tem prevalecido estelionato."
+      ],
+      "exemplo": "Golpista se passa por técnico da operadora para entrar na casa e, enquanto o morador busca um documento, leva a TV: furto qualificado pela fraude. Se o golpista dissesse que precisava levar a TV para a assistência e o morador a entregasse: estelionato.",
+      "atencao": "A pergunta decisiva é: a vítima quis entregar o bem? Se sim (ainda que enganada), estelionato. Se a entrega era só momentânea e vigiada ou não houve entrega, furto."
+    },
+    {
+      "titulo": "C. Estelionato e falso; moeda grosseira",
+      "texto": [
+        "Quando o agente usa **documento falso** para aplicar o golpe, STF e STJ falam em concurso de crimes, **mas** a Súmula 17 do STJ resolve a maior parte dos casos: se o falso **se esgota** no estelionato, sem mais potencialidade lesiva, ele é **absorvido** (consunção: crime-meio absorvido pelo crime-fim). Se o documento continua apto a enganar outras pessoas, responde-se pelos dois crimes.",
+        "A **nota grosseiramente falsificada** não engana o público em geral, por isso não configura moeda falsa (crime federal); mas pode enganar a vítima concreta, configurando, em tese, **estelionato**, da competência da **Justiça Estadual** (Súmula 73 do STJ)."
+      ],
+      "itens": [
+        "Súmula 17 do STJ: falso que se exaure no estelionato, [[sem mais potencialidade lesiva]], é absorvido.",
+        "Falso que segue apto a novos golpes: [[concurso]] de crimes.",
+        "Nota grosseiramente falsificada: [[estelionato]], não moeda falsa.",
+        "Competência no caso da nota grosseira: [[Justiça Estadual]] (Súmula 73 do STJ).",
+        "A absorção não é automática: \"toda vez\" é falso (FCC 2021)."
+      ],
+      "juris": [
+        {"t": "STJ, Súmula 17: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
+        {"t": "STJ, Súmula 73: a utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "exemplo": "Maria falsifica um simples formulário só para obter um desconto indevido em uma loja; depois disso, o papel não serve para mais nada. Responde apenas por estelionato.",
+      "atencao": "Nota falsa de boa qualidade, que engana qualquer pessoa, é moeda falsa (art. 289, Justiça Federal). Só a falsificação grosseira vai para o estelionato."
+    },
+    {
+      "titulo": "D. Estelionato privilegiado (§ 1º)",
+      "texto": [
+        "Se o criminoso é **primário** e é de **pequeno valor o prejuízo**, o juiz pode aplicar o tratamento do furto privilegiado (art. 155, § 2º): substituir a reclusão por detenção, diminuir a pena de **1/3 a 2/3** ou aplicar **somente a multa**.",
+        "Atenção ao detalhe da redação: no furto se mede o valor da **coisa**; no estelionato, o valor do **prejuízo**. Pequeno valor, para a jurisprudência, é o que não passa de **um salário mínimo** da época do fato."
+      ],
+      "lei": "§ 1º - Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º.",
+      "itens": [
+        "Requisitos: agente [[primário]] e [[pequeno valor do prejuízo]].",
+        "Parâmetro: até [[um salário mínimo]].",
+        "Efeitos: detenção, redução de 1/3 a 2/3 ou só multa.",
+        "O privilégio tem previsão expressa (FCC 2021 tentou dizer que não tinha)."
+      ],
+      "exemplo": "José, primário, anuncia um celular falso na internet e recebe R$ 100 de sinal de Maria, depois some. Há estelionato, com possibilidade do privilégio do § 1º.",
+      "atencao": "Ressarcir o dano no estelionato comum não extingue a punibilidade: pode gerar arrependimento posterior (art. 16) se for antes do recebimento da denúncia. Não confunda com o privilégio."
+    },
+    {
+      "titulo": "E. Formas equiparadas do § 2º (incisos I a IV)",
+      "texto": [
+        "O § 2º traz condutas que recebem **a mesma pena do caput**. **I - Disposição de coisa alheia como própria**: vender, permutar, dar em pagamento, em locação ou em garantia coisa alheia como se fosse sua (José vende a bicicleta do irmão).",
+        "**II - Alienação ou oneração fraudulenta de coisa própria**: vender, permutar, dar em pagamento ou garantia coisa própria **inalienável, gravada de ônus ou litigiosa**, ou imóvel já prometido à venda a terceiro em prestações, **silenciando** sobre isso.",
+        "**III - Defraudação de penhor**: o devedor que mantém a posse do objeto empenhado o aliena sem consentimento do credor ou de outro modo frustra a garantia. **IV - Fraude na entrega de coisa**: defraudar substância, qualidade ou quantidade da coisa que se deve entregar (troca as rodas do carro vendido por outras piores)."
+      ],
+      "lei": "§ 2º - Nas mesmas penas incorre quem:\nI - vende, permuta, dá em pagamento, em locação ou em garantia coisa alheia como própria;\nII - vende, permuta, dá em pagamento ou em garantia coisa própria inalienável, gravada de ônus ou litigiosa, ou imóvel que prometeu vender a terceiro, mediante pagamento em prestações, silenciando sobre qualquer dessas circunstâncias;\nIII - defrauda, mediante alienação não consentida pelo credor ou por outro modo, a garantia pignoratícia, quando tem a posse do objeto empenhado;\nIV - defrauda substância, qualidade ou quantidade de coisa que deve entregar a alguém;",
+      "itens": [
+        "Formas equiparadas têm [[a mesma pena]] do caput.",
+        "Vender coisa alheia como própria: [[disposição de coisa alheia como própria]] (I).",
+        "Vender imóvel já prometido a outro em prestações, calando: inciso [[II]].",
+        "Devedor que vende o bem empenhado que ficou com ele: [[defraudação de penhor]] (III).",
+        "Trocar peças do bem vendido por outras piores: [[fraude na entrega de coisa]] (IV).",
+        "No inciso II o meio fraudulento é o silêncio sobre o ônus ou a litigiosidade."
+      ],
+      "exemplo": "José dá a bicicleta como garantia de um empréstimo, mas fica com ela porque o credor não tinha onde guardá-la; depois a vende a terceiro sem avisar o credor: defraudação de penhor (§ 2º, III)."
+    },
+    {
+      "titulo": "F. Fraude para receber seguro (V) e cheque sem fundos (VI)",
+      "texto": [
+        "**Inciso V**: destruir ou ocultar coisa própria, lesar o próprio corpo ou a saúde, ou agravar lesão ou doença, **com o intuito de haver indenização ou valor de seguro**. O sujeito passivo é a **seguradora**, não o próprio segurado. É a **única forma equiparada formal**: consuma-se com a conduta fraudulenta, ainda que a indenização não seja recebida.",
+        "**Inciso VI**: emitir cheque sem suficiente provisão de fundos ou frustrar seu pagamento. Exige **fraude desde a emissão**: o agente sabe que não tem fundos. Se tinha dinheiro e depois precisou sacá-lo, ou se o cheque foi dado **pré-datado como garantia** de dívida, não há crime (Súmula 246 do STF; JT 84, tese 11). Cheque para **dívida de jogo** também não configura o crime, porque essa dívida não é judicialmente exigível.",
+        "Aqui há uma exceção importante: no cheque sem fundos, **pagar antes da denúncia impede a ação penal**; pagar **depois do recebimento** da denúncia **não obsta** o prosseguimento (Súmula 554 do STF). A JT 84 (tese 8) fala em reparação antes do **oferecimento** da denúncia. No estelionato comum, ressarcir não extingue a punibilidade.",
+        "Competência: no estelionato mediante **falsificação de cheque**, o juízo é o do local da obtenção da vantagem (Súmula 48 do STJ). Desde 2021, porém, nos golpes por **depósito, cheque sem fundos ou com pagamento frustrado, ou transferência de valores**, a competência é a do **domicílio da vítima** (CPP, art. 70, § 4º)."
+      ],
+      "lei": "V - destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o próprio corpo ou a saúde, ou agrava as consequências da lesão ou doença, com o intuito de haver indenização ou valor de seguro;\nVI - emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento.",
+      "itens": [
+        "Fraude para seguro: sujeito passivo é a [[seguradora]].",
+        "Fraude para seguro é a única forma equiparada [[formal]].",
+        "Cheque sem fundos exige [[fraude]] na emissão (Súmula 246 do STF).",
+        "Cheque [[pré-datado]] dado em garantia: não é crime.",
+        "Cheque para dívida de jogo: não é crime.",
+        "Pagou o cheque [[após o recebimento]] da denúncia: a ação prossegue (Súmula 554).",
+        "Golpe por depósito, cheque sem fundos ou transferência: foro do [[domicílio da vítima]] (CPP, art. 70, § 4º).",
+        "Falsificação de cheque: local da obtenção da vantagem (Súmula 48 do STJ)."
+      ],
+      "juris": [
+        {"t": "STF, Súmula 246: comprovado não ter havido fraude, não se configura o crime de emissão de cheque sem fundos.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"},
+        {"t": "STF, Súmula 554: o pagamento de cheque emitido sem provisão de fundos, após o recebimento da denúncia, não obsta ao prosseguimento da ação penal.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"},
+        {"t": "STJ, Súmula 48: compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de estelionato cometido mediante falsificação de cheque.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
+        {"t": "STJ, Jurisprudência em Teses, ed. 84, tese 8: o ressarcimento integral do dano no estelionato do caput não extingue a punibilidade, salvo no cheque sem fundos com reparação antes do oferecimento da denúncia.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"}
+      ],
+      "exemplo": "José bate o próprio carro de propósito para acionar o seguro. O crime do § 2º, V está consumado com a fraude, mesmo que a seguradora descubra e não pague nada.",
+      "atencao": "\"Reparar o dano extingue a punibilidade do estelionato\": errado como regra. Só no cheque sem fundos, e antes da denúncia."
+    },
+    {
+      "titulo": "G. Cessão de conta laranja (§ 2º, VII, Lei 15.397/2026)",
+      "texto": [
+        "A Lei 15.397/2026 (publicada em 04/05/2026) criou a figura de quem **cede, gratuita ou onerosamente, conta bancária** para que nela transitem recursos destinados ao **financiamento de atividade criminosa** ou que **dela sejam fruto**. É a resposta legal às \"contas laranja\" usadas em golpes por Pix.",
+        "Não se exige que o cedente obtenha vantagem: a cessão **gratuita** também é crime. A pena é a do caput (1 a 5 anos). Como é lei penal nova e mais grave, só alcança fatos a partir de sua vigência."
+      ],
+      "lei": "VII – cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto.",
+      "itens": [
+        "Conduta: [[ceder]] conta bancária para trânsito de recursos do crime.",
+        "Cessão pode ser [[gratuita]] ou onerosa.",
+        "Não exige que o cedente obtenha [[vantagem]].",
+        "Incluída pela [[Lei 15.397/2026]].",
+        "Pena: a mesma do caput."
+      ],
+      "exemplo": "A sogra empresta a conta ao genro golpista, recebe os Pix das vítimas e repassa tudo a ele, sem ficar com nada: responde pelo art. 171, § 2º, VII."
+    },
+    {
+      "titulo": "H. Fraude eletrônica (§§ 2º-A e 2º-B)",
+      "texto": [
+        "O § 2º-A é uma **qualificadora**: pena de **reclusão de 4 a 8 anos e multa** se a fraude usa **informações fornecidas pela vítima ou por terceiro induzido a erro** por meio de **redes sociais, contatos telefônicos, e-mail fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet**, ou meio análogo. A \"duplicação de dispositivo eletrônico ou aplicação de internet\" (o celular ou o WhatsApp clonado) entrou com a Lei 15.397/2026.",
+        "O § 2º-B é uma **majorante** da fraude eletrônica: **+1/3 a 2/3** se o crime usa **servidor mantido fora do território nacional**, conforme a relevância do resultado gravoso.",
+        "Não confunda com o **furto mediante fraude eletrônica** (art. 155, § 4º-B, 4 a 10 anos): no furto, o agente **tira** o dinheiro sem a vítima perceber (invade a conta com senha capturada); na fraude eletrônica, a **vítima é enganada e transfere** ela mesma."
+      ],
+      "lei": "§ 2º-A. A pena é de reclusão, de 4 (quatro) a 8 (oito) anos, e multa, se a fraude é cometida com a utilização de informações fornecidas pela vítima ou por terceiro induzido a erro por meio de redes sociais, contatos telefônicos, envio de correio eletrônico fraudulento, duplicação de dispositivo eletrônico ou aplicação de internet, ou por qualquer outro meio fraudulento análogo.\n§ 2º-B. A pena prevista no § 2º-A deste artigo, considerada a relevância do resultado gravoso, aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional.",
+      "itens": [
+        "Fraude eletrônica: [[4 a 8 anos]] e multa (qualificadora).",
+        "Servidor fora do país: [[+1/3 a 2/3]] (majorante do § 2º-B).",
+        "Informações podem vir da vítima ou de [[terceiro]] induzido a erro.",
+        "WhatsApp clonado: \"[[duplicação de dispositivo eletrônico]]\" (Lei 15.397/2026).",
+        "Vítima enganada transfere: fraude eletrônica (171, § 2º-A).",
+        "Agente tira o dinheiro sem a vítima perceber: [[furto eletrônico]] (155, § 4º-B).",
+        "Furto eletrônico com servidor no exterior também é +1/3 a 2/3 (155, § 4º-C, I)."
+      ],
+      "exemplo": "Golpista clona o WhatsApp de Pedro e pede R$ 300 à amiga dele, que faz o Pix achando que ajuda Pedro: fraude eletrônica (4 a 8 anos).",
+      "atencao": "A fraude eletrônica é qualificadora (novos limites de pena), não causa de aumento (VUNESP 2023). E as informações não precisam vir só da vítima: podem vir de terceiro enganado."
+    },
+    {
+      "titulo": "I. Estelionato contra entidade pública e \"estelionato previdenciário\" (§ 3º)",
+      "texto": [
+        "Aumenta-se a pena de **um terço** se o crime é cometido contra **entidade de direito público** ou **instituto de economia popular, assistência social ou beneficência**. O caso mais comum é a fraude contra o **INSS**, daí o nome \"estelionato previdenciário\".",
+        "A consumação tem **natureza binária**, conforme o autor: para o **próprio beneficiário** do pagamento indevido, é **crime permanente** (a prescrição corre a partir do último recebimento); para o **terceiro** que fraudou a concessão em favor de outro, é **crime instantâneo de efeitos permanentes** (a prescrição corre da primeira parcela).",
+        "Situação diferente é a do parente que, após a **morte do segurado** (benefício legítimo na origem), continua sacando com o cartão magnético: cada saque é um **novo crime**, não há crime único nem permanência, e o STJ aplica a **continuidade delitiva** (JT 84, tese 6).",
+        "Não cabe **insignificância** no estelionato contra a administração pública, nem na fraude ao seguro-desemprego. E **devolver** o valor antes da denúncia **não extingue** a punibilidade: pode, no máximo, gerar arrependimento posterior (art. 16)."
+      ],
+      "lei": "§ 3º - A pena aumenta-se de um terço, se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.",
+      "itens": [
+        "Aumento: [[um terço]] (fixo).",
+        "Para o próprio beneficiário: crime [[permanente]].",
+        "Para o terceiro intermediário: [[instantâneo de efeitos permanentes]].",
+        "Saques após a morte do segurado: um crime por saque, em [[continuidade delitiva]].",
+        "Insignificância contra a administração pública: [[inaplicável]].",
+        "Devolução antes da denúncia: [[não extingue]] a punibilidade (pode ser arrependimento posterior).",
+        "Fraude ao seguro-desemprego também afasta a insignificância (JT 220, tese 4)."
+      ],
+      "juris": [
+        {"t": "STJ, Jurisprudência em Teses, ed. 84, teses 4, 5 e 6: estelionato previdenciário é permanente para o próprio beneficiário; instantâneo de efeitos permanentes para quem age em favor de terceiro; e há continuidade delitiva para o terceiro que, após a morte do beneficiário, saca mensalmente com o cartão magnético.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"},
+        {"t": "STJ, Jurisprudência em Teses, ed. 84, tese 7: a devolução da vantagem à Previdência antes do recebimento da denúncia não extingue a punibilidade do estelionato previdenciário, podendo caracterizar arrependimento posterior.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"},
+        {"t": "STJ, Jurisprudência em Teses, ed. 220, tese 3: o princípio da insignificância é inaplicável ao estelionato cometido contra a administração pública.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"}
+      ],
+      "exemplo": "Maria não comunica ao INSS a morte da mãe aposentada e saca o benefício por dez meses. Não é crime permanente: são dez estelionatos (§ 3º) em continuidade delitiva (Cebraspe, DPU 2017).",
+      "atencao": "A Cebraspe adora dizer que o saque após o óbito é crime permanente ou concurso material. Nenhum dos dois: cada saque é um crime, em continuidade delitiva."
+    },
+    {
+      "titulo": "J. Estelionato contra idoso ou vulnerável (§ 4º)",
+      "texto": [
+        "Aumento de **1/3 até o dobro** se o crime é cometido contra **idoso** (60 anos ou mais) ou **vulnerável** (quem não tem discernimento para resistir ao golpe), considerada a relevância do resultado gravoso (redação da Lei 14.155/2021).",
+        "Direito intertemporal: antes de 2021, o estelionato contra idoso tinha **pena em dobro fixa**. A nova faixa (1/3 ao dobro) é **mais benéfica** e **retroage**. Já o aumento para o **vulnerável** é novidade gravosa e **não retroage**."
+      ],
+      "lei": "§ 4º A pena aumenta-se de 1/3 (um terço) ao dobro, se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso.",
+      "itens": [
+        "Fração: [[1/3 até o dobro]].",
+        "Idoso: [[60 anos]] ou mais.",
+        "Vulnerável: sem discernimento para resistir ao golpe.",
+        "Critério da fração: relevância do [[resultado gravoso]].",
+        "Para o idoso, a lei de 2021 é mais benéfica e [[retroage]].",
+        "Para o vulnerável, é mais grave e não retroage."
+      ],
+      "exemplo": "Golpe do falso funcionário do banco aplicado a uma senhora de 75 anos, que perde R$ 40 mil: fraude eletrônica (§ 2º-A), com aumento do § 4º, que pode chegar ao dobro pela gravidade do resultado.",
+      "atencao": "A FCC (2021) trocou para \"1/6 a 2/3\". O correto é 1/3 ao dobro. Não confunda com a idade de 70 anos, que só importava para a antiga regra da ação penal."
+    },
+    {
+      "titulo": "K. Ação penal no estelionato: a linha do tempo",
+      "texto": [
+        "Fase 1 (até 22/01/2020): ação **pública incondicionada**, regra geral do CP. Fase 2 (de 23/01/2020 a 03/05/2026): o Pacote Anticrime incluiu o § 5º e a ação passou a ser **condicionada à representação**, salvo se a vítima fosse a **Administração Pública** (direta ou indireta), **criança ou adolescente**, **pessoa com deficiência** ou **maior de 70 anos ou incapaz**.",
+        "Fase 3 (a partir de 04/05/2026): a **Lei 15.397/2026 revogou o § 5º**. Como a lei não diz mais nada, aplica-se a regra geral: ação **pública incondicionada**, em qualquer hipótese.",
+        "Essa revogação é **gravosa** ao réu (dispensa a representação e acaba com a decadência), então **não retroage**: fatos de 23/01/2020 a 03/05/2026 seguem dependendo de representação, com as exceções do antigo § 5º.",
+        "Sobre a retroatividade do § 5º criado em 2019 (norma mista), STF e STJ divergiram: para o **STJ**, alcançava só os casos em que a **denúncia ainda não tinha sido oferecida**; para o **STF**, alcançava processos em curso **até o trânsito em julgado**. O tema chegou a ser afetado como repetitivo no STJ (Tema 1138), sem tese firmada."
+      ],
+      "itens": [
+        "Fatos a partir de [[04/05/2026]]: ação pública incondicionada.",
+        "Fatos de 23/01/2020 a 03/05/2026: em regra, [[condicionada à representação]].",
+        "Exceções da fase 2: Administração Pública, criança/adolescente, pessoa com deficiência, [[maior de 70 anos]] ou incapaz.",
+        "A revogação do § 5º é gravosa e [[não retroage]].",
+        "Retroatividade do § 5º (2019): STJ até o oferecimento da denúncia; STF até o [[trânsito em julgado]].",
+        "Tema 1138 do STJ: afetado, sem tese firmada.",
+        "Art. 171-A (ativos virtuais): ação pública incondicionada."
+      ],
+      "juris": [
+        {"t": "STJ, Tema 1138 (pendente): alcance retroativo do § 5º do art. 171 (representação), incluído pela Lei 13.964/2019. STF admitia a retroação até o trânsito em julgado; STJ, só sem denúncia oferecida.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1138&cod_tema_final=1138", "status": "atencao"}
+      ],
+      "exemplo": "Golpe aplicado em março de 2026 contra um homem de 40 anos: depende de representação. O mesmo golpe aplicado em julho de 2026: ação incondicionada.",
+      "atencao": "Questões anteriores a 2026 dão como errado \"o estelionato contra idoso de 65 anos é de ação incondicionada\" (a exceção era só para maior de 70). Para fatos atuais, a resposta mudou: a ação é incondicionada sempre. Confira sempre a data do fato."
+    },
+    {
+      "titulo": "L. Fraude com ativos virtuais (art. 171-A)",
+      "texto": [
+        "Criado pela Lei 14.478/2022 (vigência em junho de 2023), pune quem **organiza, gere, oferta ou distribui carteiras** ou **intermedeia operações** com **ativos virtuais, valores mobiliários ou quaisquer ativos financeiros**, com o fim de obter vantagem ilícita em prejuízo alheio, mediante fraude. Pena: **reclusão de 4 a 8 anos e multa**.",
+        "Diferenças para o art. 171: é **crime formal** (basta a conduta com o fim de obter a vantagem, ainda que ela não venha), **tipo misto alternativo** (praticar mais de um verbo no mesmo contexto é crime único) e **norma penal em branco** (ativo virtual é definido no art. 3º da Lei 14.478/2022). Com mínima de 4 anos, **não cabe ANPP** nem **suspensão condicional do processo**.",
+        "A simples venda fraudulenta de um ativo virtual, sem a gestão ou intermediação típica, pode ser estelionato comum. Quanto à ação penal, prevalece que é **pública incondicionada** (tipo autônomo, sem regra própria)."
+      ],
+      "lei": "Art. 171-A. Organizar, gerir, ofertar ou distribuir carteiras ou intermediar operações que envolvam ativos virtuais, valores mobiliários ou quaisquer ativos financeiros com o fim de obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento.\nPena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.",
+      "itens": [
+        "Pena: [[4 a 8 anos]] e multa.",
+        "Natureza: crime [[formal]] (o 171 é material).",
+        "Tipo misto [[alternativo]]: vários verbos, crime único.",
+        "Norma penal em branco: ativo virtual definido na [[Lei 14.478/2022]].",
+        "Não cabe [[ANPP]] nem suspensão condicional do processo.",
+        "Ação penal: pública incondicionada.",
+        "Corretora falsa de criptomoedas é o exemplo clássico."
+      ],
+      "exemplo": "José cria uma corretora de criptomoedas que promete 10% ao mês e capta R$ 100 mil de Pedro, sem nenhuma operação real: art. 171-A."
+    },
+    {
+      "titulo": "M. Outras fraudes (arts. 172 a 179)",
+      "texto": [
+        "**Duplicata simulada (172)**: emitir fatura, duplicata ou nota de venda que não corresponda à mercadoria vendida ou ao serviço prestado; detenção de 2 a 4 anos e multa. Consuma-se com a **emissão**, sem precisar circular. Para a maioria e o STF, a **duplicata fria** (sem venda nenhuma) também é crime. O parágrafo único pune quem falsifica o Livro de Registro de Duplicatas.",
+        "**Abuso de incapazes (173)**: abusar da necessidade, paixão ou inexperiência de **menor**, ou da alienação ou debilidade mental de outrem, induzindo-o a ato com efeito jurídico em prejuízo; reclusão de 2 a 6 anos e multa; não exige fraude, mas abuso da vulnerabilidade. **Induzimento à especulação (174)**: induzir inexperiente ou mentalmente inferior a jogo, aposta ou especulação que o agente sabe ou deve saber ruinosa; reclusão de 1 a 3 anos.",
+        "**Fraude no comércio (175)**: o comerciante engana o consumidor vendendo como verdadeira mercadoria falsificada ou deteriorada, ou entregando uma por outra; detenção de 6 meses a 2 anos, ou multa; forma qualificada no § 1º (metais e pedras preciosas, 1 a 5 anos) e privilégio no § 2º.",
+        "**Art. 176**: tomar refeição, hospedar-se ou usar transporte **sem dispor de recursos** para pagar; detenção de 15 dias a 2 meses, ou multa; ação **condicionada à representação** e possibilidade de **perdão judicial**. Quem tem dinheiro e se recusa a pagar não comete crime. Completam o capítulo: fraudes em sociedades por ações (177), emissão irregular de warrant (178) e **fraude à execução (179)**, esta de **ação penal privada**."
+      ],
+      "lei": "Art. 176 - Tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos para efetuar o pagamento:\nPena - detenção, de quinze dias a dois meses, ou multa.\nParágrafo único - Somente se procede mediante representação, e o juiz pode, conforme as circunstâncias, deixar de aplicar a pena.",
+      "itens": [
+        "Duplicata simulada consuma-se com a [[emissão]] do título.",
+        "Duplicata fria: para a maioria e o STF, [[é crime]].",
+        "Abuso de incapazes dispensa [[fraude]]: basta abusar da vulnerabilidade.",
+        "Art. 176 exige que o agente [[não disponha de recursos]].",
+        "Art. 176: ação [[condicionada à representação]] e perdão judicial possível.",
+        "Tem dinheiro e não paga por birra: [[não há crime]] (só cobrança civil).",
+        "Fraude à execução (179): ação penal [[privada]].",
+        "Warrant (178): crime unissubsistente, sem tentativa."
+      ],
+      "exemplo": "Turista almoça em restaurante e, na hora de pagar, descobre que a carteira foi furtada: não há crime do art. 176, por falta de dolo (erro sobre o elemento do tipo).",
+      "atencao": "A Cebraspe (DPE AC 2024) disse que a fraude à execução é de ação pública condicionada: errado, é privada (art. 179, parágrafo único)."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Estelionato × furto mediante fraude",
+      "cor": "azul",
+      "linhas": [
+        "Estelionato: a fraude leva a vítima a [[entregar]] o bem.",
+        "Furto mediante fraude: a fraude [[distrai]] a vítima para o agente subtrair.",
+        "Falso mecânico que recebe o carro: estelionato.",
+        "Troca de relógio por cópia, com o vendedor distraído: furto qualificado.",
+        "Vítima enganada faz o Pix: fraude eletrônica (171, § 2º-A).",
+        "Agente invade a conta e transfere: furto eletrônico (155, § 4º-B)."
+      ],
+      "caiEmProva": "A pergunta que resolve: a vítima quis transferir a posse do bem? Se sim, estelionato."
+    },
+    {
+      "titulo": "Penas do capítulo VI",
+      "cor": "verde",
+      "linhas": [
+        "171 caput e § 2º: reclusão de [[1 a 5 anos]] e multa.",
+        "171, § 2º-A (fraude eletrônica): [[4 a 8 anos]] e multa.",
+        "171-A (ativos virtuais): 4 a 8 anos e multa.",
+        "172 (duplicata simulada): detenção de 2 a 4 anos e multa.",
+        "173 (abuso de incapazes): reclusão de 2 a 6 anos e multa.",
+        "176: detenção de 15 dias a 2 meses, ou multa."
+      ],
+      "caiEmProva": "Com mínima de 4 anos, o 171-A não admite ANPP nem sursis processual."
+    },
+    {
+      "titulo": "Aumentos de pena no estelionato",
+      "cor": "laranja",
+      "linhas": [
+        "§ 2º-B: servidor fora do país, [[+1/3 a 2/3]] (só para a fraude eletrônica).",
+        "§ 3º: entidade de direito público, economia popular, assistência social ou beneficência, [[+1/3]].",
+        "§ 4º: idoso (60+) ou vulnerável, [[1/3 ao dobro]].",
+        "Critério do § 2º-B e do § 4º: relevância do resultado gravoso.",
+        "§ 1º não aumenta: é o privilégio (primário + pequeno prejuízo)."
+      ],
+      "caiEmProva": "A FCC trocou a fração do idoso por \"1/6 a 2/3\": o correto é 1/3 ao dobro."
+    },
+    {
+      "titulo": "Formas equiparadas (§ 2º)",
+      "cor": "roxo",
+      "linhas": [
+        "I - coisa [[alheia]] vendida ou dada em garantia como própria.",
+        "II - coisa própria inalienável, gravada ou litigiosa, calando sobre isso.",
+        "III - defraudação de [[penhor]].",
+        "IV - fraude na entrega de coisa.",
+        "V - fraude para [[seguro]] (formal; vítima é a seguradora).",
+        "VI - cheque sem fundos ou pagamento frustrado.",
+        "VII - cessão de conta [[laranja]] (2026)."
+      ],
+      "caiEmProva": "Só o inciso V é crime formal; os demais exigem vantagem e prejuízo."
+    },
+    {
+      "titulo": "Cheque sem fundos: regras",
+      "cor": "vermelho",
+      "linhas": [
+        "Sem fraude, não há crime ([[Súmula 246]] do STF).",
+        "Pré-datado em garantia de dívida: [[atípico]].",
+        "Dívida de jogo: atípico.",
+        "Pagou antes da denúncia: impede a ação penal.",
+        "Pagou após o recebimento da denúncia: ação prossegue ([[Súmula 554]]).",
+        "Foro: domicílio da vítima (CPP, art. 70, § 4º)."
+      ],
+      "caiEmProva": "É a única hipótese em que reparar o dano no estelionato extingue a punibilidade."
+    },
+    {
+      "titulo": "Estelionato previdenciário (§ 3º)",
+      "cor": "azul",
+      "linhas": [
+        "Próprio beneficiário: crime [[permanente]] (prescrição do último recebimento).",
+        "Terceiro que fraudou para outro: [[instantâneo de efeitos permanentes]].",
+        "Saques após a morte do segurado: um crime por saque, [[continuidade delitiva]].",
+        "Insignificância: não cabe.",
+        "Devolução antes da denúncia: não extingue; pode ser arrependimento posterior."
+      ],
+      "caiEmProva": "DPU 2017 (Cebraspe): saque após óbito com cartão do falecido NÃO é crime permanente."
+    },
+    {
+      "titulo": "Ação penal: qual a regra para a data do fato?",
+      "cor": "vermelho",
+      "linhas": [
+        "Até 22/01/2020: [[incondicionada]].",
+        "De 23/01/2020 a 03/05/2026: [[condicionada à representação]], com exceções.",
+        "Exceções: Administração Pública; criança ou adolescente; pessoa com deficiência; maior de 70 ou incapaz.",
+        "A partir de 04/05/2026: [[incondicionada]] sempre (§ 5º revogado).",
+        "A revogação é gravosa: não retroage."
+      ],
+      "caiEmProva": "Idoso de 60 a 69 anos, golpe em 2025: dependia de representação. Golpe em julho de 2026: incondicionada."
+    },
+    {
+      "titulo": "171 × 171-A",
+      "cor": "verde",
+      "linhas": [
+        "171: crime [[material]]; 171-A: crime [[formal]].",
+        "171: 1 a 5 anos; 171-A: 4 a 8 anos.",
+        "171 (caput): cabe ANPP e sursis processual; 171-A: não cabe nenhum.",
+        "171-A: organizar, gerir, ofertar, distribuir carteiras ou intermediar operações.",
+        "171-A: norma penal em branco (Lei 14.478/2022)."
+      ],
+      "caiEmProva": "Simples venda fraudulenta de criptoativo pode ser 171; o 171-A exige a gestão ou intermediação."
+    },
+    {
+      "titulo": "Outras fraudes: ação penal e detalhes",
+      "cor": "roxo",
+      "linhas": [
+        "176 (comer, hospedar, transporte sem recursos): [[representação]] + perdão judicial.",
+        "179 (fraude à execução): ação [[privada]].",
+        "172: consuma com a emissão; duplicata fria é crime.",
+        "173: abuso de menor ou deficiente mental, sem precisar de fraude.",
+        "175: só o comerciante pode ser autor; tem privilégio (§ 2º)."
+      ],
+      "caiEmProva": "No art. 176, quem tem dinheiro e se recusa a pagar não comete crime."
+    },
+    {
+      "titulo": "Súmulas do estelionato",
+      "cor": "laranja",
+      "linhas": [
+        "STJ 17: falso que se exaure é [[absorvido]].",
+        "STJ 73: nota grosseira é estelionato, Justiça Estadual.",
+        "STJ 48: falsificação de cheque, juízo do local da vantagem.",
+        "STF 246: cheque sem fundos exige fraude.",
+        "STF 554: pagar o cheque após o recebimento da denúncia não impede a ação."
+      ],
+      "caiEmProva": "A absorção da Súmula 17 depende de o falso não ter mais potencialidade lesiva."
+    }
+  ],
+  "prova": [
+    {"ponto": "Estelionato × furto mediante fraude", "banca": "Ambas", "como": "Caso com manobrista, mecânico, técnico ou troca de objeto; a pergunta é se a vítima entregou o bem (estelionato) ou se foi distraída para a subtração (furto)."},
+    {"ponto": "Ação penal após a Lei 15.397/2026", "banca": "Ambas", "como": "Afirma que o estelionato depende de representação; hoje é incondicionado, mas fatos de 23/01/2020 a 03/05/2026 seguem a regra antiga."},
+    {"ponto": "Exceções do antigo § 5º (maior de 70 anos)", "banca": "Cebraspe", "como": "Questões antigas trocam 70 por 60 anos; para fatos daquele período, a exceção era para maior de 70."},
+    {"ponto": "Fraude eletrônica (§ 2º-A) e servidor no exterior (§ 2º-B)", "banca": "Ambas", "como": "Troca as penas (4 a 8 anos) e as frações (+1/3 a 2/3); chama a qualificadora de causa de aumento."},
+    {"ponto": "Furto eletrônico × fraude eletrônica", "banca": "AOCP", "como": "Caso em que o agente subtrai valores por dispositivo eletrônico (furto, 155, § 4º-B) versus vítima enganada que transfere (171, § 2º-A)."},
+    {"ponto": "Estelionato contra idoso ou vulnerável", "banca": "Ambas", "como": "Pergunta a fração: 1/3 ao dobro; idoso é quem tem 60 anos ou mais."},
+    {"ponto": "Estelionato previdenciário: natureza do crime", "banca": "Cebraspe", "como": "Saques após a morte do segurado dados como crime permanente ou concurso material; correto é continuidade delitiva."},
+    {"ponto": "Insignificância no estelionato contra a administração", "banca": "Cebraspe", "como": "Item admite bagatela por valor baixo; STJ não admite."},
+    {"ponto": "Reparação do dano no estelionato", "banca": "Ambas", "como": "Afirma que devolver o valor antes da denúncia extingue a punibilidade; só no cheque sem fundos. No resto, arrependimento posterior."},
+    {"ponto": "Cheque sem fundos (Súmulas 246 e 554)", "banca": "Ambas", "como": "Cheque pré-datado em garantia, pagamento antes ou depois da denúncia."},
+    {"ponto": "Súmula 17 do STJ (falso × estelionato)", "banca": "Ambas", "como": "Afirma que o estelionato sempre absorve o falso; só quando o falso se exaure."},
+    {"ponto": "Fraude para seguro é formal", "banca": "Cebraspe", "como": "Item exige o recebimento da indenização para a consumação: errado."},
+    {"ponto": "Conta laranja (§ 2º, VII)", "banca": "Ambas", "como": "Novidade de 2026: cessão gratuita também é crime, sem exigir vantagem do cedente."},
+    {"ponto": "Art. 171-A", "banca": "AOCP", "como": "Pena de 4 a 8 anos, crime formal, sem ANPP; ação incondicionada."},
+    {"ponto": "Art. 176", "banca": "AOCP", "como": "Ação condicionada, perdão judicial e a exigência de não dispor de recursos."},
+    {"ponto": "Crime falimentar × estelionato", "banca": "Cebraspe", "como": "Fraude a credores na falência descrita como estelionato; é crime da Lei 11.101/2005 (especialidade)."}
+  ],
+  "flash": [
+    {"f": "Estelionato: quatro elementos encadeados.", "v": "Fraude → erro da vítima (induzida ou mantida) → vantagem ilícita → prejuízo alheio."},
+    {"f": "Estelionato: pena do caput.", "v": "Reclusão de 1 a 5 anos e multa."},
+    {"f": "Cliente percebe no caixa que recebeu R$ 80 de troco a mais e vai embora calado. Qual o crime?", "v": "Estelionato: manteve a vítima em erro pelo silêncio. Se só percebesse depois, em casa, seria art. 169."},
+    {"f": "Estelionato é formal ou material? Cabe tentativa?", "v": "Material de duplo resultado (vantagem + prejuízo); cabe tentativa."},
+    {"f": "Golpista obtém, por fraude, um cheque da vítima, mas é preso antes de descontá-lo. Consumado ou tentado?", "v": "Tentado (posição majoritária): a consumação exige o recebimento do valor."},
+    {"f": "Falso mecânico recebe o carro da vítima e foge. Furto mediante fraude?", "v": "Não: estelionato. A fraude fez a vítima entregar o carro (Cebraspe, MP CE 2025)."},
+    {"f": "Mágico distrai o vendedor e troca o relógio verdadeiro por uma cópia. Qual o crime?", "v": "Furto qualificado pela fraude (155, § 4º, II): a fraude diminuiu a vigilância para a subtração (FGV 2024)."},
+    {"f": "Súmula 17 do STJ.", "v": "Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido."},
+    {"f": "Pagamento com nota grosseiramente falsificada: qual o crime e a Justiça competente?", "v": "Estelionato, Justiça Estadual (Súmula 73 do STJ)."},
+    {"f": "Estelionato privilegiado: requisitos.", "v": "Criminoso primário e pequeno valor do PREJUÍZO (até 1 salário mínimo); aplica-se o art. 155, § 2º."},
+    {"f": "José vende para Maria a bicicleta do irmão, como se fosse sua. Qual a figura?", "v": "Disposição de coisa alheia como própria (171, § 2º, I)."},
+    {"f": "Devedor que ficou na posse do bem empenhado o vende sem consentimento do credor.", "v": "Defraudação de penhor (171, § 2º, III)."},
+    {"f": "Fraude para receber seguro: sujeito passivo e natureza.", "v": "Sujeito passivo é a seguradora; é crime formal (consuma com a fraude, sem precisar receber)."},
+    {"f": "Cheque pré-datado dado em garantia de dívida volta sem fundos. É crime?", "v": "Não. Não é ordem de pagamento à vista e não há fraude (Súmula 246 do STF; JT 84, tese 11)."},
+    {"f": "Cheque sem fundos pago após o recebimento da denúncia: efeito?", "v": "Nenhum sobre a ação penal, que prossegue (Súmula 554 do STF). Pago antes da denúncia, impede a ação."},
+    {"f": "Ressarcir integralmente o dano no estelionato do caput extingue a punibilidade?", "v": "Não (JT 84, tese 8); pode gerar arrependimento posterior. Exceção: cheque sem fundos pago antes da denúncia."},
+    {"f": "Cessão de conta laranja: precisa ser onerosa? O cedente precisa lucrar?", "v": "Não e não. Cessão gratuita também é crime (171, § 2º, VII, Lei 15.397/2026)."},
+    {"f": "Fraude eletrônica: pena e majorante do servidor estrangeiro.", "v": "4 a 8 anos e multa (§ 2º-A); +1/3 a 2/3 com servidor fora do país (§ 2º-B)."},
+    {"f": "Golpista clona o WhatsApp e pede Pix à mãe da vítima. Qual o crime?", "v": "Fraude eletrônica (171, § 2º-A): \"duplicação de dispositivo eletrônico\", incluída em 2026."},
+    {"f": "Criminoso usa senha capturada por vírus e transfere da conta da vítima. Qual o crime?", "v": "Furto mediante fraude eletrônica (155, § 4º-B, 4 a 10 anos): a vítima não entregou nada."},
+    {"f": "Estelionato contra idoso ou vulnerável: fração.", "v": "1/3 ao dobro, conforme a relevância do resultado gravoso (§ 4º)."},
+    {"f": "Estelionato contra o INSS: de quanto é o aumento?", "v": "1/3 (§ 3º)."},
+    {"f": "Estelionato previdenciário praticado pelo próprio beneficiário: natureza e prescrição.", "v": "Crime permanente; a prescrição corre do último recebimento indevido (JT 84, tese 4)."},
+    {"f": "Servidor do INSS frauda a concessão de benefício para um terceiro: natureza do crime para ele.", "v": "Instantâneo de efeitos permanentes; prescrição a partir da primeira parcela (JT 84, tese 5)."},
+    {"f": "Filha saca a aposentadoria da mãe morta por 10 meses. Crime único, permanente ou continuado?", "v": "Um crime por saque, em continuidade delitiva (JT 84, tese 6)."},
+    {"f": "Devolver ao INSS o valor antes da denúncia extingue a punibilidade do estelionato previdenciário?", "v": "Não; pode caracterizar arrependimento posterior (JT 84, tese 7)."},
+    {"f": "Ação penal no estelionato para golpe de julho de 2026.", "v": "Pública incondicionada: a Lei 15.397/2026 revogou o § 5º."},
+    {"f": "Golpe de 2024 contra pessoa de 72 anos: ação penal?", "v": "Incondicionada, pela exceção do antigo § 5º, IV (maior de 70)."},
+    {"f": "Golpe de 2024 contra pessoa de 65 anos: ação penal?", "v": "Condicionada à representação: a exceção do antigo § 5º era só para maior de 70."},
+    {"f": "Retroatividade do § 5º (2019): STJ × STF.", "v": "STJ: só se a denúncia não tinha sido oferecida. STF: processos em curso, até o trânsito em julgado."},
+    {"f": "Competência no golpe por transferência de valores (Pix).", "v": "Foro do domicílio da vítima (CPP, art. 70, § 4º); várias vítimas, prevenção."},
+    {"f": "Art. 171-A: pena, natureza e benefícios processuais.", "v": "4 a 8 anos; crime formal; não cabe ANPP nem suspensão condicional do processo."},
+    {"f": "Turista sem dinheiro se hospeda e sai sem pagar. Qual o crime e a ação penal?", "v": "Art. 176: detenção de 15 dias a 2 meses ou multa; ação condicionada à representação; cabe perdão judicial."},
+    {"f": "Cliente com dinheiro se recusa a pagar o jantar por achar a comida ruim. Crime?", "v": "Não. O art. 176 exige não dispor de recursos; resta a cobrança civil."},
+    {"f": "Fraude à execução (179): ação penal.", "v": "Privada (somente mediante queixa)."},
+    {"f": "Duplicata simulada: quando se consuma?", "v": "Com a emissão do título, sem precisar circular nem obter vantagem."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Paulo, fingindo ser funcionário de uma concessionária, convenceu Rita a lhe entregar o carro para uma suposta revisão gratuita e desapareceu com o veículo. Nessa situação, Paulo praticou estelionato.", "alternativas": [], "gabarito": "C", "comentario": "A fraude levou a vítima a entregar voluntariamente o carro, acreditando no engano: estelionato (art. 171). Não houve subtração, que é a marca do furto mediante fraude."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O estelionato é crime formal, que se consuma com o emprego do meio fraudulento, independentemente da obtenção da vantagem ilícita.", "alternativas": [], "gabarito": "E", "comentario": "O estelionato do caput é material de duplo resultado: exige a vantagem ilícita e o prejuízo alheio. Formal é a fraude para recebimento de seguro (§ 2º, V) e o art. 171-A."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lúcia percebeu, no momento do pagamento, que o caixa lhe devolvera R$ 50 a mais de troco e, de propósito, nada disse, saindo com o dinheiro. Nessa situação, Lúcia praticou estelionato.", "alternativas": [], "gabarito": "C", "comentario": "Ao perceber o erro na hora e silenciar propositalmente, Lúcia manteve a vítima em erro, e o silêncio funcionou como meio fraudulento (art. 171)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com a jurisprudência sumulada do STJ, o crime de falso será sempre absorvido pelo estelionato quando o documento falsificado for utilizado na prática do golpe.", "alternativas": [], "gabarito": "E", "comentario": "A Súmula 17 do STJ só determina a absorção quando o falso se exaure no estelionato, sem mais potencialidade lesiva. Se o documento continua apto a enganar, há concurso de crimes."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considere que, em julho de 2026, Marcos tenha aplicado um golpe em Ana, de quarenta anos de idade, obtendo dela R$ 3.000. Nessa situação, a ação penal será pública incondicionada.", "alternativas": [], "gabarito": "C", "comentario": "A Lei 15.397/2026 (vigente desde 04/05/2026) revogou o § 5º do art. 171; sem previsão especial, a ação penal é pública incondicionada."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A revogação do § 5º do art. 171 do CP, que exigia representação no estelionato, aplica-se retroativamente aos fatos praticados entre 2020 e 2025, por se tratar de norma processual de aplicação imediata.", "alternativas": [], "gabarito": "E", "comentario": "A norma é mista e, no caso, gravosa ao réu (retira a condição de procedibilidade e a decadência). Por isso não retroage: fatos anteriores a 04/05/2026 seguem a exigência de representação."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Golpista que clona o aplicativo de mensagens de Pedro e, passando-se por ele, convence a mãe de Pedro a fazer uma transferência via Pix pratica fraude eletrônica, punida com reclusão de quatro a oito anos e multa.", "alternativas": [], "gabarito": "C", "comentario": "É a hipótese do art. 171, § 2º-A, que menciona expressamente a duplicação de dispositivo eletrônico ou aplicação de internet (redação da Lei 15.397/2026)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Hacker que, usando senha obtida por programa malicioso, acessa a conta bancária da vítima e transfere valores para si, sem que ela perceba, pratica fraude eletrônica do art. 171, § 2º-A, do CP.", "alternativas": [], "gabarito": "E", "comentario": "A vítima não foi enganada nem entregou nada: o agente subtraiu os valores. O crime é furto mediante fraude por dispositivo eletrônico (art. 155, § 4º-B)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No estelionato praticado contra pessoa idosa, a pena é aumentada de um terço ao dobro, considerada a relevância do resultado gravoso.", "alternativas": [], "gabarito": "C", "comentario": "É a literalidade do art. 171, § 4º, com redação da Lei 14.155/2021."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STJ, o estelionato previdenciário praticado pelo próprio beneficiário dos pagamentos indevidos é crime instantâneo de efeitos permanentes, contando-se a prescrição da primeira parcela recebida.", "alternativas": [], "gabarito": "E", "comentario": "Para o próprio beneficiário, o crime é permanente, com prescrição a partir do último recebimento (JT 84, tese 4). Instantâneo de efeitos permanentes é para o terceiro que frauda em favor de outrem."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A devolução, à Previdência Social, da vantagem obtida com o estelionato previdenciário, antes do recebimento da denúncia, não extingue a punibilidade, mas pode caracterizar arrependimento posterior.", "alternativas": [], "gabarito": "C", "comentario": "É a tese 7 da edição 84 da Jurisprudência em Teses do STJ; a extinção pela reparação só existe no cheque sem fundos."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Comete o crime de fraude no pagamento por meio de cheque quem emite cheque pré-datado como garantia de dívida, caso o título seja devolvido por insuficiência de fundos na data combinada.", "alternativas": [], "gabarito": "E", "comentario": "O cheque pré-datado dado em garantia não é ordem de pagamento à vista e, sem fraude, não há crime (Súmula 246 do STF; JT 84, tese 11)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de fraude para recebimento de indenização ou valor de seguro consuma-se com a prática da conduta fraudulenta, ainda que o agente não chegue a receber a indenização.", "alternativas": [], "gabarito": "C", "comentario": "O art. 171, § 2º, V é a única forma equiparada formal: basta a conduta com o intuito de haver a indenização. O sujeito passivo é a seguradora."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Cometerá o crime do art. 176 do CP o cliente que, embora dispondo de dinheiro, recusa-se a pagar a conta do restaurante por discordar da qualidade do serviço.", "alternativas": [], "gabarito": "E", "comentario": "O tipo exige que o agente não disponha de recursos para pagar. Quem tem dinheiro e se recusa não comete crime; resta a cobrança na esfera civil."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em junho de 2026, Rafael aceitou que um conhecido, envolvido com golpes pela internet, usasse sua conta bancária para receber valores das vítimas, que Rafael repassava integralmente ao conhecido, sem receber nada em troca. Rafael", "alternativas": ["A) não cometeu crime, por não ter obtido vantagem.", "B) cometeu receptação simples.", "C) cometeu o crime de cessão de conta bancária para trânsito de recursos de atividade criminosa, equiparado ao estelionato.", "D) cometeu favorecimento pessoal.", "E) cometeu fraude eletrônica qualificada, com pena de 4 a 8 anos."], "gabarito": "C", "comentario": "A Lei 15.397/2026 incluiu o art. 171, § 2º, VII, que pune a cessão, gratuita ou onerosa, de conta para trânsito de recursos do crime (C). A: a figura dispensa vantagem para o cedente. B: Rafael não adquiriu coisa produto de crime em proveito próprio. D: não se trata de auxiliar o autor a fugir da ação da autoridade. E: Rafael não aplicou a fraude eletrônica."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a fraude eletrônica prevista no art. 171, § 2º-A, do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Trata-se de causa de aumento de pena de um terço até a metade.", "B) Exige que as informações tenham sido fornecidas exclusivamente pela própria vítima.", "C) Tem pena de reclusão de 4 a 10 anos e multa.", "D) Tem a pena aumentada de 1/3 a 2/3 se praticada mediante servidor mantido fora do território nacional.", "E) Não admite a combinação com o aumento por crime contra idoso."], "gabarito": "D", "comentario": "O § 2º-B prevê +1/3 a 2/3 com servidor no exterior (D). A: o § 2º-A é qualificadora, com novos limites. B: as informações podem vir de terceiro induzido a erro. C: a pena é de 4 a 8 anos (4 a 10 é o furto eletrônico). E: não há vedação ao aumento do § 4º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Marta, filha de aposentado falecido, não comunicou o óbito ao INSS e continuou a sacar, com o cartão magnético do pai, o benefício por oito meses. Segundo o STJ, Marta responde por", "alternativas": ["A) um único crime de estelionato, de natureza permanente.", "B) oito estelionatos majorados (art. 171, § 3º), em continuidade delitiva.", "C) oito estelionatos em concurso material.", "D) apropriação indébita previdenciária.", "E) furto mediante fraude, em continuidade delitiva."], "gabarito": "B", "comentario": "O benefício era legítimo na origem; cada saque após o óbito é um novo estelionato contra o INSS (+1/3, § 3º), em continuidade delitiva (JT 84, tese 6) (B). A: não há crime único nem permanência. C: aplica-se o art. 71, não o 69. D: o 168-A é deixar de repassar contribuições. E: a fraude enganou o INSS, que pagou."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acerca do cheque sem fundos (art. 171, § 2º, VI, do CP), assinale a alternativa correta.", "alternativas": ["A) O pagamento do cheque após o recebimento da denúncia extingue a punibilidade.", "B) A emissão de cheque para pagamento de dívida de jogo configura o crime.", "C) Configura-se o crime ainda que comprovada a ausência de fraude, bastando a falta de fundos.", "D) Comprovado não ter havido fraude, não se configura o crime.", "E) O cheque pré-datado dado como garantia configura o crime se não houver fundos na data combinada."], "gabarito": "D", "comentario": "É a Súmula 246 do STF (D). A: após o recebimento da denúncia, a ação prossegue (Súmula 554). B: a dívida de jogo não é exigível, e não há crime. C: contraria a Súmula 246. E: o pré-datado em garantia não configura o crime."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Golpe aplicado em março de 2025 contra vítima de 66 anos, que perdeu R$ 5.000. Quanto à ação penal, é correto afirmar que", "alternativas": ["A) é pública incondicionada, porque a vítima é idosa.", "B) é privada, mediante queixa.", "C) é pública condicionada à representação, pois a exceção do antigo § 5º alcançava apenas o maior de 70 anos.", "D) é pública incondicionada, porque a Lei 15.397/2026 retroage.", "E) depende de requisição do Ministro da Justiça."], "gabarito": "C", "comentario": "O fato é de 2025, quando vigia o § 5º: a regra era a representação, e a exceção etária era para maior de 70 anos (C). A: 66 anos não bastava. B: nunca foi ação privada. D: a revogação é gravosa e não retroage. E: não há previsão de requisição."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime do art. 171-A do Código Penal (fraude com ativos virtuais), assinale a alternativa correta.", "alternativas": ["A) É crime material, que exige a efetiva obtenção da vantagem.", "B) Tem pena de reclusão de 1 a 5 anos, admitindo suspensão condicional do processo.", "C) É crime formal, com pena de 4 a 8 anos, que não admite acordo de não persecução penal.", "D) É de ação penal privada.", "E) É crime próprio de instituição financeira autorizada pelo Banco Central."], "gabarito": "C", "comentario": "O 171-A é formal e tem pena mínima de 4 anos, o que afasta ANPP e sursis processual (C). A: basta a conduta com o fim de obter a vantagem. B: essa é a pena do 171. D: a ação é pública incondicionada. E: é crime comum."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que traz hipótese de ação penal privada entre os crimes do Capítulo VI do Título II do Código Penal.", "alternativas": ["A) Tomar refeição em restaurante sem dispor de recursos para pagar.", "B) Fraude à execução.", "C) Duplicata simulada.", "D) Abuso de incapazes.", "E) Fraude no comércio."], "gabarito": "B", "comentario": "A fraude à execução (art. 179) somente se procede mediante queixa (B). A: o art. 176 é de ação condicionada à representação. C, D e E: ação pública incondicionada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Jonas, primário, vendeu pela internet um tênis que nunca entregou, recebendo R$ 200 da vítima. Nesse caso,", "alternativas": ["A) há fato atípico, por se tratar de mero ilícito civil.", "B) há estelionato, sendo possível aplicar o privilégio, pois o agente é primário e o prejuízo é de pequeno valor.", "C) há furto mediante fraude eletrônica.", "D) há estelionato, sem possibilidade de privilégio, pois o crime foi praticado pela internet.", "E) há apropriação indébita."], "gabarito": "B", "comentario": "Houve fraude, vantagem e prejuízo: estelionato, com o privilégio do § 1º (primário e pequeno prejuízo) (B). A: o dolo inicial de não entregar torna a conduta penal. C: a vítima transferiu voluntariamente. D: a lei não veda o privilégio por esse motivo. E: não havia posse legítima anterior de coisa alheia."}
+  ],
+  "ofic": [
+    {"banca": "Cebraspe", "ano": "2025", "cargo": "Técnico Ministerial - MP CE", "tipo": "ce", "enunciado": "Configura furto mediante fraude a ação do agente que se passe por mecânico para ludibriar a vítima e, após receber o carro, dele se aproprie.", "alternativas": [], "gabarito": "E", "comentario": "O falso mecânico usou a fraude para que a vítima lhe entregasse o carro voluntariamente, o que caracteriza estelionato (art. 171). No furto mediante fraude, o engano serve apenas para reduzir a vigilância e permitir a subtração."},
+    {"banca": "Cebraspe", "ano": "2021", "cargo": "Agente de Polícia - PC AL", "tipo": "ce", "enunciado": "Comete crime de furto mediante fraude o agente que utiliza de um artifício ou ardil para retirar a vigilância da vítima e conseguir pegar a res furtiva.", "alternativas": [], "gabarito": "C", "comentario": "Essa é justamente a definição do furto mediante fraude: o ardil diminui a vigilância para que o agente subtraia a coisa. Se o ardil levasse a vítima a entregar o bem, seria estelionato."},
+    {"banca": "Cebraspe", "ano": "2021", "cargo": "Agente Penitenciário - SERIS AL", "tipo": "ce", "enunciado": "Em relação às alterações promovidas pela Lei n.º 13.964/2019, que modificou, entre outros normativos, o Código Penal e o Código de Processo Penal, julgue o item a seguir. Considere que um cidadão, maior de setenta anos de idade, tenha sido vítima de crime de estelionato. Nessa situação, o delito, de regra, é de ação pública incondicionada, podendo a autoridade policial proceder à instauração do inquérito policial, independentemente da manifestação da vítima.", "alternativas": [], "gabarito": "C", "comentario": "Na época, o § 5º do art. 171 exigia representação, mas excepcionava a vítima maior de 70 anos. Hoje a resposta continua certa por outro motivo: desde a Lei 15.397/2026, o estelionato é de ação incondicionada em qualquer caso, para fatos a partir de 04/05/2026."},
+    {"banca": "Cebraspe", "ano": "2017", "cargo": "Defensor Público - DPU", "tipo": "ce", "enunciado": "Maria não informou ao INSS o óbito de sua genitora e continuou a utilizar o cartão de benefício de titularidade da falecida pelo período de dez meses. Nessa situação, Maria praticou estelionato de natureza previdenciária, classificado, em decorrência de sua conduta, como crime permanente, de acordo com o entendimento do STJ.", "alternativas": [], "gabarito": "E", "comentario": "O benefício era legítimo; a fraude está em cada saque feito após o óbito. Para o STJ, cada saque é um crime autônomo, e aplica-se a continuidade delitiva, sem natureza permanente (JT 84, tese 6)."},
+    {"banca": "Cebraspe", "ano": "2017", "cargo": "Analista Judiciário - TRE BA", "tipo": "me", "enunciado": "Acerca do crime de estelionato, julgue os seguintes itens. I Em se tratando de crime de estelionato cometido contra a administração pública, não se aplica o princípio da insignificância, pois a conduta que ofende o patrimônio público, a moral administrativa e a fé pública possui elevado grau de reprovabilidade. II Aplica-se a regra do concurso material de delitos a crime de estelionato previdenciário cometido por um só agente após o óbito do segurado, tendo esse agente efetuado saques mensais de prestações previdenciárias por meio de cartão magnético. III Extingue-se a punibilidade do delito de estelionato previdenciário se o agente devolver a vantagem ilícita recebida à Previdência Social antes do recebimento da denúncia. Com base no entendimento do Superior Tribunal de Justiça, assinale a opção correta.", "alternativas": ["A) Apenas o item I está certo.", "B) Apenas o item II está certo.", "C) Apenas os itens I e III estão certos.", "D) Apenas os itens II e III estão certos.", "E) Todos os itens estão certos."], "gabarito": "A", "comentario": "O item I reproduz a tese do STJ que afasta a insignificância no estelionato contra a administração. O II erra porque os saques após o óbito geram continuidade delitiva, não concurso material. O III erra porque a devolução antes da denúncia não extingue a punibilidade, podendo só gerar arrependimento posterior."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Magistratura - ENAM", "tipo": "me", "enunciado": "Ricardo, com a intenção de ter um carro, apresentou-se como manobrista na frente de um restaurante e, assim, logrou iludir Carolina, que lhe entregou as chaves de seu veículo, pensando que este seria estacionado em segurança. Em seguida, Ricardo se apossou do veículo de Carolina. Assinale a opção que indica, corretamente, o crime praticado por Ricardo.", "alternativas": ["A) Estelionato.", "B) Apropriação indébita.", "C) Furto mediante fraude.", "D) Furto mediante abuso de confiança.", "E) Apropriação de coisa havida por erro."], "gabarito": "A", "comentario": "A banca adotou a posição que prevalece: a fraude levou a vítima a entregar o carro, o que caracteriza estelionato. Há corrente que vê ali furto mediante fraude, porque a entrega seria só para estacionar, mas não foi a acolhida. Não é apropriação indébita, pois o dolo existia antes da entrega."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Magistratura - ENAM", "tipo": "me", "enunciado": "Alberto, mágico profissional, em uma relojoaria, pede ao vendedor para ver um relógio suíço, de elevado valor. O vendedor atende a seu pedido, e Alberto coloca o relógio em seu pulso, sob o pretexto de querer ver se o acessório fica bem em seu braço. Ato contínuo, ele distrai o vendedor, tirando-lhe a atenção, momento em que, valendo-se da ligeireza de seus movimentos, retira rapidamente o relógio do pulso, substituindo-o por uma cópia idêntica, que traz em seu bolso, e a entrega ao vendedor, que nada percebe. Alberto, então, agradece a atenção, pergunta quanto custa o relógio e, depois de afirmar que vai pensar um pouco mais, deixa a loja, levando consigo a peça. Diante do caso narrado, Alberto deverá responder por", "alternativas": ["A) estelionato.", "B) furto simples.", "C) furto qualificado.", "D) apropriação indébita simples.", "E) apropriação indébita qualificada."], "gabarito": "C", "comentario": "O vendedor nunca quis entregar o relógio a Alberto; a encenação serviu para reduzir a vigilância e permitir a subtração. Por isso é furto qualificado pela fraude (art. 155, § 4º, II), e não estelionato."},
+    {"banca": "FCC", "ano": "2021", "cargo": "Defensor Público - DPE RR", "tipo": "me", "enunciado": "O delito de estelionato", "alternativas": ["A) cometido contra idoso ou vulnerável tem a pena aumentada de um sexto a dois terços.", "B) mediante fraude eletrônica é punido com pena de 4 a 8 anos.", "C) com o advento da Lei Anticrime (Lei n° 13.964 de 2019) passou a depender sempre de representação.", "D) na figura privilegiada, embora sem previsão legal, aplica-se nos casos em que a pessoa acusada é primária e de pequeno valor o prejuízo.", "E) absorve o falso toda vez que utilizado para sua prática, sendo incabível o concurso entre os dois delitos."], "gabarito": "B", "comentario": "A fraude eletrônica do § 2º-A tem pena de 4 a 8 anos. O aumento para idoso é de 1/3 ao dobro, a Lei Anticrime trazia exceções à representação, o privilégio está previsto no § 1º e a absorção do falso só ocorre quando ele se exaure (Súmula 17)."},
+    {"banca": "VUNESP", "ano": "2024", "cargo": "Advogado - Prefeitura de Mogi das Cruzes", "tipo": "me", "enunciado": "Mediante fraude e utilizando-se de um dispositivo eletrônico conectado à rede de computadores, determinado indivíduo subtrai R$ 5.000,00 de outro. É correto afirmar que tal conduta se caracteriza como", "alternativas": ["A) estelionato.", "B) estelionato qualificado.", "C) furto qualificado.", "D) apropriação indébita.", "E) modificação ou alteração não autorizada de sistema de informações."], "gabarito": "C", "comentario": "O verbo é \"subtrair\": não houve entrega pela vítima enganada. Trata-se do furto mediante fraude por dispositivo eletrônico (art. 155, § 4º-B), e não da fraude eletrônica do art. 171, § 2º-A."}
+  ],
+  "lei": []
+}

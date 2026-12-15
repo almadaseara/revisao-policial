@@ -1,0 +1,737 @@
+{
+  "id": "rl05",
+  "titulo": "Lógica proposicional e lógica de argumentação",
+  "resumo": [
+    {
+      "titulo": "A. Proposições, conectivos e valores lógicos",
+      "texto": [
+        "Uma **proposição** é uma sentença declarativa que é verdadeira (V) ou falsa (F), mas não as duas coisas. Perguntas, ordens e exclamações não são proposições. As proposições simples são representadas por letras como p, q e r.",
+        "Os **conectivos** formam proposições compostas: não (¬), e (∧), ou (∨), se... então (→) e se, e somente se (↔). Cada um tem uma regra fixa de valor lógico, que a tabela-verdade mostra."
+      ],
+      "lei": "",
+      "itens": [
+        "Ordem e pergunta [[não são]] proposições.",
+        "¬p é verdadeira quando p é [[falsa]].",
+        "p ∧ q é verdadeira somente quando [[ambas]] são verdadeiras.",
+        "p ∨ q é falsa somente quando [[ambas]] são falsas."
+      ],
+      "exemplo": "Com p = V e q = F: ¬p = F; p ∧ q = F; p ∨ q = V.",
+      "juris": [],
+      "atencao": "Não confunda o ou inclusivo do português com o ou exclusivo. Na lógica, o ∨ é inclusivo: basta uma das partes ser verdadeira."
+    },
+    {
+      "titulo": "B. Tabelas-verdade e o condicional",
+      "texto": [
+        "Uma tabela-verdade lista todas as combinações possíveis de valores das proposições simples. Com n proposições, há 2^n linhas. Com 4 proposições, são 16 linhas; com 3, são 8.",
+        "O condicional p → q só é **falso** quando p é verdadeira e q é falsa. Nos outros três casos, ele é verdadeiro. Essa regra confunde muitos candidatos, porque a implicação é verdadeira quando a premissa é falsa."
+      ],
+      "lei": "",
+      "itens": [
+        "Número de linhas: 2^[[n]], com n proposições simples.",
+        "p → q é falsa apenas quando p é [[V]] e q é [[F]].",
+        "Se p é falsa, p → q é [[verdadeira]], qualquer que seja q.",
+        "p ↔ q é verdadeira quando p e q têm o mesmo [[valor lógico]]."
+      ],
+      "exemplo": "Tabela de p → q: (V, V) = V; (V, F) = F; (F, V) = V; (F, F) = V. Ou seja, F aparece em uma única linha das quatro.",
+      "juris": [],
+      "atencao": "Não trate o condicional como relação de causa: se p é falsa, o condicional é verdadeiro, mesmo que q também seja falsa."
+    },
+    {
+      "titulo": "C. Tautologia, contradição e contingência",
+      "texto": [
+        "Uma **tautologia** é uma proposição verdadeira em todas as linhas da tabela. Uma **contradição** é falsa em todas as linhas. Uma **contingência** é verdadeira em algumas linhas e falsa em outras.",
+        "Para classificar, monte a tabela completa. Não basta testar um ou dois casos, porque uma única linha falsa muda a classificação."
+      ],
+      "lei": "",
+      "itens": [
+        "Tautologia: verdadeira em [[todas]] as linhas.",
+        "Contradição: falsa em [[todas]] as linhas.",
+        "p ∧ ¬p é uma [[contradição]].",
+        "(p → q) ∨ (q → p) é uma [[tautologia]]."
+      ],
+      "exemplo": "Em (p ∧ q) → p, a única linha que poderia falhar seria p = V e q = V, mas nela o consequente p também é V. Logo, a proposição é tautologia.",
+      "juris": [],
+      "atencao": "Chamar de contingência uma proposição que é sempre falsa é erro comum. Ela é contradição."
+    },
+    {
+      "titulo": "D. Negação: De Morgan, condicional e bicondicional",
+      "texto": [
+        "A negação de uma proposição composta não é a negação de cada parte, mas segue regras próprias. Pelas leis de De Morgan, a negação de uma conjunção vira disjunção de negações, e a negação de uma disjunção vira conjunção de negações: ¬(p ∧ q) equivale a ¬p ∨ ¬q, e ¬(p ∨ q) equivale a ¬p ∧ ¬q.",
+        "A negação do condicional não é 'se não p, então não q'. Ela é p ∧ ¬q: a premissa acontece e a conclusão não. Já a negação do bicondicional é (p ∧ ¬q) ∨ (¬p ∧ q)."
+      ],
+      "lei": "",
+      "itens": [
+        "¬(p ∧ q) ≡ [[¬p ∨ ¬q]].",
+        "¬(p ∨ q) ≡ [[¬p ∧ ¬q]].",
+        "¬(p → q) ≡ [[p ∧ ¬q]].",
+        "¬(p ↔ q) ≡ (p ∧ ¬q) ∨ [[(¬p ∧ q)]]."
+      ],
+      "exemplo": "Negação de 'Estudo e durmo': 'Não estudo ou não durmo'. Negação de 'Se chove, a rua fica molhada': 'Chove e a rua não fica molhada'.",
+      "juris": [],
+      "atencao": "O erro típico é negar o condicional como 'se não p, então não q'. Essa é uma nova condicional, e não a negação."
+    },
+    {
+      "titulo": "E. Equivalências: contrapositiva, recíproca e inversa",
+      "texto": [
+        "Duas proposições são equivalentes quando têm a mesma tabela-verdade. O condicional p → q é equivalente à sua **contrapositiva**, ¬q → ¬p, e também a ¬p ∨ q. Essa equivalência permite provar uma implicação pela contrapositiva.",
+        "A **recíproca** de p → q é q → p, e a **inversa** é ¬p → ¬q. Nenhuma das duas é equivalente ao condicional original, mas são equivalentes entre si (a inversa é a contrapositiva da recíproca)."
+      ],
+      "lei": "",
+      "itens": [
+        "Contrapositiva de p → q: [[¬q → ¬p]].",
+        "Recíproca de p → q: [[q → p]].",
+        "Inversa de p → q: [[¬p → ¬q]].",
+        "p → q ≡ [[¬p ∨ q]]."
+      ],
+      "exemplo": "Se o servidor é aprovado, ele é nomeado. Equivalente: se o servidor não foi nomeado, então não foi aprovado. Recíproca, que não é equivalente: se foi nomeado, então foi aprovado.",
+      "juris": [],
+      "atencao": "A recíproca e a inversa não são equivalentes ao condicional. A alternativa que as coloca como equivalentes é a pegadinha mais comum."
+    },
+    {
+      "titulo": "F. Argumentos: validade e regras clássicas",
+      "texto": [
+        "Um **argumento** é um conjunto de premissas que sustentam uma conclusão. Ele é **válido** quando não existe caso em que todas as premissas sejam verdadeiras e a conclusão seja falsa. A validade trata da forma, e não de a conclusão ser verdadeira na vida real.",
+        "São válidos o modus ponens (p → q; p; logo q) e o modus tollens (p → q; ¬q; logo ¬p). São inválidos a afirmação do consequente (p → q; q; logo p) e a negação do antecedente (p → q; ¬p; logo ¬q)."
+      ],
+      "lei": "",
+      "itens": [
+        "Modus ponens: de p → q e p, conclui-se [[q]].",
+        "Modus tollens: de p → q e ¬q, conclui-se [[¬p]].",
+        "Afirmação do consequente: [[inválida]].",
+        "Negação do antecedente: [[inválida]]."
+      ],
+      "exemplo": "Se estudo, passo. Passei. Logo, estudei. Inválido: pode ter passado por outro motivo. Já: se o servidor é aprovado, é nomeado. Não foi nomeado. Logo, não foi aprovado. Válido por modus tollens.",
+      "juris": [],
+      "atencao": "Validade não é verdade. Um argumento pode ser válido com premissas falsas, e a questão pede apenas a forma. Confira a forma antes de julgar o conteúdo."
+    },
+    {
+      "titulo": "G. Silogismos categóricos",
+      "texto": [
+        "Silogismo é um argumento com três termos, geralmente com duas premissas e uma conclusão, em que as premissas falam de conjuntos: 'todo', 'nenhum' e 'algum'. Como a validade depende das relações entre conjuntos, um diagrama de Venn é a melhor forma de conferir.",
+        "A negação de 'todo A é B' é 'algum A não é B'. A negação de 'nenhum A é B' é 'algum A é B'. Essas negações cobram a atenção, porque são trocadas em muitos enunciados."
+      ],
+      "lei": "",
+      "itens": [
+        "Todo A é B; algum C é A; logo algum C é B: [[válido]].",
+        "Todo A é B; todo C é B; logo todo A é C: [[inválido]].",
+        "Negação de 'todo A é B': algum A [[não é]] B.",
+        "Nenhum A é B; todo C é A; logo nenhum C é B: [[válido]]."
+      ],
+      "exemplo": "Todo servidor é concursado; algum policial é servidor; logo algum policial é concursado: válido. Já 'algum servidor é aprovado; algum policial é servidor; logo algum policial é aprovado' é inválido, porque o servidor aprovado pode não ser policial.",
+      "juris": [],
+      "atencao": "Premissas com 'algum' não garantem conclusões com 'todo'. Desenhe os conjuntos quando houver dúvida."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Tabela do condicional",
+      "cor": "azul",
+      "linhas": [
+        "p V, q V: p → q = [[V]]",
+        "p V, q F: p → q = [[F]]",
+        "p F, q V: p → q = [[V]]",
+        "p F, q F: p → q = [[V]]"
+      ],
+      "caiEmProva": "Afirmativa sobre o único caso falso do condicional, em que a premissa é verdadeira e a conclusão é falsa."
+    },
+    {
+      "titulo": "Tabela do bicondicional e da conjunção",
+      "cor": "verde",
+      "linhas": [
+        "p ↔ q é V quando [[p e q têm o mesmo valor]]",
+        "p ↔ q é F em [[dois]] casos",
+        "p ∧ q é V somente em [[V e V]]",
+        "p ∨ q é F somente em [[F e F]]"
+      ],
+      "caiEmProva": "Contagem de linhas verdadeiras ou falsas nas tabelas dos conectivos."
+    },
+    {
+      "titulo": "Negações",
+      "cor": "vermelho",
+      "linhas": [
+        "¬(p ∧ q) ≡ [[¬p ∨ ¬q]]",
+        "¬(p ∨ q) ≡ [[¬p ∧ ¬q]]",
+        "¬(p → q) ≡ [[p ∧ ¬q]]",
+        "¬(p ↔ q) ≡ [[(p ∧ ¬q) ∨ (¬p ∧ q)]]"
+      ],
+      "caiEmProva": "Escolha da alternativa que nega uma frase com 'e' ou 'ou', ou um 'se... então'."
+    },
+    {
+      "titulo": "Equivalências do condicional",
+      "cor": "roxo",
+      "linhas": [
+        "p → q ≡ [[¬q → ¬p]] (contrapositiva)",
+        "p → q ≡ [[¬p ∨ q]]",
+        "p → q ≢ q → p (recíproca)",
+        "p → q ≢ ¬p → ¬q (inversa)"
+      ],
+      "caiEmProva": "Afirmativas que tratam a recíproca ou a inversa como equivalentes ao condicional."
+    },
+    {
+      "titulo": "Recíproca, inversa e contrapositiva",
+      "cor": "laranja",
+      "linhas": [
+        "Original: p → q",
+        "Recíproca: [[q → p]]",
+        "Inversa: [[¬p → ¬q]]",
+        "Contrapositiva: [[¬q → ¬p]], equivalente à original"
+      ],
+      "caiEmProva": "Identificar qual é a proposição obtida por troca de lados ou por negação dos dois lados."
+    },
+    {
+      "titulo": "Argumentos válidos e inválidos",
+      "cor": "azul",
+      "linhas": [
+        "Modus ponens: p → q; p; logo [[q]] (válido)",
+        "Modus tollens: p → q; ¬q; logo [[¬p]] (válido)",
+        "Afirmação do consequente: p → q; q; logo p (inválido)",
+        "Negação do antecedente: p → q; ¬p; logo ¬q (inválido)"
+      ],
+      "caiEmProva": "Argumento com a forma inválida mais parecida com a válida, como a afirmação do consequente."
+    },
+    {
+      "titulo": "Silogismos",
+      "cor": "verde",
+      "linhas": [
+        "Todo A é B; todo B é C; logo todo A é C: [[válido]]",
+        "Todo A é B; algum C é A; logo algum C é B: [[válido]]",
+        "Todo A é B; todo C é B; logo todo A é C: [[inválido]]",
+        "Algum A é B; algum B é C; logo algum A é C: [[inválido]]"
+      ],
+      "caiEmProva": "Silogismos com 'algum' e 'todo' misturados, em que o candidato precisa checar se a conclusão é garantida."
+    },
+    {
+      "titulo": "Negação de quantificadores",
+      "cor": "roxo",
+      "linhas": [
+        "Negação de 'todo A é B': [[algum A não é B]]",
+        "Negação de 'nenhum A é B': [[algum A é B]]",
+        "Negação de 'algum A é B': [[nenhum A é B]]",
+        "Negação de 'algum A é B': também pode ser lida como [[todo A não é B]]"
+      ],
+      "caiEmProva": "Negação de frases com 'todo' e 'nenhum', para as quais se troca 'todo' por 'algum' e vice-versa."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Número de linhas da tabela-verdade",
+      "banca": "Cebraspe",
+      "como": "Com n proposições simples, há 2^n linhas. A pegadinha é contar n em vez de 2^n."
+    },
+    {
+      "ponto": "Tabela do condicional",
+      "banca": "Cebraspe",
+      "como": "O único caso falso é V com F. Afirmativas que dizem que p falsa torna o condicional falso são erradas."
+    },
+    {
+      "ponto": "Tabela do bicondicional",
+      "banca": "Cebraspe",
+      "como": "Verdadeiro quando os valores são iguais, falso quando diferem. Quem inverte a regra marca a alternativa errada."
+    },
+    {
+      "ponto": "Tautologia e contradição",
+      "banca": "Cebraspe",
+      "como": "Classifique pela tabela completa. Basta uma linha que falhe para não ser tautologia."
+    },
+    {
+      "ponto": "Negação de conjunção e disjunção",
+      "banca": "Cebraspe",
+      "como": "De Morgan: a negação de 'e' vira 'ou' e vice-versa. A alternativa com a negação de cada parte, sem trocar o conectivo, é o distrator."
+    },
+    {
+      "ponto": "Negação do condicional",
+      "banca": "Cebraspe",
+      "como": "A negação de p → q é p ∧ ¬q. A alternativa 'se não p, então não q' é a pegadinha clássica."
+    },
+    {
+      "ponto": "Equivalência com a contrapositiva",
+      "banca": "Cebraspe",
+      "como": "p → q equivale a ¬q → ¬p. A recíproca e a inversa são os distratores típicos."
+    },
+    {
+      "ponto": "Recíproca e inversa",
+      "banca": "Cebraspe",
+      "como": "Identifique qual proposição foi formada: troca de lados (recíproca) ou negação dos dois lados (inversa)."
+    },
+    {
+      "ponto": "Modus ponens e modus tollens",
+      "banca": "Cebraspe",
+      "como": "Argumentos válidos clássicos. A banca troca a conclusão para testar a forma."
+    },
+    {
+      "ponto": "Afirmação do consequente",
+      "banca": "Cebraspe",
+      "como": "Argumento inválido com aparência de válido. A alternativa 'válido' é o erro mais comum."
+    },
+    {
+      "ponto": "Silogismo com 'todo' e 'algum'",
+      "banca": "Cebraspe",
+      "como": "Desenhe os conjuntos. A conclusão só vale se for garantida pelas premissas."
+    },
+    {
+      "ponto": "Silogismo com 'nenhum'",
+      "banca": "Cebraspe",
+      "como": "Trabalhe com a interseção dos conjuntos. Muitos candidatos confundem a negação de 'nenhum' com 'todo'."
+    },
+    {
+      "ponto": "Afirmativas sobre validade",
+      "banca": "Cebraspe",
+      "como": "Três afirmativas, e a banca pede quantas estão certas. Verifique a forma de cada uma."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quantas linhas tem a tabela-verdade com 4 proposições simples?",
+      "v": "16 = 2^4."
+    },
+    {
+      "f": "Quantas linhas tem a tabela-verdade com 3 proposições simples?",
+      "v": "8 = 2^3."
+    },
+    {
+      "f": "Quando p → q é falsa?",
+      "v": "Somente quando p é verdadeira e q é falsa."
+    },
+    {
+      "f": "Valor de p → q quando p é falsa.",
+      "v": "Verdadeiro, qualquer que seja q."
+    },
+    {
+      "f": "Valor de p ↔ q quando p e q têm valores diferentes.",
+      "v": "Falso."
+    },
+    {
+      "f": "Valor de p ∨ q quando as duas são falsas.",
+      "v": "Falso, pois a disjunção inclusiva só é falsa nesse caso."
+    },
+    {
+      "f": "Valor de p ∧ q quando uma delas é falsa.",
+      "v": "Falso."
+    },
+    {
+      "f": "Tautologia.",
+      "v": "Proposição verdadeira em todas as linhas da tabela."
+    },
+    {
+      "f": "Contradição.",
+      "v": "Proposição falsa em todas as linhas da tabela."
+    },
+    {
+      "f": "Contingência.",
+      "v": "Proposição verdadeira em algumas linhas e falsa em outras."
+    },
+    {
+      "f": "p ∧ ¬p é tautologia, contradição ou contingência?",
+      "v": "Contradição."
+    },
+    {
+      "f": "(p → q) ∨ (q → p) é tautologia, contradição ou contingência?",
+      "v": "Tautologia."
+    },
+    {
+      "f": "Negação de 'p e q'.",
+      "v": "¬p ∨ ¬q (De Morgan)."
+    },
+    {
+      "f": "Negação de 'p ou q'.",
+      "v": "¬p ∧ ¬q (De Morgan)."
+    },
+    {
+      "f": "Negação de 'se p, então q'.",
+      "v": "p ∧ ¬q."
+    },
+    {
+      "f": "Negação de 'p se, e somente se, q'.",
+      "v": "(p ∧ ¬q) ∨ (¬p ∧ q)."
+    },
+    {
+      "f": "Contrapositiva de p → q.",
+      "v": "¬q → ¬p, que é equivalente ao original."
+    },
+    {
+      "f": "Recíproca de p → q.",
+      "v": "q → p, que não é equivalente ao original."
+    },
+    {
+      "f": "Inversa de p → q.",
+      "v": "¬p → ¬q, que não é equivalente ao original."
+    },
+    {
+      "f": "p → q é equivalente a qual disjunção?",
+      "v": "¬p ∨ q."
+    },
+    {
+      "f": "Modus ponens.",
+      "v": "De p → q e p, conclui-se q, e o argumento é válido."
+    },
+    {
+      "f": "Modus tollens.",
+      "v": "De p → q e ¬q, conclui-se ¬p, e o argumento é válido."
+    },
+    {
+      "f": "Afirmação do consequente.",
+      "v": "De p → q e q, conclui-se p. Inválido."
+    },
+    {
+      "f": "Negação do antecedente.",
+      "v": "De p → q e ¬p, conclui-se ¬q. Inválido."
+    },
+    {
+      "f": "Silogismo disjuntivo.",
+      "v": "De p ∨ q e ¬p, conclui-se q. Válido."
+    },
+    {
+      "f": "Todo A é B; todo B é C. Conclusão?",
+      "v": "Todo A é C, e o silogismo é válido."
+    },
+    {
+      "f": "Todo A é B; todo C é B. Conclusão 'todo A é C'?",
+      "v": "Inválido: C e A podem ser dois subconjuntos distintos de B."
+    },
+    {
+      "f": "Todo A é B; algum C é A. Conclusão?",
+      "v": "Algum C é B, e o silogismo é válido."
+    },
+    {
+      "f": "Negação de 'todo A é B'.",
+      "v": "Algum A não é B."
+    },
+    {
+      "f": "Negação de 'nenhum A é B'.",
+      "v": "Algum A é B."
+    },
+    {
+      "f": "Nenhum A é B; todo C é A. Conclusão?",
+      "v": "Nenhum C é B, e o silogismo é válido."
+    },
+    {
+      "f": "Por que se usa diagrama de Venn em silogismos?",
+      "v": "Para verificar se existe algum caso em que as premissas sejam verdadeiras e a conclusão falsa."
+    },
+    {
+      "f": "Validade de um argumento.",
+      "v": "Não existe caso em que todas as premissas sejam verdadeiras e a conclusão falsa."
+    },
+    {
+      "f": "Validade e verdade são a mesma coisa?",
+      "v": "Não. Um argumento válido pode ter premissa falsa."
+    },
+    {
+      "f": "Quantas linhas da tabela de (p ∧ q) → r são falsas?",
+      "v": "Uma: p = V, q = V e r = F."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma tabela-verdade é construída com 4 proposições simples distintas. Assinale a opção que indica o número de linhas dessa tabela.",
+      "alternativas": [
+        "A) 4",
+        "B) 8",
+        "C) 12",
+        "D) 16",
+        "E) 32"
+      ],
+      "gabarito": "D",
+      "comentario": "O número de linhas é 2^n, com n = 4. Logo, 2^4 = 16. A alternativa E é 2^5, que exigiria 5 proposições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere que p é verdadeira e q é falsa. Assinale a opção que indica, respectivamente, os valores lógicos de p → q e de q → p.",
+      "alternativas": [
+        "A) F e F",
+        "B) V e F",
+        "C) F e V",
+        "D) V e V",
+        "E) Não é possível determinar, pois depende do valor de outra proposição."
+      ],
+      "gabarito": "C",
+      "comentario": "p → q é falsa, pois p é V e q é F. Já q → p tem antecedente falso, logo é verdadeira. A alternativa A troca o valor de q → p, B inverte a ordem dos valores, D erra o primeiro valor e E é falsa, pois os valores estão determinados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere que p é verdadeira e q é falsa. Considere as proposições: (p ↔ q), (p → q), (q → p) e (p ∧ q). Assinale a opção que indica quantas dessas proposições são verdadeiras.",
+      "alternativas": [
+        "A) 1",
+        "B) 0",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "A",
+      "comentario": "Somente q → p é verdadeira. As outras três são falsas: p ↔ q é F porque os valores diferem, p → q é F por ser V para F, e p ∧ q é F porque q é F."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica em quantas das 4 linhas da tabela-verdade de p → q a proposição é verdadeira.",
+      "alternativas": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 4",
+        "E) 0"
+      ],
+      "gabarito": "C",
+      "comentario": "O condicional é falso só na linha V e F. Nas outras três linhas é verdadeiro. A alternativa B deixaria de fora a linha V e V, que é verdadeira."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. (p → q) ∨ (q → p) é tautologia. II. p ∧ ¬p é contingência. III. (p ∧ q) → p é tautologia. Assinale a opção que indica a quantidade de afirmativas certas.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 3",
+        "D) 4",
+        "E) 2"
+      ],
+      "gabarito": "E",
+      "comentario": "I está certa, pois o disjuntivo é verdadeiro em todas as linhas. II está errada: p ∧ ¬p é contradição, falsa em todas as linhas. III está certa, pois se p ∧ q é V, p também é V. São 2 afirmativas certas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação correta da proposição 'Estudo e durmo'.",
+      "alternativas": [
+        "A) Não estudo e não durmo.",
+        "B) Estudo ou não durmo.",
+        "C) Se estudo, então não durmo.",
+        "D) Não estudo e durmo.",
+        "E) Não estudo ou não durmo."
+      ],
+      "gabarito": "E",
+      "comentario": "Pela lei de De Morgan, ¬(p ∧ q) equivale a ¬p ∨ ¬q. A alternativa A é a negação de cada parte sem trocar o conectivo, o erro mais comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação correta da proposição 'Se chove, a rua fica molhada'.",
+      "alternativas": [
+        "A) Se não chove, a rua não fica molhada.",
+        "B) Chove e a rua não fica molhada.",
+        "C) Não chove ou a rua fica molhada.",
+        "D) Não chove e a rua fica molhada.",
+        "E) Se a rua não fica molhada, então não chove."
+      ],
+      "gabarito": "B",
+      "comentario": "A negação de p → q é p ∧ ¬q: chove e a rua não fica molhada. A alternativa E é a contrapositiva, que é equivalente ao condicional e não à sua negação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação correta da proposição 'Não estudo ou não durmo'.",
+      "alternativas": [
+        "A) Estudo ou durmo.",
+        "B) Não estudo e não durmo.",
+        "C) Estudo e durmo.",
+        "D) Estudo e não durmo.",
+        "E) Não estudo e durmo."
+      ],
+      "gabarito": "C",
+      "comentario": "A negação de ¬p ∨ ¬q é ¬(¬p ∨ ¬q), que equivale a p ∧ q: estudo e durmo. A alternativa D nega apenas uma das partes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta uma proposição logicamente equivalente à proposição 'Se p, então q'.",
+      "alternativas": [
+        "A) Se q, então p.",
+        "B) Se não p, então não q.",
+        "C) Não p ou não q.",
+        "D) p e não q.",
+        "E) Se não q, então não p."
+      ],
+      "gabarito": "E",
+      "comentario": "A contrapositiva ¬q → ¬p é equivalente ao condicional. A alternativa A é a recíproca, a B é a inversa, e a D é a negação do condicional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a proposição 'Se o servidor é aprovado, então é nomeado'. Assinale a opção que apresenta a inversa dessa proposição.",
+      "alternativas": [
+        "A) Se o servidor é nomeado, então é aprovado.",
+        "B) O servidor não é aprovado ou é nomeado.",
+        "C) Se o servidor não é aprovado, então não é nomeado.",
+        "D) Se o servidor não é nomeado, então não é aprovado.",
+        "E) O servidor é aprovado e não é nomeado."
+      ],
+      "gabarito": "C",
+      "comentario": "A inversa de p → q é ¬p → ¬q: se não é aprovado, então não é nomeado. A alternativa D é a contrapositiva, que é equivalente ao original, A é a recíproca, B é ¬p ∨ q (equivalente ao original) e E é a negação do condicional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o argumento: 'Se o servidor é aprovado, é nomeado. O servidor não foi nomeado. Logo, não foi aprovado.' Assinale a opção que indica a classificação correta desse argumento.",
+      "alternativas": [
+        "A) Inválido, pois a conclusão não decorre das premissas.",
+        "B) Válido, pela regra do modus tollens.",
+        "C) Válido, pela regra do modus ponens.",
+        "D) Inválido, pela afirmação do consequente.",
+        "E) Válido, pela regra da contradição."
+      ],
+      "gabarito": "B",
+      "comentario": "A forma é p → q, ¬q, logo ¬p, que é o modus tollens. O argumento é válido. A alternativa D indica a falácia de afirmação do consequente, que não é a forma usada aqui."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o argumento: 'Se estudo, passo. Passei. Logo, estudei.' Assinale a opção que classifica corretamente esse argumento.",
+      "alternativas": [
+        "A) Válido, pelo modus ponens.",
+        "B) Válido, pelo modus tollens.",
+        "C) Inválido, pela negação do antecedente.",
+        "D) Inválido, pela afirmação do consequente.",
+        "E) Válido, pelo silogismo disjuntivo."
+      ],
+      "gabarito": "D",
+      "comentario": "A forma é p → q, q, logo p. É a afirmação do consequente, inválida: a pessoa pode ter passado por outro motivo. A alternativa C seria a forma p → q, ¬p, logo ¬q."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o argumento: 'Ou o servidor está de férias, ou está em serviço. Ele não está de férias. Logo, está em serviço.' Assinale a opção que classifica corretamente esse argumento.",
+      "alternativas": [
+        "A) Válido, pelo silogismo disjuntivo.",
+        "B) Inválido, pela afirmação do consequente.",
+        "C) Válido, pelo modus tollens.",
+        "D) Inválido, pela negação do antecedente.",
+        "E) Válido, pelo modus ponens."
+      ],
+      "gabarito": "A",
+      "comentario": "A forma é p ∨ q, ¬p, logo q, que é o silogismo disjuntivo, válido. O argumento não depende do conteúdo para ser válido. A alternativa B é um erro comum de classificação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. O argumento \"p → q; ¬q; logo ¬p\" é válido. II. O argumento \"p ∨ q; logo p\" é válido. III. O argumento \"p → q; q; logo p\" é válido. Assinale a opção que indica a quantidade de afirmativas certas.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "Somente I está certa, pois é o modus tollens. II é inválida: p ∨ q não garante p. III é inválida: é a afirmação do consequente. Há 1 afirmativa certa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o argumento: 'Se o servidor é policial, ele é servidor. Algum servidor é aprovado. Logo, algum policial é aprovado.' Assinale a opção que classifica corretamente esse argumento.",
+      "alternativas": [
+        "A) Válido, pois a primeira premissa garante a conclusão.",
+        "B) Inválido, porque o servidor aprovado pode não ser policial.",
+        "C) Válido, pelo modus ponens.",
+        "D) Inválido, pela afirmação do consequente.",
+        "E) Válido, pelo silogismo disjuntivo."
+      ],
+      "gabarito": "B",
+      "comentario": "Do fato de que algum servidor é aprovado não se conclui que esse servidor seja policial. Logo, o argumento é inválido. A alternativa C não se aplica, pois não há a forma p → q com p afirmado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o argumento: 'Todo servidor é concursado. Algum policial é servidor. Logo, algum policial é concursado.' Assinale a opção que classifica corretamente esse argumento.",
+      "alternativas": [
+        "A) Válido, pois o policial que é servidor também é concursado.",
+        "B) Inválido, porque o policial pode não ser servidor.",
+        "C) Válido, pelo modus ponens.",
+        "D) Inválido, pois a conclusão tem 'algum'.",
+        "E) Inválido, pois o argumento tem 3 termos."
+      ],
+      "gabarito": "A",
+      "comentario": "Como todo servidor é concursado, o servidor que é policial também é concursado. Logo, algum policial é concursado. O silogismo é válido. A alternativa D é falsa, pois a forma 'algum' na conclusão é compatível com as premissas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação correta da proposição 'Todo policial é honesto'.",
+      "alternativas": [
+        "A) Nenhum policial é honesto.",
+        "B) Todo policial não é honesto.",
+        "C) Algum policial é honesto.",
+        "D) Todo honesto é policial.",
+        "E) Algum policial não é honesto."
+      ],
+      "gabarito": "E",
+      "comentario": "A negação de 'todo A é B' é 'algum A não é B'. A alternativa A é a negação de 'algum policial é honesto' e não de 'todo', e a alternativa B é um erro comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação correta da proposição 'Nenhum policial é corrupto'.",
+      "alternativas": [
+        "A) Nenhum policial é corrupto.",
+        "B) Todo policial é corrupto.",
+        "C) Todo policial não é corrupto.",
+        "D) Algum policial é corrupto.",
+        "E) Algum policial não é corrupto."
+      ],
+      "gabarito": "D",
+      "comentario": "A negação de 'nenhum A é B' é 'algum A é B'. A alternativa E é a negação de 'todo policial é corrupto', e não de 'nenhum'."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. O argumento \"Todo A é B; todo C é B; logo todo A é C\" é válido. II. O argumento \"Todo A é B; todo B é C; logo todo A é C\" é válido. III. O argumento \"Nenhum A é B; todo C é A; logo nenhum C é B\" é válido. Assinale a opção que indica a quantidade de afirmativas certas.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "I é inválida: C e A podem ser dois subconjuntos distintos de B. II é válida, pela transitividade. III é válida: se nenhum A é B, e todo C está em A, nenhum C pode ser B. São 2 afirmativas certas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica quantas das 8 linhas da tabela-verdade de (p ∧ q) → r são falsas.",
+      "alternativas": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 4",
+        "E) 7"
+      ],
+      "gabarito": "A",
+      "comentario": "A proposição só é falsa quando o antecedente p ∧ q é V e o consequente r é F, ou seja, p = V, q = V e r = F. Há uma única linha assim. A alternativa E conta as linhas verdadeiras, não as falsas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta uma proposição logicamente equivalente a 'p ∨ (q ∧ r)'.",
+      "alternativas": [
+        "A) (p ∨ q) ∧ (p ∨ r)",
+        "B) (p ∧ q) ∨ (p ∧ r)",
+        "C) ¬p ∨ (q ∧ r)",
+        "D) p ∧ (q ∨ r)",
+        "E) (p ∨ q) ∨ r"
+      ],
+      "gabarito": "A",
+      "comentario": "A propriedade distributiva da disjunção sobre a conjunção dá p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r). A alternativa B é a distributiva da conjunção, que não é a mesma coisa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta uma proposição logicamente equivalente ao bicondicional 'p ↔ q'.",
+      "alternativas": [
+        "A) (p → q) ∨ (q → p)",
+        "B) (p ∧ q) ∨ (¬p ∧ ¬q)",
+        "C) ¬(p ∧ q)",
+        "D) p ∧ ¬q",
+        "E) (p ∧ q) → p"
+      ],
+      "gabarito": "B",
+      "comentario": "O bicondicional é verdadeiro quando p e q têm o mesmo valor, o que corresponde a (p ∧ q) ∨ (¬p ∧ ¬q). A alternativa A é tautologia, não equivalente ao bicondicional."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

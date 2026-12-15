@@ -1,0 +1,389 @@
+{
+  "id": "l12",
+  "titulo": "Leis 9.099/1995 e 10.259/2001: Juizados Especiais Criminais",
+  "resumo": [
+    {
+      "titulo": "A. Infração de menor potencial ofensivo e princípios",
+      "texto": [
+        "Para a Lei 9.099/1995, **infração de menor potencial ofensivo** é a contravenção penal e o crime cuja **pena máxima não seja superior a 2 anos**, cumulada ou não com multa. O critério é o teto da pena. A pena mínima não define o rito do Juizado, embora tenha peso em outro instituto (o sursis processual, na seção H).",
+        "O Juizado Especial Federal Criminal segue a mesma régua (Lei 10.259/2001, art. 2º) para crimes da competência federal. Contravenção penal, porém, nunca vai para a Justiça Federal, mesmo quando atinge bem ou interesse da União.",
+        "O rito se orienta por **oralidade, simplicidade, informalidade, economia processual e celeridade**, com o foco em reparar o dano da vítima e em aplicar pena não privativa de liberdade. Essa finalidade explica quase todas as regras do capítulo."
+      ],
+      "lei": "Art. 60: O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência.\nArt. 62: O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade.",
+      "itens": [
+        "Menor potencial ofensivo = contravenção + crime com pena máxima até [[2 anos]].",
+        "A pena [[mínima]] não decide o rito do Juizado; quem decide é o teto.",
+        "Princípios do art. 62: oralidade, simplicidade, [[informalidade]], economia processual e celeridade.",
+        "Contravenção penal é sempre de menor potencial, qualquer que seja a pena.",
+        "O Juizado Federal [[não]] julga contravenção, mesmo com interesse da União."
+      ],
+      "exemplo": "Lesão corporal leve (detenção de 3 meses a 1 ano) é infração de menor potencial ofensivo. Um roubo, com pena mínima de 4 anos, não é.",
+      "juris": [],
+      "atencao": "Crime com pena máxima de 2 anos e 1 dia já sai do Juizado. A violência doméstica contra a mulher afasta a Lei 9.099 mesmo para infrações de menor potencial (seção I)."
+    },
+    {
+      "titulo": "B. Citação, intimação e validade dos atos",
+      "texto": [
+        "A **citação é sempre pessoal**, feita no próprio Juizado ou por mandado. No rito não existe citação por edital: se o acusado não é encontrado, o juiz envia as peças ao juízo comum, que aplicará o procedimento previsto em lei (art. 66, parágrafo único).",
+        "As intimações podem ser feitas por correspondência com aviso de recebimento, por oficial de justiça ou por outro meio idôneo, sem precisar de mandado ou carta precatória. Quem está presente em audiência fica ciente de imediato dos atos ali praticados (art. 67).",
+        "Os atos são válidos quando alcançam a finalidade para a qual foram feitos. Só se declara nulidade com prejuízo, e a prática de atos em outra comarca pode ser pedida por qualquer meio hábil de comunicação (art. 65)."
+      ],
+      "lei": "Art. 65: Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios indicados no art. 62 desta Lei. § 1º Não se pronunciará qualquer nulidade sem que tenha havido prejuízo. § 2º A prática de atos processuais em outras comarcas poderá ser solicitada por qualquer meio hábil de comunicação.\nArt. 66: A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado. Parágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei.",
+      "itens": [
+        "Citação [[pessoal]], nunca por edital no Juizado.",
+        "Não encontrado o acusado, as peças vão ao [[juízo comum]].",
+        "Nulidade só se reconhece com [[prejuízo]].",
+        "Quem está presente em audiência fica ciente de imediato dos atos ali praticados.",
+        "Atos em outra comarca: por [[qualquer meio hábil]], sem precatória."
+      ],
+      "exemplo": "O autor do fato some antes da audiência. O Juizado não publica edital; envia as peças ao juízo comum.",
+      "juris": [],
+      "atencao": "A frase 'citação por edital no Juizado' é a forma mais comum de pegadinha na matéria, e está errada."
+    },
+    {
+      "titulo": "C. Termo circunstanciado e prisão em flagrante",
+      "texto": [
+        "No rito do Juizado não há inquérito. A autoridade policial que toma conhecimento da infração lavra o **termo circunstanciado de ocorrência (TCO)** e o encaminha ao Juizado com autor e vítima, requisitando os exames periciais necessários (art. 69).",
+        "Quem é encaminhado de imediato ao Juizado, ou assume o compromisso de comparecer, não sofre prisão em flagrante e não paga fiança. Em violência doméstica, o juiz pode ainda afastar o autor do lar como medida cautelar.",
+        "A doutrina admite que o TCO seja lavrado também por outras forças de segurança, como a PM e a PRF, e não só pela polícia judiciária. Trate isso como posição doutrinária, e não como regra de lei."
+      ],
+      "lei": "Art. 69: A autoridade policial que tomar conhecimento da ocorrência lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários. Parágrafo único. Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança. Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, seu afastamento do lar, domicílio ou local de convivência com a vítima.",
+      "itens": [
+        "O TCO substitui o [[inquérito policial]] nesse rito.",
+        "Compromisso de comparecer afasta a [[prisão em flagrante]] e a fiança.",
+        "Em violência doméstica, o juiz pode afastar o autor do [[lar]] como cautela.",
+        "A lavratura do TCO continua necessária, mesmo sem prisão.",
+        "TCO por outras forças de segurança: [[posição doutrinária]], não regra expressa."
+      ],
+      "exemplo": "Briga de bar com lesão leve. Lavra-se o TCO; o autor assume o compromisso de comparecer ao Juizado e não há prisão nem fiança.",
+      "juris": [],
+      "atencao": "A lei veda a formalização da prisão, isto é, a lavratura do auto e o recolhimento do preso. Não se deve ler a regra como se a polícia não pudesse atuar de forma nenhuma."
+    },
+    {
+      "titulo": "D. Composição dos danos civis",
+      "texto": [
+        "Na audiência preliminar, o juiz esclarece a possibilidade de **composição dos danos** e a aceitação de pena não privativa de liberdade. Homologado o acordo, ele tem **eficácia de título executivo civil**, a ser cobrado no juízo cível se não for cumprido (art. 72).",
+        "Quando a infração é de ação privada ou de ação pública condicionada, a homologação **importa renúncia** ao direito de queixa ou de representação (art. 74, parágrafo único). A vítima que aceitou a composição não pode mais exercer esse direito.",
+        "Na ação pública incondicionada, a composição resolve a parte civil, mas não impede a ação penal. Essa distinção entre os tipos de ação é o núcleo da pegadinha."
+      ],
+      "lei": "Art. 72: Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena não privativa de liberdade.\nArt. 74, parágrafo único: a homologação da composição, em ação privada ou pública condicionada, importa renúncia ao direito de queixa ou representação.",
+      "itens": [
+        "Composição homologada = [[título executivo civil]].",
+        "Em ação privada ou condicionada, o acordo importa [[renúncia]] ao direito de queixa ou representação.",
+        "Em ação pública incondicionada, a composição [[não impede]] a ação penal.",
+        "Descumprida a composição, a execução cabe no [[juízo cível]]."
+      ],
+      "exemplo": "Lesão corporal de ação pública condicionada: a vítima aceita a composição, que é homologada. Depois não pode mais representar criminalmente.",
+      "juris": [],
+      "atencao": "Não confunda 'composição homologada' com 'extinção da punibilidade' em ação pública incondicionada. Nesse caso o Ministério Público ainda pode oferecer denúncia."
+    },
+    {
+      "titulo": "E. Transação penal",
+      "texto": [
+        "A **transação penal** é proposta pelo **Ministério Público**, e não pelo juiz de ofício. Ela consiste na aplicação imediata de pena restritiva de direitos ou de multa, e cabe em ação pública incondicionada ou após a representação (art. 76).",
+        "Ela não se admite quando o autor já foi condenado por crime a pena privativa de liberdade por sentença definitiva, quando foi beneficiado com a mesma medida nos **últimos 5 anos**, ou quando os antecedentes, a conduta social e a personalidade mostram que a medida não basta (art. 76, §2º).",
+        "Na ação privada, a jurisprudência e a doutrina majoritárias entendem que a proposta cabe ao ofendido (querelante). Essa é a leitura que a banca costuma adotar, mas vale checar a posição mais recente antes da prova."
+      ],
+      "lei": "Art. 76: Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser especificada na proposta. [...] § 2º Não se admitirá a proposta se ficar comprovado: I – ter sido o autor da infração condenado, pela prática de crime, à pena privativa de liberdade, por sentença definitiva; II – ter sido o agente beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa, nos termos deste artigo; III – não indicarem os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, ser necessária e suficiente a adoção da medida.",
+      "itens": [
+        "Quem propõe a transação: [[Ministério Público]].",
+        "Conteúdo: pena restritiva de direitos ou [[multa]], aplicada de imediato.",
+        "Vedação pelo benefício anterior: nos últimos [[5 anos]].",
+        "Condenado por crime a pena privativa por sentença definitiva: [[sem transação]].",
+        "Em ação privada, a proposta cabe ao [[ofendido]] (entendimento majoritário)."
+      ],
+      "exemplo": "Pedro foi beneficiado por transação penal há três anos e responde por nova infração de menor potencial. Não cabe nova transação; segue-se a denúncia oral.",
+      "juris": [],
+      "atencao": "Descumprida a transação, segue-se a denúncia oral. O juiz não pode substituir o Ministério Público nem propor a medida de ofício."
+    },
+    {
+      "titulo": "F. Denúncia oral e audiência única",
+      "texto": [
+        "Não havendo composição nem transação, o Ministério Público oferece **denúncia oral** de imediato. Ela não vai para o juízo comum salvo se houver diligências imprescindíveis, situação em que os autos seguem para lá (art. 77).",
+        "A audiência de instrução e julgamento é **única**: há nova tentativa de conciliação, a defesa se manifesta sobre o recebimento da denúncia e, em seguida, vêm vítima, testemunhas, interrogatório, debates e sentença no mesmo ato.",
+        "Esse desenho explica a velocidade do rito. Por isso a banca cobra o momento da denúncia e a exceção das diligências, e não só a definição do instituto."
+      ],
+      "lei": "Art. 77: Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no art. 76 desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis.",
+      "itens": [
+        "Denúncia oral: [[de imediato]] (art. 77).",
+        "Diligências imprescindíveis: os autos vão ao [[juízo comum]].",
+        "Audiência única: conciliação, instrução e [[sentença]] no mesmo ato.",
+        "Quem oferece a denúncia oral: o [[Ministério Público]]."
+      ],
+      "exemplo": "O autor recusa a transação. O promotor oferece denúncia oral na mesma audiência, e o juiz a recebe e prossegue no rito sumaríssimo.",
+      "juris": [],
+      "atencao": "A denúncia oral não se confunde com a denúncia escrita do rito comum. O que a lei exige é o oferecimento imediato, salvo a exceção de diligências."
+    },
+    {
+      "titulo": "G. Recursos no Juizado",
+      "texto": [
+        "Da decisão que **rejeita a denúncia** e da **sentença** cabe **apelação**, e não recurso em sentido estrito. A confusão entre essas duas peças é a pegadinha mais frequente da matéria (art. 82).",
+        "A apelação é julgada por **turma composta de três juízes em exercício no primeiro grau**, reunidos na sede do Juizado. Não é o tribunal de justiça que a julga.",
+        "Vale fixar o par de recursos e o órgão julgador, porque as duas informações costumam aparecer juntas em questões de múltipla escolha."
+      ],
+      "lei": "Art. 82: Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelação, que poderá ser julgada por turma composta de três Juízes em exercício no primeiro grau de jurisdição, reunidos na sede do Juizado.",
+      "itens": [
+        "Rejeição da denúncia: [[apelação]], não RESE.",
+        "Sentença: [[apelação]].",
+        "Turma recursal: [[três juízes]] de primeiro grau.",
+        "A turma se reúne na [[sede do Juizado]]."
+      ],
+      "exemplo": "O juiz rejeita a denúncia por falta de justa causa. O Ministério Público recorre por apelação, que será julgada pela turma recursal do Juizado.",
+      "juris": [],
+      "atencao": "Recurso em sentido estrito é a resposta errada para a rejeição da denúncia no Juizado. A banca costuma trocar apelação por RESE."
+    },
+    {
+      "titulo": "H. Suspensão condicional do processo (sursis processual)",
+      "texto": [
+        "O Ministério Público pode propor, ao oferecer a denúncia, a **suspensão do processo por 2 a 4 anos** nos crimes com **pena mínima igual ou inferior a 1 ano**, estejam ou não na Lei 9.099 (art. 89).",
+        "Exige-se que o acusado não esteja sendo processado nem tenha condenação por outro crime. As condições são reparar o dano, não frequentar certos lugares, não sair da comarca sem autorização e comparecer mensalmente em juízo. Cumprido o prazo sem revogação, a punibilidade é extinta.",
+        "A revogação é **obrigatória** se, no prazo, o beneficiário é processado por outro crime ou deixa de reparar o dano sem motivo justificado. É **facultativa** se é processado por contravenção ou descumpre outra condição (art. 89, §§ 3º e 4º)."
+      ],
+      "lei": "Art. 89: Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena.\n§ 3º A suspensão será revogada se, no curso do prazo, o beneficiário vier a ser processado por outro crime ou não efetuar, sem motivo justificado, a reparação do dano.\n§ 4º A suspensão poderá ser revogada se o acusado vier a ser processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta.",
+      "itens": [
+        "Pena mínima de até [[1 ano]].",
+        "Período de prova: [[2 a 4 anos]].",
+        "Revogação obrigatória: outro crime no prazo, ou dano não reparado sem motivo.",
+        "Revogação facultativa: [[contravenção]] ou descumprimento de outra condição.",
+        "Proposta: [[Ministério Público]], ao oferecer a denúncia."
+      ],
+      "exemplo": "Crime com pena mínima de 1 ano. O Ministério Público propõe suspensão de 2 anos; o acusado cumpre as condições e, ao fim do prazo, a punibilidade é extinta.",
+      "juris": [],
+      "atencao": "O sursis processual usa pena mínima até 1 ano. O Juizado usa pena máxima até 2 anos. Trocar um pelo outro é o erro mais recorrente."
+    },
+    {
+      "titulo": "I. Sursis processual, ANPP e limites da Lei 9.099",
+      "texto": [
+        "O **ANPP** (acordo de não persecução penal, CPP, art. 28-A) exige crime **sem violência ou grave ameaça** e **pena mínima inferior a 4 anos**. Ele é oferecido antes da denúncia; o sursis processual é proposto junto com a denúncia. Esse é o critério de pena que mais confunde a prova, porque o ANPP se mede pela mínima, e não pela máxima.",
+        "A violência doméstica contra a mulher afasta a Lei 9.099 (art. 41 da Lei 11.340/2006), o que impede a transação penal e o sursis dessa lei nesses casos. Confira a jurisprudência atual sobre o alcance exato da vedação.",
+        "O art. 80 da Lei 9.099 prevê a condução coercitiva de quem deva comparecer. Para o STF, a condução do investigado ou réu para interrogatório é inconstitucional (ADPF 395 e 444), mas testemunhas e vítimas continuam sujeitas à condução."
+      ],
+      "lei": "",
+      "itens": [
+        "ANPP: pena [[mínima]] inferior a 4 anos, sem violência ou grave ameaça.",
+        "Sursis processual: pena [[mínima]] de até 1 ano.",
+        "Violência doméstica: afasta a [[Lei 9.099]] (Lei 11.340, art. 41).",
+        "Condução coercitiva do réu para interrogatório: [[inconstitucional]] (STF).",
+        "Juizado Federal: [[não julga contravenção]]."
+      ],
+      "exemplo": "Furto simples, sem violência, com pena de 1 a 4 anos: a pena mínima de 1 ano atende ao requisito do sursis processual, e a mínima inferior a 4 anos atende ao do ANPP.",
+      "juris": [
+        {
+          "t": "STF, ADPF 395 e 444 (14/06/2018): condução coercitiva do investigado ou réu para interrogatório declarada inconstitucional; a vedação não alcança testemunhas ou vítimas.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Pena mínima para ANPP e sursis, pena máxima para o Juizado. Se a questão troca os critérios, a alternativa está errada. Confira a redação atual do art. 28-A do CPP."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Juizado × rito comum: quem julga o quê",
+      "cor": "azul",
+      "linhas": [
+        "Contravenção penal: sempre Juizado (menor potencial).",
+        "Crime com pena máxima até [[2 anos]]: Juizado.",
+        "Crime com pena máxima acima de 2 anos: rito comum.",
+        "Violência doméstica contra a mulher: [[afasta]] a Lei 9.099.",
+        "Juizado Federal: crimes federais de menor potencial; [[não]] contravenção."
+      ],
+      "caiEmProva": "A pena máxima é o teto que decide o rito; a mínima não decide."
+    },
+    {
+      "titulo": "Fase preliminar no Juizado",
+      "cor": "verde",
+      "linhas": [
+        "TCO lavrado pela autoridade policial, no lugar do inquérito (art. 69).",
+        "Compromisso de comparecer: [[sem flagrante e sem fiança]].",
+        "Audiência preliminar: composição dos danos e proposta de pena.",
+        "Composição homologada: [[título executivo civil]].",
+        "Sem acordo: transação penal (MP) ou denúncia oral."
+      ],
+      "caiEmProva": "O compromisso de comparecer afasta prisão e fiança, mas não afasta o TCO."
+    },
+    {
+      "titulo": "Quem propõe o quê",
+      "cor": "roxo",
+      "linhas": [
+        "Transação penal: [[Ministério Público]].",
+        "Denúncia oral: [[Ministério Público]].",
+        "Sursis processual: [[Ministério Público]], ao oferecer a denúncia.",
+        "Composição dos danos: partes, com homologação do juiz.",
+        "Juiz: [[nunca]] propõe transação de ofício."
+      ],
+      "caiEmProva": "O juiz não propõe transação penal, mesmo que o MP recuse a proposta."
+    },
+    {
+      "titulo": "Vedações à transação penal",
+      "cor": "vermelho",
+      "linhas": [
+        "Condenado por crime a pena privativa, por sentença definitiva: [[não cabe]].",
+        "Benefício anterior nos últimos [[5 anos]]: não cabe.",
+        "Antecedentes, conduta social ou personalidade mostrando que a medida não basta: não cabe.",
+        "Ação pública incondicionada ou com representação: [[cabe]]."
+      ],
+      "caiEmProva": "A transação depende de a medida ser suficiente, e o juiz não a impõe de ofício."
+    },
+    {
+      "titulo": "Recursos no Juizado",
+      "cor": "laranja",
+      "linhas": [
+        "Rejeição da denúncia: [[apelação]].",
+        "Sentença: [[apelação]].",
+        "Julgamento: turma de [[três juízes]] de primeiro grau.",
+        "RESE: [[não cabe]] nesses casos."
+      ],
+      "caiEmProva": "Recurso contra rejeição da denúncia no Juizado é apelação, não RESE."
+    },
+    {
+      "titulo": "Sursis processual: pena e prazo",
+      "cor": "azul",
+      "linhas": [
+        "Pena mínima de até [[1 ano]].",
+        "Proposta do MP, ao oferecer a denúncia.",
+        "Prazo de [[2 a 4 anos]].",
+        "Condições: reparar o dano, não frequentar lugares, não sair da comarca, comparecer mensalmente."
+      ],
+      "caiEmProva": "O prazo do sursis (2 a 4 anos) não tem relação com a pena máxima."
+    },
+    {
+      "titulo": "Revogação do sursis processual",
+      "cor": "vermelho",
+      "linhas": [
+        "Obrigatória: [[outro crime]] durante o prazo.",
+        "Obrigatória: não reparar o dano, sem motivo justificado.",
+        "Facultativa: processado por [[contravenção]].",
+        "Facultativa: descumprir outra condição."
+      ],
+      "caiEmProva": "Contravenção gera revogação facultativa; outro crime gera obrigatória."
+    },
+    {
+      "titulo": "ANPP × sursis processual",
+      "cor": "verde",
+      "linhas": [
+        "ANPP: pena mínima inferior a [[4 anos]] (CPP, art. 28-A).",
+        "Sursis processual: pena mínima até [[1 ano]].",
+        "ANPP: sem violência ou grave ameaça.",
+        "Sursis: a lei não exige ausência de violência."
+      ],
+      "caiEmProva": "Em ambos, o critério de pena é a mínima, e não a máxima."
+    },
+    {
+      "titulo": "Juizado Federal Criminal",
+      "cor": "laranja",
+      "linhas": [
+        "Julga crimes federais de menor potencial ofensivo.",
+        "Contravenção: [[Justiça estadual]].",
+        "Transação e composição: aplicam-se quando há reunião com juízo comum ou júri."
+      ],
+      "caiEmProva": "Contravenção não é julgada no Juizado Federal, mesmo com interesse da União."
+    }
+  ],
+  "prova": [
+    {"ponto": "Conceito de infração de menor potencial ofensivo pelo teto de 2 anos", "banca": "Ambas", "como": "A banca troca a pena mínima pela máxima, ou traz crime com máxima de 3 anos e mínima de 6 meses para testar o critério."},
+    {"ponto": "Citação pessoal; sem edital no Juizado", "banca": "Cebraspe", "como": "O item afirma que o juiz determina citação por edital. Errado: não encontrado o acusado, as peças vão ao juízo comum."},
+    {"ponto": "Princípios do art. 62", "banca": "AOCP", "como": "Pede-se o princípio que não consta do art. 62, trocando um dos cinco termos por outro próximo."},
+    {"ponto": "TCO no lugar do inquérito e sem prisão em flagrante", "banca": "Ambas", "como": "A pegadinha é confundir o compromisso de comparecer (que afasta prisão e fiança) com a dispensa do TCO."},
+    {"ponto": "Quem propõe a transação penal", "banca": "Ambas", "como": "A alternativa com o juiz propondo de ofício é errada; a proposta é do Ministério Público."},
+    {"ponto": "Vedações da transação penal (5 anos e condenação anterior)", "banca": "Cebraspe", "como": "O item troca o prazo de 5 anos por outro, ou exige condenação em rito diferente."},
+    {"ponto": "Composição homologada e renúncia ao direito de queixa ou representação", "banca": "Cebraspe", "como": "Em ação pública incondicionada a composição não impede a denúncia; o item costuma afirmar o contrário."},
+    {"ponto": "Denúncia oral de imediato", "banca": "AOCP", "como": "Cobra-se o momento e a exceção das diligências imprescindíveis, que levam os autos ao juízo comum."},
+    {"ponto": "Apelação contra rejeição da denúncia (não RESE) e turma de três juízes", "banca": "Ambas", "como": "A troca de RESE por apelação é a pegadinha mais frequente; a turma é de três juízes de primeiro grau."},
+    {"ponto": "Sursis processual: pena mínima até 1 ano e prazo de 2 a 4 anos", "banca": "Cebraspe", "como": "O item troca a pena mínima por máxima, ou o prazo por 1 a 3 anos."},
+    {"ponto": "Revogação obrigatória × facultativa do sursis", "banca": "Cebraspe", "como": "Contravenção é causa facultativa; outro crime é causa obrigatória. O item costuma inverter."},
+    {"ponto": "ANPP × sursis processual (critério de pena)", "banca": "Cebraspe", "como": "ANPP usa pena mínima inferior a 4 anos e exige ausência de violência; o sursis usa mínima até 1 ano."},
+    {"ponto": "Violência doméstica e a Lei 9.099", "banca": "Ambas", "como": "Crime de pena de menor potencial contra a mulher em contexto doméstico não recebe os benefícios da Lei 9.099 (art. 41 da Lei 11.340)."},
+    {"ponto": "Juizado Federal Criminal e contravenção", "banca": "Cebraspe", "como": "O item afirma que o JEF julga contravenção contra bem da União. Errado: contravenção segue a Justiça estadual."},
+    {"ponto": "Condução coercitiva do réu (STF)", "banca": "Cebraspe", "como": "O art. 80 ainda vale para testemunhas e vítimas, mas o STF afastou a condução do réu para interrogatório."},
+    {"ponto": "Intimação e ciência em audiência", "banca": "AOCP", "como": "Quem está presente em audiência fica ciente de imediato (art. 67); o item pede prazo ou publicação, que não se aplicam."}
+  ],
+  "flash": [
+    {"f": "Crime com pena máxima de 2 anos e 1 dia entra no Juizado?", "v": "Não. O teto do menor potencial é de até 2 anos; passou disso, segue o rito comum."},
+    {"f": "Toda contravenção penal é infração de menor potencial ofensivo?", "v": "Sim, qualquer que seja a pena, por força do art. 61 da Lei 9.099."},
+    {"f": "Princípios do art. 62: oralidade, simplicidade, ___, economia processual e celeridade.", "v": "Informalidade."},
+    {"f": "Acusado não encontrado no Juizado: cabe edital?", "v": "Não. As peças vão ao juízo comum (art. 66, parágrafo único)."},
+    {"f": "Quem lavra o TCO?", "v": "A autoridade policial, no lugar do inquérito (art. 69)."},
+    {"f": "O compromisso de comparecer ao Juizado afasta o quê?", "v": "Prisão em flagrante e exigência de fiança (art. 69, parágrafo único)."},
+    {"f": "Composição homologada: o que ela vira?", "v": "Título executivo civil; em ação privada ou condicionada, importa renúncia ao direito de queixa ou representação."},
+    {"f": "Quem propõe a transação penal?", "v": "O Ministério Público. O juiz não propõe de ofício."},
+    {"f": "Quanto tempo veda nova transação penal após o benefício anterior?", "v": "5 anos (art. 76, §2º, II)."},
+    {"f": "Denúncia oral: quando o Ministério Público a oferece?", "v": "De imediato, salvo diligências imprescindíveis (art. 77)."},
+    {"f": "Rejeição da denúncia no Juizado: qual recurso?", "v": "Apelação, julgada por turma de três juízes (art. 82)."},
+    {"f": "Sursis processual: qual a pena mínima exigida?", "v": "Igual ou inferior a 1 ano (art. 89)."},
+    {"f": "Período de prova do sursis processual", "v": "2 a 4 anos."},
+    {"f": "Revogação obrigatória do sursis: ser ___ por outro crime durante o prazo.", "v": "Processado (art. 89, §3º)."},
+    {"f": "Revogação facultativa do sursis: processado por contravenção ou descumprimento de ___.", "v": "Outra condição imposta (art. 89, §4º)."},
+    {"f": "ANPP (CPP, art. 28-A): critério de pena", "v": "Pena mínima inferior a 4 anos, sem violência ou grave ameaça (confira a redação atual)."},
+    {"f": "Violência doméstica: o que fica afastado?", "v": "A Lei 9.099 (art. 41 da Lei 11.340/2006)."},
+    {"f": "O Juizado Federal Criminal julga contravenção?", "v": "Não, mesmo que atinja bem da União."},
+    {"f": "Condução coercitiva do réu para interrogatório", "v": "Inconstitucional para o STF (ADPF 395 e 444)."},
+    {"f": "Citação no rito do Juizado", "v": "Sempre pessoal, no Juizado ou por mandado."},
+    {"f": "Nulidade no Juizado: quando se reconhece?", "v": "Só com prejuízo (art. 65, §1º)."},
+    {"f": "Intimação no Juizado por oficial de justiça", "v": "Independe de mandado ou carta precatória (art. 67)."},
+    {"f": "Composição em crime de ação pública incondicionada impede a denúncia?", "v": "Não. Ela resolve a parte civil, mas a ação penal segue."},
+    {"f": "Quem assume o compromisso de comparecer?", "v": "O autor do fato, após a lavratura do termo (art. 69, parágrafo único)."},
+    {"f": "Juizado Federal: reunião com juízo comum aplica quais institutos?", "v": "Transação penal e composição dos danos (Lei 10.259, art. 2º, parágrafo único)."},
+    {"f": "Sursis processual: quem propõe?", "v": "O Ministério Público, ao oferecer a denúncia."},
+    {"f": "Sursis processual: o acusado pode já estar sendo processado?", "v": "Não. Não pode estar sendo processado nem ter condenação por outro crime."},
+    {"f": "Transação penal descumprida: o que se segue?", "v": "A denúncia oral."},
+    {"f": "Autor beneficiado por transação há 3 anos: nova transação?", "v": "Não cabe; a vedação dura 5 anos."},
+    {"f": "Sursis processual: condição mensal", "v": "Comparecimento pessoal e obrigatório em juízo, todo mês (art. 89, §1º, IV)."},
+    {"f": "Sursis processual: não se ausentar da comarca sem o quê?", "v": "Autorização do juiz (art. 89, §1º, III)."},
+    {"f": "Violência doméstica: quem determina o afastamento do lar?", "v": "O juiz, como medida cautelar (art. 69, parágrafo único)."},
+    {"f": "Quem julga a apelação contra a sentença do Juizado?", "v": "Turma composta de três juízes de primeiro grau, na sede do Juizado."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a Lei 9.099/1995, enquadra-se como infração de menor potencial ofensivo um crime cuja pena máxima seja de 2 anos, ainda que sua pena mínima seja inferior a 1 ano.", "alternativas": [], "gabarito": "C", "comentario": "O critério do art. 61 é o teto da pena. A pena mínima não define o rito do Juizado, mas é decisiva para o sursis processual, que é outro instituto."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um crime com pena máxima de 3 anos é infração de menor potencial ofensivo, desde que a pena mínima seja de 6 meses.", "alternativas": [], "gabarito": "E", "comentario": "Pena máxima acima de 2 anos afasta o menor potencial, qualquer que seja a mínima. Esse crime pode, porém, admitir sursis processual, se a mínima for de até 1 ano."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No Juizado Especial Criminal, não encontrado o acusado para citação, o juiz determina a citação por edital e o processo prossegue no próprio Juizado.", "alternativas": [], "gabarito": "E", "comentario": "A citação é pessoal e não há edital no rito. Não encontrado o acusado, as peças seguem para o juízo comum, conforme o art. 66, parágrafo único."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Caio, autor de lesão corporal leve, assume perante a autoridade policial o compromisso de comparecer ao Juizado. Nessa situação, não se lhe impõe prisão em flagrante nem se exige fiança.", "alternativas": [], "gabarito": "C", "comentario": "O art. 69, parágrafo único, veda a prisão em flagrante e a fiança quando o autor assume o compromisso de comparecer. O TCO continua sendo lavrado normalmente."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em ação penal pública incondicionada, se o Ministério Público não propõe a transação penal, o juiz pode fazê-lo de ofício.", "alternativas": [], "gabarito": "E", "comentario": "A proposta é privativa do Ministério Público. A recusa do MP não autoriza o juiz a formulá-la de ofício."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A transação penal não pode ser aplicada a quem, nos cinco anos anteriores, já foi beneficiado com a mesma medida.", "alternativas": [], "gabarito": "C", "comentario": "É a vedação do art. 76, §2º, II. Se a nova infração ocorrer nesse prazo, segue-se a denúncia oral."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Da decisão que rejeita a denúncia no Juizado Especial Criminal cabe recurso em sentido estrito.", "alternativas": [], "gabarito": "E", "comentario": "O recurso é a apelação, julgada pela turma de três juízes de primeiro grau (art. 82). Essa é a pegadinha clássica da matéria."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O sursis processual pode ser proposto pelo Ministério Público ao oferecer a denúncia em crime cuja pena mínima seja igual a 1 ano, com período de prova de 2 a 4 anos.", "alternativas": [], "gabarito": "C", "comentario": "O art. 89 prevê pena mínima até 1 ano, proposta com a denúncia e período de prova de 2 a 4 anos."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Havendo processo por outro crime durante o período de prova do sursis processual, a revogação é sempre facultativa.", "alternativas": [], "gabarito": "E", "comentario": "Ser processado por outro crime leva à revogação obrigatória (art. 89, §3º). A facultativa é a hipótese de contravenção ou de descumprimento de outra condição (§4º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o beneficiário do sursis processual for processado por contravenção durante o prazo, a revogação é facultativa.", "alternativas": [], "gabarito": "C", "comentario": "É o §4º do art. 89. A contravenção gera revogação só facultativa, diferente do que ocorre com outro crime."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O acordo de não persecução penal e o sursis processual adotam o mesmo critério de pena, qual seja a pena mínima de até 1 ano.", "alternativas": [], "gabarito": "E", "comentario": "O sursis usa pena mínima até 1 ano. O ANPP (CPP, art. 28-A) exige pena mínima inferior a 4 anos e ausência de violência ou grave ameaça. Confira a redação atual do dispositivo."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O Juizado Especial Federal Criminal não julga contravenção penal, mesmo que o fato atinja bem da União.", "alternativas": [], "gabarito": "C", "comentario": "Contravenção segue a Justiça estadual; o Juizado Federal Criminal julga infrações federais de menor potencial ofensivo (Lei 10.259, art. 2º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em crime de ameaça praticado por companheiro contra a mulher, em contexto de violência doméstica, aplica-se a transação penal da Lei 9.099/1995, pois a pena máxima é inferior a 2 anos.", "alternativas": [], "gabarito": "E", "comentario": "A Lei 11.340/2006 (art. 41) afasta a Lei 9.099 nesses casos, mesmo quando a pena é de menor potencial ofensivo."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O STF considerou inconstitucional a condução coercitiva do investigado ou réu para interrogatório, mas não a de testemunhas e vítimas.", "alternativas": [], "gabarito": "C", "comentario": "A decisão está nas ADPF 395 e 444 (2018). A distinção entre réu e testemunha ou vítima é a que consta do registro de jurisprudência usado neste tópico."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a infração de menor potencial ofensivo, nos termos da Lei 9.099/1995, assinale a alternativa correta.", "alternativas": ["A) É aquela cuja pena mínima não seja superior a 2 anos.", "B) Abrange as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos.", "C) Abrange apenas os crimes cuja pena máxima não seja superior a 1 ano.", "D) Abrange somente os crimes sem violência ou grave ameaça.", "E) Exclui as contravenções penais, que seguem o rito comum."], "gabarito": "B", "comentario": "A alternativa B reproduz o critério do art. 61. A A erra ao usar a mínima; a C usa o teto antigo de 1 ano; a D cria um requisito que a lei não prevê; a E inverte a regra, pois toda contravenção é de menor potencial."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quem propõe a transação penal, em regra, nos termos da Lei 9.099/1995?", "alternativas": ["A) O juiz de direito, de ofício.", "B) O delegado de polícia, ao lavrar o TCO.", "C) A vítima, em qualquer ação penal.", "D) O Ministério Público.", "E) O defensor do autor do fato."], "gabarito": "D", "comentario": "A proposta é do Ministério Público (art. 76). O juiz não a faz de ofício e o delegado apenas lavra o TCO. A vítima só propõe na ação privada, quando o instituto se desloca para o querelante."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Da decisão que rejeita a denúncia no Juizado Especial Criminal, o recurso cabível é:", "alternativas": ["A) recurso em sentido estrito, julgado pelo tribunal de justiça.", "B) agravo de instrumento, julgado pelo tribunal.", "C) apelação, julgada por turma composta de três juízes de primeiro grau.", "D) embargos de declaração, julgados pelo próprio juiz.", "E) habeas corpus, julgado pela turma recursal."], "gabarito": "C", "comentario": "O art. 82 prevê apelação, julgada por turma de três juízes de primeiro grau reunidos na sede do Juizado. As demais alternativas trocam o recurso ou o órgão julgador."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Para o sursis processual, previsto no art. 89 da Lei 9.099/1995, a pena cominada deve ser:", "alternativas": ["A) máxima igual ou inferior a 2 anos.", "B) mínima igual ou inferior a 1 ano.", "C) máxima igual ou inferior a 4 anos.", "D) mínima superior a 2 anos.", "E) máxima superior a 4 anos."], "gabarito": "B", "comentario": "O requisito do art. 89 é a pena mínima igual ou inferior a 1 ano. As alternativas A e C usam a máxima, que é critério do Juizado ou do ANPP, e a D e a E invertem o sentido do requisito."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acerca da revogação do sursis processual, assinale a alternativa correta.", "alternativas": ["A) É sempre facultativa, qualquer que seja o motivo.", "B) É facultativa se o beneficiário é processado por outro crime.", "C) É obrigatória se o beneficiário é processado por outro crime durante o prazo.", "D) É obrigatória se o beneficiário é processado por contravenção.", "E) Não existe, pois o benefício é irrevogável."], "gabarito": "C", "comentario": "Outro crime no prazo leva à revogação obrigatória (art. 89, §3º). A contravenção gera revogação só facultativa (§4º), o que torna a D errada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Não consta expressamente do art. 62 da Lei 9.099/1995, como princípio do processo perante o Juizado Especial:", "alternativas": ["A) oralidade", "B) simplicidade", "C) informalidade", "D) economia processual", "E) legalidade estrita"], "gabarito": "E", "comentario": "O art. 62 lista oralidade, simplicidade, informalidade, economia processual e celeridade. A legalidade estrita não aparece nele. Vale decorar a lista inteira, porque a banca troca termos próximos."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "No Juizado Especial Criminal, não sendo encontrado o acusado para citação, as peças existentes serão encaminhadas:", "alternativas": ["A) ao Ministério Público, para oferecer denúncia.", "B) ao juízo comum, para adoção do procedimento previsto em lei.", "C) à autoridade policial, para instauração de inquérito.", "D) para citação por edital no próprio Juizado.", "E) ao arquivo, com suspensão do prazo prescricional."], "gabarito": "B", "comentario": "Pelo art. 66, parágrafo único, as peças vão ao juízo comum. A citação por edital não existe no rito, e o inquérito não é a sequência no Juizado."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Os atos praticados em audiência no Juizado Especial Criminal consideram-se conhecidos pelas partes presentes:", "alternativas": ["A) somente após a publicação no órgão oficial.", "B) de imediato.", "C) após cinco dias úteis.", "D) mediante intimação pessoal por oficial de justiça.", "E) por edital."], "gabarito": "B", "comentario": "O art. 67 determina que as partes ficam cientes de imediato dos atos praticados em audiência. As demais alternativas criam prazos ou formas de intimação que o rito não exige."}
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta acerca do habeas corpus, considerando os princípios constitucionais, as normas atinentes e os procedimentos próprios dos juizados especiais criminais.",
+      "alternativas": [
+        "A) O juizado especial criminal tem competência para julgar infrações penais de menor potencial ofensivo, assim consideradas as contravenções penais e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+        "B) As competências dos juizados especiais criminais são fixadas com base nas penas máximas cominadas aos tipos; portanto, as suas normas são também aplicáveis às hipóteses de crimes praticados em contexto de violência doméstica contra a mulher, desde que a pena de detenção máxima prevista não ultrapasse dois anos.",
+        "C) Sendo mais favoráveis ao réu os procedimentos dos juizados especiais, a eles competirá julgar os crimes de pequeno potencial ofensivo, mesmo se conexos com infrações da competência do juízo criminal comum ou do tribunal do júri.",
+        "D) Qualquer pessoa tem legitimidade para impetrar habeas corpus, mas só o advogado regularmente inscrito na Ordem dos Advogados do Brasil tem capacidade postulatória para fazê-lo perante os tribunais superiores.",
+        "E) No caso de suspeito preso em flagrante delito, o Ministério Público, como titular da ação penal, está impedido de impetrar habeas corpus, pois é sua a obrigação de iniciar o processo persecutório."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 61 da Lei 9.099/1995, na redação da Lei 11.313/2006, define infração de menor potencial ofensivo como contravenção e crime com pena máxima não superior a dois anos, cumulada ou não com multa. B) A Lei 11.340/2006 (art. 41) afasta a Lei 9.099 nos crimes de violência doméstica contra a mulher, qualquer que seja a pena. C) Havendo conexão ou continência com o júri ou o juízo comum, prevalece a competência destes, com observância da transação penal e composição civil (art. 60, parágrafo único). D) O habeas corpus pode ser impetrado por qualquer pessoa, sem advogado, em qualquer instância. E) O MP tem legitimidade para impetrar habeas corpus (art. 654 do CPP)."
+    }
+  ],
+  "lei": [
+    {"a": "Lei 9.099/1995, arts. 60 e 62", "x": "Art. 60: O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência.\nArt. 62: O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade."},
+    {"a": "Lei 9.099/1995, arts. 65 e 66", "x": "Art. 65: Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios indicados no art. 62 desta Lei. § 1º Não se pronunciará qualquer nulidade sem que tenha havido prejuízo. § 2º A prática de atos processuais em outras comarcas poderá ser solicitada por qualquer meio hábil de comunicação.\nArt. 66: A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado. Parágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei."},
+    {"a": "Lei 9.099/1995, art. 69", "x": "Art. 69: A autoridade policial que tomar conhecimento da ocorrência lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários. Parágrafo único. Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança. Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, seu afastamento do lar, domicílio ou local de convivência com a vítima."},
+    {"a": "Lei 9.099/1995, arts. 72 e 74, parágrafo único", "x": "Art. 72: Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena não privativa de liberdade.\nArt. 74, parágrafo único: a homologação da composição, em ação privada ou pública condicionada, importa renúncia ao direito de queixa ou representação."},
+    {"a": "Lei 9.099/1995, arts. 76 e 77", "x": "Art. 76: Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser especificada na proposta. [...] § 2º Não se admitirá a proposta se ficar comprovado: I – ter sido o autor da infração condenado, pela prática de crime, à pena privativa de liberdade, por sentença definitiva; II – ter sido o agente beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa, nos termos deste artigo; III – não indicarem os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, ser necessária e suficiente a adoção da medida.\nArt. 77: Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no art. 76 desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis."},
+    {"a": "Lei 9.099/1995, art. 82", "x": "Art. 82: Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelação, que poderá ser julgada por turma composta de três Juízes em exercício no primeiro grau de jurisdição, reunidos na sede do Juizado."},
+    {"a": "Lei 9.099/1995, art. 89", "x": "Art. 89: Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena. § 3º A suspensão será revogada se, no curso do prazo, o beneficiário vier a ser processado por outro crime ou não efetuar, sem motivo justificado, a reparação do dano. § 4º A suspensão poderá ser revogada se o acusado vier a ser processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta."},
+    {"a": "Lei 10.259/2001, art. 2º", "x": "Art. 2º Compete ao Juizado Especial Federal Criminal processar e julgar os feitos de competência da Justiça Federal relativos às infrações de menor potencial ofensivo, respeitadas as regras de conexão e continência. Parágrafo único. Na reunião de processos, perante o juízo comum ou o tribunal do júri, decorrente da aplicação das regras de conexão e continência, observar-se-ão os institutos da transação penal e da composição dos danos civis."}
+  ]
+}

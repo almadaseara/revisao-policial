@@ -1,0 +1,729 @@
+{
+  "id": "rl04",
+  "titulo": "Progressões e problemas aritméticos, geométricos e matriciais",
+  "resumo": [
+    {
+      "titulo": "A. Progressão aritmética (PA): termo geral e soma",
+      "texto": [
+        "Uma **progressão aritmética** é uma sequência em que cada termo é igual ao anterior somado a uma constante, chamada **razão** (r). Para ir do primeiro termo ao termo de posição n, somam-se (n - 1) razões.",
+        "A soma dos n primeiros termos é a média dos extremos vezes o número de termos: S(n) = (a1 + an) x n / 2. Essa fórmula vale porque os termos se emparelham em pares com a mesma soma."
+      ],
+      "lei": "",
+      "itens": [
+        "Termo geral: a(n) = a1 + (n - 1) x [[r]].",
+        "Soma: S(n) = (a1 + an) x n / [[2]].",
+        "Razão de uma PA é a diferença entre dois termos [[consecutivos]].",
+        "PA crescente tem razão [[positiva]]; decrescente, razão [[negativa]]."
+      ],
+      "exemplo": "PA 3, 7, 11, ...: r = 4. a10 = 3 + 9 x 4 = 39. S10 = (3 + 39) x 10 / 2 = 210.",
+      "juris": [],
+      "atencao": "Não confunda o termo de posição n com a soma dos n termos. A pegadinha é pedir um e a alternativa trazer o outro."
+    },
+    {
+      "titulo": "B. PA: propriedades e contagem de termos",
+      "texto": [
+        "Em uma PA, o termo do meio de três termos consecutivos é a média aritmética dos vizinhos. Essa propriedade permite montar a PA a partir de poucos dados, sem precisar listar todos os termos.",
+        "Para saber quantos termos há entre dois valores de uma PA, use n = (último - primeiro) / r + 1. É a contagem de termos que muitos candidatos erram por esquecer o +1."
+      ],
+      "lei": "",
+      "itens": [
+        "Três termos consecutivos: o central é a [[média]] dos extremos.",
+        "Número de termos: n = (último - primeiro) / r + [[1]].",
+        "Soma dos n primeiros números ímpares: [[n^2]].",
+        "PA de 5 a 101 com r = 4: [[25]] termos."
+      ],
+      "exemplo": "Quantos termos tem a PA de 5 a 101, com razão 4? n = (101 - 5) / 4 + 1 = 24 + 1 = 25.",
+      "juris": [],
+      "atencao": "Esquecer o +1 na contagem de termos. Testar com um caso pequeno, como 5, 9, 13, antes de aplicar a fórmula."
+    },
+    {
+      "titulo": "C. Progressão geométrica (PG): termo geral e soma finita",
+      "texto": [
+        "Uma **progressão geométrica** é uma sequência em que cada termo é o anterior multiplicado por uma constante não nula, a **razão** (q). O termo de posição n é a(n) = a1 x q^(n - 1).",
+        "A soma dos n primeiros termos é S(n) = a1 x (q^n - 1) / (q - 1), para q diferente de 1. Quando q = 1, todos os termos são iguais a a1, e a soma é n x a1."
+      ],
+      "lei": "",
+      "itens": [
+        "Termo geral: a(n) = a1 x [[q^(n - 1)]].",
+        "Soma finita para q diferente de 1: S(n) = a1 x (q^n - 1) / [[(q - 1)]].",
+        "Se q = 1, a soma é [[n x a1]].",
+        "Razão q é o quociente entre dois termos [[consecutivos]]."
+      ],
+      "exemplo": "PG 2, 6, 18, ...: q = 3. a6 = 2 x 3^5 = 486. S6 = 2 x (3^6 - 1) / (3 - 1) = 728.",
+      "juris": [],
+      "atencao": "O expoente é n - 1 no termo geral e n na soma. Na soma, a razão q = 1 não pode entrar na fórmula com denominador zero."
+    },
+    {
+      "titulo": "D. PG infinita e convergência",
+      "texto": [
+        "A soma de infinitos termos de uma PG só tem valor finito quando a razão tem módulo menor que 1. Nesse caso, S = a1 / (1 - q). Se |q| for maior ou igual a 1, a soma não converge para um valor finito.",
+        "Esse tipo de questão costuma aparecer com frações ou com dízimas periódicas, que podem ser escritas como PG infinita."
+      ],
+      "lei": "",
+      "itens": [
+        "Soma infinita existe se |q| [[menor que 1]].",
+        "Fórmula: S = a1 / ([[1 - q]]).",
+        "Para q = 1/2 e a1 = 1/2, a soma vale [[1]].",
+        "Se |q| ≥ 1, a soma infinita [[não converge]]."
+      ],
+      "exemplo": "PG 1/2, 1/4, 1/8, ...: q = 1/2 e S = (1/2) / (1 - 1/2) = 1.",
+      "juris": [],
+      "atencao": "Confira o módulo da razão. Razão negativa também converge quando |q| < 1, por exemplo q = -1/2."
+    },
+    {
+      "titulo": "E. Problemas aritméticos e geométricos: juros, depreciação e crescimento",
+      "texto": [
+        "Em problemas de crescimento linear, com ganho ou perda fixa por período, o modelo é PA. Em crescimento ou perda percentual sobre o valor do período anterior, o modelo é PG.",
+        "Juros simples crescem em PA: o valor do juro é constante. Juros compostos crescem em PG, porque cada juro passa a render juros. Na depreciação, a mesma lógica vale: perda fixa é PA, perda percentual é PG."
+      ],
+      "lei": "",
+      "itens": [
+        "Juros simples: M = C x (1 + i x t), crescimento em [[PA]].",
+        "Juros compostos: M = C x (1 + i)^t, crescimento em [[PG]].",
+        "Perda fixa por ano: modelo de [[PA]]; perda percentual: modelo de [[PG]].",
+        "Crescimento de 10% ao período corresponde à razão [[1,1]] na PG."
+      ],
+      "exemplo": "Capital de 1.000 a 10% ao ano por 3 anos: juros simples dão 1.000 x (1 + 0,10 x 3) = 1.300; juros compostos dão 1.000 x 1,1^3 = 1.331. Carro de 60.000 que perde 2.000 por ano: após 5 anos, 50.000. Carro de 80.000 que perde 10% ao ano: após 3 anos, 58.320.",
+      "juris": [],
+      "atencao": "Não confunda juros simples e compostos. A alternativa com o valor simples costuma aparecer como distrator no lugar do composto."
+    },
+    {
+      "titulo": "F. Matrizes: operações e determinante de ordem 2",
+      "texto": [
+        "Uma matriz é uma tabela de números organizada em linhas e colunas. Soma e subtração exigem matrizes da mesma ordem, e a soma é feita elemento a elemento. O produto AB exige que o número de colunas de A seja igual ao número de linhas de B.",
+        "Para uma matriz 2 x 2, o determinante é a diferença entre o produto da diagonal principal e o produto da diagonal secundária. Ele indica se a matriz tem inversa: se o determinante for zero, não tem."
+      ],
+      "lei": "",
+      "itens": [
+        "Produto AB: elemento (i, j) é a soma dos produtos da linha i de A pela coluna j de B, na ordem [[linha x coluna]].",
+        "Determinante de [a b; c d] = [[a x d - b x c]].",
+        "Matriz 2 x 2 com determinante zero [[não tem inversa]].",
+        "Em geral, AB é [[diferente]] de BA."
+      ],
+      "exemplo": "A = [1 2; 3 4] e B = [0 1; 1 0]. AB = [2 1; 4 3]. det(A) = 1 x 4 - 2 x 3 = -2. det(B) = -1, e det(AB) = 2, que é igual a det(A) x det(B).",
+      "juris": [],
+      "atencao": "A ordem do produto importa. Não presuma que AB é igual a BA, e não some determinantes para obter o determinante do produto."
+    },
+    {
+      "titulo": "G. Problemas matriciais: sistema linear por determinantes",
+      "texto": [
+        "Um sistema linear de duas equações e duas incógnitas pode ser resolvido com determinantes. O determinante do sistema, D, é formado pelos coeficientes das incógnitas. Trocando a coluna de x pelos termos independentes, obtém-se Dx; a coluna de y obtém-se Dy.",
+        "Se D for diferente de zero, x = Dx / D e y = Dy / D. Esse método é a regra de Cramer, e mostra como a matriz de coeficientes controla a solução."
+      ],
+      "lei": "",
+      "itens": [
+        "Sistema: x + y = 3 e x - y = 1. Então D = [1 1; 1 -1] tem determinante [[-2]].",
+        "Solução: x = Dx / D = [[2]] e y = Dy / D = 1.",
+        "Se D = 0, a regra de Cramer [[não se aplica]] diretamente.",
+        "Os termos independentes entram na coluna que [[substitui]] a incógnita."
+      ],
+      "exemplo": "Para x + y = 3 e x - y = 1: D = -2; Dx = 3 x (-1) - 1 x 1 = -4; Dy = 1 x 1 - 1 x 3 = -2. Logo x = -4 / -2 = 2 e y = -2 / -2 = 1.",
+      "juris": [],
+      "atencao": "Confira o sinal ao trocar a coluna. Uma troca errada muda o valor de x ou de y e leva a uma alternativa plausível, porém errada."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "PA × PG",
+      "cor": "azul",
+      "linhas": [
+        "PA: soma constante entre termos, razão [[r]]",
+        "PG: multiplicação constante entre termos, razão [[q]]",
+        "Termo geral da PA: a1 + (n - 1) r",
+        "Termo geral da PG: a1 [[q^(n - 1)]]"
+      ],
+      "caiEmProva": "Afirmativas que trocam a fórmula da PA pela da PG no mesmo enunciado."
+    },
+    {
+      "titulo": "Fórmulas de soma",
+      "cor": "verde",
+      "linhas": [
+        "S(n) da PA: [[(a1 + an) n / 2]]",
+        "S(n) da PG: a1 (q^n - 1) / [[(q - 1)]]",
+        "PG com q = 1: S(n) = [[n x a1]]",
+        "PG infinita: S = a1 / [[(1 - q)]], com |q| < 1"
+      ],
+      "caiEmProva": "Soma de termos, com a pegadinha de q = 1 ou de razão maior ou igual a 1 na soma infinita."
+    },
+    {
+      "titulo": "Contagem de termos",
+      "cor": "roxo",
+      "linhas": [
+        "Número de termos da PA: (último - primeiro) / r + [[1]]",
+        "Número de termos da PG: n = 1 + log(último / primeiro) / log q",
+        "Soma dos n primeiros ímpares: [[n^2]]",
+        "Interpolar k meios: a PA tem k + 2 termos e a PG tem [[k + 2]]"
+      ],
+      "caiEmProva": "Interpolação entre dois valores, em que o número de termos é a chave da questão."
+    },
+    {
+      "titulo": "Juros e depreciação",
+      "cor": "laranja",
+      "linhas": [
+        "Juros simples: [[PA]] de crescimento",
+        "Juros compostos: [[PG]] de crescimento",
+        "Perda de valor de 10% ao ano por 3 anos: 0,9^3 = [[0,729]]",
+        "Perda fixa de 2.000 por ano por 5 anos: [[10.000]] perdidos"
+      ],
+      "caiEmProva": "Compare valores simples e compostos no mesmo enunciado."
+    },
+    {
+      "titulo": "Operações com matrizes",
+      "cor": "vermelho",
+      "linhas": [
+        "Soma: elemento a elemento, com a [[mesma ordem]]",
+        "Produto AB: exige colunas de A iguais às [[linhas de B]]",
+        "Em geral: AB [[diferente]] de BA",
+        "Transposta: [[troca linhas por colunas]]"
+      ],
+      "caiEmProva": "Afirmativas sobre a comutatividade do produto de matrizes."
+    },
+    {
+      "titulo": "Determinante de ordem 2",
+      "cor": "verde",
+      "linhas": [
+        "det [a b; c d] = a x d - b x c",
+        "det(AB) = det(A) x [[det(B)]]",
+        "Determinante zero: matriz [[sem inversa]]",
+        "det(A) de [1 2; 3 4] = [[-2]]"
+      ],
+      "caiEmProva": "Confundir a diagonal principal com a secundária no cálculo do determinante."
+    },
+    {
+      "titulo": "Sistema por determinantes",
+      "cor": "roxo",
+      "linhas": [
+        "D: coeficientes das incógnitas",
+        "Dx: troca a coluna de [[x]] pelos termos independentes",
+        "x = Dx / D, com D diferente de [[zero]]",
+        "Conferência: substitua x e y nas equações"
+      ],
+      "caiEmProva": "Resolver o sistema e conferir a solução nas duas equações."
+    },
+    {
+      "titulo": "Pegadinhas gerais",
+      "cor": "laranja",
+      "linhas": [
+        "Termo de posição n é [[diferente]] da soma dos n termos",
+        "Contagem de termos exige somar [[1]] à divisão",
+        "PG com q = 1 não usa a fórmula com denominador (q - 1)",
+        "Razão negativa: o termo alterna de [[sinal]]"
+      ],
+      "caiEmProva": "Afirmativas que misturam a fórmula de posição com a fórmula de soma."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Termo geral da PA",
+      "banca": "Cebraspe",
+      "como": "Dada a razão e o primeiro termo, calcula-se o termo de posição n. O erro típico é usar n em vez de n - 1."
+    },
+    {
+      "ponto": "Soma de PA",
+      "banca": "Cebraspe",
+      "como": "A soma usa a média dos extremos vezes o número de termos. A alternativa errada costuma trazer a soma com a razão no lugar dos extremos."
+    },
+    {
+      "ponto": "Contagem de termos de PA",
+      "banca": "Cebraspe",
+      "como": "A banca cobra a fórmula com o +1. Quem omite o +1 marca a alternativa com uma unidade a menos."
+    },
+    {
+      "ponto": "Termo geral e soma da PG",
+      "banca": "Cebraspe",
+      "como": "Expoente n - 1 no termo geral e denominador q - 1 na soma. Quem troca os dois erra a questão."
+    },
+    {
+      "ponto": "PG infinita",
+      "banca": "Cebraspe",
+      "como": "A soma só existe se |q| < 1. Afirmativas com razão 1 ou maior são falsas."
+    },
+    {
+      "ponto": "Interpolação geométrica",
+      "banca": "Cebraspe",
+      "como": "Inserir meios geométricos entre dois valores exige contar os termos e achar a razão. Confira o expoente."
+    },
+    {
+      "ponto": "Juros simples e compostos",
+      "banca": "Cebraspe",
+      "como": "Dada a taxa e o período, compare as duas fórmulas. O distrator é o valor simples no lugar do composto."
+    },
+    {
+      "ponto": "Depreciação linear e percentual",
+      "banca": "Cebraspe",
+      "como": "Perda fixa por período (PA) e perda percentual (PG) aparecem lado a lado nas alternativas."
+    },
+    {
+      "ponto": "Produto de matrizes",
+      "banca": "Cebraspe",
+      "como": "A banca testa a ordem do produto e a compatibilidade das dimensões. A afirmativa de comutatividade é quase sempre errada."
+    },
+    {
+      "ponto": "Determinante de ordem 2",
+      "banca": "Cebraspe",
+      "como": "Calcule ad - bc. O erro típico é inverter o sinal de um dos produtos."
+    },
+    {
+      "ponto": "Determinante do produto",
+      "banca": "Cebraspe",
+      "como": "det(AB) = det(A) x det(B). A alternativa que soma os determinantes é o distrator."
+    },
+    {
+      "ponto": "Sistema linear pela regra de Cramer",
+      "banca": "Cebraspe",
+      "como": "Calcule D, Dx e Dy e divida. A conferência por substituição evita a alternativa plausível, porém errada."
+    },
+    {
+      "ponto": "Afirmativas sobre PA e PG",
+      "banca": "Cebraspe",
+      "como": "Três afirmativas, e a banca pede quantas estão certas. Confira cada uma separadamente."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Termo geral da PA.",
+      "v": "a(n) = a1 + (n - 1) x r."
+    },
+    {
+      "f": "Soma dos n primeiros termos de uma PA.",
+      "v": "S(n) = (a1 + an) x n / 2."
+    },
+    {
+      "f": "PA 3, 7, 11, ...: qual é o termo de posição 10?",
+      "v": "a10 = 3 + 9 x 4 = 39."
+    },
+    {
+      "f": "Soma dos 10 primeiros termos da PA 3, 7, 11, ...",
+      "v": "S10 = (3 + 39) x 10 / 2 = 210."
+    },
+    {
+      "f": "Número de termos entre 5 e 101 em PA de razão 4.",
+      "v": "(101 - 5) / 4 + 1 = 25."
+    },
+    {
+      "f": "Soma dos 20 primeiros números ímpares.",
+      "v": "20^2 = 400."
+    },
+    {
+      "f": "Termo geral da PG.",
+      "v": "a(n) = a1 x q^(n - 1)."
+    },
+    {
+      "f": "Soma dos n primeiros termos de uma PG com q diferente de 1.",
+      "v": "S(n) = a1 x (q^n - 1) / (q - 1)."
+    },
+    {
+      "f": "PG 2, 6, 18, ...: qual é o sexto termo?",
+      "v": "a6 = 2 x 3^5 = 486."
+    },
+    {
+      "f": "PG 2, 6, 18, ...: qual é a soma dos seis primeiros termos?",
+      "v": "S6 = 728."
+    },
+    {
+      "f": "Soma de uma PG infinita.",
+      "v": "S = a1 / (1 - q), válida somente se |q| < 1."
+    },
+    {
+      "f": "PG 1/2, 1/4, 1/8, ...: qual é a soma infinita?",
+      "v": "S = 1."
+    },
+    {
+      "f": "Soma de uma PG com razão 1 e n termos iguais a a1.",
+      "v": "S(n) = n x a1, pois a fórmula com (q - 1) não se aplica."
+    },
+    {
+      "f": "Interpolar 3 meios geométricos entre 2 e 162: qual é a razão?",
+      "v": "q = 3, pois 2 x 3^4 = 162."
+    },
+    {
+      "f": "PG 3, 6, 12, ...: em qual posição está o termo 384?",
+      "v": "Na 8ª posição, pois 3 x 2^7 = 384."
+    },
+    {
+      "f": "Juros simples de 1.000 a 10% ao ano por 3 anos.",
+      "v": "M = 1.000 x (1 + 0,10 x 3) = 1.300."
+    },
+    {
+      "f": "Juros compostos de 1.000 a 10% ao ano por 3 anos.",
+      "v": "M = 1.000 x 1,1^3 = 1.331."
+    },
+    {
+      "f": "Por que a perda fixa por ano é modelo de PA?",
+      "v": "Porque o valor cai sempre o mesmo número, e a diferença entre termos é constante."
+    },
+    {
+      "f": "Por que a perda percentual é modelo de PG?",
+      "v": "Porque cada período multiplica o valor pelo mesmo fator, por exemplo 0,9."
+    },
+    {
+      "f": "Carro de 80.000 que perde 10% ao ano, após 3 anos.",
+      "v": "80.000 x 0,9^3 = 58.320."
+    },
+    {
+      "f": "Carro de 60.000 que perde 2.000 por ano, após 5 anos.",
+      "v": "60.000 - 5 x 2.000 = 50.000."
+    },
+    {
+      "f": "Produto AB de A = [1 2; 3 4] e B = [0 1; 1 0].",
+      "v": "AB = [2 1; 4 3]."
+    },
+    {
+      "f": "Determinante de uma matriz 2 x 2 [a b; c d].",
+      "v": "a x d - b x c."
+    },
+    {
+      "f": "Determinante de [1 2; 3 4].",
+      "v": "1 x 4 - 2 x 3 = -2."
+    },
+    {
+      "f": "Determinante de AB, dado det(A) = -2 e det(B) = -1.",
+      "v": "det(AB) = (-2) x (-1) = 2."
+    },
+    {
+      "f": "Quando uma matriz 2 x 2 não tem inversa?",
+      "v": "Quando o determinante é zero."
+    },
+    {
+      "f": "A soma de matrizes exige que elas tenham qual propriedade?",
+      "v": "A mesma ordem, e a soma é feita elemento a elemento."
+    },
+    {
+      "f": "Para AB existir, qual relação entre A e B?",
+      "v": "O número de colunas de A é igual ao número de linhas de B."
+    },
+    {
+      "f": "Regra de Cramer: como se obtém x?",
+      "v": "x = Dx / D, com D diferente de zero."
+    },
+    {
+      "f": "Sistema x + y = 3 e x - y = 1: qual é a solução?",
+      "v": "x = 2 e y = 1."
+    },
+    {
+      "f": "Afirmativa: 'em PG com q = 1, a soma é n x a1'.",
+      "v": "Certa, pois todos os termos são iguais."
+    },
+    {
+      "f": "Afirmativa: 'a soma da PG infinita 1, 2, 4, ... existe'.",
+      "v": "Errada, pois |q| = 2 é maior que 1."
+    },
+    {
+      "f": "Afirmativa: 'o termo geral da PA é a1 x r^(n - 1)'.",
+      "v": "Errada: esse é o termo geral da PG. A PA usa soma com a razão."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma progressão aritmética tem primeiro termo 3 e razão 4, com os termos 3, 7, 11, .... Assinale a opção que indica o décimo termo dessa progressão.",
+      "alternativas": [
+        "A) 35",
+        "B) 39",
+        "C) 43",
+        "D) 40",
+        "E) 47"
+      ],
+      "gabarito": "B",
+      "comentario": "Pela fórmula do termo geral, a10 = a1 + 9r = 3 + 36 = 39. A alternativa A usa 8 razões, e a alternativa C usa 10 razões."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na mesma progressão aritmética 3, 7, 11, ..., assinale a opção que indica a soma dos 10 primeiros termos.",
+      "alternativas": [
+        "A) 390",
+        "B) 195",
+        "C) 210",
+        "D) 205",
+        "E) 220"
+      ],
+      "gabarito": "C",
+      "comentario": "S10 = (a1 + a10) x 10 / 2 = (3 + 39) x 5 = 210. A alternativa A (390) é a10 x 10, sem usar a média dos extremos; B (195) e D (205) não decorrem da fórmula da soma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma progressão aritmética tem primeiro termo 5 e razão 3. Assinale a opção que indica o vigésimo termo.",
+      "alternativas": [
+        "A) 57",
+        "B) 60",
+        "C) 65",
+        "D) 62",
+        "E) 59"
+      ],
+      "gabarito": "D",
+      "comentario": "a20 = 5 + 19 x 3 = 62. A alternativa B é o resultado de multiplicar 20 por 3, o que ignora o primeiro termo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma progressão geométrica tem primeiro termo 2 e razão 3, com os termos 2, 6, 18, .... Assinale a opção que indica o sexto termo.",
+      "alternativas": [
+        "A) 486",
+        "B) 162",
+        "C) 728",
+        "D) 243",
+        "E) 972"
+      ],
+      "gabarito": "A",
+      "comentario": "a6 = a1 x q^5 = 2 x 243 = 486. A alternativa B é o quinto termo, e a alternativa E não é termo da progressão, cujos termos são 2, 6, 18, 54, 162, 486, 1.458."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na progressão geométrica 2, 6, 18, ..., assinale a opção que indica a soma dos seis primeiros termos.",
+      "alternativas": [
+        "A) 486",
+        "B) 364",
+        "C) 728",
+        "D) 1.456",
+        "E) 242"
+      ],
+      "gabarito": "C",
+      "comentario": "S6 = a1 (q^6 - 1) / (q - 1) = 2 (729 - 1) / 2 = 728. A alternativa D é o dobro do valor correto, e a alternativa E usa o expoente 5 no lugar de 6 na soma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a soma da progressão geométrica infinita 1/2, 1/4, 1/8, ...",
+      "alternativas": [
+        "A) 2",
+        "B) 1/2",
+        "C) infinito",
+        "D) 0",
+        "E) 1"
+      ],
+      "gabarito": "E",
+      "comentario": "A razão é q = 1/2, com |q| < 1, então a soma converge: S = a1 / (1 - q) = (1/2) / (1/2) = 1. A alternativa C erra ao supor que a soma infinita diverge, e A (2) é o inverso do valor correto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de 1.000 é aplicado a 10% ao ano, em juros compostos, por 3 anos. Assinale a opção que indica o montante.",
+      "alternativas": [
+        "A) 1.300",
+        "B) 1.100",
+        "C) 1.030",
+        "D) 1.331",
+        "E) 1.363"
+      ],
+      "gabarito": "D",
+      "comentario": "M = 1.000 x (1 + 0,10)^3 = 1.000 x 1,331 = 1.331. A alternativa A é o montante a juros simples, que não se aplica ao enunciado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um capital de 1.000 é aplicado a 10% ao ano, em juros simples, por 3 anos. Assinale a opção que indica o montante.",
+      "alternativas": [
+        "A) 1.331",
+        "B) 1.300",
+        "C) 1.030",
+        "D) 1.100",
+        "E) 1.250"
+      ],
+      "gabarito": "B",
+      "comentario": "M = 1.000 x (1 + 0,10 x 3) = 1.300. A alternativa A é o montante a juros compostos, o que é distrator comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um carro novo custa 60.000 e perde 2.000 de valor a cada ano, de forma linear. Assinale a opção que indica o valor após 5 anos.",
+      "alternativas": [
+        "A) 50.000",
+        "B) 58.320",
+        "C) 48.000",
+        "D) 52.000",
+        "E) 40.000"
+      ],
+      "gabarito": "A",
+      "comentario": "Como a perda é fixa, o modelo é PA: 60.000 - 5 x 2.000 = 50.000. A alternativa C aplica a perda 6 vezes, e a alternativa E aplica 10 vezes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um carro de 80.000 perde 10% do valor a cada ano, sobre o valor do ano anterior. Assinale a opção que indica o valor após 3 anos.",
+      "alternativas": [
+        "A) 56.000",
+        "B) 58.320",
+        "C) 54.000",
+        "D) 57.600",
+        "E) 60.000"
+      ],
+      "gabarito": "B",
+      "comentario": "A perda é percentual, então o modelo é PG: 80.000 x 0,9^3 = 58.320. A alternativa A aplica uma perda fixa de 8.000 por ano, o que não corresponde ao enunciado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a soma dos 20 primeiros números ímpares positivos: 1, 3, 5, ....",
+      "alternativas": [
+        "A) 210",
+        "B) 380",
+        "C) 400",
+        "D) 420",
+        "E) 441"
+      ],
+      "gabarito": "C",
+      "comentario": "A soma dos n primeiros ímpares é n^2. Logo, 20^2 = 400. A alternativa E é 21^2, que conta um termo a mais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos termos tem a progressão aritmética de razão 4 que começa em 5 e termina em 101? Assinale a opção correta.",
+      "alternativas": [
+        "A) 24",
+        "B) 96",
+        "C) 26",
+        "D) 25",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "n = (101 - 5) / 4 + 1 = 24 + 1 = 25. A alternativa A esquece o +1 da fórmula, e a alternativa B é a diferença entre os extremos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a soma de todos os números inteiros de 1 a 100.",
+      "alternativas": [
+        "A) 5.000",
+        "B) 4.950",
+        "C) 10.100",
+        "D) 5.150",
+        "E) 5.050"
+      ],
+      "gabarito": "E",
+      "comentario": "Pela fórmula da PA, S = (1 + 100) x 100 / 2 = 5.050. A alternativa C (10.100) é o dobro do valor correto e D (5.150) não resulta de fórmula correta (a soma de 1 a 101 seria 5.151)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma progressão geométrica tem primeiro termo 3 e razão 2, com os termos 3, 6, 12, .... Assinale a opção que indica a posição do termo igual a 384.",
+      "alternativas": [
+        "A) 6",
+        "B) 7",
+        "C) 9",
+        "D) 10",
+        "E) 8"
+      ],
+      "gabarito": "E",
+      "comentario": "Resolve-se 3 x 2^(n - 1) = 384, ou seja, 2^(n - 1) = 128 = 2^7. Logo, n - 1 = 7 e n = 8. A alternativa B é o termo de posição 7, que vale 192."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dadas as matrizes A = [1 2; 3 4] e B = [0 1; 1 0], assinale a opção que indica o produto AB.",
+      "alternativas": [
+        "A) [2 1; 4 3]",
+        "B) [1 3; 2 4]",
+        "C) [0 1; 1 0]",
+        "D) [4 3; 2 1]",
+        "E) [1 2; 3 4]"
+      ],
+      "gabarito": "A",
+      "comentario": "Cada elemento do produto é a soma dos produtos da linha de A pela coluna de B: linha 1, [1 x 0 + 2 x 1, 1 x 1 + 2 x 0] = [2, 1]; linha 2, [3 x 0 + 4 x 1, 3 x 1 + 4 x 0] = [4, 3]. A alternativa B é a transposta de A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o determinante da matriz A = [1 2; 3 4].",
+      "alternativas": [
+        "A) 10",
+        "B) -2",
+        "C) 2",
+        "D) -10",
+        "E) 0"
+      ],
+      "gabarito": "B",
+      "comentario": "det(A) = 1 x 4 - 2 x 3 = 4 - 6 = -2. A alternativa C troca o sinal, e a alternativa A soma os produtos das diagonais em vez de subtrair."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sabendo que det(A) = -2 e det(B) = -1, para as matrizes do item anterior, assinale a opção que indica det(AB).",
+      "alternativas": [
+        "A) -2",
+        "B) 1",
+        "C) -1",
+        "D) 2",
+        "E) 0"
+      ],
+      "gabarito": "D",
+      "comentario": "Vale a propriedade det(AB) = det(A) x det(B) = (-2) x (-1) = 2. A alternativa A é o determinante de A, e a alternativa E seria o caso de matriz sem inversa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dadas as matrizes A = [1 2; 3 4] e B = [0 1; 1 0], assinale a opção que indica a soma A + B.",
+      "alternativas": [
+        "A) [1 3; 4 4]",
+        "B) [1 2; 3 4]",
+        "C) [0 1; 1 0]",
+        "D) [1 1; 1 1]",
+        "E) [2 3; 4 4]"
+      ],
+      "gabarito": "A",
+      "comentario": "A soma é feita elemento a elemento: [1 + 0, 2 + 1] = [1, 3] e [3 + 1, 4 + 0] = [4, 4]. A alternativa E altera elementos da soma em vez de calculá-la."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o sistema x + y = 3 e x - y = 1. Assinale a opção que indica a solução (x, y).",
+      "alternativas": [
+        "A) x = 1, y = 2",
+        "B) x = 3, y = 0",
+        "C) x = 2, y = 1",
+        "D) x = 2, y = -1",
+        "E) x = 0, y = 3"
+      ],
+      "gabarito": "C",
+      "comentario": "Somando as equações: 2x = 4, logo x = 2 e y = 1. Substituindo na primeira equação: 2 + 1 = 3. A alternativa D não satisfaz nenhuma das duas equações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmativas: I. Em uma PG de razão q = 1, a soma dos n primeiros termos é n x a1. II. A soma de uma PG infinita existe quando |q| < 1. III. O termo geral da PA é a(n) = a1 x r^(n - 1). Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 3",
+        "B) 1",
+        "C) 0",
+        "D) 2",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "I está certa, pois todos os termos são iguais a a1. II está certa, pela condição de convergência. III está errada: essa é a fórmula da PG; a PA é a(n) = a1 + (n - 1) r. São 2 itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um produto custa 500 e seu preço cresce 20% ao ano, em regime composto, por 2 anos. Assinale a opção que indica o preço após esse período.",
+      "alternativas": [
+        "A) 700",
+        "B) 720",
+        "C) 600",
+        "D) 740",
+        "E) 680"
+      ],
+      "gabarito": "B",
+      "comentario": "O preço é multiplicado por 1,2 a cada ano: 500 x 1,2 x 1,2 = 720. A alternativa A é o aumento simples de 40% sobre 500, que não corresponde ao enunciado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Deseja-se inserir três meios geométricos entre os números 2 e 162. Assinale a opção que indica a razão da progressão geométrica formada.",
+      "alternativas": [
+        "A) 3",
+        "B) 4",
+        "C) 9",
+        "D) 81",
+        "E) 2"
+      ],
+      "gabarito": "A",
+      "comentario": "A progressão tem 5 termos: 2, _, _, _, 162. Logo, 2 x q^4 = 162, ou seja, q^4 = 81 e q = 3. A alternativa D é o quociente 162 / 2 = 81, que não é a razão, e a alternativa B não satisfaz 2 x q^4 = 162."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

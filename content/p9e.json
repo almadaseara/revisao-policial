@@ -1,0 +1,430 @@
+{
+  "id": "p9e",
+  "titulo": "Apropriação indébita",
+  "resumo": [
+    {
+      "titulo": "A. Apropriação indébita (art. 168): a lógica do tipo",
+      "texto": [
+        "Na apropriação indébita o agente **não tira** a coisa de ninguém: ele já a recebeu de forma **legítima**, com posse ou detenção, e depois **muda de ideia**, passando a se comportar como dono (recusa a devolução, vende, consome). É a chamada **inversão do ânimo** da posse: antes havia boa-fé, depois surge o dolo de assenhoramento.",
+        "Essa é a grande diferença em relação ao furto e ao roubo. No furto, o agente subtrai; aqui, a coisa veio às mãos dele espontaneamente, por confiança da vítima. Por isso o crime sempre envolve uma **quebra de confiança**.",
+        "Crime **comum** (qualquer pessoa pode praticar), apenas **doloso** (não há forma culposa) e de pena de **reclusão de 1 a 4 anos e multa**. Objeto material: coisa **alheia móvel**."
+      ],
+      "lei": "Art. 168 - Apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção:\nPena - reclusão, de um a quatro anos, e multa.",
+      "itens": [
+        "A posse anterior é [[legítima]]: a vítima entregou a coisa voluntariamente.",
+        "O crime nasce com a [[inversão do ânimo]] (o agente passa a agir como dono).",
+        "Pena: reclusão de [[1 a 4 anos]] e multa.",
+        "Só existe forma [[dolosa]]; não há apropriação indébita culposa.",
+        "Crime comum: qualquer pessoa pode ser sujeito ativo.",
+        "Objeto: coisa alheia móvel (imóvel não pode ser apropriado nesse tipo).",
+        "Exige posse ou detenção [[desvigiada]], fruto de confiança."
+      ],
+      "exemplo": "José empresta a Maria um livro raro. Maria o recebe para ler e devolver, mas depois descobre o valor da obra e se recusa a devolvê-lo, ficando com ele como se fosse seu: apropriação indébita.",
+      "atencao": "Se a intenção de ficar com a coisa já existia no momento em que a recebeu (o agente engana a vítima para obter a entrega), não é apropriação indébita: é estelionato. Na apropriação, o dolo é sempre posterior ao recebimento."
+    },
+    {
+      "titulo": "B. Posse desvigiada: apropriação × furto",
+      "texto": [
+        "A posse ou detenção do agente precisa ser **desvigiada**, isto é, exercida sem a fiscalização direta do dono, em razão da confiança depositada. Se o agente tem apenas **contato físico** com a coisa, sob vigilância, e a leva consigo, há **furto**, e não apropriação.",
+        "O exemplo clássico é o do **caixa da loja**: ele manuseia o dinheiro, mas sob vigilância do patrão. Se embolsa valores aproveitando a distração do dono, comete furto (eventualmente qualificado pelo abuso de confiança, conforme o caso), não apropriação indébita.",
+        "Também importa o **momento do dolo**: na apropriação, ele surge depois da posse legítima; no estelionato, a fraude é anterior e provoca a entrega."
+      ],
+      "itens": [
+        "Mero contato físico vigiado com a coisa + levá-la embora = [[furto]].",
+        "Caixa que tira dinheiro da gaveta na distração do dono comete [[furto]].",
+        "Posse desvigiada + recusa em devolver = [[apropriação indébita]].",
+        "Fraude anterior que provoca a entrega da coisa = [[estelionato]].",
+        "Test-drive não devolvido: a VUNESP (TJ-SP 2024) deu apropriação indébita, mas o tema é polêmico.",
+        "Manobrista falso que recebe a chave e foge: prevalece estelionato (dolo anterior à entrega)."
+      ],
+      "exemplo": "O dono de uma loja deixa o funcionário no caixa e vai ao fundo do estabelecimento; o funcionário pega R$ 200 da gaveta. Não havia posse desvigiada do dinheiro, só detenção vigiada: furto.",
+      "atencao": "A Cebraspe e a FGV gostam de trocar os papéis: perguntam se o caixa comete apropriação indébita. Não comete. A chave é a ausência de posse desvigiada."
+    },
+    {
+      "titulo": "C. Consumação, tentativa e norma especial",
+      "texto": [
+        "O crime se consuma no momento em que o agente **inverte o ânimo** e passa a tratar a coisa como sua, o que se revela por atos externos: negar a devolução, vender, doar, consumir, esconder.",
+        "Para a posição majoritária, trata-se de crime **unissubsistente**, e por isso **não admite tentativa**. Há doutrina minoritária que admite a forma tentada em algumas situações (ex.: o agente é surpreendido no ato de vender a coisa), mas em prova objetiva prevalece a inadmissibilidade.",
+        "O art. 168 é um **tipo genérico**: cede diante de norma especial. O exemplo mais cobrado é o do funcionário público que se apropria de bem que tem em razão do cargo: comete **peculato-apropriação** (art. 312 do CP)."
+      ],
+      "itens": [
+        "Consumação: com a [[inversão do ânimo]], revelada por ato externo.",
+        "Prevalece que [[não cabe tentativa]] (crime unissubsistente).",
+        "Doutrina minoritária admite tentativa; cuidado com o comando da questão.",
+        "Servidor que se apropria de bem que detém em razão do cargo: [[peculato]] (art. 312).",
+        "Apropriação de contribuição previdenciária tem tipo próprio: [[art. 168-A]].",
+        "O tipo é genérico: norma especial sempre prevalece (princípio da especialidade)."
+      ],
+      "exemplo": "Servidora da prefeitura que leva para casa o notebook do órgão, que estava sob sua guarda em razão da função, e passa a usá-lo como seu não comete apropriação indébita: comete peculato.",
+      "atencao": "Não confunda a consumação da apropriação comum (inversão do ânimo) com a da apropriação previdenciária (constituição definitiva do crédito tributário, por ser crime material)."
+    },
+    {
+      "titulo": "D. Causas de aumento do § 1º (+1/3)",
+      "texto": [
+        "O § 1º prevê aumento de **um terço** quando o agente recebeu a coisa em situações de confiança especial, em que a violação é mais reprovável. São **majorantes** (incidem na 3ª fase da dosimetria), e não qualificadoras: a pena-base continua sendo a do caput.",
+        "As hipóteses são três: **depósito necessário**; recebimento na qualidade de **tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial**; e recebimento **em razão de ofício, emprego ou profissão**.",
+        "A banca costuma trocar a nomenclatura e chamar o caso de \"apropriação qualificada\". O correto é apropriação indébita **simples com causa de aumento**."
+      ],
+      "lei": "§ 1º - A pena é aumentada de um terço, quando o agente recebeu a coisa:\nI - em depósito necessário;\nII - na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial;\nIII - em razão de ofício, emprego ou profissão.",
+      "itens": [
+        "Fração do aumento: [[um terço]] (fixa).",
+        "Natureza: [[causa de aumento]], não qualificadora.",
+        "Inciso I: [[depósito necessário]].",
+        "Inciso II: tutor, curador, síndico, liquidatário, [[inventariante]], testamenteiro ou depositário judicial.",
+        "Inciso III: em razão de [[ofício, emprego ou profissão]].",
+        "Tutor que fica com o cordão de ouro do tutelado: apropriação indébita simples com aumento (FGV 2025)."
+      ],
+      "exemplo": "Caio, tutor do adolescente Mário, guarda um cordão de ouro do tutelado e depois se nega a devolvê-lo, agindo como dono. Responde por apropriação indébita do caput com o aumento de 1/3 do § 1º, II.",
+      "atencao": "Não existe \"apropriação indébita qualificada\" no art. 168. Se a alternativa usar \"qualificada\", desconfie."
+    },
+    {
+      "titulo": "E. Apropriação indébita previdenciária (art. 168-A): tipo e sujeitos",
+      "texto": [
+        "Pune quem **deixa de repassar** à previdência social as contribuições **recolhidas dos contribuintes**, no prazo e forma legal ou convencional. Pena: **reclusão de 2 a 5 anos e multa**.",
+        "**Sujeito ativo** é quem está obrigado por lei a reter e repassar a contribuição (o responsável tributário, em regra o empresário ou administrador). **Sujeito passivo** é a **União**. A conduta é uma só, omissiva: \"deixar de repassar\".",
+        "É **norma penal em branco**, porque o prazo e a forma do repasse vêm da legislação previdenciária. É **crime omissivo próprio** e basta o **dolo genérico**: não se exige a intenção específica de se apropriar dos valores (STJ, Jurisprudência em Teses, ed. 87). Não há forma culposa: o esquecimento não é punido.",
+        "O § 1º traz **figuras equiparadas**, com a mesma pena: deixar de recolher contribuição descontada de segurados, terceiros ou arrecadada do público; deixar de recolher contribuições que integraram despesas contábeis ou custos de produtos e serviços; deixar de pagar benefício a segurado quando as cotas já foram reembolsadas à empresa."
+      ],
+      "lei": "Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:\nPena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.\n§ 1º Nas mesmas penas incorre quem deixar de:\nI – recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;\nII – recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;\nIII - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.",
+      "itens": [
+        "Pena: reclusão de [[2 a 5 anos]] e multa.",
+        "Sujeito passivo: a [[União]].",
+        "Conduta única: [[deixar de repassar]].",
+        "Crime [[omissivo próprio]], de dolo genérico.",
+        "Não exige [[dolo específico]] de apropriação (JT 87, tese 7).",
+        "É norma penal em branco (prazo e forma vêm da legislação previdenciária).",
+        "O § 1º traz três figuras equiparadas, com a mesma pena do caput.",
+        "Não há forma culposa."
+      ],
+      "exemplo": "Matheus, sócio de uma empresa, desconta a contribuição do salário dos empregados e não a repassa ao INSS no prazo legal. Pratica apropriação indébita previdenciária, ainda que não tenha \"embolsado\" o dinheiro para si (basta o dolo genérico).",
+      "juris": [
+        {"t": "STJ, Jurisprudência em Teses, ed. 87, tese 7: o delito constitui crime omissivo próprio, que se perfaz com a mera omissão de recolhimento no prazo e forma legais, prescindindo do dolo específico.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"}
+      ],
+      "atencao": "A banca afirma que é preciso provar a intenção de se apropriar (animus rem sibi habendi) dos valores. Errado: basta o dolo genérico de deixar de repassar."
+    },
+    {
+      "titulo": "F. 168-A: consumação, tentativa e natureza \"sui generis\"",
+      "texto": [
+        "Parte da doutrina dizia que o crime era formal, consumado ao fim do prazo de repasse. A jurisprudência, porém, firmou que é **crime material**: só se consuma com a **constituição definitiva do crédito tributário** na via administrativa, aplicando-se a lógica da **Súmula Vinculante 24** (STJ, Tema 1166, acórdão publicado em 2023).",
+        "Como é omissivo puro, a conduta não se fraciona: o crime é **unissubsistente** e **não admite tentativa**. Curiosamente, mesmo sendo omissivo próprio, não é crime de mera conduta, já que depende da constituição do crédito. Por isso a doutrina o chama de delito **sui generis**.",
+        "A JT 87 do STJ também afirma que é **crime instantâneo e unissubsistente**, e que as omissões reiteradas podem caracterizar **continuidade delitiva**. Já entre o 168-A e a **sonegação de contribuição previdenciária (art. 337-A)** não há continuidade, porque são espécies diferentes (Tema 1353, 2026): aplicam-se as regras comuns do concurso de crimes."
+      ],
+      "itens": [
+        "Natureza: crime [[material]] (Tema 1166 do STJ).",
+        "Consuma-se com a [[constituição definitiva]] do crédito tributário na via administrativa.",
+        "Aplica-se a lógica da [[Súmula Vinculante 24]].",
+        "Não admite [[tentativa]] (omissivo puro, unissubsistente).",
+        "Omissões reiteradas podem gerar continuidade delitiva entre si.",
+        "Entre 168-A e 337-A [[não há continuidade delitiva]] (Tema 1353).",
+        "Cebraspe cobrou o Tema 1166 na prova de Delegado da PF (2025)."
+      ],
+      "juris": [
+        {"t": "STJ, Tema 1166: o crime de apropriação indébita previdenciária (art. 168-A, § 1º, I) possui natureza de delito material, que só se consuma com a constituição definitiva, na via administrativa, do crédito tributário, consoante a Súmula Vinculante 24.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1166&cod_tema_final=1166", "status": "vigente"},
+        {"t": "STJ, Tema 1353 (2026): é inviável reconhecer a continuidade delitiva entre apropriação indébita previdenciária (168-A) e sonegação de contribuição previdenciária (337-A), por serem espécies diversas, embora do mesmo gênero.", "fonte": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1353&cod_tema_final=1353", "status": "vigente"},
+        {"t": "STF, Súmula Vinculante 24: não se tipifica crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/90) antes do lançamento definitivo do tributo.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26", "status": "vigente"}
+      ],
+      "atencao": "\"A consumação prescinde da constituição definitiva do crédito\" (Cebraspe, Delegado PF 2025): item errado. O crime é material e depende do lançamento definitivo."
+    },
+    {
+      "titulo": "G. 168-A: extinção da punibilidade, parcelamento e devedor contumaz",
+      "texto": [
+        "Pela letra do § 2º, extingue-se a punibilidade se o agente, **espontaneamente**, declara, confessa e **paga** as contribuições e presta as informações devidas **antes do início da ação fiscal**.",
+        "A jurisprudência foi além: STF e STJ admitem a extinção pelo **pagamento integral a qualquer tempo, antes do trânsito em julgado**, com base no art. 9º, § 2º, da Lei 10.684/2003 (JT 87, tese 10). Já a **adesão ao parcelamento suspende** a pretensão punitiva e o prazo prescricional; quitado o parcelamento, extingue-se a punibilidade.",
+        "Novidade de 2026: a **LC 225/2026** incluiu os §§ 5º e 6º. A extinção do § 2º **não se aplica ao devedor contumaz** declarado em decisão administrativa definitiva e inscrito no **Cadin**. E deixar de ser devedor contumaz não apaga a vedação quanto aos atos praticados no período em que era assim considerado. Devedor contumaz é aquele cuja inadimplência é substancial, reiterada e injustificada (art. 11 da LC 225/2026)."
+      ],
+      "lei": "§ 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.\n§ 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.\n§ 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.",
+      "itens": [
+        "Lei: pagamento espontâneo antes do início da [[ação fiscal]] extingue a punibilidade.",
+        "Jurisprudência: pagamento integral até o [[trânsito em julgado]] também extingue.",
+        "Fundamento jurisprudencial: art. 9º, § 2º, da [[Lei 10.684/2003]].",
+        "Parcelamento [[suspende]] a pretensão punitiva e a prescrição.",
+        "LC 225/2026: não há extinção para o [[devedor contumaz]] inscrito no Cadin.",
+        "Sair da condição de devedor contumaz não afasta a vedação quanto aos atos daquele período (§ 6º).",
+        "Extinção da punibilidade não é absolvição: a sentença é declaratória de extinção."
+      ],
+      "juris": [
+        {"t": "STJ, Jurisprudência em Teses, ed. 87, tese 10: o pagamento integral dos débitos, ainda que após o recebimento da denúncia, mas antes do trânsito em julgado, extingue a punibilidade (art. 9º, § 2º, da Lei 10.684/03).", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"}
+      ],
+      "atencao": "Questões antigas dizem que o pagamento antes da ação fiscal \"sempre\" extingue a punibilidade. Desde a LC 225/2026, há a exceção do devedor contumaz."
+    },
+    {
+      "titulo": "H. 168-A: perdão judicial, multa isolada e insignificância",
+      "texto": [
+        "O § 3º permite ao juiz **deixar de aplicar a pena** (perdão judicial) **ou aplicar só a multa**, se o agente for **primário e de bons antecedentes**, desde que: (I) tenha pago a contribuição, com acessórios, **após o início da ação fiscal e antes de oferecida a denúncia**; ou (II) o valor devido seja igual ou inferior ao mínimo fixado pela previdência para ajuizar execuções fiscais.",
+        "O § 4º (Lei 13.606/2018) afasta essa faculdade nos casos de **parcelamento** de contribuições cujo valor, com acessórios, supere o mínimo para ajuizamento de execução fiscal.",
+        "Quanto à **insignificância**, STJ e STF **não a admitem** no 168-A, independentemente do valor, porque o tipo protege a própria subsistência da Previdência Social (JT 220, tese 5). Note a sutileza: valor pequeno pode gerar o perdão judicial do § 3º, II, mas não a atipicidade pela bagatela."
+      ],
+      "lei": "§ 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:\nI – tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou\nII – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.\n§ 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.",
+      "itens": [
+        "Requisitos pessoais do § 3º: [[primário e de bons antecedentes]].",
+        "Pagamento após o início da ação fiscal e [[antes de oferecida a denúncia]]: perdão ou só multa.",
+        "Valor até o mínimo para ajuizar [[execução fiscal]]: perdão ou só multa.",
+        "O § 3º é faculdade do juiz, não absolvição.",
+        "O § 4º afasta o § 3º no parcelamento acima do mínimo da execução fiscal.",
+        "Insignificância no 168-A: [[não se aplica]] (JT 220, tese 5).",
+        "Reincidente não tem direito ao § 3º."
+      ],
+      "juris": [
+        {"t": "STJ, Jurisprudência em Teses, ed. 220, tese 5: o princípio da insignificância não se aplica aos crimes de apropriação indébita previdenciária e de sonegação de contribuição previdenciária, pois esses tipos protegem a própria subsistência da Previdência Social.", "fonte": "https://scon.stj.jus.br/SCON/jt/", "status": "vigente"}
+      ],
+      "exemplo": "Empresário primário e de bons antecedentes, já sob fiscalização do INSS, paga integralmente o débito com juros e multa antes de o MP oferecer a denúncia. O juiz pode deixar de aplicar a pena ou aplicar apenas a multa (§ 3º, I).",
+      "atencao": "Linha do tempo para não errar: antes da ação fiscal, extinção da punibilidade (§ 2º); depois da ação fiscal e antes da denúncia, perdão judicial ou só multa (§ 3º, I); depois da denúncia e antes do trânsito, extinção pela jurisprudência (Lei 10.684/2003)."
+    },
+    {
+      "titulo": "I. Apropriação de coisa havida por erro, caso fortuito ou força da natureza (art. 169, caput)",
+      "texto": [
+        "Pune quem se apropria de coisa alheia que chegou ao seu poder por **erro** (entrega equivocada, depósito bancário feito por engano), **caso fortuito** (um caminhão tomba e parte da carga cai no quintal do agente) ou **força da natureza** (o vento leva a roupa do varal do vizinho). Pena: **detenção de 1 mês a 1 ano, ou multa**.",
+        "O erro deve ser **espontâneo da vítima** e o agente só deve percebê-lo **depois** de já estar com a coisa. Se o próprio agente **provocou** o erro, ou se percebeu o engano **no momento da entrega** e ficou calado para manter a vítima em erro, o crime é **estelionato** (art. 171), porque o silêncio intencional funciona como meio fraudulento.",
+        "Aplicam-se a esse crime, no mais, as regras já vistas da apropriação indébita (dolo, consumação com a inversão do ânimo)."
+      ],
+      "lei": "Art. 169 - Apropriar-se alguém de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza:\nPena - detenção, de um mês a um ano, ou multa.",
+      "itens": [
+        "Pena: detenção de [[1 mês a 1 ano]], ou multa.",
+        "Três origens da coisa: [[erro]], caso fortuito ou força da natureza.",
+        "O erro não pode ter sido [[provocado]] pelo agente.",
+        "Percebeu o erro na hora da entrega e calou: [[estelionato]].",
+        "Percebeu o erro só depois, já com a coisa: art. 169.",
+        "Depósito bancário feito por engano na conta do agente é exemplo típico."
+      ],
+      "exemplo": "O entregador deixa na casa de José um pacote destinado ao vizinho; José só percebe o engano à noite, ao abrir a caixa, e decide ficar com o produto: art. 169. Se o entregador tivesse perguntado por \"José da Silva, casa 11\" e José de Souza, da casa 17, tivesse percebido o erro e ficado calado para receber o pacote, haveria estelionato.",
+      "atencao": "O troco a mais é o caso favorito das bancas: percebeu na hora e saiu calado, estelionato; percebeu só em casa, apropriação de coisa havida por erro."
+    },
+    {
+      "titulo": "J. Apropriação de tesouro e de coisa achada (art. 169, parágrafo único)",
+      "texto": [
+        "O parágrafo único traz duas figuras com a mesma pena do caput. A **apropriação de tesouro** (inciso I) ocorre quando alguém acha tesouro em **prédio alheio** e se apropria, no todo ou em parte, da **quota que cabe ao proprietário** do prédio.",
+        "A **apropriação de coisa achada** (inciso II) pune quem acha coisa alheia **perdida** e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor **ou** de entregá-la à autoridade competente no prazo de **15 dias**.",
+        "O \"achado não é roubado\" está meio certo: não há roubo, mas pode haver o crime do art. 169, II. E a coisa precisa ser **perdida** (res desperdicta). Coisa **abandonada** (res derelicta) ou que **nunca teve dono** (res nullius) pode ser apropriada livremente: quem a pega se torna dono, e não há crime."
+      ],
+      "lei": "Parágrafo único - Na mesma pena incorre:\nI - quem acha tesouro em prédio alheio e se apropria, no todo ou em parte, da quota a que tem direito o proprietário do prédio;\nII - quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro no prazo de 15 (quinze) dias.",
+      "itens": [
+        "Prazo para restituir a coisa achada: [[15 dias]].",
+        "Pode devolver ao dono, ao legítimo possuidor ou entregar à [[autoridade competente]].",
+        "A coisa precisa ser [[perdida]] (res desperdicta).",
+        "Coisa abandonada ([[res derelicta]]): não há crime.",
+        "Coisa sem dono ([[res nullius]]): não há crime.",
+        "Tesouro: a apropriação recai sobre a quota do [[proprietário do prédio]].",
+        "Mesma pena do caput: detenção de 1 mês a 1 ano, ou multa."
+      ],
+      "exemplo": "Ana acha uma carteira com documentos e R$ 300 numa praça e guarda o dinheiro. Passados 15 dias sem devolver ao dono nem entregar na delegacia, consuma-se a apropriação de coisa achada.",
+      "atencao": "O crime de coisa achada só se completa após o prazo de 15 dias sem restituição. Questão que diz \"comete crime quem acha coisa perdida e dela se apropria\", sem mencionar o prazo, tende a ser incompleta."
+    },
+    {
+      "titulo": "K. Privilégio (art. 170)",
+      "texto": [
+        "O art. 170 manda aplicar a **todo o capítulo** da apropriação indébita o privilégio do furto (art. 155, § 2º). Assim, se o agente for **primário** e for de **pequeno valor** a coisa apropriada, o juiz pode substituir a reclusão por detenção, diminuir a pena de **1/3 a 2/3** ou aplicar **somente a multa**.",
+        "Pequeno valor, na jurisprudência, é o que **não excede um salário mínimo** vigente à época do fato. Não confunda com insignificância (atipicidade), que exige valor ínfimo e os vetores do STF.",
+        "Presentes os requisitos, a jurisprudência entende que o réu tem **direito subjetivo** ao benefício, embora a lei use \"pode\" (FGV, Delegado PC-AM 2022)."
+      ],
+      "lei": "Art. 170 - Nos crimes previstos neste Capítulo, aplica-se o disposto no art. 155, § 2º.\nArt. 155, § 2º - Se o criminoso é primário, e é de pequeno valor a coisa furtada, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa.",
+      "itens": [
+        "Requisitos: agente [[primário]] e coisa de [[pequeno valor]].",
+        "Pequeno valor: até [[um salário mínimo]] da época.",
+        "Efeitos: detenção no lugar da reclusão, redução de [[1/3 a 2/3]] ou só multa.",
+        "Aplica-se a todo o capítulo (arts. 168 a 169).",
+        "Presentes os requisitos, é direito subjetivo do réu.",
+        "Pequeno valor (privilégio) não é o mesmo que insignificância (atipicidade)."
+      ],
+      "exemplo": "Funcionário primário se recusa a devolver ao patrão uma ferramenta de R$ 400 que recebera para usar no serviço. Há apropriação indébita com aumento de 1/3 (em razão do emprego), mas também é possível o privilégio do art. 170.",
+      "atencao": "O privilégio do art. 170 vale para o capítulo V (168 e 169). A dúvida sobre sua aplicação ao 168-A não costuma ser cobrada; nele a lei já traz regras próprias (§§ 2º e 3º)."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Furto × apropriação indébita × estelionato",
+      "cor": "azul",
+      "linhas": [
+        "Furto: o agente [[subtrai]]; não havia posse desvigiada.",
+        "Apropriação indébita: posse [[legítima e desvigiada]] anterior; o dolo vem depois.",
+        "Estelionato: a [[fraude]] vem antes e provoca a entrega da coisa.",
+        "Pergunta-chave 1: a vítima entregou a coisa? Se não, pense em furto.",
+        "Pergunta-chave 2: quando nasceu o dolo? Depois da entrega = apropriação; antes = estelionato."
+      ],
+      "caiEmProva": "Caixa de loja, manobrista falso e test-drive são os casos mais usados para trocar esses três crimes."
+    },
+    {
+      "titulo": "Art. 168: estrutura",
+      "cor": "verde",
+      "linhas": [
+        "Pena: reclusão de [[1 a 4 anos]] e multa.",
+        "Consumação: inversão do ânimo (ato externo de dono).",
+        "Tentativa: prevalece que [[não cabe]].",
+        "Forma culposa: não existe.",
+        "+1/3: depósito necessário; tutor, curador, inventariante etc.; ofício, emprego ou profissão.",
+        "Privilégio: art. 170 (primário + pequeno valor)."
+      ],
+      "caiEmProva": "As majorantes do § 1º são de 1/3 fixo; a banca tenta vender como qualificadora."
+    },
+    {
+      "titulo": "Causas de aumento do § 1º do art. 168",
+      "cor": "laranja",
+      "linhas": [
+        "I - depósito [[necessário]].",
+        "II - tutor, curador, síndico, liquidatário, inventariante, [[testamenteiro]] ou depositário judicial.",
+        "III - em razão de ofício, [[emprego]] ou profissão.",
+        "Fração: sempre 1/3.",
+        "Servidor público em razão do cargo: não é o § 1º, III; é peculato (art. 312)."
+      ],
+      "caiEmProva": "Tutor que se nega a devolver bem do tutelado: apropriação simples + aumento de 1/3 (FGV 2025)."
+    },
+    {
+      "titulo": "Art. 168-A em uma tabela",
+      "cor": "roxo",
+      "linhas": [
+        "Pena: reclusão de [[2 a 5 anos]] e multa.",
+        "Sujeito passivo: a [[União]].",
+        "Natureza: omissivo próprio, dolo genérico.",
+        "Consumação: constituição definitiva do crédito (crime [[material]], Tema 1166).",
+        "Tentativa: não cabe.",
+        "Insignificância: não cabe (JT 220).",
+        "Continuidade com o 337-A: não cabe (Tema 1353)."
+      ],
+      "caiEmProva": "Cebraspe (Delegado PF 2025): a consumação NÃO prescinde da constituição definitiva do crédito."
+    },
+    {
+      "titulo": "168-A: o que o pagamento gera, conforme o momento",
+      "cor": "vermelho",
+      "linhas": [
+        "Antes do início da ação fiscal, espontâneo: [[extinção da punibilidade]] (§ 2º).",
+        "Após a ação fiscal e antes da denúncia (primário, bons antecedentes): [[perdão judicial]] ou só multa (§ 3º, I).",
+        "Após a denúncia, antes do trânsito: extinção pela jurisprudência (Lei 10.684/2003).",
+        "Parcelamento: [[suspende]] a punibilidade e a prescrição.",
+        "Devedor contumaz inscrito no Cadin: sem a extinção do § 2º (LC 225/2026)."
+      ],
+      "caiEmProva": "A FGV troca \"extinção da punibilidade\" e \"perdão judicial\" por \"absolvição\": nenhum desses efeitos é absolvição."
+    },
+    {
+      "titulo": "Figuras equiparadas do § 1º do art. 168-A",
+      "cor": "azul",
+      "linhas": [
+        "I - não recolher contribuição [[descontada]] de segurados, terceiros ou arrecadada do público.",
+        "II - não recolher contribuições que integraram [[despesas contábeis]] ou custos de produtos ou serviços.",
+        "III - não pagar [[benefício]] a segurado quando as cotas já foram reembolsadas à empresa.",
+        "Mesma pena do caput: 2 a 5 anos."
+      ],
+      "caiEmProva": "O Tema 1166 foi fixado especificamente para o § 1º, I."
+    },
+    {
+      "titulo": "Art. 169: coisa havida por erro × estelionato",
+      "cor": "verde",
+      "linhas": [
+        "Erro espontâneo da vítima, percebido [[depois]] da posse: art. 169.",
+        "Erro provocado pelo agente: [[estelionato]].",
+        "Erro percebido na hora e silêncio proposital: [[estelionato]] (mantém em erro).",
+        "Caso fortuito: carga que cai do caminhão no quintal.",
+        "Força da natureza: vento leva a roupa do varal vizinho."
+      ],
+      "caiEmProva": "Troco a mais percebido no balcão e silenciado é estelionato, não apropriação."
+    },
+    {
+      "titulo": "Coisa perdida × abandonada × sem dono",
+      "cor": "laranja",
+      "linhas": [
+        "Perdida ([[res desperdicta]]): crime se não devolver em 15 dias (169, II).",
+        "Abandonada ([[res derelicta]]): quem pega vira dono; sem crime.",
+        "Sem dono ([[res nullius]]): sem crime.",
+        "Destino da coisa achada: dono, legítimo possuidor ou autoridade competente.",
+        "Tesouro em prédio alheio: crime só sobre a quota do proprietário."
+      ],
+      "caiEmProva": "\"Achado não é roubado\" (FCC 2021): pode ser apropriação de coisa achada após 15 dias."
+    },
+    {
+      "titulo": "Penas do capítulo",
+      "cor": "roxo",
+      "linhas": [
+        "168 caput: reclusão de 1 a 4 anos e multa.",
+        "168, § 1º: +1/3.",
+        "168-A: reclusão de 2 a 5 anos e multa.",
+        "169 (caput e parágrafo único): detenção de [[1 mês a 1 ano]], ou multa.",
+        "Art. 170: privilégio do 155, § 2º."
+      ],
+      "caiEmProva": "Detenção só aparece no art. 169; 168 e 168-A são de reclusão."
+    }
+  ],
+  "prova": [
+    {"ponto": "Diferença entre apropriação indébita e furto pela posse desvigiada", "banca": "Ambas", "como": "Caso do caixa ou empregado que pega dinheiro vigiado; a banca oferece apropriação indébita e o correto é furto."},
+    {"ponto": "Dolo posterior × dolo anterior (apropriação × estelionato)", "banca": "Ambas", "como": "Manobrista falso, mecânico falso ou comprador que recebe o carro para teste: perguntar quando surgiu a intenção de ficar com a coisa."},
+    {"ponto": "Causas de aumento do art. 168, § 1º", "banca": "AOCP", "como": "Pede o enquadramento do tutor, inventariante ou empregado; a pegadinha é chamar de \"qualificada\"."},
+    {"ponto": "Consumação e tentativa da apropriação indébita", "banca": "Cebraspe", "como": "Item afirma que cabe tentativa ou que a consumação exige prejuízo efetivo; prevalece que se consuma com a inversão do ânimo e não admite tentativa."},
+    {"ponto": "Peculato × apropriação indébita", "banca": "Ambas", "como": "Servidor que se apropria de bem do órgão em razão do cargo; resposta é peculato (norma especial)."},
+    {"ponto": "168-A é crime material (Tema 1166)", "banca": "Cebraspe", "como": "Item diz que a consumação prescinde da constituição definitiva do crédito: errado."},
+    {"ponto": "168-A dispensa dolo específico", "banca": "Cebraspe", "como": "Item exige ânimo de apropriação dos valores: errado, basta o dolo genérico de deixar de repassar."},
+    {"ponto": "Pagamento no 168-A e seus efeitos", "banca": "Ambas", "como": "Troca extinção da punibilidade (§ 2º), perdão judicial (§ 3º) e absolvição; exige pagamento integral."},
+    {"ponto": "Devedor contumaz (LC 225/2026)", "banca": "Ambas", "como": "Novidade: item afirma que o pagamento antes da ação fiscal sempre extingue a punibilidade; há exceção para o devedor contumaz inscrito no Cadin."},
+    {"ponto": "Insignificância no 168-A", "banca": "Cebraspe", "como": "Item admite bagatela por valor baixo; STJ e STF não admitem (JT 220)."},
+    {"ponto": "Continuidade delitiva 168-A × 337-A", "banca": "Cebraspe", "como": "Tese nova (Tema 1353, 2026): não há continuidade, por serem espécies diferentes."},
+    {"ponto": "Coisa havida por erro × estelionato pelo silêncio", "banca": "Ambas", "como": "Troco a mais ou encomenda errada: percebeu na hora e calou, estelionato; percebeu depois, art. 169."},
+    {"ponto": "Prazo de 15 dias da coisa achada", "banca": "Ambas", "como": "Alternativas com prazos de 10 ou 30 dias, ou sem prazo; o correto é 15 dias."},
+    {"ponto": "Coisa abandonada ou sem dono", "banca": "AOCP", "como": "Coloca res derelicta como objeto do art. 169, II; não há crime."},
+    {"ponto": "Privilégio do art. 170", "banca": "AOCP", "como": "Pergunta se primário com bem de até 1 salário mínimo tem direito ao privilégio; sim, direito subjetivo."}
+  ],
+  "flash": [
+    {"f": "Caixa da loja embolsa R$ 200 da gaveta aproveitando a distração do dono. Qual o crime?", "v": "Furto. Não havia posse desvigiada, só detenção vigiada; apropriação indébita exige posse fruto de confiança e sem vigilância."},
+    {"f": "Maria pega um livro raro emprestado e, depois, decide não devolvê-lo. Qual o crime e quando se consumou?", "v": "Apropriação indébita (art. 168), consumada no momento em que inverteu o ânimo e passou a agir como dona (ex.: ao negar a devolução)."},
+    {"f": "Apropriação indébita (168): pena.", "v": "Reclusão de 1 a 4 anos e multa."},
+    {"f": "Apropriação indébita admite tentativa?", "v": "Prevalece que não, por ser crime unissubsistente (há doutrina minoritária em sentido contrário)."},
+    {"f": "Existe apropriação indébita culposa?", "v": "Não. Só há a forma dolosa."},
+    {"f": "Art. 168, § 1º: de quanto é o aumento e quais as três hipóteses?", "v": "1/3: depósito necessário; tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial; em razão de ofício, emprego ou profissão."},
+    {"f": "Tutor se nega a devolver o cordão de ouro do tutelado. Apropriação qualificada?", "v": "Não existe forma qualificada. É apropriação indébita simples com aumento de 1/3 (art. 168, § 1º, II)."},
+    {"f": "Servidor público se apropria de computador do órgão que detém em razão do cargo. Qual o crime?", "v": "Peculato-apropriação (art. 312), norma especial que afasta o art. 168."},
+    {"f": "Art. 168-A: pena e sujeito passivo.", "v": "Reclusão de 2 a 5 anos e multa; sujeito passivo é a União."},
+    {"f": "O 168-A exige dolo específico de se apropriar dos valores?", "v": "Não. É omissivo próprio e basta o dolo genérico (JT 87, tese 7)."},
+    {"f": "Tema 1166 do STJ: quando se consuma o 168-A?", "v": "Com a constituição definitiva do crédito tributário na via administrativa (crime material, lógica da SV 24)."},
+    {"f": "O 168-A admite tentativa?", "v": "Não: é omissivo puro e unissubsistente."},
+    {"f": "Cabe continuidade delitiva entre 168-A e 337-A?", "v": "Não (Tema 1353, 2026): são espécies diversas, embora do mesmo gênero. Aplicam-se as regras comuns do concurso."},
+    {"f": "168-A, § 2º: pagamento espontâneo antes de quê extingue a punibilidade?", "v": "Antes do início da ação fiscal, com declaração, confissão, pagamento e prestação das informações."},
+    {"f": "Empresário paga integralmente o débito previdenciário após o recebimento da denúncia, antes do trânsito. E agora?", "v": "Extingue-se a punibilidade, pela jurisprudência (art. 9º, § 2º, da Lei 10.684/2003; JT 87, tese 10), salvo devedor contumaz."},
+    {"f": "Parcelamento do débito no 168-A: efeito?", "v": "Suspende a pretensão punitiva e o prazo prescricional; com a quitação, extingue-se a punibilidade."},
+    {"f": "LC 225/2026: quem não pode se beneficiar da extinção do § 2º do 168-A?", "v": "O devedor contumaz declarado em decisão administrativa definitiva e inscrito no Cadin (§ 5º)."},
+    {"f": "Agente deixou de ser devedor contumaz. Pode agora extinguir a punibilidade pelo pagamento dos fatos daquele período?", "v": "Não. O § 6º mantém a vedação para os atos praticados enquanto era devedor contumaz."},
+    {"f": "168-A, § 3º: requisitos pessoais e hipóteses do perdão judicial ou multa isolada.", "v": "Primário e de bons antecedentes; (I) pagamento após o início da ação fiscal e antes da denúncia; ou (II) valor até o mínimo para ajuizar execução fiscal."},
+    {"f": "Cabe insignificância na apropriação indébita previdenciária?", "v": "Não (JT 220, tese 5): o tipo protege a subsistência da Previdência Social."},
+    {"f": "168-A: o pagamento parcial após a ação fiscal gera absolvição?", "v": "Não. O § 3º, I exige pagamento da contribuição com acessórios e gera perdão judicial ou multa, não absolvição."},
+    {"f": "Depósito de R$ 2.000 cai por engano na conta de Pedro, que gasta o valor. Qual o crime?", "v": "Apropriação de coisa havida por erro (art. 169)."},
+    {"f": "Cliente percebe no balcão que recebeu troco a mais e sai calado. E se só percebesse em casa?", "v": "No balcão: estelionato (manteve a vítima em erro pelo silêncio). Em casa: apropriação de coisa havida por erro (169)."},
+    {"f": "Art. 169: pena.", "v": "Detenção de 1 mês a 1 ano, ou multa (também para as figuras do parágrafo único)."},
+    {"f": "Um vendaval leva a camisa cara do varal do vizinho para o quintal de Ana, que fica com ela. Qual o crime?", "v": "Apropriação de coisa havida por força da natureza (art. 169, caput)."},
+    {"f": "Apropriação de coisa achada: prazo e a quem entregar.", "v": "15 dias; restituir ao dono ou legítimo possuidor ou entregar à autoridade competente."},
+    {"f": "Quem se apropria de coisa abandonada (res derelicta) comete o art. 169, II?", "v": "Não. Coisa abandonada ou sem dono (res nullius) pode ser apropriada; só a coisa perdida (res desperdicta) gera o crime."},
+    {"f": "Apropriação de tesouro: sobre o que recai o crime?", "v": "Sobre a quota a que tem direito o proprietário do prédio alheio onde o tesouro foi achado."},
+    {"f": "Art. 170: o que diz?", "v": "Aplica a todo o capítulo da apropriação indébita o privilégio do furto (art. 155, § 2º)."},
+    {"f": "Privilégio na apropriação: requisitos e consequências.", "v": "Primário e pequeno valor (até 1 salário mínimo); detenção no lugar de reclusão, redução de 1/3 a 2/3 ou só multa."},
+    {"f": "Primário, bem de valor inferior a 1 salário mínimo: o privilégio é faculdade ou direito?", "v": "Direito subjetivo do réu, presentes os requisitos (FGV, PC-AM 2022)."},
+    {"f": "Falso manobrista recebe a chave do carro e foge com ele. Apropriação indébita?", "v": "Não. O dolo é anterior à entrega, obtida por fraude: prevalece estelionato (há corrente pelo furto mediante fraude)."},
+    {"f": "Comprador faz test-drive autorizado e não devolve o carro. O que a VUNESP (TJ-SP 2024) considerou?", "v": "Apropriação indébita (posse legítima e desvigiada, ânimo invertido depois). Tema polêmico; há quem veja furto com abuso de confiança."},
+    {"f": "168-A × 168: qual é crime material dependente de lançamento definitivo?", "v": "O 168-A (Tema 1166). O 168 consuma-se com a inversão do ânimo."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lucas, caixa de uma farmácia, aproveitou-se de um momento em que o proprietário estava atendendo um fornecedor nos fundos da loja e retirou R$ 150 da gaveta do caixa. Nessa situação, Lucas praticou apropriação indébita com a causa de aumento relativa ao emprego.", "alternativas": [], "gabarito": "E", "comentario": "O caixa tem mero contato vigiado com o dinheiro, sem posse desvigiada fruto de confiança. Levar o dinheiro é subtrair: o crime é de furto, não de apropriação indébita (art. 168)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Joana recebeu de uma amiga, por empréstimo, um notebook para usar durante uma viagem; ao retornar, decidiu permanecer com o aparelho e passou a negar que o tivesse recebido. Nessa situação, Joana praticou apropriação indébita, consumada no momento em que inverteu o ânimo sobre a coisa.", "alternativas": [], "gabarito": "C", "comentario": "Havia posse legítima e desvigiada, e o dolo de assenhoramento surgiu depois. A consumação ocorre com a inversão do ânimo, revelada pela negativa de devolução (art. 168)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A apropriação indébita admite a modalidade culposa, punida com pena de detenção, quando o agente, por negligência, deixa de restituir a coisa no prazo combinado.", "alternativas": [], "gabarito": "E", "comentario": "Não há previsão de forma culposa no art. 168; pela excepcionalidade do crime culposo (art. 18, parágrafo único), só se pune a conduta dolosa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O inventariante que se apropria de bem do espólio que recebeu nessa qualidade responde por apropriação indébita com a pena aumentada de um terço.", "alternativas": [], "gabarito": "C", "comentario": "O art. 168, § 1º, II prevê aumento de 1/3 para quem recebeu a coisa na qualidade de inventariante, entre outras funções."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Servidor público que se apropria de equipamento público de que tem a posse em razão do cargo responde por apropriação indébita majorada pelo exercício de ofício.", "alternativas": [], "gabarito": "E", "comentario": "Pelo princípio da especialidade, a conduta configura peculato-apropriação (art. 312 do CP), que afasta o tipo genérico do art. 168."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Conforme entendimento do STJ em recurso repetitivo, o crime de apropriação indébita previdenciária na forma do art. 168-A, § 1º, I, do CP é material e somente se consuma com a constituição definitiva, na via administrativa, do crédito tributário.", "alternativas": [], "gabarito": "C", "comentario": "É a tese do Tema 1166 do STJ, que aplica ao delito a lógica da Súmula Vinculante 24."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a configuração da apropriação indébita previdenciária, exige-se a demonstração do dolo específico de o agente se apropriar, em proveito próprio, dos valores descontados dos empregados.", "alternativas": [], "gabarito": "E", "comentario": "O crime é omissivo próprio e basta o dolo genérico de deixar de repassar as contribuições no prazo legal (STJ, Jurisprudência em Teses, ed. 87, tese 7)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em julho de 2026, empresário declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin confessou e pagou, espontaneamente e antes do início da ação fiscal, as contribuições previdenciárias que deixara de repassar. Nessa situação, não incide a extinção da punibilidade prevista no § 2º do art. 168-A do CP.", "alternativas": [], "gabarito": "C", "comentario": "A LC 225/2026 incluiu o § 5º no art. 168-A, que afasta a extinção da punibilidade do § 2º para o devedor contumaz declarado em decisão administrativa definitiva e inscrito no Cadin."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Admite-se a aplicação do princípio da insignificância à apropriação indébita previdenciária quando o valor não repassado for inferior ao limite fixado para o ajuizamento de execuções fiscais.", "alternativas": [], "gabarito": "E", "comentario": "STJ e STF não admitem a insignificância no 168-A, qualquer que seja o valor, pois o tipo protege a subsistência da Previdência (JT 220, tese 5). Valor baixo pode, no máximo, autorizar o perdão judicial ou a multa isolada do § 3º, II."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STJ, é inviável reconhecer a continuidade delitiva entre os delitos de apropriação indébita previdenciária e de sonegação de contribuição previdenciária.", "alternativas": [], "gabarito": "C", "comentario": "Tese do Tema 1353 (2026): são espécies diversas, com condutas típicas distintas, ainda que do mesmo gênero; aplicam-se as regras comuns do concurso de crimes."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carla percebeu, no momento em que o entregador lhe estendia a encomenda, que o pacote era destinado à vizinha de nome parecido; permaneceu em silêncio e ficou com o produto. Nessa situação, Carla praticou apropriação de coisa havida por erro.", "alternativas": [], "gabarito": "E", "comentario": "Ao perceber o erro durante a entrega e calar de propósito, Carla manteve o entregador em erro, usando o silêncio como meio fraudulento: há estelionato (art. 171). O art. 169 exige que o agente só perceba o erro depois de ter a coisa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem acha coisa alheia perdida e dela se apropria comete crime se não a restituir ao dono ou legítimo possuidor ou não a entregar à autoridade competente no prazo de quinze dias.", "alternativas": [], "gabarito": "C", "comentario": "É a apropriação de coisa achada, prevista no art. 169, parágrafo único, II, do CP."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro encontrou, em uma caçamba de entulho na calçada, um sofá deixado pelo antigo dono para descarte e o levou para casa. Nessa situação, Pedro praticou apropriação de coisa achada, se não entregar o sofá à autoridade em quinze dias.", "alternativas": [], "gabarito": "E", "comentario": "O sofá foi abandonado (res derelicta), e não perdido. Coisa abandonada pode ser livremente apropriada; o art. 169, II exige coisa perdida."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Aplica-se à apropriação de coisa havida por erro o privilégio previsto para o furto, se o agente for primário e de pequeno valor a coisa apropriada.", "alternativas": [], "gabarito": "C", "comentario": "O art. 170 manda aplicar o art. 155, § 2º, a todos os crimes do capítulo da apropriação indébita, inclusive o art. 169."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Ricardo, técnico de informática, recebeu o notebook de um cliente para conserto. Após consertá-lo, decidiu ficar com o aparelho e passou a dizer ao cliente que o computador havia sido furtado da oficina. Ricardo praticou", "alternativas": ["A) furto qualificado pelo abuso de confiança.", "B) estelionato, pois mentiu ao cliente.", "C) apropriação indébita, com a pena aumentada de um terço.", "D) apropriação indébita qualificada, com pena de 2 a 8 anos.", "E) apropriação de coisa havida por erro."], "gabarito": "C", "comentario": "Ricardo tinha posse legítima e desvigiada recebida em razão da profissão, e depois inverteu o ânimo: apropriação indébita com aumento de 1/3 (art. 168, § 1º, III). A: não houve subtração. B: a mentira veio depois da posse, só para encobrir; não provocou a entrega. D: não existe forma qualificada. E: a coisa não veio por erro."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a apropriação indébita prevista no art. 168 do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Exige que o agente tenha obtido a posse da coisa mediante fraude.", "B) Consuma-se com a inversão do ânimo do agente, que passa a se comportar como dono da coisa.", "C) Admite a forma culposa.", "D) Tem pena de detenção de um mês a um ano, ou multa.", "E) Pode ter por objeto bem imóvel."], "gabarito": "B", "comentario": "A consumação ocorre com a inversão do ânimo (B). A: fraude anterior caracteriza estelionato. C: não há forma culposa. D: essa é a pena do art. 169; o 168 tem reclusão de 1 a 4 anos. E: o objeto é coisa alheia móvel."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "No crime de apropriação indébita previdenciária (art. 168-A do CP), é correto afirmar que", "alternativas": ["A) o sujeito passivo é o empregado que teve a contribuição descontada.", "B) a consumação ocorre no último dia do prazo de repasse, independentemente da constituição do crédito.", "C) admite-se a tentativa, por se tratar de crime plurissubsistente.", "D) é crime material, que se consuma com a constituição definitiva do crédito tributário na via administrativa.", "E) aplica-se o princípio da insignificância quando o valor for inferior a vinte mil reais."], "gabarito": "D", "comentario": "Tema 1166 do STJ: crime material, consumado com a constituição definitiva do crédito (D). A: o sujeito passivo é a União. B: essa era a posição doutrinária superada. C: é omissivo puro e unissubsistente, sem tentativa. E: não se admite insignificância (JT 220)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Empresário primário e de bons antecedentes deixou de repassar ao INSS contribuições descontadas dos empregados. Já iniciada a ação fiscal, e antes de oferecida a denúncia, pagou integralmente a contribuição, com acessórios. Nesse caso, à luz da letra do art. 168-A do CP,", "alternativas": ["A) extingue-se obrigatoriamente a punibilidade, nos termos do § 2º.", "B) o juiz deverá absolvê-lo por atipicidade.", "C) é facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa.", "D) a pena será reduzida de um a dois terços, como no arrependimento posterior.", "E) nenhum efeito haverá, pois o pagamento só aproveita antes da ação fiscal."], "gabarito": "C", "comentario": "É a hipótese do § 3º, I: pagamento após o início da ação fiscal e antes da denúncia, por agente primário e de bons antecedentes, autoriza perdão judicial ou só multa (C). A: o § 2º exige pagamento antes da ação fiscal. B: não há atipicidade. D: a lei traz efeito próprio. E: ignora o § 3º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que traz, corretamente, uma das alterações promovidas pela Lei Complementar nº 225/2026 no art. 168-A do Código Penal.", "alternativas": ["A) Criou forma culposa de apropriação indébita previdenciária.", "B) Aumentou a pena para reclusão de 3 a 8 anos.", "C) Vedou a extinção da punibilidade do § 2º ao devedor contumaz declarado em decisão administrativa definitiva e inscrito no Cadin.", "D) Tornou o crime de ação penal pública condicionada à representação da União.", "E) Permitiu a insignificância para débitos inferiores ao mínimo da execução fiscal."], "gabarito": "C", "comentario": "A LC 225/2026 incluiu os §§ 5º e 6º, afastando a extinção do § 2º para o devedor contumaz inscrito no Cadin (C). As demais alterações não existem: a pena continua de 2 a 5 anos, não há forma culposa, a ação é pública incondicionada e a insignificância segue inadmitida."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Tiago percebeu, ao chegar em casa, que a loja havia entregado, por engano, duas televisões em vez de uma. Decidiu ficar com a segunda. Tiago praticou", "alternativas": ["A) estelionato.", "B) furto simples.", "C) apropriação indébita com aumento de pena.", "D) apropriação de coisa havida por erro.", "E) fato atípico, por ter recebido a coisa de boa-fé."], "gabarito": "D", "comentario": "A coisa veio ao seu poder por erro espontâneo da loja, percebido só depois: art. 169, caput (D). A: não provocou nem manteve o erro no momento da entrega. B: não houve subtração. C: não havia entrega para guarda ou uso. E: a boa-fé inicial não impede o crime quando o agente depois se apropria."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto às figuras do art. 169, parágrafo único, do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Comete apropriação de coisa achada quem se apropria de coisa abandonada pelo dono.", "B) O prazo para restituição da coisa achada é de trinta dias.", "C) Na apropriação de tesouro, o crime recai sobre a quota a que tem direito o proprietário do prédio.", "D) A coisa achada só pode ser devolvida ao próprio dono, sob pena de crime.", "E) As figuras do parágrafo único têm pena mais grave que a do caput."], "gabarito": "C", "comentario": "O inciso I pune a apropriação da quota do proprietário do prédio onde o tesouro foi achado (C). A: coisa abandonada não gera crime. B: o prazo é de 15 dias. D: pode devolver ao dono, ao legítimo possuidor ou à autoridade competente. E: a pena é a mesma do caput."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Funcionário primário recusou-se a devolver ao empregador uma ferramenta avaliada em meio salário mínimo, que recebera para uso no trabalho. Considerando o Código Penal, é correto afirmar que", "alternativas": ["A) há furto qualificado pelo abuso de confiança.", "B) há apropriação indébita majorada, sendo possível aplicar o privilégio do art. 155, § 2º, por força do art. 170.", "C) há apropriação indébita, mas o privilégio é vedado quando incide causa de aumento.", "D) o fato é atípico por insignificância, já que o valor é inferior a um salário mínimo.", "E) há apropriação de coisa havida por erro."], "gabarito": "B", "comentario": "Houve apropriação indébita com aumento de 1/3 (em razão do emprego) e, sendo primário e de pequeno valor a coisa, cabe o privilégio do art. 170 (B). A: não houve subtração. C: a lei não proíbe a combinação. D: pequeno valor não se confunde com valor insignificante. E: a coisa não veio por erro."}
+  ],
+  "ofic": [
+    {"banca": "FGV", "ano": "2025", "cargo": "Analista Processual - MPE RJ", "tipo": "me", "enunciado": "Caio, maior e capaz, recebeu e guardou, legitimamente, determinado cordão de ouro pertencente ao adolescente Mário, atuando na qualidade de tutor deste. Contudo, alguns meses depois, instado a entregar o bem ao seu proprietário, Caio, passou a atuar como se proprietário fosse, negando, dolosamente, o pleito. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de", "alternativas": ["A) apropriação indébita, na modalidade simples, com a incidência de uma causa de aumento de pena.", "B) estelionato, na modalidade simples, com a incidência de uma causa de aumento de pena.", "C) apropriação indébita, na modalidade qualificada, sem causas de aumento de pena.", "D) estelionato, na modalidade qualificada, sem causas de aumento de pena.", "E) furto, na modalidade qualificada, sem causas de aumento de pena."], "gabarito": "A", "comentario": "Caio tinha a posse legítima do cordão e inverteu o ânimo depois, o que caracteriza apropriação indébita. Como recebeu o bem na qualidade de tutor, incide o aumento de 1/3 do art. 168, § 1º, II. Não há forma qualificada desse crime."},
+    {"banca": "FGV", "ano": "2025", "cargo": "Oficial de Justiça - TRT 24", "tipo": "me", "enunciado": "Matheus, reincidente em crime doloso, sócio da sociedade empresária Alfa, agindo com dolo, deixou de repassar à previdência social as contribuições recolhidas dos empregados da referida entidade privada, no prazo e na forma legal. Nesse cenário, considerando as disposições do Código Penal, assinale a afirmativa correta.", "alternativas": ["A) Matheus deverá ser absolvido caso tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento, ainda que parcial, das contribuições recolhidas dos empregados.", "B) O Juízo competente deverá absolver Matheus se o agente, após a deflagração da ação penal, de forma espontânea, efetuar o pagamento das contribuições devidas à Previdência Social.", "C) Matheus não responderá na esfera criminal, em decorrência da atipicidade formal da conduta.", "D) A conduta de Matheus caracteriza ilícito administrativo, mas não infração penal.", "E) Matheus responderá pelo crime de apropriação indébita previdenciária."], "gabarito": "E", "comentario": "A conduta se amolda ao art. 168-A. O pagamento parcial não basta, e o § 3º, I gera perdão judicial ou multa isolada (e exige réu primário), não absolvição. O pagamento integral após a denúncia, pela jurisprudência, extingue a punibilidade, o que também não é absolvição."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Analista Judiciário - TJ MS", "tipo": "me", "enunciado": "Lucas e João, amigos de longa data, conversavam sobre as preferências literárias de cada um, ocasião em que o primeiro afirmou ser possuidor de um livro raro de Machado de Assis. Demonstrando interesse em ler a obra, João pediu, legitimamente, por empréstimo, sendo prontamente atendido. Na data aprazada para a devolução do livro, João, embora pretendesse, inicialmente, entregá-lo a Lucas, mudou de ideia e, dolosamente, optou por permanecer com a coisa, como se dono fosse, tendo em vista o seu valor econômico inestimável. Nesse cenário, considerando as disposições do Código Penal, João responderá pelo crime de:", "alternativas": ["A) apropriação de tesouro;", "B) apropriação indébita;", "C) extorsão indireta;", "D) furto qualificado;", "E) estelionato."], "gabarito": "B", "comentario": "João recebeu o livro de forma legítima e só depois decidiu ficar com ele, invertendo o ânimo da posse: apropriação indébita (art. 168). Não houve subtração (furto) nem fraude anterior à entrega (estelionato)."},
+    {"banca": "FCC", "ano": "2021", "cargo": "Defensor Público - DPE RR", "tipo": "me", "enunciado": "Conforme o ditado popular, “achado não é roubado”. De acordo com o Direito Penal brasileiro, é correto afirmar que a pessoa que acha coisa alheia perdida e dela se apropria pratica:", "alternativas": ["A) o delito de apropriação de coisa havida por erro.", "B) o delito de apropriação de coisa achada apenas se o agente deixar de restituir o bem ao dono ou legítimo possuidor ou de entregá-lo à autoridade competente dentro do prazo de 15 (quinze) dias.", "C) fato atípico.", "D) o delito de apropriação indébita.", "E) o delito de furto."], "gabarito": "B", "comentario": "A figura é a do art. 169, parágrafo único, II: o crime só se configura se a coisa perdida não for restituída ao dono ou legítimo possuidor, nem entregue à autoridade, em 15 dias. A coisa não veio por erro e não houve subtração."},
+    {"banca": "VUNESP", "ano": "2024", "cargo": "Juiz Substituto - TJ SP", "tipo": "me", "enunciado": "O agente que comparece a loja de veículos pretendendo a compra de um carro e, autorizado pelo vendedor, sai para testá-lo e depois, tendo gostado dele, mas achando que o preço é elevado, não o devolve responde por", "alternativas": ["A) furto mediante fraude.", "B) estelionato.", "C) furto com abuso de confiança.", "D) apropriação indébita."], "gabarito": "D", "comentario": "A banca entendeu que o agente recebeu posse legítima e desvigiada para o teste e só depois decidiu ficar com o carro, o que caracteriza apropriação indébita. A questão é polêmica: há quem veja ali detenção precária e, portanto, furto com abuso de confiança. Não é furto mediante fraude porque não havia dolo de subtrair quando recebeu o veículo."}
+  ],
+  "lei": []
+}

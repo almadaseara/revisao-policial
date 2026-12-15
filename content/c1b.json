@@ -1,0 +1,1016 @@
+{
+ "id": "c1b",
+ "titulo": "Instauração do inquérito policial (notitia criminis, ação pública e privada)",
+ "resumo": [
+  {
+   "titulo": "A. Como a polícia fica sabendo do crime (notitia criminis)",
+   "texto": [
+    "**Notitia criminis** é o conhecimento que a autoridade policial tem de um fato que pode ser crime. Ela pode chegar de três jeitos: por atividade própria do delegado (rondas, imprensa, investigação de rotina), por um expediente formal que alguém lhe encaminha (requisição, requerimento, comunicação) ou pela prisão em flagrante, que já traz o fato e o suspeito apresentados.",
+    "Quando quem informa é qualquer pessoa do povo, fala-se em **delatio criminis**. Se a pessoa só comunica o fato, ela é simples. Se também pede que a polícia aja, ela é postulatória. A denúncia sem identificação do autor (anônima ou por disque-denúncia) é a delatio inqualificada: não é descartada, mas exige verificação prévia da procedência antes de se abrir o inquérito."
+   ],
+   "lei": "§ 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito.",
+   "itens": [
+    "Cognição [[imediata]]: o delegado descobre o fato pelo próprio trabalho.",
+    "Cognição mediata: o fato chega por um expediente formal, como uma requisição do MP.",
+    "Cognição [[coercitiva]]: surge da prisão em flagrante.",
+    "Delatio criminis [[simples]] é a comunicação feita por particular, sem pedido de providências.",
+    "Denúncia anônima: não se abre o IP de imediato; antes, verifica-se se o fato procede."
+   ],
+   "exemplo": "Um motorista relata à polícia, por escrito, um furto que ele viu na rua, sem pedir nada além da apuração. Trata-se de delatio simples. Se o relato vier sem nome e sem prova, o delegado checa a procedência antes de instaurar.",
+   "juris": [],
+   "atencao": "Não confunda a verificação preliminar com instauração. A denúncia anônima exige checagem; ela não autoriza, por si só, medidas invasivas."
+  },
+  {
+   "titulo": "B. Instauração de ofício (ação pública incondicionada)",
+   "texto": [
+    "Nos crimes de ação pública incondicionada, o delegado pode começar o inquérito por iniciativa própria, sem pedido de ninguém. Isso se faz por **portaria**, documento que registra o início da investigação. Essa é a chamada oficiosidade do inquérito.",
+    "A regra vale porque o Estado tem o dever de apurar esses crimes. A vontade da vítima não é requisito. Por isso, em crimes como o roubo, a autoridade pode agir de ofício assim que toma ciência do fato, sem que a repercussão na imprensa seja pressuposto."
+   ],
+   "lei": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;",
+   "itens": [
+    "Instrumento: [[portaria]] da autoridade policial.",
+    "Vale para a ação pública [[incondicionada]].",
+    "Não depende de representação, requisição ou requerimento.",
+    "Oficiosidade: característica que permite ao delegado agir sem provocação."
+   ],
+   "exemplo": "Ao saber de um latrocínio tentado, o delegado instaura o IP por portaria, sem esperar qualquer manifestação da vítima, porque o crime é de ação pública incondicionada.",
+   "juris": [],
+   "atencao": "A repercussão na imprensa não cria requisito novo. Se a questão falar em ação pública incondicionada, a instauração de ofício é possível."
+  },
+  {
+   "titulo": "C. Requisição do Ministério Público e do juiz",
+   "texto": [
+    "A requisição do MP obriga o delegado a instaurar o inquérito. Requisitar, nesse contexto, significa exigir com base na lei. O delegado só pode recusar quando a requisição for manifestamente ilegal ou quando não trouxer os dados mínimos para a investigação começar.",
+    "A requisição da autoridade judiciária aparece no texto vigente do art. 5º, II. Porém, a doutrina critica essa hipótese, porque o juiz não deveria iniciar investigação. Com o art. 3º-A do CPP (acusatório), que veda a iniciativa do juiz na fase de investigação, muitos autores entendem que essa previsão perdeu eficácia. Em prova que cobra só a literalidade do CPP, costuma-se considerar correta a afirmação de que o juiz pode requisitar; leia o comando da questão."
+   ],
+   "lei": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\nArt. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.",
+   "itens": [
+    "Requisição do MP: [[obrigatória]], salvo ilegalidade manifesta ou falta de elementos mínimos.",
+    "Requisição judicial: aparece no art. 5º, II, mas é [[criticada]] pela doutrina após o art. 3º-A.",
+    "A literalidade do art. 5º, II, ainda prevê a requisição da [[autoridade judiciária]]; a doutrina e o art. 3º-A apontam em sentido contrário.",
+    "Requisição do MP não é pedido: o delegado não tem margem para recusar por conveniência."
+   ],
+   "exemplo": "O promotor requisita a instauração de inquérito para apurar uma fraude sem elementos mínimos. O delegado pode recusar, porque a requisição não traz os dados necessários para a investigação.",
+   "juris": [],
+   "atencao": "Não diga que o delegado decide livremente se cumpre requisição do MP. A regra é cumprir, com as duas exceções."
+  },
+  {
+   "titulo": "D. Requerimento do ofendido em ação pública",
+   "texto": [
+    "Quando o ofendido, seu representante legal ou quem tenha qualidade para representar pede a instauração do inquérito, a lei usa a palavra requerimento, e não requisição. Por isso, a doutrina entende que o delegado não está obrigado a abrir o inquérito. Ele pode analisar os fatos e concluir que não há indícios de crime.",
+    "O pedido deve trazer, sempre que possível, a narração do fato com as circunstâncias, a individualização do suspeito (ou os motivos de não conseguir fazê-lo) e o nome das testemunhas com profissão e endereço. Se o pedido for indeferido, cabe recurso ao chefe de polícia."
+   ],
+   "lei": "§ 1º O requerimento a que se refere o nº II conterá sempre que possível:\na) a narração do fato, com todas as circunstâncias;\nb) a individualização do indiciado ou seus sinais característicos e as razões de convicção ou de presunção de ser ele o autor da infração, ou os motivos de impossibilidade de o fazer;\nc) a nomeação das testemunhas, com indicação de sua profissão e residência.\n§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.",
+   "itens": [
+    "Requerimento: [[não obriga]] o delegado a instaurar o inquérito.",
+    "Requisição obriga; requerimento pode ser indeferido.",
+    "Indeferimento: cabe [[recurso ao chefe de polícia]].",
+    "Os requisitos do § 1º valem [[sempre que possível]]."
+   ],
+   "exemplo": "A vítima pede a abertura do inquérito, mas não sabe o nome do autor. O delegado pode aceitar o pedido, desde que a vítima informe os motivos de não identificar o suspeito, como manda o § 1º, letra b.",
+   "juris": [],
+   "atencao": "O recurso do § 2º é para o chefe de polícia, e não para o MP ou o juiz. Atenção a essa diferença de destinatário nas questões."
+  },
+  {
+   "titulo": "E. Prisão em flagrante como forma de instauração",
+   "texto": [
+    "O auto de prisão em flagrante não está na lista do art. 5º, mas é uma das formas clássicas de começar o inquérito. Parte da doutrina a equipara à notitia criminis e, por isso, fala em instauração de ofício. Nos crimes de ação condicionada, porém, o flagrante só pode seguir com a representação ou o requerimento da vítima, no prazo que a lei e a prática indicam.",
+    "A lição importante é separar o tipo de ação. Em crime de ação pública incondicionada, o flagrante leva ao inquérito sem depender da vítima. Em crime condicionado ou de ação privada, a manifestação da vítima é o que sustenta a investigação."
+   ],
+   "lei": "",
+   "itens": [
+    "Flagrante em ação [[incondicionada]]: segue sem depender da vítima.",
+    "Flagrante em ação condicionada: depende da [[representação]] da vítima.",
+    "Flagrante em ação privada: depende de [[requerimento]] de quem pode propor a queixa.",
+    "O flagrante não é hipótese do rol do art. 5º, mas a doutrina o equipara à notitia criminis."
+   ],
+   "exemplo": "Pessoa é presa em flagrante por lesão corporal leve, que é de ação pública condicionada. Se a vítima não representar no prazo de 24 horas, a pessoa deve ser solta.",
+   "juris": [],
+   "atencao": "O prazo de 24 horas para a vítima se manifestar, citado no material, é regra de prática e não um número fixado no art. 5º. Se a questão cobrar esse prazo, confira o fundamento."
+  },
+  {
+   "titulo": "F. Ação pública condicionada: representação",
+   "texto": [
+    "Nos crimes de ação pública condicionada, o inquérito não pode começar sem a **representação** do ofendido. Ela é a autorização para o Estado seguir com a persecução. Não exige fórmula sacramentada. Pode ser feita oralmente ou por escrito, por procurador com poderes especiais, ao juiz, ao MP ou à autoridade policial.",
+    "A representação decai em **seis meses**, contados do dia em que a vítima soube quem é o autor do crime (art. 38, caput), ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia. O prazo começa com o conhecimento da autoria, e não com a data do fato. Se a vítima for menor de 18 anos, quem representa é o representante legal. Se ele não o fizer, o prazo para o menor só começa a correr quando ele completar 18 anos. Havendo conflito de interesses, nomeia-se curador especial.",
+    "**Violência doméstica contra a mulher:** nesses crimes, a ofendida decai do direito de queixa ou de representação se não o exercer em **12 meses**, contados do dia em que souber quem é o autor, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia (art. 38, § 2º, incluído pela Lei 15.438/2026). A decadência também se verifica, no mesmo prazo, nos casos do art. 24, § 1º (morte ou ausência do ofendido) e do art. 31. Oferecida a denúncia, a representação é **irretratável** (art. 25)."
+   ],
+   "lei": "§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.\nArt. 38. Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia.\n§ 1º Verificar-se-á a decadência do direito de queixa ou representação, dentro do mesmo prazo, nos casos dos arts. 24, parágrafo único, e 31.\n§ 2º Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decairá do direito de queixa ou de representação se não o exercer no prazo de 12 (doze) meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29 deste Código, do dia em que se esgotar o prazo para o oferecimento de denúncia.\nArt. 25. A representação será irretratável, depois de oferecida a denúncia.",
+   "itens": [
+    "Sem representação, o inquérito [[não pode começar]].",
+    "Prazo decadencial: [[seis meses]] da ciência da autoria.",
+    "O prazo conta da ciência de [[quem é o autor]], não da data do fato.",
+    "Menor de 18 anos: o prazo começa aos [[18 anos]] se o representante não agir.",
+    "Conflito de interesses com o representante: [[curador especial]].",
+    "Violência doméstica e familiar contra a mulher: decadência em [[12 meses]] (art. 38, § 2º, Lei 15.438/2026).",
+    "Representação: [[irretratável]] depois de oferecida a denúncia (art. 25)."
+   ],
+   "exemplo": "A vítima de lesão corporal leve procura a delegacia, mas não manifesta vontade de ver o autor processado. A polícia não pode instaurar o inquérito, porque falta a representação.",
+   "juris": [
+    {
+     "t": "STF, Súmula 594: os direitos de queixa e de representação podem ser exercidos independentemente pelo ofendido ou pelo seu representante legal.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Representação não vincula o MP a denunciar. Ela só autoriza a investigação e a persecução. Cuidado com a regra geral de seis meses: na violência doméstica e familiar contra a mulher o prazo é de 12 meses (art. 38, § 2º)."
+  },
+  {
+   "titulo": "G. Ação pública condicionada: requisição do Ministro da Justiça",
+   "texto": [
+    "Em alguns casos, a lei exige a **requisição do Ministro da Justiça** em vez da representação. Exemplos citados no material são o crime praticado por estrangeiro contra brasileiro fora do país e os crimes contra a honra do Presidente da República ou de chefe de governo estrangeiro.",
+    "Essa requisição é dirigida ao membro do MP, não ao delegado. Como não vincula o MP, ela funciona como autorização para o início da persecução. Também não tem prazo decadencial: pode ser feita enquanto o crime não estiver prescrito."
+   ],
+   "lei": "Art. 24. Nos crimes de ação pública, esta será promovida por denúncia do Ministério Público, mas dependerá, quando a lei o exigir, de requisição do Ministro da Justiça, ou de representação do ofendido ou de quem tiver qualidade para representá-lo.\nCP, art. 7º, § 3º, b: houver requisição do Ministro da Justiça.\nCP, art. 141, I: Os crimes previstos neste capítulo, se cometidos: I – contra o Presidente da República, ou contra chefe de governo estrangeiro.",
+   "itens": [
+    "Destinatário: o membro do [[Ministério Público]], não o delegado.",
+    "Não vincula o MP: o promotor pode deixar de denunciar.",
+    "Sem prazo [[decadencial]]: vale até a prescrição.",
+    "Aplica-se apenas a crimes específicos previstos na lei."
+   ],
+   "exemplo": "Um crime contra a honra do Presidente da República só pode ser apurado se houver requisição do Ministro da Justiça. Se o promotor concluir que não há justa causa para denunciar, não é obrigado a fazê-lo.",
+   "juris": [],
+   "atencao": "Não confunda essa requisição com a do MP do art. 5º, II. A do Ministro não é ordem vinculante e não tem prazo."
+  },
+  {
+   "titulo": "H. Ação penal privada",
+   "texto": [
+    "Nos crimes de ação privada, a polícia só instaura o inquérito se houver **requerimento** de quem pode propor a queixa-crime. Sem esse pedido, o delegado não pode começar a investigação. O requerimento deve seguir os requisitos do art. 5º, § 1º, sempre que possível.",
+    "Se a vítima morrer ou for declarada ausente, o direito passa ao cônjuge, ascendente, descendente ou irmão. O prazo decadencial de seis meses (art. 38) também vale aqui; na violência doméstica e familiar contra a mulher, o prazo da ofendida é de 12 meses (art. 38, § 2º). Depois de encerrado o inquérito, os autos ficam no juízo aguardando a iniciativa do ofendido, e podem ser entregues ao requerente, se ele pedir, mediante traslado."
+   ],
+   "lei": "§ 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la.\nArt. 31. No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão.\nArt. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado.",
+   "itens": [
+    "Sem [[requerimento]] de quem pode propor a queixa, não há inquérito.",
+    "Morte ou ausência do ofendido: passa a [[cônjuge, ascendente, descendente ou irmão]].",
+    "Prazo de [[seis meses]] para o requerimento, a partir da ciência da autoria (12 meses na violência doméstica contra a mulher).",
+    "Concluído o IP, os autos aguardam no juízo a iniciativa do ofendido."
+   ],
+   "exemplo": "Um crime de calúnia contra um particular só pode ser investigado se a vítima, ou quem tenha qualidade para a queixa, pedir a instauração do inquérito.",
+   "juris": [],
+   "atencao": "Na ação privada, nem o MP nem o juiz requisitam o inquérito. Só o requerimento de quem tem qualidade para a queixa o abre."
+  },
+  {
+   "titulo": "I. Foro por prerrogativa de função e a investigação",
+   "texto": [
+    "Quando o investigado tem foro privativo, surge a pergunta sobre a necessidade de autorização do tribunal para instaurar o inquérito. Segundo o STF, na ADI 7.447, investigações contra autoridades com foro dependem de prévio controle judicial. Esse entendimento se estende também às investigações originárias de tribunais de segundo grau.",
+    "O STJ adota posição diversa em alguns pontos, aplicando a regra geral do art. 5º do CPP. Por isso, a questão deve ser lida com atenção ao comando. Como o tema está em evolução, a afirmação deve ser conferida antes de ser usada em prova."
+   ],
+   "lei": "",
+   "itens": [
+    "STF: investigação de autoridade com foro depende de [[autorização judicial]] prévia.",
+    "STJ: aplica o art. 5º em regra, com [[divergência]] em alguns pontos.",
+    "Tema em [[evolução]]: confira o julgado antes da prova."
+   ],
+   "exemplo": "O delegado pretende investigar um deputado federal por crime comum. Segundo o STF, deve haver autorização do tribunal competente antes da instauração.",
+   "juris": [
+    {
+     "t": "STF, ADI 7.447 (Plenário, rel. Min. Alexandre de Moraes, j. 20/11/2023, unânime): a instauração de inquérito e de outros atos investigativos contra agentes públicos com foro por prerrogativa de função depende de prévia autorização do órgão judicial competente pela supervisão das investigações penais originárias; a razão que vale no STF aplica-se também aos tribunais de segundo grau (julgada no caso do TJ-PA).",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Não afirme de forma absoluta que a autorização é exigida em todos os casos. Confira o comando da questão e o julgado mais recente."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Como começa o IP, por tipo de ação",
+   "cor": "azul",
+   "linhas": [
+    "Incondicionada: de ofício, requisição do MP, requerimento do ofendido, comunicação de qualquer pessoa ou flagrante",
+    "Condicionada: somente com representação (ou requisição do Ministro da Justiça, nos casos legais)",
+    "Privada: somente com requerimento de quem pode propor a queixa"
+   ],
+   "caiEmProva": "A banca cobra quem pode iniciar o inquérito em cada tipo de ação penal."
+  },
+  {
+   "titulo": "Requisição × requerimento × representação",
+   "cor": "verde",
+   "linhas": [
+    "Requisição (MP): obriga o delegado, salvo ilegalidade ou falta de elementos mínimos",
+    "Requerimento (ofendido): não obriga; cabe recurso ao chefe de polícia",
+    "Representação: autoriza a investigação em crime condicionado; não vincula o MP",
+    "Requisição do Ministro: destinada ao MP, sem prazo decadencial, não vincula"
+   ],
+   "caiEmProva": "A troca de uma palavra pela outra muda o efeito e costuma aparecer como pegadinha."
+  },
+  {
+   "titulo": "Prazos que mais caem",
+   "cor": "vermelho",
+   "linhas": [
+    "Representação: seis meses da ciência de quem é o autor",
+    "Violência doméstica e familiar contra a mulher: [[12 meses]] (art. 38, § 2º)",
+    "Queixa (ação privada): seis meses da ciência da autoria",
+    "Menor de 18 anos: prazo para ele só corre aos 18, se o representante não agir",
+    "Flagrante em crime condicionado: vítima precisa se manifestar em 24 horas"
+   ],
+   "caiEmProva": "O prazo de seis meses conta da autoria, e não do fato."
+  },
+  {
+   "titulo": "Notitia criminis e delatio",
+   "cor": "roxo",
+   "linhas": [
+    "Cognição imediata: o delegado sabe por atividade própria",
+    "Cognição mediata: o fato chega por expediente formal",
+    "Cognição coercitiva: vem do flagrante",
+    "Delatio simples: comunicação sem pedido",
+    "Delatio postulatória: comunicação com pedido de providências",
+    "Delatio inqualificada: denúncia anônima, com verificação prévia"
+   ],
+   "caiEmProva": "A questão costuma dar o caso e pedir a classificação exata."
+  },
+  {
+   "titulo": "Quem pode pedir a instauração na ação privada",
+   "cor": "laranja",
+   "linhas": [
+    "Ofendido, se capaz",
+    "Representante legal do ofendido",
+    "Em caso de morte ou ausência: cônjuge, ascendente, descendente ou irmão (art. 31)",
+    "Quem não tem qualidade para a queixa não pode requerer"
+   ],
+   "caiEmProva": "Qualquer pessoa do povo não tem legitimidade para pedir a abertura do inquérito de ação privada."
+  },
+  {
+   "titulo": "Recursos contra o indeferimento",
+   "cor": "azul",
+   "linhas": [
+    "Indeferimento de requerimento de instauração: recurso ao chefe de polícia",
+    "Arquivamento do inquérito: decisão do MP, e não do delegado",
+    "Requisição do MP recusada por ilegalidade manifesta: a recusa é justificada",
+    "Destinatário do recurso é a chefia de polícia, não o MP ou o juiz"
+   ],
+   "caiEmProva": "A banca gosta de trocar o destinatário do recurso."
+  },
+  {
+   "titulo": "Requisição judicial",
+   "cor": "verde",
+   "linhas": [
+    "Aparece no art. 5º, II do CPP, na literalidade",
+    "Doutrina critica após o art. 3º-A (estrutura acusatória)",
+    "Em prova literal, pode-se considerar correta a previsão",
+    "Leia o comando: literalidade ou doutrina"
+   ],
+   "caiEmProva": "Trata-se de tema controverso; a banca pode cobrar a literalidade ou a doutrina."
+  },
+  {
+   "titulo": "Foro por prerrogativa de função",
+   "cor": "vermelho",
+   "linhas": [
+    "STF (ADI 7.447): investigação de autoridade com foro depende de autorização judicial",
+    "Aplica-se também a investigações originárias de tribunais de segundo grau",
+    "STJ: em alguns pontos, aplica a regra geral do art. 5º",
+    "Tema em evolução: confira o julgado"
+   ],
+   "caiEmProva": "A questão deve ser lida com atenção ao órgão que julga a posição."
+  },
+  {
+   "titulo": "Denúncia anônima e verificação prévia",
+   "cor": "roxo",
+   "linhas": [
+    "Não se descarta de plano",
+    "O delegado verifica a procedência antes de instaurar",
+    "Não basta, sozinha, para medidas invasivas",
+    "Não justifica instauração imediata"
+   ],
+   "caiEmProva": "A pegadinha é mandar instaurar de imediato a partir de denúncia anônima."
+  },
+  {
+   "titulo": "Ação pública incondicionada: oficiosidade",
+   "cor": "laranja",
+   "linhas": [
+    "Delegado pode instaurar por portaria, sem provocação",
+    "Não exige representação, requisição ou requerimento",
+    "Imprensa e boatos também podem gerar a notícia do crime",
+    "Repercussão não é requisito"
+   ],
+   "caiEmProva": "A oficiosidade é característica cobrada quando a questão menciona a vontade da vítima."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Crime de ação pública condicionada exige representação para o início do inquérito",
+   "banca": "Ambas",
+   "como": "Caso concreto em que a vítima não representou: a banca quer a resposta de que o inquérito não pode começar."
+  },
+  {
+   "ponto": "Prazo decadencial de seis meses para a representação, contado da ciência da autoria",
+   "banca": "Ambas",
+   "como": "A pegadinha é contar o prazo da data do fato, e não de quando a vítima soube quem é o autor. Atenção à exceção: 12 meses para a ofendida em violência doméstica e familiar (art. 38, § 2º)."
+  },
+  {
+   "ponto": "Menor de 18 anos e prazo de representação (Súmula 594 do STF)",
+   "banca": "Cebraspe",
+   "como": "A questão pode dizer que o representante legal não agiu e perguntar quando o prazo começa para o menor."
+  },
+  {
+   "ponto": "Requisição do MP obriga o delegado a instaurar o inquérito",
+   "banca": "Ambas",
+   "como": "A banca cobra que a requisição não é pedido e que a recusa só cabe em casos excepcionais."
+  },
+  {
+   "ponto": "Requisição da autoridade judiciária e a doutrina após o art. 3º-A do CPP",
+   "banca": "Cebraspe",
+   "como": "Leia o comando: a literalidade do art. 5º, II pode levar a uma resposta diferente da doutrina."
+  },
+  {
+   "ponto": "Requerimento do ofendido não obriga o delegado; cabe recurso ao chefe de polícia",
+   "banca": "AOCP",
+   "como": "A pegadinha é dizer que o delegado é obrigado a instaurar, ou que o recurso vai para o MP."
+  },
+  {
+   "ponto": "Denúncia anônima exige verificação prévia da procedência",
+   "banca": "Cebraspe",
+   "como": "Erro comum é aceitar que a denúncia anônima basta para instaurar o inquérito de imediato."
+  },
+  {
+   "ponto": "Ação privada: inquérito só por requerimento de quem pode propor a queixa",
+   "banca": "Ambas",
+   "como": "A banca troca o requerente por quem não tem qualidade ou pede que o MP requisite."
+  },
+  {
+   "ponto": "Morte ou ausência do ofendido em ação privada e o direito de requerer",
+   "banca": "Ambas",
+   "como": "Cobra-se quem sucede o ofendido: cônjuge, ascendente, descendente ou irmão."
+  },
+  {
+   "ponto": "Flagrante em crime condicionado: vítima e prazo de 24 horas para representar",
+   "banca": "Cebraspe",
+   "como": "A pegadinha é manter o preso sem representação, quando a regra manda soltá-lo."
+  },
+  {
+   "ponto": "Requisição do Ministro da Justiça: sem prazo decadencial e sem vincular o MP",
+   "banca": "Cebraspe",
+   "como": "A questão costuma dizer que o promotor é obrigado a denunciar; isso está errado."
+  },
+  {
+   "ponto": "Classificação da notitia criminis (imediata, mediata e coercitiva)",
+   "banca": "AOCP",
+   "como": "A banca dá o caso e pede a classificação exata de como o delegado tomou conhecimento."
+  },
+  {
+   "ponto": "Delatio criminis simples × postulatória",
+   "banca": "AOCP",
+   "como": "Diferença de existir ou não pedido de providências junto à comunicação do fato."
+  },
+  {
+   "ponto": "Foro por prerrogativa de função e autorização para investigar (ADI 7.447)",
+   "banca": "Cebraspe",
+   "como": "Use o comando da questão: o STJ diverge em alguns pontos, e o tema é recente."
+  },
+  {
+   "ponto": "Instauração de ofício só nas ações públicas incondicionadas",
+   "banca": "Ambas",
+   "como": "A pegadinha é aplicar a oficiosidade a crime condicionado ou privado."
+  },
+  {
+   "ponto": "Comunicação do crime verbal ou por escrito e instauração após verificar a procedência",
+   "banca": "AOCP",
+   "como": "Cobra-se se a comunicação pode ser verbal e quem a verifica antes de instaurar."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Um delegado recebe uma denúncia anônima de furto (ação pública incondicionada). O que ele faz antes de instaurar?",
+   "v": "Verifica a procedência das informações. A denúncia anônima não autoriza a instauração imediata (delatio inqualificada)."
+  },
+  {
+   "f": "Qual a diferença entre delatio criminis simples e postulatória?",
+   "v": "A simples é apenas a comunicação do fato. A postulatória também pede que a autoridade aja, como nas ações de representação e requerimento."
+  },
+  {
+   "f": "Em que modalidade de notitia criminis se enquadra o delegado que toma conhecimento do fato durante uma ronda?",
+   "v": "Cognição imediata, porque a autoridade descobre o fato pelo próprio trabalho."
+  },
+  {
+   "f": "Se o promotor requisita a instauração de inquérito de ação pública incondicionada, o delegado pode recusar por conveniência?",
+   "v": "Não. A requisição do MP é obrigatória; a recusa só é admitida se for manifestamente ilegal ou se faltarem elementos mínimos."
+  },
+  {
+   "f": "Qual é o prazo decadencial para a representação do ofendido?",
+   "v": "Seis meses, contados do dia em que a vítima soube quem é o autor do crime (art. 38). Na violência doméstica e familiar contra a mulher, 12 meses (art. 38, § 2º)."
+  },
+  {
+   "f": "Um crime de ação condicionada ocorreu há quatro meses, mas a vítima só descobriu o autor há dois meses. Qual o prazo para representar?",
+   "v": "Seis meses contados da ciência da autoria, ou seja, ainda há dois meses para representar."
+  },
+  {
+   "f": "Menor de 18 anos é vítima de crime de ação condicionada. Quando o prazo de representação começa a correr para ele, se o representante não representar?",
+   "v": "Só quando ele completar 18 anos (Súmula 594 do STF)."
+  },
+  {
+   "f": "Em ação penal pública condicionada, pode a representação ser feita oralmente?",
+   "v": "Sim. A representação pode ser oral ou escrita, pessoalmente ou por procurador com poderes especiais, perante juiz, MP ou autoridade policial."
+  },
+  {
+   "f": "A representação vincula o MP a oferecer denúncia?",
+   "v": "Não. Ela autoriza a persecução, mas o MP continua livre para avaliar a denúncia."
+  },
+  {
+   "f": "Qual é o destinatário do recurso contra o indeferimento de requerimento de instauração de inquérito?",
+   "v": "O chefe de polícia."
+  },
+  {
+   "f": "Quem pode requerer a instauração de inquérito em crime de ação privada?",
+   "v": "Quem tem qualidade para propor a queixa: o ofendido, seu representante legal ou, em caso de morte ou ausência, cônjuge, ascendente, descendente ou irmão."
+  },
+  {
+   "f": "Em crime de ação privada, o delegado pode instaurar o inquérito de ofício?",
+   "v": "Não. Somente a requerimento de quem pode intentar a ação (art. 5º, § 5º do CPP)."
+  },
+  {
+   "f": "Após a conclusão do IP em crime de ação privada, para onde vão os autos?",
+   "v": "Ao juízo, onde aguardam a iniciativa do ofendido, podendo ser entregues ao requerente, se ele pedir, mediante traslado."
+  },
+  {
+   "f": "Requisição do Ministro da Justiça tem prazo decadencial?",
+   "v": "Não. Pode ser exercida enquanto o crime não estiver prescrito."
+  },
+  {
+   "f": "A requisição do Ministro da Justiça obriga o MP a denunciar?",
+   "v": "Não. Ela funciona como autorização para o início da persecução, sem vincular o MP."
+  },
+  {
+   "f": "Qual o destinatário da requisição do Ministro da Justiça?",
+   "v": "O membro do Ministério Público, e não o delegado."
+  },
+  {
+   "f": "Em flagrante de crime de ação condicionada, o que acontece se a vítima não representar em 24 horas?",
+   "v": "O preso deve ser solto, mas o direito de representar permanece dentro do prazo de seis meses."
+  },
+  {
+   "f": "Requisição do juiz para a instauração do inquérito aparece em qual dispositivo?",
+   "v": "No art. 5º, II do CPP, mas a doutrina critica a previsão depois do art. 3º-A (estrutura acusatória). Leia o comando: literalidade ou doutrina."
+  },
+  {
+   "f": "Investigação de autoridade com foro por prerrogativa de função: o que o STF entendeu na ADI 7.447?",
+   "v": "Que depende de prévio controle judicial, com autorização do tribunal competente. Confira, pois o STJ diverge em alguns pontos."
+  },
+  {
+   "f": "Investigação por foro: o STJ adota a mesma posição do STF?",
+   "v": "Não integralmente. Em alguns pontos o STJ aplica a regra geral do art. 5º do CPP."
+  },
+  {
+   "f": "Por que o flagrante é lembrado como forma de instauração, se não está no rol do art. 5º?",
+   "v": "Porque o auto já traz o fato e o suspeito. Parte da doutrina o equipara à notitia criminis, e a notícia que dele surge é de cognição coercitiva."
+  },
+  {
+   "f": "Qual é a característica de ser de ofício?",
+   "v": "O inquérito pode começar por iniciativa própria do delegado, por portaria, sem depender de pedido de ninguém."
+  },
+  {
+   "f": "Qual é o requisito de conteúdo para o requerimento do ofendido, sempre que possível?",
+   "v": "Narração do fato com as circunstâncias, individualização do suspeito ou motivos para não individualizá-lo, e nome das testemunhas com profissão e residência."
+  },
+  {
+   "f": "Quem pode perder o direito de queixa ou representação pela decadência?",
+   "v": "O ofendido ou seu representante legal que não exercer o direito no prazo de seis meses."
+  },
+  {
+   "f": "Qual é a diferença entre decadência e prescrição no contexto da representação?",
+   "v": "A decadência é o prazo de seis meses para exercer o direito de representar. A prescrição é a perda do poder de punir pelo tempo decorrido do crime."
+  },
+  {
+   "f": "Denúncia anônima de estelionato: o delegado pode quebrar sigilo bancário do suspeito sem checar a informação?",
+   "v": "Não. Ela não basta, por si só, para medidas invasivas. A checagem preliminar é necessária."
+  },
+  {
+   "f": "Em crime de ação privada, o MP pode requisitar a instauração do inquérito?",
+   "v": "Não. A instauração depende de requerimento de quem tenha qualidade para a queixa."
+  },
+  {
+   "f": "Crime de ação pública incondicionada: a vontade da vítima é requisito para a instauração?",
+   "v": "Não. A instauração pode ser feita de ofício, independentemente da manifestação da vítima."
+  },
+  {
+   "f": "O delegado pode recusar uma requisição do MP por motivo de conveniência?",
+   "v": "Não. A recusa só é admitida se a requisição for manifestamente ilegal ou não trouxer elementos mínimos."
+  },
+  {
+   "f": "A decisão do delegado que indefere o requerimento de instauração pode ser recorrida?",
+   "v": "Sim, ao chefe de polícia (art. 5º, § 2º do CPP)."
+  },
+  {
+   "f": "Na ação penal privada, quem pode representar pela vítima morta?",
+   "v": "O cônjuge, ascendente, descendente ou irmão (art. 31 do CPP)."
+  },
+  {
+   "f": "Na ação penal pública condicionada, pode a vítima dirigir a representação ao MP, que a envia ao delegado como requisição?",
+   "v": "Sim, e é o que o material indica: a representação dirigida ao MP pode ser repassada ao delegado como requisição de instauração."
+  },
+  {
+   "f": "Qual o prazo decadencial da ofendida em crime de violência doméstica e familiar contra a mulher (art. 38, § 2º)?",
+   "v": "12 meses, contados do dia em que souber quem é o autor, ou, no caso do art. 29, do dia em que se esgotar o prazo para a denúncia (Lei 15.438/2026)."
+  },
+  {
+   "f": "A representação pode ser retratada depois de oferecida a denúncia?",
+   "v": "Não. Ela é irretratável depois de oferecida a denúncia (art. 25)."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em crime de ação penal pública condicionada à representação, a autoridade policial pode instaurar o inquérito de ofício, mesmo sem manifestação da vítima, desde que haja elementos suficientes de autoria.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Não pode. Sem a representação o inquérito não pode começar (CPP, art. 5º, § 4º). A autoria precisa de elementos, mas isso não substitui a manifestação da vítima."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A requisição do Ministro da Justiça, quando exigida pela lei, não está sujeita a prazo decadencial e pode ser exercida enquanto o crime não estiver prescrito.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Essa requisição não tem prazo decadencial, diferente da representação, que decai em seis meses."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A representação do ofendido pode ser feita oralmente ou por escrito, perante o juiz, o membro do Ministério Público ou a autoridade policial.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A forma é livre, desde que a vontade de ver o autor processado seja clara (CPP, art. 39)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O prazo decadencial de seis meses para a representação começa a correr da data do fato criminoso, ainda que a vítima ignore quem é o autor.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O prazo conta do dia em que a vítima souber quem é o autor do crime (CPP, art. 38)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Se a vítima é menor de 18 anos e o representante legal não representa, o prazo decadencial para o menor só começa a correr quando ele completar 18 anos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A posição segue a Súmula 594 do STF e protege o menor contra a inércia de seu representante."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos crimes de ação penal privada, o delegado pode instaurar inquérito de ofício quando houver notícia de fato grave, independentemente de requerimento do ofendido.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Na ação privada, o inquérito só se instaura a requerimento de quem tem qualidade para a queixa (CPP, art. 5º, § 5º)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na ação penal privada, o inquérito policial só será instaurado a requerimento de quem tenha qualidade para propor a queixa.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É a regra do art. 5º, § 5º do CPP, que limita a iniciativa de quem pode propor a queixa."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nos crimes de ação penal pública incondicionada, a comunicação do fato por qualquer pessoa, verbal ou por escrito, pode levar à instauração do inquérito, após verificada a procedência das informações.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É a delatio criminis prevista no art. 5º, § 3º do CPP, com a verificação prévia exigida na lei."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A requisição do Ministério Público, nos crimes de ação penal pública incondicionada, pode ser recusada pelo delegado sempre que ele considerar inconveniente a instauração do inquérito.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A requisição é obrigatória. A recusa só cabe quando ela for manifestamente ilegal ou não trouxer os elementos mínimos."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A denúncia anônima, por si só, autoriza a autoridade policial a instaurar inquérito imediatamente, sem qualquer verificação preliminar.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A notícia anônima exige verificação preliminar da procedência antes da instauração."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em flagrante por crime de ação penal pública condicionada, o preso deve ser colocado em liberdade se a vítima não oferecer representação no prazo de 24 horas da prisão.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto segundo o material de estudo. Confira o fundamento do prazo de 24 horas antes de usar em prova."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em crime cometido por estrangeiro contra brasileiro fora do país, a requisição do Ministro da Justiça vincula o Ministério Público a oferecer denúncia.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A requisição não vincula o MP, que pode deixar de denunciar se não houver hipótese de ajuizamento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quando o membro do Ministério Público recebe a representação, pode enviá-la ao delegado, que a trata como requisição de instauração do inquérito, nos crimes de ação pública condicionada.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A vítima pode representar ao MP, e este pode encaminhar a representação ao delegado como requisição de instauração."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Do despacho da autoridade policial que indeferir o requerimento de abertura de inquérito não caberá qualquer recurso.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O art. 5º, § 2º do CPP admite recurso ao chefe de polícia contra o indeferimento."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa correta sobre a instauração do inquérito policial nos crimes de ação penal pública incondicionada.",
+   "alternativas": [
+    "A) Só pode ser instaurado mediante representação do ofendido, dada a natureza pública da ação.",
+    "B) Pode ser iniciado de ofício pela autoridade policial, por requisição do MP, por requerimento do ofendido ou por comunicação de qualquer pessoa do povo.",
+    "C) Depende sempre de requisição da autoridade judiciária, que é a única forma legal de início.",
+    "D) A requisição do MP pode ser recusada pelo delegado por motivo de conveniência.",
+    "E) A instauração de ofício é vedada, porque a ação é pública."
+   ],
+   "gabarito": "B",
+   "comentario": "A alternativa B reúne as formas de instauração previstas no art. 5º do CPP. A (representação) é exigência da ação condicionada, C está errada porque a lei prevê outras vias, D contraria a obrigatoriedade da requisição e E nega a oficiosidade."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em crime de ação penal pública condicionada à representação, o inquérito policial:",
+   "alternativas": [
+    "A) pode ser instaurado de ofício se houver prisão em flagrante.",
+    "B) pode ser instaurado sem representação quando a vítima for menor de idade.",
+    "C) não pode ser iniciado sem a representação do ofendido ou do seu representante legal.",
+    "D) dispensa a representação se houver requisição do Ministério Público.",
+    "E) depende de requerimento do ofendido em formulário próprio, sem necessidade de representação."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 5º, § 4º exige a representação para o início do inquérito. O flagrante não supre essa exigência (A), a menoridade não dispensa a representação (B), e a requisição do MP não a substitui (D). A opção E confunde requerimento com representação e inventa um formulário."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o prazo decadencial de seis meses para a representação, é correto afirmar que:",
+   "alternativas": [
+    "A) conta-se da data do fato, e não da ciência da autoria.",
+    "B) conta-se da ciência de quem é o autor; se for menor e o representante legal não agir, só começa a correr quando ele completar 18 anos.",
+    "C) fica suspenso enquanto o inquérito estiver em andamento.",
+    "D) pode ser prorrogado pelo delegado por até trinta dias.",
+    "E) não se aplica aos crimes de ação penal pública condicionada."
+   ],
+   "gabarito": "B",
+   "comentario": "O prazo conta da ciência da autoria (art. 38 do CPP). Para o menor, a Súmula 594 do STF protege a vítima contra a inércia do representante. A (data do fato) e a suspensão (C) não existem, o delegado não prorroga o prazo decadencial (D), e a regra aplica-se justamente à ação condicionada (E)."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a requisição do Ministro da Justiça, nos casos em que a lei a exige, é correto afirmar que:",
+   "alternativas": [
+    "A) vincula o Ministério Público a oferecer denúncia.",
+    "B) está sujeita a prazo decadencial de seis meses.",
+    "C) não está sujeita a prazo decadencial e pode ser exercida enquanto o crime não estiver prescrito.",
+    "D) é dirigida ao delegado para que instaure o inquérito de ofício.",
+    "E) dispensa a representação da vítima em qualquer crime."
+   ],
+   "gabarito": "C",
+   "comentario": "A requisição do Ministro não vincula o MP (A) e não tem prazo decadencial (B). Ela é dirigida ao membro do MP, e não ao delegado (D). A dispensa de representação não é geral (E): só se aplica nos casos em que a lei a exige."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto à ação penal privada e à instauração do inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O delegado pode instaurar o inquérito de ofício para apurar crime contra a honra.",
+    "B) O MP pode requisitar a instauração do inquérito por qualquer crime de ação privada.",
+    "C) Qualquer pessoa do povo pode requerer a instauração, independentemente de qualidade para a queixa.",
+    "D) Se a vítima morrer, o direito de requerer passa ao cônjuge, ascendente, descendente ou irmão.",
+    "E) Concluído o inquérito, os autos devem ser remetidos imediatamente ao MP para denúncia."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 31 do CPP transfere o direito ao cônjuge, ascendente, descendente ou irmão no caso de morte ou ausência. As demais opções contrariam o art. 5º, § 5º, que exige requerimento de quem tem qualidade para a queixa, e o art. 19, que deixa os autos no juízo."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Ao receber denúncia anônima sobre crime de ação pública, a autoridade policial deve:",
+   "alternativas": [
+    "A) instaurar o inquérito imediatamente, pois o anonimato não se aplica à persecução penal.",
+    "B) arquivar de plano, porque a Constituição veda o anonimato.",
+    "C) encaminhar os autos ao juiz para que ele requisite a instauração.",
+    "D) quebrar o sigilo bancário do suspeito como primeira providência.",
+    "E) determinar a verificação da procedência das informações antes de instaurar o inquérito."
+   ],
+   "gabarito": "E",
+   "comentario": "A notícia anônima não é descartada de plano, mas exige verificação preliminar da procedência. A (instauração imediata), B (arquivamento automático) e D (quebra de sigilo) são erradas, e C desconsidera que o juiz não deve iniciar a investigação."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Um preso em flagrante por crime de ação penal pública condicionada à representação não teve a vítima representado no prazo de 24 horas. Nesse caso:",
+   "alternativas": [
+    "A) o preso continua detido até o oferecimento da denúncia.",
+    "B) o preso deve ser solto, mas o direito de representar permanece dentro do prazo legal.",
+    "C) o delegado pode manter o preso por mais 24 horas, a seu critério.",
+    "D) o inquérito pode prosseguir sem representação, pois o flagrante a substitui.",
+    "E) o juiz deve requisitar a instauração do inquérito para continuar a prisão."
+   ],
+   "gabarito": "B",
+   "comentario": "Segundo o material, a falta de manifestação em 24 horas obriga a soltura, mas a vítima ainda pode representar no prazo de seis meses. A (prisão até a denúncia), C (critério do delegado), D (flagrante não substitui a representação) e E (requisição judicial) estão erradas."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quando a autoridade policial toma conhecimento do fato por meio de expediente formal, como uma requisição do Ministério Público, a notitia criminis classifica-se como:",
+   "alternativas": [
+    "A) de cognição imediata.",
+    "B) de cognição coercitiva.",
+    "C) de cognição mediata.",
+    "D) inqualificada.",
+    "E) postulatória."
+   ],
+   "gabarito": "C",
+   "comentario": "A cognição mediata ocorre quando o fato chega por provocação formal de outra pessoa ou órgão. A cognição imediata decorre da atividade própria da polícia, e a coercitiva vem do flagrante. Inqualificada e postulatória são formas de delatio, e não classes de cognição."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "VUNESP",
+   "ano": "2025",
+   "cargo": "Analista Jurídico (MP SP)",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa que apresenta o requisito indispensável para início do inquérito policial no caso de crime cuja ação penal é pública condicionada.",
+   "alternativas": [
+    "A) Individualização do indiciado.",
+    "B) Requisição do Ministério Público.",
+    "C) Exame de corpo de delito.",
+    "D) Representação da vítima.",
+    "E) Indicação de rol de testemunhas."
+   ],
+   "gabarito": "D",
+   "comentario": "A representação é o requisito que não pode faltar, porque sem ela o inquérito não começa (art. 5º, § 4º do CPP). A individualização, o exame e o rol de testemunhas não são pré-requisitos do início do inquérito."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ PE)",
+   "tipo": "me",
+   "enunciado": "João Paulo, advogado, caluniou seu desafeto, Rubens, empresário de renome na comarca, imputando-lhe falsamente fato definido como crime. Relativamente à investigação do crime de calúnia, com vistas a se determinar a sua existência e autoria, é correto afirmar que o inquérito policial poderá ser iniciado:",
+   "alternativas": [
+    "A) mediante requisição do juiz, caso não o faça o Ministério Público;",
+    "B) por requisição do Ministério Público, caso não o faça o ofendido;",
+    "C) por requisição do Ministro da Justiça, caso não o faça o juiz;",
+    "D) pela autoridade policial, mediante requerimento do ofendido;",
+    "E) de ofício pela autoridade policial."
+   ],
+   "gabarito": "D",
+   "comentario": "A calúnia é de ação privada, então o inquérito depende de requerimento de quem pode propor a queixa (art. 5º, § 5º). A oficiosidade (E) e as requisições (A, B, C) não se aplicam a esse tipo de ação."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2025",
+   "cargo": "Analista de Defensoria Pública (DPE SP)",
+   "tipo": "me",
+   "enunciado": "Sobre as disposições legais acerca do inquérito policial:",
+   "alternativas": [
+    "A) o prazo para o encerramento do inquérito policial no caso de tráfico de drogas e estando o investigado preso será de 45 dias corridos, sem prorrogação.",
+    "B) a decisão que determina o arquivamento dos autos investigativos diante da manifestação acusatória pela ausência de provas de autoria faz coisa julgada formal e material.",
+    "C) é dever da autoridade policial, ao final das investigações, fazer minucioso relatório do que tiver sido apurado, tecendo opinião concreta e fundamentada acerca da culpabilidade do investigado.",
+    "D) nos crimes de calúnia praticados contra sujeito passivo comum, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentar a respectiva queixa-crime.",
+    "E) do arquivamento realizado pelo Delegado de Polícia, caberá recurso em sentido estrito, no prazo de 5 dias contados da intimação pessoal do Defensor Público."
+   ],
+   "gabarito": "D",
+   "comentario": "A calúnia contra particular é ação privada, e o inquérito depende de requerimento de quem pode propor a queixa (art. 5º, § 5º). As demais opções trazem erros conhecidos: prazos, efeitos do arquivamento, relatório sem opinião sobre culpabilidade e recurso contra arquivamento feito pelo delegado (que não arquiva)."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Advogado (Câmara Municipal de Fortaleza/CE)",
+   "tipo": "me",
+   "enunciado": "Nos termos da legislação processual vigente, acerca do inquérito policial, são feitas as seguintes afirmativas: I. Nos crimes de ação pública, o inquérito policial poderá ser iniciado mediante requisição da autoridade judiciária ou do Ministério Público. II. Em respeito ao princípio da ampla defesa, o advogado devidamente constituído pelo investigado poderá ter acesso integral aos autos do inquérito policial, independentemente de qualquer condição ou circunstância. III. O inquérito policial é presidido pela autoridade policial, cabendo a esta também decidir pelo seu arquivamento em caso de inexistência ou insuficiência de provas. Está correto o que se afirma em",
+   "alternativas": [
+    "A) II, apenas.",
+    "B) I, apenas.",
+    "C) I, II e III.",
+    "D) II e III, apenas.",
+    "E) I e II, apenas."
+   ],
+   "gabarito": "B",
+   "comentario": "A afirmativa I segue a literalidade do art. 5º, II do CPP, que o material trata como tema controverso após o art. 3º-A, por isso confira o enunciado em prova. A II é errada, porque o acesso pode sofrer restrição em caso de sigilo, e a III é errada, porque o delegado não arquiva o inquérito (art. 17 do CPP)."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ SC)",
+   "tipo": "me",
+   "enunciado": "Miguel, empresário, foi difamado por Carlos, que lhe imputou fato ofensivo à sua reputação, por meio de palavras. Nessa hipótese, o inquérito policial destinado à investigação do referido delito, deverá ser iniciado:",
+   "alternativas": [
+    "A) por requisição do juiz;",
+    "B) de ofício pela autoridade policial;",
+    "C) mediante requerimento de Miguel;",
+    "D) por requisição do ministro da Justiça;",
+    "E) por requisição do Ministério Público."
+   ],
+   "gabarito": "C",
+   "comentario": "A difamação é de ação penal privada, então o inquérito depende de requerimento de Miguel (art. 5º, § 5º do CPP). Requisições do juiz, do MP ou do ministro e a oficiosidade não se aplicam a esse tipo de ação."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Soldado (PM RJ)",
+   "tipo": "me",
+   "enunciado": "Thiago, delegado de polícia, tomou conhecimento de que, na circunscrição da sua unidade policial, houve o roubo de um caminhão da loja XYZ, com a subtração da integralidade da carga que estava em seu interior, o que gerou forte repercussão na imprensa local. Considerando as disposições do Código de Processo Penal, a autoridade policial deflagrará um inquérito policial:",
+   "alternativas": [
+    "A) mediante requisição do Ministro da Justiça, pois o crime de roubo é persequível mediante ação penal pública condicionada à representação;",
+    "B) mediante representação do ofendido, pois o crime de roubo é persequível mediante ação penal pública condicionada à representação;",
+    "C) mediante requerimento do Ministério Público, que é o titular exclusivo da ação penal de iniciativa pública;",
+    "D) de ofício, pois o crime de roubo é persequível mediante ação penal pública incondicionada;",
+    "E) de ofício, desde que comprove a forte repercussão dos fatos na imprensa local."
+   ],
+   "gabarito": "D",
+   "comentario": "O roubo é de ação pública incondicionada, por isso o delegado pode agir de ofício. A repercussão na imprensa não é requisito. As alternativas A e B pedem representação ou requisição que não se aplicam ao caso, e C atribui ao MP um requerimento que não existe nessa hipótese."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Oficial de Justiça e Avaliador (TJ SC)",
+   "tipo": "me",
+   "enunciado": "João, delegado de polícia, foi cientificado sobre a ocorrência, na circunscrição da sua unidade policial, de um crime de latrocínio tentado, persequível mediante ação penal pública incondicionada. Dessa forma, a autoridade policial, independentemente de qualquer provocação por parte da vítima, deflagrou um inquérito policial visando à apuração dos fatos. Nesse cenário, considerando as disposições do Código de Processo Penal e o entendimento doutrinário dominante, é correto afirmar que a atuação de João, ao deflagrar a investigação, é uma manifestação da:",
+   "alternativas": [
+    "A) discricionariedade do inquérito policial;",
+    "B) confidencialidade do inquérito policial;",
+    "C) indisponibilidade do inquérito policial;",
+    "D) dispensabilidade do inquérito policial;",
+    "E) oficiosidade do inquérito policial."
+   ],
+   "gabarito": "E",
+   "comentario": "A instauração independente de provocação é a oficiosidade, característica do inquérito em ação pública incondicionada. A discricionariedade e a dispensabilidade tratam de outros aspectos, e a indisponibilidade diz respeito à impossibilidade de o delegado arquivar o inquérito."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2023",
+   "cargo": "Analista Legislativo (Câmara dos Deputados)",
+   "tipo": "me",
+   "enunciado": "No que diz respeito à investigação criminal, assinale a afirmativa correta.",
+   "alternativas": [
+    "A) Nos crimes em que a ação pública depender de representação, o inquérito policial não poderá ser iniciado sem ela.",
+    "B) Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá comunicá-la, estritamente por escrito, à autoridade policial que, verificada a procedência das informações, determinará a instauração de inquérito.",
+    "C) Não cabe recurso em face do despacho que indeferir o requerimento de instauração de inquérito policial, podendo o interessado, contudo, notificar o fato ao Ministério Público.",
+    "D) Por não ser um instrumento cuja elaboração prévia é obrigatória, o teor do inquérito policial pode não acompanhar a denúncia ou a queixa, mesmo que sirva de base para uma ou outra.",
+    "E) As peças do inquérito policial serão sempre reduzidas a termo escrito ou datilografadas, exceto se, por conveniência da instrução, a autoridade policial determinar a manutenção sigilosa em autos apartados a serem apresentados exclusivamente ao juízo."
+   ],
+   "gabarito": "A",
+   "comentario": "A alternativa A reproduz o art. 5º, § 4º do CPP. A B erra ao exigir escrita, pois a comunicação pode ser verbal (art. 5º, § 3º). A C contraria o art. 5º, § 2º, que admite recurso ao chefe de polícia. A E foge da regra geral."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2016",
+   "cargo": "Agente de Polícia (PC PE)",
+   "tipo": "me",
+   "enunciado": "Considerando os dispositivos legais referentes ao inquérito policial, assinale a opção correta.",
+   "alternativas": [
+    "A) Não cabe recurso administrativo aos escalões superiores do órgão policial contra decisão de delegado que nega a abertura de inquérito policial, mas o interessado pode recorrer ao Ministério Público.",
+    "B) Representantes de órgãos e entidades da administração pública direta ou indireta não podem promover investigação de crime: deverão ser auxiliados pela autoridade policial quando constatarem ilícito penal no exercício de suas funções.",
+    "C) Estando o indiciado preso, o inquérito policial deverá ser concluído, impreterivelmente, em dez dias, independentemente da complexidade da investigação e das evidências colhidas.",
+    "D) O delegado determinará o arquivamento do inquérito policial quando não houver colhido elementos de prova suficientes para imputar a alguém a autoria do delito.",
+    "E) Tratando-se de crimes de ação penal pública, o inquérito policial será iniciado de ofício pelo delegado, por requisição do Ministério Público ou por requerimento do ofendido ou de quem o represente."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 5º, I e II, do CPP prevê a instauração nos crimes de ação pública de ofício, por requisição da autoridade judiciária ou do MP ou por requerimento do ofendido ou de quem o represente. A) Do indeferimento do requerimento cabe recurso ao chefe de Polícia ou autoridade superior (art. 5º, § 2º). B) Nada impede que outros órgãos apurem infrações no exercício de suas funções; o que a lei exclui é o poder de arquivar do delegado. C) A alternativa extrapola o art. 10, que fixa o prazo de dez dias para o preso, mas não nos termos absolutos descritos. D) A autoridade policial não pode mandar arquivar autos de inquérito (art. 17)."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 4º",
+   "x": "Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função."
+  },
+  {
+   "a": "Art. 5º",
+   "x": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado:\nI - de ofício;\nII - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.\n§ 1º O requerimento a que se refere o nº II conterá sempre que possível:\na) a narração do fato, com todas as circunstâncias;\nb) a individualização do indiciado ou seus sinais característicos e as razões de convicção ou de presunção de ser ele o autor da infração, ou os motivos de impossibilidade de o fazer;\nc) a nomeação das testemunhas, com indicação de sua profissão e residência.\n§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.\n§ 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito.\n§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.\n§ 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la."
+  },
+  {
+   "a": "Art. 6º",
+   "x": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\nV - ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII, deste Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;\nVI - proceder a reconhecimento de pessoas e coisas e a acareações;\nVII - determinar, se for caso, que se proceda a exame de corpo de delito e a quaisquer outras perícias;\nVIII - ordenar a identificação do indiciado pelo processo datiloscópico, se possível, e fazer juntar aos autos sua folha de antecedentes;\nIX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter.\nX - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa."
+  },
+  {
+   "a": "Art. 7º",
+   "x": "Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública."
+  },
+  {
+   "a": "Art. 8º",
+   "x": "Art. 8º Havendo prisão em flagrante, será observado o disposto no Capítulo II do Título IX deste Livro."
+  },
+  {
+   "a": "Art. 9º",
+   "x": "Art. 9º Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade."
+  },
+  {
+   "a": "Art. 10",
+   "x": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+  },
+  {
+   "a": "Art. 11",
+   "x": "Art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito."
+  },
+  {
+   "a": "Art. 12",
+   "x": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+  },
+  {
+   "a": "Art. 13",
+   "x": "Art. 13. Incumbirá ainda à autoridade policial:\nI - fornecer às autoridades judiciárias as informações necessárias à instrução e julgamento dos processos;\nII - realizar as diligências requisitadas pelo juiz ou pelo Ministério Público;\nIII - cumprir os mandados de prisão expedidos pelas autoridades judiciárias;\nIV - representar acerca da prisão preventiva."
+  },
+  {
+   "a": "Art. 13-A",
+   "x": "Art. 13-A. Nos crimes previstos nos arts. 148, 149 e 149-A, no § 3º do art. 158 e no art. 159 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e no art. 239 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), o membro do Ministério Público ou o delegado de polícia poderá requisitar, de quaisquer órgãos do poder público ou de empresas da iniciativa privada, dados e informações cadastrais da vítima ou de suspeitos.\nParágrafo único. A requisição, que será atendida no prazo de 24 (vinte e quatro) horas, conterá:\nI - o nome da autoridade requisitante;\nII - o número do inquérito policial; e\nIII - a identificação da unidade de polícia judiciária responsável pela investigação."
+  },
+  {
+   "a": "Art. 13-B",
+   "x": "Art. 13-B. Se necessário à prevenção e à repressão dos crimes relacionados ao tráfico de pessoas, o membro do Ministério Público ou o delegado de polícia poderão requisitar, mediante autorização judicial, às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso.\n§ 1º Para os efeitos deste artigo, sinal significa posicionamento da estação de cobertura, setorização e intensidade de radiofrequência.\n§ 2º Na hipótese de que trata o caput, o sinal:\nI - não permitirá acesso ao conteúdo da comunicação de qualquer natureza, que dependerá de autorização judicial, conforme disposto em lei;\nII - deverá ser fornecido pela prestadora de telefonia móvel celular por período não superior a 30 (trinta) dias, renovável por uma única vez, por igual período;\nIII - para períodos superiores àquele de que trata o inciso II, será necessária a apresentação de ordem judicial.\n§ 3º Na hipótese prevista neste artigo, o inquérito policial deverá ser instaurado no prazo máximo de 72 (setenta e duas) horas, contado do registro da respectiva ocorrência policial.\n§ 4º Não havendo manifestação judicial no prazo de 12 (doze) horas, a autoridade competente requisitará às empresas prestadoras de serviço de telecomunicações e/ou telemática que disponibilizem imediatamente os meios técnicos adequados – como sinais, informações e outros – que permitam a localização da vítima ou dos suspeitos do delito em curso, com imediata comunicação ao juiz."
+  },
+  {
+   "a": "Art. 14",
+   "x": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade."
+  },
+  {
+   "a": "Art. 14-A",
+   "x": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem."
+  },
+  {
+   "a": "Art. 15",
+   "x": "Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial."
+  },
+  {
+   "a": "Art. 16",
+   "x": "Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+  },
+  {
+   "a": "Art. 17",
+   "x": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "a": "Art. 18",
+   "x": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia."
+  },
+  {
+   "a": "Art. 19",
+   "x": "Art. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado."
+  },
+  {
+   "a": "Art. 20",
+   "x": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nParágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes."
+  },
+  {
+   "a": "Art. 21",
+   "x": "Art. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)"
+  },
+  {
+   "a": "Art. 22",
+   "x": "Art. 22. No Distrito Federal e nas comarcas em que houver mais de uma circunscrição policial, a autoridade com exercício em uma delas poderá, nos inquéritos a que esteja procedendo, ordenar diligências em circunscrição de outra, independentemente de precatórias ou requisições, e bem assim providenciará, até que compareça a autoridade competente, sobre qualquer fato que ocorra em sua presença, noutra circunscrição."
+  },
+  {
+   "a": "Art. 23",
+   "x": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado."
+  },
+  {
+   "a": "Art. 3º-A",
+   "x": "Art. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação."
+  },
+  {
+   "a": "Art. 24",
+   "x": "Art. 24. Nos crimes de ação pública, esta será promovida por denúncia do Ministério Público, mas dependerá, quando a lei o exigir, de requisição do Ministro da Justiça, ou de representação do ofendido ou de quem tiver qualidade para representá-lo.\n§ 1º No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de representação passará ao cônjuge, ascendente, descendente ou irmão.\n§ 2º Seja qual for o crime, quando praticado em detrimento do patrimônio ou interesse da União, Estado e Município, a ação penal será pública."
+  },
+  {
+   "a": "Art. 25",
+   "x": "Art. 25. A representação será irretratável, depois de oferecida a denúncia."
+  },
+  {
+   "a": "Art. 26",
+   "x": "Art. 26. A ação penal, nas contravenções, será iniciada com o auto de prisão em flagrante ou por meio de portaria expedida pela autoridade judiciária ou policial."
+  },
+  {
+   "a": "Art. 27",
+   "x": "Art. 27. Qualquer pessoa do povo poderá provocar a iniciativa do Ministério Público, nos casos em que caiba a ação pública, fornecendo-lhe, por escrito, informações sobre o fato e a autoria e indicando o tempo, o lugar e os elementos de convicção."
+  },
+  {
+   "a": "Art. 29",
+   "x": "Art. 29. Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal."
+  },
+  {
+   "a": "Art. 30",
+   "x": "Art. 30. Ao ofendido ou a quem tenha qualidade para representá-lo caberá intentar a ação privada."
+  },
+  {
+   "a": "Art. 31",
+   "x": "Art. 31. No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de oferecer queixa ou prosseguir na ação passará ao cônjuge, ascendente, descendente ou irmão."
+  },
+  {
+   "a": "Art. 38",
+   "x": "Art. 38. Salvo disposição em contrário, o ofendido, ou seu representante legal, decairá no direito de queixa ou de representação, se não o exercer dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29, do dia em que se esgotar o prazo para o oferecimento da denúncia.\n§ 1º Verificar-se-á a decadência do direito de queixa ou representação, dentro do mesmo prazo, nos casos dos arts. 24, parágrafo único, e 31.\n§ 2º Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decairá do direito de queixa ou de representação se não o exercer no prazo de 12 (doze) meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29 deste Código, do dia em que se esgotar o prazo para o oferecimento de denúncia."
+  },
+  {
+   "a": "Art. 39",
+   "x": "Art. 39. O direito de representação poderá ser exercido, pessoalmente ou por procurador com poderes especiais, mediante declaração, escrita ou oral, feita ao juiz, ao órgão do Ministério Público, ou à autoridade policial.\n§ 1º A representação feita oralmente ou por escrito, sem assinatura devidamente autenticada do ofendido, de seu representante legal ou procurador, será reduzida a termo, perante o juiz ou autoridade policial, presente o órgão do Ministério Público, quando a este houver sido dirigida.\n§ 2º A representação conterá todas as informações que possam servir à apuração do fato e da autoria.\n§ 3º Oferecida ou reduzida a termo a representação, a autoridade policial procederá a inquérito, ou, não sendo competente, remetê-lo-á à autoridade que o for.\n§ 4º A representação, quando feita ao juiz ou perante este reduzida a termo, será remetida à autoridade policial para que esta proceda a inquérito.\n§ 5º O órgão do Ministério Público dispensará o inquérito, se com a representação forem oferecidos elementos que o habilitem a promover a ação penal, e, neste caso, oferecerá a denúncia no prazo de quinze dias."
+  }
+ ]
+}

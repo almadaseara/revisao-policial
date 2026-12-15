@@ -1,0 +1,764 @@
+{
+  "id": "c2f",
+  "titulo": "Busca e apreensão",
+  "resumo": [
+    {
+      "titulo": "A. Conceito: busca não é o mesmo que apreensão",
+      "texto": [
+        "A busca e apreensão é, em regra, um meio de obtenção de prova. Pode também servir para assegurar direitos, como no arresto de bem para garantir a reparação civil.",
+        "Busca e apreensão são coisas distintas: pode haver busca sem apreensão, quando nada é encontrado, e apreensão sem busca, como na entrega voluntária do objeto.",
+        "A busca pode ser determinada de ofício ou a requerimento de qualquer das partes (art. 242), na fase de investigação ou no processo, e se divide em domiciliar ou pessoal (art. 240)."
+      ],
+      "lei": "Art. 240. A busca será domiciliar ou pessoal.",
+      "itens": [
+        "Busca não é o mesmo que [[apreensão]]: são atos distintos.",
+        "Pode ser requerida por [[qualquer das partes]] ou determinada de ofício (art. 242).",
+        "Busca domiciliar: a [[casa]]; busca pessoal: a [[pessoa]] e os objetos que ela oculta."
+      ],
+      "exemplo": "A polícia vai à casa de um suspeito, não encontra o objeto procurado e lavra o auto negativo. Houve busca sem apreensão.",
+      "juris": [],
+      "atencao": "Em prova, a banca troca os termos para testar a diferença entre o ato de procurar e o de tomar o objeto."
+    },
+    {
+      "titulo": "B. Inviolabilidade do domicílio e hipóteses da busca domiciliar",
+      "texto": [
+        "A casa é asilo inviolável. Ninguém pode nela entrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, para prestar socorro, ou, durante o dia, por determinação judicial (CF, art. 5º, XI).",
+        "A busca domiciliar serve às finalidades do art. 240, §1º: prender criminosos; apreender coisas achadas ou obtidas por meios criminosos; apreender falsificações; apreender armas e instrumentos do crime; descobrir objetos necessários à prova ou à defesa; apreender cartas; apreender pessoas vítimas de crimes; e colher qualquer elemento de convicção.",
+        "O rol é considerado taxativo pela doutrina e jurisprudência predominantes. Parte da doutrina sustenta que a alínea f, sobre cartas, não foi recebida pela Constituição, que protege o sigilo da correspondência. A doutrina majoritária admite a apreensão de carta aberta, que passa a ser documento.",
+        "Quem determina a busca domiciliar é a autoridade judiciária. A autoridade policial pode executá-la pessoalmente, sem mandado escrito, desde que se identifique e explicite o objeto da diligência (art. 241 e art. 245, §1º)."
+      ],
+      "lei": "Art. 5º, XI (CF). A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+      "itens": [
+        "Sem consentimento: só em [[flagrante]], desastre, socorro, ou durante o dia por [[ordem judicial]].",
+        "Rol do art. 240, §1º: [[taxativo]] para a doutrina e a jurisprudência predominantes.",
+        "Carta aberta: a doutrina majoritária admite a apreensão, como [[documento]].",
+        "Quem determina a busca domiciliar: o [[juiz]], e não o delegado."
+      ],
+      "exemplo": "Policiais chegam à casa de um suspeito com mandado judicial. Se a própria autoridade policial executa a diligência, não precisa de mandado escrito, mas deve dizer quem é e o que procura.",
+      "juris": [
+        {
+          "t": "STF, RE 603.616 (Tema 280 da repercussão geral, 05/11/2015): a entrada forçada em domicílio sem mandado só é lícita quando amparada em fundadas razões, justificadas posteriormente, de que dentro da casa ocorre flagrante delito.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não confunda 'a autoridade pode executar pessoalmente sem mandado escrito' (art. 241) com 'a autoridade pode determinar a busca'. Quem determina é o juiz; quem executa pode ser a própria autoridade."
+    },
+    {
+      "titulo": "C. Dia, noite e conceito de casa",
+      "texto": [
+        "A busca domiciliar deve ser feita de dia, salvo se o morador consentir que se realize à noite (art. 245). Sem consentimento, a diligência noturna é irregular, mesmo com mandado judicial.",
+        "Para o conceito de dia, a tradição é o período entre o nascer e o pôr do sol. A Lei 13.869/2019 tornou crime, de abuso de autoridade, cumprir mandado de busca domiciliar entre 21h e 5h. Uma decisão recente do STJ, ainda não consolidada, adotou o intervalo de 5h às 21h como período lícito; o material traz a decisão com alerta.",
+        "O conceito de casa é amplo (art. 246): compartimento habitado; aposento ocupado de habitação coletiva, como quarto de hotel ocupado; e compartimento não aberto ao público onde alguém exerce profissão ou atividade, como um escritório. A ausência de muro ou cerca não descaracteriza a casa.",
+        "Veículo, em regra, não é casa, salvo quando serve de moradia, como trailer ou motorhome. Galpão comercial também não entra no conceito de domicílio, segundo informativo do STJ citado no material."
+      ],
+      "lei": "Art. 245. As buscas domiciliares serão executadas de dia, salvo se o morador consentir que se realizem à noite, e, antes de penetrarem na casa, os executores mostrarão e lerão o mandado ao morador, ou a quem o represente, intimando-o, em seguida, a abrir a porta.",
+      "itens": [
+        "Dia é a regra; à noite só com [[consentimento]] do morador.",
+        "Lei 13.869/2019: abuso de autoridade ao cumprir mandado entre [[21h e 5h]].",
+        "Quarto de hotel ocupado é [[casa]] (art. 246).",
+        "Veículo, em regra, [[não é]] casa; é casa se servir de moradia."
+      ],
+      "exemplo": "Mandado de busca cumprido às 20h, sem consentimento do morador. Mesmo que o crime de abuso não se configure, a diligência noturna pode ser nula, segundo a jurisprudência do STJ anterior à decisão mais recente.",
+      "juris": [
+        {
+          "t": "STJ, RHC 196.481/RN (julgado em 10/12/2025): decisão da 3ª Seção que adotou o intervalo de 5h às 21h como período lícito para busca domiciliar. Não é entendimento consolidado.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, Informativo 799 (AgRg no HC 845.545/SP): galpão destinado a atividades comerciais não se enquadra no conceito de domicílio.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Em prova, a pegadinha é tratar o intervalo de 21h a 5h como o conceito de noite. Esse intervalo é o do crime de abuso de autoridade; a nulidade por horário é outra discussão."
+    },
+    {
+      "titulo": "D. Execução do mandado e lavratura do auto",
+      "texto": [
+        "Antes de entrar, os executores mostram e leem o mandado ao morador, ou a quem o represente, e o intimam a abrir a porta.",
+        "Se houver recusa, admite-se o emprego de força: a porta pode ser arrombada e pode-se usar força contra coisas existentes no interior da casa (art. 245, §§2º e 3º). Se os moradores estiverem ausentes, deve ser intimado a assistir à diligência qualquer vizinho presente (art. 245, §4º).",
+        "Se a busca é de pessoa ou coisa determinada, o morador é intimado a mostrá-la; uma vez encontrada, ela é imediatamente apreendida e posta sob custódia (§§5º e 6º). Terminada a diligência, lavra-se auto circunstanciado, assinado por duas testemunhas presenciais (§7º).",
+        "O mandado deve indicar, o mais precisamente possível, a casa e o nome do morador, mencionar o motivo e os fins da diligência e ser subscrito pelo escrivão e assinado pela autoridade (art. 243). Se houver ordem de prisão, ela deve constar do próprio texto.",
+        "A diligência deve incomodar o mínimo possível os moradores (art. 248). Encontrado o objeto, a busca não pode prosseguir para vasculhar o restante da casa, sob pena de pescaria probatória."
+      ],
+      "lei": "Art. 243. O mandado de busca deverá: I - indicar, o mais precisamente possível, a casa em que será realizada a diligência e o nome do respectivo proprietário ou morador; II - mencionar o motivo e os fins da diligência; III - ser subscrito pelo escrivão e assinado pela autoridade que o fizer expedir.",
+      "itens": [
+        "Antes de entrar: [[ler e mostrar]] o mandado e intimar o morador a abrir a porta.",
+        "Recusa do morador: força e [[arrombamento]] da porta (art. 245, §2º).",
+        "Auto circunstanciado assinado por [[duas testemunhas presenciais]] (§7º).",
+        "Diligência com o [[mínimo]] de incômodo possível aos moradores (art. 248)."
+      ],
+      "exemplo": "O mandado é para apreender um celular. Encontrado o aparelho, os policiais não podem continuar revistando armários em busca de outros itens sem relação com o mandado.",
+      "juris": [],
+      "atencao": "Não confunda o vizinho que assiste à diligência em casa vazia com as duas testemunhas presenciais que assinam o auto (§7º)."
+    },
+    {
+      "titulo": "E. Escritório de advogado, documentos e defensor",
+      "texto": [
+        "O escritório de advogado tem proteção específica. Segundo o art. 7º, §6º, do Estatuto da OAB, a quebra da inviolabilidade exige indícios de autoria e materialidade de crime praticado pelo próprio advogado, decisão judicial fundamentada e acompanhamento da diligência por representante da OAB.",
+        "Não se pode apreender documento em poder do defensor do acusado, salvo quando ele constituir elemento do corpo de delito (art. 243, §2º).",
+        "A defesa tem direito ao acesso à íntegra dos dados obtidos no cumprimento do mandado. O Ministério Público não pode escolher, sozinho, o material que será entregue à defesa. A Súmula Vinculante 14 garante a defesa o acesso aos elementos já documentados por órgão de polícia judiciária que digam respeito ao exercício do direito de defesa."
+      ],
+      "lei": "Art. 243, §2º. Não será permitida a apreensão de documento em poder do defensor do acusado, salvo quando constituir elemento do corpo de delito.",
+      "itens": [
+        "Escritório de advogado: [[indícios]] de crime do próprio advogado, decisão fundamentada e presença da OAB.",
+        "Documento com o defensor: só é apreendido como [[corpo de delito]].",
+        "Acesso à [[íntegra]] dos dados obtidos no mandado.",
+        "Súmula Vinculante [[14]] do STF."
+      ],
+      "exemplo": "Mandado de busca em escritório de advogado sem indício de crime praticado pelo próprio advogado é ilegal, mesmo com ordem genérica.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 14: é direito do defensor ter amplo acesso aos elementos de prova já documentados por órgão com competência de polícia judiciária, relativos ao exercício do direito de defesa.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, RHC 114.683/RJ: deve ser assegurado à defesa o acesso à íntegra dos dados obtidos no cumprimento de mandado judicial de busca e apreensão. Dados a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "O defensor não tem imunidade para crime que tenha cometido. A regra protege o exercício da defesa, e não a prática criminosa."
+    },
+    {
+      "titulo": "F. Busca pessoal sem mandado (art. 244)",
+      "texto": [
+        "A busca pessoal recai sobre o corpo, as vestes, a bolsa e os objetos que a pessoa oculta consigo. Pode alcançar veículos, desde que o veículo não seja casa (art. 240, §2º).",
+        "Ela dispensa mandado nas hipóteses do art. 244: no caso de prisão; quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito; ou quando a medida for determinada no curso de busca domiciliar.",
+        "A fundada suspeita deve ser concreta e objetiva, e não baseada em mera intuição. O STJ entende que o nervosismo diante da polícia, por si só, é subjetivo demais para justificar a revista. Em outro caso, o STF admitiu como legítima a revista após nervosismo incomum em abordagem de rotina, o que mostra divergência.",
+        "A busca em mulher deve ser feita por outra mulher, se não importar retardamento ou prejuízo da diligência (art. 249). Não se admite busca fundada em raça, sexo, orientação sexual, cor da pele ou aparência física, segundo o STF citado no material."
+      ],
+      "lei": "Art. 244. A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar.",
+      "itens": [
+        "Hipóteses sem mandado: [[prisão]], fundada suspeita, ou busca domiciliar em curso.",
+        "Fundada suspeita: [[objetiva]] e concreta, não mera intuição.",
+        "Nervosismo isolado: [[insuficiente]] para o STJ.",
+        "Busca em mulher: feita por [[outra mulher]], se não houver prejuízo (art. 249)."
+      ],
+      "exemplo": "Policiais em ronda veem alguém esconder na cintura um objeto semelhante a arma de fogo, ao avistá-los. A suspeita concreta autoriza a busca pessoal sem mandado.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no HC 699.224/RS e AgRg no HC 855.158/SP: a percepção de nervosismo do averiguado é dotada de subjetivismo e não basta, por si, para caracterizar fundada suspeita de busca pessoal.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STF, HC 208.240 (2024): a busca pessoal sem mandado deve estar fundada em elementos objetivos, não sendo lícita a medida com base em raça, sexo, orientação sexual, cor da pele ou aparência física. Dados a confirmar.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "A busca veicular, segundo o STJ, equipara-se à pessoal, salvo quando o veículo serve de moradia. Confira o caso concreto antes de responder."
+    },
+    {
+      "titulo": "G. Entrada em domicílio sem mandado e consentimento",
+      "texto": [
+        "Se os policiais entram em casa sem mandado, a medida só é lícita quando amparada em fundadas razões, justificadas depois, de que dentro da casa ocorre flagrante delito (Tema 280 do STF). Sem isso, a prova é ilícita e há responsabilidade do agente.",
+        "Quando a entrada depende de consentimento, o STJ exige que a permissão seja livre e voluntária, e recomenda registro em vídeo e áudio ou por escrito e testemunhado. A permissão dada em clima de estresse policial não se presume espontânea.",
+        "Fuga para o interior do imóvel, ao perceber a aproximação policial, pode configurar fundadas razões, conforme julgado recente do STJ citado no material; a posição do STF sobre o tema é controvertida.",
+        "Imóvel abandonado, sem sinais de habitação, em que se suspeita de crime permanente, pode ser revistado sem mandado, segundo julgado do STJ citado no material."
+      ],
+      "lei": "",
+      "itens": [
+        "Entrada sem mandado: [[fundadas razões]] de flagrante, justificadas depois (Tema 280).",
+        "Consentimento: preferencialmente [[registrado]] em vídeo e áudio ou por escrito.",
+        "Permissão em [[estresse policial]]: não se presume espontânea.",
+        "Imóvel abandonado sem sinais de habitação: pode ser revistado, em caso de [[crime permanente]] (STJ)."
+      ],
+      "exemplo": "Policiais batem à porta, o morador confessa que há droga na casa e permite a entrada. Sem registro do consentimento, a confissão isolada não autoriza a entrada.",
+      "juris": [
+        {
+          "t": "STJ, REsp 2.114.277/SP (Informativo 807): a permissão para ingresso no domicílio, dada em clima de estresse policial, não deve ser considerada espontânea, salvo se escrita e testemunhada ou documentada em vídeo.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, AgRg no HC 1.035.519/SP (Informativo 884): fuga para o interior do imóvel, ao perceber a aproximação policial, configura fundadas razões para a busca domiciliar. Dados a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "A confissão do morador, sozinha, não autoriza a entrada; a permissão precisa ser registrada. Em prova, distinga fundadas razões de mera suspeita."
+    },
+    {
+      "titulo": "H. Pescaria probatória e encontro fortuito",
+      "texto": [
+        "A diligência deve se ater aos limites de sua finalidade. Vasculhar a casa toda, sem relação com o mandado ou com a prisão, é pescaria probatória (fishing expedition) e torna ilícitas as provas obtidas, mesmo que o ingresso tenha sido legal.",
+        "O encontro fortuito de provas é aceito quando a polícia não se desviou da finalidade da diligência. Por exemplo, a apreensão de fotografias encontradas casualmente durante o cumprimento de mandado de prisão é lícita.",
+        "O mandado de prisão não é salvo-conduto para vasculhar todo o interior da casa. A mesma lógica vale para a busca pessoal: a revista exige motivação probatória, e não preventiva ou de rotina."
+      ],
+      "lei": "",
+      "itens": [
+        "Pescaria probatória: [[vedada]]; provas assim obtidas são ilícitas.",
+        "Encontro fortuito: lícito quando não há [[desvio de finalidade]].",
+        "Mandado de prisão: não dá [[salvo-conduto]] para vasculhar a casa.",
+        "Revista de rotina sem finalidade probatória: [[ilegal]]."
+      ],
+      "exemplo": "Policial cumpre mandado de prisão preventiva e, sem relação com a prisão, revira gavetas e documentos da casa. Os documentos são ilícitos por desvio de finalidade.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no AREsp 1.712.846/SP: a prova colhida em desvio de finalidade após o ingresso em domicílio é ilícita, ressalvada a possibilidade de encontro fortuito de provas (citando RHC 165.982/PR). Dados a confirmar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Não generalize: o encontro fortuito é aceito. O que é ilícito é o desvio de finalidade."
+    },
+    {
+      "titulo": "I. Celular, dados e apreensão de aparelhos",
+      "texto": [
+        "O STF, no Tema 977 (ARE 1.042.075/RJ, julgado em 2025, conforme citado no material), distinguiu duas situações. Se o celular é encontrado abandonado no local do crime, a polícia pode acessar os dados para identificar a autoria ou o proprietário, justificando a medida depois.",
+        "Se o aparelho é apreendido com o suspeito, após busca pessoal ou prisão em flagrante, o acesso aos dados depende de consentimento expresso do titular ou de decisão judicial que justifique a proporcionalidade da medida.",
+        "A autoridade pode adotar providências para preservar dados e metadados antes da autorização judicial, desde que justifique o acesso depois. O material alerta que a tese deve ser conferida na fonte oficial antes de citada em prova."
+      ],
+      "lei": "",
+      "itens": [
+        "Celular abandonado na cena: acesso para identificar [[autoria]] ou o dono, justificado depois.",
+        "Celular apreendido com o suspeito: depende de [[consentimento]] expresso ou decisão judicial.",
+        "Preservação de dados: possível antes da decisão, com justificativa posterior."
+      ],
+      "exemplo": "Após prisão em flagrante, o celular do preso é apreendido. A polícia não pode abrir o aparelho sem consentimento ou decisão do juiz; a situação é diferente de um celular esquecido na cena do crime.",
+      "juris": [
+        {
+          "t": "STF, Tema 977 de repercussão geral (ARE 1.042.075/RJ, Plenário, rel. Min. Dias Toffoli, 25/06/2025): a apreensão do celular (art. 6º do CPP ou em flagrante) não exige reserva de jurisdição, mas o acesso aos dados depende de consentimento livre e expresso do titular ou de decisão judicial fundamentada; em aparelho encontrado fortuitamente, o acesso para esclarecer autoria ou propriedade dispensa consentimento e decisão prévia, com justificação posterior; a polícia pode preservar dados e metadados antes da autorização. Tese para o futuro.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O material traz o Tema 977 como julgado de 2025 e pede confirmação oficial. Não cite a tese em prova sem conferir o texto no site do STF."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Busca domiciliar × busca pessoal",
+      "cor": "azul",
+      "linhas": [
+        "Domiciliar: regra é mandado judicial, de dia (art. 245)",
+        "Pessoal: dispensa mandado nas hipóteses do art. 244",
+        "Domiciliar: fundadas razões (art. 240, §1º)",
+        "Pessoal: fundada suspeita (art. 240, §2º)"
+      ],
+      "caiEmProva": "Item que afirma que a busca pessoal sempre depende de mandado está errado."
+    },
+    {
+      "titulo": "Entrada sem mandado no domicílio",
+      "cor": "vermelho",
+      "linhas": [
+        "Consentimento do morador, com registro preferencial",
+        "Flagrante delito",
+        "Desastre ou socorro",
+        "Fundadas razões de flagrante, justificadas depois (Tema 280 do STF)"
+      ],
+      "caiEmProva": "Suspeita genérica ou confissão isolada não bastam para a entrada."
+    },
+    {
+      "titulo": "Dia e noite na busca domiciliar",
+      "cor": "verde",
+      "linhas": [
+        "Art. 245: de dia, salvo consentimento para a noite",
+        "Lei 13.869/2019: abuso de autoridade entre 21h e 5h",
+        "STJ: decisão recente de 5h às 21h (confira)",
+        "Diligência noturna sem consentimento: irregular"
+      ],
+      "caiEmProva": "A banca cobra a diferença entre o crime de abuso e a nulidade por horário."
+    },
+    {
+      "titulo": "Conceito de casa (art. 246)",
+      "cor": "roxo",
+      "linhas": [
+        "Compartimento habitado",
+        "Aposento ocupado de habitação coletiva (quarto de hotel)",
+        "Compartimento não aberto ao público onde se exerce profissão",
+        "Veículo, em regra, não é casa; é casa se servir de moradia"
+      ],
+      "caiEmProva": "Escritório particular e quarto de hotel ocupado costumam ser usados como pegadinha."
+    },
+    {
+      "titulo": "Execução do mandado (art. 245)",
+      "cor": "laranja",
+      "linhas": [
+        "Mostrar e ler o mandado ao morador",
+        "Intimar a abrir a porta",
+        "Recusa: força e arrombamento (§§2º e 3º)",
+        "Auto circunstanciado com duas testemunhas presenciais (§7º)"
+      ],
+      "caiEmProva": "Confunda o vizinho de casa vazia com as testemunhas do auto; a banca cobra os dois."
+    },
+    {
+      "titulo": "Advogado e documentos do defensor",
+      "cor": "azul",
+      "linhas": [
+        "EAOB, art. 7º, §6º: indícios de crime do próprio advogado",
+        "Decisão judicial fundamentada",
+        "Acompanhamento por representante da OAB",
+        "Documento do defensor: só como corpo de delito (art. 243, §2º)"
+      ],
+      "caiEmProva": "Súmula Vinculante 14 garante o acesso aos elementos documentados à defesa."
+    },
+    {
+      "titulo": "Limites da diligência",
+      "cor": "vermelho",
+      "linhas": [
+        "Pescaria probatória (fishing expedition): vedada",
+        "Encontro fortuito: aceito sem desvio de finalidade",
+        "Mandado de prisão: não é salvo-conduto para vasculhar",
+        "Revista de rotina sem motivação probatória: ilegal"
+      ],
+      "caiEmProva": "O desvio de finalidade é o ponto central; o encontro fortuito é a exceção."
+    },
+    {
+      "titulo": "Celular e dados (Tema 977, confira)",
+      "cor": "verde",
+      "linhas": [
+        "Celular abandonado na cena: acesso para autoria ou dono, justificado depois",
+        "Celular apreendido com o suspeito: consentimento expresso ou decisão judicial",
+        "Preservação de dados antes da decisão judicial é possível",
+        "Tese a confirmar no site do STF"
+      ],
+      "caiEmProva": "Diferencie o celular abandonado do apreendido com o suspeito."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Busca como meio de prova e medida assecuratória",
+      "banca": "Ambas",
+      "como": "Cobra a diferença entre buscar prova e assegurar direito; o arresto para reparação civil é o exemplo típico."
+    },
+    {
+      "ponto": "Rol do art. 240, §1º (taxativo)",
+      "banca": "Cebraspe",
+      "como": "Item que amplia o rol para outras hipóteses está errado para a doutrina e a jurisprudência predominantes."
+    },
+    {
+      "ponto": "Inviolabilidade do domicílio (CF, art. 5º, XI)",
+      "banca": "Ambas",
+      "como": "Cobra as exceções ao mandado: consentimento, flagrante, desastre e socorro; durante o dia, com ordem judicial."
+    },
+    {
+      "ponto": "Horário da busca domiciliar (art. 245)",
+      "banca": "Cebraspe",
+      "como": "Dia é regra; noite só com consentimento. Atenção à Lei 13.869/2019 e à decisão recente do STJ (confira)."
+    },
+    {
+      "ponto": "Conceito de casa (art. 246)",
+      "banca": "AOCP",
+      "como": "Hotel ocupado, escritório não aberto ao público e compartimento habitado são casa; veículo, em regra, não é."
+    },
+    {
+      "ponto": "Busca pessoal sem mandado (art. 244)",
+      "banca": "Cebraspe",
+      "como": "Hipóteses: prisão, fundada suspeita de arma proibida ou corpo de delito, e busca domiciliar em curso."
+    },
+    {
+      "ponto": "Nervosismo e fundada suspeita",
+      "banca": "Cebraspe",
+      "como": "Para o STJ, nervosismo isolado não basta. O item que afirma o contrário está errado para essa corrente."
+    },
+    {
+      "ponto": "Busca em mulher (art. 249)",
+      "banca": "AOCP",
+      "como": "Deve ser feita por outra mulher, se não houver prejuízo ou retardamento da diligência."
+    },
+    {
+      "ponto": "Escritório de advogado (EAOB, art. 7º, §6º)",
+      "banca": "AOCP",
+      "como": "Exige indícios de crime do próprio advogado, decisão fundamentada e acompanhamento da OAB."
+    },
+    {
+      "ponto": "Documento em poder do defensor (art. 243, §2º)",
+      "banca": "AOCP",
+      "como": "Só é apreendido como elemento do corpo de delito."
+    },
+    {
+      "ponto": "Pescaria probatória e desvio de finalidade",
+      "banca": "Cebraspe",
+      "como": "Prova obtida em desvio de finalidade é ilícita, mesmo com ingresso legal."
+    },
+    {
+      "ponto": "Encontro fortuito de provas",
+      "banca": "Ambas",
+      "como": "É lícito quando não há desvio de finalidade; a banca cobra essa exceção."
+    },
+    {
+      "ponto": "Acesso a dados de celular apreendido (Tema 977, confira)",
+      "banca": "Cebraspe",
+      "como": "Celular com o suspeito exige consentimento expresso ou decisão judicial; abandonado na cena, o acesso para autoria é possível."
+    },
+    {
+      "ponto": "Perseguição para outra jurisdição (art. 250)",
+      "banca": "AOCP",
+      "como": "A autoridade pode penetrar em território alheio, até de outro Estado, se seguia pessoa ou coisa em perseguição iniciada no seu território."
+    },
+    {
+      "ponto": "Acesso à íntegra dos dados e Súmula Vinculante 14",
+      "banca": "Ambas",
+      "como": "A defesa tem acesso ao material documentado que diga respeito ao exercício da defesa; o MP não escolhe o que entregar."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Busca é sempre apreensão?",
+      "v": "Não. São atos distintos: pode haver busca sem apreensão e apreensão sem busca."
+    },
+    {
+      "f": "Quem determina a busca domiciliar?",
+      "v": "O juiz, e não o delegado (art. 241)."
+    },
+    {
+      "f": "Consentimento do morador dispensa o mandado para entrar?",
+      "v": "Sim, o consentimento é uma das hipóteses de entrada (CF, art. 5º, XI)."
+    },
+    {
+      "f": "Desastre ou socorro autorizam a entrada em casa sem mandado?",
+      "v": "Sim (CF, art. 5º, XI)."
+    },
+    {
+      "f": "Busca domiciliar à noite sem consentimento, mesmo com mandado: é válida?",
+      "v": "Não; a busca domiciliar deve ser de dia (art. 245)."
+    },
+    {
+      "f": "Quarto de hotel ocupado é casa?",
+      "v": "Sim (art. 246)."
+    },
+    {
+      "f": "Escritório particular sem muro é casa?",
+      "v": "Sim, se não for aberto ao público e nele alguém exercer profissão (art. 246)."
+    },
+    {
+      "f": "Trailer usado como moradia é casa?",
+      "v": "Sim, em regra."
+    },
+    {
+      "f": "O que o mandado de busca deve indicar?",
+      "v": "Casa e morador o mais precisamente possível, motivo e fins, subscrição do escrivão e assinatura da autoridade (art. 243)."
+    },
+    {
+      "f": "Morador recusa a entrada: a polícia pode arrombar a porta?",
+      "v": "Sim, nos termos do art. 245, §2º."
+    },
+    {
+      "f": "Casa vazia: quem é intimado a acompanhar a diligência?",
+      "v": "Qualquer vizinho presente, se houver (art. 245, §4º)."
+    },
+    {
+      "f": "Quantas testemunhas presenciais assinam o auto da busca?",
+      "v": "Duas (art. 245, §7º)."
+    },
+    {
+      "f": "Quais são as hipóteses de busca pessoal sem mandado?",
+      "v": "Prisão, fundada suspeita de arma proibida ou objetos que constituam corpo de delito, e busca domiciliar em curso (art. 244)."
+    },
+    {
+      "f": "Nervosismo diante da polícia basta para a revista, segundo o STJ?",
+      "v": "Não; é subjetivo demais para caracterizar fundada suspeita."
+    },
+    {
+      "f": "A busca em mulher é feita por quem?",
+      "v": "Por outra mulher, se não houver prejuízo ou retardamento (art. 249)."
+    },
+    {
+      "f": "Quais são os requisitos para busca em escritório de advogado?",
+      "v": "Indícios de crime do próprio advogado, decisão fundamentada e representante da OAB (EAOB, art. 7º, §6º)."
+    },
+    {
+      "f": "Documento em poder do defensor pode ser apreendido?",
+      "v": "Só se for elemento do corpo de delito (art. 243, §2º)."
+    },
+    {
+      "f": "O que garante a Súmula Vinculante 14?",
+      "v": "Acesso da defesa aos elementos já documentados que digam respeito ao exercício da defesa."
+    },
+    {
+      "f": "Diligência que vasculha a casa inteira sem relação com o mandado: qual o nome?",
+      "v": "Pescaria probatória (fishing expedition); a prova é ilícita."
+    },
+    {
+      "f": "Quando o encontro fortuito de prova é lícito?",
+      "v": "Quando a diligência não se desviou da sua finalidade."
+    },
+    {
+      "f": "Mandado de prisão dá direito de revistar toda a casa?",
+      "v": "Não; não é salvo-conduto para vasculhar o interior."
+    },
+    {
+      "f": "Celular abandonado na cena do crime: a polícia pode acessar os dados?",
+      "v": "Pode, para identificar autoria ou dono, justificando depois (Tema 977, confira)."
+    },
+    {
+      "f": "Celular apreendido com o suspeito: qual o requisito para acessar os dados?",
+      "v": "Consentimento expresso do titular ou decisão judicial (Tema 977, confira)."
+    },
+    {
+      "f": "Entrada sem mandado: o que é exigido?",
+      "v": "Fundadas razões de flagrante delito, justificadas depois (Tema 280 do STF)."
+    },
+    {
+      "f": "Permissão dada em clima de estresse policial é presumidamente espontânea?",
+      "v": "Não, salvo se escrita e testemunhada, ou documentada em vídeo (STJ)."
+    },
+    {
+      "f": "Galpão comercial é domicílio para fins de busca?",
+      "v": "Não, segundo informativo do STJ citado no material."
+    },
+    {
+      "f": "Veículo usado como moradia é equiparado à casa?",
+      "v": "Sim, em regra; veículo não usado como moradia equipara-se à busca pessoal (STJ)."
+    },
+    {
+      "f": "Imóvel abandonado sem sinais de habitação: exige mandado?",
+      "v": "Em caso de suspeita de crime permanente, o STJ admitiu a busca sem mandado (confira)."
+    },
+    {
+      "f": "Autoridade policial pode buscar fora da sua jurisdição?",
+      "v": "Sim, se seguindo pessoa ou coisa em perseguição iniciada em seu território (art. 250)."
+    },
+    {
+      "f": "Carta aberta pode ser apreendida?",
+      "v": "Sim, para a doutrina majoritária, como documento."
+    },
+    {
+      "f": "O rol do art. 240, §1º é taxativo?",
+      "v": "Sim, para a doutrina e a jurisprudência predominantes."
+    },
+    {
+      "f": "A busca pessoal de rotina, com finalidade preventiva, é permitida?",
+      "v": "Não; precisa ter finalidade probatória e fundada suspeita."
+    },
+    {
+      "f": "A busca domiciliar sem ordem judicial pode ser feita por consentimento registrado?",
+      "v": "Sim, desde que o consentimento seja livre e registrado, preferencialmente em vídeo e áudio."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A busca domiciliar exige, em regra, mandado judicial, salvo consentimento do morador, flagrante delito, desastre ou para prestar socorro.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 5º, XI, da Constituição enumera as exceções à regra do mandado para entrar em casa. O item reproduz essas hipóteses."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em casa habitada, sem consentimento do morador, a busca domiciliar pode ser feita à noite, desde que haja mandado judicial.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 245 exige que a busca domiciliar seja feita de dia, salvo consentimento do morador. O mandado, sozinho, não supre a ausência de consentimento para a noite."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quarto de hotel ocupado é considerado casa para fins de busca domiciliar.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 246 estende o regime da casa a aposento ocupado de habitação coletiva, o que inclui o quarto de hotel ocupado. O item é correto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um escritório particular, sem muro ou cerca, nunca é considerado casa para fins de busca, por não ser local de moradia.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 246 alcança compartimento não aberto ao público onde alguém exerça profissão, independentemente de moradia. A ausência de muro não descaracteriza a casa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A busca pessoal independe de mandado quando houver fundada suspeita de que a pessoa oculte consigo arma proibida ou objetos que constituam corpo de delito.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 244 dispensa mandado para a busca pessoal nessa hipótese. O item reproduz a regra com fidelidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para o STJ, a percepção de nervosismo do indivíduo diante da polícia é suficiente, por si só, para caracterizar fundada suspeita e justificar a busca pessoal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ considera a percepção de nervosismo dotada de subjetivismo excessivo, insuficiente por si para caracterizar a fundada suspeita. O item inverte essa posição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 249 exige que a busca em mulher seja feita por outra mulher, desde que não haja prejuízo ou retardamento. O item é correto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A apreensão de documento em poder do defensor do acusado é permitida sempre que houver interesse da investigação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 243, §2º, só permite a apreensão de documento do defensor quando ele constitua elemento do corpo de delito. O interesse da investigação, por si, não basta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se a polícia encontra celular abandonado na cena do crime, pode acessar os dados do aparelho para identificar a autoria ou o proprietário, justificando a medida posteriormente.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O Tema 977 do STF trata o encontro fortuito de celular como caso de acesso para esclarecer autoria, com justificativa posterior. O item descreve essa hipótese, mas a tese deve ser conferida na fonte oficial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Celular apreendido com o suspeito após busca pessoal pode ter seus dados acessados pela polícia sem consentimento e sem decisão judicial, por ser uma apreensão regular.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Segundo o Tema 977, o acesso a dados de aparelho apreendido com o suspeito exige consentimento expresso do titular ou decisão judicial. A regularidade da apreensão não dispensa essa condição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A diligência que ultrapassa o objeto do mandado para vasculhar o restante da casa, sem relação com a finalidade, configura pescaria probatória, e as provas assim obtidas são ilícitas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O STJ entende que o desvio de finalidade após o ingresso torna ilícitas as provas, configurando a pescaria probatória. O item reproduz essa consequência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao entrar em domicílio sem mandado judicial, a polícia dispensa justificação posterior, bastando a alegação genérica de suspeita de tráfico de drogas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O Tema 280 do STF exige fundadas razões, justificadas depois, de que dentro da casa ocorre flagrante. A suspeita genérica não basta, e a justificativa posterior é necessária."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O mandado de busca deve, obrigatoriamente, descrever o tipo específico de documento sigiloso a ser apreendido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que não há exigência legal de detalhar o tipo de documento sigiloso no mandado. A exigência inventada pelo item não existe na lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Mandado de prisão do acusado a ser cumprido em sua residência não autoriza, por si, a revista de todos os cômodos da casa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O mandado de prisão não é salvo-conduto para vasculhar a casa, sob pena de pescaria probatória. O item é correto e é um dos casos mais cobrados da jurisprudência do STJ."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a busca domiciliar, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser feita à noite, sem consentimento do morador, quando houver mandado judicial.",
+        "B) Não exige mandado nem em caso de desastre, porque a casa é protegida apenas pelo consentimento.",
+        "C) Deve ser realizada de dia, salvo se o morador consentir que se realize à noite.",
+        "D) É ato privativo do delegado de polícia, sem necessidade de intervenção judicial.",
+        "E) Não se aplica a escritórios, por não serem locais de moradia."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 245 fixa a regra do dia e a exceção do consentimento para a noite. As demais alternativas contrariam a regra ou a competência judicial para determinar a busca."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a busca pessoal, nos termos do art. 244 do CPP, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Depende sempre de mandado escrito da autoridade judicial.",
+        "B) Não pode ser feita em veículos, em nenhuma hipótese.",
+        "C) Só pode ser feita pelo juiz, nunca pelos agentes policiais.",
+        "D) É vedada à mulher contra mulher, em qualquer situação.",
+        "E) Independe de mandado no caso de prisão."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 244 dispensa mandado para a busca pessoal no caso de prisão, entre outras hipóteses. As demais alternativas contrariam a regra legal ou criam vedações inexistentes."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O mandado de busca deverá, entre outros requisitos, conforme o art. 243 do CPP:",
+      "alternativas": [
+        "A) ser subscrito pelo escrivão e assinado pela autoridade que o fizer expedir.",
+        "B) não indicar o motivo e os fins da diligência.",
+        "C) indicar a casa apenas pelo número do imóvel, sem o nome do morador.",
+        "D) ser assinado apenas pelo membro do Ministério Público.",
+        "E) dispensar o nome do proprietário ou morador da casa."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 243, III, exige que o mandado seja subscrito pelo escrivão e assinado pela autoridade. As demais alternativas afastam exigências expressas do próprio artigo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Ausentes os moradores, a busca domiciliar deverá, segundo o art. 245, §4º, do CPP:",
+      "alternativas": [
+        "A) ser cancelada, sem qualquer providência.",
+        "B) ser realizada sem nenhuma testemunha.",
+        "C) exigir a presença obrigatória do membro do Ministério Público.",
+        "D) ser acompanhada por qualquer vizinho que estiver presente, se houver.",
+        "E) dispensar a intimação de qualquer pessoa para assistir."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 245, §4º, manda intimar a assistir à diligência qualquer vizinho, se houver e estiver presente. As demais alternativas criam exigências ou dispensas que a lei não prevê."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Segundo o entendimento do STJ citado no material, a defesa deve ter acesso:",
+      "alternativas": [
+        "A) apenas aos dados que o Ministério Público considerar relevantes para a acusação.",
+        "B) à íntegra dos dados obtidos no cumprimento do mandado judicial de busca e apreensão.",
+        "C) somente ao material que o Ministério Público escolher disponibilizar.",
+        "D) apenas quando a Súmula Vinculante 14 não se aplicar ao caso.",
+        "E) somente ao juiz, que decide sobre a entrega do material."
+      ],
+      "gabarito": "B",
+      "comentario": "O STJ entende que a defesa tem direito à íntegra dos dados obtidos, e o MP não pode escolher o que entrega. A Súmula Vinculante 14 reforça esse acesso, e as demais alternativas o restringem."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a busca em escritório de advogado, nos termos do Estatuto da OAB, art. 7º, §6º, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Basta a ordem do delegado de polícia para realizar a diligência.",
+        "B) Pode ser feita sem qualquer decisão judicial, em razão da urgência.",
+        "C) A diligência deve ser acompanhada por representante da OAB.",
+        "D) Pode alcançar documentos sem relação com a imputação, por estar em local profissional.",
+        "E) Não exige indícios de autoria de crime praticado pelo próprio advogado."
+      ],
+      "gabarito": "C",
+      "comentario": "Entre os requisitos do art. 7º, §6º, do EAOB está o acompanhamento por representante da OAB, ao lado dos indícios de crime do próprio advogado e da decisão judicial fundamentada. As demais alternativas afastam exigências legais."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o conceito de dia para a busca domiciliar, segundo a decisão mais recente do STJ citada no material, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É o período entre 21h e 5h, conforme a Lei 13.869/2019.",
+        "B) É sempre o período físico-astronômico, sem qualquer exceção.",
+        "C) Não existe conceito de dia para a busca domiciliar.",
+        "D) É o intervalo entre 6h e 18h, por analogia ao Código Civil.",
+        "E) É o intervalo entre 5h e 21h, decisão ainda não consolidada."
+      ],
+      "gabarito": "E",
+      "comentario": "A decisão recente da 3ª Seção do STJ adotou o intervalo de 5h às 21h, e o material alerta que ela não é consolidada. O intervalo de 21h a 5h é o do crime de abuso de autoridade, e não a definição de dia."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o encontro fortuito de provas durante a diligência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser aproveitado quando a polícia não se desviou da finalidade da diligência.",
+        "B) É sempre ilícito, independentemente das circunstâncias da diligência.",
+        "C) Exige autorização judicial posterior, sem a qual a prova é nula.",
+        "D) Não se admite na busca pessoal, somente na domiciliar.",
+        "E) Torna nula a prova mesmo quando não há desvio de finalidade."
+      ],
+      "gabarito": "A",
+      "comentario": "O encontro fortuito é aceito quando a diligência permanece dentro de sua finalidade, e o ilícito é o desvio de finalidade. As demais alternativas tornam ilícito o encontro fortuito em todo caso ou restringem a sua aplicação a um único tipo de busca."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

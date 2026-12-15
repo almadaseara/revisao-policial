@@ -1,0 +1,777 @@
+{
+  "id": "l06",
+  "titulo": "Lei 11.340/2006: Lei Maria da Penha",
+  "resumo": [
+    {
+      "titulo": "A. Conceito e âmbitos da violência doméstica e familiar (art. 5º)",
+      "texto": [
+        "O art. 5º define violência doméstica e familiar contra a mulher como **qualquer ação ou omissão baseada no gênero** que cause **morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial**. A expressão 'baseada no gênero' é o núcleo: não basta ser mulher a vítima, é preciso que a violência decorra da relação de vulnerabilidade ligada ao gênero, que o STJ presume no contexto doméstico, familiar ou de afeto.",
+        "Os **três âmbitos**: I - **unidade doméstica** (espaço de convívio permanente, com ou sem vínculo familiar, inclusive pessoas esporadicamente agregadas, como a empregada doméstica); II - **família** (indivíduos que são ou se consideram aparentados, por laços naturais, por afinidade ou por vontade expressa); III - **qualquer relação íntima de afeto**, na qual o agressor conviva ou tenha convivido com a ofendida, **independentemente de coabitação**. As relações independem de **orientação sexual** (parágrafo único).",
+        "O **sujeito passivo é a mulher** (o STJ admite a mulher trans). O **sujeito ativo** pode ser homem ou mulher, desde que haja o vínculo doméstico, familiar ou afetivo (por exemplo, mãe contra filha ou companheira contra companheira). Namoro e ex-namoro bastam se a agressão decorre da relação; a **Súmula 600 do STJ** dispensa a coabitação."
+      ],
+      "lei": "Art. 5º: Para os efeitos desta Lei, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: I - no âmbito da unidade doméstica [...]; II - no âmbito da família [...]; III - em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. Parágrafo único. As relações pessoais enunciadas neste artigo independem de orientação sexual.",
+      "itens": [
+        "A violência é aquela [[baseada no gênero]], no âmbito doméstico, familiar ou de relação íntima de afeto.",
+        "Âmbitos: unidade [[doméstica]], [[família]] e relação íntima de afeto.",
+        "Coabitação: [[não é exigida]] (Súmula 600 do STJ).",
+        "As relações independem de [[orientação sexual]].",
+        "Sujeito passivo: a [[mulher]]; ativo: homem ou mulher, com vínculo doméstico, familiar ou afetivo.",
+        "Ex-namorado que agride por não aceitar o fim da relação: [[incide]] a lei, se a violência decorre da relação."
+      ],
+      "exemplo": "Filho agride a mãe idosa com quem mora: violência doméstica e familiar contra a mulher. Mãe que agride a filha no âmbito familiar também atrai a lei, pois o sujeito ativo pode ser mulher.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 600: para a configuração da violência doméstica e familiar do art. 5º da Lei 11.340/2006 não se exige a coabitação entre autor e vítima.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Coabitação não é exigida, e orientação sexual é irrelevante. A banca dá caso de ex-namorado ou de agressor mulher para testar."
+    },
+    {
+      "titulo": "B. Formas de violência (art. 7º)",
+      "texto": [
+        "O art. 7º traz um **rol exemplificativo** (note o 'entre outras'): **física** (ofensa à integridade ou à saúde corporal); **psicológica** (dano emocional, diminuição da autoestima, controle de ações e crenças por ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação da intimidade, ridicularização, exploração e limitação do direito de ir e vir); **sexual** (constranger a presenciar, manter ou participar de relação sexual não desejada; impedir uso de contraceptivo; forçar matrimônio, gravidez, aborto ou prostituição); **patrimonial** (retenção, subtração ou destruição de objetos, instrumentos de trabalho, documentos, bens, valores e recursos econômicos); **moral** (calúnia, difamação ou injúria).",
+        "Cada forma de violência pode corresponder a um tipo penal diferente: a física a lesão corporal; a moral aos crimes contra a honra; a psicológica a ameaça e à violência psicológica contra a mulher; a patrimonial a dano e apropriação. O rol de formas é do art. 7º; os tipos penais estão no CP e em leis esparsas.",
+        "Na patrimonial, o NEXO destaca a retenção e a destruição de documentos e instrumentos de trabalho; as imunidades dos arts. 181 e 182 do CP não se aplicam quando o crime patrimonial é cometido contra mulher em violência doméstica (confira a redação vigente do art. 183 do CP)."
+      ],
+      "lei": "Art. 7º: São formas de violência doméstica e familiar contra a mulher, entre outras: I - a violência física [...]; II - a violência psicológica [...]; III - a violência sexual [...]; IV - a violência patrimonial [...]; V - a violência moral, entendida como qualquer conduta que configure calúnia, difamação ou injúria.",
+      "itens": [
+        "Formas do art. 7º: [[física]], [[psicológica]], sexual, [[patrimonial]] e moral.",
+        "O rol do art. 7º é [[exemplificativo]] ('entre outras').",
+        "Violência moral: [[calúnia, difamação ou injúria]].",
+        "Violência patrimonial: retenção, subtração ou destruição de [[documentos]], bens e recursos.",
+        "Violência sexual inclui impedir uso de [[método contraceptivo]] e forçar gravidez ou aborto.",
+        "Perseguição contumaz e [[vigilância constante]] integram a violência psicológica."
+      ],
+      "exemplo": "Marido que retém o cartão e o salário da esposa e destrói seus documentos pratica violência patrimonial; se a humilha publicamente, soma-se a violência moral ou psicológica.",
+      "juris": [],
+      "atencao": "O rol do art. 7º é exemplificativo. Se a questão diz 'taxativo', está errada."
+    },
+    {
+      "titulo": "C. Assistência e políticas públicas (arts. 8º e 9º)",
+      "texto": [
+        "O art. 8º trata da **política pública**: ações articuladas da União, dos Estados, do DF e dos Municípios e de entidades não governamentais, com integração entre Judiciário, MP e Defensoria e as áreas de segurança, assistência social, saúde, educação, trabalho e habitação; atendimento policial especializado (**Deams**); estatísticas com perspectiva de gênero e raça; campanhas educativas; capacitação permanente das polícias e da guarda municipal; conteúdos escolares sobre direitos humanos e violência doméstica.",
+        "O art. 9º trata da **assistência à mulher**: prestada em caráter prioritário no **SUS e no Susp**, de forma articulada, conforme a LOAS. É o **juiz** (não o delegado nem o MP) quem determina, por prazo certo, a inclusão da mulher no cadastro de programas assistenciais. Para preservar a integridade física e psicológica, o juiz assegura **acesso prioritário à remoção** (servidora pública), **manutenção do vínculo trabalhista por até 6 meses** (quando necessário afastar-se do trabalho) e **encaminhamento à assistência judiciária**.",
+        "Também há prioridade para **matricular os dependentes** em instituição de educação básica mais próxima do domicílio (ou transferi-los), com sigilo dos dados (§§ 7º e 8º). Inclui contracepção de emergência e profilaxia de DST/aids. O agressor ressarce os custos do SUS e dos dispositivos de segurança (Lei 13.871/2019)."
+      ],
+      "lei": "Art. 9º: A assistência à mulher em situação de violência doméstica e familiar será prestada em caráter prioritário no SUS e no Susp, de forma articulada. § 1º O juiz determinará, por prazo certo, a inclusão da mulher no cadastro de programas assistenciais do governo federal, estadual e municipal. § 2º O juiz assegurará, para preservar sua integridade física e psicológica: I - acesso prioritário à remoção quando servidora pública; II - manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até seis meses; III - encaminhamento à assistência judiciária.",
+      "itens": [
+        "Inclusão em programas assistenciais: determinada pelo [[juiz]], por prazo certo.",
+        "Manutenção do vínculo trabalhista: até [[6 meses]].",
+        "Prioridade de remoção: para a [[servidora pública]].",
+        "Dependentes têm prioridade de [[matrícula]] na escola mais próxima.",
+        "O agressor [[ressarce]] os custos do SUS e dos dispositivos de segurança (Lei 13.871/2019)."
+      ],
+      "exemplo": "Servidora pública afasta-se do trabalho por risco de vida: o juiz assegura remoção prioritária e a manutenção do vínculo por até seis meses.",
+      "juris": [],
+      "atencao": "Quem determina a inclusão em programa assistencial e o afastamento do trabalho é o juiz. O prazo do vínculo é de até 6 meses."
+    },
+    {
+      "titulo": "D. Atendimento policial (arts. 10 a 12-A)",
+      "texto": [
+        "O **art. 10** impõe à autoridade policial que tome conhecimento da iminência ou da prática da violência adotar de imediato as providências legais, inclusive no **descumprimento de medida protetiva**. O **art. 10-A** assegura atendimento policial e pericial **especializado, ininterrupto**, prestado por servidores previamente capacitados e, preferencialmente, do sexo feminino; a inquirição deve evitar contato com o agressor e a revitimização, com recinto adequado e depoimento gravado.",
+        "O **art. 11** lista providências no atendimento: garantir proteção policial (comunicando MP e Judiciário), **encaminhar ao hospital e ao IML**, fornecer **transporte para abrigo** ou local seguro em caso de risco de vida, **acompanhar a retirada de pertences** e informar os direitos e serviços, inclusive de assistência judiciária. Segundo o NEXO, um parágrafo de 2026 prevê comunicação em 48 horas ao Ministério do Trabalho e ao MPT de indícios de trabalho escravo ou violência contra trabalhadora doméstica: confira.",
+        "O **art. 12** fixa os procedimentos após o registro: **ouvir a ofendida, lavrar o BO e tomar a representação a termo**; colher provas; **remeter ao juiz em 48 horas** o pedido de medidas protetivas; determinar exame de corpo de delito; ouvir agressor e testemunhas; juntar a folha de antecedentes; **verificar registro de arma de fogo** do agressor e notificar o órgão; remeter o inquérito ao juiz e ao MP. O **art. 12-A** dá prioridade de atuação às Deams e núcleos de feminicídio."
+      ],
+      "lei": "Art. 12: Em todos os casos de violência doméstica e familiar contra a mulher, feito o registro da ocorrência, deverá a autoridade policial adotar, de imediato, os seguintes procedimentos, sem prejuízo daqueles previstos no CPP: I - ouvir a ofendida, lavrar o boletim de ocorrência e tomar a representação a termo, se apresentada; II - colher todas as provas que servirem para o esclarecimento do fato e de suas circunstâncias; III - remeter, no prazo de 48 horas, expediente apartado ao juiz com o pedido da ofendida, para a concessão de medidas protetivas de urgência; IV - determinar que se proceda ao exame de corpo de delito da ofendida e requisitar outros exames periciais necessários; [...]",
+      "itens": [
+        "Remessa do pedido de medida protetiva ao juiz: [[48 horas]] (art. 12, III).",
+        "Atendimento policial especializado, [[ininterrupto]] e, de preferência, por servidores do sexo feminino.",
+        "A inquirição deve evitar contato com o agressor e a [[revitimização]].",
+        "Art. 11: encaminhar ao [[hospital e ao IML]]; transporte para abrigo; acompanhar retirada de pertences.",
+        "Art. 12, VI-A: verificar se o agressor tem registro de [[arma de fogo]].",
+        "O delegado [[não concede]] medida protetiva: remete o pedido ao juiz."
+      ],
+      "exemplo": "A vítima registra a ocorrência na delegacia e pede proteção: o delegado lavra o BO, toma a representação e, em até 48 horas, encaminha ao juiz o pedido de medidas protetivas.",
+      "juris": [],
+      "atencao": "O delegado remete o pedido em 48 horas e o juiz decide em 48 horas. Não é o delegado quem concede a medida protetiva (exceção: o afastamento do art. 12-C)."
+    },
+    {
+      "titulo": "E. Afastamento imediato do agressor (arts. 12-C e 12-D)",
+      "texto": [
+        "O **art. 12-C** permite afastar imediatamente o agressor do lar, domicílio ou local de convivência quando há **risco atual ou iminente** à vida ou à integridade da mulher ou de seus dependentes. Quem afasta: I - a **autoridade judicial**; II - o **delegado de polícia**, quando o **Município não for sede de comarca**; III - o **policial**, quando o Município não for sede de comarca e **não houver delegado disponível**.",
+        "Nas hipóteses II e III, o **juiz é comunicado em até 24 horas** e decide em igual prazo sobre a manutenção ou revogação da medida, ouvido o MP. Nos casos de risco à integridade física da ofendida ou à efetividade da medida, **não será concedida liberdade provisória** ao preso (§ 2º).",
+        "O **art. 12-D**, segundo o NEXO incluído em 2026, trata da **monitoração eletrônica imediata** em caso de risco atual ou iminente, pelo juiz ou, em Município que não é sede de comarca, pelo delegado, com comunicação ao juiz em 24 horas: confira a redação vigente no Planalto."
+      ],
+      "lei": "Art. 12-C: Verificada a existência de risco atual ou iminente à vida ou à integridade física, sexual, psicológica, moral ou patrimonial da mulher, ou de seus dependentes, o agressor será imediatamente afastado do lar, domicílio ou local de convivência: I - pela autoridade judicial; II - pelo delegado de polícia, quando o Município não for sede de comarca; ou III - pelo policial, quando o Município não for sede de comarca e não houver delegado disponível. § 1º Nas hipóteses II e III, o juiz será comunicado no prazo máximo de 24 horas e decidirá, em igual prazo, sobre a manutenção ou a revogação da medida. § 2º Nos casos de risco à integridade física da ofendida ou à efetividade da medida protetiva de urgência, não será concedida liberdade provisória ao preso.",
+      "itens": [
+        "Afastamento imediato: pelo [[juiz]], pelo [[delegado]] (município que não é sede de comarca) ou pelo [[policial]] (sem delegado disponível).",
+        "O juiz é comunicado em [[24 horas]] e decide em igual prazo.",
+        "Com risco à integridade física ou à efetividade da medida, [[não cabe]] liberdade provisória.",
+        "Art. 12-D (NEXO, 2026): monitoração eletrônica imediata; [[confira]]."
+      ],
+      "exemplo": "Em município sem sede de comarca e sem delegado de plantão, o policial afasta imediatamente o agressor do lar por risco iminente e comunica o juiz em até 24 horas.",
+      "juris": [],
+      "atencao": "O afastamento pelo delegado ou policial só existe se o município não for sede de comarca. Em sede de comarca, o afastamento é judicial."
+    },
+    {
+      "titulo": "F. Medidas protetivas de urgência (arts. 18 a 24)",
+      "texto": [
+        "Recebido o expediente, o **juiz decide em 48 horas** (art. 18): conhece do pedido e decide as medidas, determina o encaminhamento à assistência judiciária, comunica o MP e determina a **apreensão imediata de arma de fogo** do agressor. As medidas podem ser concedidas a requerimento do MP ou a pedido da ofendida e **vigoram enquanto persistir o risco**, **independentemente de tipificação penal, ação, inquérito ou boletim de ocorrência** (art. 19).",
+        "**Contra o agressor (art. 22):** suspensão da posse ou restrição do porte de armas; afastamento do lar; proibição de aproximação, contato e frequentação de lugares; restrição ou suspensão de visitas a dependentes menores, ouvida a equipe multidisciplinar; prestação de alimentos provisionais; comparecimento a programas de recuperação e reeducação; acompanhamento psicossocial; monitoração eletrônica.",
+        "**À ofendida (art. 23):** encaminhamento a programa de proteção, recondução ao domicílio após o afastamento do agressor, afastamento da ofendida do lar sem prejuízo de direitos, separação de corpos, matrícula dos dependentes e **auxílio-aluguel por até 6 meses**. O **art. 24** protege o patrimônio. O **art. 38-A** manda registrar as medidas no banco de dados do CNJ.",
+        "A **prisão preventiva** é possível em qualquer fase do inquérito ou da instrução (art. 20). O texto da lei, segundo o NEXO, prevê a decretação de ofício; mas o NEXO observa que o STJ entende vedada a preventiva decretada de ofício: **confira**."
+      ],
+      "lei": "Art. 18: Recebido o expediente com o pedido da ofendida, caberá ao juiz, no prazo de 48 horas: I - conhecer do expediente e do pedido e decidir sobre as medidas protetivas de urgência; II - determinar o encaminhamento da ofendida ao órgão de assistência judiciária; III - comunicar ao Ministério Público; IV - determinar a apreensão imediata de arma de fogo sob a posse do agressor.\nArt. 19: As medidas protetivas de urgência poderão ser concedidas pelo juiz, a requerimento do Ministério Público ou a pedido da ofendida.",
+      "itens": [
+        "O juiz decide as medidas protetivas em [[48 horas]].",
+        "As medidas vigoram enquanto [[persistir o risco]].",
+        "Podem ser concedidas [[sem]] tipificação penal, ação, inquérito ou BO.",
+        "Contra o agressor: suspensão do [[porte de armas]], afastamento do lar, proibição de contato, alimentos provisionais.",
+        "À ofendida: auxílio-aluguel por até [[6 meses]] e separação de corpos.",
+        "As medidas são registradas no banco de dados do [[CNJ]] (art. 38-A)."
+      ],
+      "exemplo": "A vítima pede medidas protetivas na delegacia. O delegado remete em 48 horas, o juiz decide em 48 horas, determinando o afastamento, a proibição de contato e a suspensão do porte de arma do agressor.",
+      "juris": [],
+      "atencao": "As medidas protetivas independem de BO, inquérito ou ação penal. A banca diz que dependem do inquérito: errado."
+    },
+    {
+      "titulo": "G. Processo: juizados, competência, art. 41 e ação penal",
+      "texto": [
+        "Os **Juizados de Violência Doméstica e Familiar contra a Mulher** (art. 14) são órgãos da Justiça Ordinária com **competência cível e criminal**; os atos podem ser noturnos. Enquanto não forem criados, as varas criminais acumulam a competência (art. 33). A ofendida pode propor **divórcio ou dissolução de união estável** no juizado, **excluída a partilha de bens** (art. 14-A). A competência **cível** é por opção da ofendida: domicílio ou residência dela, local do fato ou domicílio do agressor (art. 15). A mulher deve ser acompanhada por advogado nos atos processuais, exceto ao pedir as medidas protetivas.",
+        "O **art. 41** afasta a **Lei 9.099/1995** dos crimes com violência doméstica e familiar contra a mulher, **independentemente da pena**: sem transação penal, sem suspensão condicional do processo (Súmula 536 do STJ), sem termo circunstanciado nos moldes do juizado. A **lesão corporal leve ou culposa** é de **ação penal pública incondicionada** (Súmula 542 do STJ; ADI 4424 do STF). A ameaça por razões da condição do sexo feminino tem pena em dobro e ação incondicionada (CP, art. 147, §§ 1º e 2º, segundo o NEXO).",
+        "**Representação:** a **renúncia** só pode ser feita **perante o juiz**, em **audiência especialmente designada**, **antes do recebimento da denúncia** e ouvido o MP (art. 16). O prazo decadencial para queixa ou representação é de **12 meses** (art. 16-A), contado do dia em que a ofendida soube quem é o autor. O **art. 17** veda penas de cesta básica, prestação pecuniária e substituição por multa isolada; a **Súmula 588** veda a substituição por restritiva de direitos e a **589** afasta a insignificância. O **art. 17-A** dá sigilo ao nome da ofendida, e não ao do autor."
+      ],
+      "lei": "Art. 41: Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995.\nArt. 16: Nas ações penais públicas condicionadas à representação da ofendida, só será admitida a renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público.\nArt. 16-A: A ofendida decai do direito de queixa ou de representação se não o exerce no prazo de 12 meses, contado do dia em que veio a saber quem é o autor do crime.",
+      "itens": [
+        "Lei 9.099/1995: [[não se aplica]], independentemente da pena (art. 41).",
+        "Lesão corporal leve na violência doméstica: ação pública [[incondicionada]] (Súmula 542 STJ).",
+        "Renúncia à representação: perante o [[juiz]], em audiência, antes do [[recebimento]] da denúncia.",
+        "Prazo decadencial: [[12 meses]] (art. 16-A).",
+        "Vedadas penas de [[cesta básica]] e prestação pecuniária (art. 17).",
+        "Competência cível, por opção da ofendida: domicílio dela, local do [[fato]] ou domicílio do agressor.",
+        "Súmula 588: sem substituição por [[restritiva de direitos]]; Súmula 589: sem [[insignificância]]."
+      ],
+      "exemplo": "Mulher agredida arrepende-se na delegacia e diz que não quer processar. A renúncia só vale perante o juiz, em audiência designada para isso e antes do recebimento da denúncia.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 536: a suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Súmula 542: a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, Súmulas 588 e 589: (588) a prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos; (589) é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, ADI 4424 (Plenário, 09/02/2012, rel. Min. Marco Aurélio, 10x1): a ação penal na lesão corporal, ainda que leve, contra a mulher em violência doméstica e familiar é pública incondicionada (arts. 12, I, 16 e 41 da Lei 11.340/2006); não cabem os Juizados Especiais.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Retratação: é antes do recebimento da denúncia (não do oferecimento), perante o juiz, em audiência. O prazo decadencial é de 12 meses, e não de 6 como no CPP."
+    },
+    {
+      "titulo": "H. Crime de descumprimento de medida protetiva (art. 24-A)",
+      "texto": [
+        "O **art. 24-A** pune **descumprir decisão judicial que defere medidas protetivas de urgência** previstas na lei: **reclusão de 2 a 5 anos e multa**. A configuração do crime **independe da competência civil ou criminal** do juiz que deferiu as medidas (§ 1º). Em caso de **prisão em flagrante, apenas a autoridade judicial poderá conceder fiança** (§ 2º), e não o delegado.",
+        "O § 3º esclarece que o dispositivo não exclui outras sanções cabíveis. O § 4º, conforme o NEXO, **aumenta a pena de 1/3 até a metade** se o descumprimento decorre da violação das áreas de exclusão monitoradas eletronicamente ou da remoção, violação ou alteração do dispositivo de monitoração sem autorização judicial.",
+        "O descumprimento não é infração disciplinar nem desobediência: é crime específico. O delegado deve agir de imediato (art. 10, parágrafo único), com prisão em flagrante quando for o caso."
+      ],
+      "lei": "Art. 24-A: Descumprir decisão judicial que defere medidas protetivas de urgência previstas nesta Lei: Pena - reclusão, de 2 a 5 anos, e multa. § 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas. § 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança. § 3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis. § 4º A pena será aumentada de 1/3 até a metade se o descumprimento decorrer da violação das áreas de exclusão monitoradas eletronicamente ou da remoção, violação ou alteração do dispositivo de monitoração sem autorização judicial.",
+      "itens": [
+        "Pena do art. 24-A: reclusão de [[2 a 5 anos]] e multa.",
+        "A configuração independe da competência [[cível ou criminal]] do juiz.",
+        "Em flagrante, a fiança só pode ser concedida pelo [[juiz]].",
+        "Aumento de 1/3 até a [[metade]] se violar a área de exclusão ou o dispositivo de monitoração (NEXO).",
+        "Descumprir medida protetiva é crime específico, [[não desobediência]]."
+      ],
+      "exemplo": "Ex-companheiro, proibido de se aproximar da vítima, a aborda na porta do trabalho: é preso em flagrante pelo art. 24-A; só o juiz pode arbitrar fiança.",
+      "juris": [],
+      "atencao": "Fiança no art. 24-A: só o juiz. A pena é de 2 a 5 anos de reclusão; a banca costuma trocar por detenção ou por 3 meses a 2 anos (pena antiga)."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Âmbitos do art. 5º",
+      "cor": "azul",
+      "linhas": [
+        "Unidade [[doméstica]]: convívio permanente, inclusive agregados",
+        "[[Família]]: laços naturais, afinidade ou vontade expressa",
+        "Relação [[íntima de afeto]]: agressor convive ou conviveu",
+        "Coabitação: [[não exigida]] (Súm. 600)",
+        "Orientação sexual: [[irrelevante]]"
+      ],
+      "caiEmProva": "Caso de ex-namorado, mãe agressora ou empregada doméstica: a banca testa o âmbito e a coabitação."
+    },
+    {
+      "titulo": "Formas de violência (art. 7º)",
+      "cor": "roxo",
+      "linhas": [
+        "[[Física]]: integridade ou saúde corporal",
+        "[[Psicológica]]: controle, humilhação, isolamento, perseguição",
+        "[[Sexual]]: relação não desejada, impedir contracepção",
+        "[[Patrimonial]]: reter, subtrair ou destruir bens e documentos",
+        "[[Moral]]: calúnia, difamação, injúria",
+        "Rol exemplificativo"
+      ],
+      "caiEmProva": "Dá o fato e pede a forma de violência."
+    },
+    {
+      "titulo": "Prazos de 24 e 48 horas",
+      "cor": "vermelho",
+      "linhas": [
+        "Delegado remete o pedido de medida: [[48 h]]",
+        "Juiz decide as medidas protetivas: [[48 h]]",
+        "Afastamento por delegado/policial: juiz comunicado em [[24 h]]",
+        "Juiz decide a manutenção em [[24 h]]"
+      ],
+      "caiEmProva": "A banca troca 24 por 48 horas ou inverte quem tem o prazo."
+    },
+    {
+      "titulo": "Quem afasta o agressor (12-C)",
+      "cor": "laranja",
+      "linhas": [
+        "[[Juiz]]: em qualquer caso",
+        "[[Delegado]]: município que não é sede de comarca",
+        "[[Policial]]: sem sede de comarca e sem delegado",
+        "Risco atual ou iminente",
+        "Liberdade provisória: [[vedada]] em risco à integridade física"
+      ],
+      "caiEmProva": "Se o delegado pode afastar em cidade que é sede de comarca: não."
+    },
+    {
+      "titulo": "Art. 41 e Lei 9.099",
+      "cor": "verde",
+      "linhas": [
+        "Lei 9.099/95: [[não se aplica]]",
+        "Sem [[transação penal]]",
+        "Sem [[suspensão condicional do processo]]",
+        "Independe da [[pena]]",
+        "Lesão leve: ação [[incondicionada]]"
+      ],
+      "caiEmProva": "Pergunta se crime de menor potencial ofensivo vai para o JECrim: não, se for violência doméstica."
+    },
+    {
+      "titulo": "Representação e retratação",
+      "cor": "azul",
+      "linhas": [
+        "Renúncia: perante o [[juiz]]",
+        "Em audiência [[especialmente designada]]",
+        "Antes do [[recebimento]] da denúncia",
+        "Ouvido o [[MP]]",
+        "Decadência: [[12 meses]] (art. 16-A)"
+      ],
+      "caiEmProva": "Renúncia na delegacia vale? Não."
+    },
+    {
+      "titulo": "Medidas contra o agressor (art. 22)",
+      "cor": "vermelho",
+      "linhas": [
+        "Suspensão da posse ou restrição do porte de [[armas]]",
+        "Afastamento do [[lar]]",
+        "Proibição de [[aproximação]], contato e lugares",
+        "Restrição de [[visitas]] a menores",
+        "Alimentos [[provisionais]]",
+        "Programas de recuperação e [[acompanhamento psicossocial]]",
+        "Monitoração eletrônica"
+      ],
+      "caiEmProva": "Qual medida não consta do art. 22: a banca insere uma medida inexistente."
+    },
+    {
+      "titulo": "Medidas à ofendida (art. 23)",
+      "cor": "verde",
+      "linhas": [
+        "Programa de [[proteção]]",
+        "[[Recondução]] ao domicílio",
+        "Afastamento do lar sem perder direitos",
+        "[[Separação de corpos]]",
+        "Matrícula dos dependentes",
+        "Auxílio-aluguel: até [[6 meses]]"
+      ],
+      "caiEmProva": "Prazo do auxílio-aluguel e do vínculo trabalhista: 6 meses."
+    },
+    {
+      "titulo": "Súmulas do STJ",
+      "cor": "roxo",
+      "linhas": [
+        "[[536]]: sem transação penal nem suspensão",
+        "[[542]]: lesão corporal, ação incondicionada",
+        "[[588]]: sem restritiva de direitos",
+        "[[589]]: sem insignificância",
+        "[[600]]: sem coabitação"
+      ],
+      "caiEmProva": "A banca cita a súmula e pede o conteúdo ou o número."
+    },
+    {
+      "titulo": "Art. 24-A",
+      "cor": "laranja",
+      "linhas": [
+        "Descumprir [[medida protetiva]]",
+        "Reclusão de [[2 a 5 anos]] e multa",
+        "Independe da competência [[cível ou criminal]]",
+        "Fiança em flagrante: só o [[juiz]]",
+        "Aumento de 1/3 até metade: violação do monitoramento (NEXO)"
+      ],
+      "caiEmProva": "Cobra a pena e quem concede a fiança."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Conceito e âmbitos do art. 5º",
+      "banca": "Ambas",
+      "como": "Caso de ex-namorado, agressor mulher ou empregada; a banca explora a coabitação e a orientação sexual."
+    },
+    {
+      "ponto": "Coabitação não é exigida",
+      "banca": "Ambas",
+      "como": "Súmula 600 STJ; a banca diz que exige convivência."
+    },
+    {
+      "ponto": "Formas de violência",
+      "banca": "Cebraspe",
+      "como": "Pede classificar a conduta (psicológica, patrimonial, moral etc.); rol exemplificativo."
+    },
+    {
+      "ponto": "Remessa em 48 horas",
+      "banca": "Ambas",
+      "como": "Delegado remete o pedido de medida protetiva em 48 h; juiz decide em 48 h."
+    },
+    {
+      "ponto": "Afastamento imediato (art. 12-C)",
+      "banca": "Ambas",
+      "como": "Quem afasta (juiz, delegado, policial) e o prazo de 24 horas para comunicar o juiz."
+    },
+    {
+      "ponto": "Delegado concede medida protetiva?",
+      "banca": "Cebraspe",
+      "como": "Não; quem concede é o juiz. O delegado afasta o agressor apenas na hipótese do art. 12-C."
+    },
+    {
+      "ponto": "Medidas protetivas independem de BO ou inquérito",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que dependem de ação penal ou de BO: errado."
+    },
+    {
+      "ponto": "Art. 41 e Lei 9.099",
+      "banca": "Ambas",
+      "como": "Não se aplica, independentemente da pena; sem transação e sem suspensão."
+    },
+    {
+      "ponto": "Ação penal na lesão corporal",
+      "banca": "Ambas",
+      "como": "Pública incondicionada (Súmula 542); a banca diz que depende de representação."
+    },
+    {
+      "ponto": "Renúncia à representação",
+      "banca": "Ambas",
+      "como": "Só perante o juiz, em audiência, antes do recebimento da denúncia."
+    },
+    {
+      "ponto": "Prazo decadencial",
+      "banca": "AOCP",
+      "como": "12 meses (art. 16-A); a banca troca por 6."
+    },
+    {
+      "ponto": "Insignificância e restritiva de direitos",
+      "banca": "Cebraspe",
+      "como": "Súmulas 589 e 588: não se aplicam."
+    },
+    {
+      "ponto": "Art. 24-A",
+      "banca": "Ambas",
+      "como": "Pena de 2 a 5 anos, independe da competência do juiz, fiança só pelo juiz."
+    },
+    {
+      "ponto": "Competência cível por opção da ofendida",
+      "banca": "AOCP",
+      "como": "Domicílio da ofendida, local do fato ou domicílio do agressor."
+    },
+    {
+      "ponto": "Assistência: manutenção do vínculo trabalhista",
+      "banca": "AOCP",
+      "como": "Até 6 meses; determinada pelo juiz."
+    },
+    {
+      "ponto": "Atendimento policial especializado (art. 10-A)",
+      "banca": "AOCP",
+      "como": "Ininterrupto, por servidores capacitados, de preferência do sexo feminino, evitando revitimização."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual o núcleo do conceito de violência doméstica do art. 5º?",
+      "v": "Ação ou omissão baseada no gênero que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial."
+    },
+    {
+      "f": "Quais os três âmbitos do art. 5º?",
+      "v": "Unidade doméstica, família e relação íntima de afeto."
+    },
+    {
+      "f": "É preciso coabitar com o agressor?",
+      "v": "Não (Súmula 600 do STJ)."
+    },
+    {
+      "f": "Ex-namorado agride a vítima por não aceitar o término. Incide a lei?",
+      "v": "Sim, se a agressão decorre da relação íntima de afeto, independentemente de coabitação."
+    },
+    {
+      "f": "Mãe que agride a filha no âmbito doméstico: incide a Lei Maria da Penha?",
+      "v": "Sim. O sujeito ativo pode ser homem ou mulher; basta o vínculo doméstico, familiar ou afetivo."
+    },
+    {
+      "f": "A orientação sexual influi na incidência da lei?",
+      "v": "Não. As relações independem de orientação sexual (art. 5º, parágrafo único)."
+    },
+    {
+      "f": "Quais as formas de violência do art. 7º?",
+      "v": "Física, psicológica, sexual, patrimonial e moral (rol exemplificativo)."
+    },
+    {
+      "f": "Reter documentos e destruir bens da mulher: qual forma de violência?",
+      "v": "Patrimonial (art. 7º, IV)."
+    },
+    {
+      "f": "Calúnia, difamação e injúria na violência doméstica: qual forma?",
+      "v": "Violência moral (art. 7º, V)."
+    },
+    {
+      "f": "Quem determina a inclusão da mulher em programas assistenciais?",
+      "v": "O juiz, por prazo certo (art. 9º, § 1º)."
+    },
+    {
+      "f": "Por quanto tempo se mantém o vínculo trabalhista da mulher afastada?",
+      "v": "Até 6 meses (art. 9º, § 2º, II)."
+    },
+    {
+      "f": "Em quanto tempo o delegado remete ao juiz o pedido de medida protetiva?",
+      "v": "48 horas (art. 12, III)."
+    },
+    {
+      "f": "Em quanto tempo o juiz decide sobre as medidas protetivas?",
+      "v": "48 horas (art. 18)."
+    },
+    {
+      "f": "O delegado pode aplicar medida protetiva?",
+      "v": "Não. Ele remete o pedido ao juiz; só afasta o agressor na hipótese do art. 12-C."
+    },
+    {
+      "f": "Quem pode afastar o agressor do lar no art. 12-C?",
+      "v": "O juiz; o delegado, se o município não for sede de comarca; o policial, se não for sede e não houver delegado."
+    },
+    {
+      "f": "Afastamento por delegado: em quanto tempo o juiz é comunicado?",
+      "v": "24 horas, e o juiz decide em igual prazo."
+    },
+    {
+      "f": "Pode haver liberdade provisória no art. 12-C?",
+      "v": "Não, se houver risco à integridade física da ofendida ou à efetividade da medida (§ 2º)."
+    },
+    {
+      "f": "O art. 12, VI-A exige o quê do delegado?",
+      "v": "Verificar se o agressor tem registro de porte ou posse de arma de fogo, juntar a informação e notificar a instituição responsável."
+    },
+    {
+      "f": "A mulher precisa de BO ou inquérito para obter medida protetiva?",
+      "v": "Não. As medidas independem de tipificação penal, de ação, de inquérito ou de BO (art. 19)."
+    },
+    {
+      "f": "Por quanto tempo vigoram as medidas protetivas?",
+      "v": "Enquanto persistir o risco."
+    },
+    {
+      "f": "Quais medidas o juiz pode impor ao agressor (art. 22)?",
+      "v": "Suspensão do porte de armas, afastamento do lar, proibição de aproximação e contato, restrição de visitas, alimentos provisionais, programas de recuperação, acompanhamento psicossocial e monitoração eletrônica."
+    },
+    {
+      "f": "Qual o prazo máximo do auxílio-aluguel (art. 23)?",
+      "v": "6 meses."
+    },
+    {
+      "f": "A Lei 9.099/1995 se aplica a crimes com violência doméstica contra a mulher?",
+      "v": "Não, independentemente da pena (art. 41)."
+    },
+    {
+      "f": "Cabe transação penal ou suspensão condicional do processo?",
+      "v": "Não (Súmula 536 do STJ)."
+    },
+    {
+      "f": "Qual a natureza da ação penal da lesão corporal leve na violência doméstica?",
+      "v": "Pública incondicionada (Súmula 542 do STJ)."
+    },
+    {
+      "f": "Onde e quando a ofendida pode renunciar à representação?",
+      "v": "Perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o MP (art. 16)."
+    },
+    {
+      "f": "Prazo decadencial para queixa ou representação?",
+      "v": "12 meses, contados do dia em que a ofendida soube quem é o autor (art. 16-A)."
+    },
+    {
+      "f": "Pode haver pena de cesta básica na Lei Maria da Penha?",
+      "v": "Não. São vedadas a cesta básica, a prestação pecuniária e a multa isolada (art. 17)."
+    },
+    {
+      "f": "O princípio da insignificância se aplica?",
+      "v": "Não (Súmula 589 do STJ)."
+    },
+    {
+      "f": "Cabe substituição da pena por restritiva de direitos?",
+      "v": "Não, nos crimes com violência ou grave ameaça no ambiente doméstico (Súmula 588 do STJ)."
+    },
+    {
+      "f": "Pena do art. 24-A?",
+      "v": "Reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Quem concede fiança no flagrante do art. 24-A?",
+      "v": "Apenas o juiz (§ 2º)."
+    },
+    {
+      "f": "O art. 24-A depende de o juiz ser cível ou criminal?",
+      "v": "Não, a configuração independe da competência (§ 1º)."
+    },
+    {
+      "f": "Competência cível por opção da ofendida: quais foros?",
+      "v": "Domicílio ou residência dela, local do fato ou domicílio do agressor (art. 15)."
+    },
+    {
+      "f": "O juizado pode julgar o divórcio?",
+      "v": "Sim, por opção da ofendida, mas sem a partilha de bens (art. 14-A)."
+    },
+    {
+      "f": "O sigilo do art. 17-A protege quem?",
+      "v": "O nome da ofendida; não abrange o nome do autor do fato."
+    },
+    {
+      "f": "Art. 12-D (NEXO, 2026): o que prevê?",
+      "v": "Monitoração eletrônica imediata em caso de risco atual ou iminente, pelo juiz ou pelo delegado em município que não é sede de comarca, com comunicação ao juiz em 24 horas. Confira a redação."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a configuração da violência doméstica e familiar contra a mulher, é indispensável que autor e vítima coabitem.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 600 do STJ afasta a exigência de coabitação, e o art. 5º, III, diz expressamente que a relação íntima de afeto independe dela."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A Lei Maria da Penha aplica-se às relações pessoais independentemente de orientação sexual, podendo a mulher ser sujeito ativo da violência, desde que presente o vínculo doméstico, familiar ou afetivo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 5º afasta a orientação sexual; o sujeito ativo pode ser homem ou mulher."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O rol das formas de violência doméstica e familiar do art. 7º é taxativo, não admitindo outras hipóteses.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 7º diz 'entre outras', logo o rol é exemplificativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Retenção, subtração ou destruição de documentos pessoais e instrumentos de trabalho da mulher configuram violência patrimonial.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a definição do art. 7º, IV."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Após o registro da ocorrência, a autoridade policial deve remeter ao juiz, no prazo de 48 horas, expediente apartado com o pedido da ofendida para a concessão de medidas protetivas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 12, III."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O delegado de polícia pode, por conta própria e em qualquer município, aplicar ao agressor medidas protetivas de urgência, como a proibição de contato com a ofendida.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "As medidas protetivas são concedidas pelo juiz. O delegado só afasta o agressor do lar na hipótese do art. 12-C (município que não é sede de comarca)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em município que não é sede de comarca e em que não haja delegado disponível, o policial poderá afastar imediatamente o agressor do lar em caso de risco atual ou iminente à vida da mulher, devendo comunicar o juiz em até 24 horas.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 12-C, III, e § 1º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A concessão das medidas protetivas de urgência depende da existência de inquérito policial ou de ação penal em curso contra o agressor.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 19 afirma que vigoram independentemente de tipificação penal, ação, inquérito ou BO."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A Lei 9.099/1995 não se aplica aos crimes cometidos com violência doméstica e familiar contra a mulher, ainda que a pena máxima não ultrapasse dois anos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 41 afasta a lei dos juizados, independentemente da pena."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lesão corporal leve praticada com violência doméstica contra a mulher exige representação da vítima para a ação penal, pois é crime de ação pública condicionada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "É ação pública incondicionada (Súmula 542 do STJ)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A vítima de violência doméstica que, na delegacia, manifesta o desejo de não prosseguir com o processo pode renunciar à representação perante o delegado, o que extingue a punibilidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A renúncia só é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o MP (art. 16)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O descumprimento de decisão judicial que defere medida protetiva de urgência constitui crime punido com reclusão de dois a cinco anos e multa, e, em caso de prisão em flagrante, somente o juiz pode conceder fiança.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 24-A, caput e § 2º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na Lei Maria da Penha, é admitida a aplicação do princípio da insignificância e a substituição da pena privativa de liberdade por restritiva de direitos nos crimes praticados com violência ou grave ameaça.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Súmulas 589 e 588 do STJ vedam ambas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A ofendida decai do direito de queixa ou de representação se não o exercer no prazo de seis meses, contado do dia em que veio a saber quem é o autor do crime.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 16-A da lei fixa o prazo de 12 meses, e não de 6."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o conceito de violência doméstica e familiar contra a mulher na Lei 11.340/2006, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Exige coabitação entre agressor e vítima.",
+        "B) Exige que o agressor seja do sexo masculino.",
+        "C) Independe de orientação sexual.",
+        "D) Só se configura com lesão física.",
+        "E) Só alcança casamento formal."
+      ],
+      "gabarito": "C",
+      "comentario": "Parágrafo único do art. 5º. A: Súmula 600 dispensa a coabitação. B: o ativo pode ser mulher. D: abrange violência psicológica, sexual, patrimonial e moral. E: abrange relação íntima de afeto."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao atendimento policial à mulher em situação de violência doméstica, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O delegado deve remeter ao juiz, em 48 horas, o pedido de medidas protetivas.",
+        "B) O delegado concede medidas protetivas em qualquer caso.",
+        "C) A autoridade só atua com ordem judicial.",
+        "D) O atendimento é facultativo.",
+        "E) O prazo para remessa é de 10 dias."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 12, III. B: quem concede é o juiz. C e D: o atendimento é imediato e obrigatório. E: o prazo é 48 horas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos do art. 12-C da Lei 11.340/2006, o agressor poderá ser afastado imediatamente do lar",
+      "alternativas": [
+        "A) apenas pelo juiz.",
+        "B) pelo juiz, pelo delegado em município que não seja sede de comarca, ou pelo policial se não houver delegado disponível nessa hipótese.",
+        "C) por qualquer pessoa.",
+        "D) apenas após condenação.",
+        "E) apenas com ordem do Ministério Público."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 12-C, I a III. A: ignora a delegação. C, D e E não têm base legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "É medida protetiva de urgência que obriga o agressor, nos termos do art. 22:",
+      "alternativas": [
+        "A) auxílio-aluguel à ofendida por seis meses.",
+        "B) suspensão da posse ou restrição do porte de armas.",
+        "C) separação de corpos.",
+        "D) recondução da ofendida ao domicílio.",
+        "E) matrícula dos dependentes."
+      ],
+      "gabarito": "B",
+      "comentario": "A medida do art. 22, I. As demais são medidas à ofendida (art. 23)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao processo e ao julgamento dos crimes com violência doméstica e familiar contra a mulher, é correto afirmar que",
+      "alternativas": [
+        "A) aplica-se a Lei 9.099/1995 aos crimes de menor potencial ofensivo.",
+        "B) cabe transação penal.",
+        "C) a lesão corporal leve é de ação penal pública condicionada.",
+        "D) a renúncia à representação só pode ocorrer perante o juiz, em audiência designada, antes do recebimento da denúncia.",
+        "E) cabe pena de cesta básica."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 16. A: art. 41 afasta. B: Súmula 536. C: Súmula 542. E: art. 17 veda."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O crime de descumprimento de medidas protetivas de urgência (art. 24-A) é punido com",
+      "alternativas": [
+        "A) detenção de 3 meses a 2 anos.",
+        "B) reclusão de 2 a 5 anos e multa.",
+        "C) multa isolada.",
+        "D) prestação de serviços à comunidade.",
+        "E) reclusão de 1 a 3 anos."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 24-A, caput. As demais penas não correspondem."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação à assistência à mulher prevista no art. 9º, é correto afirmar que o juiz assegurará",
+      "alternativas": [
+        "A) manutenção do vínculo trabalhista por até seis meses, quando necessário o afastamento do local de trabalho.",
+        "B) estabilidade vitalícia no emprego.",
+        "C) afastamento por 5 anos.",
+        "D) demissão sem justa causa.",
+        "E) nenhuma garantia trabalhista."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 9º, § 2º, II. As demais não têm base legal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos da jurisprudência do STJ sobre a Lei Maria da Penha, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Aplica-se o princípio da insignificância.",
+        "B) A lesão corporal leve contra a mulher é de ação pública condicionada.",
+        "C) É cabível a substituição por restritiva de direitos em crime com violência.",
+        "D) Não se aplica a suspensão condicional do processo nem a transação penal.",
+        "E) A coabitação é indispensável."
+      ],
+      "gabarito": "D",
+      "comentario": "Súmula 536. A: Súmula 589. B: Súmula 542. C: Súmula 588. E: Súmula 600."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

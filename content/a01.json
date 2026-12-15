@@ -1,0 +1,804 @@
+{
+  "id": "a01",
+  "titulo": "Estado, governo e administração; regime jurídico-administrativo e princípios",
+  "resumo": [
+    {
+      "titulo": "A. Estado, governo e administração pública",
+      "texto": [
+        "O Estado reúne três elementos: povo, território e governo soberano, voltado a uma finalidade. A palavra governo tem sentidos diferentes: em sentido material, é o conjunto das funções políticas de direção; em sentido formal, é o conjunto dos Poderes; em sentido operacional, é a atividade de conduzir os negócios públicos.",
+        "Administração pública também tem dois sentidos. Em sentido objetivo, é a atividade administrativa, a função administrativa. Em sentido subjetivo, é o conjunto de órgãos, entidades e agentes que a exercem. A função administrativa não é exclusiva do Executivo: o Legislativo e o Judiciário a exercem de forma atípica, por exemplo ao realizar concurso para os próprios servidores."
+      ],
+      "lei": "CF, art. 37, caput: a administração pública direta e indireta de qualquer dos Poderes obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "itens": [
+        "Estado = [[povo]], território e governo soberano.",
+        "Administração em sentido objetivo é a [[função administrativa]]; em sentido subjetivo, órgãos, entidades e agentes.",
+        "Governo em sentido material são as [[funções políticas]] de direção do Estado.",
+        "A função administrativa é exercida também pelo Legislativo e pelo Judiciário de forma [[atípica]]."
+      ],
+      "exemplo": "Um tribunal que contrata servidores por concurso exerce função administrativa, embora seja órgão do Judiciário.",
+      "juris": [],
+      "atencao": "Não confunda governo, que dirige politicamente, com administração, que executa. A banca usa essa distinção para montar itens falsos."
+    },
+    {
+      "titulo": "B. Regime jurídico-administrativo",
+      "texto": [
+        "Os dois pilares do regime são a supremacia do interesse público sobre o privado e a indisponibilidade do interesse público. A supremacia gera prerrogativas, como a autoexecutoriedade, as cláusulas exorbitantes e a desapropriação. A indisponibilidade gera sujeições, como o concurso, a licitação e o controle.",
+        "A doutrina fala em juridicidade: a Administração se vincula ao Direito como um todo, e não apenas à lei formal. Há exceções à legalidade estrita, como as medidas provisórias, o estado de defesa, o estado de sítio e o decreto autônomo (CF, art. 84, VI)."
+      ],
+      "lei": "CF, art. 84, VI: decreto autônomo, nos casos previstos na Constituição, é exceção à legalidade estrita.",
+      "itens": [
+        "Supremacia gera [[prerrogativas]], como a autoexecutoriedade e a desapropriação.",
+        "Indisponibilidade gera [[sujeições]], como concurso, licitação e controle.",
+        "A Administração só faz o que a [[lei]] autoriza; o particular faz o que a lei não proíbe.",
+        "O decreto autônomo é exceção à legalidade [[estrita]]."
+      ],
+      "exemplo": "Uma prefeitura que desapropria um imóvel usa prerrogativa; quando faz concurso para contratar, cumpre uma sujeição.",
+      "juris": [],
+      "atencao": "A banca troca os efeitos dos pilares. Prerrogativa vem da supremacia; dever de concurso e de licitação vem da indisponibilidade."
+    },
+    {
+      "titulo": "C. Interesse público primário e secundário",
+      "texto": [
+        "O interesse público primário é o da coletividade, como segurança, saúde e educação. O interesse público secundário é o interesse patrimonial do Estado enquanto pessoa jurídica, como arrecadar mais ou pagar menos.",
+        "Só o interesse primário justifica a supremacia. Quando a Administração invoca o interesse secundário para se sobrepor ao direito do particular, o ato se desvia de sua finalidade pública."
+      ],
+      "lei": "CF, art. 37, caput: a Administração atua sob o princípio da legalidade e dos demais princípios expressos.",
+      "itens": [
+        "Interesse primário é o da [[coletividade]]; o secundário é o patrimônio do Estado como pessoa jurídica.",
+        "Só o interesse [[primário]] justifica a supremacia.",
+        "Arrecadar mais é interesse [[secundário]]."
+      ],
+      "exemplo": "Cobrar tributo indevido para aumentar a arrecadação atende a um interesse secundário e não se sustenta.",
+      "juris": [],
+      "atencao": "Interesse secundário não é um interesse ilegítimo em si. Ele só não prevalece sobre o primário."
+    },
+    {
+      "titulo": "D. Princípios expressos do art. 37, caput",
+      "texto": [
+        "A Constituição enumera cinco princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência, reunidos na sigla LIMPE. A eficiência foi incluída pela EC 19/1998 e exige resultados, economicidade e avaliação de desempenho.",
+        "A impessoalidade veda a promoção pessoal na publicidade oficial: não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores (art. 37, § 1º). A moralidade é a base da vedação ao nepotismo, que o STF reconheceu pela Súmula Vinculante 13 sem exigir lei."
+      ],
+      "lei": "CF, art. 37, caput e § 1º: a administração obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência; a publicidade oficial não poderá conter nomes, símbolos ou imagens que caracterizem promoção pessoal.",
+      "itens": [
+        "LIMPE: legalidade, impessoalidade, moralidade, publicidade e [[eficiência]].",
+        "A eficiência foi incluída no art. 37 pela [[EC 19/1998]].",
+        "Publicidade oficial com nome ou imagem de autoridade viola a vedação de [[promoção pessoal]] (art. 37, § 1º).",
+        "O nepotismo é vedado pela SV 13 mesmo [[sem lei]] específica."
+      ],
+      "exemplo": "Prefeito que coloca seu nome e sua foto em placas de obras públicas viola a impessoalidade.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 13: a nomeação de cônjuge, companheiro ou parente, em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança, ou ainda de função gratificada na administração pública direta e indireta, em qualquer dos Poderes, viola a Constituição (confira o texto integral no site do STF). Não alcança, em regra, cargos políticos, conforme o STF.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Tema 483: é legítima a publicação dos nomes dos servidores e do valor de seus vencimentos.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A publicidade é requisito de eficácia do ato, não de existência. Cuidado com o item que inverte isso."
+    },
+    {
+      "titulo": "E. Princípios legais e implícitos (Lei 9.784, art. 2º)",
+      "texto": [
+        "A Lei 9.784/1999 lista outros princípios que a Administração federal deve observar, como finalidade, motivação, razoabilidade, proporcionalidade, segurança jurídica, interesse público e eficiência. Eles não estão no caput do art. 37, mas são aplicados pela doutrina e pela jurisprudência como princípios implícitos ou legais.",
+        "Razoabilidade é congruência lógica e bom senso. Proporcionalidade é a adequação entre meio e fim, examinada por três critérios: adequação, necessidade e proporcionalidade estrita, o que veda o excesso."
+      ],
+      "lei": "Lei 9.784/1999, art. 2º, caput: a Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+      "itens": [
+        "Razoabilidade: [[congruência lógica]] e bom senso.",
+        "Proporcionalidade: adequação, [[necessidade]] e proporcionalidade estrita.",
+        "Razoabilidade não consta do caput do art. 37; já a [[impessoalidade]] consta."
+      ],
+      "exemplo": "Sanção desproporcional ao fato praticado afronta a proporcionalidade, mesmo sem previsão expressa no art. 37.",
+      "juris": [],
+      "atencao": "Razoabilidade e proporcionalidade são confundidas com frequência. A proporcionalidade tem três critérios; a razoabilidade é o bom senso."
+    },
+    {
+      "titulo": "F. Autotutela, decadência e segurança jurídica",
+      "texto": [
+        "A Administração pode rever os próprios atos. Deve anular os ilegais, porque deles não se originam direitos, e pode revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos. A Súmula 473 do STF e o art. 53 da Lei 9.784 tratam dessa autotutela.",
+        "Para anular atos com efeitos favoráveis ao destinatário, a Administração tem o prazo decadencial de cinco anos, contado da prática do ato, salvo comprovada má-fé. Nos efeitos patrimoniais contínuos, o prazo começa com o primeiro pagamento (art. 54, § 1º)."
+      ],
+      "lei": "Lei 9.784/1999, art. 53: a Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos. Art. 54: o direito de anular decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+      "itens": [
+        "Anular é [[dever]] diante de ilegalidade.",
+        "Revogar é [[faculdade]] por conveniência e oportunidade.",
+        "Decadência para anular ato favorável: [[cinco anos]], salvo má-fé.",
+        "Efeitos patrimoniais contínuos: o prazo conta do [[primeiro pagamento]]."
+      ],
+      "exemplo": "Gratificação concedida por ato ilegal, há seis anos, a servidor de boa-fé, não pode mais ser anulada.",
+      "juris": [
+        {
+          "t": "STF, Súmula 473: a Administração pode anular atos ilegais, porque deles não se originam direitos, e revogar os inconvenientes, ressalvada a apreciação judicial.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Anulação é dever e tem efeitos ex tunc; revogação é faculdade e tem efeitos ex nunc. Não troque os efeitos nem os prazos."
+    },
+    {
+      "titulo": "G. Motivação e teoria dos motivos determinantes",
+      "texto": [
+        "A motivação é obrigatória, pelo art. 50 da Lei 9.784, quando o ato nega, limita ou afeta direitos, impõe sanções, decide concursos e recursos, dispensa licitação ou anula e revoga atos. Ela deve ser explícita, clara e congruente.",
+        "A motivação pode ser aliunde, isto é, feita por declaração de concordância com um parecer anterior, que passa a integrar o ato. Pela teoria dos motivos determinantes, o motivo declarado vincula a Administração: se for falso, o ato é nulo, mesmo que a lei não exigisse motivação."
+      ],
+      "lei": "Lei 9.784/1999, art. 50, § 1º: a motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.",
+      "itens": [
+        "Motivação obrigatória quando o ato [[afeta direitos]], impõe sanções ou decide recursos.",
+        "Motivação aliunde: concordância com [[parecer]] anterior, que integra o ato.",
+        "Motivo falso gera [[nulidade]] pela teoria dos motivos determinantes.",
+        "A motivação integra a forma do ato."
+      ],
+      "exemplo": "Autoridade que indefere pedido acolhendo o parecer da procuradoria faz motivação válida, porque o parecer integra o ato.",
+      "juris": [],
+      "atencao": "Exonerar “por falta de verbas” e nomear outro no dia seguinte é nulo: o motivo declarado era falso."
+    },
+    {
+      "titulo": "H. Responsabilidade do agente (LINDB)",
+      "texto": [
+        "A LINDB, incluída pela Lei 13.655/2018, exige que, nas esferas administrativa, controladora e judicial, a decisão considere as consequências práticas. Não se decide com base apenas em valores jurídicos abstratos (art. 20).",
+        "O agente público responde pessoalmente por suas decisões ou opiniões técnicas somente em caso de dolo ou erro grosseiro (art. 28). Erro de boa-fé, sem essas condições, não gera responsabilidade pessoal."
+      ],
+      "lei": "LINDB, art. 20: nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão. Art. 28: o agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.",
+      "itens": [
+        "LINDB, art. 20: considerar as [[consequências práticas]] da decisão.",
+        "LINDB, art. 28: responsabilidade pessoal só com [[dolo]] ou erro grosseiro.",
+        "Opinião técnica sem dolo nem erro grosseiro não gera responsabilidade pessoal do agente."
+      ],
+      "exemplo": "Parecerista que erra, sem dolo nem erro grosseiro, ao interpretar norma controvertida não responde pessoalmente.",
+      "juris": [],
+      "atencao": "A banca cobra o art. 28 como se qualquer erro bastasse. A lei exige dolo ou erro grosseiro."
+    }
+  ],
+  "mnem": [
+    {
+      "sigla": "LIMPE",
+      "significado": "legalidade, impessoalidade, moralidade, publicidade e eficiência (art. 37, caput)"
+    }
+  ],
+  "quadros": [
+    {
+      "titulo": "Supremacia × indisponibilidade",
+      "cor": "azul",
+      "linhas": [
+        "Supremacia: [[prerrogativas]] (autoexecutoriedade, desapropriação)",
+        "Indisponibilidade: [[sujeições]] (concurso, licitação, controle)",
+        "Desapropriação é prerrogativa; exigir concurso é sujeição"
+      ],
+      "caiEmProva": "A banca troca os efeitos dos dois pilares."
+    },
+    {
+      "titulo": "Interesse público",
+      "cor": "verde",
+      "linhas": [
+        "Primário: da [[coletividade]]; justifica a supremacia",
+        "Secundário: patrimônio do Estado como pessoa jurídica",
+        "Arrecadar mais ou pagar menos é interesse secundário"
+      ],
+      "caiEmProva": "O interesse secundário não prevalece sobre o primário."
+    },
+    {
+      "titulo": "LIMPE (art. 37, caput)",
+      "cor": "roxo",
+      "linhas": [
+        "Legalidade: só o que a lei autoriza",
+        "Impessoalidade: sem promoção pessoal de autoridades",
+        "Moralidade: probidade, boa-fé e lealdade",
+        "Publicidade: [[requisito de eficácia]]",
+        "Eficiência: [[EC 19/1998]], resultados e economicidade"
+      ],
+      "caiEmProva": "A banca pede os cinco princípios e o que cada um veda."
+    },
+    {
+      "titulo": "Anulação × revogação",
+      "cor": "vermelho",
+      "linhas": [
+        "Anulação: ilegalidade; dever; efeitos ex tunc",
+        "Revogação: conveniência; faculdade; efeitos ex nunc",
+        "Quem anula: Administração ou Judiciário",
+        "Quem revoga: só a Administração",
+        "Limite da revogação: [[direitos adquiridos]]"
+      ],
+      "caiEmProva": "Ato ilegal se anula; não se revoga por conveniência."
+    },
+    {
+      "titulo": "Prazos para anular",
+      "cor": "azul",
+      "linhas": [
+        "Atos favoráveis: decadência de [[cinco anos]]",
+        "Contagem: da prática do ato",
+        "Efeitos patrimoniais contínuos: do primeiro pagamento",
+        "Má-fé comprovada afasta a decadência"
+      ],
+      "caiEmProva": "O prazo de cinco anos e a exceção da má-fé são cobrados quase sempre."
+    },
+    {
+      "titulo": "Motivação obrigatória (Lei 9.784, art. 50)",
+      "cor": "laranja",
+      "linhas": [
+        "Negar, limitar ou afetar direitos",
+        "Impor sanções, deveres ou encargos",
+        "Decidir concursos e recursos administrativos",
+        "Dispensar ou declarar inexigível licitação",
+        "Anular, revogar ou convalidar ato"
+      ],
+      "caiEmProva": "Fora desse rol, o art. 50 não exige motivação."
+    },
+    {
+      "titulo": "Razoabilidade × proporcionalidade",
+      "cor": "verde",
+      "linhas": [
+        "Razoabilidade: [[congruência lógica]] e bom senso",
+        "Proporcionalidade: adequação, necessidade e proporcionalidade estrita",
+        "Os três critérios são da proporcionalidade, não da razoabilidade"
+      ],
+      "caiEmProva": "A banca troca um conceito pelo outro."
+    },
+    {
+      "titulo": "Responsabilidade do agente (LINDB)",
+      "cor": "vermelho",
+      "linhas": [
+        "Responsabilidade pessoal só nas hipóteses abaixo",
+        "Hipótese 1: [[dolo]]",
+        "Hipótese 2: [[erro grosseiro]]",
+        "Consequências práticas devem ser consideradas (art. 20)"
+      ],
+      "caiEmProva": "Só dolo ou erro grosseiro geram responsabilidade pessoal."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Supremacia × indisponibilidade",
+      "banca": "Cebraspe",
+      "como": "A banca troca prerrogativa por sujeição. Prerrogativa vem da supremacia; concurso e licitação vêm da indisponibilidade."
+    },
+    {
+      "ponto": "Princípios do art. 37, caput (LIMPE)",
+      "banca": "Cebraspe",
+      "como": "Cobra a lista exata e mistura um princípio implícito, como a razoabilidade, dizendo que está no caput."
+    },
+    {
+      "ponto": "Impessoalidade e promoção pessoal (art. 37, § 1º)",
+      "banca": "Cebraspe",
+      "como": "Traz placa, nome ou imagem de autoridade em publicidade; a resposta é impessoalidade."
+    },
+    {
+      "ponto": "Súmula Vinculante 13 (nepotismo)",
+      "banca": "Cebraspe",
+      "como": "Vale sem lei. Cobra o grau de parentesco até o terceiro e a autoridade nomeante."
+    },
+    {
+      "ponto": "Publicidade como requisito de eficácia",
+      "banca": "Cebraspe",
+      "como": "Pega ao dizer que a publicidade é requisito de existência do ato."
+    },
+    {
+      "ponto": "Anulação × revogação",
+      "banca": "Cebraspe",
+      "como": "Anular é dever; revogar é faculdade. A banca inverte quem pode fazer cada uma."
+    },
+    {
+      "ponto": "Decadência de cinco anos (Lei 9.784, art. 54)",
+      "banca": "Cebraspe",
+      "como": "Pergunta o termo inicial e a exceção da má-fé. Cobra também os efeitos patrimoniais contínuos."
+    },
+    {
+      "ponto": "Motivação obrigatória (art. 50)",
+      "banca": "Cebraspe",
+      "como": "Usa o rol de hipóteses e inclui um ato fora dele como se exigisse motivação."
+    },
+    {
+      "ponto": "Motivação aliunde e motivos determinantes",
+      "banca": "Cebraspe",
+      "como": "Afirma que concordar com parecer é nulo, ou que motivo falso não invalida o ato. Ambos são errados."
+    },
+    {
+      "ponto": "Razoabilidade × proporcionalidade",
+      "banca": "Cebraspe",
+      "como": "Troca os conceitos e cobra os três critérios da proporcionalidade."
+    },
+    {
+      "ponto": "Legalidade do administrador × do particular",
+      "banca": "Cebraspe",
+      "como": "Inverte a regra: a Administração só faz o que a lei autoriza; o particular faz o que ela não proíbe."
+    },
+    {
+      "ponto": "LINDB, arts. 20 e 28",
+      "banca": "Cebraspe",
+      "como": "Cobra dolo e erro grosseiro. Erro de boa-fé não gera responsabilidade pessoal."
+    },
+    {
+      "ponto": "Estado, governo e administração",
+      "banca": "Cebraspe",
+      "como": "Confunde governo político com administração executiva e troca os elementos do Estado."
+    },
+    {
+      "ponto": "Interesse público primário × secundário",
+      "banca": "Cebraspe",
+      "como": "Pergunta qual interesse justifica a supremacia. A resposta é o primário."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Supremacia do interesse público gera o quê?",
+      "v": "Prerrogativas: autoexecutoriedade, cláusulas exorbitantes e desapropriação."
+    },
+    {
+      "f": "Indisponibilidade do interesse público gera o quê?",
+      "v": "Sujeições: concurso, licitação e controle."
+    },
+    {
+      "f": "Interesse secundário da Administração",
+      "v": "É o patrimonial do Estado como pessoa jurídica; não prevalece sobre o primário."
+    },
+    {
+      "f": "Administração pública em sentido objetivo e subjetivo",
+      "v": "Objetivo: a atividade (função administrativa). Subjetivo: órgãos, entidades e agentes."
+    },
+    {
+      "f": "Governo em sentido material",
+      "v": "Conjunto das funções políticas de direção do Estado."
+    },
+    {
+      "f": "O Legislativo faz concurso para os próprios servidores. Que função exerce?",
+      "v": "Função administrativa, de forma atípica."
+    },
+    {
+      "f": "Quantos princípios expressos tem o caput do art. 37?",
+      "v": "Cinco: LIMPE."
+    },
+    {
+      "f": "Quando a eficiência entrou no art. 37?",
+      "v": "Pela EC 19/1998."
+    },
+    {
+      "f": "O que a publicidade oficial não pode conter?",
+      "v": "Nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores (art. 37, § 1º)."
+    },
+    {
+      "f": "A SV 13 depende de lei para vedar o nepotismo?",
+      "v": "Não. Ela vale diretamente."
+    },
+    {
+      "f": "Sobrinho nomeado para cargo em comissão no mesmo órgão",
+      "v": "Viola a SV 13, porque é parente até o terceiro grau."
+    },
+    {
+      "f": "Divulgação nominal da remuneração de servidores",
+      "v": "É legítima (Tema 483 do STF)."
+    },
+    {
+      "f": "Razoabilidade",
+      "v": "Congruência lógica e bom senso."
+    },
+    {
+      "f": "Os três critérios da proporcionalidade",
+      "v": "Adequação, necessidade e proporcionalidade estrita."
+    },
+    {
+      "f": "Princípio do art. 2º da Lei 9.784 que não está no caput do art. 37",
+      "v": "Razoabilidade, entre outros: finalidade, motivação, proporcionalidade, segurança jurídica."
+    },
+    {
+      "f": "Prazo de decadência para anular ato favorável",
+      "v": "Cinco anos da prática do ato, salvo comprovada má-fé."
+    },
+    {
+      "f": "Termo inicial da decadência em efeitos patrimoniais contínuos",
+      "v": "O primeiro pagamento (art. 54, § 1º)."
+    },
+    {
+      "f": "Anular × revogar: quem tem o dever?",
+      "v": "Anular é dever diante de ilegalidade; revogar é faculdade por conveniência."
+    },
+    {
+      "f": "Efeitos da anulação",
+      "v": "Ex tunc, ressalvados terceiros de boa-fé."
+    },
+    {
+      "f": "Efeitos da revogação",
+      "v": "Ex nunc, para o futuro."
+    },
+    {
+      "f": "Motivação aliunde",
+      "v": "Concordância com parecer anterior, que passa a integrar o ato (art. 50, § 1º)."
+    },
+    {
+      "f": "Exoneração “por falta de verbas” seguida de nova nomeação",
+      "v": "Ato nulo: o motivo declarado é falso (motivos determinantes)."
+    },
+    {
+      "f": "Quando a lei exige motivação e ela falta",
+      "v": "Há nulidade por vício de forma."
+    },
+    {
+      "f": "LINDB, art. 28: responsabilidade pessoal do agente",
+      "v": "Só em caso de dolo ou erro grosseiro."
+    },
+    {
+      "f": "LINDB, art. 20",
+      "v": "Não decidir com base em valores abstratos sem considerar as consequências práticas."
+    },
+    {
+      "f": "Súmula 473 do STF: quando anular?",
+      "v": "Quando o ato é ilegal, porque dele não se originam direitos."
+    },
+    {
+      "f": "Interesse primário justifica o quê?",
+      "v": "A supremacia do interesse público sobre o privado."
+    },
+    {
+      "f": "Legalidade: particular × Administração",
+      "v": "Particular faz o que a lei não proíbe; Administração faz só o que a lei autoriza."
+    },
+    {
+      "f": "Exceções à legalidade estrita",
+      "v": "Medidas provisórias, estado de defesa, estado de sítio e decreto autônomo (CF, art. 84, VI)."
+    },
+    {
+      "f": "Princípios implícitos da Administração (exemplos)",
+      "v": "Razoabilidade, proporcionalidade, motivação, segurança jurídica, autotutela e continuidade do serviço público."
+    },
+    {
+      "f": "Publicidade é requisito de existência ou de eficácia?",
+      "v": "Eficácia; não de existência do ato."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos a Estado, governo e administração pública.\nI. São elementos constitutivos do Estado o povo, o território e o governo soberano.\nII. Em sentido objetivo, administração pública designa a atividade administrativa; em sentido subjetivo, o conjunto de órgãos, entidades e agentes.\nIII. Governo, em sentido material, designa o conjunto das funções políticas de direção do Estado.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Os três itens estão certos.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "D",
+      "comentario": "Os três itens são a doutrina clássica: povo, território e governo soberano; objetivo e subjetivo; e governo material. O item I só falharia se trocasse o governo soberano por outro elemento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um governador determinou que toda publicidade oficial do estado exibisse sua fotografia e seu nome. Essa conduta viola, de forma direta, qual princípio expresso da administração pública?",
+      "alternativas": [
+        "A) Impessoalidade, pois a publicidade não pode conter imagens ou nomes que caracterizem promoção pessoal (art. 37, § 1º).",
+        "B) Eficiência, pois a campanha elevou o custo da publicidade.",
+        "C) Continuidade do serviço público, pois a campanha interrompeu ações em curso.",
+        "D) Segurança jurídica, pois a campanha alterou regras existentes.",
+        "E) Autotutela, pois a campanha anulou atos anteriores."
+      ],
+      "gabarito": "A",
+      "comentario": "O caso reproduz a vedação de promoção pessoal do art. 37, § 1º, que concretiza a impessoalidade. As demais são princípios ou institutos que não estão em jogo, pois não houve custo, interrupção, mudança de regra ou anulação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta corretamente os princípios expressos no caput do art. 37 da Constituição Federal.",
+      "alternativas": [
+        "A) Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+        "B) Legalidade, finalidade, motivação, razoabilidade e moralidade.",
+        "C) Legalidade, impessoalidade, razoabilidade, publicidade e eficiência.",
+        "D) Impessoalidade, moralidade, segurança jurídica, publicidade e eficiência.",
+        "E) Legalidade, impessoalidade, moralidade, publicidade e autotutela."
+      ],
+      "gabarito": "A",
+      "comentario": "A lista do caput é LIMPE. Finalidade, motivação, razoabilidade e segurança jurídica aparecem na Lei 9.784, não no art. 37. Autotutela é instituto, não princípio do caput."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, à luz do regime jurídico-administrativo.\nI. A supremacia do interesse público sobre o privado gera prerrogativas, como a autoexecutoriedade e a desapropriação.\nII. A indisponibilidade do interesse público gera sujeições, como o concurso e a licitação.\nIII. A publicidade é requisito de existência do ato administrativo.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item II está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II descrevem os dois pilares corretamente. O item III inverte a regra: a publicidade é condição de eficácia, não de existência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um particular obteve, há seis anos, ato administrativo favorável, que a Administração agora reconhece como ilegal. Não houve má-fé do beneficiário. Considerando a Lei 9.784/1999, assinale a opção correta.",
+      "alternativas": [
+        "A) A Administração pode anular o ato a qualquer tempo, pois a ilegalidade o torna nulo.",
+        "B) A Administração pode revogar o ato por conveniência, pois ele já não atende ao interesse público.",
+        "C) O prazo de decadência começa somente quando o beneficiário for notificado do vício.",
+        "D) A Administração pode anular o ato, pois o prazo de decadência não se aplica a atos ilegais.",
+        "E) O direito de anular decaiu, pois passaram mais de cinco anos da prática do ato, sem má-fé comprovada."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 54 fixa cinco anos, contados da prática do ato, para anular atos favoráveis, salvo comprovada má-fé. A ilegalidade não afasta a decadência, e a revogação não serve para ato ilegal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à anulação e à revogação de atos administrativos.",
+      "alternativas": [
+        "A) A anulação decorre de ilegalidade e é dever da Administração; a revogação decorre de conveniência e oportunidade e é faculdade.",
+        "B) A revogação decorre de ilegalidade; a anulação decorre de conveniência e oportunidade.",
+        "C) O Judiciário pode revogar atos do Executivo por razões de conveniência.",
+        "D) A revogação tem efeitos ex tunc; a anulação, efeitos ex nunc.",
+        "E) Ambas são deveres da Administração, sem distinção de fundamento."
+      ],
+      "gabarito": "A",
+      "comentario": "A anulação se fundamenta na ilegalidade e produz efeitos ex tunc; a revogação se fundamenta na conveniência e produz efeitos ex nunc. Só a Administração revoga, e a revogação é faculdade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Nos termos da Lei 9.784/1999, a motivação do ato administrativo é obrigatória, entre outras hipóteses, quando o ato",
+      "alternativas": [
+        "A) for discricionário, ainda que não afete direitos ou interesses.",
+        "B) decidir recursos administrativos.",
+        "C) for praticado por autoridade de nível hierárquico elevado.",
+        "D) tiver natureza de mero expediente.",
+        "E) for ordinatório e de uso interno."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 50, V, da Lei 9.784 exige motivação para decisões de recursos administrativos. A discricionariedade, a hierarquia da autoridade e o mero expediente não são critérios da lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma autoridade indeferiu um pedido administrativo limitando-se a declarar que acolhe o parecer técnico anterior, sem repetir seus fundamentos. Assinale a opção correta.",
+      "alternativas": [
+        "A) A motivação é inválida, pois exige que a autoridade redija novos fundamentos no próprio ato.",
+        "B) A motivação é nula, pois a Lei 9.784 veda a motivação por remissão.",
+        "C) O ato é inexistente, pois não houve motivação própria.",
+        "D) O ato é válido apenas se o parecer tiver sido publicado no órgão oficial.",
+        "E) A motivação é válida, pois o parecer passa a integrar o ato."
+      ],
+      "gabarito": "E",
+      "comentario": "A motivação aliunde é admitida pelo art. 50, § 1º, da Lei 9.784: a concordância com fundamentos anteriores integra o ato. Não há exigência de novos fundamentos, e a publicação do parecer não é requisito dessa motivação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor comissionado foi exonerado sob a justificativa de falta de verbas. No dia seguinte, outro servidor foi nomeado para o mesmo cargo. Considerando a teoria dos motivos determinantes, assinale a opção correta.",
+      "alternativas": [
+        "A) O ato é válido, pois a exoneração de comissionado é ad nutum e dispensa motivação.",
+        "B) O ato é nulo, pois o motivo declarado é falso.",
+        "C) O ato é válido, pois a exoneração é ato discricionário, sem vínculo com o motivo.",
+        "D) O ato é anulável, mas pode ser convalidado pela própria Administração sem restrições.",
+        "E) O ato é inexistente, pois a nomeação posterior o revogou."
+      ],
+      "gabarito": "B",
+      "comentario": "Pela teoria dos motivos determinantes, o motivo declarado vincula a Administração. Como a falta de verbas era falsa, o ato é nulo. A exoneração ad nutum não afasta a vinculação quando o motivo foi expressamente declarado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da responsabilidade pessoal do agente público, segundo a LINDB, assinale a opção correta.",
+      "alternativas": [
+        "A) O agente responde pessoalmente sempre que houver prejuízo ao erário.",
+        "B) O agente responde pessoalmente por qualquer erro em decisão técnica.",
+        "C) O agente responde pessoalmente por suas decisões ou opiniões técnicas somente em caso de dolo ou erro grosseiro.",
+        "D) O agente responde pessoalmente apenas após condenação criminal transitada em julgado.",
+        "E) O agente nunca responde pessoalmente, pois quem responde é sempre a Administração."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 28 da LINDB limita a responsabilidade pessoal a dolo ou erro grosseiro. Prejuízo, erro comum e condenação criminal não são critérios da lei, e a alternativa E ignora as hipóteses de dolo e erro grosseiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos à LINDB e à Lei 9.784/1999.\nI. Nas esferas administrativa, controladora e judicial, a decisão deve considerar as consequências práticas, e não apenas valores jurídicos abstratos.\nII. O agente público responde pessoalmente por opinião técnica errada, ainda que de boa-fé.\nIII. A motivação deve ser explícita, clara e congruente.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III reproduzem o art. 20 da LINDB e o art. 50, § 1º, da Lei 9.784. O item II contraria o art. 28, que exige dolo ou erro grosseiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à Súmula Vinculante 13 do STF.",
+      "alternativas": [
+        "A) Exige lei formal para ser aplicada à administração.",
+        "B) Aplica-se apenas à administração direta federal.",
+        "C) Veda a nomeação de parente até o terceiro grau da autoridade nomeante para cargo em comissão ou função de confiança.",
+        "D) Veda a nomeação de qualquer parente, sem limite de grau.",
+        "E) Só alcança cargos de natureza política, nunca os de confiança."
+      ],
+      "gabarito": "C",
+      "comentario": "A SV 13 alcança cônjuge, companheiro e parentes até o terceiro grau da autoridade nomeante, em todas as esferas. Ela dispensa lei, pois decorre diretamente da moralidade e da impessoalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um tribunal de contas, ao julgar contratação, considerou apenas princípios abstratos, sem examinar as consequências práticas da decisão para o serviço. Assinale a opção correta à luz da LINDB.",
+      "alternativas": [
+        "A) A decisão é válida, porque princípios abstratos prevalecem sobre consequências práticas.",
+        "B) A decisão é válida, desde que o tribunal tenha motivado de ofício.",
+        "C) A decisão contraria o art. 20 da LINDB, que exige a consideração das consequências práticas.",
+        "D) A decisão só é inválida se houver dolo do julgador.",
+        "E) A LINDB não se aplica aos tribunais de contas."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 20 da LINDB obriga a considerar as consequências práticas nas esferas administrativa, controladora e judicial. Os tribunais de contas integram a esfera controladora, por isso a LINDB se aplica a eles."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos ao interesse público.\nI. O interesse público primário é o da coletividade; o secundário é o patrimonial do Estado como pessoa jurídica.\nII. Só o interesse público primário justifica a supremacia do interesse público sobre o privado.\nIII. A supremacia gera sujeições, e a indisponibilidade gera prerrogativas.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão corretos. O item III inverte os efeitos dos pilares: a supremacia gera prerrogativas, e a indisponibilidade gera sujeições."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à distinção entre razoabilidade e proporcionalidade.",
+      "alternativas": [
+        "A) Razoabilidade é congruência lógica e bom senso; proporcionalidade envolve adequação, necessidade e proporcionalidade estrita.",
+        "B) Razoabilidade é o critério de adequação, necessidade e proporcionalidade estrita entre meio e fim.",
+        "C) Os dois termos são sinônimos perfeitos e não admitem distinção.",
+        "D) Proporcionalidade é princípio expresso no caput do art. 37.",
+        "E) Razoabilidade só pode ser aplicada se houver lei específica."
+      ],
+      "gabarito": "A",
+      "comentario": "Razoabilidade é a congruência lógica e o bom senso; proporcionalidade se decompõe em adequação, necessidade e proporcionalidade estrita, vedando o excesso. Nenhum dos dois é expresso no caput do art. 37."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica princípio previsto no art. 2º da Lei 9.784/1999 que não consta do caput do art. 37 da Constituição Federal.",
+      "alternativas": [
+        "A) Legalidade.",
+        "B) Moralidade.",
+        "C) Razoabilidade.",
+        "D) Eficiência.",
+        "E) Impessoalidade."
+      ],
+      "gabarito": "C",
+      "comentario": "Legalidade, moralidade, eficiência e impessoalidade constam do caput do art. 37. A razoabilidade está na Lei 9.784, art. 2º, mas não no caput constitucional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos à decadência para anulação de atos favoráveis.\nI. O prazo é de cinco anos, contados da prática do ato.\nII. Em efeitos patrimoniais contínuos, o prazo conta-se a partir do primeiro pagamento.\nIII. O prazo não se aplica quando comprovada a má-fé do beneficiário.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "A Lei 9.784, art. 54, fixa os cinco anos da prática do ato. O § 1º do mesmo artigo trata dos efeitos patrimoniais contínuos. A má-fé afasta a decadência, por isso o item III está certo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à autotutela administrativa, segundo a Súmula 473 do STF.",
+      "alternativas": [
+        "A) A Administração deve revogar atos ilegais e pode anular atos inconvenientes.",
+        "B) O Judiciário pode revogar atos administrativos por conveniência.",
+        "C) Atos ilegais podem ser revogados, desde que haja conveniência.",
+        "D) A Administração deve anular os atos ilegais e pode revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos e ressalvada a apreciação judicial.",
+        "E) A decadência afasta qualquer possibilidade de anulação, em qualquer hipótese."
+      ],
+      "gabarito": "D",
+      "comentario": "A Súmula 473 combina o dever de anular o ilegal com a faculdade de revogar o inconveniente. A ressalva da apreciação judicial mantém o controle do Judiciário sobre a legalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos fundamentos do regime jurídico-administrativo, assinale a opção correta.",
+      "alternativas": [
+        "A) A Administração faz tudo o que a lei não proíbe, como o particular.",
+        "B) O particular só pode fazer o que a lei expressamente autoriza.",
+        "C) Administração e particular seguem a mesma regra de legalidade.",
+        "D) A Administração só pode fazer o que a lei autoriza, enquanto o particular pode fazer o que a lei não proíbe.",
+        "E) A legalidade administrativa só se aplica aos servidores de carreira."
+      ],
+      "gabarito": "D",
+      "comentario": "A legalidade é diferente para as duas partes: a Administração depende de autorização legal, e o particular é livre para tudo o que não for vedado. As demais alternativas invertem ou igualam essas regras."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos à administração pública em sentido subjetivo e à função administrativa.\nI. A função administrativa é exercida, em regra, pelo Poder Executivo.\nII. Legislativo e Judiciário exercem função administrativa de forma atípica, ao organizar seus próprios servidores.\nIII. A função administrativa é privativa do Poder Executivo, não podendo ser exercida pelos demais Poderes.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item III está certo.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "B",
+      "comentario": "A função administrativa é típica do Executivo e atípica nos demais Poderes, o que torna o item III errado. Os itens I e II refletem essa distinção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta corretamente os elementos constitutivos do Estado, segundo a doutrina clássica.",
+      "alternativas": [
+        "A) População, território e Constituição escrita.",
+        "B) Povo, território e Poderes Legislativo, Executivo e Judiciário.",
+        "C) Povo e governo, dispensado o território, que é requisito administrativo.",
+        "D) Território, governo e nação.",
+        "E) Povo, território e governo soberano."
+      ],
+      "gabarito": "E",
+      "comentario": "A doutrina clássica aponta povo, território e governo soberano como elementos do Estado. Constituição escrita e Poderes são organização estatal, e não elementos constitutivos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos às medidas que excepcionam a legalidade estrita.\nI. Medidas provisórias são exemplo de exceção à legalidade estrita.\nII. O decreto autônomo, nos casos previstos na Constituição, é exemplo de exceção.\nIII. Estado de defesa e estado de sítio não configuram exceção à legalidade.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item III está certo.",
+        "E) Os três itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Medidas provisórias e decreto autônomo são exceções, conforme o art. 84, VI, da CF. Estado de defesa e de sítio também são exceções, o que torna o item III errado."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Considerando as fontes do direito administrativo como sendo aquelas regras ou aqueles comportamentos que provocam o surgimento de uma norma posta, assinale a opção correta.",
+      "alternativas": [
+        "A) A lei é uma fonte primária e deve ser considerada em seu sentido amplo para abranger inclusive os regulamentos administrativos.",
+        "B) O acordo é uma importante fonte do direito administrativo por ser forma de regulamentar a convivência mediante a harmonização de pensamentos.",
+        "C) Os costumes, pela falta de norma escrita, não podem ser considerados como fonte do direito administrativo.",
+        "D) A jurisprudência é compreendida como sendo aquela emanada por estudiosos ao publicarem suas pesquisas acerca de determinada questão jurídica.",
+        "E) Uma doutrina se consolida com reiteradas decisões judiciais sobre o mesmo tema."
+      ],
+      "gabarito": "A",
+      "comentario": "A lei, em sentido amplo (Constituição, leis, decretos, regulamentos), é a fonte primária e principal do direito administrativo. B) O acordo, por si, não é fonte clássica. C) Os costumes são fonte secundária e, na falta de norma escrita, preenchem lacunas. D) Jurisprudência é o conjunto de decisões reiteradas dos tribunais, não a produção de estudiosos. E) Aqui houve troca de conceitos: reiteradas decisões formam a jurisprudência; doutrina é a produção dos estudiosos."
+    }
+  ],
+  "lei": [
+    {
+      "a": "CF, art. 37, caput e § 1º",
+      "x": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência (...). § 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 2º, caput",
+      "x": "A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 50, caput e incisos (trecho)",
+      "x": "Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando: I - neguem, limitem ou afetem direitos ou interesses; ... V - decidam recursos administrativos; ... VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 53",
+      "x": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 54",
+      "x": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé."
+    },
+    {
+      "a": "LINDB (Lei 13.655/2018), arts. 20 e 28",
+      "x": "Art. 20. Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão. Art. 28. O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro."
+    }
+  ]
+}

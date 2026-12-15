@@ -1,0 +1,934 @@
+{
+  "id": "k12",
+  "titulo": "Defesa do Estado, das instituições democráticas e segurança pública (arts. 136 a 144)",
+  "resumo": [
+    {
+      "titulo": "A. Estado de defesa (art. 136)",
+      "texto": [
+        "O Presidente da República pode decretar o **estado de defesa**, ouvidos o Conselho da República e o Conselho de Defesa Nacional. Ele serve para preservar ou restabelecer a ordem pública em **locais restritos e determinados**, diante de grave e iminente instabilidade institucional ou de calamidades de grandes proporções.",
+        "O prazo é de **até 30 dias**, prorrogável **uma vez**, por igual período. O decreto é submetido ao Congresso em **24 horas**, e o Congresso o aprecia em **10 dias**, por maioria absoluta. O controle é **posterior**: não há autorização prévia.",
+        "Na vigência do estado de defesa, a prisão por crime contra o Estado, determinada pelo executor, deve ser comunicada imediatamente ao juiz. Nenhuma prisão ou detenção pode ultrapassar **10 dias** sem autorização judicial, e a incomunicabilidade do preso é vedada."
+      ],
+      "lei": "Art. 136. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza. § 2º O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação.",
+      "itens": [
+        "O estado de defesa dura até [[30 dias]], prorrogável uma vez.",
+        "O decreto é submetido ao Congresso em [[24 horas]].",
+        "O controle do estado de defesa pelo Congresso é [[posterior]].",
+        "A prisão sem ordem judicial, no estado de defesa, não pode passar de [[10 dias]]."
+      ],
+      "exemplo": "Enchentes atingem três municípios. O Presidente decreta o estado de defesa, ouvidos os Conselhos, e submete o ato ao Congresso em 24 horas.",
+      "juris": [],
+      "atencao": "A pegadinha é dizer que o estado de defesa exige autorização prévia. Essa exigência é do estado de sítio."
+    },
+    {
+      "titulo": "B. Estado de sítio (arts. 137 a 139)",
+      "texto": [
+        "O estado de sítio depende de **autorização prévia** do Congresso, pedida pelo Presidente, decidida por **maioria absoluta**. As hipóteses são a **comoção grave de repercussão nacional** ou a **ineficácia do estado de defesa**, e a **guerra** ou **agressão armada estrangeira**.",
+        "Na comoção grave, o sítio não pode durar mais de **30 dias por vez**, nem ser prorrogado por prazo superior a esse de cada vez. Na guerra ou agressão estrangeira, dura **todo o tempo** da guerra ou da agressão.",
+        "No estado de sítio decretado por comoção grave ou ineficácia do estado de defesa (art. 137, I), o art. 139 só admite certas medidas contra as pessoas: obrigação de permanência em localidade, detenção em edifício não destinado a presos comuns, restrições à correspondência e à imprensa, busca e apreensão em domicílio e requisição de bens."
+      ],
+      "lei": "Art. 137. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de: I - comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa; II - declaração de estado de guerra ou resposta a agressão armada estrangeira. § 1º O estado de sítio, no caso do art. 137, I, não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior; no do inciso II, poderá ser decretado por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.",
+      "itens": [
+        "O estado de sítio exige autorização [[prévia]] do Congresso.",
+        "Por comoção grave, o sítio dura até [[30 dias]] por vez.",
+        "Por guerra, o sítio dura [[todo o tempo]] da guerra ou da agressão.",
+        "A busca e apreensão em domicílio, sem ordem judicial, é possível [[no estado de sítio]] decretado com base no art. 137, I."
+      ],
+      "exemplo": "Comoção grave de repercussão nacional leva o Presidente a pedir autorização ao Congresso. Sem a aprovação da maioria absoluta, o sítio não pode ser decretado.",
+      "juris": [],
+      "atencao": "Defesa decreta e submete depois; sítio pede antes. A banca troca essa ordem nas alternativas."
+    },
+    {
+      "titulo": "C. Forças Armadas e limites do art. 142",
+      "texto": [
+        "As Forças Armadas (Marinha, Exército e Aeronáutica) são **instituições nacionais permanentes e regulares**, organizadas com base na **hierarquia** e na **disciplina**, sob a autoridade suprema do Presidente. Destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes (dos Poderes), à garantia da lei e da ordem (GLO).",
+        "A ADI 6.457 afastou a leitura de que o art. 142 autoriza intervenção militar ou confere às Forças Armadas papel de poder moderador entre os Poderes. A GLO é excepcional e temporária.",
+        "O art. 142, § 2º, diz que não cabe habeas corpus em relação a punições disciplinares militares. A jurisprudência admite, porém, o exame da legalidade do ato, como a competência da autoridade, sem revisar o mérito da punição."
+      ],
+      "lei": "§ 2º Não caberá habeas corpus em relação a punições disciplinares militares.",
+      "itens": [
+        "As Forças Armadas são instituições nacionais [[permanentes e regulares]].",
+        "A GLO depende de iniciativa de [[qualquer dos Poderes]].",
+        "O art. 142 [[não]] autoriza as Forças Armadas a atuar como poder moderador.",
+        "O HC contra punição disciplinar militar examina, em regra, a [[legalidade]]."
+      ],
+      "exemplo": "Soldado punido com prisão disciplinar por autoridade incompetente impetra HC. Cabe, para examinar a legalidade (competência), mas não para rever o mérito da punição.",
+      "juris": [
+        {
+          "t": "STF, ADI 6.457: a missão das Forças Armadas não acomoda o exercício de poder moderador entre os Poderes Executivo, Legislativo e Judiciário.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Militares em serviço ativo não podem filiar-se a partidos, e são proibidos de sindicalizar-se e de fazer greve."
+    },
+    {
+      "titulo": "D. Segurança pública: o caput do art. 144 após a EC 142/2026",
+      "texto": [
+        "A segurança pública é dever do Estado, direito e responsabilidade de todos. Com a **EC 142/2026**, o caput do art. 144 passou a dizer que ela é exercida **em regime de cooperação federativa**, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da **atuação integrada e descentralizada** dos órgãos do rol.",
+        "A EC 142/2026, promulgada em **3 de dezembro de 2026** (vigência na data da publicação), **revogou o inciso III** do caput (polícia ferroviária federal) e acrescentou o inciso **VII**, que prevê as **polícias municipais**. Permanecem: I (polícia federal), II (polícia rodoviária federal), IV (polícias civis), V (polícias militares e corpos de bombeiros militares) e VI (polícias penais federal, estaduais e distrital, desde a EC 104/2019). O § 3º do art. 144 também foi revogado.",
+        "O rol é **taxativo** para os entes federados, segundo a jurisprudência do STF: Estado não pode criar, por emenda à sua Constituição, órgão de segurança pública fora do art. 144 (o precedente específico deve ser conferido antes de citá-lo em prova)."
+      ],
+      "lei": "",
+      "itens": [
+        "A segurança pública é exercida em regime de [[cooperação federativa]], com atuação integrada e descentralizada (caput do art. 144, EC 142/2026).",
+        "A polícia ferroviária federal foi [[revogada]] do rol do art. 144 pela EC 142/2026 (inciso III e § 3º).",
+        "As polícias municipais foram incluídas no rol pelo inciso [[VII]].",
+        "As polícias penais estão no inciso [[VI]], desde a EC 104/2019.",
+        "O rol do art. 144 é [[taxativo]] para os entes federados."
+      ],
+      "exemplo": "Estado cria, por emenda à sua Constituição, um novo órgão de segurança pública fora do art. 144. A medida é inválida, porque o rol é taxativo.",
+      "juris": [],
+      "atencao": "Redação da EC 142/2026, publicada no DOU de 3/12/2026 (edição extra). Materiais antigos ainda trazem a polícia ferroviária federal no inciso III: isso está desatualizado."
+    },
+    {
+      "titulo": "E. Polícia Federal e Polícia Rodoviária Federal (art. 144, §§ 1º e 2º)",
+      "texto": [
+        "A **Polícia Federal** é instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira. Apura infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas (excetuados os bens sob administração militar), e infrações de repercussão interestadual ou internacional que exijam repressão uniforme.",
+        "A PF previne e reprime o tráfico de drogas e o contrabando (e o descaminho), exerce as funções de polícia marítima, aeroportuária e de fronteiras e tem **exclusividade** na polícia judiciária da União. A EC 142/2026 acrescentou, no § 1º, I, b, que as infrações de repercussão interestadual ou internacional incluem as cometidas por **organizações criminosas e milícias privadas**, sem prejuízo das atribuições das polícias estaduais e do Ministério Público.",
+        "A **PRF** é órgão permanente, organizado e mantido pela União e estruturado em carreira. Pelo § 2º (EC 142/2026), exerce, na forma da lei, o policiamento ostensivo das **rodovias, ferrovias e hidrovias federais**, ressalvadas as competências das Forças Armadas. O novo § 2º-A prevê o emprego da PRF para proteção de bens, serviços e instalações federais, auxílio aos Estados quando requerido por Governadores e cooperação em calamidades. Sociedades de economia mista federais, como o Banco do Brasil, não estão no rol da PF."
+      ],
+      "itens": [
+        "A PF exerce, com [[exclusividade]], a polícia judiciária da União.",
+        "A PF previne e reprime o [[tráfico de drogas]] e o contrabando.",
+        "Pela EC 142/2026, a PRF faz policiamento ostensivo das rodovias, [[ferrovias e hidrovias]] federais.",
+        "Crime contra sociedade de economia mista federal, como o Banco do Brasil, é, em regra, da [[Justiça estadual]] (Súmula 42/STJ)."
+      ],
+      "exemplo": "Roubo a agência do Banco do Brasil. A investigação cabe à polícia civil e o processo à Justiça estadual, porque a sociedade de economia mista não está no rol da PF.",
+      "juris": [],
+      "atencao": "A PF não é órgão de polícia ostensiva de rua. A função ostensiva é da PM e da PRF (nas rodovias, ferrovias e hidrovias federais). O § 3º, que tratava da polícia ferroviária federal, foi revogado."
+    },
+    {
+      "titulo": "F. Polícias civis (art. 144, § 4º)",
+      "texto": [
+        "As **polícias civis** são dirigidas por **delegados de polícia de carreira**. Cabem a elas, ressalvada a competência da União, as funções de **polícia judiciária** e a **apuração de infrações penais**, exceto as militares.",
+        "Pela Lei 12.830/2013, a investigação criminal conduzida pelo delegado é atividade jurídica, essencial e exclusiva de Estado. O **indiciamento** é ato privativo do delegado, por decisão fundamentada.",
+        "A greve é **vedada** aos policiais civis e a todos os servidores que atuem diretamente na área de segurança pública (Tema 541). Em contrapartida, o Poder Público deve participar da mediação instaurada pela categoria."
+      ],
+      "lei": "§ 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.",
+      "itens": [
+        "As polícias civis são dirigidas por [[delegados de polícia de carreira]].",
+        "A polícia civil apura infrações penais, [[exceto as militares]].",
+        "O indiciamento é ato [[privativo do delegado]].",
+        "A greve é [[vedada]] aos policiais civis (Tema 541)."
+      ],
+      "exemplo": "Crime militar cometido por policial militar em serviço não é apurado pela polícia civil, porque a apuração de infrações penais exclui as militares.",
+      "juris": [
+        {
+          "t": "STF, Tema 541 (ARE 654.432): o exercício do direito de greve é vedado aos policiais civis e a todos os servidores que atuem diretamente na área de segurança pública.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O § 4º (polícias civis) não foi alterado pela EC 142/2026 (redação mantida). O que a EC mudou foi a subordinação do § 6º (agora também aos órgãos socioeducativos) e as competências comuns do § 15."
+    },
+    {
+      "titulo": "G. Polícias militares, bombeiros, polícias penais e subordinação (art. 144, §§ 5º, 5º-A, 5º-B e 6º)",
+      "texto": [
+        "As **polícias militares** cabem a polícia ostensiva e a preservação da ordem pública. Os **corpos de bombeiros militares** executam atividades de defesa civil, além das atribuições definidas em lei.",
+        "As **polícias penais** (federal, estaduais e distrital) são órgãos de natureza civil, estruturados em carreiras e vinculados ao órgão administrador do sistema penal; cabem a elas a **custódia, a ordem e disciplina e a segurança dos estabelecimentos penais**, na forma da lei (§ 5º-A, redação da EC 142/2026). Aos órgãos do **sistema socioeducativo** dos Estados e do DF cabem a segurança e a gestão das unidades socioeducativas (§ 5º-B).",
+        "As PMs e os bombeiros militares (forças auxiliares e reserva do Exército), as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital se subordinam aos **Governadores** dos Estados, do DF e dos Territórios (§ 6º). A PRF, por sua vez, é órgão federal, e não se subordina a eles."
+      ],
+      "itens": [
+        "A polícia militar exerce a polícia [[ostensiva]] e a preservação da ordem pública.",
+        "As polícias penais têm a [[custódia]], a ordem e disciplina e a segurança dos estabelecimentos penais.",
+        "As PMs e os bombeiros se subordinam aos [[Governadores]].",
+        "A PRF se subordina aos [[Governadores]]."
+      ],
+      "exemplo": "Governador de estado é responsável pela subordinação da PM e dos bombeiros, enquanto a PRF, órgão federal, não se subordina a ele.",
+      "juris": [],
+      "atencao": "A banca mistura o item que atribui a subordinação da PRF aos Governadores. A PRF é federal."
+    },
+    {
+      "titulo": "H. Guardas municipais e polícias municipais (art. 144, §§ 8º, 8º-A e 8º-B)",
+      "texto": [
+        "As **guardas municipais** protegem bens, serviços e instalações do município. Integram o Sistema de Segurança Pública (ADPF 995), podem fazer policiamento ostensivo e comunitário (Tema 656), mas **não exercem polícia judiciária**: não investigam nem lavram inquérito.",
+        "A EC 142/2026 (§ 8º-A) permite que os Municípios constituam **polícias municipais**, de natureza civil, organizadas em carreira, para ações de **policiamento ostensivo e comunitário**. Exigências: acreditação periódica pelo conselho estadual de segurança pública e defesa social, conforme padronização nacional prevista em lei federal; são elegíveis os Municípios com capacidade financeira por receita própria, cumprimento integral da legislação das guardas (se já houver guarda), formação segundo parâmetros nacionais básicos e pactuação que assegure a integração do policiamento. É vedada a coexistência, no mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. O quadro das polícias municipais é preenchido por concurso público e pela transformação dos cargos das guardas que atenderem a esses requisitos (art. 2º da EC).",
+        "Guardas e polícias municipais ficam sujeitas ao **controle externo do Ministério Público** (§ 8º-B). O § 8º-A, I, remete a acreditação à padronização nacional prevista em lei federal; a existência e o conteúdo dessa lei devem ser conferidos antes da prova."
+      ],
+      "lei": "",
+      "itens": [
+        "A guarda municipal não exerce [[polícia judiciária]].",
+        "As guardas municipais podem fazer policiamento ostensivo e [[comunitário]] (Tema 656).",
+        "As polícias municipais fazem policiamento ostensivo e [[comunitário]], de natureza civil, e dependem de [[acreditação]] pelo conselho estadual.",
+        "Guardas e polícias municipais se sujeitam ao [[controle externo]] do MP."
+      ],
+      "exemplo": "Guarda municipal faz patrulhamento ostensivo e prende em flagrante um assaltante. Pode, mas não pode instaurar inquérito, porque não tem polícia judiciária.",
+      "juris": [
+        {
+          "t": "STF, ADPF 995: são inconstitucionais as interpretações que excluam as Guardas Municipais do Sistema de Segurança Pública.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Tema 656 (RE 608.588): é constitucional o exercício de ações de segurança urbana pelas guardas municipais, inclusive o policiamento ostensivo comunitário, excluída qualquer atividade de polícia judiciária.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Qualquer um do povo pode prender em flagrante, mas a guarda não faz investigação criminal. Esse é o limite que a banca mais cobra."
+    },
+    {
+      "titulo": "I. Novidades da EC 142/2026: fundos, corregedorias, ouvidorias e sistemas (§§ 11 a 15; arts. 144-A e 144-B)",
+      "texto": [
+        "A EC 142/2026 previu, no § 11, que a União instituirá o **Fundo Nacional de Segurança Pública** e o **Fundo Penitenciário Nacional**, cujos recursos podem ser distribuídos a Estados, DF e Municípios, inclusive para operações de GLO. O § 12 determina o repasse obrigatório, sem convênio, de **50%** dos recursos do Fundo Nacional de Segurança Pública e de 50% do Fundo Penitenciário Nacional (excluídas as despesas de custeio e investimento do órgão executivo da política penitenciária nacional) aos Estados e ao DF.",
+        "O § 13 atribui às **corregedorias**, com autonomia, a apuração da responsabilidade funcional dos profissionais de segurança pública e defesa social, sem prejuízo do poder disciplinar hierárquico. O § 14 manda a União, os Estados, o DF e os Municípios que constituírem guardas ou polícias municipais instituírem **ouvidorias dotadas de autonomia**. O § 15 fixa competências comuns de todos os órgãos de segurança pública (registro eletrônico de infrações de menor potencial ofensivo, condução do preso em flagrante ou por mandado à autoridade de polícia judiciária e condução de quem descumpre medida cautelar).",
+        "O novo art. **144-A** cria o **Sistema Único de Segurança Pública** (diretrizes: atuação em força-tarefa, com possível participação do Ministério Público; interoperabilidade de sistemas; compartilhamento de informações; atuação articulada entre os órgãos de todos os entes na produção de provas e informações). O art. **144-B** cria o **Sistema de Políticas Penais**, a cargo do Poder Executivo de cada ente por meio da respectiva polícia penal, para alocar e transferir presos, exercer polícia administrativa no Sistema de Execução Penal, executar o regime disciplinar interno, organizar visitas e atendimento jurídico e escolar e operar tecnologias de segurança (incisos I a V). No ADCT, os novos arts. 139 e 140 protegem a execução orçamentária desses fundos e destinam 10% do superávit do Fundo Social, de forma gradual de 2027 a 2029."
+      ],
+      "itens": [
+        "As corregedorias apuram a responsabilidade funcional com [[autonomia]].",
+        "Os entes que constituírem guardas ou polícias municipais devem instituir [[ouvidorias autônomas]].",
+        "A União instituirá o Fundo Nacional de Segurança Pública e o [[Fundo Penitenciário Nacional]] (§ 11).",
+        "A União repassa aos Estados e ao DF [[50%]] dos recursos dos fundos (§ 12).",
+        "O Sistema Único de Segurança Pública está previsto no art. [[144-A]]."
+      ],
+      "exemplo": "Município constitui sua polícia municipal. Pela EC 142/2026, deve instituir ouvidoria autônoma, e a corporação se sujeita ao controle externo do MP.",
+      "juris": [],
+      "atencao": "Os §§ 4º, 5º, 7º, 9º e 10 do art. 144 não receberam alterações da EC 142/2026."
+    },
+    {
+      "titulo": "J. Demais alterações da EC 142/2026 (fora do art. 144)",
+      "texto": [
+        "A EC 142/2026 alterou outros dispositivos da Constituição, além dos arts. 144, 144-A e 144-B. No **art. 5º**, acrescentou o **inciso XLVI-A** (lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, com regime mais gravoso) e os **incisos LXXX e LXXXI** (tutela judicial efetiva das vítimas de infração penal e pena imposta e executada com o rigor necessário). No **art. 15** incluiu o **inciso III-A**: prisão provisória, durante o período de recolhimento.",
+        "Na repartição de competências, o **art. 22** passou a tratar, no **inciso XXII**, da competência da polícia federal e da polícia rodoviária federal e, no **inciso XXXI**, das normas gerais da atividade de inteligência. O **art. 23** ganhou os **incisos XIII a XV** (competência comum sobre segurança pública e defesa social) e o **art. 24** os **incisos XVII a XX** (competência concorrente, inclusive sobre polícias e guardas municipais).",
+        "O **art. 40, § 7º**, trata da pensão por morte ou invalidez dos servidores do § 4º-B. O **art. 49** recebeu os incisos **V-A** (sustar atos normativos do CNJ e do CNMP que exorbitem do poder regulamentar em segurança pública e matérias penais) e **X-A** (fiscalizar e controlar a atividade de inteligência). O **art. 84, XXIX**, atribui ao Presidente fixar a Política Nacional de Inteligência, e os **arts. 103-B, § 4º, I**, e **130-A, § 2º, I**, vedam ao CNJ e ao CNMP medidas que atentem contra as competências do Congresso Nacional.",
+        "Fora do texto permanente: o **art. 2º da EC** manda preencher o quadro das polícias municipais por concurso público e pela transformação de cargos das guardas; o **art. 3º** transfere os profissionais de segurança pública ferroviária para quadros da PRF, com direito de opção; o **art. 4º** alterou o ADCT (art. 76, § 6º, e novos arts. 139 e 140); o **art. 5º** revogou o inciso III e o § 3º do art. 144; o **art. 6º** fixou a vigência na data da publicação."
+      ],
+      "itens": [
+        "A organização criminosa de alta periculosidade é tratada no art. 5º, inciso [[XLVI-A]].",
+        "A prisão provisória, durante o período de recolhimento, é o inciso [[III-A]] do art. 15.",
+        "A competência da polícia federal e da PRF está no art. 22, inciso [[XXII]].",
+        "Os profissionais de segurança pública ferroviária são transferidos para a [[PRF]], com direito de opção (art. 3º da EC)."
+      ],
+      "atencao": "Cuidado com a numeração: art. 5º, XLVI-A, LXXX e LXXXI; art. 15, III-A; art. 22, XXII e XXXI; art. 23, XIII a XV; art. 24, XVII a XX; art. 49, V-A e X-A; art. 84, XXIX.",
+      "exemplo": "Questão afirma que a polícia ferroviária federal continua no art. 144, inciso III. Está errada: o inciso III foi revogado e os profissionais foram transferidos para a PRF.",
+      "juris": []
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Estado de defesa × estado de sítio",
+      "cor": "azul",
+      "linhas": [
+        "Abrangência: locais [[restritos e determinados]] × área com repercussão nacional",
+        "Congresso: defesa [[posterior]] × sítio [[prévia]]",
+        "Prazo: defesa [[30 dias]], prorrogável uma vez × sítio [[30 dias por vez]] (comoção)",
+        "Prisão: defesa [[10 dias]] sem ordem judicial × sítio em [[edifício não destinado a presos comuns]]"
+      ],
+      "caiEmProva": "A troca entre controle posterior e prévio é a alternativa mais recorrente."
+    },
+    {
+      "titulo": "Prazos e votação do Congresso",
+      "cor": "verde",
+      "linhas": [
+        "Defesa: decreto ao Congresso em [[24 horas]]",
+        "Defesa: apreciação em [[10 dias]], por maioria [[absoluta]]",
+        "Sítio: autorização prévia, por maioria [[absoluta]]",
+        "Sítio por guerra: [[todo o tempo]] da guerra"
+      ],
+      "caiEmProva": "Os números 24 horas e 10 dias são pegadinhas típicas."
+    },
+    {
+      "titulo": "Forças Armadas (art. 142)",
+      "cor": "roxo",
+      "linhas": [
+        "Natureza: instituições nacionais [[permanentes e regulares]]",
+        "Iniciativa da GLO: [[qualquer dos Poderes]]",
+        "Poder moderador: [[não]] (ADI 6.457)",
+        "HC: não cabe contra punição disciplinar [[militar]]; exame de legalidade admitido"
+      ],
+      "caiEmProva": "A ADI 6.457 é a base da alternativa que nega o poder moderador."
+    },
+    {
+      "titulo": "Art. 144 após a EC 142/2026",
+      "cor": "vermelho",
+      "linhas": [
+        "Inciso III (polícia ferroviária federal): [[revogado]]",
+        "Inciso VII: [[polícias municipais]]",
+        "Inciso VI: [[polícias penais]] (EC 104/2019)",
+        "Rol: [[taxativo]] para os entes federados"
+      ],
+      "caiEmProva": "Redação da EC 142/2026; a banca pode citar a emenda diretamente."
+    },
+    {
+      "titulo": "Judiciária × ostensiva",
+      "cor": "laranja",
+      "linhas": [
+        "Judiciária: [[PF]] e [[polícias civis]]",
+        "Ostensiva: [[PM]] e [[PRF]]",
+        "Guarda municipal: [[sem]] polícia judiciária",
+        "Polícia civil: não apura [[crimes militares]]"
+      ],
+      "caiEmProva": "A alternativa que atribui polícia judiciária à PM ou à guarda está errada."
+    },
+    {
+      "titulo": "Subordinação aos governadores (§ 6º)",
+      "cor": "azul",
+      "linhas": [
+        "Subordinam-se: [[PMs]], [[bombeiros]], [[polícias civis]], [[polícias penais]] e [[socioeducativo]] estaduais",
+        "Não se subordinam: [[PRF]] e [[PF]], órgãos federais"
+      ],
+      "caiEmProva": "A PRF é federal e não se subordina ao Governador."
+    },
+    {
+      "titulo": "Guardas e polícias municipais",
+      "cor": "verde",
+      "linhas": [
+        "Guarda: [[patrulhamento]] ostensivo e comunitário (Tema 656)",
+        "Guarda: [[não]] investiga nem lavra inquérito",
+        "Polícia municipal (EC 142): natureza [[civil]], com acreditação pelo conselho estadual",
+        "Controle externo: [[Ministério Público]] (§ 8º-B)"
+      ],
+      "caiEmProva": "Guarda pode prender em flagrante, mas não investigar."
+    },
+    {
+      "titulo": "Garantias do direito de greve",
+      "cor": "vermelho",
+      "linhas": [
+        "Greve: [[vedada]] aos policiais civis (Tema 541)",
+        "Greve: vedada aos [[servidores da segurança pública]] em atuação direta",
+        "Mediação: o Poder Público deve [[participar]]"
+      ],
+      "caiEmProva": "A vedação alcança toda a segurança pública, e não só as polícias civis."
+    },
+    {
+      "titulo": "Polícia Federal: atribuições",
+      "cor": "roxo",
+      "linhas": [
+        "Polícia judiciária da União: [[exclusividade]]",
+        "Tráfico de drogas e contrabando: [[prevenção e repressão]]",
+        "Polícia marítima, aeroportuária e de fronteiras: [[PF]]",
+        "Sociedade de economia mista federal: [[Justiça estadual]] (Súmula 42/STJ)",
+        "PRF (EC 142): rodovias, [[ferrovias e hidrovias]] federais"
+      ],
+      "caiEmProva": "Banco do Brasil não é da PF; a banca cobra essa exceção."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Estado de defesa: prazos e decreto",
+      "banca": "Cebraspe",
+      "como": "Até 30 dias, prorrogável uma vez; o Presidente decreta e submete ao Congresso em 24 horas."
+    },
+    {
+      "ponto": "Estado de defesa: prisão e incomunicabilidade",
+      "banca": "Cebraspe",
+      "como": "Prisão de até 10 dias sem ordem judicial; a incomunicabilidade do preso é vedada."
+    },
+    {
+      "ponto": "Estado de sítio: autorização prévia",
+      "banca": "Cebraspe",
+      "como": "Depende de autorização prévia do Congresso, por maioria absoluta. A banca troca a ordem com a defesa."
+    },
+    {
+      "ponto": "Estado de sítio por comoção e por guerra",
+      "banca": "Cebraspe",
+      "como": "Comoção: 30 dias por vez. Guerra ou agressão estrangeira: todo o tempo da guerra."
+    },
+    {
+      "ponto": "Forças Armadas: art. 142 e ADI 6.457",
+      "banca": "Cebraspe",
+      "como": "Não há poder moderador; a GLO depende de iniciativa de um dos Poderes."
+    },
+    {
+      "ponto": "Art. 144 após a EC 142/2026",
+      "banca": "Cebraspe",
+      "como": "Inciso III revogado (polícia ferroviária federal), inciso VII (polícias municipais) e rol taxativo."
+    },
+    {
+      "ponto": "Polícia civil e polícia judiciária",
+      "banca": "Cebraspe",
+      "como": "Dirigida por delegado de carreira; apura infrações penais, exceto as militares."
+    },
+    {
+      "ponto": "Polícia Federal: exclusividade",
+      "banca": "Cebraspe",
+      "como": "Exclusividade na polícia judiciária da União; sociedade de economia mista federal não está no rol."
+    },
+    {
+      "ponto": "Subordinação aos Governadores (§ 6º)",
+      "banca": "Cebraspe",
+      "como": "PMs, bombeiros, polícias civis e penais estaduais. PRF e PF não se subordinam ao Governador."
+    },
+    {
+      "ponto": "Guardas municipais: limites",
+      "banca": "Cebraspe",
+      "como": "Patrulhamento ostensivo e comunitário (Tema 656), mas sem polícia judiciária e sob controle externo do MP."
+    },
+    {
+      "ponto": "Greve na segurança pública",
+      "banca": "Cebraspe",
+      "como": "Vedada aos policiais civis e a servidores que atuem diretamente na segurança (Tema 541)."
+    },
+    {
+      "ponto": "Indiciamento e investigação (Lei 12.830/2013)",
+      "banca": "Cebraspe",
+      "como": "Indiciamento é ato privativo e fundamentado do delegado; investigação é atividade essencial de Estado."
+    },
+    {
+      "ponto": "Polícias municipais e ouvidorias (EC 142/2026)",
+      "banca": "Cebraspe",
+      "como": "Polícias municipais (civis, § 8º-A) e guardas sob controle externo do MP; ouvidorias autônomas nos entes que constituírem guardas ou polícias municipais."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Estado de defesa: quem decreta?",
+      "v": "O Presidente, ouvidos o Conselho da República e o Conselho de Defesa Nacional (art. 136)."
+    },
+    {
+      "f": "Estado de defesa: prazo",
+      "v": "Até 30 dias, prorrogável uma vez por igual período."
+    },
+    {
+      "f": "Estado de defesa: submissão ao Congresso",
+      "v": "Em 24 horas; o Congresso decide por maioria absoluta em 10 dias."
+    },
+    {
+      "f": "Estado de defesa: locais",
+      "v": "Locais restritos e determinados."
+    },
+    {
+      "f": "Estado de defesa: prisão por crime contra o Estado",
+      "v": "Comunicada imediatamente ao juiz; até 10 dias, salvo autorização judicial."
+    },
+    {
+      "f": "Estado de sítio: autorização",
+      "v": "Prévia do Congresso, por maioria absoluta."
+    },
+    {
+      "f": "Estado de sítio por comoção grave: prazo",
+      "v": "30 dias por vez, sem prorrogação de prazo superior a esse de cada vez (art. 138, § 1º)."
+    },
+    {
+      "f": "Estado de sítio por guerra: prazo",
+      "v": "Todo o tempo que durar a guerra ou a agressão armada estrangeira."
+    },
+    {
+      "f": "Estado de sítio por comoção: busca e apreensão em domicílio",
+      "v": "Está entre as medidas possíveis (art. 139, V)."
+    },
+    {
+      "f": "Emenda à Constituição durante estado de defesa ou sítio",
+      "v": "Não se emenda a Constituição na vigência de nenhum dos dois."
+    },
+    {
+      "f": "Forças Armadas: princípios",
+      "v": "Hierarquia e disciplina, sob a autoridade suprema do Presidente."
+    },
+    {
+      "f": "GLO: quem pode dar iniciativa?",
+      "v": "Qualquer dos Poderes (art. 142)."
+    },
+    {
+      "f": "Art. 142 autoriza poder moderador?",
+      "v": "Não (ADI 6.457)."
+    },
+    {
+      "f": "HC contra punição disciplinar militar",
+      "v": "Não cabe (art. 142, § 2º); admite-se o exame da legalidade."
+    },
+    {
+      "f": "Rol do art. 144: é taxativo?",
+      "v": "Sim, para os entes federados; não podem criar outros órgãos de segurança."
+    },
+    {
+      "f": "Polícia penal: onde está no art. 144?",
+      "v": "No inciso VI, incluído pela EC 104/2019."
+    },
+    {
+      "f": "EC 142/2026: data de promulgação",
+      "v": "3 de dezembro de 2026."
+    },
+    {
+      "f": "EC 142/2026: o que aconteceu com o inciso III?",
+      "v": "Foi revogado (polícia ferroviária federal)."
+    },
+    {
+      "f": "EC 142/2026: novo inciso do art. 144",
+      "v": "Inciso VII: polícias municipais."
+    },
+    {
+      "f": "Polícia Federal: exclusividade",
+      "v": "Polícia judiciária da União (art. 144, § 1º, IV)."
+    },
+    {
+      "f": "Polícia Federal: atribuições em portos e fronteiras",
+      "v": "Polícia marítima, aeroportuária e de fronteiras (art. 144, § 1º, III)."
+    },
+    {
+      "f": "PRF: função",
+      "v": "Policiamento ostensivo das rodovias, ferrovias e hidrovias federais (art. 144, § 2º, redação da EC 142/2026)."
+    },
+    {
+      "f": "Sociedade de economia mista federal: Banco do Brasil",
+      "v": "Crime contra ela é da Justiça estadual (Súmula 42/STJ), e não da PF."
+    },
+    {
+      "f": "Polícias civis: quem dirige?",
+      "v": "Delegados de polícia de carreira (art. 144, § 4º)."
+    },
+    {
+      "f": "Polícia civil: crimes militares",
+      "v": "Não apura, porque a apuração exclui as infrações militares."
+    },
+    {
+      "f": "Polícia militar: função",
+      "v": "Polícia ostensiva e preservação da ordem pública (art. 144, § 5º)."
+    },
+    {
+      "f": "Bombeiros militares: função",
+      "v": "Além das atribuições da lei, executam atividades de defesa civil."
+    },
+    {
+      "f": "Subordinação das PMs e polícias civis",
+      "v": "Aos Governadores (art. 144, § 6º)."
+    },
+    {
+      "f": "Indiciamento: quem pratica?",
+      "v": "Ato privativo do delegado de polícia, fundamentado (Lei 12.830/2013)."
+    },
+    {
+      "f": "Greve dos policiais civis",
+      "v": "Vedada (Tema 541)."
+    },
+    {
+      "f": "Guarda municipal: patrulhamento ostensivo",
+      "v": "Admitido (Tema 656)."
+    },
+    {
+      "f": "Guarda municipal: investigação criminal",
+      "v": "Não. Não tem polícia judiciária."
+    },
+    {
+      "f": "Guarda municipal: integra o Sistema de Segurança Pública?",
+      "v": "Sim (ADPF 995)."
+    },
+    {
+      "f": "Guardas e polícias municipais: controle externo",
+      "v": "Exercido pelo Ministério Público (art. 144, § 8º-B, EC 142/2026)."
+    },
+    {
+      "f": "Ouvidorias autônomas: quem deve instituir?",
+      "v": "A União, os Estados, o DF e os Municípios que constituírem guardas ou polícias municipais (§ 14, EC 142/2026)."
+    },
+    {
+      "f": "Polícias municipais: quais as características (§ 8º-A)?",
+      "v": "Natureza civil, organizadas em carreira, policiamento ostensivo e comunitário; acreditação pelo conselho estadual; vedada sobreposição com outro órgão municipal de segurança."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do estado de defesa, julgue os itens.\nI. Pode ser decretado pelo Presidente da República, ouvidos os Conselhos da República e de Defesa Nacional.\nII. Tem duração de até trinta dias, prorrogável uma vez por igual período.\nIII. O decreto é submetido ao Congresso Nacional em vinte e quatro horas.\nIV. Depende de autorização prévia do Congresso Nacional.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens III e IV estão certos.",
+        "C) Apenas o item IV está certo.",
+        "D) Estão certos os itens I, II e IV.",
+        "E) Estão certos os itens I, II e III."
+      ],
+      "gabarito": "E",
+      "comentario": "I, II e III estão certos (art. 136, caput e §§ 2º e 3º). O item IV está errado: o estado de defesa não depende de autorização prévia do Congresso, que o controla posteriormente (art. 136, §§ 4º a 6º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do estado de sítio, julgue os itens.\nI. Por comoção grave de repercussão nacional, depende de autorização prévia do Congresso.\nII. Por comoção grave, não pode ser decretado por mais de trinta dias por vez.\nIII. Por guerra ou agressão armada estrangeira, pode durar todo o tempo da guerra.\nIV. Pode ser decretado pelo Presidente sem qualquer autorização do Congresso.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, II e III.",
+        "B) Apenas os itens I e IV estão certos.",
+        "C) Apenas os itens II e IV estão certos.",
+        "D) Apenas os itens III e IV estão certos.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, II e III estão certos (art. 137 e art. 138, § 1º). O item IV está errado: o sítio exige autorização prévia do Congresso (maioria absoluta)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Durante a vigência de um estado de defesa, um executor prende alguém por crime contra o Estado e o mantém sem ordem judicial. Julgue os itens.\nI. A prisão deve ser comunicada imediatamente ao juiz competente.\nII. A prisão pode durar quinze dias sem autorização judicial.\nIII. É vedada a incomunicabilidade do preso.\nIV. A incomunicabilidade é permitida desde que autorizada pelo juiz.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 0.",
+        "E) 4."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I e III (art. 136, § 3º, I e IV). O item II está errado: sem autorização judicial, a prisão não pode ultrapassar dez dias. O item IV está errado, porque a incomunicabilidade é vedada em qualquer caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos estados de defesa e de sítio, assinale a opção correta.",
+      "alternativas": [
+        "A) No estado de defesa, a decretação depende de autorização prévia do Congresso.",
+        "B) No estado de sítio, o Congresso só toma conhecimento do decreto depois de sua execução.",
+        "C) No estado de sítio por comoção grave, o Presidente deve solicitar autorização prévia ao Congresso, decidida por maioria absoluta.",
+        "D) O estado de defesa pode ser prorrogado sucessivamente, sem limite de prazo.",
+        "E) O estado de sítio por guerra dura apenas trinta dias."
+      ],
+      "gabarito": "C",
+      "comentario": "O sítio por comoção exige autorização prévia do Congresso, decidida por maioria absoluta (art. 137, parágrafo único). As demais alternativas invertem o controle do Congresso ou os prazos previstos na Constituição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das Forças Armadas, julgue os itens.\nI. São instituições nacionais permanentes e regulares, baseadas na hierarquia e na disciplina.\nII. Podem atuar como poder moderador entre os Poderes Executivo, Legislativo e Judiciário.\nIII. Militares em serviço ativo podem sindicalizar-se e filiar-se a partidos políticos.\nIV. A GLO depende de iniciativa de um dos Poderes.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas o item II está certo.",
+        "D) Apenas os itens I e IV estão certos.",
+        "E) Estão certos os itens II, III e IV."
+      ],
+      "gabarito": "D",
+      "comentario": "I e IV estão certos (art. 142, caput; ADI 6.457). O item II está errado: a ADI 6.457 afastou o poder moderador. O item III está errado: militares são proibidos de sindicalizar-se e, em serviço ativo, de filiar-se a partidos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um soldado, punido disciplinarmente por autoridade incompetente, impetra habeas corpus. Assinale a opção correta.",
+      "alternativas": [
+        "A) Cabe habeas corpus para rever o mérito da punição.",
+        "B) Não cabe habeas corpus contra punições disciplinares militares, mas admite-se o exame da legalidade do ato.",
+        "C) Cabe habeas corpus para pleitear aumento de remuneração.",
+        "D) Cabe apenas perante o Superior Tribunal de Justiça, em qualquer hipótese.",
+        "E) Não cabe em hipótese alguma, nem para exame da legalidade."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 142, § 2º, afasta o habeas corpus quanto ao mérito da punição disciplinar militar. A jurisprudência admite o exame da legalidade, como a competência da autoridade. As demais alternativas contrariam esse ponto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do art. 144 da Constituição Federal após a EC 142/2026, assinale a opção correta.",
+      "alternativas": [
+        "A) A polícia ferroviária federal integra o rol do art. 144.",
+        "B) As polícias penais não integram o rol do art. 144.",
+        "C) As polícias municipais passaram a integrar o rol do art. 144 pela EC 142/2026.",
+        "D) A polícia rodoviária federal foi retirada do rol do art. 144.",
+        "E) As guardas municipais integram o rol como órgão de polícia judiciária."
+      ],
+      "gabarito": "C",
+      "comentario": "A EC 142/2026 revogou o inciso III (polícia ferroviária federal) e acrescentou o inciso VII (polícias municipais). A PRF permanece no rol, e as guardas não exercem polícia judiciária."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um Estado-membro pretende criar, por emenda à sua Constituição, um novo órgão de segurança pública fora do rol do art. 144. Julgue os itens.\nI. O rol do art. 144 é taxativo para os entes federados.\nII. A medida é válida, pois a emenda estadual é competência própria do estado.\nIII. As polícias penais estaduais integram o rol do art. 144.\nIV. As guardas municipais integram o Sistema de Segurança Pública.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 3.",
+        "E) nenhum."
+      ],
+      "gabarito": "D",
+      "comentario": "Estão certos os itens I, III e IV (art. 144, caput, inciso VI, e ADPF 995). O item II está errado: os entes não podem acrescentar órgãos de segurança pública ao rol do art. 144."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das polícias civis, julgue os itens.\nI. São dirigidas por delegados de polícia de carreira.\nII. Exercem a polícia judiciária e apuram infrações penais, exceto as militares.\nIII. Apuram os crimes militares cometidos por policiais militares em serviço.\nIV. Subordinam-se aos Governadores dos Estados.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, II e IV.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas os itens III e IV estão certos.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, II e IV estão certos (art. 144, §§ 4º e 6º). O item III está errado: as infrações militares são excluídas da competência da polícia civil."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Polícia Federal, julgue os itens.\nI. Exerce, com exclusividade, a polícia judiciária da União.\nII. Apura crimes contra o Banco do Brasil, por ser sociedade de economia mista federal.\nIII. Previne e reprime o tráfico de drogas e o contrabando.\nIV. Exerce as funções de polícia marítima, aeroportuária e de fronteiras.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 3.",
+        "C) 2.",
+        "D) 4.",
+        "E) 0."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I, III e IV (art. 144, § 1º, I a IV). O item II está errado: sociedade de economia mista federal não está no rol da PF, e crimes contra ela são da Justiça estadual (Súmula 42/STJ)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Polícia Rodoviária Federal, assinale a opção correta.",
+      "alternativas": [
+        "A) Faz polícia judiciária das rodovias federais.",
+        "B) Patrulha as rodovias estaduais em caráter exclusivo.",
+        "C) Foi extinta pela EC 142/2026.",
+        "D) Subordina-se aos Governadores dos Estados.",
+        "E) Exerce o policiamento ostensivo das rodovias federais, na forma da lei, e, após a EC 142/2026, também das ferrovias e hidrovias federais."
+      ],
+      "gabarito": "E",
+      "comentario": "A PRF destina-se, na forma da lei, ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais (art. 144, § 2º, redação da EC 142/2026). Não exerce polícia judiciária, não patrulha rodovias estaduais em caráter exclusivo, não foi extinta e não se subordina aos Governadores."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da greve na segurança pública, julgue os itens.\nI. É vedada aos policiais civis.\nII. É vedada aos servidores que atuem diretamente na área de segurança pública.\nIII. O Poder Público deve participar da mediação instaurada pelas entidades da categoria.\nIV. É permitida aos policiais civis desde que haja compensação de horas.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 0.",
+        "E) 3."
+      ],
+      "gabarito": "E",
+      "comentario": "Estão certos os itens I, II e III (Tema 541). O item IV está errado: a greve dos policiais civis é vedada sob qualquer forma ou modalidade, sem compensação que a torne permitida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um município mantém uma guarda municipal. Uma guarda faz patrulhamento ostensivo e prende em flagrante um assaltante. Quanto à atuação da guarda, assinale a opção correta.",
+      "alternativas": [
+        "A) Não tem polícia judiciária, sujeitando-se ao controle externo do Ministério Público; pode patrulhar e participar de flagrante.",
+        "B) Pode instaurar inquérito policial, por ser órgão de polícia judiciária.",
+        "C) Pode ser subordinada à Polícia Federal.",
+        "D) Não pode fazer qualquer patrulhamento nas vias públicas.",
+        "E) Só pode atuar com autorização da Polícia Militar."
+      ],
+      "gabarito": "A",
+      "comentario": "A guarda não exerce polícia judiciária e se sujeita ao controle externo do MP (art. 144, § 8º-B, EC 142/2026). O patrulhamento ostensivo e comunitário é admitido (Tema 656/STF), e a prisão em flagrante pode ser feita por qualquer pessoa (art. 301 do CPP). As demais alternativas atribuem à guarda poderes que ela não tem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das guardas municipais, julgue os itens.\nI. Integram o Sistema de Segurança Pública.\nII. Podem fazer policiamento ostensivo e comunitário.\nIII. Exercem polícia judiciária.\nIV. Estão sujeitas ao controle externo do Ministério Público.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 3.",
+        "E) 0."
+      ],
+      "gabarito": "D",
+      "comentario": "Estão certos os itens I, II e IV (ADPF 995; Tema 656; art. 144, § 8º-B). O item III está errado: a guarda é excluída de qualquer atividade de polícia judiciária."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das polícias militares, bombeiros e polícias penais, assinale a opção correta.",
+      "alternativas": [
+        "A) A polícia militar exerce polícia judiciária e apura infrações penais comuns.",
+        "B) As polícias penais estão fora do art. 144, por terem sido criadas por lei ordinária.",
+        "C) As PMs e os bombeiros militares se subordinam aos Governadores dos Estados.",
+        "D) Os bombeiros militares exercem polícia judiciária e investigam crimes.",
+        "E) A PRF se subordina aos Governadores, porque atua nas rodovias estaduais."
+      ],
+      "gabarito": "C",
+      "comentario": "As PMs, os bombeiros, as polícias civis e as penais estaduais se subordinam aos Governadores (art. 144, § 6º). A polícia militar exerce polícia ostensiva, e não judiciária; a polícia penal está no inciso VI do art. 144."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Sistema de Segurança Pública e da responsabilidade dos órgãos, julgue os itens.\nI. As corregedorias apuram a responsabilidade funcional dos profissionais de segurança pública com autonomia.\nII. A União, os Estados, o DF e os Municípios que constituírem guardas ou polícias municipais devem instituir ouvidorias dotadas de autonomia.\nIII. Pela EC 142/2026, a União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional.\nIV. A Polícia Ferroviária Federal foi mantida no rol do art. 144.",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 0.",
+        "D) 3.",
+        "E) 4."
+      ],
+      "gabarito": "D",
+      "comentario": "Estão certos os itens I, II e III (art. 144, §§ 11, 13 e 14, redação da EC 142/2026). O item IV está errado: a EC revogou o inciso III do caput, que previa a polícia ferroviária federal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das polícias municipais criadas pela EC 142/2026, assinale a opção correta.",
+      "alternativas": [
+        "A) São de natureza civil, voltadas ao policiamento ostensivo e comunitário, e ficam sujeitas ao controle externo do Ministério Público.",
+        "B) Podem ser constituídas por qualquer Município, sem nenhum requisito de capacidade financeira ou acreditação.",
+        "C) Podem exercer polícia judiciária, como as polícias civis.",
+        "D) Estão fora do rol do art. 144, por serem órgãos municipais.",
+        "E) Substituem as guardas municipais por força da emenda, e podem coexistir com órgão municipal de atribuições sobrepostas."
+      ],
+      "gabarito": "A",
+      "comentario": "As polícias municipais são de natureza civil, organizadas em carreira, para policiamento ostensivo e comunitário (art. 144, § 8º-A), e se sujeitam ao controle externo do MP (§ 8º-B). Exigem capacidade financeira, acreditação pelo conselho estadual e demais requisitos; não exercem polícia judiciária; integram o rol (inciso VII); e é vedada a coexistência de órgão municipal de segurança com atribuições sobrepostas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da Emenda Constitucional 142/2026, assinale a opção correta.",
+      "alternativas": [
+        "A) Não alterou o art. 144.",
+        "B) Revogou o inciso III do caput do art. 144 e acrescentou o inciso VII, sobre as polícias municipais.",
+        "C) Revogou o inciso VI, retirando as polícias penais do art. 144.",
+        "D) Manteve a polícia ferroviária federal como órgão do art. 144.",
+        "E) Só entra em vigor depois da edição de lei complementar."
+      ],
+      "gabarito": "B",
+      "comentario": "A EC 142/2026, promulgada em 3 de dezembro de 2026, revogou o inciso III do caput do art. 144 (e o § 3º) e acrescentou o inciso VII (polícias municipais). Entrou em vigor na data da publicação (art. 6º) e não depende de lei complementar para isso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da subordinação das forças de segurança, julgue os itens.\nI. As PMs se subordinam aos Governadores dos Estados.\nII. A polícia civil se subordina ao Ministério Público.\nIII. Os bombeiros militares se subordinam aos Governadores dos Estados.\nIV. A PRF se subordina aos Governadores dos Estados.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e IV estão certos.",
+        "D) Estão certos os itens I, II e III.",
+        "E) Estão certos todos os itens."
+      ],
+      "gabarito": "A",
+      "comentario": "I e III estão certos (art. 144, § 6º). O item II está errado: o controle externo do MP não é subordinação, e a polícia civil se subordina ao Governador. O item IV está errado: a PRF é órgão federal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das atribuições de polícia, julgue os itens.\nI. A PM exerce polícia ostensiva e a preservação da ordem pública.\nII. A polícia civil exerce polícia judiciária.\nIII. A PF exerce, com exclusividade, a polícia judiciária da União.\nIV. A PM exerce polícia judiciária.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 3.",
+        "C) 2.",
+        "D) 4.",
+        "E) 0."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I, II e III (art. 144, §§ 1º, 4º e 5º). O item IV está errado: a polícia militar exerce polícia ostensiva, e não judiciária."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da atividade de investigação criminal, assinale a opção correta.",
+      "alternativas": [
+        "A) A investigação criminal é atividade exclusiva do Ministério Público.",
+        "B) O indiciamento é ato privativo do juiz de direito.",
+        "C) O indiciamento é ato privativo do delegado de polícia, por decisão fundamentada (Lei 12.830/2013).",
+        "D) A investigação criminal é atividade não essencial ao Estado.",
+        "E) O indiciamento é competência da Defensoria Pública."
+      ],
+      "gabarito": "C",
+      "comentario": "A Lei 12.830/2013 atribui ao delegado a investigação criminal, de natureza jurídica, essencial e exclusiva de Estado, e o indiciamento é ato privativo do delegado, por decisão fundamentada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do estado de sítio por comoção grave, assinale a opção correta.",
+      "alternativas": [
+        "A) O prazo é de sessenta dias por vez, sem possibilidade de prorrogação.",
+        "B) A prorrogação pode ser feita sem limite de tempo.",
+        "C) As medidas do art. 139 podem incluir a busca e apreensão em domicílio.",
+        "D) A Constituição pode ser emendada durante a sua vigência.",
+        "E) A prisão pode durar por tempo indeterminado, sem comunicação ao juiz."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 139, V, prevê a busca e apreensão em domicílio entre as medidas possíveis no estado de sítio decretado por comoção grave ou ineficácia do estado de defesa. A Constituição não pode ser emendada na vigência de estado de sítio (art. 60, § 1º), o prazo é de até trinta dias por vez, e a prisão não pode ser mantida por tempo indeterminado, sem comunicação ao juiz."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "Art. 136",
+      "x": "Art. 136. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.\n§ 1º O decreto que instituir o estado de defesa determinará o tempo de sua duração, especificará as áreas a serem abrangidas e indicará, nos termos e limites da lei, as medidas coercitivas a vigorarem, dentre as seguintes:\nI - restrições aos direitos de:\na) reunião, ainda que exercida no seio das associações;\nb) sigilo de correspondência;\nc) sigilo de comunicação telegráfica e telefônica;\nII - ocupação e uso temporário de bens e serviços públicos, na hipótese de calamidade pública, respondendo a União pelos danos e custos decorrentes.\n§ 2º O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação.\n§ 3º Na vigência do estado de defesa:\nI - a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;\nII - a comunicação será acompanhada de declaração, pela autoridade, do estado físico e mental do detido no momento de sua autuação;\nIII - a prisão ou detenção de qualquer pessoa não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário;\nIV - é vedada a incomunicabilidade do preso.\n§ 4º Decretado o estado de defesa ou sua prorrogação, o Presidente da República, dentro de vinte e quatro horas, submeterá o ato com a respectiva justificação ao Congresso Nacional, que decidirá por maioria absoluta.\n§ 5º Se o Congresso Nacional estiver em recesso, será convocado, extraordinariamente, no prazo de cinco dias.\n§ 6º O Congresso Nacional apreciará o decreto dentro de dez dias contados de seu recebimento, devendo continuar funcionando enquanto vigorar o estado de defesa.\n§ 7º Rejeitado o decreto, cessa imediatamente o estado de defesa."
+    },
+    {
+      "a": "Art. 137",
+      "x": "Art. 137. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:\nI - comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa;\nII - declaração de estado de guerra ou resposta a agressão armada estrangeira.\nParágrafo único. O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido, devendo o Congresso Nacional decidir por maioria absoluta."
+    },
+    {
+      "a": "Art. 138",
+      "x": "Art. 138. O decreto do estado de sítio indicará sua duração, as normas necessárias a sua execução e as garantias constitucionais que ficarão suspensas, e, depois de publicado, o Presidente da República designará o executor das medidas específicas e as áreas abrangidas.\n§ 1º O estado de sítio, no caso do art. 137, I, não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior; no do inciso II, poderá ser decretado por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.\n§ 2º Solicitada autorização para decretar o estado de sítio durante o recesso parlamentar, o Presidente do Senado Federal, de imediato, convocará extraordinariamente o Congresso Nacional para se reunir dentro de cinco dias, a fim de apreciar o ato.\n§ 3º O Congresso Nacional permanecerá em funcionamento até o término das medidas coercitivas."
+    },
+    {
+      "a": "Art. 139",
+      "x": "Art. 139. Na vigência do estado de sítio decretado com fundamento no art. 137, I, só poderão ser tomadas contra as pessoas as seguintes medidas:\nI - obrigação de permanência em localidade determinada;\nII - detenção em edifício não destinado a acusados ou condenados por crimes comuns;\nIII - restrições relativas à inviolabilidade da correspondência, ao sigilo das comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão, na forma da lei;\nIV - suspensão da liberdade de reunião;\nV - busca e apreensão em domicílio;\nVI - intervenção nas empresas de serviços públicos;\nVII - requisição de bens.\nParágrafo único. Não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa."
+    },
+    {
+      "a": "Art. 140",
+      "x": "Art. 140. A Mesa do Congresso Nacional, ouvidos os líderes partidários, designará Comissão composta de cinco de seus membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio."
+    },
+    {
+      "a": "Art. 141",
+      "x": "Art. 141. Cessado o estado de defesa ou o estado de sítio, cessarão também seus efeitos, sem prejuízo da responsabilidade pelos ilícitos cometidos por seus executores ou agentes.\nParágrafo único. Logo que cesse o estado de defesa ou o estado de sítio, as medidas aplicadas em sua vigência serão relatadas pelo Presidente da República, em mensagem ao Congresso Nacional, com especificação e justificação das providências adotadas, com relação nominal dos atingidos e indicação das restrições aplicadas."
+    },
+    {
+      "a": "Art. 142",
+      "x": "Art. 142. As Forças Armadas, constituídas pela Marinha, pelo Exército e pela Aeronáutica, são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República, e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.\n§ 1º Lei complementar estabelecerá as normas gerais a serem adotadas na organização, no preparo e no emprego das Forças Armadas.\n§ 2º Não caberá habeas corpus em relação a punições disciplinares militares.\n§ 3º Os membros das Forças Armadas são denominados militares, aplicando-se-lhes, além das que vierem a ser fixadas em lei, as seguintes disposições:\nI - as patentes, com prerrogativas, direitos e deveres a elas inerentes, são conferidas pelo Presidente da República e asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos e postos militares e, juntamente com os demais membros, o uso dos uniformes das Forças Armadas;\nII - o militar em atividade que tomar posse em cargo ou emprego público civil permanente, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea \"c\", será transferido para a reserva, nos termos da lei;\nIII - o militar da ativa que, de acordo com a lei, tomar posse em cargo, emprego ou função pública civil temporária, não eletiva, ainda que da administração indireta, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea \"c\", ficará agregado ao respectivo quadro e somente poderá, enquanto permanecer nessa situação, ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a reserva, sendo depois de dois anos de afastamento, contínuos ou não, transferido para a reserva, nos termos da lei;\nIV - ao militar são proibidas a sindicalização e a greve;\nV - o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos;\nVI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão de tribunal militar de caráter permanente, em tempo de paz, ou de tribunal especial, em tempo de guerra;\nVII - o oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso anterior;\nVIII - aplica-se aos militares o disposto no art. 7º, incisos VIII, XII, XVII, XVIII, XIX e XXV, e no art. 37, incisos XI, XIII, XIV e XV, bem como, na forma da lei e com prevalência da atividade militar, no art. 37, inciso XVI, alínea \"c\";\nIX - aplica-se aos militares e a seus pensionistas o disposto no art. 40, §§ 7º e 8º;\nX - a lei disporá sobre o ingresso nas Forças Armadas, os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade, os direitos, os deveres, a remuneração, as prerrogativas e outras situações especiais dos militares, consideradas as peculiaridades de suas atividades, inclusive aquelas cumpridas por força de compromissos internacionais e de guerra."
+    },
+    {
+      "a": "Art. 143",
+      "x": "Art. 143. O serviço militar é obrigatório nos termos da lei.\n§ 1º Às Forças Armadas compete, na forma da lei, atribuir serviço alternativo aos que, em tempo de paz, após alistados, alegarem imperativo de consciência, entendendo-se como tal o decorrente de crença religiosa e de convicção filosófica ou política, para se eximirem de atividades de caráter essencialmente militar.\n§ 2º As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, a outros encargos que a lei lhes atribuir."
+    },
+    {
+      "a": "Art. 144",
+      "x": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos:\nI - polícia federal;\nII - polícia rodoviária federal;\nIV - polícias civis;\nV - polícias militares e corpos de bombeiros militares.\nVI - polícias penais federal, estaduais e distrital.\nVII - polícias municipais.\n§ 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a:\nI - apurar infrações penais:\na) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição;\nb) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público;\nII - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;\nIII - exercer as funções de polícia marítima, aeroportuária e de fronteiras;\nIV - exercer, com exclusividade, as funções de polícia judiciária da União.\n§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.\n§ 2º-A O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para:\nI - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar;\nII - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores;\nIII - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre.\n§ 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.\n§ 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\n§ 5º-A Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei.\n§ 5º-B Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas.\n§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.\n§ 7º A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades.\n§ 8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.\n§ 8º-A Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte:\nI - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal;\nII - para a criação da polícia municipal, são elegíveis os Municípios que:\na) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação;\nb) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal;\nc) realizem a formação de acordo com os parâmetros nacionais básicos;\nd) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário;\nIII - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas.\n§ 8º-B As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público.\n§ 9º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39.\n§ 10. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas:\nI - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e\nII - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.\n§ 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei.\n§ 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere:\nI - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e\nII - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional.\n§ 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão.\n§ 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei.\n§ 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública:\nI - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente;\nII - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão;\nIII - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave."
+    },
+    {
+      "a": "Art. 144-A",
+      "x": "Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes:\nI - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei;\nII - interoperabilidade de sistemas;\nIII - compartilhamento de informações;\nIV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei.\n§ 1º Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação.\n§ 2º A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo:\nI - as diretrizes de planejamento pactuado e de atuação descentralizada;\nII - o registro simplificado de infrações de menor potencial ofensivo;\nIII - as regras para aquisição de material de natureza militar;\nIV - o regime jurídico especial para:\na) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade;\nb) a regulação, a contratação e o desenvolvimento de tecnologias avançadas;\nc) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares.\n§ 3º A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei.\n§ 4º É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública.\n§ 5º Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei."
+    },
+    {
+      "a": "Art. 144-B",
+      "x": "Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição:\nI - alocar e transferir presos por critérios técnicos e legais;\nII - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal;\nIII - executar o regime disciplinar interno e aplicar sanções administrativas;\nIV - organizar visitas e o atendimento jurídico e escolar;\nV - operar tecnologias de segurança."
+    },
+    {
+      "a": "Art. 5º, XLVI-A",
+      "x": "XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre:\na) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado;\nb) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade;\nc) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária;\nd) a imposição de medidas cautelares de natureza patrimonial;\ne) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica;\nf) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes;\ng) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares;"
+    },
+    {
+      "a": "Art. 5º, LXXX e LXXXI",
+      "x": "LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei;\nLXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito."
+    },
+    {
+      "a": "Art. 15, III-A",
+      "x": "III-A - prisão provisória, durante o período de recolhimento;"
+    },
+    {
+      "a": "Art. 22, XXII e XXXI",
+      "x": "XXII - competência da polícia federal e da polícia rodoviária federal;\nXXXI - normas gerais da atividade de inteligência."
+    },
+    {
+      "a": "Art. 23, XIII a XV",
+      "x": "XIII - prover os meios necessários à manutenção da segurança pública e da defesa social;\nXIV - instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados de caráter permanente e consultivo;\nXV - estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos de segurança pública."
+    },
+    {
+      "a": "Art. 24, XVII a XX",
+      "x": "XVII - segurança pública e defesa social;\nXVIII - forças-tarefa intergovernamentais e interinstitucionais;\nXIX - organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais;\nXX - organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo."
+    },
+    {
+      "a": "Art. 40, § 7º",
+      "x": "§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela."
+    },
+    {
+      "a": "Art. 49, V-A e X-A",
+      "x": "V-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário;\nX-A - fiscalizar e controlar a atividade de inteligência;"
+    },
+    {
+      "a": "Art. 84, XXIX",
+      "x": "XXIX - fixar a Política Nacional de Inteligência."
+    },
+    {
+      "a": "Art. 103-B, § 4º, I",
+      "x": "§ 4º Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura:\nI - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;"
+    },
+    {
+      "a": "Art. 130-A, § 2º, I",
+      "x": "§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo-lhe:\nI - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;"
+    },
+    {
+      "a": "ADCT, Art. 76, § 6º (EC 142/2026)",
+      "x": "§ 6º A desvinculação de que trata o caput deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e às receitas destinadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal."
+    },
+    {
+      "a": "ADCT, Art. 139 (EC 142/2026)",
+      "x": "Art. 139. É vedada:\nI - a imposição de quaisquer limites à execução da programação orçamentária e financeira relativa às fontes vinculadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a Lei Complementar nº 89, de 18 de fevereiro de 1997, exceto quando houver frustração na arrecadação das receitas correspondentes;\nII - a alocação orçamentária dos valores provenientes de fontes vinculadas aos fundos a que se refere o inciso I deste caput em reservas de contingência de natureza primária ou financeira; e\nIII - a transposição dos recursos dos fundos a que se refere o inciso I deste caput, inclusive equivalentes em âmbito estadual e distrital, para o Tesouro do respectivo ente federativo, ficando o saldo creditado à conta do próprio fundo ao final do exercício."
+    },
+    {
+      "a": "ADCT, Art. 140 (EC 142/2026)",
+      "x": "Art. 140. Em cada exercício, o montante equivalente a 10% (dez por cento) do superávit financeiro do Fundo Social, de que trata a Lei nº 12.351, de 22 de dezembro de 2010, apurado até 31 de dezembro do exercício anterior, será destinado aos fundos de que trata o § 11 do art. 144 da Constituição Federal na modalidade não reembolsável.\n§ 1º Aplica-se ao montante de que trata o caput deste artigo a transferência obrigatória prevista no § 12 do art. 144 da Constituição Federal.\n§ 2º O disposto no caput deste artigo entrará em vigor à proporção de 1/3 (um terço) ao ano, a partir do exercício de 2027, atingindo sua integralidade no exercício de 2029."
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "id": "es03",
+  "titulo": "Técnicas de amostragem e tamanho amostral",
+  "resumo": [
+    {
+      "titulo": "A. Conceitos de população e amostra",
+      "texto": [
+        "**População** é o conjunto de todos os elementos de interesse, com N elementos. **Amostra** é um subconjunto com n elementos. **Parâmetro** é uma medida da população (média μ, proporção p). **Estimador** é a estatística calculada na amostra para estimar o parâmetro. Um **censo** examina toda a população."
+      ],
+      "itens": [
+        "População: [[N elementos]].",
+        "Amostra: [[n elementos]], subconjunto.",
+        "Estimador: estatística [[da amostra]]."
+      ],
+      "exemplo": "Em uma pesquisa com 500 servidores de um total de 4.000, N = 4.000 e n = 500.",
+      "atencao": "Pegadinha: parâmetro é da população; estatística é da amostra. Não os misture."
+    },
+    {
+      "titulo": "B. Erro amostral e erro não amostral",
+      "texto": [
+        "O **erro amostral** existe porque se observa parte da população; ele diminui quando n aumenta. Os **erros não amostrais** (cobertura, não resposta, medição) não se corrigem apenas aumentando n, pois vêm do processo de coleta e do instrumento."
+      ],
+      "itens": [
+        "Erro amostral: [[diminui com n]].",
+        "Erro não amostral: [[não some só com mais amostra]].",
+        "Censo: sem erro amostral, mas [[pode ter erro não amostral]]."
+      ],
+      "exemplo": "Uma pesquisa com lista de contatos desatualizada tem erro de cobertura, que não diminui com uma amostra maior.",
+      "atencao": "Pegadinha: censo não elimina todo erro. Só elimina o erro amostral."
+    },
+    {
+      "titulo": "C. Amostragem aleatória simples (AAS)",
+      "texto": [
+        "Na AAS, cada subconjunto de n elementos tem a mesma probabilidade de ser escolhido. Em particular, cada elemento tem a mesma probabilidade n ÷ N. O sorteio costuma ser sem reposição. O número de amostras possíveis é C(N, n)."
+      ],
+      "itens": [
+        "Probabilidade de cada elemento: [[n ÷ N]].",
+        "Sem reposição: [[não repete]] o elemento.",
+        "Número de amostras: [[C(N, n)]]."
+      ],
+      "exemplo": "Para sortear 3 de 10 sem reposição, há C(10, 3) = 120 amostras possíveis.",
+      "atencao": "Pegadinha: AAS não exige estratos. A exigência é a igualdade de chances."
+    },
+    {
+      "titulo": "D. Amostragem sistemática",
+      "texto": [
+        "Na sistemática, calcula-se o intervalo k = N ÷ n (arredondado para baixo, quando não é exato), sorteia-se um início entre 1 e k e seleciona-se a cada k elementos. É simples e barata, mas pode gerar viés se a lista tiver periodicidade que coincida com k."
+      ],
+      "itens": [
+        "Intervalo: k = [[N ÷ n]].",
+        "Início: sorteado entre [[1 e k]].",
+        "Risco: [[periodicidade]] da lista."
+      ],
+      "exemplo": "Com N = 1.200 e n = 80, k = 15. Com início em 7, os selecionados são 7, 22, 37, 52, 67, ...",
+      "atencao": "Pegadinha: a sistemática é probabilística quando o início é sorteado. Sem sorteio, ela perde essa propriedade."
+    },
+    {
+      "titulo": "E. Amostragem estratificada",
+      "texto": [
+        "Divide-se a população em **estratos** internamente homogêneos e heterogêneos entre si, e sorteia-se dentro de cada estrato (em geral por AAS). Na alocação **proporcional**, n_h = n × N_h ÷ N. A estratificação reduz o erro quando os estratos são bem escolhidos."
+      ],
+      "itens": [
+        "Estratos: [[homogêneos dentro]], heterogêneos entre si.",
+        "Alocação proporcional: n_h = [[n·N_h ÷ N]].",
+        "Dentro do estrato: [[sorteio aleatório]]."
+      ],
+      "exemplo": "Com N = 2.000, estrato A com 1.200 e n = 100, a amostra do estrato A é 100 × 1.200 ÷ 2.000 = 60.",
+      "atencao": "Pegadinha: estratificada sorteia elementos dentro de todos os estratos. Não sorteia estratos inteiros."
+    },
+    {
+      "titulo": "F. Amostragem por conglomerados",
+      "texto": [
+        "Divide-se a população em **conglomerados** (grupos naturais, como escolas, quadras ou municípios), sorteiam-se alguns conglomerados e observam-se os elementos deles (em um estágio) ou sorteiam-se elementos dentro deles (em dois estágios). É útil quando a população está agrupada e o custo de deslocamento é alto. Em geral tem mais erro que a AAS de mesmo n, porque os elementos de um grupo tendem a ser parecidos."
+      ],
+      "itens": [
+        "Conglomerados: [[grupos naturais]] sorteados.",
+        "Vantagem: [[custo]] de deslocamento menor.",
+        "Desvantagem típica: [[mais erro]] que a AAS de mesmo n."
+      ],
+      "exemplo": "Pesquisa com alunos de 40 escolas sorteadas e todos os alunos dessas escolas entrevistados é amostragem por conglomerados em um estágio.",
+      "atencao": "Pegadinha: nos conglomerados, os grupos devem ser heterogêneos internamente, e a estratificada exige o contrário."
+    },
+    {
+      "titulo": "G. Tamanho amostral para proporção e média",
+      "texto": [
+        "Para estimar uma **proporção** com confiança de 95% (z = 1,96) e erro E, use n0 = z²·p·(1 - p) ÷ E². Com p = 0,5, o produto é máximo e a estimativa é conservadora. Para uma **média**, n = (z·σ ÷ E)². Em população finita, corrige-se com n = n0 ÷ (1 + (n0 - 1) ÷ N). Arredonde sempre para cima."
+      ],
+      "itens": [
+        "Proporção: n0 = [[z²·p·q ÷ E²]].",
+        "Média: n = [[(z·σ ÷ E)²]].",
+        "Correção de população finita: [[n0 ÷ (1 + (n0 - 1) ÷ N)]]."
+      ],
+      "exemplo": "Com z = 1,96, p = q = 0,5 e E = 5%: n0 = 384,16, portanto 385. Com N = 2.000, n = 322,4, arredondado para 323.",
+      "atencao": "Pegadinha: p = 0,5 dá a amostra máxima. Com p menor, a amostra exigida é menor."
+    },
+    {
+      "titulo": "H. Pegadinhas do Cebraspe",
+      "texto": [
+        "A questão costuma trocar o tipo de amostragem, confundir estratos com conglomerados, ou esquecer o arredondamento para cima. Também é comum afirmar que uma amostra maior elimina viés de seleção. Ela só reduz o erro amostral."
+      ],
+      "itens": [
+        "Estratos: sorteio [[dentro]] de cada estrato.",
+        "Conglomerados: sorteio de [[grupos]].",
+        "Amostra maior: reduz [[o erro amostral]], não o viés."
+      ],
+      "exemplo": "Estratificar uma pesquisa de renda por bairro e sortear 20 domicílios em cada bairro é estratificada, e não conglomerados.",
+      "atencao": "Pegadinha: 'estratos' e 'conglomerados' são dois conceitos opostos de homogeneidade."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "População × amostra",
+      "cor": "azul",
+      "linhas": [
+        "População: N, parâmetro (μ, p)",
+        "Amostra: n, estimador (x̄, p̂)",
+        "Censo: toda a população"
+      ],
+      "caiEmProva": "Parâmetro é da população; estatística é da amostra."
+    },
+    {
+      "titulo": "AAS",
+      "cor": "verde",
+      "linhas": [
+        "Mesma chance para cada amostra",
+        "Chance de cada elemento: n ÷ N",
+        "Número de amostras: C(N, n)"
+      ],
+      "caiEmProva": "AAS não exige estratos."
+    },
+    {
+      "titulo": "Sistemática",
+      "cor": "vermelho",
+      "linhas": [
+        "k = N ÷ n",
+        "Início sorteado entre 1 e k",
+        "Seleção a cada k elementos",
+        "Risco: periodicidade"
+      ],
+      "caiEmProva": "Cálculo de k e dos selecionados."
+    },
+    {
+      "titulo": "Estratificada",
+      "cor": "roxo",
+      "linhas": [
+        "Estratos homogêneos dentro",
+        "Heterogêneos entre si",
+        "n_h = n·N_h ÷ N",
+        "Sorteio dentro de cada estrato"
+      ],
+      "caiEmProva": "Alocação proporcional de amostra."
+    },
+    {
+      "titulo": "Conglomerados",
+      "cor": "laranja",
+      "linhas": [
+        "Sorteiam-se grupos naturais",
+        "Grupos heterogêneos internamente",
+        "Menor custo de deslocamento",
+        "Em geral, mais erro que a AAS"
+      ],
+      "caiEmProva": "Diferença para estratificada."
+    },
+    {
+      "titulo": "Tamanho para proporção",
+      "cor": "azul",
+      "linhas": [
+        "n0 = z²·p·q ÷ E²",
+        "z = 1,96 para 95%",
+        "p = q = 0,5 é o caso conservador",
+        "Arredonde para cima"
+      ],
+      "caiEmProva": "Cálculo de n0 com E e z dados."
+    },
+    {
+      "titulo": "Tamanho para média",
+      "cor": "verde",
+      "linhas": [
+        "n = (z·σ ÷ E)²",
+        "Arredonde para cima",
+        "E menor: n maior"
+      ],
+      "caiEmProva": "Cálculo de n com σ e E."
+    },
+    {
+      "titulo": "Erros",
+      "cor": "vermelho",
+      "linhas": [
+        "Amostral: diminui com n",
+        "Não amostral: cobertura, resposta, medição",
+        "Censo: sem erro amostral"
+      ],
+      "caiEmProva": "Maior amostra não corrige erro de cobertura."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Diferença entre população e amostra; parâmetro e estimador",
+      "banca": "Cebraspe",
+      "como": "Cobra o vocabulário correto e afirmações sobre quem é parâmetro. Pegadinha: chamar de parâmetro uma estatística da amostra."
+    },
+    {
+      "ponto": "Erro amostral × erro não amostral",
+      "banca": "Cebraspe",
+      "como": "Afirmações sobre o efeito de aumentar n. Pegadinha: dizer que amostra maior elimina viés de cobertura."
+    },
+    {
+      "ponto": "Amostragem aleatória simples",
+      "banca": "Cebraspe",
+      "como": "Igualdade de chances e número de amostras possíveis. Pegadinha: exigir estratos ou afirmar que a AAS sempre é mais barata."
+    },
+    {
+      "ponto": "Intervalo da sistemática",
+      "banca": "Cebraspe",
+      "como": "Cálculo de k = N ÷ n e dos elementos selecionados. Pegadinha: usar n ÷ N no lugar de N ÷ n."
+    },
+    {
+      "ponto": "Sistemática e periodicidade da lista",
+      "banca": "Cebraspe",
+      "como": "Risco de viés quando a lista é periódica. Pegadinha: afirmar que a sistemática nunca tem viés."
+    },
+    {
+      "ponto": "Estratificada: estratos homogêneos internamente",
+      "banca": "Cebraspe",
+      "como": "Distinguir os critérios de estratos e de conglomerados. Pegadinha: exigir homogeneidade entre estratos."
+    },
+    {
+      "ponto": "Alocação proporcional em estratificada",
+      "banca": "Cebraspe",
+      "como": "Cálculo de n_h = n·N_h ÷ N. Pegadinha: alocar amostras iguais em todos os estratos quando a questão pede proporcional."
+    },
+    {
+      "ponto": "Conglomerados: grupos naturais e custo",
+      "banca": "Cebraspe",
+      "como": "Vantagem de custo e desvantagem de precisão. Pegadinha: dizer que conglomerados sempre são mais precisos."
+    },
+    {
+      "ponto": "Tamanho amostral para proporção",
+      "banca": "Cebraspe",
+      "como": "Cálculo de n0 = z²pq ÷ E² e arredondamento. Pegadinha: usar p diferente de 0,5 sem dizer."
+    },
+    {
+      "ponto": "Tamanho amostral para média",
+      "banca": "Cebraspe",
+      "como": "Cálculo de n = (z·σ ÷ E)². Pegadinha: usar σ² no lugar de σ."
+    },
+    {
+      "ponto": "Correção para população finita",
+      "banca": "Cebraspe",
+      "como": "Cálculo de n com N conhecido. Pegadinha: aplicar a correção a populações infinitas."
+    },
+    {
+      "ponto": "Efeito de z e de E no tamanho da amostra",
+      "banca": "Cebraspe",
+      "como": "Aumentar a confiança aumenta n; aumentar o erro admissível reduz n. Pegadinha: inverter o sentido."
+    },
+    {
+      "ponto": "Estimadores e estimativas",
+      "banca": "Cebraspe",
+      "como": "Diferença entre estimador (regra) e estimativa (valor observado). Pegadinha: confundir os dois."
+    },
+    {
+      "ponto": "Censo e erro de medição",
+      "banca": "Cebraspe",
+      "como": "O censo elimina o erro amostral, mas não o erro não amostral. Pegadinha: afirmar que o censo não tem erro."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Parâmetro",
+      "v": "Medida da população (μ, p, σ)."
+    },
+    {
+      "f": "Estatística ou estimador",
+      "v": "Medida calculada na amostra."
+    },
+    {
+      "f": "Censo",
+      "v": "Pesquisa de toda a população."
+    },
+    {
+      "f": "AAS: chance de cada elemento",
+      "v": "n ÷ N."
+    },
+    {
+      "f": "AAS: número de amostras de n de N",
+      "v": "C(N, n)."
+    },
+    {
+      "f": "AAS: o que a define",
+      "v": "Cada amostra de mesmo tamanho tem a mesma chance."
+    },
+    {
+      "f": "Sistemática: intervalo",
+      "v": "k = N ÷ n."
+    },
+    {
+      "f": "Sistemática: início",
+      "v": "Sorteado entre 1 e k."
+    },
+    {
+      "f": "Sistemática: risco",
+      "v": "Periodicidade da lista coincidir com k."
+    },
+    {
+      "f": "Estratificada: estratos",
+      "v": "Homogêneos internamente e heterogêneos entre si."
+    },
+    {
+      "f": "Estratificada: alocação proporcional",
+      "v": "n_h = n·N_h ÷ N."
+    },
+    {
+      "f": "Estratificada: sorteio",
+      "v": "Dentro de cada estrato (elementos, não estratos inteiros)."
+    },
+    {
+      "f": "Conglomerados: o que se sorteia",
+      "v": "Grupos naturais."
+    },
+    {
+      "f": "Conglomerados: grupos internamente",
+      "v": "Heterogêneos."
+    },
+    {
+      "f": "Conglomerados: vantagem típica",
+      "v": "Menor custo de deslocamento."
+    },
+    {
+      "f": "Conglomerados: desvantagem típica",
+      "v": "Em geral, mais erro que a AAS de mesmo n."
+    },
+    {
+      "f": "Erro amostral",
+      "v": "Diminui quando n aumenta."
+    },
+    {
+      "f": "Erro não amostral",
+      "v": "Não some só aumentando n: cobertura, não resposta, medição."
+    },
+    {
+      "f": "Tamanho para proporção",
+      "v": "n0 = z²·p·q ÷ E²."
+    },
+    {
+      "f": "z para 95% de confiança",
+      "v": "1,96."
+    },
+    {
+      "f": "Valor conservador de p",
+      "v": "0,5 (maximiza p·q)."
+    },
+    {
+      "f": "n0 para z = 1,96, p = 0,5, E = 5%",
+      "v": "384,16, arredonde para 385."
+    },
+    {
+      "f": "Tamanho para média",
+      "v": "n = (z·σ ÷ E)²."
+    },
+    {
+      "f": "n para σ = 10 e E = 2, z = 1,96",
+      "v": "96,04, arredonde para 97."
+    },
+    {
+      "f": "Correção de população finita",
+      "v": "n = n0 ÷ (1 + (n0 - 1) ÷ N)."
+    },
+    {
+      "f": "Arredondamento do tamanho amostral",
+      "v": "Sempre para cima."
+    },
+    {
+      "f": "E menor, n",
+      "v": "Maior (n é inversamente proporcional ao quadrado de E)."
+    },
+    {
+      "f": "p menor que 0,5, n",
+      "v": "Menor."
+    },
+    {
+      "f": "Dobrar E, n",
+      "v": "Cai para um quarto, não pela metade."
+    },
+    {
+      "f": "Confiança maior (z maior)",
+      "v": "n maior."
+    },
+    {
+      "f": "Pegadinha: amostra maior elimina viés?",
+      "v": "Não. Reduz o erro amostral."
+    },
+    {
+      "f": "Amostra de 3 em 10 sem reposição",
+      "v": "C(10, 3) = 120 amostras possíveis."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma população tem N = 1.000 e um pesquisador quer amostra sistemática de n = 50. Considere os itens a seguir. I) o intervalo k é 20. II) se o início for 7, os selecionados são 7, 27, 47, .... III) a sistemática é adequada mesmo se a lista tiver periodicidade igual a k. IV) o intervalo k é 25. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "k = 1.000 ÷ 50 = 20. Com início 7, a sequência é 7, 27, 47. Periodicidade igual a k causa viés. k = 25 é falso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma população de 2.000 é dividida em dois estratos: 1.200 e 800. Uma amostra de 100 é proporcional. Considere os itens a seguir. I) o estrato de 1.200 recebe 60. II) o estrato de 800 recebe 40. III) a estratificada sorteia estratos inteiros e examina todos os seus elementos. IV) dentro de cada estrato, o sorteio é aleatório. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "n_1 = 100 × 1.200 ÷ 2.000 = 60; n_2 = 40. Na estratificada, sorteia-se dentro de cada estrato, e não estratos inteiros."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere afirmações sobre tipos de amostragem, com os itens a seguir. I) na amostragem por conglomerados, os grupos sorteados devem ser heterogêneos internamente. II) a estratificada é o sorteio de grupos naturais. III) conglomerados costumam ter mais precisão que a AAS de mesmo n. IV) a sistemática é a amostragem por estratos. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "Conglomerados são grupos heterogêneos internamente. Estratificada não sorteia grupos naturais. Conglomerados costumam ter mais erro. Sistemática não é por estratos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma pesquisa estima uma proporção com z = 1,96 e E = 3%, e p = q = 0,5. Considere os itens a seguir. I) n0 é 1.067,1 e a amostra mínima é 1.068. II) n0 é 384,16 com E = 3%. III) o tamanho aumenta se p = 0,1. IV) usar p = q = 0,5 gera a menor amostra. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "n0 = 3,8416 × 0,25 ÷ 0,0009 = 1.067,1, arredondado para 1.068. 384,16 é para E = 5%. Com p = 0,1, n é menor. p = 0,5 é o caso de maior n."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Para estimar uma proporção, com z = 1,96, p = q = 0,5 e E = 5%, considere os itens a seguir. I) n0 é 384,16. II) a amostra mínima é 385. III) com N = 2.000, n = 323. IV) com E = 2%, n0 é 1.201. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "n0 = 384,16. Arredondado para cima, 385. Com N = 2.000, n = 384,16 ÷ 1,19158 = 322,4, arredondado para 323. Com E = 2%, n0 = 2.401."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o estimador da média com σ = 10, z = 1,96 e E = 2. Considere os itens a seguir. I) n = 96,04, arredondado para 97. II) z = 1,96 corresponde a 95% de confiança. III) com E = 5, n = 16. IV) com E = 5, n = 15. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "n = (1,96·10 ÷ 2)² = 96,04, arredondado para 97. Com E = 5, n = (3,92)² = 15,37, arredondado para cima: 16."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em amostragem aleatória simples sem reposição, considere os itens a seguir. I) cada amostra possível de mesmo tamanho tem a mesma probabilidade. II) o número de amostras de 3 de 10 é 120. III) a AAS exige a divisão da população em estratos. IV) a AAS sorteia sempre grupos naturais. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Na AAS todas as amostras de mesmo tamanho têm a mesma chance. C(10,3) = 120. A AAS não exige estratos nem grupos naturais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma população de 1.200 é sistematicamente amostrada com n = 80. Considere os itens a seguir. I) k = 15. II) k = 12. III) se o início for sorteado entre 1 e 15, a amostragem é probabilística. IV) a sistemática é sempre viesada. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "k = 1.200 ÷ 80 = 15. Com k = 12 seria 100 elementos. Com início sorteado, a amostra é probabilística. Sistemática não é sempre viesada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma pesquisa com 3.000 pessoas divide-se em dois estratos de 1.800 e 1.200. A amostra total é 150. Considere os itens a seguir. I) a alocação proporcional dá 90 ao primeiro estrato. II) a alocação proporcional dá 60 ao segundo estrato. III) a alocação ótima é sempre proporcional. IV) a alocação proporcional dá 75 a cada estrato. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "n_1 = 150 × 1.800 ÷ 3.000 = 90; n_2 = 60. A alocação ótima nem sempre é proporcional. Alocação igual daria 75, mas não é proporcional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a relação entre n e as variáveis do dimensionamento, com os itens a seguir. I) aumentar a confiança (z maior) aumenta n. II) aumentar o erro admissível E aumenta n. III) dobrar E reduz n a um quarto. IV) reduzir p de 0,5 para 0,1 reduz n. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "n é proporcional a z² e inversamente a E². Dobrar E divide n por 4. Com p menor, p·q diminui e n diminui."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere afirmações sobre erros em pesquisas por amostragem, com os itens a seguir. I) o erro amostral diminui quando n aumenta. II) o censo não tem erro amostral. III) uma amostra maior elimina erro de cobertura. IV) um censo está livre de erros não amostrais. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Erro amostral cai com n. Censo não tem erro amostral. Erro de cobertura não se corrige com amostra maior. Censo pode ter erro não amostral."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere afirmações sobre população, amostra e estimadores, com os itens a seguir. I) o parâmetro é uma medida da população. II) a estatística é calculada na amostra. III) o estimador é a estimativa observada. IV) a média amostral é um parâmetro. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Parâmetro é da população e a estatística é da amostra. O estimador é a regra; a estimativa é o valor observado. A média amostral é estatística."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma amostra sistemática de N = 500 com n = 25 terá intervalo k igual a:",
+      "alternativas": [
+        "A) 20",
+        "B) 25",
+        "C) 15",
+        "D) 5",
+        "E) 50"
+      ],
+      "gabarito": "A",
+      "comentario": "k = N ÷ n = 500 ÷ 25 = 20."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com z = 1,96, σ = 12 e E = 3, o tamanho amostral para a média é:",
+      "alternativas": [
+        "A) 40",
+        "B) 62",
+        "C) 61",
+        "D) 80",
+        "E) 100"
+      ],
+      "gabarito": "B",
+      "comentario": "n = (1,96 × 12 ÷ 3)² = (7,84)² = 61,47, arredondado para cima: 62."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Estratos com 300 e 700 elementos, amostra de 100. A amostra no primeiro estrato é:",
+      "alternativas": [
+        "A) 30",
+        "B) 70",
+        "C) 10",
+        "D) 300",
+        "E) 50"
+      ],
+      "gabarito": "A",
+      "comentario": "Alocação proporcional: 100 × 300 ÷ 1.000 = 30."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com z = 1,96, E = 3% e p = q = 0,5, a amostra mínima em população infinita é:",
+      "alternativas": [
+        "A) 385",
+        "B) 1.068",
+        "C) 1.100",
+        "D) 2.401",
+        "E) 1.000"
+      ],
+      "gabarito": "B",
+      "comentario": "n0 = 3,8416 × 0,25 ÷ 0,0009 = 1.067,1, arredondado para cima: 1.068."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre amostragem aleatória simples, assinale a opção correta.",
+      "alternativas": [
+        "A) Cada elemento tem a mesma probabilidade de seleção.",
+        "B) O intervalo é k = n ÷ N.",
+        "C) Os estratos devem ser sorteados e os elementos não.",
+        "D) Amostragem por conglomerados é sempre mais precisa.",
+        "E) O sorteio exige a divisão da população em estratos."
+      ],
+      "gabarito": "A",
+      "comentario": "Na AAS, cada elemento tem chance n ÷ N, a mesma para todos. Intervalo é de sistemática. As demais são de outros tipos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre sistemática, assinale a opção correta.",
+      "alternativas": [
+        "A) O intervalo é k = n ÷ N.",
+        "B) O intervalo é calculado com a população e a amostra invertidas.",
+        "C) Ela sempre é estratificada.",
+        "D) Ela não tem risco de periodicidade.",
+        "E) Com N = 1.200 e n = 80, o intervalo é 15 e o 5º selecionado, começando em 7, é 67."
+      ],
+      "gabarito": "E",
+      "comentario": "k = 1.200 ÷ 80 = 15. Com início 7, os selecionados são 7, 22, 37, 52, 67. Sistemática pode ter viés por periodicidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre estratificada e conglomerados, assinale a opção correta.",
+      "alternativas": [
+        "A) Os estratos devem ser heterogêneos internamente.",
+        "B) Na estratificada, sorteiam-se estratos inteiros.",
+        "C) Nos conglomerados, sorteiam-se elementos individuais.",
+        "D) A estratificada sorteia estratos e não elementos.",
+        "E) Nos conglomerados, os grupos devem ser heterogêneos internamente."
+      ],
+      "gabarito": "E",
+      "comentario": "Conglomerados são grupos heterogêneos internamente, e a estratificada exige o contrário. A estratificada sorteia elementos dentro dos estratos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma pesquisa sorteia 40 escolas e entrevista todos os alunos delas. Trata-se de:",
+      "alternativas": [
+        "A) amostragem por conglomerados",
+        "B) amostragem aleatória simples",
+        "C) amostragem sistemática",
+        "D) amostragem estratificada",
+        "E) censo"
+      ],
+      "gabarito": "A",
+      "comentario": "Os grupos naturais (escolas) são sorteados e todos os seus elementos são observados: conglomerados em um estágio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre tipos de amostragem, assinale a opção correta.",
+      "alternativas": [
+        "A) Em amostragem aleatória simples, a amostra é sempre estratificada.",
+        "B) A amostragem por conglomerados sempre tem menor erro que a AAS.",
+        "C) O censo é uma amostra de tamanho 1.",
+        "D) A amostra maior elimina todo erro não amostral.",
+        "E) Os erros não amostrais não se corrigem apenas aumentando a amostra."
+      ],
+      "gabarito": "E",
+      "comentario": "Erros de cobertura, de não resposta e de medição não se corrigem só com mais observações. As demais são falsas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com N = 2.000 e n0 = 384,16, o tamanho amostral com correção para população finita é:",
+      "alternativas": [
+        "A) 385",
+        "B) 322",
+        "C) 400",
+        "D) 200",
+        "E) 323"
+      ],
+      "gabarito": "E",
+      "comentario": "n = 384,16 ÷ (1 + 383,16 ÷ 2.000) = 322,4, arredondado para cima: 323."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

@@ -1,0 +1,414 @@
+{
+  "id": "p4b",
+  "titulo": "Legítima defesa",
+  "resumo": [
+    {
+      "titulo": "A. Conceito, fundamento e lugar no art. 23",
+      "texto": [
+        "A **legítima defesa** é a segunda causa de exclusão da ilicitude do art. 23 do CP. O Direito autoriza o agredido (ou quem o socorre) a repelir, pela força, uma agressão que o Estado não consegue evitar a tempo. Por isso o fato continua **típico**, mas é **lícito**: não há crime.",
+        "O fundamento é duplo: o agredido defende um bem seu ou de outro (proteção individual) e, ao mesmo tempo, o ordenamento afirma que o Direito não precisa ceder diante do injusto (prevalência do Direito). Daí a diferença básica para o estado de necessidade: aqui há **reação contra um agressor**, e não escolha entre dois bens inocentes.",
+        "Como qualquer justificante, a legítima defesa exige requisitos **objetivos** (situação de agressão e reação adequada) e um requisito **subjetivo** (o agente sabe que está se defendendo). Ela não se presume: quem a alega precisa demonstrá-la, ou ao menos gerar dúvida razoável, porque o fato típico é indício de ilicitude."
+      ],
+      "lei": "CP, art. 23 - Não há crime quando o agente pratica o fato:\nII - em legítima defesa;\nParágrafo único - O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo.\nCP, art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+      "itens": [
+        "A legítima defesa é causa de exclusão da [[ilicitude]] (justificante), não da tipicidade nem da culpabilidade.",
+        "O fato é típico, mas [[lícito]]: por isso a lei diz «não há crime».",
+        "Há [[reação]] contra um agressor; no estado de necessidade o bem sacrificado costuma ser de terceiro inocente.",
+        "Quem alega a legítima defesa deve [[prová-la]] (ou gerar dúvida razoável), pois o fato típico é indício de ilicitude.",
+        "O art. 25 exige requisitos objetivos e o requisito subjetivo do [[animus defendendi]]."
+      ],
+      "exemplo": "Bernardo, guarda municipal, é abordado em casa por Tício com uma faca e atira no ombro do assaltante. Fato típico (lesão corporal), mas lícito: legítima defesa, que é causa justificante.",
+      "atencao": "Chamar a legítima defesa de causa que exclui a culpabilidade (dirimente) é erro clássico: ela é justificante e afasta a ilicitude."
+    },
+    {
+      "titulo": "B. Agressão injusta",
+      "texto": [
+        "O primeiro requisito é a **agressão injusta**, isto é, contrária ao Direito. Se a agressão é **justa** (autorizada pelo ordenamento), não se pode invocar legítima defesa contra ela. O exemplo do curso: o preso que agride o carcereiro que o empurra para a cela não age em legítima defesa, porque o empurrão é exercício legítimo do dever do carcereiro.",
+        "Agressão é conduta **humana** que ameaça ou lesa bem jurídico. Não precisa ser crime, nem exige culpabilidade do agressor: basta que seja ilícita. Por isso cabe legítima defesa contra ataque de **inimputável** (menor, doente mental): o fato dele é típico e ilícito, só não é culpável.",
+        "Ataque de animal, em regra, não é agressão injusta, porque animais não praticam atos «injustos». Quem se defende do cão que escapou da coleira age em **estado de necessidade**. Mas se o dono atiça o cão contra a vítima, o animal é mero instrumento: há legítima defesa, dirigida contra a agressão do **dono** (e o cão morto é dano a seu patrimônio)."
+      ],
+      "lei": "CP, art. 25 - (...) repele injusta agressão (...)",
+      "itens": [
+        "Agressão [[injusta]] = contrária ao Direito; contra agressão justa não cabe legítima defesa.",
+        "Cabe legítima defesa contra agressão de [[inimputável]], porque o fato é típico e ilícito.",
+        "Ataque espontâneo de animal: [[estado de necessidade]], não legítima defesa.",
+        "Animal usado como instrumento pelo dono: legítima defesa contra o [[dono]].",
+        "O agressor não precisa ter culpabilidade; basta a [[ilicitude]] da agressão."
+      ],
+      "exemplo": "Leandro atiça o pitbull contra o desafeto Jonas, que mata o cão a tiros. Jonas está em legítima defesa (contra a agressão de Leandro). Já quem mata um cão de rua que parte para morder está em estado de necessidade.",
+      "atencao": "A banca costuma trocar os institutos: cão que ataca sozinho = estado de necessidade; cão atiçado pelo dono = legítima defesa."
+    },
+    {
+      "titulo": "C. Agressão atual ou iminente",
+      "texto": [
+        "A agressão deve estar **acontecendo (atual)** ou **prestes a acontecer (iminente)**. Aqui está uma diferença importante: no estado de necessidade o perigo precisa ser **atual**; na legítima defesa, basta a agressão **iminente**.",
+        "Ninguém precisa esperar o primeiro golpe. Se a ex-mulher que ameaçou matar Paulo o encontra em local ermo e saca a arma, ele pode reagir antes do primeiro disparo. Por outro lado, agressão **passada** é vingança, e agressão apenas **futura e incerta** não autoriza reação.",
+        "O mesmo raciocínio explica o excesso extensivo: se a agressão **cessou** (o agressor foi desarmado e imobilizado), a continuação da reação já não é defesa, e sim agressão nova."
+      ],
+      "itens": [
+        "Legítima defesa admite agressão atual ou [[iminente]]; estado de necessidade exige perigo [[atual]].",
+        "Agressão [[passada]] = vingança; não há legítima defesa.",
+        "Agressão futura e [[incerta]] não autoriza reação.",
+        "Cessada a agressão, a reação que continua é [[excesso extensivo]].",
+        "Não é preciso esperar o [[primeiro golpe]] para reagir."
+      ],
+      "exemplo": "Em local ermo, Poliana, que ameaçara matar Paulo, saca uma arma. Paulo pode reagir já, pois a agressão é iminente.",
+      "atencao": "Em teste de requisitos, o item «agressão atual ou pretérita» está errado: pretérita não serve."
+    },
+    {
+      "titulo": "D. Direito próprio ou alheio",
+      "texto": [
+        "A defesa pode proteger **qualquer bem jurídico** do próprio agente ou de **terceiro**: vida, integridade física, patrimônio, liberdade e também a **honra**. Quando alguém defende direito alheio, fala-se em legítima defesa **de terceiro** (ou de outrem), e o terceiro não precisa ser parente ou conhecido.",
+        "Se o bem do terceiro é **disponível** (patrimônio, por exemplo), o terceiro deve concordar com a defesa feita em seu favor. Se é **indisponível** (a vida), o agente pode defender mesmo sem a concordância do titular. Exemplo do curso: João vê o vizinho sofrendo roubo à mão armada e agride o roubador; age em legítima defesa de terceiro, causa de justificação.",
+        "A banca também cobra o caso do **inimputável agressor atacando terceiro**: o oficial de justiça que, para salvar a vida da jovem, golpeia o doente mental que a agride, age em legítima defesa de terceiro (não em estado de necessidade), segundo o entendimento majoritário."
+      ],
+      "itens": [
+        "Pode-se defender direito [[próprio]] ou [[alheio]] (de terceiro).",
+        "Bem do terceiro [[disponível]]: exige a concordância do titular.",
+        "Bem do terceiro [[indisponível]] (vida): pode defender mesmo sem a concordância dele.",
+        "Qualquer bem jurídico pode ser defendido, inclusive a [[honra]].",
+        "Defesa de terceiro contra agressão de inimputável continua sendo legítima [[defesa]]."
+      ],
+      "exemplo": "João vê um vizinho sendo assaltado com arma de fogo e dá um soco no assaltante, que foge. Não responde por lesão: legítima defesa de terceiro."
+    },
+    {
+      "titulo": "E. Meios necessários e uso moderado (proporcionalidade)",
+      "texto": [
+        "O agente deve usar os **meios necessários** (os menos lesivos que estavam ao seu alcance e eram eficazes para repelir a agressão) e deve usá-los **moderadamente** (apenas na medida do preciso para fazer cessar a agressão). A lei não exige proporção matemática entre os bens, e sim **proporcionalidade na reação**, avaliada no calor do momento, com os meios que o agredido tinha.",
+        "Exemplo do curso de reação desproporcional: José, franzino, dá um tapa em Paulo, forte, e parte para outros. Os tapas não podem causar lesão grave. Paulo saca a pistola e dá cinco tiros no peito de José. Bastava um tiro para o alto ou a imobilização: houve **excesso** punível.",
+        "Ponto de prova importante: **o agredido não é obrigado a fugir**, ainda que pudesse. A chamada «saída cômoda» (**commodus discessus**) não afasta a legítima defesa. Isso difere do estado de necessidade, que exige inevitabilidade do dano: se o agente podia evitar o perigo de outro modo, não há a excludente."
+      ],
+      "itens": [
+        "Meios [[necessários]]: os menos lesivos eficazes para repelir a agressão.",
+        "Uso [[moderado]]: só até fazer cessar a agressão.",
+        "O agredido [[não precisa fugir]]: o commodus discessus não afasta a legítima defesa.",
+        "No estado de necessidade, se podia evitar o perigo de outro modo, [[não há excludente]].",
+        "Meio desproporcional desde o início = excesso [[intensivo]]; reação após a cessação = excesso [[extensivo]]."
+      ],
+      "exemplo": "José sai do carro com uma barra de ferro para matar Pedro, que poderia acelerar e fugir. Pedro prefere reagir. Ainda assim está em legítima defesa.",
+      "atencao": "«Quem pode fugir deve fugir» vale (em termos) para o estado de necessidade, não para a legítima defesa."
+    },
+    {
+      "titulo": "F. Elemento subjetivo: conhecimento da situação justificante",
+      "texto": [
+        "Além dos requisitos objetivos, o agente precisa **saber** que está se defendendo e agir com a intenção de repelir a agressão (**animus defendendi**). É o conhecimento da situação justificante.",
+        "Se o agente age por outro motivo (vingança, por exemplo) e, por coincidência, acaba impedindo uma agressão que desconhecia, **não há legítima defesa**: falta-lhe o elemento subjetivo. A conduta continua típica e ilícita.",
+        "Esse elemento subjetivo vale para todas as justificantes, e é o que separa a legítima defesa **real** da simples coincidência objetiva."
+      ],
+      "itens": [
+        "Exige-se o [[animus defendendi]]: o agente sabe que repele uma agressão.",
+        "Sem conhecimento da situação justificante, [[não há]] legítima defesa.",
+        "Agir por vingança que coincide com defesa não gera [[excludente]]."
+      ],
+      "exemplo": "Pedro atira em Caio por ódio, sem saber que Caio estava prestes a matar uma criança. Falta o animus defendendi: Pedro não está em legítima defesa de terceiro."
+    },
+    {
+      "titulo": "G. Espécies de legítima defesa",
+      "texto": [
+        "A doutrina classifica a legítima defesa em pares. **Agressiva**: a reação configura infração penal (A agride B, B revida e comete lesão corporal, mas lícita). **Defensiva**: o agente só se protege, sem atacar bem jurídico do agressor. **Própria**: defende bem seu. **De terceiro**: defende bem alheio.",
+        "**Real**: a situação justificante existe de fato. **Putativa**: a agressão só existe na imaginação do agente, que pensa estar sendo atacado. Aplicam-se à putativa as mesmas regras do estado de necessidade putativo e das descriminantes putativas (art. 20, §1º): se o erro é plenamente justificado pelas circunstâncias, isenta de pena; se deriva de culpa, responde por crime culposo, se previsto.",
+        "**Sucessiva**: o agredido que se excede passa a ser agressor injusto, e o agressor inicial pode se defender do excesso. **Recíproca**: duas pessoas reagem simultaneamente, cada uma amparada pela legítima defesa; é **impossível** entre duas legítimas defesas reais, porque quem se defende legitimamente pratica agressão justa."
+      ],
+      "itens": [
+        "Agressiva: a reação é [[fato típico]]; defensiva: só protege.",
+        "Real: a agressão existe; putativa: só na [[imaginação]] do agente.",
+        "Sucessiva: reação ao [[excesso]] do primeiro agredido.",
+        "Legítima defesa [[real × real]] (recíproca) não existe.",
+        "Legítima defesa putativa que isenta de pena exige erro [[plenamente justificado]]."
+      ],
+      "exemplo": "José agride Pedro; Pedro reage legitimamente e o imobiliza. Passada a agressão, continua batendo por raiva. Agora José, o agressor inicial, pode se defender do excesso (legítima defesa sucessiva).",
+      "atencao": "Recíproca só vale se envolver putativa (real contra putativa é possível; putativa contra putativa é recíproca) — nunca real contra real."
+    },
+    {
+      "titulo": "H. Combinações possíveis e impossíveis",
+      "texto": [
+        "Raciocine pela regra: só cabe legítima defesa contra agressão **injusta**. Logo, **nunca** cabe legítima defesa real contra qualquer **excludente de ilicitude real** (outra legítima defesa, estado de necessidade real, estrito cumprimento do dever, exercício regular de direito), porque a conduta justificada não é injusta.",
+        "**Cabe** legítima defesa real contra: (i) legítima defesa **putativa** (a conduta de quem erra é injusta, ainda que ele possa ficar isento de pena); (ii) conduta amparada **só por excludente de culpabilidade** (agressão de inimputável, de quem age sob coação moral); (iii) o **excesso** na defesa (sucessiva); (iv) agressão ilícita de qualquer natureza.",
+        "No caso de agressões mútuas por **putativas**, o curso trata como legítima defesa **recíproca** (duas pessoas, cada uma achando que será atacada pela outra), o que a banca cobra com o enunciado «real contra putativa ou ambas putativas»."
+      ],
+      "itens": [
+        "Contra excludente de ilicitude [[real]]: nunca cabe legítima defesa real.",
+        "Contra legítima defesa [[putativa]]: cabe legítima defesa real.",
+        "Contra o [[excesso]]: cabe (legítima defesa sucessiva).",
+        "Contra agressão de quem só tem excludente de [[culpabilidade]]: cabe.",
+        "Duas [[putativas]] simultâneas: recíproca (segundo o curso)."
+      ],
+      "exemplo": "A, pensando estar sendo atacado por B, o agride (putativa). B pode reagir em legítima defesa real, pois a agressão de A é injusta."
+    },
+    {
+      "titulo": "I. Erro na execução e ônus da prova",
+      "texto": [
+        "Se o agente, ao se defender, erra o alvo e atinge pessoa inocente, continua amparado pela excludente: o fato é analisado como se ele tivesse atingido a pessoa visada (**art. 73 c/c art. 20, §3º**). Exemplo do curso: o policial que, em troca de tiros ao cumprir um mandado, atinge uma moradora que chegava, ainda está em legítima defesa.",
+        "Outro ponto: a legítima defesa **não é presumida**. O fato típico faz presumir a ilicitude, e cabe ao acusado provar a excludente ou, ao menos, criar dúvida razoável no julgador. No júri, a tese de legítima defesa é quesitada (o jurado responde sim ou não, sem fundamentar)."
+      ],
+      "lei": "CP, art. 73 - Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. (...)",
+      "itens": [
+        "Erro na execução ao se defender: continua em [[legítima defesa]] (considera-se a vítima visada).",
+        "A legítima defesa [[não se presume]]: quem alega deve demonstrá-la.",
+        "Basta criar [[dúvida razoável]] sobre a excludente."
+      ],
+      "atencao": "Terceiro inocente atingido por erro na execução durante a defesa não afasta a excludente. A disputa passa a ser sobre o excesso, não sobre o erro."
+    },
+    {
+      "titulo": "J. Parágrafo único do art. 25: agente de segurança pública e refém",
+      "texto": [
+        "A Lei 13.964/2019 (Pacote Anticrime) incluiu o parágrafo único do art. 25: **observados os requisitos do caput**, considera-se também em legítima defesa o **agente de segurança pública** que repele agressão **ou risco de agressão** a vítima mantida **refém** durante a prática de crimes.",
+        "O dispositivo é considerado, por boa parte da doutrina (e pelo próprio curso), **desnecessário**: o agente que defende o refém já estaria em legítima defesa de terceiro pelo caput. O ponto de prova é que o parágrafo **não dispensa** nenhum requisito: continua exigindo agressão injusta, meios necessários e uso moderado. Não é licença para matar."
+      ],
+      "lei": "CP, art. 25, parágrafo único - Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+      "itens": [
+        "Parágrafo único incluído pela Lei [[13.964/2019]] (Pacote Anticrime).",
+        "Beneficiário: o agente de [[segurança pública]].",
+        "Situação: vítima mantida [[refém]] durante a prática de crimes.",
+        "Exige-se a observância dos [[requisitos do caput]].",
+        "Alcança também o [[risco de agressão]] ao refém."
+      ],
+      "atencao": "Dizer que o parágrafo único cria uma presunção ou dispensa a moderação é erro: os requisitos do caput continuam valendo."
+    },
+    {
+      "titulo": "K. Legítima defesa da honra (ADPF 779)",
+      "texto": [
+        "Durante anos, nos homicídios passionais, a defesa sustentava no júri a «legítima defesa da honra»: o marido que mata a esposa (ou o amante) após descobrir a traição. O STF, na **ADPF 779**, julgamento finalizado em 1º/8/2023 (Informativo 1105), declarou **inconstitucional** o uso dessa tese em crimes de **feminicídio ou de agressão contra mulheres**, em qualquer fase (pré-processual, processual ou julgamento no Tribunal do Júri), por ofender a dignidade da pessoa humana, a proteção à vida e a igualdade de gênero.",
+        "A razão prática é que, no júri, os jurados respondem sim ou não aos quesitos, sem fundamentar (íntima convicção); a tese poderia levar à absolvição sem que se soubesse o motivo, e sem como impugnar.",
+        "Atenção ao alcance: o STF **não** disse que a honra seja bem menos importante. Nesses casos simplesmente **não há legítima defesa**: não existe agressão injusta atual ou iminente e a reação (matar por traição) seria desproporcional. Mas é possível defender a honra contra uma agressão injusta atual, com meio moderado: quem arranca o megafone de alguém que, em reunião de condomínio, o chama de ladrão diante de dezenas de pessoas, pode estar em legítima defesa."
+      ],
+      "juris": [
+        {
+          "t": "STF, ADPF 779 (julgamento finalizado em 1º/8/2023, Inf. 1105): é inconstitucional o uso da tese da legítima defesa da honra em crimes de feminicídio ou de agressão contra mulheres, na fase pré-processual, processual ou no julgamento pelo júri.",
+          "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6081690",
+          "status": "vigente"
+        }
+      ],
+      "itens": [
+        "STF: a tese é inconstitucional por ofender a [[dignidade da pessoa humana]], a vida e a igualdade de gênero.",
+        "Vale para feminicídio e agressão contra [[mulheres]], em todas as fases, inclusive no [[júri]].",
+        "A decisão [[não]] torna a honra bem indefensável por legítima defesa.",
+        "Defender a honra de agressão injusta [[atual]], com meio moderado, continua possível."
+      ],
+      "atencao": "Cuidado com a pegadinha dupla: (1) a tese não é admitida em feminicídio; (2) isso não significa que a honra nunca possa ser objeto de legítima defesa."
+    },
+    {
+      "titulo": "L. Legítima defesa × estado de necessidade (revisão comparativa)",
+      "texto": [
+        "O PDF reapresenta o art. 24 antes da teoria da legítima defesa. O contraste é pedra de toque da prova: **estado de necessidade** = **perigo atual**, de qualquer origem, que o agente não provocou nem podia evitar de outro modo, com sacrifício de bem (muitas vezes de terceiro inocente); quem tinha o **dever legal** de enfrentar o perigo não pode alegá-lo (§1º); se era razoável exigir o sacrifício do bem ameaçado, a pena pode ser reduzida de 1/3 a 2/3 (§2º).",
+        "**Legítima defesa** = **agressão injusta** humana, atual **ou iminente**, com reação contra o agressor, sem dever de fugir. Em ambos, o excesso doloso ou culposo é punido (art. 23, parágrafo único). Em ambos, o erro na execução não afasta a excludente."
+      ],
+      "lei": "CP, art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se.\n§ 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.\n§ 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.",
+      "itens": [
+        "Estado de necessidade: perigo [[atual]]; legítima defesa: agressão atual ou [[iminente]].",
+        "Estado de necessidade: reação contra [[qualquer bem]]; legítima defesa: contra o [[agressor]].",
+        "Estado de necessidade exige [[inevitabilidade]]; na legítima defesa não há dever de fugir.",
+        "Dever legal de enfrentar o perigo afasta o [[estado de necessidade]] (art. 24, §1º)."
+      ],
+      "atencao": "Questão de dois barcos: náufragos disputando um colete = estado de necessidade; atacado por cão sozinho = estado de necessidade; atacado por pessoa (ou cão atiçado) = legítima defesa."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Requisitos do art. 25",
+      "cor": "azul",
+      "linhas": [
+        "Agressão [[injusta]] (contrária ao Direito)",
+        "Atual ou [[iminente]]",
+        "Contra direito próprio ou [[alheio]]",
+        "Meios [[necessários]]",
+        "Uso [[moderado]]",
+        "Conhecimento da situação justificante ([[animus defendendi]])"
+      ],
+      "caiEmProva": "Item que troca «iminente» por «pretérita» ou omite a moderação dos meios."
+    },
+    {
+      "titulo": "Estado de necessidade × legítima defesa",
+      "cor": "vermelho",
+      "linhas": [
+        "EN: perigo [[atual]]; LD: agressão atual ou [[iminente]]",
+        "EN: bem de terceiro inocente (agressivo) ou de quem causou o perigo; LD: contra o [[agressor]]",
+        "EN: se podia evitar o perigo de outro modo, [[não há]] excludente",
+        "LD: [[não precisa fugir]] (commodus discessus)",
+        "EN: dever legal de enfrentar o perigo afasta (art. 24, §1º)",
+        "Ambos: respondem pelo excesso doloso ou culposo"
+      ],
+      "caiEmProva": "Inverter o commodus discessus: dizer que o agredido deve fugir antes de reagir."
+    },
+    {
+      "titulo": "Quem agride? Animais e inimputáveis",
+      "cor": "verde",
+      "linhas": [
+        "Cão ataca sozinho: [[estado de necessidade]]",
+        "Dono atiça o cão: [[legítima defesa]] contra o dono",
+        "Doente mental ou menor agride: [[legítima defesa]] (agressão injusta)",
+        "Agressão de agente em dever legal (carcereiro): agressão [[justa]]; não cabe LD",
+        "Coação moral (agressor só tem escusa de culpabilidade): [[cabe LD]]"
+      ],
+      "caiEmProva": "Cão de rua que ataca: a resposta é estado de necessidade, e não legítima defesa."
+    },
+    {
+      "titulo": "Espécies de legítima defesa",
+      "cor": "roxo",
+      "linhas": [
+        "[[Agressiva]]: reação é fato típico; [[defensiva]]: só se protege",
+        "[[Própria]]: bem seu; [[de terceiro]]: bem alheio",
+        "[[Real]]: agressão existe; [[putativa]]: só na imaginação",
+        "[[Sucessiva]]: reação ao excesso do agredido",
+        "[[Recíproca]]: real × real impossível"
+      ],
+      "caiEmProva": "Confundir sucessiva (possível) com recíproca (impossível entre duas reais)."
+    },
+    {
+      "titulo": "Combinações entre excludentes",
+      "cor": "laranja",
+      "linhas": [
+        "LD real contra LD real: [[impossível]]",
+        "LD real contra LD [[putativa]]: possível",
+        "LD real contra [[excesso]]: possível (sucessiva)",
+        "LD real contra inimputável: [[possível]]",
+        "LD real contra excludente de ilicitude real: [[nunca]]"
+      ],
+      "caiEmProva": "«Real contra real» é sempre falso; «real contra putativa» é sempre verdadeiro."
+    },
+    {
+      "titulo": "Defesa de bem de terceiro",
+      "cor": "azul",
+      "linhas": [
+        "Bem [[indisponível]] (vida): defende mesmo contra a vontade do titular",
+        "Bem [[disponível]] (patrimônio): exige concordância do titular",
+        "Qualquer pessoa pode defender terceiro (parente ou não)",
+        "Erro na execução ao defender: [[continua amparado]] (art. 73)",
+        "Policial em troca de tiros: [[legítima defesa]] (não estrito cumprimento)"
+      ],
+      "caiEmProva": "Pedir a concordância do terceiro em qualquer caso: só é exigida para bem disponível."
+    },
+    {
+      "titulo": "Parágrafo único do art. 25 (refém)",
+      "cor": "verde",
+      "linhas": [
+        "Lei [[13.964/2019]] (Pacote Anticrime)",
+        "Beneficia o agente de [[segurança pública]]",
+        "Refém mantido durante a prática de crimes",
+        "Alcança [[agressão ou risco de agressão]]",
+        "Exige os requisitos do [[caput]]",
+        "Doutrina: dispositivo [[desnecessário]]"
+      ],
+      "caiEmProva": "Afirmar que o dispositivo cria presunção absoluta de legítima defesa ou dispensa moderação."
+    },
+    {
+      "titulo": "Legítima defesa da honra (ADPF 779)",
+      "cor": "vermelho",
+      "linhas": [
+        "Tese [[inconstitucional]] em feminicídio e agressão contra mulheres",
+        "Vale em qualquer fase, inclusive no [[júri]]",
+        "Fundamentos: dignidade humana, vida, [[igualdade de gênero]]",
+        "Julgamento finalizado em [[1º/8/2023]] (Inf. 1105)",
+        "Honra ainda pode ser defendida de agressão injusta [[atual]], com moderação"
+      ],
+      "caiEmProva": "Dizer que o STF declarou a honra bem indefensável por legítima defesa."
+    },
+    {
+      "titulo": "Excesso na legítima defesa",
+      "cor": "roxo",
+      "linhas": [
+        "Art. 23, parágrafo único: responde pelo excesso [[doloso]] ou [[culposo]]",
+        "[[Intensivo]]: meio desproporcional (metralhadora contra tapa)",
+        "[[Extensivo]]: continua após cessar a agressão",
+        "Excesso [[exculpante]] (medo, pânico): pode afastar culpabilidade",
+        "Excesso [[acidental]]: penalmente irrelevante"
+      ],
+      "caiEmProva": "Tratar o excesso exculpante como excludente de ilicitude: ele afasta a culpabilidade."
+    }
+  ],
+  "prova": [
+    {"ponto": "Natureza jurídica da legítima defesa", "banca": "Ambas", "como": "Pergunta se afasta tipicidade, ilicitude ou culpabilidade. Resposta: ilicitude (justificante). Pegadinha: chamá-la de dirimente ou de causa que exclui a tipicidade."},
+    {"ponto": "Requisitos do art. 25", "banca": "Ambas", "como": "Lista de requisitos com intrusos (agressão pretérita, perigo, dever legal). Só valem agressão injusta atual ou iminente, direito próprio ou alheio, meios necessários e moderação."},
+    {"ponto": "Atual ou iminente × só atual", "banca": "AOCP", "como": "Alternativa afirma que a legítima defesa exige agressão atual e não apenas iminente. Está errada: basta iminente. O perigo só atual é do estado de necessidade."},
+    {"ponto": "Commodus discessus", "banca": "Ambas", "como": "Item diz que o agredido deve fugir se puder. Errado para a legítima defesa: não há dever de fugir."},
+    {"ponto": "Ataque de animal", "banca": "Ambas", "como": "Caso concreto com cão. Sozinho: estado de necessidade. Atiçado pelo dono: legítima defesa. Questões de PC AM e PC RN cobraram os dois casos."},
+    {"ponto": "Legítima defesa contra inimputável", "banca": "Cebraspe", "como": "Item afirma que não cabe legítima defesa contra doente mental. Cabe: a agressão é injusta, ainda que não culpável."},
+    {"ponto": "Legítima defesa recíproca e sucessiva", "banca": "Ambas", "como": "Real contra real é impossível; contra o excesso cabe (sucessiva). A banca monta caso com golpes alternados para testar quem agiu com excesso."},
+    {"ponto": "Legítima defesa putativa", "banca": "Cebraspe", "como": "Erro sobre a existência da agressão. Não afasta a ilicitude do fato putativo; trata-se como descriminante putativa (art. 20, §1º), com isenção se erro inevitável."},
+    {"ponto": "Legítima defesa de terceiro e bem disponível", "banca": "Ambas", "como": "Cobra a distinção: bem indisponível (vida) pode ser defendido sem concordância do titular; bem disponível exige concordância."},
+    {"ponto": "Policial em troca de tiros", "banca": "Ambas", "como": "A resposta é legítima defesa, e não estrito cumprimento do dever legal, porque nenhuma lei impõe o dever de matar."},
+    {"ponto": "Parágrafo único do art. 25 (refém)", "banca": "Ambas", "como": "Afirmações sobre o Pacote Anticrime. Gabarito: exige os requisitos do caput; agente de segurança pública; refém; vale também para risco de agressão."},
+    {"ponto": "Legítima defesa da honra (ADPF 779)", "banca": "Ambas", "como": "Cobra a inconstitucionalidade em feminicídio e a ressalva de que a honra pode ser defendida de agressão injusta atual."},
+    {"ponto": "Erro na execução durante a defesa", "banca": "Cebraspe", "como": "Policial erra o disparo e acerta inocente: continua em legítima defesa (art. 73). Pegadinha: afirmar que responde por homicídio culposo."},
+    {"ponto": "Ônus da prova", "banca": "Cebraspe", "como": "A legítima defesa não se presume; cabe a quem a alega demonstrar ou criar dúvida razoável."},
+    {"ponto": "Excesso (intensivo e extensivo)", "banca": "Ambas", "como": "Caso em que o agredido continua batendo após render o agressor: responde pelo excesso e o agressor inicial passa a agir em legítima defesa sucessiva."}
+  ],
+  "flash": [
+    {"f": "Art. 25: quem, usando ____ dos meios ____, repele injusta agressão, ____ ou ____, a direito seu ou de outrem.", "v": "moderadamente · necessários · atual · iminente."},
+    {"f": "A legítima defesa afasta qual elemento do crime?", "v": "A ilicitude (é justificante). O fato continua típico."},
+    {"f": "Legítima defesa × estado de necessidade: qual admite agressão apenas iminente?", "v": "A legítima defesa. O estado de necessidade exige perigo atual."},
+    {"f": "O agredido pode reagir mesmo tendo como fugir. Como se chama a saída que não precisa ser tomada?", "v": "Commodus discessus: não afasta a legítima defesa."},
+    {"f": "Cão solto ataca uma criança e Joana mata o animal com uma pedra. Qual excludente?", "v": "Estado de necessidade (ato de animal não é agressão injusta). Gabarito PC RN 2020."},
+    {"f": "Dono atiça o pitbull contra Jonas, que atira no cão. Qual excludente?", "v": "Legítima defesa, contra a agressão do dono (o cão é instrumento)."},
+    {"f": "Cabe legítima defesa contra agressão de inimputável?", "v": "Sim. A agressão é típica e ilícita (injusta), só falta culpabilidade."},
+    {"f": "O preso agride o carcereiro que o empurra para dentro da cela. Há legítima defesa?", "v": "Não. A agressão do carcereiro é justa (cumpre dever legal)."},
+    {"f": "Legítima defesa real contra legítima defesa real?", "v": "Impossível (quem se defende legitimamente pratica agressão justa)."},
+    {"f": "Legítima defesa real contra legítima defesa putativa?", "v": "Possível: a conduta de quem age em putativa é injusta."},
+    {"f": "O agredido reage, desarma o agressor e continua batendo. O agressor inicial pode se defender?", "v": "Sim: legítima defesa sucessiva (contra o excesso)."},
+    {"f": "Policial, em troca de tiros, mata o criminoso. Estrito cumprimento do dever legal ou legítima defesa?", "v": "Legítima defesa. Nenhuma lei impõe o dever de matar."},
+    {"f": "Policial erra o disparo na troca de tiros e atinge moradora que chegava. Há legítima defesa?", "v": "Sim: erro na execução (art. 73): considera-se a vítima visada."},
+    {"f": "A legítima defesa é presumida?", "v": "Não. Quem a alega deve demonstrá-la (ou gerar dúvida razoável)."},
+    {"f": "Parágrafo único do art. 25: incluído por qual lei e para quem?", "v": "Lei 13.964/2019 (Pacote Anticrime): agente de segurança pública que repele agressão ou risco de agressão a refém."},
+    {"f": "O parágrafo único do art. 25 dispensa os requisitos do caput?", "v": "Não. Exige-se a observância deles (moderação, injusta agressão etc.)."},
+    {"f": "ADPF 779: o que o STF decidiu e quando?", "v": "Inconstitucional a tese da legítima defesa da honra em feminicídio e agressão contra mulheres, em qualquer fase, inclusive no júri (julgamento finalizado em 1º/8/2023)."},
+    {"f": "Por que o STF vetou a tese da legítima defesa da honra no júri?", "v": "Jurados votam sem fundamentar (íntima convicção); a tese poderia absolver sem controle."},
+    {"f": "O síndico, chamado de ladrão com megafone na reunião, derruba o aparelho. Pode haver legítima defesa?", "v": "Sim, da honra: agressão injusta atual e meio moderado. A ADPF 779 só veda a tese em feminicídio."},
+    {"f": "Legítima defesa de terceiro: bem indisponível (vida). Precisa da concordância do titular?", "v": "Não. Para bem disponível, sim."},
+    {"f": "Paulo, forte, mata a tiros José, franzino, que lhe deu um tapa. Qual a falha?", "v": "Reação desproporcional: não usou moderadamente os meios necessários (excesso intensivo)."},
+    {"f": "Excesso que continua após cessar a agressão se chama...", "v": "Excesso extensivo (o intensivo é o meio desproporcional)."},
+    {"f": "O excesso é punido em qual hipótese?", "v": "Doloso ou culposo, em qualquer excludente (art. 23, parágrafo único)."},
+    {"f": "Maria, aterrorizada, continua golpeando o assaltante já desacordado. Que tipo de excesso?", "v": "Excesso exculpante: pode afastar a culpabilidade (inexigibilidade de conduta diversa)."},
+    {"f": "Agente atira por vingança e, sem saber, salva alguém. Legítima defesa de terceiro?", "v": "Não. Falta o conhecimento da situação justificante (animus defendendi)."},
+    {"f": "Legítima defesa agressiva × defensiva.", "v": "Agressiva: a reação é fato típico (lesão corporal). Defensiva: só se defende, sem atacar bem do agressor."},
+    {"f": "Legítima defesa putativa: o que é?", "v": "A agressão só existe na imaginação do agente. Segue o regime do art. 20, §1º."},
+    {"f": "Agressão passada ou futura e incerta autoriza legítima defesa?", "v": "Não. Passada é vingança; futura e incerta não é atual nem iminente."},
+    {"f": "Ofendículo (cerca eletrificada) é classificado majoritariamente como...", "v": "Exclusão da antijuridicidade (FCC MP-PA 2014). Responde pelo excesso se desproporcional."},
+    {"f": "Pedro fere João com pedra; João já caído é espancado por Pedro; João pega canivete e fere Pedro. Resultado?", "v": "Pedro começou em legítima defesa, mas excedeu-se; João age em legítima defesa (sucessiva) contra o excesso."},
+    {"f": "Guarda municipal atingido por movimento de iminente agressão reage com moderação. Qual a natureza?", "v": "Lícita: legítima defesa (FGV 2023, GCM SJC)."},
+    {"f": "Quem tinha o dever legal de enfrentar o perigo pode alegar estado de necessidade?", "v": "Não (art. 24, §1º). Não confundir com legítima defesa."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A legítima defesa exige que a agressão injusta esteja em curso; a agressão iminente apenas autoriza o estado de necessidade.", "alternativas": [], "gabarito": "E", "comentario": "Na legítima defesa, a agressão pode ser atual ou iminente (art. 25). É o estado de necessidade que exige perigo atual (art. 24)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem se defende de agressão injusta não é obrigado a fugir, ainda que a fuga fosse possível e menos lesiva.", "alternativas": [], "gabarito": "C", "comentario": "É o commodus discessus: a saída cômoda não afasta a legítima defesa, ao contrário do estado de necessidade, que exige inevitabilidade."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Joana, ao ver um cão de grande porte solto correr em direção a uma criança, atira uma pedra na cabeça do animal, que morre. Joana agiu em legítima defesa de terceiro.", "alternativas": [], "gabarito": "E", "comentario": "Ataque espontâneo de animal não é agressão injusta, porque ato de animal não é contrário ao Direito. Joana age em estado de necessidade (de terceiro)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o proprietário atiça o cão contra um desafeto e este mata o animal para se proteger, o desafeto age em legítima defesa, dirigida contra a agressão do dono.", "alternativas": [], "gabarito": "C", "comentario": "O cão é mero instrumento da agressão do dono, que é injusta. A excludente é a legítima defesa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Não cabe legítima defesa contra agressão de pessoa inimputável, pois a ausência de culpabilidade torna a agressão justa.", "alternativas": [], "gabarito": "E", "comentario": "A agressão de inimputável é fato típico e ilícito (injusto penal); só a culpabilidade falta. Cabe legítima defesa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "João, ao ver um vizinho sendo vítima de roubo à mão armada, agride o roubador com um soco, que foge. Nessa situação, João responde por lesão corporal, pois a legítima defesa de terceiro depende de pedido do titular do bem.", "alternativas": [], "gabarito": "E", "comentario": "O bem em risco é a vida e a integridade, indisponíveis; a legítima defesa de terceiro pode ser exercida sem concordância do titular. Só para bem disponível se exige concordância."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "É juridicamente possível legítima defesa real recíproca entre duas pessoas que se agridem simultaneamente.", "alternativas": [], "gabarito": "E", "comentario": "Quem age em legítima defesa real pratica agressão justa; logo o outro não pode invocar a mesma excludente. A recíproca só cabe quando envolve duas putativas."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro, agredido por José, reage e o imobiliza; em seguida, por raiva, continua desferindo socos em José, que está sem oferecer risco. Nesse momento, José pode agir em legítima defesa contra Pedro.", "alternativas": [], "gabarito": "C", "comentario": "O excesso de Pedro (extensivo) é agressão injusta. José, agressor inicial, passa a ter a legítima defesa sucessiva."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A legítima defesa, por ser excludente de ilicitude, é presumida em favor do agente de segurança pública que fere alguém no exercício da função.", "alternativas": [], "gabarito": "E", "comentario": "A legítima defesa não se presume: quem alega deve demonstrá-la ou criar dúvida razoável. O parágrafo único do art. 25 exige os requisitos do caput."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com o art. 25, parágrafo único, do CP, o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes também está em legítima defesa, desde que observados os requisitos do caput.", "alternativas": [], "gabarito": "C", "comentario": "É o texto do parágrafo único, incluído pela Lei 13.964/2019. Os requisitos do caput continuam exigidos."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STF (ADPF 779), a honra não pode, em nenhuma hipótese, ser objeto de legítima defesa, razão pela qual a tese é inconstitucional.", "alternativas": [], "gabarito": "E", "comentario": "O STF declarou inconstitucional a tese em feminicídio e agressão contra mulheres, mas não afirmou que a honra seja bem indefensável. Contra agressão injusta atual, com meio moderado, a defesa da honra é possível."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O policial que, ao ser recebido a tiros por criminosos, os reage e, por erro de pontaria, atinge uma moradora inocente, continua amparado pela legítima defesa, pois se consideram as condições da vítima visada.", "alternativas": [], "gabarito": "C", "comentario": "Erro na execução (art. 73): responde como se tivesse atingido a pessoa visada, que era agressor. Subsiste a excludente."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Paulo, rapaz forte, ao ser agredido com tapas por José, franzino, saca a pistola e o mata com cinco tiros. Como a agressão era injusta e atual, Paulo está em legítima defesa.", "alternativas": [], "gabarito": "E", "comentario": "Faltou a moderação dos meios necessários: os tapas não geravam risco grave e bastavam meios menos lesivos. Há excesso punível."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem age por vingança e, sem saber, impede que a vítima de sua conduta mate outra pessoa não está em legítima defesa de terceiro, pois falta o conhecimento da situação justificante.", "alternativas": [], "gabarito": "C", "comentario": "Toda excludente exige o elemento subjetivo: o agente deve saber que repele uma agressão. Sem isso, não há justificante."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a legítima defesa (art. 25 do CP), assinale a alternativa correta.", "alternativas": ["A) A agressão precisa ser atual; a iminente configura apenas estado de necessidade.", "B) O agredido deve fugir antes de reagir, se tiver meio seguro para isso.", "C) Cabe legítima defesa real contra a conduta de quem age amparado por legítima defesa putativa.", "D) A legítima defesa da honra é admitida em feminicídio quando houver traição comprovada.", "E) A legítima defesa, por ser justificante, afasta a tipicidade da conduta."], "gabarito": "C", "comentario": "A conduta de quem erra ao supor agressão (putativa) é injusta, de modo que cabe legítima defesa real contra ela. A: a iminente basta. B: não há dever de fugir. D: a tese é inconstitucional (ADPF 779). E: afasta a ilicitude, não a tipicidade."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Leandro atiça seu cão contra Jonas, desafeto, que saca uma arma e mata o animal para se proteger. Em relação a Jonas, é correto afirmar que agiu em", "alternativas": ["A) estado de necessidade.", "B) legítima defesa.", "C) exercício regular de direito.", "D) estrito cumprimento do dever legal.", "E) coação física irresistível."], "gabarito": "B", "comentario": "O cão é mero instrumento da agressão injusta do dono; a reação de Jonas é legítima defesa. Estado de necessidade seria o caso de cão que ataca sozinho."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em um confronto armado durante cumprimento de mandado, um policial civil dispara contra os criminosos que o atacam e acaba ferindo gravemente um dos agressores. Assinale a alternativa que indica a excludente de ilicitude aplicável.", "alternativas": ["A) Estrito cumprimento do dever legal, pois o policial tem o dever de usar a força.", "B) Exercício regular de direito.", "C) Legítima defesa.", "D) Estado de necessidade.", "E) Consentimento do ofendido."], "gabarito": "C", "comentario": "O policial está autorizado ao uso letal apenas quando necessário para repelir injusta agressão contra si ou outrem: legítima defesa. Nenhuma lei impõe o dever de matar, e por isso A está errada."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao excesso na legítima defesa, assinale a alternativa correta.", "alternativas": ["A) O excesso só é punível se for doloso.", "B) Cessada a agressão, a reação que prossegue é excesso extensivo e o agressor inicial pode agir em legítima defesa.", "C) O excesso exculpante afasta a ilicitude, e não a culpabilidade.", "D) O parágrafo único do art. 23 vale apenas para a legítima defesa.", "E) O excesso acidental gera responsabilidade culposa automática."], "gabarito": "B", "comentario": "B descreve o excesso extensivo e a legítima defesa sucessiva. A: o doloso e o culposo são puníveis. C: o exculpante afasta a culpabilidade. D: vale para todas as excludentes. E: o acidental é penalmente irrelevante."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "A Lei 13.964/2019 incluiu parágrafo único no art. 25 do CP. A respeito dele, é correto afirmar:", "alternativas": ["A) Cria hipótese autônoma que dispensa os requisitos do caput.", "B) Aplica-se a qualquer cidadão que defenda refém.", "C) Refere-se ao agente de segurança pública que repele agressão ou risco de agressão a refém, observados os requisitos do caput.", "D) Torna a legítima defesa de terceiro presumida em favor do policial.", "E) Aplica-se apenas quando o refém consente na ação."], "gabarito": "C", "comentario": "O texto legal contempla agente de segurança pública, agressão ou risco de agressão a refém e observância do caput. A e D: não há dispensa nem presunção. B: o dispositivo é do agente de segurança. E: não se exige consentimento do refém (vida é indisponível)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre as combinações entre excludentes, assinale a alternativa correta.", "alternativas": ["A) Cabe legítima defesa real contra estado de necessidade real.", "B) Cabe legítima defesa real contra legítima defesa real recíproca.", "C) Cabe legítima defesa real contra agressão de inimputável.", "D) Não cabe legítima defesa contra o excesso de quem se defende.", "E) Cabe legítima defesa real contra exercício regular de direito."], "gabarito": "C", "comentario": "A agressão do inimputável é ilícita, então cabe legítima defesa. A, B, E: contra excludente real de ilicitude não cabe legítima defesa real, pois a conduta é lícita. D: contra o excesso cabe (sucessiva)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à legítima defesa de terceiro, assinale a alternativa correta.", "alternativas": ["A) Sempre depende de concordância do terceiro.", "B) Só pode ser exercida por parente do agredido.", "C) Se o bem é indisponível, como a vida, o agente pode defender o terceiro ainda que ele discorde; se disponível, exige-se concordância.", "D) Não é admitida para a defesa de bens patrimoniais.", "E) Afasta a culpabilidade do agente defensor."], "gabarito": "C", "comentario": "É a regra do curso: bem indisponível dispensa concordância; bem disponível a exige. A: nem sempre. B: qualquer pessoa pode defender. D: bens patrimoniais podem ser defendidos. E: afasta a ilicitude, não a culpabilidade."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "O STF, na ADPF 779, decidiu que o uso da tese da legítima defesa da honra é", "alternativas": ["A) constitucional em qualquer crime passional.", "B) inconstitucional em crimes de feminicídio ou de agressão contra mulheres, em qualquer fase, inclusive no júri.", "C) inconstitucional apenas na fase de inquérito.", "D) inconstitucional apenas no julgamento em plenário do júri.", "E) constitucional desde que haja prova da traição."], "gabarito": "B", "comentario": "A decisão vale em fase pré-processual, processual e no júri, por ofender dignidade, vida e igualdade de gênero. C e D restringem indevidamente; A e E afirmam constitucionalidade."}
+  ],
+  "ofic": [
+    {"banca": "FGV", "ano": "2024", "cargo": "GCM (GCM Vitória-ES)", "tipo": "me", "enunciado": "Bernardo, guarda municipal na cidade Alfa, estava estacionando o seu automóvel, no interior do seu domicílio, ocasião em que Tício, mediante o emprego de uma faca, determinou que este entregasse os seus pertences. Nesse contexto, Bernardo sacou a sua pistola, com o porte regular, e efetuou um disparo de arma de fogo em detrimento de Tício, atingindo-o no ombro. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Bernardo não responderá por qualquer crime em razão do (da)", "alternativas": ["A) estado de necessidade, causa excludente da tipicidade.", "B) legítima defesa, causa excludente da tipicidade.", "C) estado de necessidade, causa justificante.", "D) legítima defesa, causa justificante.", "E) legítima defesa, causa dirimente."], "gabarito": "D", "comentario": "Agressão injusta e atual com faca, reação moderada com a arma: legítima defesa (art. 25). Ela é causa justificante, que afasta a ilicitude. Afastam-se A e B (tipicidade) e E (dirimente é excludente de culpabilidade)."},
+    {"banca": "FGV", "ano": "2023", "cargo": "GCM (Pref. São José dos Campos)", "tipo": "me", "enunciado": "Durante uma manifestação na cidade, a Guarda Municipal é chamada para auxiliar no patrulhamento e na proteção das pessoas e do patrimônio público. Glauco, manifestante exaltado, se dirige a Bruno, guarda municipal em serviço, fazendo um movimento de iminente agressão contra o agente público. Bruno, por sua vez, usando moderadamente os meios necessários, repele a injusta agressão, causando uma pequena lesão à integridade física de Glauco. Nesse caso, e com base no Código Penal, a conduta de Bruno foi", "alternativas": ["A) lícita, uma vez que amparado pela excludente de ilicitude da legítima defesa.", "B) lícita, uma vez que amparado pela excludente de ilicitude do estado de necessidade.", "C) lícita, uma vez que amparado pela excludente de ilicitude do estrito cumprimento do dever legal.", "D) ilícita, uma vez que é vedado ao agente público agredir, em qualquer hipótese, um cidadão, ainda que para proteger direito seu ou de outrem de uma agressão atual ou iminente.", "E) ilícita, uma vez que, tendo causado lesão corporal leve em Glauco, o agente público deve responder pelo crime previsto no Código Penal."], "gabarito": "A", "comentario": "Todos os requisitos do art. 25 estão presentes: agressão injusta iminente, reação com meios necessários e moderação. Há legítima defesa, não estado de necessidade nem estrito cumprimento de dever."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Técnico Judiciário (TJ AP)", "tipo": "me", "enunciado": "João caminhava pelo Parque XYZ, no Município Alfa, ocasião em que Caio, empregando uma arma de fogo, anunciou a prática do crime, exigindo a entrega do telefone celular da vítima. João, após entrar em luta corporal com Caio, desferiu-lhe um soco no rosto, causando-lhe imediato desmaio. Socorrido no hospital mais próximo, Caio recobrou prontamente a consciência, demonstrando perfeito estado de saúde. Considerando as disposições do Código Penal, é correto afirmar que não há crime, uma vez que João atuou sob o manto do(a):", "alternativas": ["A) exercício regular de um direito, excludente de culpabilidade;", "B) exercício regular de um direito, excludente de ilicitude;", "C) estado de necessidade, excludente de ilicitude;", "D) legítima defesa, excludente de culpabilidade;", "E) legítima defesa, excludente de ilicitude."], "gabarito": "E", "comentario": "João repeliu agressão injusta e atual (assalto armado) com soco moderado. É legítima defesa, justificante que exclui a ilicitude. D erra ao chamar de excludente de culpabilidade."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Soldado (PM RJ)", "tipo": "me", "enunciado": "Após receberem informações no sentido de que um homem estaria agredindo a sua esposa, policiais militares dirigiram-se ao domicílio do casal, e viram Tício correndo com um facão na direção de Mévia, afirmando que a mataria. Ato contínuo, a mulher, policial civil, efetuou um disparo de arma de fogo em direção a Tício, matando-o. Considerando as disposições do Código Penal, Mévia não responderá por qualquer crime, tendo agido sob o manto do (da):", "alternativas": ["A) exercício regular de um direito, causa de exclusão de tipicidade;", "B) inexigibilidade de conduta diversa, causa de exclusão de ilicitude;", "C) estrito cumprimento do dever legal, causa de exclusão de tipicidade;", "D) estado de necessidade, causa de exclusão de ilicitude;", "E) legítima defesa, causa de exclusão de ilicitude."], "gabarito": "E", "comentario": "Agressão injusta e iminente à vida de Mévia, reação com arma de fogo: legítima defesa, excludente de ilicitude. A inexigibilidade de conduta diversa afasta culpabilidade, e a tipicidade não é excluída por justificantes."},
+    {"banca": "FGV", "ano": "2023", "cargo": "Técnico Jurídico (TJ RN)", "tipo": "me", "enunciado": "João caminhava pelo bairro de sua residência, ocasião em que visualizou um vizinho de longa data sendo vítima de roubo circunstanciado pelo emprego de arma de fogo. Ato contínuo, João correu em direção ao autor do fato, desferindo um soco em seu rosto. O acusado caiu ao solo e logrou se evadir. Considerando as disposições do Código Penal, é correto afirmar que João:", "alternativas": ["A) responderá pelo delito perpetrado, considerando que a legítima defesa de terceiros, causa dirimente, pressupõe o prévio pedido da parte interessada;", "B) responderá pelo delito perpetrado, considerando que inexiste legítima defesa de terceiros, mas apenas legítima defesa própria, causa dirimente;", "C) atuou sob o manto da inexigibilidade de conduta diversa, causa dirimente;", "D) atuou sob o manto da legítima defesa de terceiros, causa de justificação;", "E) atuou sob o manto do estado de necessidade, causa de justificação."], "gabarito": "D", "comentario": "O art. 25 protege direito próprio ou de outrem. O bem em risco (patrimônio e integridade da vítima) foi defendido sem pedido formal. Trata-se de causa de justificação, não dirimente."},
+    {"banca": "VUNESP", "ano": "2014", "cargo": "Inspetor (PC CE)", "tipo": "me", "enunciado": "Com relação à legítima defesa, segundo o disposto no Código Penal, é correto afirmar que o uso moderado dos meios necessários para repelir uma agressão consiste em um dos requisitos para caracterização da", "alternativas": ["A) legítima defesa, ainda que essa agressão seja justa.", "B) um dos requisitos para sua caraterização consiste na necessidade que a injusta agressão seja atual e não apenas iminente.", "C) um dos requisitos para sua caracterização consiste na exigência de que a repulsa à injusta agressão seja realizada contra direito seu, tendo em vista que se for praticada contra o direito alheio estar-se-á diante de estado de necessidade.", "D) a legítima defesa não resta caracterizada se for praticada contra uma agressão justa, ainda que observados os demais requisitos para sua caracterização.", "E) considera-se em legítima defesa aquele que pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se."], "gabarito": "D", "comentario": "A agressão precisa ser injusta; contra agressão justa não cabe a excludente. B erra ao exigir só atual, C ao restringir a direito próprio e E por trazer a definição do art. 24 (estado de necessidade)."},
+    {"banca": "FGV", "ano": "2020", "cargo": "Agente de Polícia Civil (PC RN)", "tipo": "me", "enunciado": "Joana caminhava pela rua, quando percebeu que um cachorro de grande porte se desvencilhou da coleira de seu dono e correu ferozmente em direção a uma criança que brincava na calçada. Com o objetivo de proteger a criança, Joana atirou uma pedra na cabeça do animal, que veio a falecer. Considerando os fatos acima, Joana agiu em:", "alternativas": ["A) estado de necessidade, que afasta a culpabilidade de sua conduta;", "B) legítima defesa de terceiro, que afasta a tipicidade de sua conduta;", "C) estado de necessidade, que afasta a ilicitude de sua conduta;", "D) legítima defesa de terceiro, que afasta a ilicitude de sua conduta;", "E) estado de necessidade, que afasta a tipicidade de sua conduta."], "gabarito": "C", "comentario": "O ataque espontâneo do animal não é agressão injusta, então o caso é de estado de necessidade (em favor de terceiro), que exclui a ilicitude. D erraria porque não há agressão humana injusta."},
+    {"banca": "FGV", "ano": "2021", "cargo": "Escrivão (PC AM)", "tipo": "me", "enunciado": "Leandro saiu para passear com seu cachorro, da raça Pitbull e, quando estava voltando pra casa, se depara com Jonas, seu antigo desafeto. Ao ver seu inimigo, atiça seu cachorro para atacá-lo. Diante da agressão injusta, Jonas saca sua arma e atira no cachorro, matando o animal. Com relação à situação jurídico-penal de Jonas, a tese defensiva que poderá ser alegada é", "alternativas": ["A) legítima defesa.", "B) estado de necessidade.", "C) exercício regular de direito.", "D) estrito cumprimento do dever legal.", "E) coação física irresistível."], "gabarito": "A", "comentario": "O cão foi usado como instrumento da agressão injusta do dono. A reação de Jonas é legítima defesa. Estado de necessidade seria o caso de animal que ataca por conta própria."},
+    {"banca": "FGV", "ano": "2022", "cargo": "Perito Criminal 4ª Classe (PC AM)", "tipo": "me", "enunciado": "Sérgio, andando na rua perto de sua residência, se depara com um cachorro de rua que parte em sua direção para atacá-lo. Muito assustado, Sérgio pega um canivete em seu bolso e mata o animal. Com relação à situação jurídico-penal de Sérgio, a tese defensiva que poderá ser alegada é", "alternativas": ["A) legítima defesa.", "B) estado de necessidade.", "C) exercício regular de direito.", "D) estrito cumprimento do dever legal.", "E) coação física irresistível."], "gabarito": "B", "comentario": "Sem agressão humana injusta (o cão ataca espontaneamente), o enquadramento é estado de necessidade. É o par da questão do cão atiçado, em que a resposta é legítima defesa."},
+    {"banca": "FGV", "ano": "2020", "cargo": "Delegado de Polícia (PC RN)", "tipo": "me", "enunciado": "Durante uma partida de futebol, Rogério agrediu Jonas com um soco, que lhe causou um leve ferimento no olho direito. No dia seguinte, Jonas vai tirar satisfação com Rogério e, no meio da discussão, saca uma arma de fogo e parte na direção de Rogério, que, então, retira de sua mochila um revólver que carregava legalmente e dispara contra Jonas, causando sua morte. Considerando a situação apresentada, com relação à morte de Jonas, Rogério:", "alternativas": ["A) responderá por homicídio, ficando, porém, isento de pena por ter atuado no exercício regular de direito;", "B) responderá por homicídio, pois provocou a situação em que se encontrava, afastando eventual excludente de ilicitude;", "C) não responderá por homicídio, considerando que agiu em legítima defesa, que é causa de exclusão da culpabilidade;", "D) responderá por homicídio culposo, pois agiu em excesso de legítima defesa;", "E) não responderá por homicídio, pois agiu em legítima defesa, o que afasta a ilicitude de sua conduta."], "gabarito": "E", "comentario": "A agressão do dia anterior já cessara; a nova é a de Jonas com arma, injusta e iminente. Rogério reage com meio compatível: legítima defesa, que exclui a ilicitude. A provocação remota não elimina a excludente."},
+    {"banca": "FGV", "ano": "2020", "cargo": "Estágio - Direito (MP RJ)", "tipo": "me", "enunciado": "Durante uma discussão verbal, Pedro percebeu que João estava prestes a lhe desferir um golpe com pedaço de madeira, razão pela qual pegou uma pedra no chão, seu único meio de defesa disponível, e a jogou em direção à cabeça do rival para se proteger da injusta agressão. Ocorre que, mesmo após João já estar caído em razão da pedrada recebida, Pedro persistiu desferindo socos na face de João. João pegou então um canivete que tinha no bolso e golpeou a perna de Pedro para que cessassem aquelas agressões. João apresentou lesões graves em razão dos socos recebidos de Pedro após a pedrada. Já Pedro ficou apenas com lesões de natureza leve em razão do golpe recebido com canivete. Descobertos os fatos em investigação, os autos são encaminhados ao Ministério Público. Por ocasião da análise, deverá ser concluído que:", "alternativas": ["A) Pedro agiu em legítima defesa a todo momento, logo a conduta de João ao desferir golpe com canivete não pode ser considerada amparada pela excludente de ilicitude, de forma que este poderá ser responsabilizado criminalmente pelo ato;", "B) Pedro agiu, inicialmente, amparado pela legítima defesa, mas houve excesso, possibilitando sua responsabilização pelo resultado causado em razão deste, bem como a legítima defesa de João ao desferir o golpe com canivete;", "C) Pedro não agiu amparado por qualquer excludente de ilicitude, podendo responder pelo crime de lesão corporal dolosa, em razão da pedrada e socos, enquanto João agia em legítima defesa, afastando a sua responsabilidade penal;", "D) Pedro e João não agiram amparados por qualquer causa excludente da ilicitude, podendo ambos ser responsabilizados pelas lesões causadas;", "E) Pedro e João agiram em legítima defesa durante todo o tempo, de modo que nenhum dos dois poderia ser responsabilizado criminalmente."], "gabarito": "B", "comentario": "Pedro defendeu-se legitimamente da primeira agressão, mas a continuação contra João já caído foi excesso extensivo. Esse excesso é agressão injusta, o que legitima o golpe de canivete de João: legítima defesa sucessiva."},
+    {"banca": "FCC", "ano": "2014", "cargo": "Analista de Controle Externo - Jurídica (TCE GO)", "tipo": "me", "enunciado": "Considere: I. Cícerus aceitou desafio para lutar. II. Marcus atingiu o agressor após uma agressão finda. III. Lícius reagiu a uma agressão iminente. Presentes os demais requisitos legais, a excludente da legítima defesa pode ser reconhecida em favor de", "alternativas": ["A) Lícius, apenas.", "B) Cícerus e Marcus.", "C) Cícerus e Lícius.", "D) Marcus e Lícius.", "E) Cícerus, apenas."], "gabarito": "A", "comentario": "Quem aceita o desafio consente com o combate, sem agressão injusta a repelir (I). Agressão finda é pretérita, e a reação é vingança (II). Só a reação a agressão iminente se enquadra no art. 25 (III)."},
+    {"banca": "FGV", "ano": "2017", "cargo": "Oficial de Justiça Avaliador Federal (TRT 12)", "tipo": "me", "enunciado": "Oficial de Justiça ingressa em comunidade no interior do Estado de Santa Catarina para realizar intimação de morador do local. Quando chega à rua, porém, depara-se com a situação em que um inimputável em razão de doença mental está atacando com um pedaço de madeira uma jovem de 22 anos que apenas caminhava pela localidade. Verificando que a vida da jovem estava em risco e não havendo outra forma de protegê-la, pega um outro pedaço de pau que estava no chão e desfere golpe no inimputável, causando lesão corporal de natureza grave. Com base apenas nas informações narradas, é correto afirmar que, de acordo com a doutrina majoritária, a conduta do Oficial de Justiça", "alternativas": ["A) não configura crime, em razão da atipicidade;", "B) não configura crime, em razão do estado de necessidade;", "C) configura crime, mas o resultado somente poderá ser imputado a título de culpa, em razão do estado de necessidade;", "D) não configura crime, em razão da legítima defesa;", "E) configura crime, tendo em vista que não havia direito próprio do Oficial de Justiça em risco para ser protegido."], "gabarito": "D", "comentario": "A agressão do inimputável é injusta, e o art. 25 protege direito de outrem. Houve legítima defesa de terceiro. E erra porque o dispositivo abrange direito alheio."},
+    {"banca": "FGV", "ano": "2021", "cargo": "Oficial de Justiça (TJ RO)", "tipo": "me", "enunciado": "Quando dois agentes, numa mesma dinâmica fática, direcionando suas condutas um contra o outro, atuam em legítima defesa real frente a uma atitude de legítima defesa putativa ou os dois agentes, numa mesma dinâmica fática, direcionando suas condutas um contra o outro, atuam em legítimas defesas putativas, concomitantemente, estará caracterizada hipótese de legítima defesa:", "alternativas": ["A) recíproca", "B) própria", "C) imprópria", "D) putativa", "E) sucessiva"], "gabarito": "A", "comentario": "A legítima defesa recíproca só existe se ao menos um dos lados age em putativa (real contra putativa) ou ambos em putativas. Entre duas reais é impossível. Sucessiva é a reação ao excesso."},
+    {"banca": "VUNESP", "ano": "2018", "cargo": "Investigador de Polícia (PC BA)", "tipo": "me", "enunciado": "O Código Penal, no art. 23, elenca as causas gerais ou genéricas de exclusão da ilicitude. Sobre tais excludentes, assinale a alternativa correta.", "alternativas": ["A) Morador não aceita que funcionário público, cumprindo ordem de juiz competente, adentre em sua residência para realizar busca e apreensão. Se o funcionário autorizar o arrombamento da porta e a entrada forçada, responderá pelo crime de violação de domicílio.", "B) O estrito cumprimento do dever legal é perfeitamente compatível com os crimes dolosos e culposos.", "C) Para a configuração do estado de necessidade, o bem jurídico deve ser exposto a perigo atual ou iminente, não provocado voluntariamente pelo agente.", "D) O reconhecimento da legítima defesa pressupõe que seja demonstrado que o agente agiu contra agressão injusta atual ou iminente nos limites necessários para fazer cessar tal agressão.", "E) Deve responder pelo crime de constrangimento ilegal aquele que não sendo autoridade policial prender agente em flagrante delito."], "gabarito": "D", "comentario": "D resume o art. 25 e o ônus de demonstrar a excludente. A: cumprimento de ordem judicial é estrito cumprimento do dever legal. C: o estado de necessidade exige perigo atual, não iminente. E: qualquer pessoa pode prender em flagrante (exercício regular de direito)."},
+    {"banca": "FCC", "ano": "2018", "cargo": "Defensor Público (DPE MA)", "tipo": "me", "enunciado": "A legítima defesa é meio de exclusão da ilicitude em face de qualquer injusta agressão, desde que os bens jurídicos atacados sejam o", "alternativas": ["A) patrimônio, a vida ou a integridade corporal.", "B) é cabível ainda que o bem agredido esteja submetido a outra forma de especial proteção, como o proprietário que ameaça o inquilino para que preserve o imóvel.", "C) se legitima como forma de exclusão da antijuridicidade diante de agressão injusta, entendida como aquela realizada mediante comportamento do agressor que implique em crime doloso.", "D) quando praticada em excesso, após cessada a agressão, implica em punição na modalidade culposa.", "E) exclui a antijuridicidade da conduta quando repele agressão injusta que esteja ocorrendo ou em vias de ocorrer, desde que a ação defensiva seja moderada e utilize os meios necessários."], "gabarito": "E", "comentario": "E reproduz o art. 25. Qualquer bem pode ser defendido (A erra por restringir); a agressão injusta não precisa ser crime doloso (C); e o excesso após cessar é punível por dolo ou culpa conforme o caso (D)."}
+  ],
+  "lei": []
+}

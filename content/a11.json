@@ -1,0 +1,818 @@
+{
+  "id": "a11",
+  "titulo": "Licitações e contratos (Lei 14.133/2021)",
+  "resumo": [
+    {
+      "titulo": "A. Regime único, princípios e agentes",
+      "texto": [
+        "A **Lei 14.133/2021** é o regime único de licitações e contratos da Administração. A Lei 8.666/1993, a Lei do Pregão e o RDC foram **revogados em 30/12/2023**. Contratos firmados sob a lei antiga continuam regidos por ela (art. 190); a opção por licitar pela lei antiga durou até a data do art. 193, II (arts. 191 e 193).",
+        "O art. 5º lista os princípios que devem ser observados, entre eles planejamento, transparência, eficácia, **segregação de funções**, motivação, vinculação ao edital, julgamento objetivo, competitividade, celeridade e economicidade, além do desenvolvimento nacional sustentável. Os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE) continuam presentes.",
+        "A licitação é conduzida por **agente de contratação**, servidor efetivo ou empregado público dos quadros permanentes, até a homologação (art. 8º). Para bens e serviços especiais pode haver **comissão de contratação** de no mínimo três membros. No pregão, o agente chama-se pregoeiro."
+      ],
+      "itens": [
+        "A lei é o regime [[único]] de licitações e contratos.",
+        "O agente de contratação deve ser servidor [[efetivo]] ou empregado permanente (art. 8º).",
+        "Segregação de funções: [[quem conduz a licitação não fiscaliza o contrato]].",
+        "Comissão de contratação com no mínimo [[três membros]]."
+      ],
+      "exemplo": "Um secretário nomeia um ocupante exclusivo de cargo em comissão como agente de contratação. A nomeação é inválida, porque o agente deve ser servidor efetivo ou empregado permanente.",
+      "juris": [],
+      "atencao": "Não confunda agente de contratação (regra geral), pregoeiro (no pregão) e comissão de contratação (para bens e serviços especiais)."
+    },
+    {
+      "titulo": "B. Modalidades e definições",
+      "texto": [
+        "São **cinco** as modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28). Não existe mais convite nem tomada de preços, e é **vedada** a criação de outras modalidades ou a combinação entre elas (art. 28, § 2º).",
+        "O **pregão** é **obrigatório** para aquisição de bens e serviços comuns (art. 6º, XLI). A **concorrência** serve a bens e serviços especiais e a obras e serviços de engenharia, comuns ou especiais (art. 6º, XXXVIII). O **concurso** escolhe trabalho técnico, científico ou artístico, com prêmio ou remuneração (art. 6º, XXXIX). O **leilão** aliena bens imóveis e móveis inservíveis ou apreendidos ao maior lance (art. 6º, XL). O **diálogo competitivo** serve a objetos inovadores ou complexos, com proposta final após os diálogos (art. 6º, XLII)."
+      ],
+      "itens": [
+        "Pregão: [[obrigatório]] para bens e serviços comuns (art. 6º, XLI).",
+        "Concorrência: bens e serviços especiais e [[obras]] (art. 6º, XXXVIII).",
+        "Leilão: alienação de imóveis e móveis [[inservíveis ou apreendidos]] (art. 6º, XL).",
+        "Diálogo competitivo: objetos [[inovadores ou complexos]] (art. 6º, XLII)."
+      ],
+      "exemplo": "Um órgão quer comprar papel A4 e cartuchos, bens comuns. A modalidade obrigatória é o pregão, com critério de menor preço ou maior desconto.",
+      "juris": [],
+      "atencao": "Cebraspe troca pregão por concorrência para bens comuns. Para bem comum, o pregão é obrigatório."
+    },
+    {
+      "titulo": "C. Critérios de julgamento e fases",
+      "texto": [
+        "O julgamento das propostas segue um dos critérios do art. 33: menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no leilão) e maior retorno econômico. Não existem mais os tipos da Lei 8.666: o critério é escolhido conforme o objeto e a modalidade.",
+        "O processo tem as fases, em sequência: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação (art. 17, I a VII). Em regra, o julgamento antecede a habilitação. A inversão é possível por **ato motivado** e desde que prevista no edital (art. 17, § 1º). A forma é **preferencialmente eletrônica**; a presencial exige motivação e sessão gravada em áudio e vídeo (art. 17, § 2º)."
+      ],
+      "itens": [
+        "Menor preço, maior desconto, técnica e preço, maior lance e [[maior retorno econômico]] (art. 33).",
+        "Ordem das fases: preparatória, edital, propostas, [[julgamento]], [[habilitação]], recursal e homologação.",
+        "Inversão entre julgamento e habilitação exige [[ato motivado]] e previsão no edital.",
+        "Sessão presencial deve ser [[gravada em áudio e vídeo]] (art. 17, § 2º)."
+      ],
+      "exemplo": "Um edital prevê habilitação antes do julgamento, com justificativa e previsão expressa. A inversão é válida (art. 17, § 1º).",
+      "juris": [],
+      "atencao": "A regra é julgar antes de habilitar. A inversão só vale com ato motivado e previsão no edital."
+    },
+    {
+      "titulo": "D. Contratação direta: inexigibilidade, dispensa e processo",
+      "texto": [
+        "A **inexigibilidade** (art. 74) ocorre quando a competição é **inviável**. O rol é exemplificativo (“em especial”): fornecedor exclusivo, artista consagrado contratado diretamente ou por empresário exclusivo, serviço técnico especializado de natureza predominantemente intelectual com notória especialização, credenciamento e imóvel de características que tornem necessária sua escolha. A inexigibilidade é **vedada** para publicidade e divulgação (art. 74, III).",
+        "A **dispensa** (art. 75) ocorre quando a competição é possível, mas a lei autoriza não licitar. O rol é taxativo. Os valores de 2026 foram atualizados pelo **Decreto 12.807/2025**: dispensável abaixo de R$ 130.984,20 para obras, serviços de engenharia e manutenção de veículos, e abaixo de R$ 65.492,11 para os demais serviços e compras. Os valores originais da lei eram R$ 100 mil e R$ 50 mil.",
+        "O processo de contratação direta deve ser instruído com documento de formalização da demanda, estimativa de despesa, parecer jurídico, demonstração de compatibilidade orçamentária, justificativa de preço e autorização da autoridade competente (art. 72)."
+      ],
+      "itens": [
+        "Inexigibilidade: competição [[inviável]]; rol [[exemplificativo]] (art. 74).",
+        "Dispensa: competição possível; rol [[taxativo]] (art. 75).",
+        "Inexigível para [[publicidade e divulgação]]: vedado (art. 74, III).",
+        "Valor de 2026 para obras e engenharia: abaixo de [[R$ 130.984,20]] (Decreto 12.807/2025)."
+      ],
+      "exemplo": "Um município contrata cantor consagrado por intermédio de empresário que tem carta de exclusividade apenas para a data da festa. A inexigibilidade não é válida por esse empresário, porque a lei exige exclusividade permanente.",
+      "juris": [
+        {
+          "t": "Decreto 12.807/2025: atualiza os valores da Lei 14.133 (dispensa abaixo de R$ 130.984,20 para obras e engenharia e R$ 65.492,11 para os demais casos; grande vulto acima de R$ 261.968.421,04), com vigência desde 01/01/2026.",
+          "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12807.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca pode cobrar o valor original da lei (R$ 100 mil e R$ 50 mil) ou o atualizado. Leia o enunciado. Fracionar compra para caber no limite de dispensa é ilegal."
+    },
+    {
+      "titulo": "E. Emergência, calamidade e licitação dispensada",
+      "texto": [
+        "Na **emergência ou calamidade pública**, a dispensa vale somente para a aquisição dos bens necessários à situação emergencial e para as parcelas de obras e serviços concluíveis em **até um ano** da ocorrência. São vedadas a **prorrogação** dos contratos e a **recontratação** da empresa já contratada com base nesse inciso (art. 75, VIII).",
+        "A licitação deserta ou fracassada pode ser dispensada se, há menos de um ano, o edital for repetido com as mesmas condições e não tiverem surgido interessados ou as propostas forem manifestamente superiores aos preços de mercado (art. 75, III, a e b).",
+        "A **licitação dispensada** (art. 76) ocorre quando a própria lei afasta a licitação em certas alienações, como doação, permuta e dação em pagamento. Nesses casos não há margem de discricionariedade."
+      ],
+      "itens": [
+        "Emergência: prazo máximo de [[um ano]] para as parcelas (art. 75, VIII).",
+        "Emergência: [[vedada a prorrogação]] e a recontratação da mesma empresa.",
+        "Licitação deserta há menos de um ano: dispensável se as condições do edital forem [[mantidas]] (art. 75, III, a).",
+        "Dispensada (art. 76) é hipótese em que a lei [[afasta a licitação]]."
+      ],
+      "exemplo": "Após uma enchente, o município contrata a reconstrução de uma ponte por um ano e quer prorrogar o contrato por mais seis meses com a mesma empresa. A prorrogação é vedada (art. 75, VIII).",
+      "juris": [],
+      "atencao": "Emergência não admite prorrogação, nem recontratação com base no inciso VIII. Cebraspe cobra essa vedação."
+    },
+    {
+      "titulo": "F. Cláusulas exorbitantes e duração",
+      "texto": [
+        "O contrato administrativo confere à Administração as prerrogativas do art. 104: modificar e extinguir unilateralmente, fiscalizar, aplicar sanções e ocupar provisoriamente bens e pessoal, em caso de risco a serviço essencial ou para acautelar apuração de faltas. As cláusulas econômico-financeiras e monetárias **não podem ser alteradas sem a concordância** do contratado (art. 104, § 1º).",
+        "Serviços e fornecimentos contínuos podem ter vigência de até **cinco anos**, prorrogáveis até o limite de **dez anos** no total, desde que previsto no edital e atestada a vantajosidade (arts. 106 e 107). Os contratos por escopo se prorrogam automaticamente quando o objeto não é concluído no prazo previsto."
+      ],
+      "itens": [
+        "Modificar e extinguir [[unilateralmente]] são prerrogativas (art. 104, I e II).",
+        "Cláusula econômico-financeira: alteração exige [[concordância do contratado]] (art. 104, § 1º).",
+        "Serviços contínuos: até [[cinco anos]], prorrogáveis até dez anos no total.",
+        "Contrato por escopo: prazo [[prorrogado automaticamente]] se o objeto não for concluído."
+      ],
+      "exemplo": "Uma empresa de coleta de lixo abandona o serviço. A Prefeitura assume provisoriamente os caminhões dela, com base no art. 104, V, a, por risco à prestação de serviço essencial.",
+      "juris": [],
+      "atencao": "Pegadinha: o contrato de serviço contínuo não passa de dez anos no total, nem da regra antiga de 60 meses da Lei 8.666."
+    },
+    {
+      "titulo": "G. Alterações e equilíbrio econômico-financeiro",
+      "texto": [
+        "A alteração **unilateral** obriga o contratado a aceitar acréscimos ou supressões de até **25%** do valor inicial atualizado. Em reforma de edifício ou equipamento, o acréscimo pode chegar a **50%** (art. 125). Supressões acima de 25% só ocorrem por acordo entre as partes.",
+        "O equilíbrio econômico-financeiro pode ser recomposto em casos de álea extraordinária: **fato do príncipe** (ato geral do Estado que repercute no contrato, como um novo tributo), **fato da administração** (ação ou omissão da própria contratante, como não liberar a área), caso fortuito, força maior e teoria da imprevisão. Reajuste e repactuação tratam da álea ordinária.",
+        "A **matriz de riscos**, quando prevista, distribui os riscos entre as partes. É obrigatória em obras e serviços de grande vulto e nos regimes de contratação integrada e semi-integrada."
+      ],
+      "itens": [
+        "Alteração unilateral: até [[25%]] do valor inicial atualizado (art. 125).",
+        "Reforma de edifício ou equipamento: acréscimo de até [[50%]] (art. 125).",
+        "Fato do príncipe: ato [[geral]] do Estado que repercute no contrato.",
+        "Fato da administração: ato ou omissão da [[própria contratante]]."
+      ],
+      "exemplo": "Em um contrato de reforma de R$ 1 milhão, a Administração quer acrescer R$ 450 mil unilateralmente. É possível, porque o limite de 50% vale para reforma (art. 125).",
+      "juris": [],
+      "atencao": "25% é a regra; 50% só vale para acréscimos em reforma de edifício ou equipamento. Não confunda fato do príncipe (geral) com fato da administração (específico)."
+    },
+    {
+      "titulo": "H. Garantia, extinção e sanções",
+      "texto": [
+        "A garantia contratual pode ser prestada em caução em dinheiro ou títulos, seguro-garantia, fiança bancária ou título de capitalização. Seu percentual, nas contratações de obras, serviços e fornecimentos, é de até 5% do valor inicial do contrato, podendo ser majorado até 10% se justificado pela complexidade técnica e pelos riscos envolvidos (art. 98). Em serviços e fornecimentos contínuos com vigência superior a um ano, usa-se o valor anual do contrato (art. 98, parágrafo único).",
+        "O contratado pode pedir a extinção do contrato, entre outras hipóteses, quando houver atraso de pagamento superior a **dois meses**, ou suspensão de execução por ordem da Administração por mais de três meses.",
+        "As sanções do art. 156 são: advertência; multa de **0,5% a 30%** do valor do contrato; **impedimento de licitar e contratar**, pelo prazo máximo de três anos, no âmbito do ente que aplicou a sanção; e **declaração de inidoneidade**, de três a seis anos, em todos os entes federativos. A multa pode ser cumulada com as demais sanções."
+      ],
+      "itens": [
+        "Atraso de pagamento que autoriza pedir extinção: [[mais de dois meses]].",
+        "Multa contratual: de [[0,5% a 30%]] do valor do contrato (art. 156, § 3º).",
+        "Impedimento de licitar: alcance no [[ente que aplicou]], até três anos (art. 156, § 4º).",
+        "Inidoneidade: [[todos os entes]], de três a seis anos (art. 156, § 5º)."
+      ],
+      "exemplo": "Um órgão municipal aplica impedimento de licitar a uma empresa por dois anos. A sanção vale no âmbito do município que a aplicou, não nos demais entes.",
+      "juris": [],
+      "atencao": "Impedimento vale só no ente que aplicou. Inidoneidade vale em todos os entes. Cebraspe troca os dois."
+    }
+  ],
+  "mnem": [
+    {
+      "sigla": "LIMPE",
+      "significado": "Legalidade, impessoalidade, moralidade, publicidade e eficiência (princípios do caput do art. 37 da CF)."
+    }
+  ],
+  "quadros": [
+    {
+      "titulo": "Modalidades da Lei 14.133",
+      "cor": "azul",
+      "linhas": [
+        "Pregão: [[bens e serviços comuns]] (obrigatório)",
+        "Concorrência: [[bens especiais e obras]]",
+        "Concurso: trabalho [[técnico, científico ou artístico]]",
+        "Leilão: alienação de imóveis e móveis [[inservíveis ou apreendidos]]",
+        "Diálogo competitivo: objeto [[inovador ou complexo]]"
+      ],
+      "caiEmProva": "A banca troca o pregão pela concorrência para bens comuns. Lembre que o pregão é obrigatório para bens e serviços comuns."
+    },
+    {
+      "titulo": "Critérios de julgamento",
+      "cor": "verde",
+      "linhas": [
+        "Menor preço ou [[maior desconto]]: pregão e concorrência",
+        "Melhor técnica ou conteúdo artístico: [[concurso]] e concorrência",
+        "Técnica e preço: [[concorrência]]",
+        "Maior lance: [[leilão]]",
+        "Maior retorno econômico: [[contratos de eficiência]]"
+      ],
+      "caiEmProva": "A questão pede o critério para o objeto informado. Identifique primeiro a modalidade e depois o critério."
+    },
+    {
+      "titulo": "Inexigível × dispensável × dispensada",
+      "cor": "roxo",
+      "linhas": [
+        "Inexigível (art. 74): competição [[inviável]]; rol [[exemplificativo]]",
+        "Dispensável (art. 75): competição possível; rol [[taxativo]]",
+        "Dispensada (art. 76): a lei [[afasta a licitação]]",
+        "Inexigível: [[vedada]] para publicidade e divulgação",
+        "Exemplo de dispensada: [[dação em pagamento]] ou permuta"
+      ],
+      "caiEmProva": "Pergunte sempre se a competição é possível. Inexigibilidade: não. Dispensa: sim, mas a lei autoriza não licitar."
+    },
+    {
+      "titulo": "Dispensa por valor (2026)",
+      "cor": "laranja",
+      "linhas": [
+        "Obras, engenharia e manutenção de veículos: [[abaixo de R$ 130.984,20]]",
+        "Demais serviços e compras: [[abaixo de R$ 65.492,11]]",
+        "Valores originais da lei: [[R$ 100 mil e R$ 50 mil]]",
+        "Fonte: [[Decreto 12.807/2025]], vigente desde 01/01/2026",
+        "Grande vulto: [[acima de R$ 261.968.421,04]] (art. 6º, XXII)"
+      ],
+      "caiEmProva": "A banca pode trazer o valor original ou o atualizado. Leia o enunciado para saber qual vale."
+    },
+    {
+      "titulo": "Prerrogativas do art. 104",
+      "cor": "vermelho",
+      "linhas": [
+        "[[Modificar]] unilateralmente (I)",
+        "[[Extinguir]] unilateralmente (II)",
+        "[[Fiscalizar]] a execução (III)",
+        "[[Aplicar sanções]] (IV)",
+        "[[Ocupar provisoriamente]] bens e pessoal (V)"
+      ],
+      "caiEmProva": "A alternativa errada costuma dizer que a alteração de cláusula econômico-financeira é unilateral. Ela exige concordância do contratado (§ 1º)."
+    },
+    {
+      "titulo": "Alterações e equilíbrio",
+      "cor": "azul",
+      "linhas": [
+        "Unilateral: até [[25%]] (art. 125)",
+        "Reforma de edifício ou equipamento: até [[50%]]",
+        "Supressão acima de 25%: só por [[acordo]]",
+        "Fato do príncipe: ato [[geral]] do Estado",
+        "Fato da administração: ação ou omissão da [[própria contratante]]"
+      ],
+      "caiEmProva": "Os números 25% e 50% são os mais cobrados. A regra é 25%; 50% só em reforma."
+    },
+    {
+      "titulo": "Sanções do art. 156",
+      "cor": "vermelho",
+      "linhas": [
+        "Advertência",
+        "Multa: [[0,5% a 30%]] do valor do contrato",
+        "Impedimento de licitar: até [[3 anos]], no ente que aplicou",
+        "Inidoneidade: [[3 a 6 anos]], em todos os entes",
+        "A multa pode ser [[cumulada]] com as demais"
+      ],
+      "caiEmProva": "Cebraspe inverte o alcance do impedimento e da inidoneidade. Impedimento: um ente. Inidoneidade: todos."
+    },
+    {
+      "titulo": "Duração dos contratos",
+      "cor": "verde",
+      "linhas": [
+        "Serviços e fornecimentos contínuos: até [[5 anos]]",
+        "Prorrogação: até [[10 anos]] no total, com vantajosidade atestada",
+        "Contrato por escopo: prorrogado [[automaticamente]] se não concluído",
+        "Duração de contratos com receita ou eficiência: [[até 10 anos]] (sem investimento)"
+      ],
+      "caiEmProva": "A regra da Lei 8.666 (60 meses) não existe mais. Para contínuos, o teto é de dez anos no total."
+    },
+    {
+      "titulo": "Extinção pelo contratado",
+      "cor": "laranja",
+      "linhas": [
+        "Atraso de pagamento: [[mais de dois meses]]",
+        "Suspensão por ordem da Administração: [[mais de três meses]]",
+        "Alteração acima do limite de 25% (salvo acordo)",
+        "Não liberação de área ou objeto pela Administração"
+      ],
+      "caiEmProva": "A banca cobra o prazo de dois meses, e não 90 dias. Confira sempre o número do enunciado."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Lei 14.133 é o regime único; Lei 8.666 revogada",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que a Lei 8.666 ainda vale para novos contratos. Ela foi revogada em 30/12/2023 e os contratos antigos seguem sob a lei antiga."
+    },
+    {
+      "ponto": "Modalidades: cinco, sem convite nem tomada de preços",
+      "banca": "Cebraspe",
+      "como": "A alternativa errada cita convite ou tomada de preços para contratações de pequeno valor. A lista é fechada (art. 28)."
+    },
+    {
+      "ponto": "Pregão obrigatório para bens e serviços comuns",
+      "banca": "Cebraspe",
+      "como": "A banca troca o pregão pela concorrência ou afirma que o pregão é facultativo. O pregão é obrigatório (art. 6º, XLI)."
+    },
+    {
+      "ponto": "Agente de contratação: servidor efetivo ou empregado permanente",
+      "banca": "Cebraspe",
+      "como": "A banca aceita ocupante exclusivo de cargo em comissão. A regra é servidor efetivo ou empregado permanente (art. 8º)."
+    },
+    {
+      "ponto": "Ordem das fases e inversão por ato motivado",
+      "banca": "Cebraspe",
+      "como": "A banca inverte a ordem e omite a exigência de ato motivado e previsão no edital (art. 17, § 1º)."
+    },
+    {
+      "ponto": "Inexigibilidade: rol exemplificativo; dispensa: rol taxativo",
+      "banca": "Cebraspe",
+      "como": "A banca troca o caráter dos dois rols. O art. 74 usa a expressão “em especial”."
+    },
+    {
+      "ponto": "Inexigibilidade vedada para publicidade e divulgação",
+      "banca": "Cebraspe",
+      "como": "A alternativa errada diz que notória especialização permite inexigibilidade para publicidade. A vedação está no art. 74, III."
+    },
+    {
+      "ponto": "Emergência: prazo de um ano, sem prorrogação nem recontratação",
+      "banca": "Cebraspe",
+      "como": "A banca permite prorrogação ou recontratação da mesma empresa. O art. 75, VIII veda ambas."
+    },
+    {
+      "ponto": "Valores de dispensa atualizados pelo Decreto 12.807/2025",
+      "banca": "Cebraspe",
+      "como": "A banca cita o valor original ou um valor desatualizado. Leia o enunciado e confira a data do fato."
+    },
+    {
+      "ponto": "Alteração unilateral de até 25%; reforma até 50%",
+      "banca": "Cebraspe",
+      "como": "A banca aplica 50% a obra comum ou a serviço. O limite de 50% vale só para reforma de edifício ou equipamento (art. 125)."
+    },
+    {
+      "ponto": "Cláusula econômico-financeira não se altera sem concordância",
+      "banca": "Cebraspe",
+      "como": "A alternativa errada diz que a Administração pode alterar preço unilateralmente. A concordância do contratado é exigida (art. 104, § 1º)."
+    },
+    {
+      "ponto": "Fato do príncipe x fato da administração",
+      "banca": "Cebraspe",
+      "como": "A banca troca os conceitos. Fato do príncipe é ato geral do Estado; fato da administração é ato da própria contratante."
+    },
+    {
+      "ponto": "Multa de 0,5% a 30%; impedimento até 3 anos no ente; inidoneidade de 3 a 6 anos em todos os entes",
+      "banca": "Cebraspe",
+      "como": "A banca troca o alcance do impedimento e o da inidoneidade. Impedimento: um ente. Inidoneidade: todos."
+    },
+    {
+      "ponto": "Extinção pelo contratado: atraso de pagamento superior a dois meses",
+      "banca": "Cebraspe",
+      "como": "A banca usa 90 dias, prazo da lei antiga. Correto: mais de dois meses."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual é o regime de licitações vigente para novos processos?",
+      "v": "A Lei 14.133/2021, que é regime único (art. 1º)."
+    },
+    {
+      "f": "Quando foram revogadas a Lei 8.666, a Lei do Pregão e o RDC?",
+      "v": "Em 30/12/2023. Contratos firmados sob a lei antiga seguem regidos por ela."
+    },
+    {
+      "f": "Quem pode ser agente de contratação?",
+      "v": "Servidor efetivo ou empregado público dos quadros permanentes (art. 8º)."
+    },
+    {
+      "f": "Quantas modalidades de licitação existem na Lei 14.133?",
+      "v": "Cinco: pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)."
+    },
+    {
+      "f": "Pode a Administração criar outra modalidade ou combinar modalidades?",
+      "v": "Não. É vedado (art. 28, § 2º)."
+    },
+    {
+      "f": "Qual modalidade é obrigatória para bens e serviços comuns?",
+      "v": "Pregão, com critério de menor preço ou maior desconto (art. 6º, XLI)."
+    },
+    {
+      "f": "Qual a modalidade para alienar imóveis e móveis inservíveis ou apreendidos?",
+      "v": "Leilão, pelo maior lance (art. 6º, XL)."
+    },
+    {
+      "f": "Qual a modalidade para objetos inovadores ou complexos?",
+      "v": "Diálogo competitivo, com proposta final após os diálogos (art. 6º, XLII)."
+    },
+    {
+      "f": "Qual a modalidade para escolher trabalho técnico, científico ou artístico, com prêmio?",
+      "v": "Concurso (art. 6º, XXXIX)."
+    },
+    {
+      "f": "Em que ordem se dão as fases do processo de licitação?",
+      "v": "Preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação (art. 17)."
+    },
+    {
+      "f": "Pode a habilitação anteceder o julgamento?",
+      "v": "Sim, por ato motivado e se previsto no edital (art. 17, § 1º)."
+    },
+    {
+      "f": "Qual a forma preferencial de licitação?",
+      "v": "A eletrônica. A presencial exige motivação e sessão gravada em áudio e vídeo (art. 17, § 2º)."
+    },
+    {
+      "f": "Qual o valor da dispensa por valor para obras e engenharia em 2026?",
+      "v": "Abaixo de R$ 130.984,20 (Decreto 12.807/2025, art. 75, I)."
+    },
+    {
+      "f": "Qual o valor da dispensa por valor para demais serviços e compras em 2026?",
+      "v": "Abaixo de R$ 65.492,11 (Decreto 12.807/2025, art. 75, II)."
+    },
+    {
+      "f": "Qual a diferença central entre inexigibilidade e dispensa?",
+      "v": "Na inexigibilidade a competição é inviável; na dispensa ela é possível, mas a lei autoriza não licitar."
+    },
+    {
+      "f": "Pode haver inexigibilidade para serviços de publicidade?",
+      "v": "Não (art. 74, III)."
+    },
+    {
+      "f": "Em emergência, o contrato pode ser prorrogado?",
+      "v": "Não (art. 75, VIII)."
+    },
+    {
+      "f": "Em emergência, qual o prazo para concluir as parcelas de obras e serviços?",
+      "v": "Um ano, contado da ocorrência (art. 75, VIII)."
+    },
+    {
+      "f": "Quais prerrogativas a Administração tem nos contratos?",
+      "v": "Modificar e extinguir unilateralmente, fiscalizar, aplicar sanções e ocupar provisoriamente bens e pessoal (art. 104)."
+    },
+    {
+      "f": "Pode a Administração alterar unilateralmente cláusula econômico-financeira?",
+      "v": "Não, sem concordância prévia do contratado (art. 104, § 1º)."
+    },
+    {
+      "f": "Qual o limite da alteração unilateral de contrato?",
+      "v": "Acréscimos ou supressões de até 25% do valor inicial atualizado (art. 125)."
+    },
+    {
+      "f": "Qual o limite de acréscimo em reforma de edifício ou equipamento?",
+      "v": "50% (art. 125)."
+    },
+    {
+      "f": "O que é fato do príncipe?",
+      "v": "Ato geral do Estado que repercute no contrato, como a criação de novo tributo."
+    },
+    {
+      "f": "O que é fato da administração?",
+      "v": "Ação ou omissão da própria contratante que atinge o contrato, como não liberar a área."
+    },
+    {
+      "f": "Qual a duração de serviços contínuos e o limite com prorrogação?",
+      "v": "Até 5 anos, prorrogáveis até 10 anos no total, com vantajosidade atestada."
+    },
+    {
+      "f": "Quando o contratado pode pedir a extinção por atraso de pagamento?",
+      "v": "Quando o atraso for superior a dois meses."
+    },
+    {
+      "f": "Qual a multa contratual, em percentual?",
+      "v": "De 0,5% a 30% do valor do contrato (art. 156, § 3º)."
+    },
+    {
+      "f": "Qual o prazo máximo do impedimento de licitar e contratar?",
+      "v": "Três anos, no âmbito do ente que aplicou a sanção (art. 156, § 4º)."
+    },
+    {
+      "f": "Qual o prazo da declaração de inidoneidade?",
+      "v": "De três a seis anos, em todos os entes federativos (art. 156, § 5º)."
+    },
+    {
+      "f": "Qual é a sanção mais grave do art. 156?",
+      "v": "Declaração de inidoneidade, com alcance em todos os entes federativos."
+    },
+    {
+      "f": "O que é matriz de riscos?",
+      "v": "Cláusula que distribui os riscos entre as partes. É obrigatória em obras e serviços de grande vulto e na contratação integrada e semi-integrada."
+    },
+    {
+      "f": "A partir de que valor a contratação é de grande vulto?",
+      "v": "Acima de R$ 261.968.421,04 (Decreto 12.807/2025, art. 6º, XXII)."
+    }
+  ],
+  "ofic": [],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os princípios e os agentes da licitação na Lei 14.133/2021, julgue os itens. I. Pelo princípio da segregação de funções, é vedado designar o mesmo agente para funções suscetíveis a riscos, como conduzir a licitação e fiscalizar o contrato (art. 5º). II. O agente de contratação pode ser ocupante exclusivamente de cargo em comissão, desde que designado pela autoridade competente (art. 8º). III. A licitação é conduzida por agente de contratação até a homologação (art. 8º). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item II está errado: o agente deve ser servidor efetivo ou empregado público dos quadros permanentes (art. 8º). Os itens I e III reproduzem os arts. 5º e 8º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as modalidades de licitação, julgue os itens. I. O pregão é obrigatório para a aquisição de bens e serviços comuns (art. 6º, XLI). II. É vedada a criação de outras modalidades de licitação, bem como a combinação entre elas (art. 28, § 2º). III. O convite é admitido para contratações de pequeno valor (art. 28). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item III está errado: a lista do art. 28 é fechada e não inclui o convite. Os itens I e II estão corretos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as fases do processo de licitação, julgue os itens. I. As fases são, em sequência: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação (art. 17). II. Em regra, o julgamento antecede a habilitação; a inversão exige ato motivado e previsão no edital (art. 17, § 1º). III. A sessão pública presencial dispensa registro em ata e gravação, por ser excepcional (art. 17, § 2º). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "O item III está errado: a sessão presencial, quando motivada, deve ser registrada em ata e gravada em áudio e vídeo (art. 17, § 2º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre leilão, concurso e diálogo competitivo, julgue os itens. I. O leilão é a modalidade para alienar bens imóveis e móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance (art. 6º, XL). II. O diálogo competitivo é adequado para objetos inovadores ou complexos, com proposta final apresentada após o encerramento dos diálogos (art. 6º, XLII). III. O concurso é a modalidade para aquisição de bens de consumo pelo menor preço (art. 6º, XXXIX). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "D",
+      "comentario": "O item III está errado: o concurso serve à escolha de trabalho técnico, científico ou artístico, com critério de melhor técnica ou conteúdo artístico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a contratação direta, julgue os itens. I. O rol de hipóteses de inexigibilidade do art. 74 é exemplificativo, enquanto o de dispensa do art. 75 é taxativo. II. A inexigibilidade é vedada para serviços de publicidade e divulgação (art. 74, III). III. Mantidas as condições do edital, é dispensável a licitação quando a licitação anterior, realizada há menos de um ano, restou deserta (art. 75, III, a). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Nenhum item está certo.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Todos os itens estão corretos: o art. 74 usa a expressão “em especial”, o art. 74, III veda a inexigibilidade para publicidade, e o art. 75, III, a trata da licitação deserta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os valores de dispensa por valor em 2026, julgue os itens. I. Para obras e serviços de engenharia, a dispensa por valor em 2026 se aplica a contratações inferiores a R$ 130.984,20 (Decreto 12.807/2025). II. Os valores originais da Lei 14.133 para a dispensa por valor eram de R$ 100.000,00 para obras e engenharia e de R$ 50.000,00 para os demais serviços e compras (art. 75, I e II). III. Os valores de dispensa por valor não podem ser atualizados por decreto, por estarem fixados na própria lei. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item III está errado: o art. 182 da Lei 14.133 permite a atualização dos valores, e o Decreto 12.807/2025 a fez para 2026. Os itens I e II estão corretos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a contratação emergencial, julgue os itens. I. Na contratação emergencial, admite-se a prorrogação do contrato, desde que a situação emergencial persista (art. 75, VIII). II. Na contratação emergencial, a aquisição limita-se aos bens necessários ao atendimento da situação emergencial ou calamitosa (art. 75, VIII). III. As parcelas de obras e serviços devem ser concluídas no prazo máximo de um ano, contado da ocorrência (art. 75, VIII). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item I está errado: a prorrogação dos contratos emergenciais é vedada (art. 75, VIII). Os itens II e III reproduzem o inciso VIII."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre contratos administrativos, julgue os itens. I. As cláusulas econômico-financeiras não podem ser alteradas sem prévia concordância do contratado (art. 104, § 1º). II. Na reforma de edifício ou equipamento, o acréscimo unilateral pode chegar a 50% do valor inicial atualizado (art. 125). III. Os serviços e fornecimentos contínuos podem ser prorrogados sucessivamente, sem limite de prazo total, desde que atestada a vantajosidade (art. 107). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "O item III está errado: a vigência máxima dos contínuos é de dez anos no total (art. 107). Os itens I e II estão corretos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre alterações contratuais, julgue os itens. I. Na alteração unilateral de obras, serviços ou compras, o contratado deve aceitar acréscimos ou supressões de até 25% do valor inicial atualizado (art. 125). II. Supressões acima de 25% do valor inicial só podem ocorrer por acordo entre as partes (art. 125). III. Fato do príncipe é o ato específico da própria contratante que afeta o contrato. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "D",
+      "comentario": "O item III está errado: esse é o conceito de fato da administração. Fato do príncipe é ato geral do Estado que repercute no contrato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as sanções administrativas da Lei 14.133/2021, julgue os itens. I. A multa contratual pode variar de 0,5% a 30% do valor do contrato (art. 156, § 3º). II. O impedimento de licitar e contratar vale no âmbito do ente que aplicou a sanção, pelo prazo máximo de três anos (art. 156, § 4º). III. A declaração de inidoneidade alcança todos os entes federativos e tem prazo de três a seis anos (art. 156, § 5º). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Nenhum item está certo.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "Todos os itens reproduzem o art. 156, §§ 3º, 4º e 5º. A pegadinha está em trocar o alcance do impedimento pelo da inidoneidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma prefeitura pretende contratar cantor consagrado pela opinião pública, por intermédio de empresário que possui carta de exclusividade válida somente para a data da festa. Julgue os itens à luz da Lei 14.133/2021. I. A inexigibilidade, nesse caso, exige empresário exclusivo, com exclusividade permanente, e não apenas restrita ao evento (art. 74, II). II. A contratação de artista consagrado independe de qualquer exclusividade, pois a lei prevê apenas a dispensa por valor (art. 75). III. A inexigibilidade é possível para serviços de publicidade quando o prestador tiver notória especialização (art. 74, III). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Todos os itens estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "O item II está errado: a inexigibilidade do art. 74, II depende de empresário exclusivo. O item III está errado: a inexigibilidade é vedada para publicidade e divulgação (art. 74, III)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o processo de contratação direta, julgue os itens. I. O processo deve ser instruído com parecer jurídico e demonstração de compatibilidade orçamentária (art. 72). II. A autorização para a contratação direta dispensa a divulgação em sítio eletrônico oficial, por ser ato interno. III. Serviços técnicos especializados de natureza predominantemente intelectual podem ser contratados por inexigibilidade, desde que com profissionais de notória especialização (art. 74, III). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item II está errado: o ato que autoriza a contratação direta deve ser divulgado em sítio eletrônico oficial (art. 72)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a alienação de bens na Lei 14.133/2021, julgue os itens. I. A alienação de imóveis exige interesse público justificado, avaliação prévia e leilão, salvo hipóteses de licitação dispensada (art. 76). II. A dação em pagamento é hipótese de licitação dispensada (art. 76). III. A alienação de bens móveis pode ser feita sem avaliação prévia, desde que haja interesse público (art. 76). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "O item III está errado: a alienação de móveis também exige avaliação prévia (art. 76). Os itens I e II estão corretos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre instrumentos auxiliares de contratação, julgue os itens. I. O credenciamento é o chamamento de todos os interessados que preencham os requisitos, e serve de base para a inexigibilidade (art. 78). II. O sistema de registro de preços é instrumento auxiliar da contratação (art. 78). III. A pré-qualificação é modalidade autônoma de licitação, ao lado do pregão (art. 28). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "D",
+      "comentario": "O item III está errado: a pré-qualificação é instrumento auxiliar (art. 78), e não modalidade de licitação (art. 28)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre sanções e multa contratual, julgue os itens. I. A multa contratual não pode ser inferior a 0,5% nem superior a 30% do valor do contrato (art. 156, § 3º). II. A declaração de inidoneidade impede o responsável de licitar em todos os entes federativos, por prazo mínimo de três e máximo de seis anos (art. 156, § 5º). III. O impedimento de licitar tem prazo mínimo de dois anos e máximo de cinco anos (art. 156, § 4º). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Nenhum item está certo.",
+        "E) Apenas os itens I e II estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "O item III está errado: o impedimento tem prazo máximo de três anos (art. 156, § 4º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o equilíbrio econômico-financeiro, julgue os itens. I. Fato do príncipe é ato geral do Estado que repercute no contrato, como a criação de novo tributo. II. Fato da administração é ação ou omissão da própria contratante que atinge o contrato, como a não liberação de área. III. Caso fortuito e força maior não autorizam o reequilíbrio do contrato, pois são riscos inerentes a qualquer contratação. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item III está errado: caso fortuito, força maior e a teoria da imprevisão são hipóteses de álea extraordinária que podem gerar reequilíbrio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a extinção do contrato por iniciativa do contratado, julgue os itens. I. O contratado pode pedir a extinção se houver atraso de pagamento superior a dois meses (art. 137, § 2º, IV). II. O contratado pode pedir a extinção se a Administração suspender a execução por ordem própria por mais de três meses. III. Atraso de pagamento de noventa dias autoriza o pedido de extinção, conforme o prazo da lei anterior. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item III está errado: o prazo atual é de mais de dois meses de atraso, e não de noventa dias da lei anterior."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre garantias contratuais, julgue os itens. I. A garantia pode ser prestada em caução em dinheiro ou em títulos, seguro-garantia, fiança bancária ou título de capitalização. II. O percentual de garantia pode ser de até 5% do valor inicial do contrato, majorável até 10% se justificado pela complexidade técnica e pelos riscos envolvidos (art. 98). III. A caução em dinheiro não é admitida como garantia contratual. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas os itens I e II estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "C",
+      "comentario": "O item III está errado: a caução em dinheiro é admitida (art. 96, § 1º). Os itens I e II reproduzem o art. 96, § 1º, e o art. 98."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a duração dos contratos administrativos, julgue os itens. I. Serviços e fornecimentos contínuos podem ter prazo inicial de até cinco anos, prorrogáveis até o limite de dez anos (arts. 106 e 107). II. O contrato por escopo é prorrogado automaticamente se o objeto não for concluído no prazo previsto. III. O prazo inicial de vigência de serviços contínuos pode ser de até dez anos, sem prorrogação. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "D",
+      "comentario": "O item III está errado: o prazo inicial de contratos contínuos é de até cinco anos (art. 106)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre emergência e fracionamento de despesas, julgue os itens. I. Na contratação emergencial, é vedada a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no inciso (art. 75, VIII). II. Dividir a compra de objetos da mesma natureza em contratos menores, para se manter abaixo do limite de dispensa, é prática vedada. III. O limite de dispensa por valor é o mesmo para obras e para compras, independentemente do objeto (art. 75, I e II). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Todos os itens estão certos.",
+        "D) Nenhum item está certo.",
+        "E) Apenas os itens I e II estão certos."
+      ],
+      "gabarito": "E",
+      "comentario": "O item III está errado: o art. 75 distingue obras e engenharia (inciso I) de outros serviços e compras (inciso II), com limites diferentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre pregão e concorrência, julgue os itens. I. O pregão é obrigatório para bens e serviços comuns, inclusive serviços comuns de engenharia. II. A concorrência pode ser usada para obras e serviços de engenharia, comuns ou especiais (art. 6º, XXXVIII). III. O pregão pode ser usado para a contratação de serviços técnicos especializados de natureza intelectual. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens I e III estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item III está errado: o pregão não serve a serviços técnicos especializados de natureza intelectual nem a obras."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os agentes da licitação, julgue os itens. I. O agente de contratação deve ser servidor efetivo ou empregado público dos quadros permanentes (art. 8º). II. A comissão de contratação, para bens e serviços especiais, deve ter no mínimo três membros. III. O pregoeiro é o agente que conduz o diálogo competitivo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "O item III está errado: pregoeiro é o agente de contratação no pregão. O diálogo competitivo é uma modalidade de licitação, e não se confunde com o pregão."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Art. 5º",
+      "x": "Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro)."
+    },
+    {
+      "a": "Art. 6º, XL, XLI e XLII",
+      "x": "XL - leilão: modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance; XLI - pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto; XLII - diálogo competitivo: modalidade de licitação para contratação de obras, serviços e compras em que a Administração Pública realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos."
+    },
+    {
+      "a": "Art. 8º, caput",
+      "x": "A licitação será conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação."
+    },
+    {
+      "a": "Art. 17, I a VII e §§ 1º e 2º",
+      "x": "O processo de licitação observará as seguintes fases, em sequência: I - preparatória; II - de divulgação do edital de licitação; III - de apresentação de propostas e lances, quando for o caso; IV - de julgamento; V - de habilitação; VI - recursal; VII - de homologação. § 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação. § 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo."
+    },
+    {
+      "a": "Art. 28, caput e § 2º",
+      "x": "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo. § 2º É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo."
+    },
+    {
+      "a": "Art. 33, I a VI",
+      "x": "O julgamento das propostas será realizado de acordo com os seguintes critérios: I - menor preço; II - maior desconto; III - melhor técnica ou conteúdo artístico; IV - técnica e preço; V - maior lance, no caso de leilão; VI - maior retorno econômico."
+    },
+    {
+      "a": "Art. 74, caput, I, II, IV e V (trechos)",
+      "x": "É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos; II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública; (...) IV - objetos que devam ou possam ser contratados por meio de credenciamento; V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
+    },
+    {
+      "a": "Art. 75, I, II e VIII (trechos)",
+      "x": "É dispensável a licitação: I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras; (...) VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;\n[Atenção: os valores do texto original (R$ 100.000,00 e R$ 50.000,00) foram atualizados pelo Decreto 12.807/2025, vigente desde 01/01/2026: R$ 130.984,20 (inciso I) e R$ 65.492,11 (inciso II).]"
+    },
+    {
+      "a": "Art. 104, caput, I a V, §§ 1º e 2º",
+      "x": "O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de: I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado; II - extingui-los, unilateralmente, nos casos especificados nesta Lei; III - fiscalizar sua execução; IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste; V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de: a) risco à prestação de serviços essenciais; b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato. § 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado. § 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual."
+    },
+    {
+      "a": "Art. 125",
+      "x": "Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento)."
+    },
+    {
+      "a": "Art. 156, caput, I a IV, e §§ 3º a 5º (trechos)",
+      "x": "Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções: I - advertência; II - multa; III - impedimento de licitar e contratar; IV - declaração de inidoneidade para licitar ou contratar. (...) § 3º A sanção prevista no inciso II do caput deste artigo (...) não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato (...). § 4º A sanção prevista no inciso III do caput deste artigo (...) impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos. § 5º A sanção prevista no inciso IV do caput deste artigo (...) impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos."
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "id": "p2e",
+  "titulo": "Tempo e lugar do crime",
+  "resumo": [
+    {
+      "titulo": "A. Por que definir o tempo e o lugar do crime",
+      "texto": [
+        "Para aplicar a lei penal corretamente, é preciso saber quando e onde o crime se considera praticado. O momento define qual lei está em vigor e se o agente era imputável; o lugar define se a lei brasileira incide, sobretudo em crimes que atravessam fronteiras.",
+        "O CP responde a essas perguntas nos arts. 4º e 6º, adotando critérios diferentes para cada uma. Não se deve tratar os dois critérios como se fossem um só, porque a prova costuma misturá-los."
+      ],
+      "itens": [
+        "Tempo do crime define a [[lei aplicável]] e a [[imputabilidade]].",
+        "Lugar do crime define se a [[lei brasileira]] incide em crimes a distância.",
+        "Os critérios de tempo e de lugar são [[diferentes]], e o CP adota teorias distintas para cada um."
+      ],
+      "exemplo": "Quem atira aos 17 anos e vê a vítima morrer depois dos 18 responde como menor, porque o tempo do crime é o da ação.",
+      "juris": [],
+      "atencao": "Não aplique a teoria do tempo ao lugar, nem o contrário. Essa troca é a pegadinha mais comum nesse tema."
+    },
+    {
+      "titulo": "B. Tempo do crime: as três teorias e o art. 4º",
+      "texto": [
+        "Pela teoria da atividade (ou da ação), o crime se considera praticado no momento da ação ou omissão, sem importar quando sobrevém o resultado. Pela teoria do resultado, o momento é o da produção do resultado. Pela teoria da ubiquidade (ou mista), o crime se considera praticado tanto na conduta quanto no resultado.",
+        "O Código adotou a teoria da atividade para o tempo do crime. A consequência prática é que a lei penal depende da data da conduta, e não da data em que o resultado aparece."
+      ],
+      "lei": "Art. 4º - Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+      "itens": [
+        "Teoria da atividade: vale o momento da [[ação ou omissão]].",
+        "Teoria do resultado: vale o momento da [[produção do resultado]].",
+        "Teoria da ubiquidade: vale o momento da conduta **e** do resultado.",
+        "O CP adota a teoria da [[atividade]] para o tempo do crime."
+      ],
+      "exemplo": "Quem dispara aos 17 anos contra uma vítima que morre quando o agente já tem 18 é tratado como menor, porque o tempo do crime é o da ação.",
+      "juris": [],
+      "atencao": "A teoria da ubiquidade vale para o lugar do crime (art. 6º), e não para o tempo. Não repita a mesma teoria para os dois critérios."
+    },
+    {
+      "titulo": "C. Crimes permanentes e continuados",
+      "texto": [
+        "No crime permanente, a conduta se prolonga no tempo. Aplica-se a lei vigente ao final da permanência, ainda que mais grave que a do início. O mesmo vale para o crime continuado, quando a lei mais grave entra em vigor antes da cessação da continuidade.",
+        "Essa solução não viola a irretroatividade da lei mais grave, porque ela não atinge um crime já encerrado: a lei entra em vigor enquanto a conduta ainda está sendo praticada. A tese está consagrada na Súmula 711 do STF."
+      ],
+      "itens": [
+        "Crime permanente: aplica-se a lei vigente ao [[final da permanência]].",
+        "Crime continuado: a lei mais grave vale se entrou em vigor antes da [[cessação da continuidade]].",
+        "Não há retroatividade quando a lei entra em vigor [[durante]] a prática do crime.",
+        "Súmula 711 do STF: a lei mais grave aplica-se se sua vigência é anterior à cessação."
+      ],
+      "exemplo": "Um sequestro começa sob a lei A e continua depois que a lei B, mais grave, entra em vigor. Aplica-se a lei B, porque ela vigorava antes do fim da permanência.",
+      "juris": [
+        {
+          "t": "STF, Súmula 711: a lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Não confunda a regra de crimes permanentes e continuados com a de crimes instantâneos, em que a lei do momento da ação é aplicada sem essa extensão."
+    },
+    {
+      "titulo": "D. Lugar do crime: as três teorias e o art. 6º",
+      "texto": [
+        "Pela teoria da atividade, o lugar do crime é apenas aquele em que a conduta é praticada. Pela teoria do resultado, importa só o local da consumação. Pela teoria mista ou da ubiquidade, considera-se lugar do crime tanto o da conduta quanto o da produção do resultado, inclusive onde ele deveria ocorrer.",
+        "O Código adotou a ubiquidade para o lugar do crime. Assim, o local do crime pode ser o da ação, o do resultado ou o onde o resultado deveria ocorrer, ainda que ele não tenha acontecido por fatores alheios ao agente."
+      ],
+      "lei": "Art. 6º - Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.",
+      "itens": [
+        "Teoria da atividade: lugar onde se pratica a [[conduta]].",
+        "Teoria do resultado: lugar da [[consumação]].",
+        "Ubiquidade (art. 6º): lugar da conduta, do resultado ou onde o resultado [[deveria]] ocorrer.",
+        "O CP adota a teoria da [[ubiquidade]] para o lugar do crime."
+      ],
+      "exemplo": "Um agente, num país estrangeiro, envia uma carta-bomba com a intenção de matar alguém no Brasil. Mesmo que a vítima não morra, o Brasil é lugar do crime, porque o resultado deveria ter ocorrido aqui.",
+      "juris": [],
+      "atencao": "A expressão 'deveria produzir-se' é o ponto-chave da ubiquidade: o resultado não precisa ter ocorrido no Brasil para o Brasil ser lugar do crime."
+    },
+    {
+      "titulo": "E. Crimes à distância e a aplicação da lei brasileira",
+      "texto": [
+        "Crimes à distância (ou de espaço máximo) são aqueles em que a conduta e o resultado acontecem em países diferentes. Nesses casos, a regra da ubiquidade importa, porque pode haver dúvida sobre a aplicação da lei brasileira, já que o crime não se desenvolveu por completo em território nacional.",
+        "Para dirimir a dúvida, o CP estabelece que o Brasil é lugar do crime sempre que a conduta ou o resultado aqui ocorrer, ou devesse ocorrer. Essa é a base da aplicação da lei brasileira a crimes que começam fora e terminam aqui, ou o contrário."
+      ],
+      "itens": [
+        "Crime à distância: conduta e resultado em [[países diferentes]].",
+        "Basta que a conduta **ou** o resultado ocorram, ou devessem ocorrer, no [[Brasil]].",
+        "A regra só tem sentido quando há mais de um país envolvido.",
+        "A ubiquidade resolve a aplicação da lei; não define a competência interna."
+      ],
+      "exemplo": "Uma pessoa, em Madri, envia uma carta-bomba para alguém no Rio de Janeiro. O Brasil é lugar do crime, porque o resultado morte deveria ter ocorrido aqui, ainda que a vítima sobreviva.",
+      "juris": [],
+      "atencao": "Crime à distância não é o mesmo que crime plurilocal: no primeiro, a conduta e o resultado estão em países diferentes; no segundo, ambos estão no mesmo país."
+    },
+    {
+      "titulo": "F. Crimes plurilocais, competência e a mnemônica LUTA",
+      "texto": [
+        "Crimes plurilocais são aqueles que se desenvolvem por completo no Brasil, ainda que passem por comarcas diferentes. Nesses casos não há dúvida sobre a aplicação da lei brasileira, porque o crime ocorreu todo em território nacional. A discussão passa a ser a competência interna, que é matéria do CPP.",
+        "A competência interna do CPP, em regra, segue o lugar da consumação, e a do CP serve para a lei aplicável. Não se confundem, portanto, o lugar para a aplicação da lei penal e o foro para o processo. A mnemônica LUTA resume a diferença: Lugar = Ubiquidade; Tempo = Atividade."
+      ],
+      "itens": [
+        "Crime plurilocal: a lei brasileira [[não é discutida]], porque tudo ocorreu no país.",
+        "Competência interna (CPP): em regra, o lugar da [[consumação]].",
+        "LUTA: Lugar = [[Ubiquidade]]; Tempo = [[Atividade]].",
+        "Não confunda a ubiquidade do CP com a competência do CPP."
+      ],
+      "exemplo": "Um furto praticado inteiramente no Brasil, em duas comarcas, não gera dúvida sobre a lei brasileira. A discussão é apenas sobre qual juízo processa o caso.",
+      "juris": [],
+      "atencao": "A teoria da ubiquidade do CP serve para a lei aplicável; o foro do CPP segue regra própria. Quando a prova mistura os dois, separe primeiro a questão da lei e depois a da competência."
+    }
+  ],
+  "mnem": [
+    {
+      "sigla": "LUTA",
+      "significado": "Lugar = Ubiquidade; Tempo = Atividade."
+    }
+  ],
+  "quadros": [
+    {
+      "titulo": "Tempo do crime: três teorias",
+      "cor": "azul",
+      "linhas": [
+        "Atividade: momento da [[ação ou omissão]].",
+        "Resultado: momento da [[produção do resultado]].",
+        "Ubiquidade: momento da conduta **e** do resultado.",
+        "CP adota: [[atividade]] (art. 4º)."
+      ],
+      "caiEmProva": "A prova costuma dar um caso com resultado tardio e pedir a lei ou a imputabilidade aplicável."
+    },
+    {
+      "titulo": "Lugar do crime: três teorias",
+      "cor": "vermelho",
+      "linhas": [
+        "Atividade: lugar da [[conduta]].",
+        "Resultado: lugar da [[consumação]].",
+        "Ubiquidade: lugar da conduta **ou** do resultado, inclusive onde [[deveria]] ocorrer.",
+        "CP adota: [[ubiquidade]] (art. 6º)."
+      ],
+      "caiEmProva": "Pegadinha: afirmar que o CP adota a teoria da atividade para o lugar, quando ela vale para o tempo."
+    },
+    {
+      "titulo": "Permanente × continuado × instantâneo",
+      "cor": "verde",
+      "linhas": [
+        "Permanente: lei vigente ao [[fim da permanência]].",
+        "Continuado: lei mais grave se vigente antes da [[cessação da continuidade]].",
+        "Instantâneo: lei do momento da [[ação]].",
+        "Súmula 711 do STF: lei mais grave se entrou em vigor antes da cessação."
+      ],
+      "caiEmProva": "Cobra-se se a lei mais grave, que entrou em vigor durante a conduta, é aplicada; a resposta depende do tipo de crime."
+    },
+    {
+      "titulo": "Crimes à distância × plurilocais",
+      "cor": "roxo",
+      "linhas": [
+        "À distância: conduta e resultado em [[países diferentes]].",
+        "Plurilocal: tudo ocorre no [[mesmo país]], em comarcas diferentes.",
+        "À distância: basta que o Brasil seja lugar da conduta ou do [[resultado]].",
+        "Plurilocal: a discussão é de [[competência]], não de lei aplicável."
+      ],
+      "caiEmProva": "Confundir os dois conceitos muda a resposta sobre a aplicação da lei brasileira."
+    },
+    {
+      "titulo": "Lugar do crime (CP) × competência (CPP)",
+      "cor": "laranja",
+      "linhas": [
+        "CP, art. 6º: define a [[lei aplicável]] pela ubiquidade.",
+        "CPP, regra geral: foro pelo lugar da [[consumação]].",
+        "Tentativa no CPP: lugar do último [[ato de execução]].",
+        "Não se misturam: lei aplicável e foro são questões diferentes."
+      ],
+      "caiEmProva": "A prova pergunta a regra de foro e troca pela teoria do CP; a diferença deve ser memorizada."
+    },
+    {
+      "titulo": "Consequências do tempo do crime",
+      "cor": "azul",
+      "linhas": [
+        "Imputabilidade: avaliada no momento da [[ação]].",
+        "Lei aplicável: a vigente na [[data da conduta]].",
+        "Menor que pratica ação aos 17 anos e vê o resultado aos 18: [[responde como menor]].",
+        "Resultado tardio não muda a regra do [[tempo]]."
+      ],
+      "caiEmProva": "Pega-se o caso de um menor que completa 18 anos antes do resultado e o examinador pede a imputabilidade."
+    },
+    {
+      "titulo": "Lei penal mais grave: quando aplicar",
+      "cor": "verde",
+      "linhas": [
+        "Crime instantâneo: lei do dia da [[ação]].",
+        "Permanente: lei do [[fim]] da permanência, se mais grave.",
+        "Continuado: lei mais grave se vigente antes do [[último ato]].",
+        "Não há retroatividade: a lei entra em vigor enquanto o crime ainda é praticado."
+      ],
+      "caiEmProva": "A resposta correta depende de saber se o crime é instantâneo, permanente ou continuado."
+    },
+    {
+      "titulo": "Brasil como lugar do crime",
+      "cor": "vermelho",
+      "linhas": [
+        "Conduta no Brasil: Brasil é lugar do crime.",
+        "Resultado no Brasil: Brasil é lugar do crime.",
+        "Resultado que [[deveria]] ocorrer no Brasil: Brasil é lugar do crime.",
+        "Resultado que deveria ocorrer no exterior, com conduta no Brasil: [[Brasil é lugar]] do crime."
+      ],
+      "caiEmProva": "A questão cobra que a ubiquidade basta para a lei brasileira incidir, sem exigir que o resultado tenha ocorrido aqui."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Tempo do crime: teoria da atividade (art. 4º)",
+      "banca": "Ambas",
+      "como": "Caso com resultado tardio; a pegadinha é usar a teoria do resultado, que não foi adotada."
+    },
+    {
+      "ponto": "Lugar do crime: teoria da ubiquidade (art. 6º)",
+      "banca": "Ambas",
+      "como": "Certo ou errado sobre o lugar do crime; a pegadinha é dizer que a atividade vale para o lugar."
+    },
+    {
+      "ponto": "Ubiquidade: o resultado que deveria ocorrer no Brasil basta",
+      "banca": "Cebraspe",
+      "como": "Caso de carta-bomba ou crime iniciado no exterior; a pegadinha é exigir que o resultado tenha de fato ocorrido no país."
+    },
+    {
+      "ponto": "Crime permanente: lei vigente ao final da permanência",
+      "banca": "Ambas",
+      "como": "Caso com lei mais grave entrando durante a permanência; a pegadinha é aplicar a lei do início."
+    },
+    {
+      "ponto": "Crime continuado e Súmula 711 do STF",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado sobre lei mais grave; a pegadinha é alegar retroatividade quando a lei entra antes da cessação."
+    },
+    {
+      "ponto": "Imputabilidade pelo tempo da ação: menor que completa 18 anos antes do resultado",
+      "banca": "Ambas",
+      "como": "Caso de agente que pratica o ato menor e a vítima morre depois; a pegadinha é usar o momento do resultado."
+    },
+    {
+      "ponto": "Crimes à distância: conduta e resultado em países diferentes",
+      "banca": "Cebraspe",
+      "como": "Enunciado com carta-bomba ou ação no exterior; a pegadinha é exigir que o crime tenha ocorrido inteiramente no Brasil."
+    },
+    {
+      "ponto": "Crimes plurilocais: lei brasileira não é discutida; discute-se a competência",
+      "banca": "AOCP",
+      "como": "Crime todo no Brasil em comarcas diferentes; a pegadinha é tratar a dúvida como sendo sobre a lei aplicável."
+    },
+    {
+      "ponto": "Competência interna (CPP): em regra, lugar da consumação",
+      "banca": "Ambas",
+      "como": "Cobra-se a regra de foro; a pegadinha é aplicar a ubiquidade do CP à competência."
+    },
+    {
+      "ponto": "Tentativa e lugar de competência: último ato de execução",
+      "banca": "AOCP",
+      "como": "Caso de crime tentado com atos em mais de uma comarca; a pegadinha é usar a consumação."
+    },
+    {
+      "ponto": "Mnemônica LUTA: Lugar = Ubiquidade; Tempo = Atividade",
+      "banca": "Ambas",
+      "como": "Alternativa que inverte as teorias; a pegadinha é trocar a ordem das duas."
+    },
+    {
+      "ponto": "Aplicação da lei brasileira a crime iniciado no exterior com resultado aqui",
+      "banca": "Cebraspe",
+      "como": "Certo ou errado com ubiquidade; a pegadinha é exigir a presença do agente no Brasil."
+    },
+    {
+      "ponto": "Resultado tardio e lei aplicável pelo momento da conduta",
+      "banca": "Ambas",
+      "como": "Caso em que a lei muda entre a conduta e o resultado; a pegadinha é aplicar a lei do resultado."
+    },
+    {
+      "ponto": "Lugar do crime e teoria do resultado: pegadinha de alternativa errada",
+      "banca": "AOCP",
+      "como": "Alternativa que atribui o lugar ao resultado apenas; o CP não adota essa teoria."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual teoria o CP adota para o tempo do crime?",
+      "v": "Teoria da atividade (art. 4º): momento da ação ou omissão."
+    },
+    {
+      "f": "Qual teoria o CP adota para o lugar do crime?",
+      "v": "Teoria da ubiquidade (art. 6º): conduta ou resultado."
+    },
+    {
+      "f": "Caso: agente de 17 anos atira; vítima morre aos 18. Qual a imputabilidade?",
+      "v": "Menor, pelo momento da ação (teoria da atividade)."
+    },
+    {
+      "f": "Pela teoria do resultado, o tempo do crime é...?",
+      "v": "O momento da produção do resultado (não adotada no CP)."
+    },
+    {
+      "f": "Pela teoria da ubiquidade, o tempo do crime é...?",
+      "v": "O momento da conduta e do resultado (não é o critério do art. 4º)."
+    },
+    {
+      "f": "Pela teoria da atividade, o lugar do crime é...?",
+      "v": "Apenas o local da conduta (não adotada para o lugar)."
+    },
+    {
+      "f": "Pela teoria do resultado, o lugar do crime é...?",
+      "v": "O local da consumação."
+    },
+    {
+      "f": "Carta-bomba enviada da Espanha ao Brasil: o Brasil é lugar do crime?",
+      "v": "Sim, se o resultado deveria ocorrer aqui (art. 6º, ubiquidade)."
+    },
+    {
+      "f": "Crime à distância: a lei brasileira incide quando?",
+      "v": "Quando a conduta ou o resultado ocorrer, ou devesse ocorrer, no Brasil."
+    },
+    {
+      "f": "Crime plurilocal: conduta e resultado no Brasil em comarcas diferentes. Qual é a discussão?",
+      "v": "A competência interna, não a lei aplicável."
+    },
+    {
+      "f": "Competência interna pelo CPP, em regra, segue qual lugar?",
+      "v": "O da consumação da infração."
+    },
+    {
+      "f": "Tentativa e foro pelo CPP: qual lugar?",
+      "v": "O do último ato de execução."
+    },
+    {
+      "f": "LUTA: o que significa L?",
+      "v": "Lugar = Ubiquidade."
+    },
+    {
+      "f": "LUTA: o que significa T?",
+      "v": "Tempo = Atividade."
+    },
+    {
+      "f": "Crime permanente com lei mais grave entrando no meio: qual lei se aplica?",
+      "v": "A lei vigente ao final da permanência (Súmula 711 do STF)."
+    },
+    {
+      "f": "Crime continuado: a lei mais grave vale quando?",
+      "v": "Se entrou em vigor antes da cessação da continuidade."
+    },
+    {
+      "f": "Súmula 711 do STF trata de que tipo de crime?",
+      "v": "Crime continuado e crime permanente."
+    },
+    {
+      "f": "Crime instantâneo: qual lei se aplica?",
+      "v": "A lei vigente no momento da ação ou omissão."
+    },
+    {
+      "f": "A lei penal mais grave, vigente durante a prática do crime permanente, é retroativa?",
+      "v": "Não; ela alcança um crime ainda em curso."
+    },
+    {
+      "f": "Ubiquidade: o resultado 'deveria' ocorrer no Brasil. Ele precisa ter ocorrido?",
+      "v": "Não; basta que deveria ter ocorrido aqui."
+    },
+    {
+      "f": "Conduta no Brasil e resultado no exterior: o Brasil é lugar do crime?",
+      "v": "Sim, pela ubiquidade (art. 6º)."
+    },
+    {
+      "f": "Crimes à distância: o que os diferencia dos plurilocais?",
+      "v": "Conduta e resultado em países diferentes."
+    },
+    {
+      "f": "Crimes plurilocais: a lei brasileira está em dúvida?",
+      "v": "Não; o crime ocorreu todo no Brasil."
+    },
+    {
+      "f": "O foro pelo CPP pode ser decidido pela ubiquidade do CP?",
+      "v": "Não; são critérios diferentes."
+    },
+    {
+      "f": "Quem adota a teoria da ubiquidade para o lugar do crime?",
+      "v": "O Código Penal (art. 6º)."
+    },
+    {
+      "f": "Art. 4º do CP fala em qual momento?",
+      "v": "Momento da ação ou omissão."
+    },
+    {
+      "f": "Art. 6º do CP fala em qual lugar?",
+      "v": "Onde ocorreu a ação ou omissão, no todo ou em parte, e onde se produziu ou deveria produzir-se o resultado."
+    },
+    {
+      "f": "Lei nova que vigora durante a conduta de crime instantâneo alcança o fato?",
+      "v": "Não; o crime instantâneo segue a lei do momento da ação."
+    },
+    {
+      "f": "Menor de idade que atira e vê a vítima morrer quando já é maior: qual a imputabilidade?",
+      "v": "A do momento da ação, portanto menor."
+    },
+    {
+      "f": "Teoria da atividade: qual o marco?",
+      "v": "A ação ou omissão, mesmo que o resultado venha depois."
+    },
+    {
+      "f": "Ubiquidade e aplicação da lei brasileira: quantos países costumam estar envolvidos?",
+      "v": "Mais de um, pois a regra só tem sentido em crimes à distância."
+    },
+    {
+      "f": "Crime à distância: qual a dúvida que a ubiquidade resolve?",
+      "v": "Se a lei brasileira incide, já que o crime não se desenvolveu por completo no Brasil."
+    },
+    {
+      "f": "Crime permanente: a lei do início é aplicada?",
+      "v": "Não, em regra; aplica-se a lei do fim da permanência, mesmo que mais grave."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o Código Penal, considera-se praticado o crime no momento da ação ou omissão, ainda que o resultado ocorra em outro momento, o que torna a idade do agente relevante para a imputabilidade no momento da conduta.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O art. 4º adota a teoria da atividade para o tempo do crime. A imputabilidade é avaliada no momento da conduta, e não no momento do resultado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pela teoria do resultado, adotada pelo Código Penal, o momento do crime é o da produção do resultado naturalístico, independentemente da conduta.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O CP não adota a teoria do resultado para o tempo do crime; adota a teoria da atividade. A teoria do resultado é apenas uma das três possibilidades doutrinárias."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No crime permanente, aplica-se a lei vigente ao final da permanência, ainda que seja mais grave que a lei do início, desde que ela já estivesse em vigor antes da cessação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. A solução está na Súmula 711 do STF: a lei mais grave alcança o crime permanente se vigente antes da cessação. Não há retroatividade, porque a conduta ainda estava sendo praticada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pela teoria da ubiquidade, adotada pelo art. 6º do Código Penal, o lugar do crime é apenas aquele em que a conduta é praticada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A teoria da atividade é que considera apenas o lugar da conduta. A ubiquidade considera a conduta, o resultado e o local onde o resultado deveria ocorrer."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um homicídio cuja conduta ocorre no Paraguai, e cujo resultado deveria ocorrer no Brasil, ainda que a vítima não morra por fatores alheios ao agente, tem o Brasil como lugar do crime.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. O art. 6º inclui o lugar onde o resultado deveria ser produzido, mesmo que ele não ocorra. Essa é a força da ubiquidade em crimes à distância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crime plurilocal, cuja conduta e o resultado ocorrem integralmente no Brasil, em comarcas diferentes, a aplicação da lei brasileira depende de tratado internacional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Quando todo o crime ocorre no território nacional, não há dúvida sobre a aplicação da lei brasileira. Tratados não são exigidos para isso; a discussão é de competência interna."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A ubiquidade do art. 6º do CP é relevante para a aplicação da lei penal no espaço, e não para definir a competência interna, que segue regras próprias do Código de Processo Penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Os dois critérios não se confundem: a lei aplicável é definida pelo CP, enquanto o foro segue o CPP, que, em regra, adota o lugar da consumação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se José pratica o crime de furto no Brasil e o resultado ocorre na Argentina, a lei brasileira não se aplica, porque o resultado do crime não se verificou em território nacional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Pela ubiquidade, basta que a conduta tenha ocorrido no Brasil para o Brasil ser lugar do crime, e a lei brasileira incide. O resultado no exterior não afasta essa regra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um agente que, aos 17 anos, desfere disparos contra uma vítima que morre após completar 18 anos será considerado menor no momento da ação, segundo a teoria adotada pelo Código Penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Pela teoria da atividade, o momento relevante é o da ação. Como o agente era menor naquele momento, a imputabilidade é a de menor, e a morte posterior não a altera."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um crime permanente iniciado sob uma lei mais branda, cuja permanência prossegue sob uma lei mais grave, é regido pela lei mais branda, por ser a lei do início da conduta.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. No crime permanente, a regra é a lei vigente ao final da permanência, mesmo que mais grave. A lei do início não se aplica automaticamente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Num crime continuado iniciado sob a lei A, que se torna mais grave com a lei B vigente antes da cessação da continuidade, aplica-se a lei B, conforme a Súmula 711 do STF.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. A Súmula 711 dispõe que a lei mais grave se aplica ao crime continuado quando sua vigência é anterior à cessação da continuidade. Não há retroatividade, porque a conduta ainda estava em curso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se a lei nova deixa de considerar a conduta crime, a abolitio criminis faz cessar a execução e os efeitos penais da condenação, mas os efeitos civis permanecem.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Certo. Esse é o efeito da abolitio criminis descrito no art. 2º do CP, que não afasta a responsabilidade civil. A questão cobra a distinção entre efeitos penais e civis."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pelo art. 4º do Código Penal, a consumação do crime se verifica no momento da produção do resultado, sendo esse o marco temporal para a aplicação da lei penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O art. 4º fixa o momento da ação ou omissão, e não o da produção do resultado. Consumação e tempo do crime são conceitos distintos, e a questão mistura os dois."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao tempo do crime, o Código Penal adota a teoria:",
+      "alternativas": [
+        "A) do resultado, considerando o momento da produção do resultado.",
+        "B) da ubiquidade, considerando a conduta e o resultado.",
+        "C) da atividade, considerando o momento da ação ou omissão.",
+        "D) mista, considerando o momento de cada ato de execução.",
+        "E) da consumação, considerando o momento em que o crime se consuma."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 4º adota a teoria da atividade, que considera o momento da ação ou omissão. A ubiquidade é a teoria do lugar do crime, e a teoria do resultado e a da consumação não são as adotadas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Tiago, em Assunção, no Paraguai, envia uma carta-bomba destinada a uma pessoa no Rio de Janeiro. A vítima sobrevive. Segundo o Código Penal, o lugar do crime é:",
+      "alternativas": [
+        "A) apenas Assunção, pois ali ocorreu a conduta.",
+        "B) apenas o Rio de Janeiro, pois ali deveria ocorrer o resultado.",
+        "C) nenhum dos dois, pois o resultado não ocorreu.",
+        "D) Assunção e o Rio de Janeiro, pela ubiquidade do art. 6º.",
+        "E) somente o local da consumação, desconsiderando a conduta."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 6º considera lugar do crime tanto o da conduta quanto o onde o resultado deveria ocorrer, ainda que não ocorra. As alternativas A e B adotam apenas uma das teorias, a C ignora que o resultado devia ocorrer, e a E descarta a conduta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a lei penal aplicável em crime permanente, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Aplica-se a lei vigente no início da permanência, mesmo que mais grave.",
+        "B) Aplica-se a lei mais grave apenas aos fatos posteriores à sua vigência.",
+        "C) Aplica-se a lei vigente ao final da permanência, ainda que mais grave, por ser o momento da cessação.",
+        "D) Aplica-se a lei mais branda, por força da retroatividade.",
+        "E) Não se aplica nenhuma lei, pois o crime permanente não tem tempo do crime."
+      ],
+      "gabarito": "C",
+      "comentario": "A regra é a lei vigente ao final da permanência, conforme a Súmula 711 do STF, pois a conduta ainda estava em curso quando a lei mais grave entrou em vigor. A alternativa B despreza essa extensão, e a D confunde a retroatividade com a solução aplicável."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a aplicação da lei brasileira a crimes à distância, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O Brasil só é lugar do crime se a conduta e o resultado ocorrerem em seu território.",
+        "B) Basta que a conduta ou o resultado ocorram, ou devessem ocorrer, no território brasileiro.",
+        "C) O resultado precisa ter ocorrido no Brasil, sendo irrelevante a conduta.",
+        "D) A lei brasileira depende de tratado com o país onde ocorreu a conduta.",
+        "E) A ubiquidade não se aplica a crimes que atravessam fronteiras."
+      ],
+      "gabarito": "B",
+      "comentario": "O CP estabelece que o Brasil é lugar do crime sempre que a conduta ou o resultado aqui ocorrer ou devesse ocorrer. A alternativa A exige ambos, a C despreza a conduta, a D cria exigência inexistente e a E nega justamente a hipótese que a ubiquidade resolve."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Entre o lugar do crime, segundo o Código Penal, e o foro, segundo o Código de Processo Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) São critérios idênticos, de modo que a ubiquidade define também o foro.",
+        "B) O CP usa a consumação para fixar o foro, enquanto o CPP usa a ubiquidade.",
+        "C) O CPP, em regra, fixa o foro pelo lugar da consumação, enquanto o CP usa a ubiquidade para a lei aplicável.",
+        "D) O CPP adota a teoria da atividade para o foro.",
+        "E) Não há regra de foro no CPP para crimes tentados."
+      ],
+      "gabarito": "C",
+      "comentario": "São critérios distintos: a ubiquidade do CP define a aplicação da lei brasileira, e o foro do CPP segue, em regra, o lugar da consumação. As alternativas A e B invertem ou confundem os critérios, a D atribui ao CPP uma teoria que não é a sua regra geral, e a E nega regra que existe."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Para o tempo do crime, a imputabilidade de um agente é avaliada, segundo o Código Penal:",
+      "alternativas": [
+        "A) no momento da denúncia.",
+        "B) no momento da sentença.",
+        "C) no momento do resultado, sempre.",
+        "D) no momento da ação ou omissão.",
+        "E) na data de registro da ocorrência."
+      ],
+      "gabarito": "D",
+      "comentario": "Pela teoria da atividade, adotada pelo art. 4º, o tempo do crime é o da ação ou omissão, e a imputabilidade acompanha esse momento. As demais alternativas são marcos processuais ou de resultado que não definem o tempo do crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à mnemônica LUTA, usada para memorizar as teorias do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) L = Lugar = Atividade; T = Tempo = Ubiquidade.",
+        "B) L = Lugar = Ubiquidade; T = Tempo = Atividade.",
+        "C) L = Lugar = Resultado; T = Tempo = Ubiquidade.",
+        "D) L = Lugar = Consumação; T = Tempo = Resultado.",
+        "E) L = Lugar = Atividade; T = Tempo = Resultado."
+      ],
+      "gabarito": "B",
+      "comentario": "A mnemônica LUTA associa Lugar à ubiquidade e Tempo à atividade, que são as teorias adotadas pelo CP. As demais combinações trocam as teorias ou utilizam teorias que o Código não adotou."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pela teoria da ubiquidade, a conduta praticada em outro país com resultado no Brasil não torna o Brasil lugar do crime, salvo se o agente estiver em território nacional no momento da conduta.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A ubiquidade do art. 6º basta que o resultado ocorra ou devesse ocorrer no Brasil, sem exigir a presença do agente no território. A exigência inventada na questão não existe para fixar o lugar do crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que descreve corretamente um crime à distância, segundo a teoria adotada pelo Código Penal para o lugar do crime.",
+      "alternativas": [
+        "A) Furto inteiramente praticado no Brasil, em duas comarcas diferentes.",
+        "B) Conduta praticada em Portugal e resultado produzido no Brasil.",
+        "C) Ação e resultado ocorridos no mesmo prédio, em uma só sala.",
+        "D) Conduta e resultado ocorridos numa única comarca.",
+        "E) Crime omissivo sem qualquer resultado naturalístico."
+      ],
+      "gabarito": "B",
+      "comentario": "Crime à distância é aquele em que conduta e resultado ocorrem em países diferentes, caso em que a ubiquidade do art. 6º faz do Brasil lugar do crime. A alternativa A é plurilocal, e as alternativas C, D e E não envolvem países diferentes."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "GCM (Pref SJC)",
+      "tipo": "me",
+      "enunciado": "A definição do local e do tempo do crime é de suma importância para determinar se havia ou não lei penal definindo a conduta como típica; o lugar em que a ação penal será processada e o acusado julgado; e qual a legislação aplicável no caso concreto.\nEm relação à lei penal no tempo e no espaço, com base no Código Penal, marque a alternativa incorreta:",
+      "alternativas": [
+        "A) Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.",
+        "B) A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.",
+        "C) A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, salvo se decididos por sentença condenatória transitada em julgado.",
+        "D) Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+        "E) Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória."
+      ],
+      "gabarito": "C",
+      "comentario": "A alternativa C está errada: a lei posterior mais benéfica alcança fatos já decididos por sentença transitada em julgado, conforme o parágrafo único do art. 2º. As demais reproduzem os arts. 6º, 3º, 4º e 2º, caput, e por isso estão corretas."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Proc (Pref SJC)",
+      "tipo": "me",
+      "enunciado": "No ano de 2020, durante a pandemia de Covid 19, após uma briga por prioridade na vacinação, Caio disparou três tiros com sua arma de fogo na direção de Tício, que foi atingido e levado ao hospital por transeuntes; entretanto, após ficar em coma induzido por 30 dias, Tício veio a falecer em decorrência dos ferimentos causados por Caio. No dia da briga, Caio tinha 17 anos, 11 meses e 26 dias de idade, enquanto Tício tinha 69 anos, 11 meses e 26 dias de idade.\nCom base nos dados narrados, pode-se afirmar corretamente que",
+      "alternativas": [
+        "A) Caio tornou-se inimputável posteriormente e pode ser responsabilizado criminalmente, pois o Código Penal adota a teoria do resultado quanto ao tempo do crime.",
+        "B) Caio praticou o crime de homicídio extemporâneo, pois o Código Penal adota a teoria da ubiquidade quanto ao tempo do crime.",
+        "C) Caio é considerado inimputável quanto ao fato narrado, pois a legislação adota a teoria da atividade relativamente ao tempo do crime.",
+        "D) Caio tornou-se imputável posteriormente e pode ser responsabilizado pelo crime de homicídio, uma vez que o Código Penal adota a teoria da ultra-atividade quanto ao tempo do crime.",
+        "E) Caio é considerado retroativamente imputável, uma vez que o resultado consumou-se quando o mesmo já havia atingido a maioridade penal."
+      ],
+      "gabarito": "C",
+      "comentario": "Pela teoria da atividade do art. 4º, o tempo do crime é o da ação, quando Caio ainda era menor, de modo que ele é inimputável quanto ao fato. A alternativa A aponta a teoria errada, a B e a D confundem ubiquidade e ultra-atividade com tempo do crime, e a E cria retroatividade inexistente."
+    }
+  ],
+  "lei": []
+}

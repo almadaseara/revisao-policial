@@ -1,0 +1,742 @@
+{
+  "id": "rl06",
+  "titulo": "Lógica de primeira ordem e operações com conjuntos",
+  "resumo": [
+    {
+      "titulo": "A. Quantificadores: todo, algum e nenhum",
+      "texto": [
+        "Um **quantificador** diz quantos elementos de um conjunto cumprem uma propriedade. O **quantificador universal** (\"para todo\", \"todo\", \"qualquer\") afirma que a propriedade vale para cada elemento. O **quantificador existencial** (\"existe\", \"algum\", \"há pelo menos um\") afirma que a propriedade vale para pelo menos um elemento.",
+        "Na prova, a dificuldade quase nunca está em ler o quantificador, e sim em negá-lo. Por isso, a primeira coisa a fazer diante de um enunciado com \"todo\" ou \"algum\" é identificar qual quantificador está em jogo."
+      ],
+      "itens": [
+        "\"Todo\" ou \"qualquer\" indicam **universal**; \"algum\" ou \"existe\" indicam **existencial**.",
+        "\"Nenhum\" equivale a \"todo ... não\", ou seja, também é universal.",
+        "\"Algum\" significa [[pelo menos um]], e não \"apenas um\".",
+        "Frases sem quantificador explícito, como \"candidatos são aprovados\", são ambíguas: na prova, o enunciado sempre deve deixar claro se o sentido é universal ou existencial."
+      ],
+      "exemplo": "\"Algum policial do plantão atendeu à ocorrência\" é existencial. Se houver dois policiais que atenderam, a frase continua verdadeira.",
+      "atencao": "Não confunda \"algum\" com \"apenas um\". A banca usa essa confusão para criar alternativas erradas."
+    },
+    {
+      "titulo": "B. Negação de proposições categóricas",
+      "texto": [
+        "A negação de uma proposição com quantificador troca o quantificador e nega a propriedade. Essa regra decorre da ideia de que, para negar que \"todos\" cumprem algo, basta mostrar que \"algum\" não cumpre, e para negar que \"algum\" cumpre, basta mostrar que \"nenhum\" cumpre.",
+        "As três equivalências básicas são: a negação de \"todo A é B\" é \"algum A não é B\"; a negação de \"algum A é B\" é \"nenhum A é B\"; e a negação de \"nenhum A é B\" é \"algum A é B\"."
+      ],
+      "itens": [
+        "Negação de \"**todo** A é B\": [[algum A não é B]].",
+        "Negação de \"**algum** A é B\": [[nenhum A é B]].",
+        "Negação de \"**nenhum** A é B\": [[algum A é B]].",
+        "A negação de \"todo A é B\" **não** é [[todo A não é B]], porque essa frase é outra afirmação universal."
+      ],
+      "exemplo": "A negação de \"Todo candidato foi aprovado\" é \"Algum candidato não foi aprovado\". Basta um único reprovado para negar a frase original.",
+      "atencao": "A pegadinha clássica é responder \"Nenhum candidato foi aprovado\" para negar \"Todo candidato foi aprovado\". Isso é mais forte do que a negação necessária."
+    },
+    {
+      "titulo": "C. Negação de sentenças compostas (De Morgan e condicional)",
+      "texto": [
+        "Para negar uma conjunção (\"p e q\"), nega-se cada parte e troca-se o \"e\" por \"ou\". Para negar uma disjunção (\"p ou q\"), nega-se cada parte e troca-se o \"ou\" por \"e\". Essas são as leis de De Morgan.",
+        "Para negar uma condicional (\"se p, então q\"), mantém-se a primeira parte e nega-se a segunda. Em símbolos, a negação de p → q é p ∧ não q. A negação não inverte a ordem, e \"se não p, então não q\" é outra condicional, que não nega a original."
+      ],
+      "itens": [
+        "Negação de \"p e q\": [[não p ou não q]].",
+        "Negação de \"p ou q\": [[não p e não q]].",
+        "Negação de \"se p, então q\": [[p e não q]].",
+        "A contrapositiva \"se não q, então não p\" é [[equivalente]] à original, e por isso não serve como negação."
+      ],
+      "exemplo": "Negar \"Se chover, então a obra para\" resulta em \"Chove e a obra não para\".",
+      "atencao": "Nunca escreva \"se não p, então não q\" como negação: essa frase é a contrapositiva, equivalente à original, e portanto não nega nada."
+    },
+    {
+      "titulo": "D. Argumentos e validade com quantificadores",
+      "texto": [
+        "Um argumento é **válido** quando a conclusão decorre necessariamente das premissas, ou seja, não é possível que as premissas sejam verdadeiras e a conclusão falsa. Validade não depende de a conclusão ser verdadeira no mundo real, mas da estrutura do argumento.",
+        "Os silogismos clássicos combinam duas premissas universais ou existenciais. Dois erros são típicos: a afirmação do consequente, em que se conclui que um elemento pertence a A porque ele é B, e a generalização indevida a partir de um caso isolado."
+      ],
+      "itens": [
+        "\"Todo A é B; C é A; logo C é B\" é [[válido]].",
+        "\"Todo A é B; C é B; logo C é A\" é [[inválido]], pois C pode ser B sem ser A.",
+        "Um único contraexemplo basta para mostrar que uma afirmação universal é falsa.",
+        "Uma afirmação existencial só é refutada se nenhum elemento cumprir a propriedade."
+      ],
+      "exemplo": "Para refutar \"Todo servidor da PC-PE é aprovado em concurso\", basta um servidor nomeado sem concurso para cargo em comissão.",
+      "atencao": "Ao procurar contraexemplo, o elemento precisa cumprir as condições do enunciado. Um candidato reprovado não refuta uma afirmação sobre servidores."
+    },
+    {
+      "titulo": "E. Operações com conjuntos",
+      "texto": [
+        "A **união** A ∪ B reúne os elementos que estão em A ou em B. A **interseção** A ∩ B reúne os elementos que estão em A e em B. A **diferença** A − B reúne os elementos de A que não estão em B. O **complementar** de A, em relação a um universo U, reúne os elementos de U que não estão em A.",
+        "Quando A está contido em B (A ⊂ B), a união é igual a B e a interseção é igual a A. Esse caso costuma ser cobrado, porque muitos candidatos trocam os dois resultados."
+      ],
+      "itens": [
+        "A ∪ B = [[ou em A ou em B]], incluindo os que estão nos dois.",
+        "A ∩ B = [[em A e em B]].",
+        "Se A ⊂ B, então A ∪ B = [[B]] e A ∩ B = [[A]].",
+        "Se A e B são disjuntos, A ∩ B = [[vazio]]."
+      ],
+      "exemplo": "Se A = {1, 2, 3} e B = {2, 3, 4, 5}, então A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {2, 3} e A − B = {1}.",
+      "atencao": "A diferença não é comutativa: A − B é diferente de B − A. Confira qual conjunto está sendo subtraído."
+    },
+    {
+      "titulo": "F. Diagramas de Venn e contagem com dois conjuntos",
+      "texto": [
+        "Um diagrama de Venn mostra as regiões formadas pelos conjuntos. Para contar os elementos de A ∪ B sem contar duas vezes os que estão nos dois conjuntos, usa-se a fórmula da união: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). A interseção é subtraída porque foi somada duas vezes.",
+        "Para achar quantos elementos estão **apenas** em A, subtrai-se a interseção de n(A): n(A) − n(A ∩ B). O mesmo vale para B."
+      ],
+      "itens": [
+        "n(A ∪ B) = n(A) + n(B) − [[n(A ∩ B)]].",
+        "Somente em A: n(A) − [[n(A ∩ B)]].",
+        "Fora de A e de B (no universo U): n(U) − [[n(A ∪ B)]].",
+        "Se os dois conjuntos forem disjuntos, a interseção é zero e a fórmula vira soma simples."
+      ],
+      "exemplo": "Em uma turma, 40 alunos estudam Direito Penal (A), 35 estudam Português (B) e 15 estudam as duas. Então n(A ∪ B) = 40 + 35 − 15 = 60. Se a turma tem 70 alunos, 10 não estudam nenhuma das duas.",
+      "atencao": "Esquecer de subtrair a interseção é o erro mais comum. Confira sempre se o número informado é de quem está nos dois conjuntos."
+    },
+    {
+      "titulo": "G. Contagem com três conjuntos",
+      "texto": [
+        "Com três conjuntos, a fórmula da união acrescenta termos: n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C). Cada interseção dupla foi contada duas vezes na soma e precisa ser retirada, e a tripla, retirada em excesso, precisa ser devolvida.",
+        "Um método seguro é preencher o diagrama de dentro para fora: começa-se pela região central (A ∩ B ∩ C), depois as regiões duplas, depois as regiões simples."
+      ],
+      "itens": [
+        "A parte central é a [[interseção tripla]], e deve ser preenchida primeiro.",
+        "Região dupla exclusiva = interseção dupla total − [[interseção tripla]].",
+        "Região simples exclusiva = total do conjunto − [[todas as interseções que o contêm]].",
+        "Quem não estuda nenhuma matéria = universo − [[união dos três]]."
+      ],
+      "exemplo": "Com 70 em Português (P), 60 em Raciocínio Lógico (R), 50 em Informática (I), 30 em P e R, 25 em P e I, 20 em R e I (as duplas incluem os que estudam as três) e 10 nos três: n(união) = 70 + 60 + 50 − 30 − 25 − 20 + 10 = 115. Nas 120 pessoas, 5 não estudam nenhuma.",
+      "atencao": "Quando o enunciado dá a interseção dupla sem especificar, ela costuma incluir a tripla. Leia com atenção se o número é \"exatamente dois\" ou \"pelo menos dois\"."
+    },
+    {
+      "titulo": "H. Problemas de contagem: subconjuntos, arranjos e combinações",
+      "texto": [
+        "Um conjunto com n elementos possui 2 elevado a n subconjuntos, contando o conjunto vazio e o próprio conjunto. Já em contagens de escolhas, a diferença central é se a ordem importa. Se importa, é arranjo ou permutação; se não importa, é combinação.",
+        "Na seleção de senhas com algarismos distintos, o primeiro dígito tem 10 opções, o segundo tem 9, e assim por diante, porque nada impede o zero."
+      ],
+      "itens": [
+        "Número de subconjuntos de um conjunto com n elementos: [[2 elevado a n]].",
+        "Combinação de n elementos tomados p a p: C(n, p) = n! / (p! (n − p)!), com a [[ordem não importando]].",
+        "Arranjo de n elementos tomados p a p: A(n, p) = n! / (n − p)!, com a [[ordem importando]].",
+        "Senhas de 4 algarismos distintos (0 a 9): 10 × 9 × 8 × 7 = [[5040]]."
+      ],
+      "exemplo": "Para formar uma equipe de 3 policiais entre 8, a ordem não importa: C(8, 3) = 56. Para escolher um comandante, um adjunto e um motorista, a ordem importa: A(8, 3) = 336.",
+      "atencao": "Antes de calcular, pergunte se a ordem importa. Confundir combinação com arranjo produz um resultado seis vezes maior nesse exemplo."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Negação de quantificadores",
+      "cor": "azul",
+      "linhas": [
+        "Todo A é B → nega-se para: [[algum A não é B]]",
+        "Algum A é B → nega-se para: [[nenhum A é B]]",
+        "Nenhum A é B → nega-se para: [[algum A é B]]",
+        "Existe x tal que P(x) → nega-se para: [[para todo x, não P(x)]]"
+      ],
+      "caiEmProva": "Negar \"todo\" com \"todo ... não\" é o erro mais cobrado nas alternativas."
+    },
+    {
+      "titulo": "Negação de conectivos",
+      "cor": "vermelho",
+      "linhas": [
+        "não (p e q) = [[não p ou não q]]",
+        "não (p ou q) = [[não p e não q]]",
+        "não (se p, então q) = [[p e não q]]",
+        "Se não q, então não p = [[equivalente à original]]"
+      ],
+      "caiEmProva": "A contrapositiva é equivalente, não negação, e é usada como distrator."
+    },
+    {
+      "titulo": "Operações com conjuntos",
+      "cor": "verde",
+      "linhas": [
+        "A ∪ B: [[em A ou em B]]",
+        "A ∩ B: [[em A e em B]]",
+        "A − B: [[em A e fora de B]]",
+        "Complementar de A: [[elementos do universo fora de A]]"
+      ],
+      "caiEmProva": "A diferença A − B é diferente de B − A, e a banca troca a ordem."
+    },
+    {
+      "titulo": "Se A ⊂ B",
+      "cor": "roxo",
+      "linhas": [
+        "A ∪ B = [[B]]",
+        "A ∩ B = [[A]]",
+        "A − B = [[vazio]]",
+        "B − A = [[elementos de B que não estão em A]]"
+      ],
+      "caiEmProva": "Trocar os resultados da união e da interseção quando A está contido em B."
+    },
+    {
+      "titulo": "União de dois conjuntos",
+      "cor": "laranja",
+      "linhas": [
+        "n(A ∪ B) = n(A) + n(B) − [[n(A ∩ B)]]",
+        "Somente em A = n(A) − [[n(A ∩ B)]]",
+        "Fora de A e B = n(U) − [[n(A ∪ B)]]",
+        "Conjuntos disjuntos: n(A ∩ B) = [[0]]"
+      ],
+      "caiEmProva": "A interseção é subtraída porque foi contada duas vezes na soma."
+    },
+    {
+      "titulo": "União de três conjuntos",
+      "cor": "azul",
+      "linhas": [
+        "n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − [[somas das três interseções duplas]] + n(A ∩ B ∩ C)",
+        "Preencha de dentro para fora: [[tripla, duplas, simples]]",
+        "Dupla exclusiva = dupla total − [[tripla]]",
+        "Nenhum dos três = universo − [[união]]"
+      ],
+      "caiEmProva": "Esquecer de somar a tripla de volta é o erro típico em questões com três conjuntos."
+    },
+    {
+      "titulo": "Subconjuntos e cardinalidade",
+      "cor": "verde",
+      "linhas": [
+        "n elementos → [[2 elevado a n]] subconjuntos",
+        "Subconjuntos próprios (sem o próprio conjunto): [[2 elevado a n menos 1]]",
+        "Conjunto vazio: [[é subconjunto de qualquer conjunto]]",
+        "n(∅) = [[0]]"
+      ],
+      "caiEmProva": "A banca inclui o conjunto vazio nos subconjuntos, a menos que o enunciado diga o contrário."
+    },
+    {
+      "titulo": "Arranjo, combinação e permutação",
+      "cor": "vermelho",
+      "linhas": [
+        "Ordem importa e usa todos os elementos: [[permutação, n!]]",
+        "Ordem importa, sem usar todos: [[arranjo, A(n, p)]]",
+        "Ordem não importa: [[combinação, C(n, p)]]",
+        "Pergunta-chave: trocar a ordem gera outro resultado? Se sim, [[arranjo]]."
+      ],
+      "caiEmProva": "A palavra \"comissão\" ou \"equipe\" costuma indicar combinação, e \"cargos\" ou \"posições\" indicam arranjo."
+    },
+    {
+      "titulo": "Pegadinhas de lógica de primeira ordem",
+      "cor": "laranja",
+      "linhas": [
+        "\"Algum\" não significa \"apenas um\": [[pelo menos um]]",
+        "Contraexemplo precisa cumprir o enunciado: [[deve ser do conjunto pedido]]",
+        "Validade depende da forma, não da verdade da conclusão: [[estrutura do argumento]]",
+        "Afirmação do consequente é [[inválida]]"
+      ],
+      "caiEmProva": "Argumento com conclusão verdadeira pode ser inválido, e a banca explora essa confusão."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Negação de \"todo\" e \"algum\" com quantificadores",
+      "banca": "Cebraspe",
+      "como": "A alternativa certa troca o quantificador e nega a propriedade. A pegadinha é \"Nenhum ... é\", que nega mais do que deveria."
+    },
+    {
+      "ponto": "Negação de condicional (p e não q)",
+      "banca": "Cebraspe",
+      "como": "A contrapositiva aparece como alternativa e não nega nada. Confira sempre a forma da negação de \"se ... então\"."
+    },
+    {
+      "ponto": "Contraexemplo para refutar afirmação universal",
+      "banca": "Cebraspe",
+      "como": "Basta um caso que cumpra as condições do enunciado. A alternativa errada costuma citar um elemento fora do conjunto em questão."
+    },
+    {
+      "ponto": "Validade de silogismos",
+      "banca": "Cebraspe",
+      "como": "Os itens combinam premissas universais e existenciais. A banca usa a afirmação do consequente como item errado."
+    },
+    {
+      "ponto": "Operações com conjuntos (união, interseção, diferença)",
+      "banca": "Cebraspe",
+      "como": "A diferença A − B é cobrada com inversão da ordem. A pegadinha troca A − B por B − A."
+    },
+    {
+      "ponto": "Se A ⊂ B, resultados de união e interseção",
+      "banca": "Cebraspe",
+      "como": "Dois resultados aparecem trocados nas alternativas. A união vira B e a interseção vira A."
+    },
+    {
+      "ponto": "Fórmula da união de dois conjuntos",
+      "banca": "Cebraspe",
+      "como": "Esquecer de subtrair a interseção gera um valor maior que o total. Confira se o resultado não ultrapassa o universo."
+    },
+    {
+      "ponto": "Fórmula da união de três conjuntos",
+      "banca": "Cebraspe",
+      "como": "A banca dá as interseções duplas e a tripla e pede quem não estuda nenhuma matéria. O erro comum é não devolver a tripla."
+    },
+    {
+      "ponto": "Número de subconjuntos (2 elevado a n)",
+      "banca": "Cebraspe",
+      "como": "A alternativa usa n em vez de 2 elevado a n, ou exclui o conjunto vazio sem o enunciado pedir."
+    },
+    {
+      "ponto": "Arranjo versus combinação",
+      "banca": "Cebraspe",
+      "como": "A questão indica se a ordem importa com palavras como \"equipe\", \"comissão\", \"cargos\" ou \"posições\". Ler esse sinal evita o erro."
+    },
+    {
+      "ponto": "Senhas e contagem com algarismos distintos",
+      "banca": "Cebraspe",
+      "como": "O zero conta como algarismo válido na primeira posição quando a senha é livre. A pegadinha é tratá-lo como proibido."
+    },
+    {
+      "ponto": "Contagem de itens certos em lista de afirmações",
+      "banca": "Cebraspe",
+      "como": "A banca pede o número de itens certos e não a opção correta. Marque cada item antes de contar."
+    },
+    {
+      "ponto": "Negação de afirmação universal com exemplo numérico (primos)",
+      "banca": "Cebraspe",
+      "como": "O exemplo com o número 2 é o contraexemplo típico. Lembre que 2 é primo e par."
+    },
+    {
+      "ponto": "Diagrama de Venn com dados de pesquisa",
+      "banca": "Cebraspe",
+      "como": "A banca informa total, dois conjuntos e a interseção, e pede quem não está em nenhum. O resultado é total menos a união."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Negação de \"Todo A é B\"",
+      "v": "Algum A não é B."
+    },
+    {
+      "f": "Negação de \"Algum A é B\"",
+      "v": "Nenhum A é B."
+    },
+    {
+      "f": "Negação de \"Nenhum A é B\"",
+      "v": "Algum A é B."
+    },
+    {
+      "f": "Negação de \"p e q\"",
+      "v": "Não p ou não q (De Morgan)."
+    },
+    {
+      "f": "Negação de \"p ou q\"",
+      "v": "Não p e não q (De Morgan)."
+    },
+    {
+      "f": "Negação de \"se p, então q\"",
+      "v": "p e não q."
+    },
+    {
+      "f": "Contrapositiva de \"se p, então q\"",
+      "v": "Se não q, então não p. É equivalente à original, não é negação."
+    },
+    {
+      "f": "Caso concreto: \"Todo servidor é concursado\" é falsa. Qual contraexemplo serve?",
+      "v": "Um servidor nomeado para cargo em comissão, sem concurso."
+    },
+    {
+      "f": "\"Existe x tal que P(x)\" é negada como",
+      "v": "Para todo x, não P(x)."
+    },
+    {
+      "f": "\"Para todo x, P(x)\" é negada como",
+      "v": "Existe x tal que não P(x)."
+    },
+    {
+      "f": "Validade de \"Todo A é B; C é A; logo C é B\"",
+      "v": "Válido."
+    },
+    {
+      "f": "Validade de \"Todo A é B; C é B; logo C é A\"",
+      "v": "Inválido (afirmação do consequente)."
+    },
+    {
+      "f": "Se A ⊂ B, quanto vale A ∪ B?",
+      "v": "B."
+    },
+    {
+      "f": "Se A ⊂ B, quanto vale A ∩ B?",
+      "v": "A."
+    },
+    {
+      "f": "A − B é igual a B − A?",
+      "v": "Não. A diferença não é comutativa."
+    },
+    {
+      "f": "Fórmula da união de dois conjuntos",
+      "v": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+    },
+    {
+      "f": "Somente em A (em relação a B)",
+      "v": "n(A) − n(A ∩ B)."
+    },
+    {
+      "f": "Fórmula da união de três conjuntos: termos com sinal negativo",
+      "v": "As três interseções duplas."
+    },
+    {
+      "f": "Fórmula da união de três conjuntos: termo final",
+      "v": "Mais a interseção tripla."
+    },
+    {
+      "f": "Preenchimento de diagrama de três conjuntos",
+      "v": "Comece pela interseção tripla, depois as duplas, depois as simples."
+    },
+    {
+      "f": "Número de subconjuntos de um conjunto com n elementos",
+      "v": "2 elevado a n, incluindo o vazio e o próprio conjunto."
+    },
+    {
+      "f": "Subconjuntos próprios de um conjunto com n elementos",
+      "v": "2 elevado a n menos 1."
+    },
+    {
+      "f": "Combinação C(n, p) é usada quando",
+      "v": "A ordem não importa."
+    },
+    {
+      "f": "Arranjo A(n, p) é usado quando",
+      "v": "A ordem importa."
+    },
+    {
+      "f": "C(8, 3) vale quanto?",
+      "v": "56."
+    },
+    {
+      "f": "Senhas de 4 algarismos distintos (0 a 9)",
+      "v": "10 × 9 × 8 × 7 = 5040."
+    },
+    {
+      "f": "Interseção de conjuntos disjuntos",
+      "v": "Conjunto vazio."
+    },
+    {
+      "f": "Conjunto vazio é subconjunto de quais conjuntos?",
+      "v": "De todos os conjuntos."
+    },
+    {
+      "f": "\"Algum\" significa \"apenas um\"?",
+      "v": "Não. Significa pelo menos um."
+    },
+    {
+      "f": "Argumento com conclusão verdadeira é sempre válido?",
+      "v": "Não. Validade depende da forma do argumento."
+    },
+    {
+      "f": "Negação de \"Todo número primo é ímpar\"",
+      "v": "Existe número primo que é par (o 2)."
+    },
+    {
+      "f": "Universo de 25 elementos, A com 15, B com 12, A ∩ B com 2. Quem está fora de A ∪ B?",
+      "v": "Zero (25 − 25)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a proposição: “Para todo policial do plantão, existe uma viatura disponível para ele.” Assinale a opção que apresenta a negação logicamente correta dessa proposição.",
+      "alternativas": [
+        "A) Todo policial do plantão está sem viatura disponível.",
+        "B) Existe policial do plantão para o qual nenhuma viatura está disponível.",
+        "C) Existe policial do plantão para o qual alguma viatura está disponível.",
+        "D) Nenhum policial do plantão tem viatura disponível para si.",
+        "E) Existe viatura disponível para todo policial do plantão."
+      ],
+      "gabarito": "B",
+      "comentario": "A proposição tem a forma para todo policial, existe viatura. Sua negação troca o universal por existencial e nega a parte final: existe policial para o qual nenhuma viatura está disponível. A alternativa A nega com um universal que não corresponde à forma original. A alternativa C mantém o existencial sem negar nada. A alternativa D usa um universal negativo, que não é a negação correta. A alternativa E inverte os quantificadores e não nega a proposição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a proposição: “Algum candidato aprovado não entregou o cartão de respostas.” Assinale a opção que apresenta a negação correta.",
+      "alternativas": [
+        "A) Nenhum candidato aprovado entregou o cartão de respostas.",
+        "B) Todo candidato não aprovado entregou o cartão de respostas.",
+        "C) Algum candidato aprovado entregou o cartão de respostas.",
+        "D) Nenhum candidato entregou o cartão de respostas.",
+        "E) Todo candidato aprovado entregou o cartão de respostas."
+      ],
+      "gabarito": "E",
+      "comentario": "Negar um existencial dá um universal com a parte negada revertida. Para negar que algum aprovado não entregou, é preciso que todo aprovado tenha entregado. A alternativa A nega a parte errada e cria um universal mais forte. A alternativa B troca o conjunto de aprovados. A alternativa C repete o existencial sem negar. A alternativa D trata todos os candidatos, não só os aprovados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um universo de 70 candidatos, 40 estudam Direito Penal, 35 estudam Português e 15 estudam as duas disciplinas. Quantos candidatos não estudam nenhuma das duas disciplinas?",
+      "alternativas": [
+        "A) 10",
+        "B) 5",
+        "C) 15",
+        "D) 20",
+        "E) 25"
+      ],
+      "gabarito": "A",
+      "comentario": "Pela fórmula da união, n(A ∪ B) = 40 + 35 − 15 = 60. Como o universo tem 70 candidatos, 70 − 60 = 10 não estudam nenhuma das duas. A alternativa C corresponde a 15, que é a interseção, e não ao resultado. A alternativa D e a E não resultam de nenhuma subtração correta dos dados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 120 candidatos, 70 estudam Português, 60 estudam Raciocínio Lógico e 50 estudam Informática. Sabe-se que 30 estudam Português e Raciocínio Lógico, 25 estudam Português e Informática, 20 estudam Raciocínio Lógico e Informática (esses números incluem os que estudam as três disciplinas) e 10 estudam as três disciplinas. Quantos candidatos não estudam nenhuma das três?",
+      "alternativas": [
+        "A) 3",
+        "B) 10",
+        "C) 15",
+        "D) 5",
+        "E) 20"
+      ],
+      "gabarito": "D",
+      "comentario": "A união é 70 + 60 + 50 − 30 − 25 − 20 + 10 = 115. Como o grupo tem 120 candidatos, 120 − 115 = 5 não estudam nenhuma. A alternativa B é a tripla, e a C é a soma de uma parte, sem a devida correção das interseções."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 120 candidatos, 70 estudam Português, 60 estudam Raciocínio Lógico e 50 estudam Informática. Sabe-se que 30 estudam Português e Raciocínio Lógico, 25 estudam Português e Informática, 20 estudam Raciocínio Lógico e Informática (esses números incluem os que estudam as três disciplinas) e 10 estudam as três disciplinas. Quantos candidatos estudam apenas Raciocínio Lógico?",
+      "alternativas": [
+        "A) 10",
+        "B) 15",
+        "C) 25",
+        "D) 30",
+        "E) 20"
+      ],
+      "gabarito": "E",
+      "comentario": "Os que estudam RL no total são 60. Retiram-se os que estudam RL e outra disciplina: 30 (com Português) + 20 (com Informática) − 10 (as três, contados nas duas duplas) = 40. Assim, 60 − 40 = 20. A alternativa D (30) é a interseção com Português, sem a correção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um concurso, 48 candidatos acertaram a questão 1 (conjunto A), 36 acertaram a questão 2 (conjunto B) e 12 acertaram as duas. Quantos candidatos acertaram pelo menos uma das questões?",
+      "alternativas": [
+        "A) 60",
+        "B) 66",
+        "C) 72",
+        "D) 84",
+        "E) 96"
+      ],
+      "gabarito": "C",
+      "comentario": "Aplica-se n(A ∪ B) = 48 + 36 − 12 = 72. A alternativa D (84) é a soma sem subtrair a interseção. A alternativa A (60) subtrai a interseção duas vezes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um concurso, 48 candidatos acertaram a questão 1, 36 acertaram a questão 2 e 12 acertaram as duas. Quantos candidatos acertaram a questão 1, mas não acertaram a questão 2?",
+      "alternativas": [
+        "A) 12",
+        "B) 24",
+        "C) 30",
+        "D) 36",
+        "E) 48"
+      ],
+      "gabarito": "D",
+      "comentario": "A diferença A − B corresponde aos que estão em A e fora de B: 48 − 12 = 36. A alternativa A (12) é a interseção, e a E (48) é o total de A. Atenção à ordem: B − A seria 36 − 12 = 24, que é a alternativa B."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma turma de policiais, 15 falam inglês, 12 falam espanhol e 4 falam os dois idiomas. Quantos falam pelo menos um dos idiomas?",
+      "alternativas": [
+        "A) 19",
+        "B) 23",
+        "C) 27",
+        "D) 31",
+        "E) 35"
+      ],
+      "gabarito": "B",
+      "comentario": "Pela fórmula da união, 15 + 12 − 4 = 23. Os 4 que falam os dois idiomas são contados uma única vez. A alternativa C (27) não subtrai a interseção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Dos 200 inscritos em um concurso, 130 fizeram a prova objetiva, 90 fizeram a prova discursiva e 60 fizeram as duas. Quantos inscritos não fizeram nenhuma das duas provas?",
+      "alternativas": [
+        "A) 40",
+        "B) 20",
+        "C) 30",
+        "D) 50",
+        "E) 60"
+      ],
+      "gabarito": "A",
+      "comentario": "A união é 130 + 90 − 60 = 160. Como há 200 inscritos, 200 − 160 = 40 não fizeram nenhuma. A alternativa E (60) é a interseção, e a D (50) não corresponde a nenhuma operação correta com os dados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a proposição condicional: “Se o policial está de plantão, então atende a ocorrência.” Assinale a opção que apresenta a negação logicamente correta dessa proposição.",
+      "alternativas": [
+        "A) Se o policial não está de plantão, então não atende a ocorrência.",
+        "B) O policial não está de plantão e atende a ocorrência.",
+        "C) O policial está de plantão e não atende a ocorrência.",
+        "D) Se o policial atende a ocorrência, então está de plantão.",
+        "E) O policial não está de plantão ou não atende a ocorrência."
+      ],
+      "gabarito": "C",
+      "comentario": "A negação de p → q é p ∧ não q. Logo, o policial está de plantão e não atende. A alternativa A é a inversa, que não nega nada. A alternativa D é a recíproca. A alternativa E é a negação de uma conjunção, e não de uma condicional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "A afirmação “Todo servidor da PC-PE é aprovado em concurso público” é falsa. Assinale a opção que apresenta um contraexemplo válido para essa afirmação.",
+      "alternativas": [
+        "A) Um candidato reprovado no concurso da PC-PE.",
+        "B) Um servidor da PC-PE aprovado em concurso público.",
+        "C) Um aprovado em concurso público que não é servidor da PC-PE.",
+        "D) Um servidor da PC-PE nomeado para cargo em comissão, sem concurso.",
+        "E) Um servidor de outro estado aprovado em concurso público."
+      ],
+      "gabarito": "D",
+      "comentario": "Um contraexemplo precisa ser servidor da PC-PE e não ter sido aprovado em concurso, o que a alternativa D cumpre. A alternativa B confirma a afirmação. As alternativas A, C e E não são servidores da PC-PE, por isso não refutam a afirmação sobre eles."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. Existe x ∈ N tal que x + 5 = 3. II. Para todo x ∈ R, x² ≥ 0. III. Existe x ∈ Z tal que x + 5 = 3. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I é verdadeira.",
+        "B) Apenas II é verdadeira.",
+        "C) Apenas III é verdadeira.",
+        "D) Apenas II e III são verdadeiras.",
+        "E) I, II e III são verdadeiras."
+      ],
+      "gabarito": "D",
+      "comentario": "Em I, nenhum natural satisfaz x + 5 = 3, porque x seria −2, que não é natural. Em II, todo real ao quadrado é não negativo. Em III, x = −2 é inteiro e satisfaz a equação. Portanto, somente II e III são verdadeiras. A alternativa E ignora que −2 não é natural."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta um argumento inválido.",
+      "alternativas": [
+        "A) Todo A é B; C é A; logo C é B.",
+        "B) Todo A é B; C é B; logo C é A.",
+        "C) Nenhum A é B; C é A; logo C não é B.",
+        "D) Todo A é B; algum C é A; logo algum C é B.",
+        "E) Nenhum A é B; C é B; logo C não é A."
+      ],
+      "gabarito": "B",
+      "comentario": "Na alternativa B, C pode ser B sem ser A, o que caracteriza a afirmação do consequente. As demais são formas válidas: A é o silogismo clássico, C e E são consequências de premissas negativas, e D é válida porque o elemento que é A também é B. Confira as premissas antes de concluir."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantos subconjuntos possui um conjunto com 5 elementos?",
+      "alternativas": [
+        "A) 32",
+        "B) 5",
+        "C) 10",
+        "D) 25",
+        "E) 120"
+      ],
+      "gabarito": "A",
+      "comentario": "Um conjunto com n elementos possui 2 elevado a n subconjuntos, incluindo o vazio e o próprio conjunto. Com n = 5, 2 elevado a 5 = 32. A alternativa E (120) é 5!, que conta permutações e não subconjuntos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Quantas senhas de 4 algarismos distintos podem ser formadas com os algarismos de 0 a 9?",
+      "alternativas": [
+        "A) 1000",
+        "B) 3024",
+        "C) 5040",
+        "D) 10000",
+        "E) 4536"
+      ],
+      "gabarito": "C",
+      "comentario": "O primeiro algarismo tem 10 opções, o segundo 9, o terceiro 8 e o quarto 7, pois o zero é permitido em senhas. Logo, 10 × 9 × 8 × 7 = 5040. A alternativa E (4536) é o resultado de tratar o zero como proibido na primeira posição, o que não se aplica a senhas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "De um grupo de 8 policiais, quantas equipes distintas de 3 policiais podem ser formadas, sem considerar a ordem dos integrantes?",
+      "alternativas": [
+        "A) 24",
+        "B) 56",
+        "C) 120",
+        "D) 336",
+        "E) 40"
+      ],
+      "gabarito": "B",
+      "comentario": "Como a ordem não importa, usa-se combinação: C(8, 3) = 8! / (3! × 5!) = 56. A alternativa D (336) é o arranjo A(8, 3), que considera a ordem. A alternativa C (120) é o resultado de 5!, sem relação com a questão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 60 policiais, 35 praticam futebol, 28 praticam natação e 12 praticam as duas atividades. Quantos não praticam nenhuma das duas?",
+      "alternativas": [
+        "A) 12",
+        "B) 16",
+        "C) 23",
+        "D) 25",
+        "E) 9"
+      ],
+      "gabarito": "E",
+      "comentario": "A união é 35 + 28 − 12 = 51. Logo, 60 − 51 = 9 não praticam nenhuma. A alternativa A é a interseção. A alternativa D (25) não corresponde a nenhuma operação correta com os dados."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um grupo de 60 policiais, 35 praticam futebol, 28 praticam natação e 12 praticam as duas atividades. Quantos policiais praticam apenas futebol?",
+      "alternativas": [
+        "A) 12",
+        "B) 16",
+        "C) 23",
+        "D) 35",
+        "E) 47"
+      ],
+      "gabarito": "C",
+      "comentario": "Os que praticam futebol são 35. Retiram-se os que também praticam natação: 35 − 12 = 23. A alternativa B (16) é a quantidade de quem pratica apenas natação, e não de quem pratica apenas futebol."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as afirmações: I. A negação de “Nenhum A é B” é “Algum A é B”. II. A negação de “Algum A é B” é “Nenhum A é B”. III. A negação de “Todo A é B” é “Todo A não é B”. Assinale a opção que indica a quantidade de itens certos.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "I está certo, pois negar um universal negativo dá um existencial afirmativo. II está certo, pois negar um existencial dá um universal negativo. III está errado, porque “Todo A não é B” é outra afirmação universal, e a negação correta é “Algum A não é B”. Portanto, há 2 itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a negação logicamente correta de: “Todo número primo é ímpar”.",
+      "alternativas": [
+        "A) Existe número primo que é par.",
+        "B) Existe número primo que é ímpar.",
+        "C) Todo número primo é par.",
+        "D) Nenhum número primo é ímpar.",
+        "E) Todo número ímpar é primo."
+      ],
+      "gabarito": "A",
+      "comentario": "A negação de um universal é um existencial com a propriedade negada: existe número primo que não é ímpar, ou seja, que é par. O número 2 é primo e par, e basta ele para negar a afirmação. A alternativa D é um universal que também é falso, mas não é a negação correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sabendo que A está contido em B (A ⊂ B), assinale a opção correta.",
+      "alternativas": [
+        "A) A ∩ B = B.",
+        "B) A ∪ B = B.",
+        "C) A ∪ B = A.",
+        "D) A − B = B.",
+        "E) A ∩ B = ∅."
+      ],
+      "gabarito": "B",
+      "comentario": "Se todo elemento de A está em B, a união não acrescenta nada a B, então A ∪ B = B. A interseção de A com B é o próprio A, e não B, o que torna a alternativa A errada. A alternativa E só vale para conjuntos disjuntos, o que não é o caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um universo tem 25 elementos. O conjunto A tem 15, o conjunto B tem 12 e a interseção A ∩ B tem 2. Quantos elementos do universo estão fora de A ∪ B?",
+      "alternativas": [
+        "A) 0",
+        "B) 2",
+        "C) 8",
+        "D) 10",
+        "E) 13"
+      ],
+      "gabarito": "A",
+      "comentario": "A união tem 15 + 12 − 2 = 25 elementos, que é igual ao universo. Logo, 25 − 25 = 0 elementos ficam fora. A alternativa E (13) é 25 − 12, que ignora o conjunto A; C (8) e D (10) não decorrem de cálculo correto."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

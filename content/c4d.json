@@ -1,0 +1,883 @@
+{
+  "id": "c4d",
+  "titulo": "Disposições constitucionais aplicáveis ao processo penal",
+  "resumo": [
+    {
+      "titulo": "A. Provas ilícitas, presunção de inocência e identificação criminal (art. 5º, LVI a LIX)",
+      "texto": [
+        "A Constituição torna **inadmissíveis** as provas obtidas por meios ilícitos. Também garante que ninguém será considerado culpado até o **trânsito em julgado** da sentença penal condenatória.",
+        "O civilmente identificado não se submete à identificação criminal, salvo nas hipóteses previstas em lei. Quando o Ministério Público não agir no prazo legal nos crimes de ação pública, a vítima pode oferecer **ação privada subsidiária**."
+      ],
+      "lei": "LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;\nLVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;\nLVIII - o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei;\nLIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;",
+      "itens": [
+        "Provas ilícitas: [[inadmissíveis]] no processo.",
+        "Culpa: só após o [[trânsito em julgado]].",
+        "Identificação criminal do civilmente identificado: só nas [[hipóteses previstas em lei]].",
+        "Inércia do MP no prazo legal: abre [[ação privada subsidiária]]."
+      ],
+      "exemplo": "Ao examinar o processo, o juiz verifica que a prova foi colhida sem autorização legal. Ela não pode ser usada, e a condenação, se baseada só nela, não se sustenta.",
+      "juris": [
+        {
+          "t": "STF, ADCs 43, 44 e 54: é constitucional o art. 283 do CPP. A prisão antes do trânsito em julgado só pode ter natureza cautelar; não cabe execução provisória automática da pena após a condenação em segundo grau.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Arquivamento pelo MP não abre a ação privada subsidiária. Só a inércia do MP no prazo legal autoriza essa ação (LIX)."
+    },
+    {
+      "titulo": "B. Prisão: flagrante ou ordem escrita e fundamentada (art. 5º, LXI a LXIV)",
+      "texto": [
+        "A prisão só pode ocorrer em **flagrante delito** ou por **ordem escrita e fundamentada** de autoridade judiciária competente, com a exceção da transgressão militar e do crime propriamente militar.",
+        "O preso deve ser informado de seus direitos, entre eles o de permanecer calado, com assistência de família e de advogado. Também tem direito à identificação dos responsáveis por sua prisão e pelo interrogatório policial."
+      ],
+      "lei": "LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;\nLXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;\nLXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;\nLXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;\nLXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;\nLXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;",
+      "itens": [
+        "Prisão: [[flagrante]] ou ordem escrita e fundamentada de juiz competente.",
+        "Exceção: [[transgressão militar]] e crime propriamente militar.",
+        "Direito ao [[silêncio]] e à assistência de advogado (LXIII).",
+        "Comunicação imediata ao [[juiz]] e à família (LXII)."
+      ],
+      "exemplo": "Um policial civil prende alguém em flagrante de roubo. A prisão é válida, e o preso deve ser informado de seus direitos. Se não houver flagrante nem ordem judicial, a prisão é ilegal.",
+      "juris": [],
+      "atencao": "Não confunda a exceção militar (LXI) com a regra do flagrante. A exceção dispensa ordem judicial apenas nos casos militares indicados."
+    },
+    {
+      "titulo": "C. Prisão ilegal e prisão civil (art. 5º, LXV e LXVII)",
+      "texto": [
+        "A prisão ilegal deve ser **relaxada imediatamente** pela autoridade judiciária. O relaxamento é o remédio para a prisão que nasceu ilegal, e não se confunde com a revogação de uma prisão legal.",
+        "A Constituição veda a prisão civil por dívida, salvo a do devedor de alimentos que descumpre a obrigação de forma voluntária e inescusável. A prisão do depositário infiel, embora citada no texto constitucional, não é admitida pela jurisprudência."
+      ],
+      "lei": "LXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;\nLXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;",
+      "itens": [
+        "Prisão ilegal: relaxamento [[imediato]] pela autoridade judiciária.",
+        "Prisão civil: [[devedor de alimentos]] (voluntário e inescusável).",
+        "Relaxar é diferente de [[revogar]] uma prisão legal.",
+        "Depositário infiel: não admitido pela jurisprudência (Súmula Vinculante 25)."
+      ],
+      "exemplo": "Preso sem flagrante, sem ordem judicial e fora de hipótese militar: o juiz relaxa a prisão de imediato.",
+      "juris": [],
+      "atencao": "Cobra-se o relaxamento imediato (LXV) e a exceção de prisão civil (LXVII). Não confunda o devedor de alimentos com o depositário infiel."
+    },
+    {
+      "titulo": "D. Ministério Público e controle da atividade policial (art. 129, I, VII e VIII)",
+      "texto": [
+        "Ao Ministério Público compete, de forma **privativa**, promover a ação penal pública, na forma da lei. Também compete exercer o **controle externo** da atividade policial e requisitar diligências investigatórias e a instauração de inquérito policial.",
+        "O MP pode investigar por autoridade própria, por prazo razoável e respeitados os direitos do investigado, conforme o entendimento do STF no Tema 184."
+      ],
+      "lei": "Art. 129. São funções institucionais do Ministério Público:\nI - promover, privativamente, a ação penal pública, na forma da lei;\nVII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior;\nVIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;",
+      "itens": [
+        "Inciso I: ação penal pública [[privativa]] do MP.",
+        "Inciso VII: [[controle externo]] da atividade policial.",
+        "Inciso VIII: requisitar [[diligências]] e a instauração de inquérito policial.",
+        "Investigação própria do MP: admitida pelo STF, com limites (Tema 184)."
+      ],
+      "exemplo": "O promotor requisita à delegacia a instauração de inquérito e diligências específicas. Ele não precisa de ação penal privada para isso.",
+      "juris": [
+        {
+          "t": "STF, RE 593.727 (Tema 184): o MP pode promover investigações de natureza penal por autoridade própria, desde que respeitados os direitos e garantias do investigado.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Cobra-se a diferença entre ação penal pública (privativa do MP) e ação privada. A investigação própria do MP tem limites (Tema 184)."
+    },
+    {
+      "titulo": "E. Segurança pública e polícia judiciária (art. 144)",
+      "texto": [
+        "A segurança pública é dever do Estado, direito e responsabilidade de todos, exercida em regime de cooperação federativa, por meio da atuação integrada e descentralizada dos órgãos do caput do art. 144: polícia federal, polícia rodoviária federal, polícias civis, polícias militares e corpos de bombeiros militares, polícias penais federal, estaduais e distrital e polícias municipais. Pela EC 142/2026, o inciso III (polícia ferroviária federal) foi revogado e o § 3º deixou de existir.",
+        "A **polícia federal** exerce, com exclusividade, as funções de polícia judiciária da União (§ 1º, IV). A **polícia rodoviária federal** destina-se ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (§ 2º).",
+        "Às **polícias civis**, dirigidas por delegados de polícia de carreira, cabem as funções de polícia judiciária e a apuração de infrações penais, ressalvada a competência da União e as infrações militares (§ 4º). Às **polícias militares** cabem a polícia ostensiva e a preservação da ordem pública (§ 5º).",
+        "As **polícias penais** são órgãos de natureza civil, estruturados em carreiras, e cabem a elas a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei (§ 5º-A). Os Municípios podem constituir guardas municipais (§ 8º) e polícias municipais, de natureza civil, observados os requisitos do § 8º-A."
+      ],
+      "lei": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos:\nI - polícia federal;\nII - polícia rodoviária federal;\nIII - (revogado);\nIV - polícias civis;\nV - polícias militares e corpos de bombeiros militares.\nVI - polícias penais federal, estaduais e distrital.\nVII - polícias municipais.\n§ 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.\n§ 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\n§ 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei.",
+      "itens": [
+        "Segurança pública: dever do [[Estado]] e responsabilidade de todos.",
+        "Polícia federal: polícia judiciária da União, com [[exclusividade]] (§ 1º, IV).",
+        "PRF: rodovias, ferrovias e [[hidrovias]] federais (§ 2º, EC 142/2026).",
+        "Polícias civis: [[polícia judiciária]] e apuração de infrações penais, exceto as [[militares]] (§ 4º).",
+        "Polícias militares: polícia ostensiva e [[preservação da ordem pública]] (§ 5º).",
+        "Polícias penais: [[estabelecimentos penais]] (§ 5º-A)."
+      ],
+      "exemplo": "Um homicídio ocorrido no estado é investigado pela polícia civil, que exerce a polícia judiciária. A polícia militar faz o policiamento ostensivo, mas não conduz a investigação do crime.",
+      "juris": [],
+      "atencao": "Não atribua a polícia judiciária à polícia militar. Também não cite mais a polícia ferroviária federal como órgão do art. 144: o inciso III foi revogado pela EC 142/2026."
+    },
+    {
+      "titulo": "F. Juiz natural, devido processo, contraditório e publicidade (art. 5º, XXXVII e LIII a LV; art. 93, IX)",
+      "texto": [
+        "Não haverá juízo ou tribunal de exceção, e ninguém será processado nem sentenciado senão pela autoridade competente. Essa é a garantia do juiz natural. Ninguém será privado da liberdade ou de seus bens sem o **devido processo legal** (LIV), e aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o **contraditório** e a **ampla defesa**, com os meios e recursos a ela inerentes (LV).",
+        "A Constituição exige que todas as decisões do Poder Judiciário sejam fundamentadas, sob pena de nulidade, e que os julgamentos sejam públicos, com possibilidade de a lei limitar a presença em determinados atos (art. 93, IX)."
+      ],
+      "lei": "XXXVII - não haverá juízo ou tribunal de exceção;\nLIII - ninguém será processado nem sentenciado senão pela autoridade competente;\nLIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal;\nLV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;\nArt. 93, IX todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação;",
+      "itens": [
+        "Juízo de exceção: [[vedado]] (art. 5º, XXXVII).",
+        "Autoridade competente: [[juiz natural]] (art. 5º, LIII).",
+        "Privação de liberdade ou bens: [[devido processo legal]] (art. 5º, LIV).",
+        "Litigantes e acusados em geral: [[contraditório]] e ampla defesa (art. 5º, LV).",
+        "Decisões: fundamentadas, [[sob pena de nulidade]] (art. 93, IX)."
+      ],
+      "exemplo": "Uma sentença sem fundamentação não é válida, ainda que o réu seja culpado. A decisão precisa explicar as razões de fato e de direito.",
+      "juris": [],
+      "atencao": "O inciso IX do art. 93 permite à lei limitar a presença em determinados atos, às próprias partes e a seus advogados, ou somente a estes, apenas quando a preservação do direito à intimidade do interessado no sigilo não prejudicar o interesse público à informação. A publicidade é a regra."
+    },
+    {
+      "titulo": "G. Tribunal do júri e execução da pena (art. 5º, XXXVIII; Tema 1.068)",
+      "texto": [
+        "A Constituição assegura a instituição do júri, com a soberania dos veredictos, o sigilo das votações e a competência para os crimes dolosos contra a vida. Esses são os traços centrais do rito.",
+        "O STF decidiu que a soberania dos veredictos autoriza a execução imediata da condenação imposta pelo júri, independentemente do total da pena (Tema 1.068). Por isso, o júri é exceção à regra da prisão apenas após o trânsito em julgado."
+      ],
+      "lei": "XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:\na) a plenitude de defesa;\nb) o sigilo das votações;\nc) a soberania dos veredictos;\nd) a competência para o julgamento dos crimes dolosos contra a vida;",
+      "itens": [
+        "Soberania dos [[veredictos]].",
+        "Competência: crimes [[dolosos contra a vida]].",
+        "Sigilo das [[votações]].",
+        "Tema 1.068: execução [[imediata]] da condenação pelo júri."
+      ],
+      "exemplo": "Após o veredicto condenatório do júri, a execução pode ser imediata, mesmo que a pena seja de muitos anos, conforme o Tema 1.068.",
+      "juris": [
+        {
+          "t": "STF, RE 1.235.340 (Tema 1.068): a soberania dos veredictos do júri autoriza a execução imediata da condenação, independentemente do total da pena.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O júri é exceção à regra do trânsito em julgado (ADCs 43, 44 e 54). Não generalize a execução imediata para os demais crimes."
+    },
+    {
+      "titulo": "H. Domicílio, sigilo e provas (art. 5º, XI e XII; Temas 280 e 237)",
+      "texto": [
+        "A casa é asilo inviolável. Sem consentimento do morador, a entrada só é permitida em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial. A entrada forçada sem mandado só é lícita quando amparada em fundadas razões, justificadas depois (Tema 280).",
+        "O sigilo das comunicações telefônicas só cede por ordem judicial, para fins de investigação criminal ou instrução processual penal. O STF admite a gravação ambiental feita por um dos interlocutores (Tema 237)."
+      ],
+      "lei": "XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;\nXII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;",
+      "itens": [
+        "Casa: [[asilo inviolável]], com as exceções do inciso XI.",
+        "Entrada forçada sem mandado: [[fundadas razões]] justificadas depois (Tema 280).",
+        "Sigilo telefônico: quebra só por [[ordem judicial]] (inciso XII).",
+        "Gravação ambiental por um dos interlocutores: [[lícita]] (Tema 237)."
+      ],
+      "exemplo": "A polícia entra em casa sem mandado, sem consentimento, após denúncia confirmada por fatos concretos de flagrância. A legitimidade da entrada depende de razões justificadas depois.",
+      "juris": [
+        {
+          "t": "STF, RE 603.616 (Tema 280): a entrada forçada em domicílio sem mandado só é lícita quando amparada em fundadas razões, justificadas a posteriori.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, HC 598.051/SP: cabe ao Estado provar a voluntariedade do consentimento do morador para o ingresso no domicílio.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Cobra-se a ordem das exceções do inciso XI. O sigilo telefônico exige ordem judicial, mas a regra da casa tem exceções próprias."
+    },
+    {
+      "titulo": "I. Algemas, defensor e acesso aos autos (Súmulas Vinculantes 11 e 14)",
+      "texto": [
+        "O uso de algemas só é lícito em caso de resistência, de fundado receio de fuga ou de perigo à integridade física, com justificativa por escrito (SV 11).",
+        "O defensor tem acesso amplo aos elementos de prova já documentados em procedimento investigatório realizado por órgão de polícia judiciária (SV 14). O acesso não alcança diligências ainda em andamento."
+      ],
+      "lei": "",
+      "itens": [
+        "Algemas: [[resistência]], receio de fuga ou perigo, com justificativa [[por escrito]] (SV 11).",
+        "Defensor: acesso a provas [[já documentadas]] (SV 14).",
+        "Diligências em andamento: [[fora]] do acesso do defensor.",
+        "Algemas e acesso aos autos: temas cobrados de forma conjunta."
+      ],
+      "exemplo": "Um preso algemado sem resistência nem risco de fuga: o uso é ilegal e a justificativa escrita é obrigatória.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 11: só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo, justificada a excepcionalidade por escrito.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Súmula Vinculante 14: é direito do defensor ter acesso amplo aos elementos de prova já documentados no inquérito.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A SV 14 não alcança diligências em curso. Cobra-se essa limitação, por exemplo, em interceptação em andamento."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Prisão: quem pode determinar",
+      "cor": "azul",
+      "linhas": [
+        "Flagrante: [[qualquer pessoa]] (facultativo) e autoridades (dever)",
+        "Ordem escrita e fundamentada de juiz competente (LXI)",
+        "Exceção: [[transgressão militar]] e crime propriamente militar"
+      ],
+      "caiEmProva": "A exceção militar dispensa ordem judicial, e a banca cobra esse ponto."
+    },
+    {
+      "titulo": "Direitos do preso (LXII a LXIV)",
+      "cor": "vermelho",
+      "linhas": [
+        "Comunicação imediata ao [[juiz]] e à família",
+        "Informação dos direitos: [[permanecer calado]]",
+        "Identificação dos responsáveis pela prisão e pelo interrogatório"
+      ]
+    },
+    {
+      "titulo": "Ministério Público (art. 129)",
+      "cor": "verde",
+      "linhas": [
+        "I: ação penal pública [[privativa]]",
+        "VII: [[controle externo]] da atividade policial",
+        "VIII: requisitar [[diligências]] e instauração de inquérito"
+      ]
+    },
+    {
+      "titulo": "Polícia judiciária (art. 144, § 4º)",
+      "cor": "roxo",
+      "linhas": [
+        "Polícias civis: [[polícia judiciária]] e apuração de infrações",
+        "Ressalva: competência da [[União]]",
+        "Exceção: infrações militares"
+      ],
+      "caiEmProva": "Pegadinha: atribuir a polícia judiciária à polícia militar."
+    },
+    {
+      "titulo": "Provas e garantias (LVI a LIX)",
+      "cor": "laranja",
+      "linhas": [
+        "Provas ilícitas: [[inadmissíveis]]",
+        "Culpa: só após o [[trânsito em julgado]]",
+        "Identificação criminal: só nas hipóteses [[previstas em lei]]",
+        "Ação privada subsidiária se o MP [[não agir no prazo]]"
+      ]
+    },
+    {
+      "titulo": "Prisão ilegal × prisão legal",
+      "cor": "azul",
+      "linhas": [
+        "Prisão ilegal: [[relaxamento imediato]] (LXV)",
+        "Liberdade provisória quando a lei admite (LXVI)",
+        "Prisão antes do trânsito: só cautelar (ADCs 43, 44 e 54)"
+      ]
+    },
+    {
+      "titulo": "Tribunal do júri",
+      "cor": "vermelho",
+      "linhas": [
+        "Soberania dos [[veredictos]]",
+        "Competência: crimes [[dolosos contra a vida]]",
+        "Tema 1.068: execução [[imediata]] da condenação"
+      ],
+      "caiEmProva": "Pegadinha: estender a execução imediata a outros crimes."
+    },
+    {
+      "titulo": "Domicílio e provas",
+      "cor": "verde",
+      "linhas": [
+        "Entrada forçada sem mandado: [[fundadas razões]] (Tema 280)",
+        "Gravação ambiental por um interlocutor: [[lícita]] (Tema 237)",
+        "Consentimento do morador: ônus do [[Estado]] (STJ, HC 598.051)"
+      ]
+    },
+    {
+      "titulo": "Segurança pública (art. 144, EC 142/2026)",
+      "cor": "laranja",
+      "linhas": [
+        "Dever do [[Estado]] e responsabilidade de todos",
+        "PF (polícia judiciária da União) e PRF (rodovias, ferrovias e [[hidrovias]] federais)",
+        "Polícias civis, militares, penais e municipais; corpos de bombeiros militares",
+        "Polícia ferroviária federal: inciso III [[revogado]]"
+      ]
+    },
+    {
+      "titulo": "Devido processo (art. 5º, LIII a LV)",
+      "cor": "azul",
+      "linhas": [
+        "LIII: ninguém processado nem sentenciado senão pela [[autoridade competente]]",
+        "LIV: sem [[devido processo legal]], ninguém perde liberdade ou bens",
+        "LV: [[contraditório]] e ampla defesa em processo judicial e administrativo"
+      ]
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Provas obtidas por meios ilícitos são inadmissíveis (LVI)",
+      "banca": "Cebraspe",
+      "como": "Cobra-se a comparação com a prova derivada da ilícita. O art. 157 do CPP trata da prova derivada da ilícita."
+    },
+    {
+      "ponto": "Presunção de inocência até o trânsito em julgado (LVII)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: confundir com execução após segunda instância. As ADCs 43, 44 e 54 mantêm a prisão antes do trânsito apenas como cautelar."
+    },
+    {
+      "ponto": "Identificação criminal do civilmente identificado (LVIII)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: afirmar que a identificação criminal é sempre obrigatória."
+    },
+    {
+      "ponto": "Ação privada subsidiária (LIX)",
+      "banca": "Cebraspe",
+      "como": "Cobra-se que o arquivamento pelo MP não abre essa ação; só a inércia no prazo legal."
+    },
+    {
+      "ponto": "Prisão só em flagrante ou por ordem escrita e fundamentada (LXI)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: esquecer a exceção de transgressão militar e crime propriamente militar."
+    },
+    {
+      "ponto": "Comunicação imediata ao juiz e à família (LXII)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: comunicar apenas ao Ministério Público."
+    },
+    {
+      "ponto": "Direito ao silêncio e à assistência de advogado (LXIII)",
+      "banca": "Cebraspe",
+      "como": "Cobra que o silêncio não pode ser usado em prejuízo do preso."
+    },
+    {
+      "ponto": "Relaxamento imediato de prisão ilegal (LXV)",
+      "banca": "Cebraspe",
+      "como": "Cobra-se que o relaxamento é dever da autoridade judiciária e não se confunde com revogação."
+    },
+    {
+      "ponto": "MP: ação penal pública privativa e controle externo (art. 129, I e VII)",
+      "banca": "Cebraspe",
+      "como": "Cobra a competência privativa para a ação penal pública e o controle externo da polícia."
+    },
+    {
+      "ponto": "Polícia judiciária das polícias civis (art. 144, § 4º)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: atribuir a função à polícia militar. A exceção são as infrações militares e a competência da União."
+    },
+    {
+      "ponto": "Soberania dos veredictos e execução imediata (Tema 1.068)",
+      "banca": "Cebraspe",
+      "como": "Cobra a execução imediata da condenação pelo júri, sem estender a regra a outros crimes."
+    },
+    {
+      "ponto": "Entrada forçada em domicílio sem mandado (Tema 280)",
+      "banca": "Cebraspe",
+      "como": "Só lícita com fundadas razões justificadas a posteriori. Pegadinha: afirmar que a entrada é sempre ilícita."
+    },
+    {
+      "ponto": "Gravação ambiental por um interlocutor (Tema 237)",
+      "banca": "Cebraspe",
+      "como": "Cobra que a gravação é lícita mesmo sem o conhecimento do outro interlocutor."
+    },
+    {
+      "ponto": "Algemas (SV 11) e acesso do defensor (SV 14)",
+      "banca": "Cebraspe",
+      "como": "Cobra o uso de algemas só em resistência, receio de fuga ou perigo, e a limitação da SV 14 às diligências em andamento."
+    },
+    {
+      "ponto": "Devido processo legal, contraditório e ampla defesa (art. 5º, LIV e LV)",
+      "banca": "Cebraspe",
+      "como": "Cobra-se que o contraditório e a ampla defesa valem também em processo administrativo e para os acusados em geral."
+    },
+    {
+      "ponto": "Segurança pública após a EC 142/2026 (art. 144)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: manter a polícia ferroviária federal no rol do caput. O inciso III foi revogado e a PRF passou a policiar também ferrovias e hidrovias federais."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Provas obtidas por meios ilícitos no processo são?",
+      "v": "Inadmissíveis (CF, art. 5º, LVI)."
+    },
+    {
+      "f": "Até quando se presume a inocência?",
+      "v": "Até o trânsito em julgado da sentença penal condenatória (CF, art. 5º, LVII)."
+    },
+    {
+      "f": "Civilmente identificado: pode ser submetido à identificação criminal?",
+      "v": "Não, salvo nas hipóteses previstas em lei (art. 5º, LVIII)."
+    },
+    {
+      "f": "Quando cabe ação privada subsidiária?",
+      "v": "Quando o MP não agir no prazo legal, em crime de ação pública (art. 5º, LIX)."
+    },
+    {
+      "f": "Arquivamento pelo MP abre ação privada subsidiária?",
+      "v": "Não. Só a inércia do MP no prazo legal autoriza essa ação."
+    },
+    {
+      "f": "Prisão sem flagrante nem ordem judicial, por crime comum: é válida?",
+      "v": "Não. É ilegal e deve ser relaxada (art. 5º, LXI e LXV)."
+    },
+    {
+      "f": "Qual a exceção militar à ordem judicial?",
+      "v": "Transgressão militar e crime propriamente militar (art. 5º, LXI)."
+    },
+    {
+      "f": "Para quem a prisão deve ser comunicada imediatamente?",
+      "v": "Ao juiz competente e à família do preso ou a pessoa por ele indicada (art. 5º, LXII)."
+    },
+    {
+      "f": "Qual o direito do preso ligado ao silêncio?",
+      "v": "Ser informado do direito de permanecer calado (art. 5º, LXIII)."
+    },
+    {
+      "f": "Quem relaxa a prisão ilegal?",
+      "v": "A autoridade judiciária, de imediato (art. 5º, LXV)."
+    },
+    {
+      "f": "Relaxar a prisão é o mesmo que revogá-la?",
+      "v": "Não. Relaxar é para a prisão ilegal; revogar é para a prisão legal que perdeu o motivo."
+    },
+    {
+      "f": "Prisão civil: qual exceção admitida?",
+      "v": "Devedor de alimentos, de forma voluntária e inescusável (art. 5º, LXVII)."
+    },
+    {
+      "f": "O MP promove a ação penal pública de forma?",
+      "v": "Privativa (CF, art. 129, I)."
+    },
+    {
+      "f": "Controle externo da atividade policial cabe a quem?",
+      "v": "Ao Ministério Público (art. 129, VII)."
+    },
+    {
+      "f": "O MP pode requisitar instauração de inquérito policial?",
+      "v": "Sim (art. 129, VIII)."
+    },
+    {
+      "f": "O MP pode investigar por autoridade própria?",
+      "v": "Sim, por prazo razoável e respeitados os direitos do investigado (Tema 184 do STF)."
+    },
+    {
+      "f": "Polícia judiciária é função de quem?",
+      "v": "Das polícias civis, dirigidas por delegados de carreira (art. 144, § 4º)."
+    },
+    {
+      "f": "Exceção à polícia judiciária das polícias civis?",
+      "v": "A competência da União e as infrações militares (art. 144, § 4º)."
+    },
+    {
+      "f": "Polícia militar exerce qual função?",
+      "v": "Polícia ostensiva e preservação da ordem pública (art. 144, § 5º)."
+    },
+    {
+      "f": "Juízo de exceção é admitido?",
+      "v": "Não (art. 5º, XXXVII)."
+    },
+    {
+      "f": "Qual é a garantia do juiz natural?",
+      "v": "Ninguém será processado nem sentenciado senão pela autoridade competente (art. 5º, LIII)."
+    },
+    {
+      "f": "Decisão judicial sem fundamentação é?",
+      "v": "Nula (CF, art. 93, IX)."
+    },
+    {
+      "f": "Soberania dos veredictos do júri autoriza?",
+      "v": "A execução imediata da condenação, independentemente do total da pena (Tema 1.068)."
+    },
+    {
+      "f": "Entrada forçada em casa sem mandado: quando é lícita?",
+      "v": "Com fundadas razões justificadas a posteriori (Tema 280)."
+    },
+    {
+      "f": "Gravação ambiental feita por um interlocutor é?",
+      "v": "Lícita (Tema 237)."
+    },
+    {
+      "f": "Consentimento do morador para entrada: quem prova?",
+      "v": "O Estado (STJ, HC 598.051)."
+    },
+    {
+      "f": "Uso de algemas: quando é lícito?",
+      "v": "Em caso de resistência, fundado receio de fuga ou perigo, com justificativa por escrito (SV 11)."
+    },
+    {
+      "f": "Defensor tem acesso a quais elementos?",
+      "v": "Aos já documentados em procedimento investigatório (SV 14)."
+    },
+    {
+      "f": "O acesso do defensor alcança diligências em andamento?",
+      "v": "Não (SV 14)."
+    },
+    {
+      "f": "Prisão antes do trânsito em julgado: qual natureza?",
+      "v": "Cautelar, sem execução provisória automática (ADCs 43, 44 e 54)."
+    },
+    {
+      "f": "Sem o devido processo legal, o que não pode ocorrer?",
+      "v": "A privação da liberdade ou de bens (art. 5º, LIV)."
+    },
+    {
+      "f": "Contraditório e ampla defesa valem em que processos?",
+      "v": "Judicial e administrativo, para litigantes e acusados em geral (art. 5º, LV)."
+    },
+    {
+      "f": "Segundo a EC 142/2026, a PRF policia quais vias federais?",
+      "v": "Rodovias, ferrovias e hidrovias (art. 144, § 2º)."
+    },
+    {
+      "f": "O que ocorreu com a polícia ferroviária federal no art. 144?",
+      "v": "O inciso III foi revogado pela EC 142/2026."
+    },
+    {
+      "f": "A quem cabe a segurança dos estabelecimentos penais?",
+      "v": "Às polícias penais federal, estaduais e distrital (art. 144, § 5º-A)."
+    },
+    {
+      "f": "Polícia federal: quais funções de polícia judiciária?",
+      "v": "Exerce, com exclusividade, as da União (art. 144, § 1º, IV)."
+    }
+  ],
+  "ofic": [],
+  "lei": [
+    {
+      "a": "Art. 5º, LIII a LV",
+      "x": "LIII - ninguém será processado nem sentenciado senão pela autoridade competente;\nLIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal;\nLV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;"
+    },
+    {
+      "a": "Art. 5º, LVI a LXVII",
+      "x": "LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;\nLVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;\nLVIII - o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei;\nLIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;\nLX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;\nLXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;\nLXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;\nLXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;\nLXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;\nLXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;\nLXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;\nLXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;"
+    },
+    {
+      "a": "Art. 93, IX",
+      "x": "IX todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação;"
+    },
+    {
+      "a": "Art. 129, I, VII e VIII",
+      "x": "Art. 129. São funções institucionais do Ministério Público:\nI - promover, privativamente, a ação penal pública, na forma da lei;\nVII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior;\nVIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;"
+    },
+    {
+      "a": "Art. 144, caput e I a VII (EC 142/2026)",
+      "x": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos:\nI - polícia federal;\nII - polícia rodoviária federal;\nIII - (revogado);\nIV - polícias civis;\nV - polícias militares e corpos de bombeiros militares.\nVI - polícias penais federal, estaduais e distrital.\nVII - polícias municipais."
+    },
+    {
+      "a": "Art. 144, §§ 1º a 3º (EC 142/2026)",
+      "x": "§ 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a:\nI - apurar infrações penais:\na) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição;\nb) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público;\nII - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;\nIII - exercer as funções de polícia marítima, aeroportuária e de fronteiras;\nIV - exercer, com exclusividade, as funções de polícia judiciária da União.\n§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.\n§ 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para:\nI - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar;\nII - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores;\nIII - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre.\n§ 3º (revogado pela EC 142/2026)."
+    },
+    {
+      "a": "Art. 144, §§ 4º a 7º (EC 142/2026)",
+      "x": "§ 4º Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.\n§ 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\n§ 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei.\n§ 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas.\n§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.\n§ 7º A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades."
+    },
+    {
+      "a": "Art. 144, §§ 8º a 15 (EC 142/2026)",
+      "x": "§ 8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.\n§ 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte:\nI - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal;\nII - para a criação da polícia municipal, são elegíveis os Municípios que:\na) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação;\nb) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal;\nc) realizem a formação de acordo com os parâmetros nacionais básicos;\nd) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário;\nIII - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas.\n§ 8º-B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público.\n§ 9º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39.\n§ 10. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas:\nI - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e\nII - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.\n§ 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei.\n§ 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere:\nI - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e\nII - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional.\n§ 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão.\n§ 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei.\n§ 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública:\nI - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente;\nII - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão;\nIII - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave."
+    },
+    {
+      "a": "Art. 5º, XI e XII",
+      "x": "XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;\nXII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;"
+    },
+    {
+      "a": "Art. 5º, XXXVII e XXXVIII",
+      "x": "XXXVII - não haverá juízo ou tribunal de exceção;\nXXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:\na) a plenitude de defesa;\nb) o sigilo das votações;\nc) a soberania dos veredictos;\nd) a competência para o julgamento dos crimes dolosos contra a vida;"
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das garantias do art. 5º, LVI e LVII, da CF, analise: I. São inadmissíveis, no processo, as provas obtidas por meios ilícitos. II. Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. III. Segundo a regra geral, a execução provisória da pena após a segunda instância é constitucional. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Apenas II está correta.",
+        "C) Apenas I está correta.",
+        "D) Apenas II e III estão corretas.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "A I está certa (art. 5º, LVI). A II está certa (art. 5º, LVII). A III está errada: o STF decidiu que não cabe execução provisória automática da pena após a segunda instância (ADCs 43, 44 e 54)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a identificação criminal e a ação privada subsidiária, analise: I. O civilmente identificado não será submetido à identificação criminal, salvo nas hipóteses previstas em lei. II. A identificação criminal é sempre obrigatória para quem é preso. III. Cabe ação privada subsidiária se o MP não agir no prazo legal em crime de ação pública. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas III está correta.",
+        "D) Apenas I e II estão corretas.",
+        "E) Apenas II está correta."
+      ],
+      "gabarito": "B",
+      "comentario": "A I está certa (art. 5º, LVIII). A II está errada, pois a regra não é de obrigatoriedade para todos os presos. A III está certa (art. 5º, LIX)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a prisão, à luz do art. 5º, LXI, da CF, analise: I. Só pode ocorrer em flagrante ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar. II. Uma ordem judicial oral basta quando houver urgência. III. Nos crimes propriamente militares, a prisão dispensa ordem judicial. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Apenas II e III estão corretas.",
+        "C) Apenas I e III estão corretas.",
+        "D) Apenas I está correta.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "C",
+      "comentario": "A I está certa (art. 5º, LXI). A II está errada: a ordem deve ser escrita e fundamentada. A III está certa, pela exceção militar do próprio inciso LXI."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca dos direitos do preso, à luz do art. 5º, LXII e LXIII, da CF, analise: I. A prisão deve ser comunicada imediatamente ao juiz competente e à família. II. Basta comunicar a prisão ao Ministério Público. III. O preso será informado do direito de permanecer calado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas III está correta.",
+        "D) Apenas I e III estão corretas.",
+        "E) Apenas I e II estão corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "A I está certa (art. 5º, LXII). A II está errada: a comunicação ao juiz e à família é exigida. A III está certa (art. 5º, LXIII)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o relaxamento da prisão e a liberdade provisória, à luz do art. 5º, LXV e LXVI, da CF, analise: I. A prisão ilegal será imediatamente relaxada pela autoridade judiciária. II. Ninguém será mantido preso quando a lei admitir a liberdade provisória. III. A liberdade provisória só pode ser concedida com fiança. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas II e III estão corretas.",
+        "D) Apenas I e III estão corretas.",
+        "E) Apenas I e II estão corretas."
+      ],
+      "gabarito": "E",
+      "comentario": "A I está certa (art. 5º, LXV). A II está certa (art. 5º, LXVI). A III está errada: a liberdade pode ser com ou sem fiança, conforme a lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das atribuições do Ministério Público, à luz do art. 129 da CF, analise: I. Compete ao MP, de forma privativa, promover a ação penal pública, na forma da lei. II. Compete ao MP exercer o controle externo da atividade policial, na forma da lei complementar. III. Compete ao MP promover ação penal privada exclusiva em todos os crimes. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Apenas II está correta.",
+        "C) Apenas I está correta.",
+        "D) Apenas II e III estão corretas.",
+        "E) Apenas I e III estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "A I está certa (art. 129, I). A II está certa (art. 129, VII). A III está errada: a ação penal privada cabe ao ofendido, não ao MP como regra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a atuação do MP e da polícia, analise: I. O MP pode requisitar diligências investigatórias e a instauração de inquérito policial. II. A polícia militar exerce a polícia judiciária em infrações comuns. III. A polícia militar exerce a polícia ostensiva e a preservação da ordem pública. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas III está correta.",
+        "D) Apenas II está correta.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "B",
+      "comentario": "A I está certa (art. 129, VIII). A II está errada: a polícia judiciária é das polícias civis (art. 144, § 4º). A III está certa (art. 144, § 5º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da segurança pública, à luz do art. 144 da CF, na redação da EC 142/2026, analise: I. A polícia rodoviária federal destina-se, na forma da lei, ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. II. A polícia ferroviária federal continua prevista no inciso III do caput. III. Às polícias penais cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Apenas II e III estão corretas.",
+        "C) Apenas I e III estão corretas.",
+        "D) Todas estão corretas.",
+        "E) Apenas II está correta."
+      ],
+      "gabarito": "C",
+      "comentario": "A I está certa (art. 144, § 2º). A II está errada: o inciso III foi revogado pela EC 142/2026. A III está certa (art. 144, § 5º-A)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as decisões judiciais e a publicidade, analise: I. Todas as decisões do Poder Judiciário devem ser fundamentadas, sob pena de nulidade (CF, art. 93, IX). II. Os julgamentos são sempre sigilosos, sem exceção. III. A decisão sem fundamentação é nula. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas I e II estão corretas.",
+        "D) Apenas I e III estão corretas.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "A I está certa (art. 93, IX). A II está errada: a publicidade é a regra, com restrições legais (art. 93, IX). A III está certa, pela nulidade da decisão sem fundamentação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do juiz natural, à luz do art. 5º, XXXVII e LIII, da CF, analise: I. Ninguém será processado nem sentenciado senão pela autoridade competente. II. Tribunal de exceção é admitido em casos urgentes. III. Não haverá juízo ou tribunal de exceção. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas I e II estão corretas.",
+        "D) Apenas II e III estão corretas.",
+        "E) Apenas I e III estão corretas."
+      ],
+      "gabarito": "E",
+      "comentario": "A I está certa (art. 5º, LIII). A II está errada: a Constituição veda tribunal de exceção (art. 5º, XXXVII). A III está certa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o tribunal do júri, à luz do art. 5º, XXXVIII, da CF, analise: I. É reconhecida a soberania dos veredictos. II. Tem competência para julgar os crimes dolosos contra a vida. III. As votações são públicas, sem sigilo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas II e III estão corretas.",
+        "D) Todas estão corretas.",
+        "E) Apenas III está correta."
+      ],
+      "gabarito": "A",
+      "comentario": "A I está certa (art. 5º, XXXVIII, c). A II está certa (art. 5º, XXXVIII, d). A III está errada: a Constituição assegura o sigilo das votações (XXXVIII, b)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da execução da pena e do tribunal do júri, analise: I. O STF admite a execução imediata da condenação pelo júri, independentemente do total da pena (Tema 1.068). II. A execução imediata da condenação do júri é incompatível com a soberania dos veredictos. III. A regra das ADCs 43, 44 e 54 não se aplica ao júri. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas III está correta.",
+        "D) Apenas II está correta.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "B",
+      "comentario": "A I está certa (Tema 1.068). A II está errada: a soberania dos veredictos é o fundamento da execução imediata. A III está certa: o júri é exceção à regra do trânsito em julgado (ADCs 43, 44 e 54)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a entrada em casa sem mandado, à luz do art. 5º, XI, da CF, analise: I. Pode ocorrer em caso de flagrante delito ou desastre. II. É sempre ilícita, mesmo com o consentimento do morador. III. Durante o dia, pode ocorrer por determinação judicial. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas I e III estão corretas.",
+        "D) Apenas I e II estão corretas.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "C",
+      "comentario": "A I está certa (art. 5º, XI). A II está errada: com consentimento do morador a entrada é possível. A III está certa, pela regra do próprio inciso XI."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do sigilo e das provas, analise: I. As comunicações telefônicas podem ser interceptadas por ordem judicial, para investigação criminal ou instrução processual penal. II. A correspondência pode ser violada por ordem judicial, nos mesmos termos. III. Pelo entendimento do STF (Tema 237), a gravação ambiental feita por um dos interlocutores é lícita. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas I e II estão corretas.",
+        "D) Apenas I e III estão corretas.",
+        "E) Apenas II e III estão corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "A I está certa (art. 5º, XII). A II está errada: o inciso XII prevê a quebra por ordem judicial só para as comunicações telefônicas. A III está certa (Tema 237)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o uso de algemas e o acesso do defensor, analise: I. O uso de algemas é lícito em caso de resistência, de fundado receio de fuga ou de perigo, com justificativa por escrito (SV 11). II. O defensor tem acesso às diligências em andamento (SV 14). III. O defensor tem acesso amplo aos elementos de prova já documentados (SV 14). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II estão corretas.",
+        "B) Todas estão corretas.",
+        "C) Apenas II e III estão corretas.",
+        "D) Apenas I está correta.",
+        "E) Apenas I e III estão corretas."
+      ],
+      "gabarito": "E",
+      "comentario": "A I está certa (SV 11). A II está errada: o acesso não alcança diligências em andamento (SV 14). A III está certa (SV 14)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da prisão civil, à luz do art. 5º, LXVII, da CF, analise: I. Não haverá prisão civil por dívida, salvo a do devedor de alimentos que descumpre a obrigação de forma voluntária e inescusável. II. Pode haver prisão civil do depositário infiel, como regra geral. III. A exceção do devedor de alimentos exige que o inadimplemento seja voluntário e inescusável. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e III estão corretas.",
+        "B) Apenas I e II estão corretas.",
+        "C) Apenas II e III estão corretas.",
+        "D) Apenas II está correta.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "A",
+      "comentario": "A I está certa (art. 5º, LXVII). A II está errada: a jurisprudência não admite a prisão do depositário infiel (SV 25). A III está certa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a Defensoria Pública e o Ministério Público, analise: I. A Defensoria Pública tem legitimidade para propor ação civil pública (ADI 3.943). II. A Defensoria Pública não atua no processo penal. III. O MP pode promover investigações de natureza penal por autoridade própria, respeitados os direitos do investigado (Tema 184). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas II está correta.",
+        "D) Apenas II e III estão corretas.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "B",
+      "comentario": "A I está certa (ADI 3.943). A II está errada: a Defensoria atua no processo penal, inclusive na defesa do preso. A III está certa (Tema 184, com limites)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da entrada em domicílio sem mandado, analise: I. É lícita, mesmo à noite, quando amparada em fundadas razões justificadas a posteriori (Tema 280). II. É sempre ilícita à noite. III. Cabe ao Estado provar o consentimento do morador, segundo o STJ (HC 598.051/SP). Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e II estão corretas.",
+        "C) Apenas I e III estão corretas.",
+        "D) Apenas II e III estão corretas.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "C",
+      "comentario": "A I está certa (Tema 280). A II está errada: a entrada noturna é possível com fundadas razões. A III está certa (HC 598.051/SP)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a prisão antes do trânsito em julgado, à luz do STF, analise: I. A execução provisória automática da pena após a segunda instância é constitucional. II. O art. 283 do CPP é constitucional. III. A prisão antes do trânsito em julgado só pode ter natureza cautelar. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas II está correta.",
+        "C) Apenas I e II estão corretas.",
+        "D) Apenas II e III estão corretas.",
+        "E) Todas estão corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "A I está errada (ADCs 43, 44 e 54). A II está certa. A III está certa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a polícia judiciária, à luz do art. 144, § 4º, da CF, analise: I. Às polícias civis, dirigidas por delegados de carreira, cabem as funções de polícia judiciária, ressalvada a competência da União. II. As infrações militares estão na competência das polícias civis. III. A polícia judiciária é função exclusiva da polícia militar. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas II e III estão corretas.",
+        "B) Apenas II está correta.",
+        "C) Apenas III está correta.",
+        "D) Apenas I e II estão corretas.",
+        "E) Apenas I está correta."
+      ],
+      "gabarito": "E",
+      "comentario": "A I está certa (art. 144, § 4º). A II está errada: as infrações militares são excluídas da polícia judiciária civil. A III está errada: a polícia judiciária é das polícias civis."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a prisão ilegal e a prisão legal, analise: I. A prisão ilegal é relaxada pela autoridade judiciária, de imediato. II. A revogação é o remédio para a prisão ilegal desde a origem. III. A prisão legal que perde o motivo pode ser revogada. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e III estão corretas.",
+        "B) Apenas II está correta.",
+        "C) Apenas III está correta.",
+        "D) Apenas I e II estão corretas.",
+        "E) Apenas I está correta."
+      ],
+      "gabarito": "A",
+      "comentario": "A I está certa (art. 5º, LXV). A II está errada: para a prisão ilegal desde a origem o remédio é o relaxamento. A III está certa, pois a prisão legal que perde o motivo é revogada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a assistência jurídica ao preso, à luz do art. 5º, LXXIV, da CF, analise: I. O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos. II. A assistência é restrita aos que pagam custas processuais. III. A Defensoria Pública é a instituição que presta essa assistência. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está correta.",
+        "B) Apenas I e III estão corretas.",
+        "C) Apenas I e II estão corretas.",
+        "D) Apenas II e III estão corretas.",
+        "E) Apenas II está correta."
+      ],
+      "gabarito": "B",
+      "comentario": "A I está certa (art. 5º, LXXIV). A II está errada: o direito não depende do pagamento de custas. A III está certa (art. 134 da CF)."
+    }
+  ]
+}

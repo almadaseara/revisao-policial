@@ -1,0 +1,1119 @@
+{
+ "id": "c1e",
+ "titulo": "Conclusão, prazos e arquivamento do inquérito policial",
+ "resumo": [
+  {
+   "titulo": "A. Prazos do art. 10 do CPP e devolução dos autos",
+   "texto": [
+    "O inquérito deve terminar em **10 dias** se o indiciado estiver **preso** (em flagrante ou preventivamente) e em **30 dias** se estiver **solto**, com ou sem fiança. Para o preso preventivo, o prazo conta a partir do dia em que a **ordem de prisão é executada**, e não da data do crime nem da instauração do inquérito. A lógica é simples: quem está preso tem sua liberdade em jogo, então a investigação deve ser rápida; quem está solto admite mais tempo.",
+    "Esgotado o prazo sem que o fato esteja esclarecido, a autoridade pede ao juiz mais tempo. Com o indiciado **solto**, o art. 10, § 3º, permite que o delegado requeira ao juiz a **devolução dos autos** para ulteriores diligências, no prazo marcado pelo juiz, quando o fato for de **difícil elucidação**. Isso pode se repetir sucessivas vezes, mas a investigação não pode se arrastar por tempo absurdo, sob pena de **constrangimento ilegal**.",
+    "Para o preso, o art. 3º-B, § 2º, prevê prorrogação **uma única vez, por até 15 dias**, pelo juiz das garantias. O STF reinterpretou isso (veja a seção B). Por fim, lembre-se de que os prazos de 10 e 30 dias são a **regra geral do CPP**; há exceções em leis especiais (seção C)."
+   ],
+   "lei": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.",
+   "itens": [
+    "Indiciado preso (flagrante ou preventiva): [[10 dias]]; solto: [[30 dias]].",
+    "Preso preventivamente: o prazo conta do dia em que se [[executa a ordem de prisão]].",
+    "Solto e fato de difícil elucidação: a autoridade pede ao juiz a [[devolução dos autos]] (art. 10, § 3º).",
+    "A prorrogação para indiciado solto pode ocorrer [[sucessivas vezes]], mas não por tempo absurdo.",
+    "Demora injustificada pode configurar [[constrangimento ilegal]] mesmo com o indiciado solto.",
+    "Fiança, nesse contexto, [[não altera]] o prazo de 30 dias."
+   ],
+   "exemplo": "Marcos foi preso preventivamente em 5 de março. O prazo de 10 dias corre da execução do mandado, e não da data do crime. Já Paulo, solto, investigado por fraude complexa, teve o prazo de 30 dias prorrogado pelo juiz, a pedido do delegado, por sucessivas vezes.",
+   "juris": [],
+   "atencao": "Pegadinhas de prazo: contar de data do crime ou da instauração (errado), trocar 10 por 5, 15 ou 30 dias, ou dizer que o prazo do solto não pode ser prorrogado."
+  },
+  {
+   "titulo": "B. Juiz das garantias, art. 3º-B, § 2º, e a interpretação do STF",
+   "texto": [
+    "O pacote anticrime incluiu o art. 3º-B, § 2º, no CPP: se o investigado estiver **preso**, o **juiz das garantias**, mediante representação da autoridade policial e ouvido o MP, pode **prorrogar, uma única vez, a duração do inquérito por até 15 dias**; se a investigação ainda assim não terminar, a prisão seria **imediatamente relaxada**.",
+    "Ao julgar as **ADIs 6298, 6299, 6300 e 6305**, o STF deu **interpretação conforme à Constituição** a esse dispositivo, fixando que: (a) o juiz pode, de forma **fundamentada**, reconhecer a necessidade de **novas prorrogações**, diante de elementos concretos e da complexidade da investigação; e (b) a inobservância do prazo **não implica revogação automática** da prisão preventiva, devendo o juízo competente ser instado a avaliar os motivos da custódia.",
+    "Resumindo: o prazo legal para o preso não é peremptório no sentido de gerar libertação automática. O relaxamento automático seria desproporcional e contrário à inafastabilidade da jurisdição. Em prova, quando a assertiva disser que \"vencido o prazo, a prisão é automaticamente relaxada\", marque errado à luz do STF."
+   ],
+   "lei": "Art. 3º-B, § 2º Se o investigado estiver preso, o juiz das garantias poderá, mediante representação da autoridade policial e ouvido o Ministério Público, prorrogar, uma única vez, a duração do inquérito por até 15 (quinze) dias, após o que, se ainda assim a investigação não for concluída, a prisão será imediatamente relaxada.",
+   "itens": [
+    "Texto legal: preso, prorrogação [[uma única vez]], por até [[15 dias]].",
+    "Quem prorroga: o [[juiz das garantias]], com representação da polícia e oitiva do MP.",
+    "O STF fixou interpretação conforme nas [[ADIs 6298, 6299, 6300 e 6305]].",
+    "Segundo o STF, o juiz pode decidir por [[novas prorrogações]], de forma fundamentada.",
+    "Prazo vencido [[não gera relaxamento automático]] da prisão preventiva.",
+    "O juízo competente deve avaliar [[os motivos]] que justificaram a prisão."
+   ],
+   "exemplo": "Investigado preso em operação complexa contra facção. Esgotado o prazo prorrogado de 15 dias, o delegado demonstra concretamente a complexidade e a periculosidade dos investigados. O juiz, fundamentadamente, autoriza nova prorrogação, sem soltar o preso automaticamente.",
+   "juris": [
+    {
+     "t": "STF, ADI 6298 (Rel. Min. Luiz Fux, Plenário, julgado em 24/08/2023): interpretação conforme ao art. 3º-B, § 2º, do CPP: o juiz pode, de forma fundamentada, reconhecer a necessidade de novas prorrogações do inquérito, e a inobservância do prazo não implica revogação automática da prisão preventiva.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "O § 2º, na literalidade, fala em prorrogação uma única vez e relaxamento imediato. A banca pode cobrar o texto legal ou a leitura do STF. Se a questão mencionar expressamente a ADI 6298, vale a interpretação do Supremo."
+  },
+  {
+   "titulo": "C. Prazos em leis especiais",
+   "texto": [
+    "Os prazos de 10 e 30 dias valem como **regra geral**. Há exceções previstas em leis especiais, muito cobradas em prova. Na **Justiça Federal** (Lei 5.010/66), o prazo é de **15 dias** para indiciado preso, prorrogável por mais 15, e **30 dias** para solto. Na **Lei de Drogas** (Lei 11.343/2006, art. 51), são **30 dias** para preso e **90 dias** para solto, e ambos podem ser **duplicados** por pedido justificado da autoridade, ouvido o MP. Nos crimes contra a **economia popular** (Lei 1.521/51), o prazo é de **10 dias** para preso e solto.",
+    "No **inquérito policial militar** (CPPM), são **20 dias** para preso e **40 dias** para solto, com possibilidade de prorrogação por mais 20 dias. Na **Lei 15.358/2026** (art. 5º, para os crimes dos arts. 2º e 3º, domínio social estruturado e seu favorecimento), o inquérito é concluído em **90 dias** com indiciado preso e **270 dias** com indiciado solto, prorrogáveis por igual período. O descumprimento desses prazos não gera automaticamente o relaxamento da prisão (art. 5º, §4º).",
+    "Dica de estudo: fixe a regra geral (10/30) e memorize as exceções por contraste. A banca sempre cria assertivas que misturam números de leis diferentes (por exemplo, aplicar 90 dias do tráfico ao roubo)."
+   ],
+   "lei": "",
+   "itens": [
+    "Regra geral do CPP: [[10 dias preso]] e [[30 dias solto]].",
+    "Justiça Federal: [[15 dias]] (preso, prorrogável por mais 15) e 30 dias (solto).",
+    "Lei de Drogas: [[30 dias]] (preso) e [[90 dias]] (solto), duplicáveis.",
+    "Economia popular: [[10 dias]] tanto para preso quanto para solto.",
+    "IPM: [[20 dias]] preso e [[40 dias]] solto (prorrogável por 20).",
+    "Lei 15.358/2026 (art. 5º): [[90]] dias preso e [[270]] dias solto, prorrogáveis por igual período."
+   ],
+   "exemplo": "Everton, preso preventivamente por tráfico de drogas (art. 33 da Lei 11.343/2006), tem inquérito com prazo de 30 dias, que pode ser duplicado pelo juiz a pedido justificado da autoridade, ouvido o MP. Para um extorsionista preso preventivamente (art. 158 do CP), vale a regra geral de 10 dias.",
+   "juris": [],
+   "atencao": "Os prazos da Lei 15.358/2026 foram conferidos no texto do Planalto (art. 5º). Em todas as demais exceções, os números são clássicos e muito cobrados: não os misture com os de 90 e 270 dias."
+  },
+  {
+   "titulo": "D. Natureza e contagem do prazo",
+   "texto": [
+    "A maioria da doutrina e da jurisprudência entende que o prazo para conclusão do inquérito é de natureza **processual**. Por isso, segue o art. 798, § 1º, do CPP: **não se computa o dia do começo e inclui-se o do vencimento**. Os prazos são contínuos e peremptórios, e não se interrompem por férias, domingo ou feriado.",
+    "Quando o indiciado está **preso**, doutrina e jurisprudência majoritárias consideram que o prazo é **material**, e a contagem **inclui o dia do começo**, como determina o art. 10 do Código Penal. A razão é protetiva: o tempo de privação de liberdade deve ser contado da forma mais favorável ao preso.",
+    "Em termos práticos: preso em 1º de março, o prazo de 10 dias vence em 10 de março (conta-se o dia 1º). Solto, com início em 1º de março, o prazo de 30 dias exclui o dia 1º e inclui o vencimento."
+   ],
+   "lei": "Art. 798. Todos os prazos correrão em cartório e serão contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado.\n§ 1º Não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento.",
+   "itens": [
+    "Regra: prazo do IP é [[processual]] (exclui o dia do começo).",
+    "Indiciado preso: prazo [[material]] (inclui o dia do começo, art. 10 do CP).",
+    "Prazos processuais são [[contínuos e peremptórios]] (art. 798 do CPP).",
+    "Não se interrompem por [[férias, domingo ou feriado]]."
+   ],
+   "exemplo": "Preso em flagrante no dia 1º. Como a contagem inclui o dia do começo, os 10 dias terminam no dia 10. Se fosse contado como prazo processual puro, terminaria no dia 11.",
+   "juris": [],
+   "atencao": "A pegadinha é dizer que o prazo do preso é processual (exclui o dia do começo). Para o preso, é material."
+  },
+  {
+   "titulo": "E. Relatório final e destinatário do inquérito",
+   "texto": [
+    "Concluídas as diligências, a autoridade faz **minucioso relatório** do que foi apurado e envia os autos ao **juiz competente** (art. 10, § 1º). No relatório, pode indicar **testemunhas que não foram inquiridas**, mencionando onde podem ser encontradas (§ 2º). Os instrumentos do crime e os objetos que interessarem à prova **acompanham os autos** (art. 11), e o inquérito acompanha a denúncia ou queixa sempre que servir de base a uma ou outra (art. 12). Ao remeter os autos, a autoridade comunica o Instituto de Identificação e Estatística (art. 23).",
+    "Há debate sobre o **destinatário** do inquérito. Pela literalidade do CPP, os autos vão ao juiz. Uma parte da doutrina conclui que o destinatário **imediato** é o juiz, e o titular da ação penal seria o **mediato**. A corrente que parece estar se tornando majoritária inverte: o destinatário **imediato** é o titular da ação penal (já que a finalidade é formar a convicção dele) e o juiz é o **mediato**. Depois da CF/88, a maioria entendia que o juiz abria vista ao MP, nos crimes de ação pública, ou disponibilizava os autos em cartório para a vítima, nos de ação privada.",
+    "Quando o MP recebe os autos, só pode **devolvê-los à autoridade policial** para novas diligências **imprescindíveis ao oferecimento da denúncia** (art. 16). Nos crimes de ação **privada**, os autos permanecem em juízo até o fim do prazo decadencial, aguardando a iniciativa do ofendido, ou são entregues ao requerente, mediante traslado (art. 19)."
+   ],
+   "lei": "Art. 10, § 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\nArt. 10, § 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\nArt. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito.\nArt. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra.\nArt. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia.\nArt. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado.",
+   "itens": [
+    "Ao final, a autoridade faz [[minucioso relatório]] e envia os autos ao [[juiz competente]] (texto do art. 10, § 1º).",
+    "O relatório pode indicar [[testemunhas não inquiridas]] (art. 10, § 2º).",
+    "Instrumentos do crime e objetos de prova [[acompanham os autos]] (art. 11).",
+    "O IP acompanha a [[denúncia ou queixa]] que nele se basear (art. 12).",
+    "O MP só devolve o IP à polícia para [[diligências imprescindíveis]] à denúncia (art. 16).",
+    "Ação privada: autos [[aguardam em juízo]] a iniciativa do ofendido (art. 19).",
+    "Corrente que se tornou majoritária: destinatário imediato é o [[titular da ação penal]]."
+   ],
+   "exemplo": "Em furto simples (ação pública incondicionada), o delegado remete o IP e o MP, vendo falta de oitiva da vítima, requer a devolução à delegacia para essa diligência imprescindível. Já em crime de ação privada, os autos ficam no juízo até o ofendido oferecer a queixa ou o prazo decadencial acabar.",
+   "juris": [],
+   "atencao": "O texto literal do CPP manda enviar os autos ao juiz, não ao MP. Em questões literais (como as do FGV), \"enviará os autos ao Ministério Público\" tem sido tratado como erro do art. 10, § 1º."
+  },
+  {
+   "titulo": "F. Arquivamento: do sistema antigo ao art. 28 atual",
+   "texto": [
+    "No regime **antigo**, o MP **requeria** o arquivamento ao juiz; este homologava ou, se discordasse, remetia ao procurador-geral, que oferecia a denúncia, designava outro membro ou insistia no arquivamento (art. 28 antigo). A crítica era que o juiz interferia na atividade do Estado-acusação, algo estranho ao sistema acusatório.",
+    "A Lei 13.964/2019 mudou isso: o **próprio MP ordena** o arquivamento do inquérito (ou de qualquer elemento informativo, como o PIC), **comunica** a vítima, o investigado e a autoridade policial, e **encaminha os autos à instância de revisão ministerial** para homologação, na forma da lei. A **vítima** (ou seu representante legal) que discordar pode, em **30 dias** do recebimento da comunicação, submeter a matéria à revisão da instância ministerial. Nos crimes contra **União, Estados e Municípios**, a revisão pode ser provocada pela chefia do órgão que representa o ente (§ 2º).",
+    "Atenção ao STF: nas **ADIs 6298, 6299, 6300 e 6305**, a Corte deu **interpretação conforme** ao art. 28 e ao § 1º. Assim, o membro do MP **submete sua manifestação ao juiz competente** e comunica vítima, investigado e polícia, podendo encaminhar os autos ao PGJ ou à instância de revisão, quando houver. Além da vítima, o **juiz** também pode submeter a matéria à revisão ministerial, se verificar **patente ilegalidade ou teratologia**. Portanto, a revisão pela instância superior não ocorre em todos os casos, apenas quando o próprio promotor envia, ou quando vítima ou juiz provocam."
+   ],
+   "lei": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial.",
+   "itens": [
+    "Hoje, quem [[ordena]] o arquivamento é o próprio [[Ministério Público]].",
+    "O MP comunica a [[vítima, o investigado e a autoridade policial]].",
+    "A vítima tem [[30 dias]] para submeter a matéria à revisão da instância ministerial.",
+    "Crimes contra União, Estados e Municípios: a revisão pode ser provocada pela [[chefia do órgão]] que os representa.",
+    "STF: o MP submete a manifestação ao [[juiz competente]] (interpretação conforme).",
+    "STF: o juiz pode provocar a revisão em caso de [[patente ilegalidade ou teratologia]].",
+    "Antigo art. 28: se o juiz discordasse, remetia ao [[procurador-geral]]."
+   ],
+   "exemplo": "O promotor arquiva inquérito de estelionato por entender tratar-se de ilícito civil. Comunica vítima, investigado e delegado. A vítima discorda e, em 20 dias, pede a revisão à instância superior do MP, dentro do prazo de 30 dias. Se o delegado discordasse, não poderia submeter a matéria à revisão, pois a lei não lhe dá legitimidade.",
+   "juris": [
+    {
+     "t": "STF, ADIs 6298, 6299, 6300 e 6305 (2023): interpretação conforme ao art. 28 do CPP: o MP submete sua manifestação de arquivamento ao juiz competente e comunica vítima, investigado e polícia, podendo encaminhar os autos ao PGJ ou à instância revisora; além da vítima, o juiz pode submeter a matéria à revisão em caso de patente ilegalidade ou teratologia.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Pegadinhas: (1) a autoridade policial não tem legitimidade para pedir revisão do arquivamento; (2) o juiz não manda desarquivar nem determina a retomada das investigações; (3) a vítima não propõe ação penal subsidiária quando o MP promove o arquivamento, porque não há inércia."
+  },
+  {
+   "titulo": "G. Quem pode e quem não pode arquivar",
+   "texto": [
+    "A **autoridade policial nunca pode mandar arquivar** autos de inquérito (art. 17), nem mesmo se concluir pela atipicidade, por legítima defesa ou pela falta de autoria. Ela pode sugerir o arquivamento no relatório, mas a decisão é do MP. Isso decorre da **indisponibilidade** do inquérito e do fato de o titular da ação penal ser o MP. O inquérito, uma vez instaurado, só se encerra com o relatório e a remessa.",
+    "Se o titular da ação penal é o MP, a ele cabe decidir sobre o arquivamento. Em **competência originária do STF ou do STJ**, o pedido de arquivamento feito pelo **Procurador-Geral da República** (ou por Subprocurador-Geral por delegação) **vincula** o tribunal, não se aplicando a revisão do art. 28, porque o PGR já é a instância máxima do MPF. Foi o que decidiu o STJ no Inq 1.500/DF (2022).",
+    "Em casos de **violência doméstica e familiar contra a mulher**, o STJ (Jurisprudência em Teses, edição 231) fixou que a decisão que homologa o arquivamento deve observar a devida diligência na investigação e os aspectos básicos do Protocolo para Julgamento com Perspectiva de Gênero do CNJ, especialmente quanto ao valor da palavra da vítima."
+   ],
+   "lei": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito.",
+   "itens": [
+    "A autoridade policial [[não pode]] mandar arquivar autos de inquérito (art. 17).",
+    "O delegado pode [[sugerir]] o arquivamento no relatório, mas não decidi-lo.",
+    "Competência originária do STF/STJ: o pedido do [[PGR]] vincula o tribunal.",
+    "Nesses casos, não se aplica o [[art. 28]] do CPP (não há revisão pelo próprio PGR).",
+    "Violência doméstica: o arquivamento deve observar o [[Protocolo de Gênero do CNJ]] e a palavra da vítima."
+   ],
+   "exemplo": "O delegado conclui que Maria agiu em legítima defesa. Não pode arquivar: relata o inquérito, sugere o arquivamento e envia ao MP, que decide.",
+   "juris": [
+    {
+     "t": "STJ, Inq 1.500/DF (Corte Especial, Min. Herman Benjamin, 21/09/2022): nos casos de competência originária, o pedido de arquivamento do PGR (ou do Vice-PGR por delegação) vincula o tribunal, não sendo aplicável o art. 28 do CPP.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Jurisprudência em Teses, edição 231, tese 3: no contexto de violência doméstica contra a mulher, a decisão que homologa o arquivamento do inquérito deve observar a devida diligência na investigação e os aspectos básicos do Protocolo para Julgamento com Perspectiva de Gênero do CNJ, em especial quanto à valoração da palavra da vítima.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "A frase «o delegado pode arquivar se houver excludente de ilicitude evidente» é falsa em qualquer cenário. O art. 17 não admite exceções."
+  },
+  {
+   "titulo": "H. Arquivamento implícito, indireto e trancamento do inquérito",
+   "texto": [
+    "O **arquivamento implícito** é criação doutrinária: ocorreria quando o MP denuncia apenas alguns fatos ou alguns investigados, silenciando sobre os demais, como se os omitidos tivessem sido arquivados. O **STF rejeita** a figura: o sistema processual brasileiro não prevê arquivamento implícito (HC 104.356, Informativo 605). O pedido de arquivamento deve ser expresso, e vigora a indisponibilidade da ação penal pública. Quem foi omitido pode ser alvo de aditamento ou de nova denúncia.",
+    "O **arquivamento indireto** é expressão usada por parte da doutrina para o caso em que o MP deixa de denunciar por entender que o juízo é incompetente, e o juiz, discordando, trata o declínio como pedido indireto de arquivamento. Hoje perde relevância diante do novo art. 28.",
+    "O **trancamento do inquérito** é o encerramento anômalo da investigação por decisão judicial, quando não há fundamento razoável para instaurá-lo ou prosseguir (por exemplo, fato nitidamente atípico ou prescrito). O meio é o **habeas corpus** (HC trancativo)."
+   ],
+   "lei": "",
+   "itens": [
+    "Arquivamento implícito: o STF [[não admite]] a figura (HC 104.356).",
+    "O pedido de arquivamento deve ser [[expresso]].",
+    "Arquivamento indireto: declínio por [[incompetência]] tratado como pedido indireto de arquivamento.",
+    "Trancamento do inquérito: via [[habeas corpus]].",
+    "Cabe trancamento por fato [[atípico]] ou [[prescrição]], entre outros casos de falta de justa causa."
+   ],
+   "exemplo": "O MP denuncia só dois dos três investigados, sem justificar a omissão quanto ao terceiro. Para o STF, não houve arquivamento implícito: o terceiro continua investigado e pode ser denunciado depois (aditamento).",
+   "juris": [
+    {
+     "t": "STF, HC 104.356 (1ª Turma, Rel. Min. Ricardo Lewandowski, 19/10/2010): o ordenamento processual não prevê a figura do arquivamento implícito do inquérito policial; o pedido deve ser expresso.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Se a questão diz que o arquivamento implícito é admitido pela jurisprudência do STF, está errada."
+  },
+  {
+   "titulo": "I. Desarquivamento, art. 18 e Súmula 524 do STF",
+   "texto": [
+    "Em regra, o arquivamento por **falta de base para a denúncia** não faz coisa julgada material. Segundo o art. 18 do CPP, a autoridade policial pode proceder a **novas pesquisas** se tiver notícia de **outras provas**. E a **Súmula 524 do STF** acrescenta que, arquivado o inquérito, a ação penal não pode ser iniciada **sem novas provas**. A doutrina chama isso de coisa julgada **secundum eventum probationis**: a decisão vale em relação àquelas provas, mas não impede a reabertura se surgir **prova nova**.",
+    "Há **exceções**, em que o arquivamento faz coisa julgada material e impede a reabertura: (1) **atipicidade do fato** (entendimento pacífico); (2) **extinção da punibilidade** (a única ressalva é a morte do agente comprovada por certidão de óbito falsa); (3) reconhecimento de **excludente de ilicitude ou de culpabilidade**: nesta hipótese, há divergência. O STJ tem entendimento majoritário de que também faz coisa julgada material; o STF vem admitindo a reabertura se surgirem novas provas.",
+    "Para fins de prova, o PDF recomenda seguir o STF: coisa julgada material apenas na **atipicidade** e na **extinção da punibilidade**; só amplie se a questão pedir expressamente o entendimento do STJ. O STJ, na Sd 712/DF (Corte Especial, 2021), ressalvou que o acolhimento do arquivamento por atipicidade, por gerar coisa julgada material, depende de exame de mérito e só deve ocorrer se os requisitos da atipicidade estiverem inequivocamente presentes (confira o julgado)."
+   ],
+   "lei": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.\nSúmula 524 do STF: Arquivado o inquérito policial, por despacho do juiz, a requerimento do promotor de justiça, não pode a ação penal ser iniciada, sem novas provas.",
+   "itens": [
+    "Arquivado por falta de provas: só se reabre com [[novas provas]] (art. 18, Súmula 524).",
+    "A coisa julgada é [[secundum eventum probationis]].",
+    "Arquivamento por [[atipicidade]]: faz coisa julgada material (pacífico).",
+    "Arquivamento por [[extinção da punibilidade]]: coisa julgada material, salvo certidão de óbito [[falsa]].",
+    "Excludentes de ilicitude ou culpabilidade: o [[STJ]] tende a reconhecer coisa julgada material; o [[STF]] admite reabertura com novas provas.",
+    "Prova nova: aquela que o inquérito [[não conhecia]]; simples reavaliação das mesmas provas não basta."
+   ],
+   "exemplo": "Inquérito arquivado por falta de indícios de autoria. Seis meses depois, surge uma gravação que identifica o autor. A gravação é prova nova, e o inquérito pode ser desarquivado e a denúncia oferecida. Se o arquivamento tivesse ocorrido por atipicidade, não seria possível reabrir.",
+   "juris": [
+    {
+     "t": "STF, Súmula 524: arquivado o inquérito policial, por despacho do juiz, a requerimento do promotor de justiça, não pode a ação penal ser iniciada, sem novas provas.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Sd 712/DF (Corte Especial, Min. Francisco Falcão, 22/04/2021): o acolhimento do arquivamento por atipicidade, por gerar coisa julgada material, depende de exame de mérito e só deve ocorrer se estiverem presentes, de modo inequívoco, os requisitos da atipicidade (conforme o material de estudo, confira o acórdão).",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "atencao"
+    }
+   ],
+   "atencao": "Questões que dizem \"qualquer arquivamento impede a reabertura\" ou \"nenhum arquivamento faz coisa julgada\" estão erradas. A resposta depende do motivo do arquivamento. Note que o art. 18 ainda fala em arquivamento ordenado \"pela autoridade judiciária\", redação que a Lei 13.964/2019 não alterou."
+  },
+  {
+   "titulo": "J. Excesso de prazo na investigação",
+   "texto": [
+    "Mesmo com o indiciado **solto**, a investigação **não pode durar tempo desarrazoado**. O STJ firmou que o inquérito não pode permanecer tramitando por período excessivo sob pena de **constrangimento ilegal**, especialmente quando as diligências não rendem elementos que justifiquem sua continuidade. No AgRg no HC 844.564/RJ (6ª Turma, 2023), uma investigação de cerca de três anos, sem reunir elementos mínimos de autoria e materialidade, levou ao **trancamento** do procedimento.",
+    "Em precedente de 2026 trazido pelo material de estudo (STJ, Informativo 885, AgRg no AREsp 3.164.204-MG), a Corte afirmou que a razoável duração do processo se aplica a **toda a persecução penal**, e que a demora injustificada e prolongada na conclusão de inquérito de **baixa complexidade** pode afastar a justa causa para o recebimento da denúncia. Essa tese é recente: marque como **confira**.",
+    "Se o investigado está **preso**, o excesso de prazo gera constrangimento ilegal passível de relaxamento ou revogação, mas, pela interpretação do STF sobre o art. 3º-B, § 2º, a análise é concreta e não automática."
+   ],
+   "lei": "",
+   "itens": [
+    "Indiciado solto: o IP não pode durar tempo [[absurdamente longo]].",
+    "Demora injustificada pode caracterizar [[constrangimento ilegal]].",
+    "O remédio é o [[habeas corpus]], com possível [[trancamento]] da investigação.",
+    "STJ (2026): demora em IP de baixa complexidade pode afastar a [[justa causa]] da denúncia (confira).",
+    "Excesso de prazo do preso: análise [[concreta]], sem relaxamento automático."
+   ],
+   "exemplo": "Inquérito simples de dano mantido por quatro anos, sem diligências úteis, contra investigado solto. O investigado impetra habeas corpus e o tribunal tranca a investigação por ausência de objeto determinado e prazo desarrazoado.",
+   "juris": [
+    {
+     "t": "STJ, AgRg no HC 844.564/RJ (6ª Turma, Min. Antonio Saldanha Palheiro, 27/11/2023): investigação de cerca de três anos sem elementos mínimos de autoria e materialidade; trancamento do procedimento investigatório.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Informativo 885 (22/04/2026), AgRg no AREsp 3.164.204-MG: a demora injustificada e prolongada na conclusão de inquérito de baixa complexidade compromete a legitimidade da persecução e pode afastar a justa causa para o recebimento da denúncia. Item recente do material de estudo; confira o acórdão.",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "atencao"
+    }
+   ],
+   "atencao": "A afirmação de que, estando solto o indiciado, não há limite temporal algum para a investigação é errada. Por outro lado, o vencimento do prazo legal não anula automaticamente a investigação."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Prazos do IP: visão geral",
+   "cor": "azul",
+   "linhas": [
+    "CPP: [[10 dias]] preso / [[30 dias]] solto",
+    "Justiça Federal: [[15 + 15]] preso / [[30]] solto",
+    "Drogas: [[30]] preso / [[90]] solto (duplicáveis)",
+    "Economia popular: [[10 dias]] para ambos",
+    "IPM: [[20]] preso / [[40]] solto (+20)",
+    "Lei 15.358/2026 (domínio social estruturado): [[90]] preso / [[270]] solto, prorrogáveis"
+   ],
+   "caiEmProva": "A banca mistura os números das leis: memorize por contraste."
+  },
+  {
+   "titulo": "Contagem do prazo",
+   "cor": "laranja",
+   "linhas": [
+    "Natureza: [[processual]] (regra)",
+    "Exclui o dia do [[começo]]; inclui o do [[vencimento]]",
+    "Art. 798, § 1º, do CPP",
+    "Indiciado preso: [[material]]",
+    "Inclui o dia do começo (art. 10 do CP)",
+    "Prazos [[contínuos]]: não param por feriado"
+   ],
+   "caiEmProva": "Para o preso, o dia do começo entra na conta."
+  },
+  {
+   "titulo": "Art. 3º-B, § 2º e ADI 6298",
+   "cor": "vermelho",
+   "linhas": [
+    "Texto: prorrogação [[uma única vez]], até [[15 dias]]",
+    "Quem decide: [[juiz das garantias]]",
+    "Texto: depois, prisão [[imediatamente relaxada]]",
+    "STF: [[novas prorrogações]] possíveis (fundamentadas)",
+    "STF: vencimento [[não relaxa automaticamente]]",
+    "Juízo avalia os motivos da preventiva"
+   ],
+   "caiEmProva": "Se citar a ADI 6298, o relaxamento não é automático."
+  },
+  {
+   "titulo": "Arquivamento: antes x depois da Lei 13.964/2019",
+   "cor": "roxo",
+   "linhas": [
+    "Antes: MP [[requeria]]; juiz [[homologava]]",
+    "Discordando, juiz remetia ao [[procurador-geral]]",
+    "Agora: MP [[ordena]] e comunica",
+    "Comunica vítima, investigado e [[autoridade policial]]",
+    "Encaminha à [[instância de revisão ministerial]]",
+    "STF: manifestação submetida também ao [[juiz]]"
+   ],
+   "caiEmProva": "O art. 28 atual tira o juiz como decisor, mas o STF manteve a submissão ao juiz."
+  },
+  {
+   "titulo": "Quem pode pedir revisão do arquivamento",
+   "cor": "verde",
+   "linhas": [
+    "[[Vítima]] ou representante legal: [[30 dias]]",
+    "Chefia do órgão (União, Estados, Municípios)",
+    "[[Juiz]] (STF): ilegalidade ou teratologia",
+    "O próprio membro do MP, ao encaminhar",
+    "[[Autoridade policial]]: NÃO tem legitimidade",
+    "[[Ação penal subsidiária]]: NÃO cabe se o MP arquivou"
+   ],
+   "caiEmProva": "O delegado não recorre do arquivamento."
+  },
+  {
+   "titulo": "Coisa julgada e desarquivamento",
+   "cor": "azul",
+   "linhas": [
+    "Falta de provas: [[não faz coisa julgada material]]",
+    "Reabre com [[provas novas]] (art. 18; Súm. 524)",
+    "[[Atipicidade]]: faz coisa julgada material",
+    "[[Extinção da punibilidade]]: faz (exceto óbito falso)",
+    "Excludentes: [[STJ]] faz; [[STF]] admite reabertura",
+    "Para prova, seguir o [[STF]]"
+   ],
+   "caiEmProva": "O motivo do arquivamento define a possibilidade de reabertura."
+  },
+  {
+   "titulo": "Delegado e o arquivamento",
+   "cor": "vermelho",
+   "linhas": [
+    "Art. 17: [[não pode]] mandar arquivar",
+    "Pode [[sugerir]] no relatório",
+    "Mesmo diante de [[excludente]] evidente",
+    "Decide o [[MP]]",
+    "O IP é [[indisponível]] para a polícia"
+   ],
+   "caiEmProva": "Em nenhuma hipótese o delegado arquiva o inquérito."
+  },
+  {
+   "titulo": "Formas anômalas e figuras doutrinárias",
+   "cor": "laranja",
+   "linhas": [
+    "[[Arquivamento implícito]]: STF não admite",
+    "[[Arquivamento indireto]]: declínio por incompetência",
+    "[[Trancamento]]: HC por falta de justa causa",
+    "Fato atípico ou prescrito: cabe trancar",
+    "Pedido de arquivamento deve ser [[expresso]]"
+   ],
+   "caiEmProva": "Arquivamento implícito: rejeitado pelo STF (HC 104.356)."
+  },
+  {
+   "titulo": "Destino e remessa do IP",
+   "cor": "roxo",
+   "linhas": [
+    "Texto do CPP: autos ao [[juiz competente]]",
+    "Doutrina: destinatário imediato = [[titular da ação penal]]",
+    "Relatório: [[minucioso]]",
+    "Pode indicar [[testemunhas não inquiridas]]",
+    "MP só devolve para diligências [[imprescindíveis]] (art. 16)",
+    "Ação privada: autos [[aguardam em juízo]] (art. 19)"
+   ],
+   "caiEmProva": "Literalidade do art. 10, § 1º: o juiz é quem recebe."
+  },
+  {
+   "titulo": "Casos especiais de arquivamento",
+   "cor": "verde",
+   "linhas": [
+    "Competência originária STF/STJ: pedido do [[PGR]] vincula",
+    "Não se aplica o [[art. 28]] nesses casos",
+    "Violência doméstica: [[Protocolo de Gênero do CNJ]]",
+    "Crime contra ente público: revisão por [[chefia do órgão]]",
+    "Vítima [[30 dias]] da comunicação"
+   ],
+   "caiEmProva": "No STF e STJ, o arquivamento pedido pelo PGR é obrigatório para o tribunal."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Prazo do IP: 10 e 30 dias",
+   "banca": "Ambas",
+   "como": "Cobra a letra do art. 10. A pegadinha troca os números (5 e 15; 20 e 40) ou muda o termo inicial para a data do crime ou da instauração."
+  },
+  {
+   "ponto": "Termo inicial do prazo do preso preventivo",
+   "banca": "Ambas",
+   "como": "Conta da execução da ordem de prisão. Erros típicos: data do crime, da decretação ou da instauração."
+  },
+  {
+   "ponto": "Prazo do tráfico de drogas",
+   "banca": "Ambas",
+   "como": "30 dias para preso e 90 para solto, duplicáveis. A banca aplica 90 dias a outros crimes ou diz que não é prorrogável."
+  },
+  {
+   "ponto": "Justiça Federal e economia popular",
+   "banca": "Cebraspe",
+   "como": "JF: 15 + 15 preso e 30 solto. Economia popular: 10 dias para ambos. Pegadinha troca os números entre as leis."
+  },
+  {
+   "ponto": "Art. 3º-B, § 2º e a ADI 6298",
+   "banca": "Cebraspe",
+   "como": "Texto: prorrogação única de até 15 dias. STF: novas prorrogações fundamentadas e sem relaxamento automático. Pegadinha: dizer que vencido o prazo o preso é solto automaticamente."
+  },
+  {
+   "ponto": "Natureza do prazo e contagem",
+   "banca": "Cebraspe",
+   "como": "Prazo processual, mas para preso é material. A banca afirma o contrário ou ignora essa distinção."
+  },
+  {
+   "ponto": "Delegado não pode arquivar (art. 17)",
+   "banca": "Ambas",
+   "como": "Aparece em casos práticos com excludente evidente ou atipicidade. Em nenhum caso o delegado arquiva."
+  },
+  {
+   "ponto": "Art. 28 pós-Lei 13.964/2019",
+   "banca": "Ambas",
+   "como": "O MP ordena o arquivamento, comunica vítima, investigado e polícia e encaminha à instância revisora. Pegadinhas: juiz homologa, ou o delegado pode pedir revisão."
+  },
+  {
+   "ponto": "Prazo da vítima para discordar do arquivamento",
+   "banca": "AOCP",
+   "como": "30 dias do recebimento da comunicação. A banca troca por 10, 15 ou 60 dias, ou diz que cabe ação penal subsidiária."
+  },
+  {
+   "ponto": "Interpretação do STF sobre o art. 28 (ADIs 6298 e outras)",
+   "banca": "Cebraspe",
+   "como": "O MP submete a manifestação ao juiz; o juiz pode provocar a revisão em caso de ilegalidade ou teratologia. Pegadinha: dizer que o juiz pode desarquivar ou determinar a continuação."
+  },
+  {
+   "ponto": "Súmula 524 do STF e art. 18",
+   "banca": "Ambas",
+   "como": "Sem novas provas, não há ação penal após arquivamento. Pegadinha: afirmar que o arquivamento sempre impede a reabertura ou que nunca impede."
+  },
+  {
+   "ponto": "Coisa julgada no arquivamento",
+   "banca": "Cebraspe",
+   "como": "Atipicidade e extinção da punibilidade fazem coisa julgada material; falta de provas, não. Pegadinha: o inverso ou generalizações."
+  },
+  {
+   "ponto": "Arquivamento implícito",
+   "banca": "Ambas",
+   "como": "O STF não admite a figura. A pegadinha afirma que o silêncio do MP significa arquivamento."
+  },
+  {
+   "ponto": "Trancamento do inquérito por HC",
+   "banca": "Cebraspe",
+   "como": "Cabe HC quando o fato é atípico ou há ausência de justa causa. A pegadinha diz que HC não cabe na fase de inquérito."
+  },
+  {
+   "ponto": "Destino do relatório e devolução pelo MP",
+   "banca": "AOCP",
+   "como": "Texto: autos ao juiz competente; o MP só pode devolver para diligências imprescindíveis (art. 16). A pegadinha diz que o MP pode devolver sem justificativa."
+  },
+  {
+   "ponto": "Competência originária e art. 28",
+   "banca": "Cebraspe",
+   "como": "No STF e no STJ, o arquivamento requerido pelo PGR vincula o tribunal. Pegadinha: submeter a nova revisão do MP."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Prazo do inquérito com indiciado preso (regra geral do CPP)",
+   "v": "10 dias, contados da execução da ordem de prisão (se preventiva) ou do flagrante."
+  },
+  {
+   "f": "Prazo do inquérito com indiciado solto (regra geral)",
+   "v": "30 dias, com ou sem fiança, prorrogável pelo juiz."
+  },
+  {
+   "f": "Indiciado preso preventivamente. O prazo de 10 dias conta de quando?",
+   "v": "Do dia em que se executar a ordem de prisão."
+  },
+  {
+   "f": "O art. 10, § 3º, do CPP permite o quê?",
+   "v": "Com o indiciado solto e fato de difícil elucidação, a autoridade pode requerer ao juiz a devolução dos autos para ulteriores diligências."
+  },
+  {
+   "f": "Art. 3º-B, § 2º: prorrogação do IP com preso",
+   "v": "Uma única vez, por até 15 dias, pelo juiz das garantias; depois, relaxamento imediato (texto legal)."
+  },
+  {
+   "f": "O que o STF decidiu sobre o relaxamento no art. 3º-B, § 2º?",
+   "v": "Interpretação conforme (ADI 6298): novas prorrogações fundamentadas e sem revogação automática da preventiva."
+  },
+  {
+   "f": "Prazo do IP na Justiça Federal",
+   "v": "15 dias para preso (prorrogável por mais 15) e 30 dias para solto."
+  },
+  {
+   "f": "Prazo do IP na Lei de Drogas",
+   "v": "30 dias (preso) e 90 dias (solto), duplicáveis por pedido justificado, ouvido o MP."
+  },
+  {
+   "f": "Prazo do IP em crimes contra a economia popular",
+   "v": "10 dias, estando o indiciado preso ou solto."
+  },
+  {
+   "f": "Prazo do IPM (inquérito policial militar)",
+   "v": "20 dias preso; 40 dias solto, prorrogável por mais 20."
+  },
+  {
+   "f": "Lei 15.358/2026 (domínio social estruturado): prazo do IP",
+   "v": "90 dias (preso) e 270 dias (solto), prorrogáveis por igual período (art. 5º). O descumprimento não relaxa automaticamente a prisão."
+  },
+  {
+   "f": "O prazo do IP é processual ou material?",
+   "v": "Processual (exclui o dia do começo); se o indiciado está preso, material (inclui o dia do começo)."
+  },
+  {
+   "f": "Art. 798, § 1º, do CPP",
+   "v": "Não se computa o dia do começo, inclui-se o do vencimento."
+  },
+  {
+   "f": "Para quem o delegado remete o relatório, segundo o texto do art. 10, § 1º?",
+   "v": "Ao juiz competente."
+  },
+  {
+   "f": "O relatório pode indicar testemunhas?",
+   "v": "Sim, as que não tiverem sido inquiridas, mencionando onde podem ser encontradas (art. 10, § 2º)."
+  },
+  {
+   "f": "Art. 16 do CPP: quando o MP pode devolver o IP à polícia?",
+   "v": "Apenas para novas diligências imprescindíveis ao oferecimento da denúncia."
+  },
+  {
+   "f": "Crime de ação privada: para onde vão os autos do IP concluído (art. 19)?",
+   "v": "Ao juízo competente, onde aguardam a iniciativa do ofendido, ou são entregues ao requerente mediante traslado."
+  },
+  {
+   "f": "Quem ordena o arquivamento do IP após a Lei 13.964/2019?",
+   "v": "O próprio MP, que comunica vítima, investigado e polícia e encaminha à instância de revisão (art. 28)."
+  },
+  {
+   "f": "Prazo para a vítima discordar do arquivamento (art. 28, § 1º)",
+   "v": "30 dias do recebimento da comunicação."
+  },
+  {
+   "f": "A autoridade policial pode pedir revisão do arquivamento ordenado pelo MP?",
+   "v": "Não. A lei não lhe dá legitimidade."
+  },
+  {
+   "f": "O MP ordena o arquivamento e a vítima discorda. Ela propõe ação penal subsidiária?",
+   "v": "Não. Não há inércia do MP; o caminho é a revisão ministerial em 30 dias."
+  },
+  {
+   "f": "Interpretação conforme do STF ao art. 28 (ADIs 6298...)",
+   "v": "O MP submete a manifestação ao juiz, podendo encaminhar à instância revisora; o juiz também pode provocar revisão em caso de ilegalidade ou teratologia."
+  },
+  {
+   "f": "O juiz, discordando do arquivamento, pode mandar desarquivar e retomar a investigação?",
+   "v": "Não. Pode, no máximo, submeter a matéria à revisão da instância ministerial em caso de patente ilegalidade ou teratologia."
+  },
+  {
+   "f": "Art. 17 do CPP",
+   "v": "A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "f": "Delegado conclui por legítima defesa evidente. Pode arquivar o IP?",
+   "v": "Não. Relata e remete ao MP, sugerindo o arquivamento."
+  },
+  {
+   "f": "Art. 18 do CPP + Súmula 524: o que permitem?",
+   "v": "Reabrir o inquérito arquivado por falta de base se surgirem novas provas; sem elas, não se inicia a ação penal."
+  },
+  {
+   "f": "Arquivamento por atipicidade: faz coisa julgada material?",
+   "v": "Sim, entendimento pacífico: não se reabre."
+  },
+  {
+   "f": "Arquivamento por extinção da punibilidade: faz coisa julgada material? Exceção?",
+   "v": "Sim. Exceção: morte do agente comprovada por certidão de óbito falsa."
+  },
+  {
+   "f": "Arquivamento por excludente de ilicitude: STJ x STF",
+   "v": "STJ: coisa julgada material. STF: pode reabrir se surgirem novas provas (adote o STF em prova)."
+  },
+  {
+   "f": "O STF aceita arquivamento implícito?",
+   "v": "Não (HC 104.356). O pedido deve ser expresso."
+  },
+  {
+   "f": "O que é arquivamento indireto?",
+   "v": "Declínio do MP por incompetência do juízo que o juiz trata como pedido indireto de arquivamento (figura doutrinária)."
+  },
+  {
+   "f": "Qual o instrumento para trancar inquérito sem justa causa?",
+   "v": "Habeas corpus trancativo."
+  },
+  {
+   "f": "STJ: indiciado solto e inquérito que dura anos sem resultado",
+   "v": "Constrangimento ilegal; possível trancamento (AgRg no HC 844.564/RJ)."
+  },
+  {
+   "f": "Pedido de arquivamento do PGR em competência originária do STJ/STF",
+   "v": "Vincula o tribunal, sem aplicação do art. 28 (STJ, Inq 1.500/DF)."
+  },
+  {
+   "f": "Crime contra a União: quem pode provocar a revisão do arquivamento (art. 28, § 2º)?",
+   "v": "A chefia do órgão a quem couber a representação judicial do ente."
+  },
+  {
+   "f": "Violência doméstica contra a mulher: exigência para a homologação do arquivamento",
+   "v": "Devida diligência e observância do Protocolo de Gênero do CNJ, em especial a valoração da palavra da vítima (STJ, JT 231)."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Pedro foi preso preventivamente por roubo em 10 de março. Nessa situação, o prazo de 10 dias para a conclusão do inquérito policial é contado a partir do dia da execução da ordem de prisão.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 10 do CPP: para o preso preventivamente, o prazo conta do dia em que se executa a ordem de prisão. Como o prazo é material para o preso, o dia do início entra na contagem."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O prazo para conclusão do inquérito policial com indiciado solto é de 30 dias, e a lei processual penal proíbe qualquer prorrogação, ainda que o fato seja de difícil elucidação.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 10, § 3º, permite que a autoridade peça ao juiz a devolução dos autos para novas diligências quando o fato for de difícil elucidação e o indiciado estiver solto, no prazo marcado pelo juiz."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "De acordo com a interpretação do STF na ADI 6298, o descumprimento do prazo previsto no art. 3º-B, § 2º, do CPP para a conclusão do inquérito com investigado preso não implica automaticamente a revogação da prisão preventiva.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O STF deu interpretação conforme: a inobservância do prazo não gera revogação automática, devendo o juízo avaliar os motivos da custódia, e o juiz pode, fundamentadamente, prorrogar novamente o inquérito."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em inquérito policial instaurado para apurar crime de tráfico de drogas com indiciado solto, o prazo para conclusão é de 30 dias, vedada a duplicação.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Na Lei 11.343/2006 (art. 51), o prazo é de 90 dias para indiciado solto e 30 dias para preso, podendo ambos ser duplicados por pedido justificado da autoridade, ouvido o MP."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Quando o indiciado está preso, o prazo para conclusão do inquérito é considerado de natureza material, de modo que se inclui na contagem o dia do começo, nos termos do art. 10 do Código Penal.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Em regra, o prazo é processual (art. 798, § 1º, do CPP). Porém, com o indiciado preso, a doutrina e a jurisprudência majoritárias o tratam como material, mais benéfico, incluindo o dia do começo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Concluídas as investigações em inquérito por crime de ação penal pública incondicionada, o delegado de polícia, entendendo configurada legítima defesa, pode determinar o arquivamento dos autos, comunicando o fato ao juiz.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 17 do CPP proíbe a autoridade policial de mandar arquivar autos de inquérito, sem exceção. Ela relata o caso e o MP decide sobre o arquivamento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Após a Lei 13.964/2019, o membro do MP que ordena o arquivamento do inquérito policial deve comunicar o fato à vítima, ao investigado e à autoridade policial; a vítima que discordar poderá, em 30 dias, submeter a matéria à revisão da instância competente do MP.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a redação do art. 28, caput e § 1º, do CPP. O prazo de 30 dias conta do recebimento da comunicação."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Arquivado o inquérito pelo MP por ausência de indícios de autoria, a autoridade policial, discordando do arquivamento, pode submeter a matéria à revisão da instância superior do Ministério Público no prazo de 30 dias.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A legitimidade para provocar a revisão é da vítima ou de seu representante legal (e, pelo STF, do juiz em caso de ilegalidade ou teratologia), não da autoridade policial."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Inquérito policial arquivado por falta de provas de autoria pode ser desarquivado se, após o arquivamento, surgirem novas provas.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 18 do CPP e Súmula 524 do STF: o arquivamento por falta de base para a denúncia não faz coisa julgada material e admite reabertura diante de provas novas."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O arquivamento do inquérito policial por atipicidade do fato faz coisa julgada material e impede a reabertura da investigação, ainda que surjam novas provas.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Se o fato não é crime, nenhuma prova nova mudará isso. Há entendimento pacífico de que o arquivamento por atipicidade faz coisa julgada material."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Segundo o STF, o arquivamento implícito do inquérito policial ocorre quando o MP oferece denúncia contra apenas alguns dos investigados, ficando automaticamente arquivado o inquérito em relação aos demais.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O STF rejeita a figura (HC 104.356): o ordenamento não prevê arquivamento implícito. O arquivamento deve ser expresso, e o MP pode aditar a denúncia depois."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O habeas corpus é o instrumento adequado para o trancamento de inquérito policial instaurado para apurar fato manifestamente atípico.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O trancamento é o encerramento anômalo da investigação por decisão judicial quando não há fundamento razoável; o meio é o HC trancativo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em investigação de competência originária do STJ, o pedido de arquivamento formulado pelo Procurador-Geral da República vincula o tribunal, não se aplicando o procedimento de revisão do art. 28 do CPP.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O STJ entende (Inq 1.500/DF, Corte Especial) que o pedido do PGR, ou de Subprocurador por delegação, vincula o tribunal, pois não há outra instância de revisão acima do PGR."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na Justiça Federal, o inquérito com indiciado preso deve ser concluído em 15 dias, prorrogáveis por mais 15, e com indiciado solto em 90 dias, prorrogáveis por igual período.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A primeira parte está certa (Lei 5.010/66: 15 + 15 para preso), mas para indiciado solto o prazo é de 30 dias. Os 90 dias são da Lei de Drogas."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação ao prazo para conclusão do inquérito policial pela regra geral do CPP, assinale a alternativa correta.",
+   "alternativas": [
+    "A) 5 dias para preso e 15 dias para solto.",
+    "B) 10 dias para preso e 30 dias para solto.",
+    "C) 15 dias para preso e 30 dias para solto.",
+    "D) 30 dias para preso e 90 dias para solto.",
+    "E) 20 dias para preso e 40 dias para solto."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 10 do CPP fixa 10 e 30 dias. A alternativa C traz o prazo da Justiça Federal para o preso; D, o do tráfico; E, o do IPM; e A não corresponde a nenhuma regra."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a Lei de Drogas (Lei 11.343/2006), o prazo para conclusão do inquérito policial é de",
+   "alternativas": [
+    "A) 10 dias para preso e 30 para solto.",
+    "B) 15 dias para preso, prorrogáveis por mais 15, e 30 para solto.",
+    "C) 30 dias para preso e 90 dias para solto, duplicáveis.",
+    "D) 20 dias para preso e 40 para solto.",
+    "E) 90 dias para preso e 270 para solto."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 51 da Lei 11.343/2006 prevê 30 e 90 dias, com possibilidade de duplicação. A é a regra do CPP; B, da Justiça Federal; D, do IPM; E, da Lei 15.358/2026 (art. 5º), para os crimes de domínio social estruturado."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o arquivamento do inquérito policial, de acordo com o art. 28 do CPP, na redação dada pela Lei 13.964/2019, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O juiz determina o arquivamento e comunica o MP.",
+    "B) O delegado pode ordenar o arquivamento por falta de provas.",
+    "C) O MP ordena o arquivamento e comunica a vítima, o investigado e a autoridade policial.",
+    "D) O MP arquiva sem necessidade de qualquer comunicação.",
+    "E) O arquivamento só pode ocorrer após homologação judicial prévia, sempre."
+   ],
+   "gabarito": "C",
+   "comentario": "A sistemática atual desloca a ordem de arquivamento para o MP, com comunicação à vítima, ao investigado e à polícia e encaminhamento à instância revisora. A e E mantêm o modelo antigo; B viola o art. 17; D ignora a comunicação."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "A vítima de crime de ação penal pública que não concordar com o arquivamento do inquérito pelo MP poderá",
+   "alternativas": [
+    "A) ajuizar ação penal privada subsidiária da pública imediatamente.",
+    "B) impetrar mandado de segurança contra o delegado.",
+    "C) em 30 dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do MP.",
+    "D) em 10 dias, apresentar recurso em sentido estrito.",
+    "E) nada, pois a decisão é irrecorrível."
+   ],
+   "gabarito": "C",
+   "comentario": "É o art. 28, § 1º, do CPP. A ação subsidiária exige inércia do MP, que não ocorre se ele arquiva. B, D e E não têm base legal."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "O inquérito foi arquivado por falta de base para a denúncia. Meses depois, surge prova nova, que o IP original não conhecia. Nessa situação,",
+   "alternativas": [
+    "A) o inquérito não pode mais ser reaberto, por coisa julgada material.",
+    "B) o inquérito pode ser desarquivado, desde que haja notícia de outras provas.",
+    "C) só o juiz pode reabrir o inquérito, de ofício.",
+    "D) o inquérito só pode ser reaberto após requisição do Ministério da Justiça.",
+    "E) somente o delegado-geral pode reabrir."
+   ],
+   "gabarito": "B",
+   "comentario": "Art. 18 do CPP e Súmula 524 do STF. O arquivamento por falta de base não faz coisa julgada material. C a E inventam condições inexistentes."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em qual das hipóteses abaixo o arquivamento do inquérito faz coisa julgada material, impedindo a reabertura da investigação, pelo entendimento que prevalece no STF?",
+   "alternativas": [
+    "A) falta de indícios de autoria.",
+    "B) ausência de prova da materialidade.",
+    "C) atipicidade do fato.",
+    "D) insuficiência de provas para o oferecimento da denúncia.",
+    "E) dúvida sobre a identidade do autor."
+   ],
+   "gabarito": "C",
+   "comentario": "A atipicidade e a extinção da punibilidade são os motivos que produzem coisa julgada material. As demais hipóteses são de falta de provas, que permitem a reabertura com prova nova."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "A figura do arquivamento implícito, segundo o STF,",
+   "alternativas": [
+    "A) é admitida quando o MP silencia sobre algum investigado.",
+    "B) é admitida quando a denúncia omite algum fato investigado.",
+    "C) não é prevista no ordenamento, devendo o pedido de arquivamento ser expresso.",
+    "D) depende de homologação judicial tácita.",
+    "E) é a regra no processo penal brasileiro."
+   ],
+   "gabarito": "C",
+   "comentario": "O STF (HC 104.356) afirma que o ordenamento não prevê arquivamento implícito; o pedido deve ser expresso, e vigora a indisponibilidade da ação penal pública. A e B descrevem a tese doutrinária rejeitada."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Segundo o art. 10, § 1º, do CPP, ao concluir o inquérito, a autoridade policial",
+   "alternativas": [
+    "A) arquiva os autos e comunica o MP.",
+    "B) faz minucioso relatório e envia os autos ao juiz competente.",
+    "C) devolve os autos ao investigado.",
+    "D) aguarda requisição do MP por prazo indeterminado.",
+    "E) remete os autos diretamente ao Tribunal de Justiça."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 10, § 1º, determina o minucioso relatório e a remessa ao juiz competente. A viola o art. 17; C, D e E não têm previsão legal."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2026",
+   "cargo": "Tribunal de Justiça do Estado do Rio de Janeiro",
+   "tipo": "me",
+   "enunciado": "O Ministério Público determinou o arquivamento de inquérito policial que investigava crime de estelionato praticado por Robério em face de Belarmino, notificando a vítima, o indiciado, a autoridade policial e o juízo competente. Diante desse cenário, é correto afirmar que:",
+   "alternativas": [
+    "A) a vítima poderá ajuizar ação penal subsidiária em razão de o Ministério Público não ter exercido a ação penal no prazo legal;",
+    "B) a autoridade policial poderá, no prazo de 30 dias, submeter a matéria à revisão da instância competente do órgão ministerial;",
+    "C) a vítima poderá, no prazo de 30 dias, submeter a matéria à revisão da instância competente do órgão ministerial;",
+    "D) a Defensoria Pública poderá ajuizar ação penal subsidiária em razão de o Ministério Público não ter exercido a ação penal no prazo legal;",
+    "E) o juiz poderá, discordando do arquivamento, mandar desarquivar os autos do inquérito e determinar a produção antecipada de provas."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 28, § 1º, do CPP dá à vítima 30 dias para pedir a revisão. A e D confundem arquivamento com inércia do MP; B nega legitimidade à autoridade policial; E atribui ao juiz poder que o STF não lhe deu, pois ele só pode provocar a revisão em caso de ilegalidade ou teratologia."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ SC)",
+   "tipo": "me",
+   "enunciado": "O delegado de polícia relatou inquérito policial sugerindo o arquivamento da investigação, em razão da inexistência de justa causa para o crime de estelionato cometido por Roberto, por se tratar a hipótese de mero ilícito civil. Nesse caso, poderá o Ministério Público:",
+   "alternativas": [
+    "A) requerer ao juiz o arquivamento do inquérito policial, devendo o juiz remetê-lo ao procurador-geral em caso de discordância;",
+    "B) requerer ao juiz a notificação da vítima para que esta se manifeste pela existência, ou não, do crime de estelionato, antes de decidir pelo arquivamento;",
+    "C) promover fundamentadamente o arquivamento do inquérito policial, submetendo sua manifestação ao juiz competente e comunicando à vítima, ao investigado e à autoridade policial;",
+    "D) requerer ao juiz fundamentadamente a declaração de extinção da punibilidade do crime de estelionato em razão da inexistência de ilícito criminal;",
+    "E) promover o arquivamento do inquérito policial, com imediata remessa dos autos ao juízo para homologação."
+   ],
+   "gabarito": "C",
+   "comentario": "Reflete a leitura do STF nas ADIs 6298 e outras: o MP promove o arquivamento, submete a manifestação ao juiz e comunica vítima, investigado e polícia. A reproduz o sistema antigo; B e D inventam providências; E fala em homologação judicial, que não é o modelo."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "Juiz Substituto (TJ MT)",
+   "tipo": "me",
+   "enunciado": "Em inquérito policial instaurado para apurar crime de furto, a autoridade policial concluiu pela existência de elementos mínimos sobre a autoria e a materialidade do delito e remeteu os autos ao Ministério Público. O promotor de justiça, discordando do relatório, promoveu o arquivamento fundamentadamente e comunicou à vítima, ao investigado, ao juiz e ao delegado de polícia. Diante desse cenário, é correto afirmar que:",
+   "alternativas": [
+    "A) no caso de discordância do arquivamento, o delegado de polícia poderá remeter os autos ao procurador-geral de justiça para revisão;",
+    "B) no caso de discordância do arquivamento, o juiz poderá mandar desarquivar os autos do inquérito policial para a retomada das investigações;",
+    "C) no caso de discordância, o delegado de polícia poderá proceder ao desarquivamento do inquérito policial e continuar as investigações;",
+    "D) no caso de discordância do arquivamento levado a efeito pelo órgão ministerial, a vítima poderá ajuizar ação privada subsidiária da pública;",
+    "E) no caso de discordância, a vítima poderá, no prazo de 30 dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial."
+   ],
+   "gabarito": "E",
+   "comentario": "Só a vítima (e o juiz, em caso de ilegalidade ou teratologia, segundo o STF) tem o caminho de revisão, e a vítima o faz em 30 dias. A e C dão ao delegado poderes que ele não tem; B atribui ao juiz o poder de desarquivar; D esquece que a ação subsidiária exige inércia do MP."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2025",
+   "cargo": "Analista Jurídico do MP (MP SP)",
+   "tipo": "me",
+   "enunciado": "De acordo com o CPP, ao término do inquérito policial por crime de ação penal pública, caso a vítima não concorde com seu arquivamento, poderá,",
+   "alternativas": [
+    "A) diante da inércia, mas dentro do prazo prescricional, propor ação penal privada subsidiária da pública.",
+    "B) no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial.",
+    "C) no prazo de 120 (cento e vinte) dias, propor ação autônoma de impugnação, a fim de pleitear o direito líquido e certo de ver o ofensor criminalmente processado.",
+    "D) diante da inércia, mas dentro do prazo prescricional e decadencial, propor queixa-crime.",
+    "E) apenas, valer-se da esfera cível, tendo em vista que tal desfecho não admite qualquer irresignação."
+   ],
+   "gabarito": "B",
+   "comentario": "Art. 28, § 1º, do CPP: 30 dias para pedir a revisão ao MP. A e D pressupõem inércia, que não existe com o arquivamento; C cria uma ação inexistente; E nega a irresignação, que a lei expressamente prevê."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Técnico Jurídico - Área Judiciária (TJ RN)",
+   "tipo": "me",
+   "enunciado": "Guilherme, delegado de polícia, deflagrou inquérito policial para apurar um suposto delito de roubo, persequível mediante ação penal pública incondicionada. Contudo, dois meses após o início das investigações, não se logrou obter qualquer informação sobre a autoria delitiva. Inexistindo elementos mínimos quanto à autoria, o inquérito policial foi arquivado, na forma prevista na legislação processual. Seis meses após o arquivamento, surgem novos elementos quanto à autoria do delito. Nesse cenário, considerando as disposições do Código de Processo Penal e a jurisprudência dominante dos Tribunais Superiores, é correto afirmar que o inquérito policial:",
+   "alternativas": [
+    "A) poderá ser desarquivado, mesmo que inexista notícia de outras provas ou prova nova, enquanto não operada a prescrição;",
+    "B) não poderá ser desarquivado, salvo se existir requisição do Ministério Público;",
+    "C) não poderá ser desarquivado, salvo se existir determinação judicial;",
+    "D) poderá ser desarquivado, desde que exista notícia de outras provas;",
+    "E) poderá ser desarquivado, desde que existam novas provas."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 18 do CPP fala em notícia de outras provas, e a Súmula 524 exige novas provas para iniciar a ação penal. Entre as opções, a redação do art. 18 é a D. A ignora a necessidade de prova nova; B e C criam condições inexistentes."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2026",
+   "cargo": "Perito Oficial Criminal - Geologia Forense (PC PI)",
+   "tipo": "me",
+   "enunciado": "Caio, policial civil no Estado do Piauí, participa de inquérito policial voltado à apuração de determinado crime praticado na pacata municipalidade onde está lotado. Nesse cenário, considerando as disposições do Código de Processo Penal, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) O inquérito deverá terminar no prazo de dez dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de trinta dias, quando estiver solto, mediante fiança ou sem ela.\n( ) A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao Ministério Público, sendo certo que, no relatório, poderá o Delegado de Polícia indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n( ) Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.\nAs afirmativas são, respectivamente,",
+   "alternativas": [
+    "A) F – V – F.",
+    "B) V – F – V.",
+    "C) F – F – F.",
+    "D) V – V – F.",
+    "E) V – V – V."
+   ],
+   "gabarito": "B",
+   "comentario": "A primeira reproduz o art. 10, caput; a terceira, o § 3º. A segunda é falsa porque o art. 10, § 1º, manda enviar os autos ao juiz competente, e não ao MP, ainda que o § 2º permita indicar testemunhas não inquiridas no relatório."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2018",
+   "cargo": "Agente Penitenciário (IAPEN AP)",
+   "tipo": "me",
+   "enunciado": "De acordo com o Código de Processo Penal, o inquérito policial em caso de indiciado solto, deverá terminar no prazo de",
+   "alternativas": [
+    "A) 90 dias.",
+    "B) 120 dias.",
+    "C) 30 dias.",
+    "D) 45 dias.",
+    "E) 81 dias."
+   ],
+   "gabarito": "C",
+   "comentario": "Art. 10 do CPP: 30 dias para o indiciado solto, com ou sem fiança. Os 90 dias são prazo de leis especiais (drogas, para solto), não da regra geral."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Técnico Judiciário - Área Administrativa (Poder Judiciário da União)",
+   "tipo": "me",
+   "enunciado": "Se o acusado estiver preso preventivamente o inquérito policial deverá terminar dentro do prazo de",
+   "alternativas": [
+    "A) 30 dias, contado o prazo a partir da data da instauração do inquérito pela Autoridade Policial.",
+    "B) 10 dias, contado o prazo a partir do dia em que se executar a ordem de prisão.",
+    "C) 10 dias, contado o prazo a partir da data da instauração do inquérito policial pela Autoridade Policial.",
+    "D) 30 dias, contado o prazo a partir do dia em que se executar a ordem de prisão.",
+    "E) 15 dias, contado o prazo a partir do dia em que se executar a ordem de prisão."
+   ],
+   "gabarito": "B",
+   "comentario": "Art. 10 do CPP: 10 dias, a partir da execução da ordem de prisão. A e C erram o termo inicial; A e D usam 30 dias, que é o prazo do solto; E é o prazo da Justiça Federal, sujeito a prorrogação."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM)",
+   "tipo": "me",
+   "enunciado": "Everton responde, preso preventivamente, a inquérito policial conduzido pela Polícia Civil, que investiga a prática do crime de tráfico de drogas, previsto no Art. 33, caput, da Lei 11.343/06. Quanto ao prazo de duração, é correto dizer que o inquérito em questão",
+   "alternativas": [
+    "A) deve ser concluído em 90 dias, podendo este prazo ser duplicado pelo juiz, mediante pedido justificado da autoridade policial, ouvido o Ministério Público.",
+    "B) deve ser concluído em 10 dias, não podendo este prazo ser prorrogado.",
+    "C) deve ser concluído em 30 dias, podendo este prazo ser duplicado pelo juiz, mediante pedido justificado da autoridade policial, ouvido o Ministério Público.",
+    "D) deve ser concluído em 90 dias, não podendo este prazo ser duplicado.",
+    "E) deve ser concluído em 30 dias, não podendo este prazo ser duplicado."
+   ],
+   "gabarito": "C",
+   "comentario": "Lei 11.343/2006, art. 51: 30 dias para o preso, duplicáveis. A e D usam os 90 dias do solto; B aplica a regra geral do CPP; E nega a duplicação prevista."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2021",
+   "cargo": "Investigador (PC AM)",
+   "tipo": "me",
+   "enunciado": "Michael responde, preso preventivamente, a inquérito policial conduzido pela Polícia Civil, que investiga a prática do crime de extorsão simples, previsto no Art. 158 do Código Penal. Quanto ao prazo de duração, é correto dizer que o inquérito em questão deve ser concluído no prazo de",
+   "alternativas": [
+    "A) 15 dias, contados do dia em que foi executada a ordem de prisão.",
+    "B) 30 dias, contados do dia em que foi executada a ordem de prisão, podendo ser prorrogado uma vez por igual período.",
+    "C) 90 dias, contados do dia em que foi executada a ordem de prisão.",
+    "D) 10 dias, contados do dia em que foi executada a ordem de prisão.",
+    "E) 15 dias, contados do dia em que foi executada a ordem de prisão, podendo ser prorrogado uma vez por igual período."
+   ],
+   "gabarito": "D",
+   "comentario": "Extorsão é crime comum, sem lei especial de prazo, e aplica-se a regra geral do art. 10 do CPP: 10 dias para o preso. As demais alternativas trazem prazos de leis especiais (JF e drogas)."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2024",
+   "cargo": "Procurador (Pref Lins/SP)",
+   "tipo": "me",
+   "enunciado": "De acordo com o art. 17 do CPP, a autoridade policial não poderá mandar arquivar autos de inquérito,",
+   "alternativas": [
+    "A) salvo se a prova produzida demonstrar que o acusado é inimputável.",
+    "B) salvo se a prova produzida demonstrar que o fato foi praticado em legítima defesa.",
+    "C) salvo se a prova produzida demonstrar que o fato foi praticado em estado de necessidade.",
+    "D) em nenhuma hipótese."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 17 não admite exceções: o delegado nunca arquiva, nem diante de excludente evidente. O arquivamento é atribuição do MP."
+  },
+  {
+   "banca": "VUNESP (questão adaptada)",
+   "ano": "2023",
+   "cargo": "Questão adaptada (FGV, 2021, DPE-RJ)",
+   "tipo": "ce",
+   "enunciado": "O desarquivamento do inquérito policial exige notícia de prova nova.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Art. 18 do CPP e Súmula 524 do STF: depois do arquivamento por falta de base para a denúncia, a reabertura exige notícia de outras provas, ou seja, prova nova."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Analista Judiciário - Oficial de Justiça Avaliador Federal (Poder Judiciário da União)",
+   "tipo": "me",
+   "enunciado": "Marilda está sendo investigada por crime de fraude em licitação promovida pela Caixa Econômica Federal. Apresentado o relatório pela Autoridade Policial, o membro do Ministério Público Federal competente ordena o arquivamento do inquérito policial, por não vislumbrar indícios de autoria suficientes para oferecimento da denúncia contra Marilda. Nesse caso hipotético, a empresa pública vítima",
+   "alternativas": [
+    "A) não concordando com o arquivamento, poderá, por meio da sua chefia, a quem couber a representação judicial, apresentar mandado de segurança perante o Tribunal Regional Federal competente.",
+    "B) não concordando com o arquivamento, poderá, por meio da sua chefia, a quem couber a representação judicial, submeter a matéria à revisão da instância competente do órgão ministerial, no prazo de 10 dias do recebimento da comunicação.",
+    "C) não poderá submeter a matéria à revisão da instância competente do órgão ministerial.",
+    "D) não concordando com o arquivamento, poderá, por meio da sua chefia, a quem couber a representação judicial, submeter a matéria à revisão da instância competente do órgão ministerial, no prazo de 30 dias do recebimento da comunicação.",
+    "E) não concordando com o arquivamento, poderá, por meio da sua chefia, a quem couber a representação judicial, apresentar recurso em sentido estrito ao Tribunal Regional Federal competente, dentro do prazo legal."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 28, § 2º, permite que, nos crimes contra União, Estados e Municípios, a revisão seja provocada pela chefia do órgão que os representa, e o prazo aplicável é o do § 1º (30 dias). Como a questão pede o enquadramento no art. 28, D é a melhor resposta."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Analista Judiciário - Oficial de Justiça Avaliador Federal (Poder Judiciário da União)",
+   "tipo": "me",
+   "enunciado": "Marcelo e Márcio praticaram um roubo contra uma pizzaria situada na cidade de Florianópolis no início da madrugada, subtraindo todo o dinheiro arrecadado pelo estabelecimento naquele dia. A polícia é acionada e o inquérito policial para apuração dos fatos é instaurado pela autoridade policial. Pelas imagens das câmeras de segurança do estabelecimento foi possível a plena identificação dos roubadores. Após representação da autoridade policial o Magistrado competente decretou a prisão preventiva de Marcelo e Márcio. Os mandados de prisão foram cumpridos três dias depois do crime. Neste caso, o inquérito policial deverá terminar no prazo de",
+   "alternativas": [
+    "A) 30 dias, contados da data do crime.",
+    "B) 5 dias, contados a partir do dia da execução da ordem de prisão preventiva.",
+    "C) 10 dias, contados da data do crime.",
+    "D) 10 dias, contados a partir do dia da execução da ordem de prisão preventiva.",
+    "E) 30 dias, contados a partir do dia da execução da ordem de prisão preventiva."
+   ],
+   "gabarito": "D",
+   "comentario": "Roubo não tem prazo especial: aplica-se o art. 10 do CPP, 10 dias contados da execução da prisão preventiva (e não da data do crime, que ocorreu três dias antes)."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Técnico Judiciário - Área Administrativa (Poder Judiciário da União)",
+   "tipo": "me",
+   "enunciado": "Arquivado o inquérito policial por despacho do juiz, a requerimento do Ministério Público, a ação penal",
+   "alternativas": [
+    "A) só poderá ser instaurada com base em novas provas.",
+    "B) só poderá ser instaurada se o pedido de arquivamento do Ministério Público tiver se baseado em prova falsa.",
+    "C) não poderá mais ser instaurada por ter se exaurido a atividade de acusação.",
+    "D) não poderá mais ser instaurada, pois implicaria revisão prejudicial ao acusado.",
+    "E) só poderá ser instaurada se houver requisição do Procurador-Geral de Justiça."
+   ],
+   "gabarito": "A",
+   "comentario": "É a literalidade da Súmula 524 do STF e a consequência do art. 18 do CPP: sem novas provas, não se inicia a ação penal. As demais alternativas inventam condições ou tratam o arquivamento como definitivo em qualquer caso."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 3º-B, § 2º",
+   "x": "Art. 3º-B, § 2º Se o investigado estiver preso, o juiz das garantias poderá, mediante representação da autoridade policial e ouvido o Ministério Público, prorrogar, uma única vez, a duração do inquérito por até 15 (quinze) dias, após o que, se ainda assim a investigação não for concluída, a prisão será imediatamente relaxada."
+  },
+  {
+   "a": "Art. 10",
+   "x": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz."
+  },
+  {
+   "a": "Art. 11",
+   "x": "Art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito."
+  },
+  {
+   "a": "Art. 12",
+   "x": "Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra."
+  },
+  {
+   "a": "Art. 16",
+   "x": "Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+  },
+  {
+   "a": "Art. 17",
+   "x": "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+  },
+  {
+   "a": "Art. 18",
+   "x": "Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia."
+  },
+  {
+   "a": "Art. 19",
+   "x": "Art. 19. Nos crimes em que não couber ação pública, os autos do inquérito serão remetidos ao juízo competente, onde aguardarão a iniciativa do ofendido ou de seu representante legal, ou serão entregues ao requerente, se o pedir, mediante traslado."
+  },
+  {
+   "a": "Art. 23",
+   "x": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado."
+  },
+  {
+   "a": "Art. 28",
+   "x": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.\n§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.\n§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial."
+  },
+  {
+   "a": "Art. 798",
+   "x": "Art. 798. Todos os prazos correrão em cartório e serão contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado.\n§ 1º Não se computará no prazo o dia do começo, incluindo-se, porém, o do vencimento.\n§ 2º A terminação dos prazos será certificada nos autos pelo escrivão; será, porém, considerado findo o prazo, ainda que omitida aquela formalidade, se feita a prova do dia em que começou a correr.\n§ 3º O prazo que terminar em domingo ou dia feriado considerar-se-á prorrogado até o dia útil imediato.\n§ 4º Não correrão os prazos, se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela parte contrária.\n§ 5º Salvo os casos expressos, os prazos correrão:\na) da intimação;\nb) da audiência ou sessão em que for proferida a decisão, se a ela estiver presente a parte;\nc) do dia em que a parte manifestar nos autos ciência inequívoca da sentença ou despacho."
+  }
+ ]
+}

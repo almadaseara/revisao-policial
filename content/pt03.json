@@ -1,0 +1,779 @@
+{
+  "id": "pt03",
+  "titulo": "Estrutura morfossintática do período",
+  "resumo": [
+    {
+      "titulo": "A. Classes de palavras: variáveis e invariáveis",
+      "texto": [
+        "As **classes de palavras** são grupos definidos pela forma e pela função gramatical. As **variáveis** mudam de forma conforme a concordância ou a flexão: substantivo, adjetivo, artigo, numeral, pronome e verbo. As **invariáveis** não flexionam: advérbio, preposição, conjunção e interjeição.",
+        "Para classificar uma palavra, a primeira pergunta é se ela varia. A segunda é qual papel ela exerce na frase. A banca cobra muito a diferença entre palavras de mesma forma que pertencem a classes distintas, como «cedo», que costuma ser advérbio, e «que», que pode ser pronome, conjunção ou partícula."
+      ],
+      "itens": [
+        "Substantivo, adjetivo e verbo são [[variáveis]].",
+        "Advérbio, preposição e conjunção são [[invariáveis]].",
+        "A classe depende da [[função]] que a palavra exerce na frase.",
+        "A mesma forma pode pertencer a [[classes diferentes]]."
+      ],
+      "exemplo": "«O exame foi rápido» (rápido é adjetivo, pois modifica «exame») e «Ele falou rápido» (rápido é advérbio, pois modifica o verbo «falou»).",
+      "atencao": "Não classifique a palavra só pela forma. Pergunte o que ela modifica: substantivo (adjetivo), verbo (advérbio) ou toda a oração (conjunção, quando liga)."
+    },
+    {
+      "titulo": "B. Termos essenciais: sujeito e predicado",
+      "texto": [
+        "O **sujeito** é o termo com quem o verbo concorda. Pode ser **simples** (um núcleo, como em «Os alunos chegaram»), **composto** (mais de um núcleo, como em «Pedro e Ana chegaram»), **oculto** (subentendido pela desinência verbal, como em «Chegamos cedo») ou **indeterminado** (não se identifica o agente). Há também a **oração sem sujeito**, com verbos impessoais, como os que indicam fenômenos da natureza, ou haver e fazer com sentido de tempo.",
+        "O **predicado** é o que se afirma sobre o sujeito. Ele é **verbal** quando o núcleo é verbo predicativo, **nominal** quando o verbo é de ligação e o núcleo é um predicativo do sujeito, e **verbo-nominal** quando há um verbo predicativo e um predicativo, do sujeito ou do objeto."
+      ],
+      "itens": [
+        "O sujeito indeterminado não tem [[agente identificado]].",
+        "Verbos que indicam fenômenos da natureza são [[impessoais]] e não têm sujeito.",
+        "Predicado nominal tem verbo de [[ligação]] e predicativo do sujeito.",
+        "No predicado verbo-nominal, o verbo é [[predicativo]] e há um predicativo."
+      ],
+      "exemplo": "«Precisa-se de funcionários» (sujeito indeterminado, com o «se» de indeterminação). «Choveu muito» (oração sem sujeito, por verbo impessoal).",
+      "atencao": "O «se» de indeterminação não é sujeito, mas indica que o sujeito não é conhecido. Não confunda com a partícula apassivadora, que tem sujeito, como em «Vendem-se casas»."
+    },
+    {
+      "titulo": "C. Objeto direto, objeto indireto e complementos",
+      "texto": [
+        "O **objeto direto** completa um verbo transitivo direto, sem preposição, e costuma ser substituído pelos pronomes «o», «a», «os», «as» («Encontrei o amigo» → «Encontrei-o»). O **objeto indireto** completa um verbo transitivo indireto, sempre com preposição, e costuma ser substituído por «lhe», «lhes» («Obedeci ao chefe» → «Obedeci-lhe»).",
+        "O **complemento nominal** completa um nome (substantivo, adjetivo ou advérbio), sempre com preposição: «ele é favorável à proposta». O **agente da passiva** aparece em frases na voz passiva, introduzido pela preposição «por»: «A obra foi concluída pelos engenheiros»."
+      ],
+      "itens": [
+        "Objeto direto não tem [[preposição]].",
+        "Objeto indireto tem [[preposição]] e é substituído por «lhe».",
+        "O complemento nominal completa um [[nome]].",
+        "Na voz passiva, o agente da passiva vem com a preposição [[por]]."
+      ],
+      "exemplo": "«Confiamos nos amigos» (objeto indireto, pois «confiar» pede a preposição «em»). «Confiamos os segredos aos amigos» (objeto direto «os segredos» e objeto indireto «aos amigos»).",
+      "atencao": "O erro típico é tomar todo termo com preposição por objeto indireto. Verifique se a preposição é pedida pelo verbo ou pelo nome, e não pela circunstância."
+    },
+    {
+      "titulo": "D. Adjuntos adnominal e adverbial, aposto e vocativo",
+      "texto": [
+        "O **adjunto adnominal** modifica um substantivo e pode aparecer com preposição («um carro de luxo»). O **adjunto adverbial** modifica o verbo, um adjetivo ou um advérbio e expressa circunstância, como tempo, lugar, modo, causa ou finalidade («Chegou de madrugada»).",
+        "O **aposto** explica ou especifica outro termo da oração e vem isolado por vírgulas ou travessões: «O cronista, um homem de muitas leituras, escreveu a crônica». O **vocativo** é o termo usado para chamar o interlocutor e também vem isolado por vírgula: «Maria, venha aqui»."
+      ],
+      "itens": [
+        "Adjunto adnominal modifica um [[substantivo]].",
+        "Adjunto adverbial expressa uma [[circunstância]].",
+        "O aposto explica outro [[termo]] da oração.",
+        "O vocativo é usado para [[chamar]] o interlocutor."
+      ],
+      "exemplo": "«Um carro de luxo» (adjunto adnominal, modifica «carro»). «Viajou no mês passado» (adjunto adverbial de tempo, modifica o verbo «viajou»).",
+      "atencao": "Se o termo com preposição modifica um substantivo, é adjunto adnominal; se modifica o verbo, é adjunto adverbial. Essa é a distinção mais cobrada."
+    },
+    {
+      "titulo": "E. Período composto por coordenação",
+      "texto": [
+        "Um período é **composto** quando tem mais de um verbo, com orações ligadas. Na **coordenação**, as orações são independentes e ligadas por conjunções coordenativas ou simplesmente justapostas (**assindética**, sem conectivo). As coordenadas podem ser **aditivas** (e, nem), **adversativas** (mas, porém, contudo), **alternativas** (ou, ou...ou), **conclusivas** (logo, portanto, por isso) e **explicativas** (que, porque, pois no início da oração, antes do verbo).",
+        "O conectivo «pois» muda de valor conforme a posição. Quando inicia a oração, antes do verbo, tem valor explicativo (justifica a afirmação anterior), como em «ele não foi à aula, pois estava doente». Quando vem deslocado para depois do verbo ou de outro termo da oração, entre vírgulas, tem valor conclusivo, como em «ele estudou muito; merece, pois, ser aprovado»."
+      ],
+      "itens": [
+        "Coordenadas são [[independentes]] entre si.",
+        "Coordenação assindética não tem [[conectivo]].",
+        "«Ou, ou» expressa a relação [[alternativa]].",
+        "«Logo» e «portanto» expressam conclusão, por isso são [[conclusivas]]."
+      ],
+      "exemplo": "«O sinal fechou, portanto paramos o carro» (coordenada conclusiva). «Chegou, viu, venceu» (coordenação assindética, sem conectivo).",
+      "atencao": "Confira a posição do «pois». Iniciando a oração, antes do verbo, é explicativo; deslocado para depois do verbo, entre vírgulas, é conclusivo. É a pegadinha mais frequente nesse ponto."
+    },
+    {
+      "titulo": "F. Subordinação substantiva e adjetiva",
+      "texto": [
+        "Na **subordinação**, a oração depende de um termo da principal e exerce função de termo: na **substantiva**, ela funciona como sujeito (subjetiva), objeto direto (objetiva direta), objeto indireto, predicativo, complemento nominal, aposto ou agente da passiva. Ela é introduzida por «que», «se» ou pelo pronome «quem», entre outros. Em «É necessário que todos participem», a oração «que todos participem» é subjetiva.",
+        "Na **adjetiva**, a oração funciona como adjetivo do termo antecedente e é introduzida por pronome relativo (que, quem, cujo, onde). A **restritiva** limita o antecedente e não vem separada por vírgula; a **explicativa** acrescenta uma informação e vem entre vírgulas. O pronome **cujo** concorda com o substantivo que vem logo depois, e não com o antecedente."
+      ],
+      "itens": [
+        "Oração subjetiva funciona como [[sujeito]] de outro termo.",
+        "Adjetiva restritiva não tem [[vírgula]] antes.",
+        "Adjetiva explicativa vem entre [[vírgulas]].",
+        "«Cujo» concorda com o [[substantivo seguinte]]."
+      ],
+      "exemplo": "«O professor, que é dedicado, explicou a matéria» (adjetiva explicativa). «Os alunos que estudam passam» (adjetiva restritiva, sem vírgula).",
+      "atencao": "A vírgula decide entre restritiva e explicativa. Sem vírgula, o antecedente fica limitado; com vírgula, a oração só acrescenta informação."
+    },
+    {
+      "titulo": "G. Subordinação adverbial",
+      "texto": [
+        "A **subordinada adverbial** exerce função de adjunto adverbial da oração principal, e é classificada pelo conectivo: **causal** (porque, visto que, já que, uma vez que), **condicional** (se, caso, desde que, contanto que), **temporal** (quando, enquanto, assim que, logo que), **concessiva** (embora, ainda que, mesmo que), **final** (para que, a fim de que), **consecutiva** (de modo que, tanto que), **conformativa** (conforme, como), **comparativa** (como se, mais... do que) e **proporcional** (à medida que, quanto mais).",
+        "Quando o verbo da oração subordinada está no infinitivo, no gerúndio ou no particípio, e não há conectivo, a oração é **reduzida**. Ela é classificada pelo sentido e pela forma verbal: «Ao chegar em casa» é subordinada adverbial temporal reduzida de infinitivo."
+      ],
+      "itens": [
+        "A adverbial é classificada pelo [[conectivo]] e pelo sentido.",
+        "«Embora» e «ainda que» expressam [[concessão]].",
+        "«De modo que» expressa [[consequência]].",
+        "Oração reduzida não tem [[conectivo]]."
+      ],
+      "exemplo": "«Ele sairá se a chuva parar» (condicional). «Ele saiu embora chovesse» (concessiva, com subjuntivo).",
+      "atencao": "Oração reduzida não é coordenada: ela depende da principal e exerce função de adjunto adverbial. Classifique pelo sentido, não pela forma verbal."
+    },
+    {
+      "titulo": "H. «Que» e «se» em diferentes classes",
+      "texto": [
+        "A palavra **que** pode ser pronome relativo («o livro que comprei»), conjunção integrante («espero que ele chegue»), conjunção consecutiva («tão cansado que dormiu»), partícula de realce («é que») e interjeição («que dia bonito!»). A palavra **se** pode ser conjunção condicional («se chover»), conjunção integrante («não sei se ele vem»), pronome reflexivo («ele se machucou»), partícula apassivadora («vendem-se casas») e índice de indeterminação do sujeito («precisa-se de ajuda»).",
+        "A distinção é feita pela função: o relativo substitui um antecedente e exerce função dentro da oração; a integrante introduz uma oração que completa um verbo ou um nome. Na partícula apassivadora, o «se» acompanha verbo transitivo direto e o sujeito é o termo que concorda com o verbo."
+      ],
+      "itens": [
+        "«Que» é relativo quando [[substitui um antecedente]].",
+        "«Que» integrante introduz uma oração que [[completa]] um termo.",
+        "«Se» apassivador acompanha verbo transitivo [[direto]].",
+        "No índice de indeterminação, o «se» não tem [[sujeito]]."
+      ],
+      "exemplo": "«Vendem-se casas» (partícula apassivadora, sujeito «casas») e «Precisa-se de auxiliares» (índice de indeterminação, sem sujeito).",
+      "atencao": "Na dúvida, substitua o «que» por «o qual» ou por «a qual»: se der certo, é relativo. Se não der, é conjunção."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Variáveis × invariáveis",
+      "cor": "azul",
+      "linhas": [
+        "Variáveis → substantivo, adjetivo, artigo, [[numeral]], pronome, verbo",
+        "Invariáveis → [[advérbio]], preposição, conjunção, interjeição",
+        "A classe depende da [[função]] na frase",
+        "Mesma forma, classes diferentes: «rápido» adjetivo ou advérbio"
+      ],
+      "caiEmProva": "Palavra classificada pela forma, e não pela função que exerce na frase."
+    },
+    {
+      "titulo": "Tipos de sujeito",
+      "cor": "verde",
+      "linhas": [
+        "Simples → um [[núcleo]]",
+        "Composto → mais de um núcleo: «Pedro e Ana»",
+        "Oculto → subentendido pela [[desinência]] verbal",
+        "Indeterminado → sem [[agente]] identificado: «precisa-se de»"
+      ],
+      "caiEmProva": "«Se» de indeterminação tratado como sujeito, ou partícula apassivadora tratada como índice."
+    },
+    {
+      "titulo": "Oração sem sujeito",
+      "cor": "vermelho",
+      "linhas": [
+        "Fenômenos da natureza → [[impessoais]]: «choveu», «ventou»",
+        "Haver com sentido de existir → [[impessoal]]: «houve»",
+        "Fazer indicando tempo → [[impessoal]]: «faz dois anos»",
+        "Na oração sem sujeito, o verbo fica na 3ª pessoa do [[singular]]"
+      ],
+      "caiEmProva": "Verbo impessoal com sujeito plural, ou oração sem sujeito classificada como sujeito indeterminado."
+    },
+    {
+      "titulo": "Predicado",
+      "cor": "roxo",
+      "linhas": [
+        "Verbal → verbo [[predicativo]] como núcleo",
+        "Nominal → verbo de [[ligação]] + predicativo do sujeito",
+        "Verbo-nominal → verbo predicativo + [[predicativo]]",
+        "Predicativo do objeto → «achei o filme [[interessante]]»"
+      ],
+      "caiEmProva": "Predicativo do sujeito confundido com adjunto adverbial de modo."
+    },
+    {
+      "titulo": "Objeto direto × objeto indireto × complemento nominal",
+      "cor": "vermelho",
+      "linhas": [
+        "Objeto direto → [[sem preposição]]: «encontrei o amigo»",
+        "Objeto indireto → [[com preposição]]: «confiei no amigo»",
+        "Complemento nominal → completa um [[nome]]: «favorável à proposta»",
+        "Pronome: OD → «o», «a»; OI → «lhe», «lhes»"
+      ],
+      "caiEmProva": "Termo com preposição classificado como objeto indireto quando é complemento nominal."
+    },
+    {
+      "titulo": "Adjuntos adnominal e adverbial",
+      "cor": "laranja",
+      "linhas": [
+        "Adjunto adnominal → modifica um [[substantivo]]: «carro de luxo»",
+        "Adjunto adverbial → modifica o [[verbo]]: «chegou de madrugada»",
+        "Adverbial de tempo → «no mês passado»",
+        "Adverbial de modo → «com cuidado»"
+      ],
+      "caiEmProva": "Termo com preposição que modifica substantivo classificado como adverbial."
+    },
+    {
+      "titulo": "Aposto e vocativo",
+      "cor": "azul",
+      "linhas": [
+        "Aposto → explica outro [[termo]], entre vírgulas",
+        "Vocativo → [[chama]] o interlocutor: «Maria, venha»",
+        "Aposto explicativo → «um homem de muitas leituras»",
+        "Vocativo não se confunde com [[sujeito]]"
+      ],
+      "caiEmProva": "Vocativo classificado como aposto, ou o contrário."
+    },
+    {
+      "titulo": "Coordenação",
+      "cor": "verde",
+      "linhas": [
+        "Aditiva → «e», «nem»",
+        "Adversativa → «mas», «porém», «contudo»",
+        "Alternativa → «ou», «ou... ou»",
+        "Conclusiva → «logo», «portanto», «por isso»; explicativa → «porque», «pois» antes do verbo"
+      ],
+      "caiEmProva": "Conectivo classificado sem considerar a posição do «pois» em relação ao verbo."
+    },
+    {
+      "titulo": "Subordinação substantiva × adjetiva × adverbial",
+      "cor": "vermelho",
+      "linhas": [
+        "Substantiva → exerce função de [[termo]] da principal",
+        "Adjetiva → funciona como [[adjetivo]] de um antecedente",
+        "Adverbial → exerce função de [[adjunto adverbial]]",
+        "Oração reduzida → sem [[conectivo]]; verbo no infinitivo, gerúndio ou particípio"
+      ],
+      "caiEmProva": "Oração subordinada classificada pela forma, e não pela função."
+    },
+    {
+      "titulo": "Adjetiva restritiva × explicativa",
+      "cor": "roxo",
+      "linhas": [
+        "Restritiva → [[sem vírgula]]; limita o antecedente",
+        "Explicativa → [[entre vírgulas]]; acrescenta informação",
+        "«Cujo» → concorda com o substantivo [[seguinte]]",
+        "«Onde» → refere-se a lugar; «quem» → refere-se a pessoa"
+      ],
+      "caiEmProva": "Oração explicativa sem vírgulas, ou restritiva com vírgula."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Classes de palavras pela função",
+      "banca": "Cebraspe",
+      "como": "A banca apresenta a mesma forma em frases diferentes. A resposta depende de o que a palavra modifica, e não de sua forma."
+    },
+    {
+      "ponto": "Sujeito indeterminado com «se»",
+      "banca": "Cebraspe",
+      "como": "«Precisa-se de funcionários» tem sujeito indeterminado. «Vendem-se casas» tem sujeito, que é «casas». A alternativa que troca um pelo outro está errada."
+    },
+    {
+      "ponto": "Oração sem sujeito",
+      "banca": "Cebraspe",
+      "como": "Verbos impessoais, como os de fenômeno da natureza e «haver» com sentido de existir, não têm sujeito. A banca testa se o candidato identifica o sujeito onde não há."
+    },
+    {
+      "ponto": "Objeto direto × objeto indireto",
+      "banca": "Cebraspe",
+      "como": "O objeto indireto tem preposição pedida pelo verbo. A alternativa que atribui OI a termo com preposição de circunstância está errada."
+    },
+    {
+      "ponto": "Complemento nominal",
+      "banca": "Cebraspe",
+      "como": "O complemento nominal completa um nome, e não um verbo. A alternativa que o trata como objeto indireto é a armadilha típica."
+    },
+    {
+      "ponto": "Agente da passiva",
+      "banca": "Cebraspe",
+      "como": "O agente aparece com «por» em voz passiva. A alternativa que confunde agente com adjunto adnominal costuma estar errada."
+    },
+    {
+      "ponto": "Adjunto adnominal × adjunto adverbial",
+      "banca": "Cebraspe",
+      "como": "Modificador de substantivo é adjunto adnominal, mesmo com preposição. A alternativa que classifica «de luxo» como adverbial é o erro típico."
+    },
+    {
+      "ponto": "Aposto × vocativo",
+      "banca": "Cebraspe",
+      "como": "O aposto explica outro termo. O vocativo chama o interlocutor. A banca troca as duas para testar a diferença."
+    },
+    {
+      "ponto": "«Pois» antes e depois do verbo",
+      "banca": "Cebraspe",
+      "como": "«Pois» iniciando a oração, antes do verbo, é explicativo; deslocado para depois do verbo, entre vírgulas, é conclusivo. A alternativa que inverte as duas funções é o erro clássico."
+    },
+    {
+      "ponto": "Coordenação assindética",
+      "banca": "Cebraspe",
+      "como": "Orações justapostas, sem conectivo, são coordenadas assindéticas. A alternativa que atribui conectivo a esse período está errada."
+    },
+    {
+      "ponto": "Subordinada substantiva subjetiva",
+      "banca": "Cebraspe",
+      "como": "«É necessário que todos participem» tem oração subjetiva, pois funciona como sujeito de «é necessário». A alternativa que a classifica como objetiva direta é a pegadinha."
+    },
+    {
+      "ponto": "Adjetiva restritiva e explicativa",
+      "banca": "Cebraspe",
+      "como": "A vírgula decide a classificação. A alternativa que classifica como explicativa uma oração sem vírgula, ou o contrário, está errada."
+    },
+    {
+      "ponto": "Pronome «cujo» e concordância",
+      "banca": "Cebraspe",
+      "como": "«Cujo» concorda com o substantivo seguinte. A alternativa que faz o pronome concordar com o antecedente está errada."
+    },
+    {
+      "ponto": "Adverbial e orações reduzidas",
+      "banca": "Cebraspe",
+      "como": "Cobra-se a classificação pelo conectivo e pelo sentido. Oração reduzida não é coordenada, e sim adverbial. A alternativa que a classifica como coordenada é a armadilha."
+    },
+    {
+      "ponto": "«Que» relativo × integrante",
+      "banca": "Cebraspe",
+      "como": "Teste: se «que» pode ser trocado por «o qual», é relativo. Se não, é conjunção integrante, consecutiva ou partícula."
+    },
+    {
+      "ponto": "«Se» apassivador × índice de indeterminação",
+      "banca": "Cebraspe",
+      "como": "Com verbo transitivo direto e sujeito, o «se» é apassivador. Com verbo intransitivo ou transitivo indireto, sem sujeito, é índice de indeterminação."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Variáveis",
+      "v": "Substantivo, adjetivo, artigo, numeral, pronome e verbo: mudam de forma pela concordância ou flexão."
+    },
+    {
+      "f": "Invariáveis",
+      "v": "Advérbio, preposição, conjunção e interjeição: não variam de forma."
+    },
+    {
+      "f": "«Rápido» como advérbio",
+      "v": "Modifica o verbo: «falou rápido», advérbio de modo."
+    },
+    {
+      "f": "Sujeito simples",
+      "v": "Tem um só núcleo: «os alunos chegaram»."
+    },
+    {
+      "f": "Sujeito oculto",
+      "v": "Subentendido pela desinência verbal: «chegamos cedo»."
+    },
+    {
+      "f": "Sujeito indeterminado",
+      "v": "Não há agente identificado: «precisa-se de funcionários»."
+    },
+    {
+      "f": "Oração sem sujeito",
+      "v": "Verbos impessoais: fenômenos da natureza, haver com sentido de existir, fazer indicando tempo."
+    },
+    {
+      "f": "Predicado nominal",
+      "v": "Verbo de ligação e predicativo do sujeito: «os alunos ficaram cansados»."
+    },
+    {
+      "f": "Predicado verbo-nominal",
+      "v": "Verbo predicativo e predicativo do sujeito ou do objeto."
+    },
+    {
+      "f": "Objeto direto",
+      "v": "Sem preposição; pronomes o, a, os, as: «encontrei o amigo» → «encontrei-o»."
+    },
+    {
+      "f": "Objeto indireto",
+      "v": "Com preposição pedida pelo verbo; pronomes lhe, lhes: «obedeci ao chefe» → «obedeci-lhe»."
+    },
+    {
+      "f": "Complemento nominal",
+      "v": "Completa um nome, com preposição: «favorável à proposta»."
+    },
+    {
+      "f": "Agente da passiva",
+      "v": "Vem com «por» em voz passiva: «concluída pelos engenheiros»."
+    },
+    {
+      "f": "Adjunto adnominal",
+      "v": "Modifica substantivo, mesmo com preposição: «um carro de luxo»."
+    },
+    {
+      "f": "Adjunto adverbial",
+      "v": "Modifica o verbo e expressa circunstância: «chegou de madrugada»."
+    },
+    {
+      "f": "Aposto",
+      "v": "Explica outro termo, isolado por vírgulas ou travessões."
+    },
+    {
+      "f": "Vocativo",
+      "v": "Chama o interlocutor, isolado por vírgula: «Maria, venha aqui»."
+    },
+    {
+      "f": "Coordenação aditiva",
+      "v": "Liga com «e» ou «nem»."
+    },
+    {
+      "f": "Coordenação adversativa",
+      "v": "Liga com «mas», «porém», «contudo», «entretanto»."
+    },
+    {
+      "f": "Coordenação alternativa",
+      "v": "Liga com «ou» ou «ou... ou»."
+    },
+    {
+      "f": "Coordenação conclusiva",
+      "v": "Liga com «logo», «portanto», «por isso»."
+    },
+    {
+      "f": "«Pois» antes do verbo",
+      "v": "Iniciando a oração, antes do verbo, é explicativo: «estudou, pois queria passar»."
+    },
+    {
+      "f": "«Pois» depois do verbo",
+      "v": "Deslocado para depois do verbo, entre vírgulas, tem valor conclusivo: «merece, pois, ser aprovado»."
+    },
+    {
+      "f": "Coordenação assindética",
+      "v": "Orações justapostas, sem conectivo: «chegou, viu, venceu»."
+    },
+    {
+      "f": "Subordinada substantiva subjetiva",
+      "v": "Funciona como sujeito: «é necessário que todos participem»."
+    },
+    {
+      "f": "Subordinada substantiva objetiva direta",
+      "v": "Completa verbo transitivo direto: «afirmou que a proposta seria aprovada»."
+    },
+    {
+      "f": "Adjetiva restritiva",
+      "v": "Sem vírgula; limita o antecedente: «os alunos que estudam passam»."
+    },
+    {
+      "f": "Adjetiva explicativa",
+      "v": "Entre vírgulas; acrescenta informação: «o professor, que é dedicado, explicou»."
+    },
+    {
+      "f": "«Cujo»",
+      "v": "Concorda com o substantivo seguinte, e não com o antecedente: «cidade cujas ruas»."
+    },
+    {
+      "f": "Adverbial condicional",
+      "v": "Conectivos se, caso, desde que: exprime a condição."
+    },
+    {
+      "f": "Adverbial concessiva",
+      "v": "Conectivos embora, ainda que, mesmo que: exprime concessão."
+    },
+    {
+      "f": "Oração reduzida",
+      "v": "Verbo no infinitivo, gerúndio ou particípio, sem conectivo: «ao chegar em casa»."
+    },
+    {
+      "f": "«Que» relativo",
+      "v": "Substitui um antecedente e pode ser trocado por «o qual»: «o livro que comprei»."
+    },
+    {
+      "f": "«Que» integrante",
+      "v": "Introduz oração que completa um verbo: «espero que ele chegue»."
+    },
+    {
+      "f": "«Se» apassivador",
+      "v": "Com verbo transitivo direto e sujeito: «vendem-se casas»."
+    },
+    {
+      "f": "«Se» de indeterminação",
+      "v": "Com verbo sem sujeito identificado: «precisa-se de ajuda»."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que classifica corretamente a palavra «cedo» na frase «O aluno chegou muito cedo ao colégio».",
+      "alternativas": [
+        "A) advérbio",
+        "B) adjetivo",
+        "C) substantivo",
+        "D) numeral",
+        "E) preposição"
+      ],
+      "gabarito": "A",
+      "comentario": "«Cedo» modifica o verbo «chegou», indicando tempo, e é invariável, o que caracteriza advérbio. Como adjetivo, ela concordaria com um substantivo, e as demais classes não se aplicam ao termo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a palavra «rápido» é advérbio.",
+      "alternativas": [
+        "A) O rápido trem chegou à estação.",
+        "B) Ele falou rápido demais para ser entendido.",
+        "C) O exame foi rápido e preciso.",
+        "D) Fizemos um rápido exame de rotina.",
+        "E) Ela é rápida no raciocínio."
+      ],
+      "gabarito": "B",
+      "comentario": "Em «falou rápido», a palavra modifica o verbo, e por isso é advérbio. Nas demais alternativas, ela modifica um substantivo (trem, exame) ou concorda com um substantivo, sendo adjetivo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que o sujeito é indeterminado.",
+      "alternativas": [
+        "A) Chegaram as encomendas ao depósito.",
+        "B) Vendem-se casas no bairro.",
+        "C) Precisa-se de funcionários para o turno da noite.",
+        "D) Faz muito frio nesta cidade.",
+        "E) Choveu durante toda a tarde."
+      ],
+      "gabarito": "C",
+      "comentario": "Em «precisa-se de funcionários», o verbo é transitivo indireto com o «se» de indeterminação, e o agente não é identificado. Em «vendem-se casas» e «chegaram as encomendas» há sujeito expresso, e em «faz» e «choveu» há oração sem sujeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a oração não tem sujeito.",
+      "alternativas": [
+        "A) Os acidentes ocorreram na rodovia.",
+        "B) O motorista dirigia com cuidado.",
+        "C) Os alunos estudavam juntos.",
+        "D) Faz muitos anos da última eleição municipal.",
+        "E) Precisa-se de ajuda no almoxarifado."
+      ],
+      "gabarito": "D",
+      "comentario": "O verbo «fazer», indicando tempo decorrido, é impessoal, e a oração não tem sujeito. As demais têm sujeito expresso (acidentes, motorista, alunos), ou, em E, um sujeito indeterminado pelo «se», que não é oração sem sujeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Os alunos ficaram cansados após a prova.» Assinale a opção que classifica corretamente o predicado.",
+      "alternativas": [
+        "A) verbal, com objeto direto",
+        "B) verbo-nominal, com predicativo do objeto",
+        "C) verbal, com adjunto adverbial",
+        "D) nominal, sem predicativo do sujeito",
+        "E) nominal, com predicativo do sujeito"
+      ],
+      "gabarito": "E",
+      "comentario": "«Ficar» é verbo de ligação, e «cansados» é predicativo do sujeito. Por isso, o predicado é nominal. «Após a prova» é adjunto adverbial, e não objeto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Os pais confiam nos filhos.» Assinale a opção que classifica corretamente o termo «nos filhos».",
+      "alternativas": [
+        "A) objeto indireto",
+        "B) objeto direto",
+        "C) complemento nominal",
+        "D) adjunto adverbial",
+        "E) predicativo do sujeito"
+      ],
+      "gabarito": "A",
+      "comentario": "«Confiar» é verbo transitivo indireto, e pede a preposição «em». Por isso, «nos filhos» (em + os) é objeto indireto, e não objeto direto, pois a preposição é exigida pelo verbo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Encontrei o amigo na praça.» Assinale a opção que classifica corretamente o termo «o amigo».",
+      "alternativas": [
+        "A) predicativo do objeto",
+        "B) objeto direto",
+        "C) objeto indireto",
+        "D) complemento nominal",
+        "E) adjunto adverbial"
+      ],
+      "gabarito": "B",
+      "comentario": "«Encontrar» é verbo transitivo direto, e o termo «o amigo» é completado sem preposição. Pode ser substituído pelo pronome «o», o que confirma a classificação de objeto direto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta agente da passiva.",
+      "alternativas": [
+        "A) Ele tem orgulho do filho.",
+        "B) A carta de Maria chegou ontem.",
+        "C) A obra foi concluída pelos engenheiros.",
+        "D) Chegou de madrugada.",
+        "E) O livro do professor está pronto."
+      ],
+      "gabarito": "C",
+      "comentario": "Em voz passiva, o agente é introduzido pela preposição «por», como em «pelos engenheiros». A alternativa A é complemento nominal, B e E são adjuntos adnominais, e D é adjunto adverbial de tempo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta adjunto adnominal.",
+      "alternativas": [
+        "A) Ele chegou cedo.",
+        "B) Estudou durante a noite.",
+        "C) Caminhou com cuidado.",
+        "D) Comprou um carro de luxo.",
+        "E) Viajou no mês passado."
+      ],
+      "gabarito": "D",
+      "comentario": "«De luxo» modifica o substantivo «carro», e por isso é adjunto adnominal, mesmo com preposição. As demais alternativas trazem adjuntos adverbiais, que modificam o verbo e expressam tempo, modo ou circunstância."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta aposto.",
+      "alternativas": [
+        "A) Maria, venha aqui.",
+        "B) Ele trouxe o livro de história.",
+        "C) Os alunos estudaram para a prova.",
+        "D) Chegou cansado ao escritório.",
+        "E) O cronista, um homem de muitas leituras, escreveu a crônica."
+      ],
+      "gabarito": "E",
+      "comentario": "«Um homem de muitas leituras» explica o termo «o cronista» e vem isolado por vírgulas, o que caracteriza aposto. Em A há vocativo, que chama o interlocutor; em B, adjunto adnominal; em C, sujeito; e em D, predicativo do sujeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Estudou muito, pois queria passar no concurso.» Assinale a opção que classifica corretamente a oração introduzida por «pois».",
+      "alternativas": [
+        "A) coordenada explicativa",
+        "B) coordenada conclusiva",
+        "C) subordinada causal",
+        "D) coordenada adversativa",
+        "E) subordinada final"
+      ],
+      "gabarito": "A",
+      "comentario": "«Pois» iniciando a oração, antes do verbo («pois queria»), introduz uma justificativa, e a oração é coordenada explicativa. Se o «pois» estivesse deslocado para depois do verbo, entre vírgulas, expressaria conclusão e a classificação seria conclusiva. A oração não é subordinada, pois não exerce função de termo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta período composto por coordenação conclusiva.",
+      "alternativas": [
+        "A) Estudou, mas não passou.",
+        "B) O sinal fechou, portanto paramos o carro.",
+        "C) Estudou, e passou.",
+        "D) Ou estuda, ou trabalha.",
+        "E) Não estudou nem fez a prova."
+      ],
+      "gabarito": "B",
+      "comentario": "«Portanto» expressa conclusão, e liga duas orações independentes, o que caracteriza coordenação conclusiva. As demais alternativas são adversativa (A), aditiva (C e E) e alternativa (D)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta oração coordenada alternativa.",
+      "alternativas": [
+        "A) Ele estuda e trabalha.",
+        "B) Ele estuda, mas trabalha.",
+        "C) Ou estuda, ou trabalha.",
+        "D) Ele estudou, portanto passou.",
+        "E) Ele estuda, mas não trabalha."
+      ],
+      "gabarito": "C",
+      "comentario": "«Ou... ou» expressa alternância entre duas possibilidades, o que caracteriza a coordenação alternativa. A alternativa A é aditiva, B e E são adversativas e D é conclusiva."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Ele afirmou que a proposta seria aprovada.» Assinale a opção que classifica corretamente a oração «que a proposta seria aprovada».",
+      "alternativas": [
+        "A) subordinada substantiva objetiva direta",
+        "B) subordinada adjetiva restritiva",
+        "C) subordinada adverbial causal",
+        "D) coordenada aditiva",
+        "E) subordinada substantiva subjetiva"
+      ],
+      "gabarito": "A",
+      "comentario": "A oração completa o verbo transitivo direto «afirmou», respondendo à pergunta «afirmou o quê?», e exerce função de objeto direto. Não é subjetiva, pois não funciona como sujeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «É necessário que todos participem.» Assinale a opção que classifica corretamente a oração «que todos participem».",
+      "alternativas": [
+        "A) objetiva direta",
+        "B) subjetiva",
+        "C) predicativa",
+        "D) apositiva",
+        "E) adjetiva"
+      ],
+      "gabarito": "B",
+      "comentario": "A oração exerce a função de sujeito do verbo «é necessário», o que caracteriza a subordinada substantiva subjetiva. A alternativa A confundiria a oração com complemento verbal, e C, D e E não se aplicam à função dela."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta oração adjetiva explicativa.",
+      "alternativas": [
+        "A) Os alunos que estudaram foram aprovados.",
+        "B) O livro que comprei é antigo.",
+        "C) O professor, que é muito dedicado, explicou a matéria.",
+        "D) A casa onde moro é grande.",
+        "E) Os funcionários que faltaram receberão advertência."
+      ],
+      "gabarito": "C",
+      "comentario": "A oração entre vírgulas acrescenta informação sobre «o professor», sem limitá-lo, o que caracteriza a explicativa. As demais são restritivas, pois não vêm separadas por vírgula e limitam o antecedente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que o pronome «cujo» está empregado corretamente.",
+      "alternativas": [
+        "A) A cidade cujas ruas foram asfaltadas recebeu verbas.",
+        "B) A cidade cujo ruas foram asfaltadas recebeu verbas.",
+        "C) A cidade cuja ruas foram asfaltadas recebeu verbas.",
+        "D) A cidade cujos ruas foram asfaltadas recebeu verbas.",
+        "E) A cidade cujo as ruas foram asfaltadas recebeu verbas."
+      ],
+      "gabarito": "A",
+      "comentario": "«Cujo» concorda em gênero e número com o substantivo que vem logo depois, «ruas», e não com o antecedente «cidade». Por isso, a forma correta é «cujas». As demais alternativas desobedecem a essa concordância, ou usam artigo depois de «cujo»."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que a palavra «que» é pronome relativo.",
+      "alternativas": [
+        "A) Espero que ele chegue cedo.",
+        "B) Que dia bonito!",
+        "C) É que ele chegou tarde.",
+        "D) O livro que comprei era caro.",
+        "E) Ele estava tão cansado que dormiu."
+      ],
+      "gabarito": "D",
+      "comentario": "Em «o livro que comprei», o «que» substitui «livro», e pode ser trocado por «o qual», o que caracteriza relativo. Em A, é conjunção integrante; em B, é interjeição; em C, partícula de realce; e em E, conjunção consecutiva."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção em que o «se» é partícula apassivadora.",
+      "alternativas": [
+        "A) Ele se machucou no treino.",
+        "B) Não sei se ele vem.",
+        "C) Se chover, o jogo será adiado.",
+        "D) Vendem-se casas no bairro.",
+        "E) Precisa-se de auxiliares."
+      ],
+      "gabarito": "D",
+      "comentario": "Com verbo transitivo direto e sujeito expresso («casas»), o «se» é partícula apassivadora. Em A, é pronome reflexivo; em B, conjunção integrante; em C, conjunção condicional; e em E, índice de indeterminação, pois não há sujeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Leia o trecho. «Ao chegar em casa, ele tomou banho.» Assinale a opção que classifica corretamente a oração reduzida «Ao chegar em casa».",
+      "alternativas": [
+        "A) coordenada adversativa reduzida",
+        "B) subordinada substantiva reduzida de gerúndio",
+        "C) subordinada adjetiva reduzida de particípio",
+        "D) subordinada adverbial causal reduzida de gerúndio",
+        "E) subordinada adverbial temporal reduzida de infinitivo"
+      ],
+      "gabarito": "E",
+      "comentario": "A oração tem verbo no infinitivo, «chegar», sem conectivo, e indica o momento em que a ação principal ocorre, o que caracteriza subordinada adverbial temporal reduzida de infinitivo. Não é coordenada, pois depende da principal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta período composto por coordenação assindética.",
+      "alternativas": [
+        "A) Estudou, e passou.",
+        "B) Chegou, viu, venceu.",
+        "C) Estudou, mas não passou.",
+        "D) Estudou, portanto passou.",
+        "E) Estudou ou trabalhou."
+      ],
+      "gabarito": "B",
+      "comentario": "A coordenação assindética ocorre quando as orações são justapostas, sem conectivo, como em «chegou, viu, venceu». As demais alternativas trazem conectivos, e E também é período composto, mas por coordenação alternativa («ou»), e não assindética."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta oração subordinada adverbial condicional.",
+      "alternativas": [
+        "A) Ele estudou porque queria passar.",
+        "B) Ele saiu embora chovesse.",
+        "C) Ele chegou quando o sol nasceu.",
+        "D) Ele foi para que aprendesse.",
+        "E) Ele sairá se a chuva parar."
+      ],
+      "gabarito": "E",
+      "comentario": "A conjunção «se» introduz condição para a saída, o que caracteriza a adverbial condicional. As demais alternativas são causal (A), concessiva (B), temporal (C) e final (D), todas com conectivos de outras relações."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

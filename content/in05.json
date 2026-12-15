@@ -1,0 +1,295 @@
+{
+  "id": "in05",
+  "titulo": "Segurança da informação",
+  "resumo": [
+    {
+      "titulo": "A. Pilares da segurança da informação",
+      "texto": [
+        "A segurança da informação protege três propriedades básicas: **confidencialidade** (a informação só é vista por quem tem autorização), **integridade** (a informação não é alterada sem autorização) e **disponibilidade** (a informação está acessível quando necessária). Costuma-se acrescentar a **autenticidade** (saber quem é o autor) e o **não repúdio** (o autor não pode negar o que fez).",
+        "As normas ABNT NBR ISO/IEC 27001 e 27002 são as referências mais citadas para o tema. Em prova, cada ataque costuma afetar um pilar específico, e a questão quer que você identifique qual."
+      ],
+      "itens": [
+        "Garantir que só pessoas autorizadas leiam a informação é [[confidencialidade]].",
+        "Garantir que o conteúdo não foi alterado é [[integridade]].",
+        "Garantir que o serviço esteja acessível quando necessário é [[disponibilidade]].",
+        "Saber com certeza quem produziu a mensagem é [[autenticidade]]."
+      ],
+      "exemplo": "Um atacante derruba um site com excesso de requisições. Pilar afetado: disponibilidade. Se ele apenas lê dados sem permissão, afeta a confidencialidade.",
+      "atencao": "Não confunda os pilares: alterar dados afeta a integridade, mesmo que ninguém os tenha lido."
+    },
+    {
+      "titulo": "B. Malware: tipos e comportamento",
+      "texto": [
+        "**Malware** é qualquer programa criado para causar dano ou obter acesso indevido. O **vírus** precisa de um hospedeiro (um arquivo ou programa) e depende de execução para se espalhar. O **worm** se replica sozinho pela rede, sem hospedeiro e sem ação do usuário. O **trojan** (cavalo de Troia) se disfarça de programa legítimo, mas não se replica por conta própria.",
+        "O **ransomware** criptografa os arquivos da vítima e cobra resgate. O **spyware** coleta informações sem consentimento. O **keylogger** registra o que é digitado. O **rootkit** se oculta e mantém acesso privilegiado. A **botnet** é uma rede de máquinas infectadas controladas remotamente, usada em ataques coordenados. O **adware** exibe propaganda, e nem sempre é considerado malicioso."
+      ],
+      "itens": [
+        "Vírus: depende de [[hospedeiro]] e de execução para se propagar.",
+        "Worm: se propaga pela rede [[sem hospedeiro]] e sem ação do usuário.",
+        "Trojan: aparenta ser [[legítimo]] e não se replica por si só.",
+        "Ransomware: criptografa dados e exige [[resgate]] para liberar o acesso."
+      ],
+      "exemplo": "Um e-mail com anexo falso instala um programa que criptografa os arquivos da pasta Documentos e exige pagamento. O malware é ransomware; o anexo que se passa por nota fiscal é um trojan.",
+      "atencao": "Todo worm é malware, mas nem todo malware é vírus. Afirmar que 'todo malware é vírus' está errado."
+    },
+    {
+      "titulo": "C. Antivírus, firewall e proteção da rede",
+      "texto": [
+        "O **antivírus** detecta e remove malware por meio de assinaturas (padrões conhecidos) e de análise de comportamento (heurística). Ele não oferece garantia absoluta: ameaças novas, sem assinatura conhecida, podem passar, e são chamadas de ataques de dia zero.",
+        "O **firewall** controla o tráfego de rede por meio de regras, como endereços de origem e destino, portas e protocolos. Ele bloqueia ou libera conexões, mas não remove um vírus já presente em um arquivo do computador. Por isso, antivírus e firewall são complementares, e não substitutos um do outro."
+      ],
+      "itens": [
+        "O antivírus detecta malware por [[assinaturas]] e por análise de comportamento.",
+        "O firewall filtra o tráfego de rede segundo [[regras]].",
+        "Ataque sem assinatura conhecida, ainda não catalogado, é chamado de [[dia zero]].",
+        "Firewall não impede o usuário de digitar a senha em um site falso."
+      ],
+      "exemplo": "Um firewall bloqueia uma conexão suspeita de saída para uma porta não autorizada. Se o usuário abre um anexo infectado, o firewall não impede a execução; isso cabe ao antivírus e à conscientização.",
+      "atencao": "Afirmar que o antivírus garante proteção de 100% contra qualquer malware é erro clássico de prova."
+    },
+    {
+      "titulo": "D. Criptografia simétrica",
+      "texto": [
+        "Na **criptografia simétrica**, a mesma chave é usada para cifrar e para decifrar a mensagem. É um método rápido, adequado para grandes volumes de dados. Exemplos citados com frequência são o AES e o 3DES.",
+        "A principal dificuldade é a **distribuição segura da chave**: as partes precisam compartilhar a chave por um canal seguro, e cada par de usuários exige uma chave própria para manter o sigilo entre si."
+      ],
+      "itens": [
+        "Na simétrica, a mesma chave serve para [[cifrar e decifrar]].",
+        "Exemplo de algoritmo simétrico: [[AES]].",
+        "O principal desafio da simétrica é a [[distribuição da chave]].",
+        "A criptografia simétrica é, em geral, mais rápida que a assimétrica."
+      ],
+      "exemplo": "Duas pessoas usam a mesma senha-chave para cifrar e decifrar seus arquivos. Se a chave for interceptada na troca, todo o sigilo se perde.",
+      "atencao": "Não confunda simétrica com assimétrica. Na simétrica não há par de chaves, e sim uma única chave compartilhada."
+    },
+    {
+      "titulo": "E. Criptografia assimétrica",
+      "texto": [
+        "Na **criptografia assimétrica**, cada usuário tem um par de chaves: a **pública**, que pode ser divulgada, e a **privada**, que deve ficar sob sigilo do titular. O que é cifrado com uma chave só pode ser decifrado pela outra. Exemplos citados com frequência são o RSA e o ECC.",
+        "Para **confidencialidade**, o remetente cifra com a chave pública do destinatário, e só ele decifra com sua chave privada. Para **assinatura digital**, o emissor assina com a sua chave privada, e qualquer pessoa verifica com a chave pública dele. A assimétrica é mais lenta, e por isso costuma ser usada para trocar chaves simétricas e para assinar."
+      ],
+      "itens": [
+        "Para confidencialidade, cifra-se com a chave [[pública do destinatário]].",
+        "Para assinar, usa-se a chave [[privada do emissor]].",
+        "Para verificar uma assinatura, usa-se a chave [[pública do emissor]].",
+        "A assimétrica é, em geral, [[mais lenta]] que a simétrica."
+      ],
+      "exemplo": "Bruno quer enviar um documento sigiloso a Ana. Ele cifra com a chave pública de Ana, e só ela decifra com sua chave privada. Se Bruno quiser assinar o documento, usa a própria chave privada, e Ana verifica com a chave pública dele.",
+      "atencao": "Cebraspe cobra a inversão: para assinar, usa-se a chave privada do emissor, e para verificar, a pública. Dizer que se assina com a pública está errado."
+    },
+    {
+      "titulo": "F. Função hash, certificado e assinatura digital",
+      "texto": [
+        "A **função hash** gera um resumo de tamanho fixo a partir de um conteúdo de qualquer tamanho. Uma pequena alteração no conteúdo muda o resumo de forma significativa. A função hash não é reversível e serve para verificar a **integridade**; ela não cifra o conteúdo, por si só.",
+        "O **certificado digital** vincula uma chave pública à identidade de seu titular e é emitido por uma Autoridade Certificadora. No Brasil, a estrutura oficial é a **ICP-Brasil**, e os certificados mais comuns são o **A1** (armazenado em software, com validade de até 1 ano) e o **A3** (armazenado em hardware, como token ou cartão, com validade maior, que pode chegar a 5 anos conforme a política do certificado; confira a vigente)."
+      ],
+      "itens": [
+        "Função hash serve principalmente para verificar a [[integridade]].",
+        "O certificado digital vincula uma chave pública ao seu [[titular]].",
+        "O certificado A1 é armazenado em [[software]]; o A3, em hardware.",
+        "A ICP-Brasil é a estrutura [[oficial]] de certificação digital no Brasil."
+      ],
+      "exemplo": "Um contrato é assinado digitalmente com certificado A3 em token. Quem recebe verifica a assinatura com a chave pública do signatário, e o resumo hash confirma que o texto não foi alterado depois.",
+      "atencao": "Hash não é criptografia de sigilo: não se 'decifra' um hash. Para sigilo, use cifra."
+    },
+    {
+      "titulo": "G. Phishing e engenharia social",
+      "texto": [
+        "**Engenharia social** é a manipulação de pessoas para obter informações ou acessos. O **phishing** usa mensagens ou sites falsos que imitam uma instituição confiável para capturar senhas e dados. Existem variações: o **spear phishing** é direcionado a uma pessoa ou organização específica; o **smishing** usa SMS; e o **vishing** usa ligações telefônicas.",
+        "O **pharming** é diferente: redireciona o usuário a um site falso mesmo quando ele digita o endereço correto, por meio de manipulação do DNS ou de arquivos do sistema. Por isso, conferir o endereço não basta sempre."
+      ],
+      "itens": [
+        "Mensagem falsa que imita uma instituição para roubar dados é [[phishing]].",
+        "Golpe por SMS é [[smishing]]; golpe por ligação telefônica é [[vishing]].",
+        "No pharming, o usuário é redirecionado mesmo digitando o [[endereço correto]].",
+        "Autenticação de dois fatores reduz o dano de senha roubada."
+      ],
+      "exemplo": "Um SMS informa falsamente que a conta será bloqueada e traz um link. O golpe é smishing. Se a pessoa digita o endereço do banco e cai em página falsa, o caso sugere pharming.",
+      "atencao": "Phishing e pharming são diferentes: o primeiro depende de o usuário clicar; o segundo redireciona a navegação."
+    },
+    {
+      "titulo": "H. Backup: tipos e restauração",
+      "texto": [
+        "O **backup completo** copia todos os dados a cada execução. A restauração é a mais simples, pois basta uma cópia, mas o espaço e o tempo de cópia são maiores.",
+        "O **backup incremental** copia apenas o que mudou desde o último backup de qualquer tipo. Ocupa pouco espaço, mas a restauração exige o último completo e todos os incrementais posteriores. O **backup diferencial** copia o que mudou desde o último completo; a restauração exige o completo e apenas o último diferencial. A regra **3-2-1** recomenda três cópias, em dois tipos de mídia, com uma delas fora do local principal."
+      ],
+      "itens": [
+        "Backup incremental copia o que mudou desde o [[último backup de qualquer tipo]].",
+        "Backup diferencial copia o que mudou desde o [[último backup completo]].",
+        "Para restaurar um diferencial, é preciso o completo e o [[último diferencial]].",
+        "Regra 3-2-1: [[3 cópias, 2 mídias, 1 fora do local]]."
+      ],
+      "exemplo": "Domingo: backup completo. Segunda: incremental. Terça: incremental. Para restaurar na quarta, é preciso o completo de domingo e os incrementais de segunda e terça. Com diferencial na terça, bastaria o completo e o diferencial da terça.",
+      "atencao": "Não confunda incremental com diferencial: o primeiro compara com o último backup qualquer, o segundo com o último completo."
+    },
+    {
+      "titulo": "I. Computação em nuvem",
+      "texto": [
+        "A computação em nuvem oferece recursos de TI pela internet sob demanda. Os modelos de serviço são: **IaaS** (infraestrutura, como máquinas virtuais e armazenamento, em que o cliente gerencia o sistema operacional), **PaaS** (plataforma para desenvolver e implantar aplicações) e **SaaS** (software pronto, acessado pelo navegador, como e-mail web).",
+        "Quanto à implantação, a nuvem pode ser **pública** (oferecida a qualquer cliente), **privada** (de uso exclusivo de uma organização), **comunitária** (compartilhada por organizações com interesses comuns) ou **híbrida** (combinação das anteriores). A segurança é de responsabilidade compartilhada entre o provedor e o cliente, e quanto mais gerenciado o serviço, menos o cliente controla."
+      ],
+      "itens": [
+        "SaaS: software [[pronto]] acessado pela internet.",
+        "IaaS: o cliente gerencia o [[sistema operacional]] das máquinas virtuais.",
+        "Nuvem de uso exclusivo de uma organização é [[privada]].",
+        "A segurança na nuvem é de responsabilidade [[compartilhada]] entre provedor e cliente."
+      ],
+      "exemplo": "Uma empresa contrata máquinas virtuais e instala seu próprio sistema operacional: modelo IaaS. Já o uso de um webmail é SaaS.",
+      "atencao": "Não é porque os dados estão na nuvem que a responsabilidade pela segurança sai do cliente. Ela é compartilhada."
+    },
+    {
+      "titulo": "J. Deep web e dark web",
+      "texto": [
+        "A **deep web** é a parte da internet não indexada pelos mecanismos de busca comuns, como conteúdo de webmail, intranets e áreas protegidas por login. Quase todo o seu conteúdo é legítimo e cotidiano.",
+        "A **dark web** é um subconjunto da deep web, acessado por redes específicas que exigem software próprio, como o navegador Tor, e que oferecem anonimato. Ela pode abrigar atividades ilegais, mas não se resume a elas, e sua existência não torna toda a deep web ilegal."
+      ],
+      "itens": [
+        "A dark web é um [[subconjunto]] da deep web.",
+        "A deep web inclui conteúdo protegido por [[login]], como webmail e intranets.",
+        "A dark web exige software específico, como o [[Tor]].",
+        "Deep web não é sinônimo de dark web, e conteúdo na deep web é, em regra, legítimo."
+      ],
+      "exemplo": "O webmail do usuário fica na deep web, pois não é indexado por buscadores e exige senha. Um site acessado apenas pelo Tor, com anonimato, está na dark web.",
+      "atencao": "Afirmar que deep web e dark web são a mesma coisa, ou que a deep web é ilegal, são erros típicos de prova."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Tipos de malware",
+      "cor": "vermelho",
+      "linhas": ["Vírus: precisa de hospedeiro e de execução", "Worm: se replica sozinho pela rede", "Trojan: se disfarça de programa legítimo, não se replica", "Ransomware: criptografa e cobra resgate", "Spyware e keylogger: coletam informações e teclas digitadas"],
+      "caiEmProva": "Worm não precisa de hospedeiro; vírus precisa. Essa distinção é cobrada em quase toda prova."
+    },
+    {
+      "titulo": "Criptografia simétrica x assimétrica",
+      "cor": "azul",
+      "linhas": ["Simétrica: uma chave, cifra e decifra", "Simétrica: rápida; desafio é a distribuição da chave", "Assimétrica: par pública e privada", "Assimétrica: mais lenta; usada para trocar chaves e assinar", "Exemplos simétricos: AES e 3DES; assimétricos: RSA e ECC"],
+      "caiEmProva": "Quem cifra e quem decifra depende da chave; a troca de chave simétrica usa a assimétrica."
+    },
+    {
+      "titulo": "Quem usa qual chave",
+      "cor": "verde",
+      "linhas": ["Sigilo: cifra com a pública do destinatário", "Sigilo: decifra com a privada do destinatário", "Assinatura: assina com a privada do emissor", "Assinatura: verifica com a pública do emissor", "Hash: verifica integridade, não cifra"],
+      "caiEmProva": "A inversão de chave pública e privada é a pegadinha mais frequente da área."
+    },
+    {
+      "titulo": "Certificado digital ICP-Brasil",
+      "cor": "roxo",
+      "linhas": ["Emitido por Autoridade Certificadora da ICP-Brasil", "Vincula chave pública ao titular", "A1: armazenado em software, validade de até 1 ano", "A3: armazenado em token ou cartão, validade de até 5 anos", "Base da assinatura digital com validade jurídica"],
+      "caiEmProva": "Diferenciar A1 de A3 pelo local de armazenamento e pela validade."
+    },
+    {
+      "titulo": "Golpes de engenharia social",
+      "cor": "laranja",
+      "linhas": ["Phishing: mensagem ou site falso", "Spear phishing: alvo específico", "Smishing: golpe por SMS", "Vishing: golpe por voz (ligação)", "Pharming: redirecionamento mesmo com endereço correto"],
+      "caiEmProva": "Pharming não depende de clique em link; phishing depende da ação do usuário."
+    },
+    {
+      "titulo": "Tipos de backup",
+      "cor": "verde",
+      "linhas": ["Completo: copia tudo; restauração de uma cópia", "Incremental: muda desde o último backup qualquer", "Incremental: restauração exige o completo e todos os incrementais", "Diferencial: muda desde o último completo", "Diferencial: restauração exige completo e último diferencial"],
+      "caiEmProva": "Restauração de incremental é a mais trabalhosa; a pegadinha é a referência de comparação."
+    },
+    {
+      "titulo": "Modelos de serviço em nuvem",
+      "cor": "azul",
+      "linhas": ["IaaS: infraestrutura (máquinas virtuais)", "PaaS: plataforma para desenvolver e implantar", "SaaS: software pronto acessado pelo navegador", "Cliente controla mais em IaaS e menos em SaaS"],
+      "caiEmProva": "Quem gerencia o sistema operacional define o modelo: IaaS ou PaaS, e não SaaS."
+    },
+    {
+      "titulo": "Pilares da segurança",
+      "cor": "roxo",
+      "linhas": ["Confidencialidade: só autorizados acessam", "Integridade: sem alteração indevida", "Disponibilidade: acesso quando necessário", "Autenticidade: autor verificado", "Não repúdio: autor não pode negar o ato"],
+      "caiEmProva": "Associar cada ataque ao pilar afetado: derrubar serviço afeta a disponibilidade."
+    },
+    {
+      "titulo": "Deep web x dark web",
+      "cor": "vermelho",
+      "linhas": ["Deep web: não indexada por buscadores comuns", "Deep web: webmail, intranet, áreas com login", "Dark web: subconjunto da deep web", "Dark web: acesso com software específico, como o Tor", "Não são sinônimos; deep web é, em regra, legítima"],
+      "caiEmProva": "A dark web é parte da deep web, e não o contrário."
+    }
+  ],
+  "prova": [
+    {"ponto": "Pilares: confidencialidade, integridade, disponibilidade", "banca": "Cebraspe", "como": "Identificar o pilar afetado por um ataque. Pegadinha: confundir alteração de dados (integridade) com leitura não autorizada (confidencialidade)."},
+    {"ponto": "Vírus x worm x trojan", "banca": "Cebraspe", "como": "Afirmativa sobre hospedeiro, replicação e disfarce. Pegadinha: dizer que todo worm precisa de hospedeiro ou que o trojan se replica sozinho."},
+    {"ponto": "Ransomware, spyware e keylogger", "banca": "Cebraspe", "como": "Classificar o malware pelo dano causado. Pegadinha: confundir ransomware (resgate) com spyware (coleta de dados)."},
+    {"ponto": "Antivírus: limites da proteção", "banca": "Cebraspe", "como": "Afirmativa com palavra absoluta, como 'garante' ou 'impede todos'. Pegadinha: ataques de dia zero não têm assinatura conhecida."},
+    {"ponto": "Firewall: função e limites", "banca": "Cebraspe", "como": "Filtragem de tráfego por regras. Pegadinha: dizer que o firewall remove vírus de arquivos ou impede phishing executado pelo usuário."},
+    {"ponto": "Criptografia simétrica", "banca": "Cebraspe", "como": "Mesma chave para cifrar e decifrar. Pegadinha: afirmar que há par de chaves ou que a distribuição da chave é trivial."},
+    {"ponto": "Criptografia assimétrica: sigilo", "banca": "Cebraspe", "como": "Cifrar com a chave pública do destinatário. Pegadinha: usar a chave privada do remetente para cifrar a mensagem sigilosa."},
+    {"ponto": "Assinatura digital: verificação", "banca": "Cebraspe", "como": "Assina com a privada do emissor e verifica com a pública. Pegadinha: inverter as chaves."},
+    {"ponto": "Função hash e integridade", "banca": "Cebraspe", "como": "Hash gera resumo de tamanho fixo e não é reversível. Pegadinha: dizer que o hash serve para cifrar ou decifrar o conteúdo."},
+    {"ponto": "Certificado digital ICP-Brasil: A1 e A3", "banca": "Cebraspe", "como": "Diferenciar A1 (software, até 1 ano) de A3 (token ou cartão, até 5 anos). Pegadinha: trocar o local de armazenamento ou a validade."},
+    {"ponto": "Phishing, smishing, vishing e pharming", "banca": "Cebraspe", "como": "Classificar o golpe pelo meio usado. Pegadinha: confundir pharming, que redireciona mesmo com o endereço correto, com phishing."},
+    {"ponto": "Backup incremental x diferencial", "banca": "Cebraspe", "como": "Qual referência é usada e o que é necessário para restaurar. Pegadinha: exigir apenas o último diferencial para restaurar um incremental."},
+    {"ponto": "Modelos IaaS, PaaS e SaaS", "banca": "Cebraspe", "como": "Quem gerencia o quê na nuvem. Pegadinha: tratar SaaS como infraestrutura."},
+    {"ponto": "Modelos de implantação da nuvem", "banca": "Cebraspe", "como": "Pública, privada, comunitária e híbrida. Pegadinha: confundir privada (uso exclusivo) com comunitária."},
+    {"ponto": "Responsabilidade compartilhada na nuvem", "banca": "Cebraspe", "como": "Afirmar que o provedor responde por toda a segurança. Pegadinha: a responsabilidade é compartilhada."},
+    {"ponto": "Deep web x dark web", "banca": "Cebraspe", "como": "Dark web é subconjunto da deep web e exige software específico. Pegadinha: tratar as duas como sinônimos ou a deep web como ilegal."}
+  ],
+  "flash": [
+    {"f": "Qual pilar garante que a informação só é lida por autorizados?", "v": "Confidencialidade."},
+    {"f": "Qual pilar garante que a informação não foi alterada indevidamente?", "v": "Integridade."},
+    {"f": "Ataque que derruba um serviço por sobrecarga afeta qual pilar?", "v": "Disponibilidade."},
+    {"f": "Vírus precisa de quê para se propagar?", "v": "De um hospedeiro (arquivo ou programa) e de execução."},
+    {"f": "Worm se diferencia do vírus por quê?", "v": "Replica-se sozinho pela rede, sem hospedeiro e sem ação do usuário."},
+    {"f": "Trojan é um malware que faz o quê?", "v": "Disfarça-se de programa legítimo e não se replica por si só."},
+    {"f": "Ransomware faz o quê?", "v": "Criptografa os dados da vítima e exige resgate."},
+    {"f": "Rede de máquinas infectadas controladas remotamente se chama?", "v": "Botnet."},
+    {"f": "Antivírus detecta malware por quais métodos?", "v": "Assinaturas e análise de comportamento (heurística)."},
+    {"f": "Ataque sem assinatura conhecida é chamado de quê?", "v": "Ataque de dia zero."},
+    {"f": "Firewall controla o quê?", "v": "O tráfego de rede, por meio de regras."},
+    {"f": "Firewall remove vírus de arquivos locais?", "v": "Não; essa é função do antivírus."},
+    {"f": "Na criptografia simétrica, quantas chaves são usadas?", "v": "Uma, a mesma para cifrar e decifrar."},
+    {"f": "Principal desafio da criptografia simétrica?", "v": "A distribuição segura da chave."},
+    {"f": "Na assimétrica, quantas chaves cada usuário tem?", "v": "Um par: pública e privada."},
+    {"f": "Para cifrar uma mensagem sigilosa a Ana, qual chave se usa?", "v": "A chave pública de Ana."},
+    {"f": "Para assinar digitalmente um documento, qual chave se usa?", "v": "A chave privada do emissor."},
+    {"f": "Para verificar uma assinatura digital, qual chave se usa?", "v": "A chave pública do emissor."},
+    {"f": "A criptografia assimétrica é, em geral, mais rápida ou mais lenta que a simétrica?", "v": "Mais lenta."},
+    {"f": "Função hash serve para quê?", "v": "Gerar resumo de tamanho fixo para verificar integridade."},
+    {"f": "A função hash é reversível?", "v": "Não."},
+    {"f": "Certificado digital vincula o quê ao titular?", "v": "Uma chave pública."},
+    {"f": "Certificado A1 é armazenado em quê e com validade de quanto?", "v": "Software; validade de até 1 ano."},
+    {"f": "Certificado A3 é armazenado em quê e com validade de quanto?", "v": "Hardware (token ou cartão); validade de até 5 anos."},
+    {"f": "Golpe por SMS se chama?", "v": "Smishing."},
+    {"f": "Golpe por ligação telefônica se chama?", "v": "Vishing."},
+    {"f": "Redirecionamento a site falso mesmo com o endereço correto digitado se chama?", "v": "Pharming."},
+    {"f": "Backup incremental copia o quê?", "v": "O que mudou desde o último backup de qualquer tipo."},
+    {"f": "Backup diferencial copia o quê?", "v": "O que mudou desde o último backup completo."},
+    {"f": "Para restaurar um diferencial, quais backups são necessários?", "v": "O último completo e o último diferencial."},
+    {"f": "Regra 3-2-1 de backup?", "v": "3 cópias, em 2 tipos de mídia, com 1 cópia fora do local principal."},
+    {"f": "SaaS é o quê?", "v": "Software pronto, acessado pela internet (ex.: webmail)."},
+    {"f": "IaaS é o quê?", "v": "Infraestrutura virtual, em que o cliente gerencia o sistema operacional."},
+    {"f": "PaaS é o quê?", "v": "Plataforma para desenvolver e implantar aplicações."},
+    {"f": "Nuvem de uso exclusivo de uma organização é qual?", "v": "Privada."},
+    {"f": "Dark web é subconjunto de quê?", "v": "Da deep web."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um programa malicioso se propaga automaticamente pela rede, sem depender de arquivo hospedeiro e sem que o usuário precise executá-lo. Esse malware é classificado como:", "alternativas": ["A) worm", "B) vírus de arquivo", "C) cavalo de Troia", "D) keylogger", "E) adware"], "gabarito": "A", "comentario": "O worm se replica sozinho pela rede, sem hospedeiro e sem ação do usuário. O vírus depende de hospedeiro e de execução. O trojan não se replica por si. Keylogger registra teclas, e adware exibe propaganda."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um malware criptografa os arquivos de um usuário e exige pagamento para liberar o acesso. Esse malware é o:", "alternativas": ["A) spyware", "B) ransomware", "C) keylogger", "D) botnet", "E) backdoor"], "gabarito": "B", "comentario": "O ransomware criptografa os dados e cobra resgate. Spyware coleta informações, keylogger registra teclas, e botnet é uma rede de máquinas controladas remotamente."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta a respeito de proteção de computadores e redes.", "alternativas": ["A) Um antivírus garante proteção de 100% contra todos os malwares.", "B) Um firewall substitui o antivírus, pois detecta vírus em arquivos.", "C) Um firewall filtra o tráfego de rede por regras, mas não remove vírus já presentes em arquivos locais.", "D) Antivírus e firewall são a mesma tecnologia.", "E) O firewall impede o efeito de phishing quando o usuário digita a senha em site falso."], "gabarito": "C", "comentario": "O firewall controla o tráfego por regras, e o antivírus é que detecta e remove malware de arquivos. A alternativa A usa palavra absoluta sem fundamento. E afirma o que o firewall não faz."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Sobre criptografia simétrica, assinale a opção correta.", "alternativas": ["A) Usa um par de chaves, uma pública e outra privada.", "B) Dispensa qualquer troca de chave entre as partes.", "C) Não pode ser usada para garantir confidencialidade.", "D) Usa a mesma chave para cifrar e decifrar, e sua principal dificuldade é a distribuição segura da chave.", "E) É o método utilizado pelo RSA."], "gabarito": "D", "comentario": "Na simétrica há uma única chave, e o desafio é compartilhá-la com segurança. A alternativa A descreve a assimétrica. E confunde com o RSA, que é assimétrico."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Para verificar a assinatura digital de um documento, o destinatário utiliza:", "alternativas": ["A) a chave privada do próprio destinatário", "B) a chave privada do emissor", "C) a chave simétrica compartilhada", "D) a senha do e-mail do emissor", "E) a chave pública do emissor"], "gabarito": "E", "comentario": "O emissor assina com sua chave privada, e a verificação usa a chave pública correspondente. Usar a privada do próprio destinatário ou a senha do e-mail não tem relação com a verificação."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Bruno deseja enviar a Ana uma mensagem sigilosa usando criptografia assimétrica. Para isso, Bruno deve cifrar a mensagem com:", "alternativas": ["A) a chave pública de Ana", "B) a chave privada de Ana", "C) a chave privada de Bruno", "D) a chave pública de Bruno", "E) uma chave simétrica própria de Bruno"], "gabarito": "A", "comentario": "Para sigilo, cifra-se com a chave pública do destinatário, e só Ana decifra com sua chave privada. As demais alternativas usam chaves que não garantem o sigilo para Ana."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Sobre funções hash, assinale a opção correta.", "alternativas": ["A) Geram um resumo de tamanho variável, proporcional ao documento.", "B) Pequena alteração no documento altera de forma significativa o resumo gerado.", "C) São reversíveis, bastando a chave privada.", "D) São usadas para cifrar mensagens longas com a chave pública.", "E) Não podem ser usadas para verificar integridade."], "gabarito": "B", "comentario": "O hash tem tamanho fixo, não é reversível e serve para verificar integridade. Qualquer alteração no conteúdo muda o resumo. As demais alternativas descrevem usos que não correspondem ao hash."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Sobre certificados digitais no padrão ICP-Brasil, assinale a opção correta.", "alternativas": ["A) São emitidos diretamente pelo fabricante do navegador, sem autoridade certificadora.", "B) Têm validade permanente.", "C) São emitidos por Autoridade Certificadora integrante da ICP-Brasil e vinculam uma chave pública ao titular.", "D) Substituem a criptografia de dados.", "E) Existem apenas na modalidade A3."], "gabarito": "C", "comentario": "A emissão cabe a Autoridade Certificadora integrante da ICP-Brasil, e o certificado vincula a chave pública ao titular. A validade não é permanente, e existem modalidades A1 e A3."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um e-mail falso, que imita um banco e direciona a vítima a um site que captura suas credenciais, caracteriza:", "alternativas": ["A) ransomware", "B) botnet", "C) keylogger", "D) phishing", "E) rootkit"], "gabarito": "D", "comentario": "O phishing usa mensagem ou site falso para capturar dados. Ransomware criptografa arquivos, botnet é rede de máquinas controladas, keylogger registra teclas e rootkit oculta a presença do invasor."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um criminoso telefona para a vítima, passando-se por funcionário de banco, para obter sua senha. Esse golpe é denominado:", "alternativas": ["A) smishing", "B) pharming", "C) computação em nuvem", "D) backup", "E) vishing"], "gabarito": "E", "comentario": "O vishing é o golpe por voz, em ligação telefônica. Smishing usa SMS, e pharming redireciona a navegação. Nuvem e backup não são golpes."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma rotina de backup, um backup incremental copia:", "alternativas": ["A) apenas os arquivos alterados desde o último backup, de qualquer tipo", "B) todos os arquivos, a cada execução", "C) apenas os arquivos alterados desde o último backup completo, sem outros", "D) somente os arquivos do sistema operacional", "E) apenas os arquivos criptografados"], "gabarito": "A", "comentario": "O incremental compara com o último backup de qualquer tipo. A alternativa C descreve o diferencial. B descreve o completo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Para restaurar os dados de um backup diferencial, realizado após um backup completo, é necessário:", "alternativas": ["A) apenas o último backup incremental", "B) o último backup completo e o último backup diferencial", "C) todos os backups incrementais desde o início", "D) apenas o backup completo mais antigo", "E) nenhum outro backup, pois o diferencial é autossuficiente"], "gabarito": "B", "comentario": "O diferencial acumula tudo desde o último completo, por isso basta o completo e o último diferencial. A alternativa E ignora que o diferencial depende do completo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "A regra 3-2-1 de backup recomenda:", "alternativas": ["A) três backups completos, dois incrementais e um diferencial", "B) três cópias em nuvem, duas em HD e uma em pendrive", "C) três cópias dos dados, em dois tipos de mídia, com uma delas fora do local principal", "D) três senhas, duas chaves e um certificado", "E) três backups diários, dois semanais e um mensal"], "gabarito": "C", "comentario": "A regra 3-2-1 pede três cópias, duas mídias diferentes e uma cópia fora do local principal. As demais alternativas trocam ou inventam os critérios."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Na computação em nuvem, o modelo SaaS corresponde a:", "alternativas": ["A) infraestrutura virtual, em que o cliente gerencia o sistema operacional", "B) apenas uma plataforma de desenvolvimento", "C) hardware dedicado instalado no cliente", "D) software pronto, acessado pela internet, como um webmail", "E) um método de criptografia em nuvem"], "gabarito": "D", "comentario": "SaaS é software pronto, acessado pelo navegador. A alternativa A descreve IaaS, e a B descreve PaaS."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Uma nuvem de uso exclusivo de uma organização, administrada por ela ou por terceiros, é classificada como:", "alternativas": ["A) pública", "B) híbrida", "C) comunitária", "D) pessoal", "E) privada"], "gabarito": "E", "comentario": "A nuvem privada é de uso exclusivo de uma organização. A pública é oferecida a qualquer cliente, e a comunitária é compartilhada por organizações com interesses comuns."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Sobre deep web e dark web, assinale a opção correta.", "alternativas": ["A) A dark web é um subconjunto da deep web, acessado por redes que exigem software específico, como o Tor.", "B) A deep web é a mesma coisa que a dark web.", "C) A deep web é sempre ilegal.", "D) A dark web é indexada pelos buscadores tradicionais.", "E) Todo conteúdo da internet pertence à deep web."], "gabarito": "A", "comentario": "A dark web é subconjunto da deep web e exige software próprio, como o Tor. As demais alternativas tratam as duas como sinônimos ou atribuem a elas características que não têm."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "A propriedade da segurança da informação que garante que a informação só seja acessada por pessoas autorizadas é a:", "alternativas": ["A) integridade", "B) confidencialidade", "C) disponibilidade", "D) não repúdio", "E) acessibilidade"], "gabarito": "B", "comentario": "A confidencialidade restringe o acesso a quem está autorizado. A integridade trata de alterações, e a disponibilidade trata do acesso quando necessário."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "A propriedade da segurança da informação que garante que a informação não foi alterada de forma não autorizada é a:", "alternativas": ["A) confidencialidade", "B) disponibilidade", "C) integridade", "D) autonomia", "E) sigilo"], "gabarito": "C", "comentario": "A integridade garante que o conteúdo não foi alterado sem autorização. A confidencialidade e o sigilo tratam da leitura, e a disponibilidade trata do acesso."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um ataque que sobrecarrega um serviço com muitas requisições, tornando-o indisponível para os usuários legítimos, afeta principalmente a propriedade de:", "alternativas": ["A) confidencialidade", "B) integridade", "C) autenticidade", "D) disponibilidade", "E) legalidade"], "gabarito": "D", "comentario": "Ao tornar o serviço indisponível, o ataque afeta a disponibilidade. Os dados podem permanecer íntegros e sigilosos."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta a respeito de malware. I. O trojan se disfarça de programa legítimo e, por si só, não se replica. II. O spyware coleta informações do usuário sem autorização. III. O vírus não precisa de hospedeiro para se propagar.", "alternativas": ["A) I, II e III estão corretas.", "B) Apenas III está correta.", "C) Apenas I está correta.", "D) Apenas II e III estão corretas.", "E) Apenas I e II estão corretas."], "gabarito": "E", "comentario": "I e II são verdadeiras. III é falsa, pois o vírus depende de hospedeiro. Logo, apenas I e II estão corretas."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue as afirmativas: I. O backup completo copia todos os dados a cada execução e tende a ter a restauração mais simples. II. O backup incremental tem restauração mais rápida que o completo. III. No modelo SaaS, o provedor entrega o sistema operacional para o cliente instalar. Assinale a opção correta.", "alternativas": ["A) Apenas I está correta.", "B) Apenas II e III estão corretas.", "C) I e II estão corretas.", "D) Apenas III está correta.", "E) I, II e III estão corretas."], "gabarito": "A", "comentario": "I é verdadeira. II é falsa, pois a restauração do incremental exige o completo e todos os incrementais. III é falsa, pois isso descreve a infraestrutura (IaaS), e não o SaaS."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta a respeito de criptografia e certificados digitais.", "alternativas": ["A) A assinatura digital garante a confidencialidade do conteúdo do documento.", "B) A função hash não é reversível e serve para verificar a integridade de um conteúdo.", "C) O certificado A1 fica armazenado em cartão ou token, com validade de até 5 anos.", "D) A criptografia simétrica usa a chave pública do destinatário para cifrar.", "E) O firewall detecta phishing dentro da caixa de e-mail."], "gabarito": "B", "comentario": "O hash não é reversível e verifica integridade. A assinatura não cifra o conteúdo para sigilo. O A1 é armazenado em software, e o A3 em token ou cartão. Chave pública é do modelo assimétrico, e o firewall não atua dentro da caixa de e-mail."}
+  ],
+  "ofic": [],
+  "lei": []
+}

@@ -1,0 +1,754 @@
+{
+  "id": "a08",
+  "titulo": "Controle da Administração (administrativo, legislativo e judicial)",
+  "resumo": [
+    {
+      "titulo": "A. Conceito e classificações do controle",
+      "texto": [
+        "Controlar a Administração é fiscalizar sua atuação para que atenda à lei e ao interesse público. O controle pode ser **interno** (exercido dentro do próprio Poder) ou **externo** (exercido por outro Poder ou órgão).",
+        "Quanto ao **momento**, o controle é **prévio** (ex.: aprovação do Senado para nomear Ministro do STF), **concomitante** (fiscalização de contrato em andamento) ou **posterior** (anulação ou julgamento de contas). Quanto ao **aspecto**, o controle é de **legalidade** (todos os Poderes) ou de **mérito** (só a própria Administração)."
+      ],
+      "itens": [
+        "Interno: dentro do [[próprio Poder]]; externo: por outro Poder ou órgão.",
+        "Prévio, concomitante e posterior: classificação quanto ao [[momento]].",
+        "Mérito: [[só a própria Administração]] controla a conveniência e a oportunidade."
+      ],
+      "exemplo": "Aprovação prévia do Senado para nomear Ministro do STF é controle externo e prévio.",
+      "juris": [],
+      "atencao": "Controle de legalidade cabe a todos os Poderes. Controle de mérito, não. Cebraspe troca essa linha."
+    },
+    {
+      "titulo": "B. Controle administrativo: autotutela e recursos",
+      "texto": [
+        "A Administração pode anular seus atos ilegais e revogar os inconvenientes ou inoportunos. Essa **autotutela** respeita os direitos adquiridos e não impede a apreciação judicial (Súmula 473 do STF).",
+        "O **recurso administrativo** (Lei 9.784/1999, arts. 56 a 65) pode discutir legalidade e mérito. O prazo é de **10 dias**, a reconsideração é de **5 dias** e a decisão, de **30 dias**, prorrogáveis. O recurso tramita por no máximo **três instâncias** e, em regra, **não tem efeito suspensivo**."
+      ],
+      "itens": [
+        "Prazo do recurso: [[10 dias]] da ciência ou divulgação oficial.",
+        "Reconsideração pela autoridade que decidiu: [[5 dias]].",
+        "Efeito suspensivo: [[em regra, não tem]]."
+      ],
+      "exemplo": "Servidor recorre de sanção no 11º dia: o recurso é intempestivo.",
+      "juris": [
+        {
+          "t": "STF, Súmula 473: a Administração pode anular ou revogar seus atos, respeitados os direitos adquiridos e ressalvada a apreciação judicial.",
+          "fonte": "https://portal.stf.jus.br/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Recurso pode agravar a situação do recorrente, desde que ele seja cientificado antes. A revisão, nunca."
+    },
+    {
+      "titulo": "C. Recurso × revisão do processo sancionador",
+      "texto": [
+        "O **recurso** pode ser interposto por razões de legalidade e de mérito, pode agravar a sanção (com ciência prévia do recorrente) e tem prazo de 10 dias. A **revisão** (art. 65) cabe a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes; **nunca** pode agravar a sanção."
+      ],
+      "itens": [
+        "Recurso: [[pode agravar]], com ciência prévia.",
+        "Revisão: [[nunca agrava]] a sanção.",
+        "Revisão: não tem prazo, [[a qualquer tempo]]."
+      ],
+      "exemplo": "Sanção de advertência revista por fato novo que mostra inocência parcial: pode reduzir, nunca agravar.",
+      "juris": [],
+      "atencao": "Cebraspe inverte a regra da revisão: afirmar que ela pode agravar a sanção é errado."
+    },
+    {
+      "titulo": "D. Controle legislativo e Tribunais de Contas",
+      "texto": [
+        "O Congresso pode **sustar** atos normativos do Executivo que exorbitem do poder regulamentar (CF, art. 49, V). Pode também criar **CPI** por requerimento de um terço dos membros, para fato determinado e prazo certo (CF, art. 58, §3º).",
+        "O controle externo, a cargo do Congresso, conta com o auxílio do Tribunal de Contas da União (CF, art. 71). O TCU aprecia as contas do Presidente e julga as contas dos administradores. Em contrato irregular, a sustação cabe ao Congresso; se ele não agir em 90 dias, o TCU decide (art. 71, §§1º e 2º).",
+        "A **SV 3** garante contraditório perante o TCU, salvo na apreciação inicial de aposentadoria, reforma e pensão."
+      ],
+      "itens": [
+        "CPI: [[um terço]] dos membros, fato determinado e prazo certo.",
+        "Contrato irregular: sustação pelo [[Congresso]]; TCU só decide após [[90 dias]] de inércia.",
+        "Contas do Presidente: parecer prévio do TCU; julgamento pelo [[Congresso]]."
+      ],
+      "exemplo": "TCU considera irregular um contrato, o Congresso não age em 90 dias: o TCU decide.",
+      "juris": [
+        {
+          "t": "STF, Súmula Vinculante 3: contraditório garantido perante o TCU, salvo na apreciação inicial de aposentadoria, reforma e pensão.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A regra é que o Congresso sustaria contrato. O TCU só entra depois de 90 dias de inércia do Congresso."
+    },
+    {
+      "titulo": "E. Controle judicial: limites",
+      "texto": [
+        "O Judiciário pode examinar qualquer lesão ou ameaça a direito, inclusive atos administrativos. O controle é de **legalidade**, em sentido amplo, o que abrange razoabilidade e proporcionalidade. Não alcança o **mérito**: o juiz não substitui a escolha da Administração pela sua.",
+        "No processo administrativo disciplinar, o controle se limita à regularidade do procedimento e à legalidade do ato, salvo flagrante ilegalidade, teratologia ou desproporção manifesta da sanção (Súmula 665/STJ). A falta de advogado no PAD não gera nulidade (SV 5)."
+      ],
+      "itens": [
+        "Judiciário controla [[legalidade]] em sentido amplo, mas não o mérito.",
+        "PAD: controle da [[regularidade]] e da legalidade, em regra.",
+        "Falta de advogado no PAD: [[não ofende]] a Constituição (SV 5)."
+      ],
+      "exemplo": "Juiz anula licença por ilegalidade, mas não pode revogá-la por mera inconveniência.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 665: controle judicial do PAD restrito à regularidade do procedimento e à legalidade do ato.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Súmula Vinculante 5: a falta de defesa técnica por advogado no PAD não ofende a Constituição.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Desproporção manifesta autoriza o controle judicial da sanção. Desproporção comum, não."
+    },
+    {
+      "titulo": "F. Independência das instâncias e LINDB",
+      "texto": [
+        "Penal e administrativa são **independentes**. Absolvição criminal por inexistência do fato ou por negativa de autoria repercute na esfera administrativa. Absolvição por falta de provas não repercute.",
+        "A LINDB (Decreto-Lei 4.657/1942, art. 20) veda decidir com base em valores jurídicos abstratos sem considerar as consequências práticas da decisão. Confira o texto da lei antes de citar outros artigos."
+      ],
+      "itens": [
+        "Absolvição por [[inexistência do fato]] repercute na esfera administrativa.",
+        "Falta de provas na esfera penal: [[não repercute]] na administrativa.",
+        "LINDB, art. 20: consequências práticas devem ser [[consideradas]]."
+      ],
+      "exemplo": "Servidor absolvido por falta de provas no crime: a demissão administrativa pode continuar.",
+      "juris": [],
+      "atencao": "Negativa de autoria ou inexistência do fato repercutem; falta de provas, não. Essa distinção cai com frequência."
+    },
+    {
+      "titulo": "G. Controle interno e controle finalístico",
+      "texto": [
+        "O **controle interno** é exercido pelo próprio Poder sobre seus órgãos. Ele se soma ao controle externo, que cabe a outro Poder ou órgão.",
+        "O **controle finalístico** (tutela) incide sobre a administração indireta, sem hierarquia, nos limites da lei. Não existe hierarquia entre a Administração direta e a indireta; há apenas supervisão legal."
+      ],
+      "itens": [
+        "Controle interno: exercido pelo [[próprio Poder]].",
+        "Tutela sobre a indireta: [[sem hierarquia]] e nos limites da lei.",
+        "Controle externo: por [[outro Poder]] ou órgão."
+      ],
+      "exemplo": "Ministério supervisiona autarquia vinculada: tutela, sem hierarquia.",
+      "juris": [],
+      "atencao": "Tutela não é hierarquia. Afirmar que a direta tem hierarquia sobre a indireta é errado."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Espécies de controle",
+      "cor": "azul",
+      "linhas": [
+        "Órgão: [[administrativo, legislativo, judicial]]",
+        "Posição: [[interno]] × externo",
+        "Momento: [[prévio, concomitante, posterior]]",
+        "Aspecto: [[legalidade]] × mérito"
+      ],
+      "caiEmProva": "Classificação quanto ao órgão, à posição, ao momento e ao aspecto."
+    },
+    {
+      "titulo": "Recurso × revisão (Lei 9.784/1999)",
+      "cor": "verde",
+      "linhas": [
+        "Cabe: [[contra decisão]] × [[fatos novos]]",
+        "Prazo: [[10 dias]] × [[a qualquer tempo]]",
+        "Agravamento: [[pode]] × [[nunca]]"
+      ],
+      "caiEmProva": "Revisão nunca agrava a sanção (art. 65, parágrafo único)."
+    },
+    {
+      "titulo": "Prazos do recurso administrativo",
+      "cor": "laranja",
+      "linhas": [
+        "Recurso: [[10 dias]]",
+        "Reconsideração: [[5 dias]]",
+        "Decisão: [[30 dias]], prorrogáveis",
+        "Instâncias: no máximo [[três]]"
+      ],
+      "caiEmProva": "Cebraspe troca um desses números por outro. Memorize 10, 5, 30 e 3."
+    },
+    {
+      "titulo": "Controle legislativo",
+      "cor": "roxo",
+      "linhas": [
+        "Sustação de ato normativo do Executivo: [[Congresso, art. 49, V]]",
+        "Sustação de contrato: [[Congresso]]; TCU só após [[90 dias]]",
+        "CPI: [[um terço]] dos membros, fato determinado e prazo certo"
+      ],
+      "caiEmProva": "Contrato irregular é sustado pelo Congresso, não pelo TCU, salvo inércia de 90 dias."
+    },
+    {
+      "titulo": "Controle judicial: o que pode e o que não pode",
+      "cor": "vermelho",
+      "linhas": [
+        "Pode: [[legalidade]], razoabilidade e proporcionalidade",
+        "Não pode: [[mérito]] administrativo",
+        "PAD: [[regularidade]] e legalidade; salvo [[desproporção manifesta]]"
+      ],
+      "caiEmProva": "O juiz não revoga ato por inconveniência; só anula por ilegalidade."
+    },
+    {
+      "titulo": "Súmulas e decisões-chave",
+      "cor": "verde",
+      "linhas": [
+        "SV 3: contraditório no TCU, [[salvo aposentadoria, reforma e pensão]]",
+        "SV 5: PAD sem advogado não ofende a CF",
+        "SV 21: depósito prévio para recorrer é [[inconstitucional]]",
+        "Súmula 665/STJ: limites do controle judicial do PAD"
+      ],
+      "caiEmProva": "Depósito prévio para recorrer administrativamente é inconstitucional (SV 21)."
+    },
+    {
+      "titulo": "Autotutela e tutela",
+      "cor": "azul",
+      "linhas": [
+        "Autotutela: [[anular]] ilegal; [[revogar]] por conveniência",
+        "Respeita [[direitos adquiridos]] e a apreciação judicial",
+        "Tutela: sobre a administração [[indireta]], [[sem hierarquia]]"
+      ],
+      "caiEmProva": "Autotutela e tutela são institutos distintos; não confunda."
+    },
+    {
+      "titulo": "Independência das instâncias",
+      "cor": "vermelho",
+      "linhas": [
+        "Inexistência do fato: [[repercute]] na administrativa",
+        "Negativa de autoria: [[repercute]] na administrativa",
+        "Falta de provas: [[não repercute]] na administrativa"
+      ],
+      "caiEmProva": "Só a inexistência do fato e a negativa de autoria repercutem, não a falta de provas."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Classificação do controle",
+      "banca": "Cebraspe",
+      "como": "Trocar interno por externo, ou prévio por posterior. Cada item é verificado isoladamente."
+    },
+    {
+      "ponto": "Controle de legalidade e de mérito",
+      "banca": "Cebraspe",
+      "como": "Afirmar que o Judiciário controla o mérito. Errado."
+    },
+    {
+      "ponto": "Prazos do recurso (10, 5, 30)",
+      "banca": "Cebraspe",
+      "como": "Trocar um prazo por outro. Memorize os números."
+    },
+    {
+      "ponto": "Efeito suspensivo do recurso",
+      "banca": "Cebraspe",
+      "como": "Afirmar que o recurso tem efeito suspensivo em regra. Errado (art. 61)."
+    },
+    {
+      "ponto": "Reformatio in pejus",
+      "banca": "Cebraspe",
+      "como": "Cobrar que a revisão possa agravar a sanção. Errado."
+    },
+    {
+      "ponto": "SV 21: depósito prévio",
+      "banca": "Cebraspe",
+      "como": "Lei municipal que exige depósito para recorrer. Errado."
+    },
+    {
+      "ponto": "SV 5: PAD sem advogado",
+      "banca": "Cebraspe",
+      "como": "Afirmar que a falta de advogado gera nulidade. Errado."
+    },
+    {
+      "ponto": "Sustação de contrato",
+      "banca": "Cebraspe",
+      "como": "Atribuir a sustação ao TCU de imediato. Errado: é do Congresso, salvo 90 dias."
+    },
+    {
+      "ponto": "CPI",
+      "banca": "Cebraspe",
+      "como": "Trocar um terço por maioria. Errado."
+    },
+    {
+      "ponto": "Súmula 665/STJ",
+      "banca": "Cebraspe",
+      "como": "Judiciário reavaliar provas do PAD. Errado, salvo desproporção manifesta."
+    },
+    {
+      "ponto": "Tutela sobre a indireta",
+      "banca": "Cebraspe",
+      "como": "Afirmar que há hierarquia. Errado: há supervisão, sem hierarquia."
+    },
+    {
+      "ponto": "Independência das instâncias",
+      "banca": "Cebraspe",
+      "como": "Absolvição por falta de provas repercutindo na administrativa. Errado."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Controle interno é exercido por quem?",
+      "v": "Pelo próprio Poder sobre seus órgãos."
+    },
+    {
+      "f": "Controle de mérito cabe a quem?",
+      "v": "Só à própria Administração."
+    },
+    {
+      "f": "Aprovação prévia do Senado para nomear Ministro do STF é que tipo de controle?",
+      "v": "Externo e prévio."
+    },
+    {
+      "f": "Prazo para interpor recurso administrativo?",
+      "v": "10 dias da ciência ou divulgação oficial."
+    },
+    {
+      "f": "Prazo de reconsideração pela autoridade que decidiu?",
+      "v": "5 dias."
+    },
+    {
+      "f": "Prazo de decisão do recurso?",
+      "v": "30 dias, prorrogáveis por igual período."
+    },
+    {
+      "f": "Número máximo de instâncias do recurso?",
+      "v": "Três."
+    },
+    {
+      "f": "Recurso administrativo tem efeito suspensivo?",
+      "v": "Em regra, não."
+    },
+    {
+      "f": "Quando o recurso administrativo pode ter efeito suspensivo?",
+      "v": "Havendo justo receio de prejuízo de difícil ou incerta reparação."
+    },
+    {
+      "f": "Recurso pode agravar a sanção?",
+      "v": "Sim, desde que o recorrente seja cientificado para alegar."
+    },
+    {
+      "f": "Revisão pode agravar a sanção?",
+      "v": "Nunca."
+    },
+    {
+      "f": "Quando cabe a revisão do processo sancionador?",
+      "v": "A qualquer tempo, a pedido ou de ofício, com fatos novos."
+    },
+    {
+      "f": "SV 21 trata de quê?",
+      "v": "Veda depósito ou arrolamento prévios para admissibilidade de recurso administrativo."
+    },
+    {
+      "f": "SV 5 trata de quê?",
+      "v": "A falta de advogado no PAD não ofende a Constituição."
+    },
+    {
+      "f": "SV 3 trata de quê?",
+      "v": "Contraditório perante o TCU, salvo apreciação inicial de aposentadoria, reforma e pensão."
+    },
+    {
+      "f": "Quem sustaria contrato irregular?",
+      "v": "O Congresso; o TCU decide se o Congresso não agir em 90 dias."
+    },
+    {
+      "f": "CPI é criada por quantos membros?",
+      "v": "Um terço dos membros da casa."
+    },
+    {
+      "f": "Congresso pode sustar ato normativo do Executivo?",
+      "v": "Sim, quando exorbitar do poder regulamentar (art. 49, V)."
+    },
+    {
+      "f": "Judiciário pode revogar ato administrativo por inconveniência?",
+      "v": "Não. Pode anular por ilegalidade."
+    },
+    {
+      "f": "Qual o limite do controle judicial do PAD?",
+      "v": "Regularidade e legalidade, salvo desproporção manifesta (Súmula 665/STJ)."
+    },
+    {
+      "f": "O Judiciário controla razoabilidade?",
+      "v": "Sim, como parte da legalidade em sentido amplo."
+    },
+    {
+      "f": "Tutela incide sobre quem?",
+      "v": "Administração indireta, sem hierarquia."
+    },
+    {
+      "f": "Súmula 473: o que a Administração pode fazer?",
+      "v": "Anular ilegais e revogar inconvenientes, respeitados direitos adquiridos."
+    },
+    {
+      "f": "Absolvição penal por negativa de autoria repercute na administrativa?",
+      "v": "Sim."
+    },
+    {
+      "f": "Absolvição penal por falta de provas repercute na administrativa?",
+      "v": "Não."
+    },
+    {
+      "f": "LINDB, art. 20: o que exige?",
+      "v": "Considerar as consequências práticas da decisão."
+    },
+    {
+      "f": "Recurso administrativo tem qual alcance?",
+      "v": "Legalidade e mérito."
+    },
+    {
+      "f": "Revisão do processo sancionador tem qual hipótese?",
+      "v": "Fatos novos ou circunstâncias relevantes que tornem a sanção inadequada."
+    },
+    {
+      "f": "Quem controla as contas dos administradores?",
+      "v": "O TCU, que as julga; o Congresso aprecia as contas do Presidente."
+    },
+    {
+      "f": "O que é controle finalístico?",
+      "v": "Tutela da Administração direta sobre a indireta, nos limites da lei."
+    },
+    {
+      "f": "Controle de legalidade cabe a quem?",
+      "v": "A todos os Poderes."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do controle da Administração Pública, julgue os itens. I. O controle legislativo sobre a Administração é externo. II. O controle exercido pelo próprio Poder sobre seus órgãos é interno. III. O Judiciário controla o mérito administrativo, apenas quando a decisão for conveniente. Assinale a opção correta.",
+      "alternativas": [
+        "A) I e II estão certos; III, errado.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Todos os itens estão certos.",
+        "E) Apenas os itens II e III estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "Itens I e II trazem as classificações corretas. Item III é falso: o Judiciário não controla o mérito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a classificação do controle. I. A aprovação prévia do Senado para nomear Ministro do STF é controle prévio. II. A fiscalização de contrato em andamento é controle concomitante. III. O julgamento de contas é controle posterior. IV. A anulação de ato ilegal é controle prévio. A quantidade de itens certos é igual a",
+      "alternativas": [
+        "A) 1",
+        "B) 3",
+        "C) 2",
+        "D) 4",
+        "E) 0"
+      ],
+      "gabarito": "B",
+      "comentario": "Itens I, II e III estão certos. Item IV é falso: a anulação é controle posterior."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um juiz anula um ato de concessão de licença por ilegalidade e também considera que a licença seria apenas inconveniente. Assinale a opção correta.",
+      "alternativas": [
+        "A) O juiz pode revogar a licença por inconveniência, por ser controle de legalidade.",
+        "B) O juiz pode anular a licença por inconveniência e por ilegalidade.",
+        "C) O juiz pode anular a licença por ilegalidade, mas não pode revogá-la por mera inconveniência.",
+        "D) O juiz não pode anular nenhum ato administrativo.",
+        "E) O juiz pode substituir o mérito administrativo pela sua própria escolha."
+      ],
+      "gabarito": "C",
+      "comentario": "Ilegalidade é controle de legalidade e permite anulação. Inconveniência é mérito, reservado à Administração."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do recurso administrativo previsto na Lei 9.784/1999, assinale a opção correta.",
+      "alternativas": [
+        "A) O prazo é de 30 dias, e a decisão deve ser proferida em 10 dias.",
+        "B) O prazo é de 5 dias, e o recurso tramita em até cinco instâncias.",
+        "C) O recurso tem efeito suspensivo, em regra.",
+        "D) O prazo para interposição é de 10 dias, e a decisão do recurso deve ser proferida em até 30 dias, prorrogáveis por igual período.",
+        "E) O recurso só cabe por razões de legalidade."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 59 e §1º: prazo de 10 dias e decisão em 30 dias. Trocar os números ou o alcance torna a alternativa errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta acerca da revisão de processo administrativo sancionador, nos termos da Lei 9.784/1999.",
+      "alternativas": [
+        "A) A revisão pode agravar a sanção desde que surjam fatos novos.",
+        "B) A revisão tem prazo de 10 dias contados da decisão.",
+        "C) A revisão depende de depósito prévio do recorrente.",
+        "D) A revisão só pode ser iniciada pelo próprio sancionado.",
+        "E) A revisão pode ser feita a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos, e nunca pode agravar a sanção."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 65 da Lei 9.784/1999: a revisão cabe a qualquer tempo e não pode agravar a sanção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da SV 21, assinale a opção correta.",
+      "alternativas": [
+        "A) É inconstitucional exigir depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo.",
+        "B) É constitucional exigir depósito prévio de parte da multa para recorrer.",
+        "C) Só é inconstitucional o depósito superior a 50% da multa.",
+        "D) O depósito prévio é exigível apenas para recurso judicial.",
+        "E) A exigência de arrolamento de bens é constitucional, desde que prevista em lei municipal."
+      ],
+      "gabarito": "A",
+      "comentario": "A SV 21 veda a exigência de depósito ou arrolamento prévios para admissibilidade do recurso administrativo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o processo administrativo disciplinar. I. A falta de advogado no PAD gera nulidade por ofensa à ampla defesa, por si só. II. A SV 5 afirma que a falta de defesa técnica por advogado no PAD não ofende a Constituição. III. O controle judicial do PAD alcança o mérito da sanção. Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os itens estão certos.",
+        "B) Apenas o item II está certo.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens I e III estão certos.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Item II reproduz a SV 5. Item I é falso. Item III contraria a Súmula 665/STJ, que limita o controle à regularidade e à legalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do controle judicial do PAD, assinale a opção correta, à luz da Súmula 665/STJ.",
+      "alternativas": [
+        "A) O Judiciário pode reavaliar as provas e substituir a sanção por motivo de conveniência.",
+        "B) O controle abrange o mérito administrativo, sem limites.",
+        "C) Em regra, o controle se limita à regularidade do procedimento e à legalidade do ato, salvo flagrante ilegalidade ou desproporção manifesta da sanção.",
+        "D) O controle é vedado em qualquer hipótese.",
+        "E) O juiz deve reexaminar a sanção apenas quando o servidor pedir reconsideração administrativa."
+      ],
+      "gabarito": "C",
+      "comentario": "A Súmula 665/STJ restringe o controle à regularidade e à legalidade, admitindo exceção apenas em caso de flagrante ilegalidade, teratologia ou desproporção manifesta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das comissões parlamentares de inquérito, assinale a opção correta conforme o art. 58, §3º, da CF.",
+      "alternativas": [
+        "A) São criadas por maioria simples, sem limite de prazo.",
+        "B) São criadas por requerimento de dois terços dos membros, para fatos indeterminados.",
+        "C) Não possuem poderes de investigação próprios das autoridades judiciais.",
+        "D) São criadas por requerimento de um terço dos membros da casa, para apuração de fato determinado e por prazo certo.",
+        "E) Suas conclusões não podem ser encaminhadas ao Ministério Público."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 58, §3º: um terço, fato determinado, prazo certo, poderes de investigação próprios e conclusões encaminhadas ao Ministério Público."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em contrato irregular examinado pelo TCU, assinale a opção correta à luz do art. 71, §§1º e 2º, da CF.",
+      "alternativas": [
+        "A) O TCU sustará o contrato de imediato, sem participação do Congresso.",
+        "B) O Congresso não tem competência para sustar contratos.",
+        "C) O TCU decide a respeito somente após 180 dias.",
+        "D) A sustação é ato exclusivo do Poder Executivo.",
+        "E) A sustação do contrato cabe ao Congresso Nacional; se ele e o Poder Executivo não efetivarem a medida em 90 dias, o TCU decide a respeito."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 71, §§1º e 2º: contrato é sustado pelo Congresso; se ele não agir em 90 dias, o TCU decide."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do contraditório perante o Tribunal de Contas da União, assinale a opção correta à luz da SV 3.",
+      "alternativas": [
+        "A) É garantido, salvo na apreciação inicial de aposentadoria, reforma e pensão.",
+        "B) Não é garantido em nenhuma hipótese.",
+        "C) É garantido apenas para servidores estatutários com mais de 10 anos de serviço.",
+        "D) É garantido somente após o trânsito em julgado.",
+        "E) É garantido apenas nas contas do Presidente da República."
+      ],
+      "gabarito": "A",
+      "comentario": "SV 3: contraditório e ampla defesa no TCU, com exceção da apreciação inicial de aposentadoria, reforma e pensão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre controle legislativo sobre a Administração. I. O Congresso pode sustar atos normativos do Executivo que exorbitem do poder regulamentar. II. O Congresso pode criar CPI por requerimento de um terço dos membros. III. O Congresso pode revogar contrato por motivo de conveniência do Executivo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os itens estão certos.",
+        "B) Apenas os itens I e II estão certos.",
+        "C) Apenas o item I está certo.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Itens I e II estão na CF (arts. 49, V, e 58, §3º). Item III é falso: revogar contrato por conveniência é da Administração, não do Congresso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do controle interno e externo, assinale a opção correta.",
+      "alternativas": [
+        "A) O controle interno é exercido por outro Poder.",
+        "B) O controle externo é sempre exercido pelo próprio Poder.",
+        "C) O controle interno é exercido pelo próprio Poder sobre seus órgãos, e o externo, por outro Poder ou órgão.",
+        "D) O controle interno e o externo são idênticos quanto ao órgão.",
+        "E) O controle externo não existe no Brasil."
+      ],
+      "gabarito": "C",
+      "comentario": "A posição do controle (interno ou externo) depende de quem o exerce em relação ao órgão controlado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do controle finalístico (tutela), assinale a opção correta.",
+      "alternativas": [
+        "A) Incide sobre a administração direta, com hierarquia sobre a indireta.",
+        "B) Dispensa previsão legal.",
+        "C) É exercido pelo Judiciário sobre a Administração.",
+        "D) Incide sobre a administração indireta, sem hierarquia, nos limites da lei.",
+        "E) Implica subordinação hierárquica da autarquia à Presidência."
+      ],
+      "gabarito": "D",
+      "comentario": "A tutela é supervisão legal, sem hierarquia. Confundi-la com hierarquia é o erro típico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito da autotutela, conforme a Súmula 473 do STF.",
+      "alternativas": [
+        "A) A Administração só pode anular atos, nunca revogá-los.",
+        "B) A revogação por conveniência independe de respeito aos direitos adquiridos.",
+        "C) A autotutela afasta qualquer apreciação judicial.",
+        "D) A Administração deve sempre aguardar decisão judicial para anular seus atos.",
+        "E) A Administração pode anular atos ilegais e revogar atos inconvenientes, respeitados os direitos adquiridos e a apreciação judicial."
+      ],
+      "gabarito": "E",
+      "comentario": "Súmula 473: anulação por ilegalidade e revogação por conveniência, com respeito aos direitos adquiridos e sem afastar o Judiciário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da independência das instâncias penal e administrativa, assinale a opção correta.",
+      "alternativas": [
+        "A) A absolvição criminal por inexistência do fato ou negativa de autoria repercute na esfera administrativa; a absolvição por falta de provas não repercute.",
+        "B) Toda absolvição criminal impede a responsabilização administrativa.",
+        "C) Absolvição por falta de provas sempre repercute na esfera administrativa.",
+        "D) As instâncias penal e administrativa não se comunicam em nenhuma hipótese.",
+        "E) A condenação criminal não repercute na esfera administrativa."
+      ],
+      "gabarito": "A",
+      "comentario": "Penal e administrativa são independentes, mas a inexistência do fato e a negativa de autoria comunicam-se com a administrativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a LINDB (Decreto-Lei 4.657/1942). I. O art. 20 veda decidir com base em valores jurídicos abstratos sem considerar as consequências práticas da decisão. II. O art. 20 dispensa a motivação das decisões administrativas. III. As consequências práticas devem ser consideradas apenas pelo legislador. Assinale a opção correta.",
+      "alternativas": [
+        "A) Todos os itens estão certos.",
+        "B) Apenas o item I está certo.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item II está certo.",
+        "E) Apenas o item III está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Item I reproduz o sentido do art. 20 da LINDB. Item II é falso. Item III é falso: a exigência vale para as esferas administrativa, controladora e judicial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do controle judicial dos atos administrativos, assinale a opção correta.",
+      "alternativas": [
+        "A) O Judiciário controla o mérito da escolha administrativa em qualquer caso.",
+        "B) O Judiciário não pode examinar a razoabilidade do ato.",
+        "C) O Judiciário pode controlar a legalidade em sentido amplo, inclusive razoabilidade e proporcionalidade, mas não substitui o mérito administrativo.",
+        "D) O Judiciário só controla atos do Executivo que tenham sido recorridos administrativamente.",
+        "E) O Judiciário controla apenas a forma do ato, sem examinar sua legalidade."
+      ],
+      "gabarito": "C",
+      "comentario": "Controle judicial é de legalidade, incluída a razoabilidade e a proporcionalidade, mas não avalia a conveniência e a oportunidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a classificação temporal do controle. I. O controle prévio ocorre antes da prática do ato ou da assinatura do contrato. II. O controle posterior pode anular ato ilegal já praticado. III. O controle concomitante é feito após o término do contrato. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item III está certo.",
+        "C) Todos os itens estão certos.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Apenas os itens II e III estão certos."
+      ],
+      "gabarito": "D",
+      "comentario": "Item III é falso: o controle concomitante acompanha a execução, não o término."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Tribunal de Contas da União, assinale a opção correta conforme a CF.",
+      "alternativas": [
+        "A) O julgamento das contas dos administradores compete exclusivamente ao Congresso Nacional.",
+        "B) O TCU não tem poder sancionatório.",
+        "C) O TCU emite apenas pareceres sem efeito jurídico.",
+        "D) As contas dos administradores são julgadas pelo Poder Executivo.",
+        "E) O TCU julga as contas dos administradores e pode aplicar sanções, nos termos da Constituição."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 71, II, da CF: o TCU julga as contas dos administradores e demais responsáveis, podendo aplicar sanções."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da autotutela e dos direitos adquiridos, assinale a opção correta.",
+      "alternativas": [
+        "A) A revogação de ato administrativo por conveniência deve respeitar os direitos adquiridos.",
+        "B) A revogação por conveniência dispensa o respeito aos direitos adquiridos.",
+        "C) A anulação por ilegalidade depende de decisão judicial prévia.",
+        "D) A autotutela impede qualquer controle judicial posterior.",
+        "E) A revogação é cabível para corrigir ilegalidade."
+      ],
+      "gabarito": "A",
+      "comentario": "Súmula 473: revogação por conveniência respeita direitos adquiridos; anulação por ilegalidade não depende de decisão judicial prévia."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do parecer prévio sobre as contas do Presidente da República, assinale a opção correta conforme o art. 71, I, da CF.",
+      "alternativas": [
+        "A) O parecer prévio do TCU deve ser elaborado em 30 dias.",
+        "B) O TCU emite parecer prévio sobre as contas anuais do Presidente, em 60 dias a contar do recebimento.",
+        "C) O Congresso emite o parecer prévio sobre as contas, em 60 dias.",
+        "D) O parecer prévio é dispensável.",
+        "E) O parecer prévio é emitido pelo STF."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 71, I: parecer prévio do TCU em 60 dias. Quem julga as contas do Presidente é o Congresso."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "A respeito do controle da administração pública, assinale a opção correta de acordo com as normas atinentes à improbidade administrativa previstas na Lei n.º 8.429/1992.",
+      "alternativas": [
+        "A) O controle dos órgãos da administração pública pelo Poder Legislativo decorre do poder de autotutela, que permite, por exemplo, ao Legislativo rever atos do Poder Executivo se ilegais, inoportunos ou inconvenientes.",
+        "B) O Senado Federal poderá sustar atos normativos dos Poderes Executivos federal, estadual, distrital ou municipal se esses atos exorbitarem do poder regulamentar ou dos limites de delegação legislativa.",
+        "C) No caso de entidade que receba subvenção financeira de órgão público, as sanções relativas à improbidade administrativa, previstas na Lei n.º 8.429/1992, prescrevem em dez anos, contados da data do recebimento da subvenção.",
+        "D) Para a caracterização de ato de improbidade administrativa, é necessário que fiquem demonstrados o enriquecimento ilícito e a conduta dolosa do agente público.",
+        "E) No âmbito da fiscalização financeira, cabe ao Congresso Nacional, com o auxílio do Tribunal de Contas da União, exercer o controle externo da aplicação de recursos repassados pela União, mediante convênio, a estado, ao Distrito Federal ou a município."
+      ],
+      "gabarito": "E",
+      "comentario": "O controle externo é exercido pelo Congresso Nacional com o auxílio do TCU, a quem cabe fiscalizar recursos repassados pela União por convênio a estados, DF e municípios (art. 71, caput e VI, da CF). A) A autotutela é controle interno, exercido pela própria Administração; o controle legislativo é político e financeiro, externo. B) Sustar atos normativos do Executivo é competência do Congresso Nacional e alcança atos do presidente (art. 49, V). C) Na redação atual da Lei 8.429/1992 (arts. 23 e seguintes), a prescrição é de 8 anos, contados do fato ou da cessação da permanência, e não de 10 anos do recebimento da subvenção. D) Há improbidade também por dano ao erário (art. 10) e por violação a princípios (art. 11), sem enriquecimento ilícito; hoje exige-se dolo em todas as modalidades."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Lei 9.784/1999, arts. 56, 57, 59 e 61",
+      "x": "Art. 56. Das decisões administrativas cabe recurso, em face de razões de legalidade e de mérito.§ 1º O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior.Art. 57. O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.(...)Art. 59. Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida.§ 1º Quando a lei não fixar prazo diferente, o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente.(...)Art. 61. Salvo disposição legal em contrário, o recurso não tem efeito suspensivo."
+    },
+    {
+      "a": "Lei 9.784/1999, arts. 64 e 65",
+      "x": "Art. 64. O órgão competente para decidir o recurso poderá confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida, se a matéria for de sua competência.Parágrafo único. Se da aplicação do disposto neste artigo puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão.Art. 65. Os processos administrativos de que resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada.Parágrafo único. Da revisão do processo não poderá resultar agravamento da sanção."
+    },
+    {
+      "a": "CF, art. 58, §3º",
+      "x": "As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores."
+    },
+    {
+      "a": "CF, art. 71, I e II, e art. 75",
+      "x": "Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete: I - apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento; II - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos (...).Art. 75. As normas estabelecidas nesta seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios. Parágrafo único. As Constituições estaduais disporão sobre os Tribunais de Contas respectivos, que serão integrados por sete Conselheiros."
+    }
+  ]
+}

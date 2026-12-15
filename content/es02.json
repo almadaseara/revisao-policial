@@ -1,0 +1,697 @@
+{
+  "id": "es02",
+  "titulo": "Probabilidade",
+  "resumo": [
+    {
+      "titulo": "A. Experimento, espaço amostral e evento",
+      "texto": [
+        "Um **experimento aleatório** tem resultados incertos. O **espaço amostral** (Ω) é o conjunto de todos os resultados possíveis. Um **evento** é um subconjunto de Ω. Na definição clássica, se os resultados são equiprováveis, P(A) = número de casos favoráveis ÷ número de casos possíveis."
+      ],
+      "itens": [
+        "Espaço amostral: [[todos os resultados possíveis]].",
+        "Evento: [[subconjunto de Ω]].",
+        "Clássica: [[favoráveis ÷ possíveis]], com resultados equiprováveis."
+      ],
+      "exemplo": "Em um dado honesto, o evento 'número par' tem 3 casos favoráveis em 6: P = 1/2.",
+      "atencao": "Pegadinha: a definição clássica exige resultados equiprováveis. Sem isso, a conta não vale."
+    },
+    {
+      "titulo": "B. Axiomas e propriedades",
+      "texto": [
+        "Os **axiomas de Kolmogorov** são três: P(A) ≥ 0 para qualquer evento; P(Ω) = 1; e, para eventos mutuamente exclusivos (disjuntos), P(A ∪ B) = P(A) + P(B). Deles decorrem: 0 ≤ P(A) ≤ 1; P(∅) = 0; P(Ā) = 1 - P(A); e P(A ∪ B) = P(A) + P(B) - P(A ∩ B)."
+      ],
+      "itens": [
+        "P(Ω) = [[1]].",
+        "P(Ā) = [[1 - P(A)]].",
+        "P(A ∪ B) = P(A) + P(B) - [[P(A ∩ B)]], em geral."
+      ],
+      "exemplo": "Se P(A) = 0,3 e P(B) = 0,6 com P(A ∩ B) = 0,1, então P(A ∪ B) = 0,8 e P(Ā) = 0,7.",
+      "atencao": "Pegadinha: a soma simples só vale se os eventos forem disjuntos. Disjuntos não são o mesmo que independentes."
+    },
+    {
+      "titulo": "C. Probabilidade condicional",
+      "texto": [
+        "A **probabilidade condicional** de A dado B é P(A|B) = P(A ∩ B) ÷ P(B), com P(B) > 0. Ela restringe o espaço amostral ao evento B. Em geral P(A|B) ≠ P(B|A)."
+      ],
+      "itens": [
+        "P(A|B) = [[P(A ∩ B) ÷ P(B)]].",
+        "Exige [[P(B) > 0]].",
+        "P(A|B) não é igual a [[P(B|A)]], em geral."
+      ],
+      "exemplo": "Se P(A ∩ B) = 0,2 e P(B) = 0,6, então P(A|B) = 1/3.",
+      "atencao": "Pegadinha: trocar o condicionante. P(A|B) e P(B|A) são números diferentes em geral."
+    },
+    {
+      "titulo": "D. Independência",
+      "texto": [
+        "Dois eventos são **independentes** quando P(A ∩ B) = P(A) × P(B), ou, de forma equivalente, P(A|B) = P(A). A independência é uma propriedade da probabilidade, não algo que se vê só no enunciado.",
+        "**Eventos disjuntos** (P(A ∩ B) = 0) só são independentes se algum deles tiver probabilidade zero. Logo, disjuntos, em geral, são **dependentes**."
+      ],
+      "itens": [
+        "Independentes: [[P(A ∩ B) = P(A)·P(B)]].",
+        "Disjuntos com P > 0: [[dependentes]].",
+        "Para saber se A e B são independentes, [[compare P(A ∩ B) com P(A)·P(B)]]."
+      ],
+      "exemplo": "Em um dado, A = par e B = maior que 4: P(A) = 1/2, P(B) = 1/3 e P(A ∩ B) = 1/6 = 1/2 × 1/3. Logo, independentes.",
+      "atencao": "Pegadinha: 'mutuamente exclusivos' não é 'independentes'. Calcule P(A ∩ B) e compare."
+    },
+    {
+      "titulo": "E. Teorema da probabilidade total e Bayes",
+      "texto": [
+        "Se os eventos B_i formam partição de Ω, P(A) = Σ P(A|B_i)·P(B_i). O **teorema de Bayes** inverte a condicional: P(B|A) = P(A|B)·P(B) ÷ P(A), com P(A) calculado pela probabilidade total. Em problemas de causa e efeito, Bayes permite calcular a probabilidade de origem dado um resultado observado."
+      ],
+      "itens": [
+        "Probabilidade total: P(A) = [[Σ P(A|B_i)·P(B_i)]].",
+        "Bayes: P(B|A) = [[P(A|B)·P(B) ÷ P(A)]].",
+        "Use a [[probabilidade total]] para calcular o denominador."
+      ],
+      "exemplo": "Fábrica A produz 60% das peças, com 2% de defeito; B produz 40%, com 5%. P(defeito) = 0,012 + 0,020 = 0,032. P(A | defeito) = 0,012 ÷ 0,032 = 0,375.",
+      "atencao": "Pegadinha: confundir P(A|B) com P(B|A). Bayes existe justamente para inverter a condição."
+    },
+    {
+      "titulo": "F. Teste diagnóstico: falso positivo e falso negativo",
+      "texto": [
+        "Em um teste, a **sensibilidade** é P(teste positivo | doente) e a **especificidade** é P(teste negativo | não doente). Com prevalência baixa, mesmo um teste bom pode gerar muitos falsos positivos, e P(doente | positivo) fica baixa."
+      ],
+      "itens": [
+        "Sensibilidade: P(positivo | [[doente]]).",
+        "Especificidade: P(negativo | [[não doente]]).",
+        "P(doente | positivo) pode ser baixa com [[prevalência baixa]]."
+      ],
+      "exemplo": "Com prevalência de 1%, sensibilidade de 90% e 5% de falsos positivos: P(positivo) = 0,009 + 0,0495 = 0,0585, e P(doente | positivo) ≈ 15,4%.",
+      "atencao": "Pegadinha: sensibilidade alta não significa que um resultado positivo indique, quase certamente, doença."
+    },
+    {
+      "titulo": "G. Pegadinhas do Cebraspe",
+      "texto": [
+        "Quase sempre a questão troca uma condição por outra, confunde disjunção com independência ou esquece de multiplicar pela probabilidade do grupo. Antes de calcular, identifique o espaço amostral, se há condição e se os eventos são disjuntos, independentes ou nenhum dos dois."
+      ],
+      "itens": [
+        "Condição muda o espaço: [[P(A|B)]] usa só os casos de B.",
+        "Disjunção: [[P(A ∩ B) = 0]].",
+        "Independência: [[P(A ∩ B) = P(A)·P(B)]]."
+      ],
+      "exemplo": "Duas moedas: A = cara na primeira, B = cara na segunda. Os eventos são independentes, e P(A ∩ B) = 1/4.",
+      "atencao": "Pegadinha: 'nenhum dos dois' é comum. Eventos podem ser dependentes e não disjuntos."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Axiomas de Kolmogorov",
+      "cor": "azul",
+      "linhas": [
+        "P(A) ≥ 0",
+        "P(Ω) = 1",
+        "Disjuntos: P(A ∪ B) = P(A) + P(B)"
+      ],
+      "caiEmProva": "Qual axioma dá a soma simples."
+    },
+    {
+      "titulo": "Propriedades",
+      "cor": "verde",
+      "linhas": [
+        "0 ≤ P(A) ≤ 1",
+        "P(Ā) = 1 - P(A)",
+        "P(∅) = 0",
+        "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)"
+      ],
+      "caiEmProva": "Cálculo de união com interseção."
+    },
+    {
+      "titulo": "Condicional × independência",
+      "cor": "vermelho",
+      "linhas": [
+        "P(A|B) = P(A∩B) ÷ P(B)",
+        "Independentes: P(A∩B) = P(A)·P(B)",
+        "Independentes: P(A|B) = P(A)",
+        "Disjuntos com P > 0 são dependentes"
+      ],
+      "caiEmProva": "Distinguir disjunção de independência."
+    },
+    {
+      "titulo": "Bayes em 3 passos",
+      "cor": "roxo",
+      "linhas": [
+        "1. Calcule P(A) pela probabilidade total",
+        "2. Monte P(B|A) = P(A|B)·P(B) ÷ P(A)",
+        "3. Confira se a soma das partes dá 1"
+      ],
+      "caiEmProva": "Cálculo da probabilidade inversa."
+    },
+    {
+      "titulo": "Teste diagnóstico",
+      "cor": "laranja",
+      "linhas": [
+        "Sensibilidade: P(positivo | doente)",
+        "Especificidade: P(negativo | não doente)",
+        "Baixa prevalência: valor preditivo positivo (VPP) baixo"
+      ],
+      "caiEmProva": "Falso positivo com prevalência baixa."
+    },
+    {
+      "titulo": "Contagem simples",
+      "cor": "verde",
+      "linhas": [
+        "Casos favoráveis ÷ possíveis",
+        "Evento complementar: 1 - P",
+        "Combinação: C(n, k)"
+      ],
+      "caiEmProva": "Contagem de casos em espaço equiprovável."
+    },
+    {
+      "titulo": "Pegadinhas",
+      "cor": "vermelho",
+      "linhas": [
+        "Disjunto não é independente",
+        "P(A|B) ≠ P(B|A) em geral",
+        "Condição reduz o espaço amostral"
+      ],
+      "caiEmProva": "Troca de condição e disjunção."
+    },
+    {
+      "titulo": "Eventos de dois dados",
+      "cor": "azul",
+      "linhas": [
+        "Espaço com 36 resultados",
+        "P(soma = 7) = 6/36 = 1/6",
+        "P(soma par) = 1/2"
+      ],
+      "caiEmProva": "Cálculo de soma em dois dados."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Axiomas e propriedades de probabilidade",
+      "banca": "Cebraspe",
+      "como": "Afirmações sobre P(Ω), P(Ā) e limites de P. Pegadinha: probabilidade negativa ou maior que 1."
+    },
+    {
+      "ponto": "Soma de probabilidades: disjuntos e união",
+      "banca": "Cebraspe",
+      "como": "Cálculo de P(A ∪ B) com ou sem interseção. Pegadinha: usar a soma simples em eventos que não são disjuntos."
+    },
+    {
+      "ponto": "Probabilidade condicional",
+      "banca": "Cebraspe",
+      "como": "Cálculo de P(A|B) = P(A ∩ B) ÷ P(B). Pegadinha: trocar P(A|B) por P(B|A)."
+    },
+    {
+      "ponto": "Independência de eventos",
+      "banca": "Cebraspe",
+      "como": "Teste P(A ∩ B) = P(A)·P(B). Pegadinha: confundir disjuntos com independentes."
+    },
+    {
+      "ponto": "Dados e moedas: espaço equiprovável",
+      "banca": "Cebraspe",
+      "como": "Contagem de casos favoráveis em dados, moedas e urnas. Pegadinha: esquecer se a extração é com ou sem reposição."
+    },
+    {
+      "ponto": "Urnas com e sem reposição",
+      "banca": "Cebraspe",
+      "como": "Probabilidade de extrações sucessivas. Pegadinha: não atualizar o total após retirar uma bola."
+    },
+    {
+      "ponto": "Probabilidade total",
+      "banca": "Cebraspe",
+      "como": "Cálculo de P(A) somando por partição. Pegadinha: somar sem multiplicar pela probabilidade do grupo."
+    },
+    {
+      "ponto": "Teorema de Bayes",
+      "banca": "Cebraspe",
+      "como": "Inversão de condicional com probabilidade total no denominador. Pegadinha: calcular P(A|B) quando a questão pede P(B|A)."
+    },
+    {
+      "ponto": "Teste diagnóstico: sensibilidade e especificidade",
+      "banca": "Cebraspe",
+      "como": "Interpretação de falsos positivos e negativos. Pegadinha: tratar sensibilidade como probabilidade de doença dado o resultado."
+    },
+    {
+      "ponto": "Probabilidade do complementar",
+      "banca": "Cebraspe",
+      "como": "P(Ā) = 1 - P(A). Pegadinha: na condicional, o complementar vale só com o mesmo condicionante: P(Ā|B) = 1 - P(A|B), e não 1 - P(A|B̄)."
+    },
+    {
+      "ponto": "Combinação e contagem de subconjuntos",
+      "banca": "Cebraspe",
+      "como": "Cálculo de C(n, k). Pegadinha: usar arranjo quando a ordem não importa."
+    },
+    {
+      "ponto": "Espaço amostral equiprovável",
+      "banca": "Cebraspe",
+      "como": "Probabilidade clássica com casos favoráveis e possíveis. Pegadinha: assumir equiprobabilidade sem justificativa."
+    },
+    {
+      "ponto": "Eventos independentes em sequência",
+      "banca": "Cebraspe",
+      "como": "Produto de probabilidades de eventos independentes. Pegadinha: multiplicar eventos dependentes."
+    },
+    {
+      "ponto": "Diagramas de Venn e união",
+      "banca": "Cebraspe",
+      "como": "Leitura de conjuntos e cálculo de união e interseção. Pegadinha: contar o elemento da interseção duas vezes."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Axioma 1 de Kolmogorov",
+      "v": "P(A) ≥ 0 para qualquer evento."
+    },
+    {
+      "f": "Axioma 2 de Kolmogorov",
+      "v": "P(Ω) = 1."
+    },
+    {
+      "f": "Axioma 3 de Kolmogorov",
+      "v": "Para disjuntos, P(A ∪ B) = P(A) + P(B)."
+    },
+    {
+      "f": "P(Ā) em função de P(A)",
+      "v": "1 - P(A)."
+    },
+    {
+      "f": "P(∅)",
+      "v": "0."
+    },
+    {
+      "f": "P(A ∪ B) com interseção",
+      "v": "P(A) + P(B) - P(A ∩ B)."
+    },
+    {
+      "f": "P(A|B)",
+      "v": "P(A ∩ B) ÷ P(B), com P(B) > 0."
+    },
+    {
+      "f": "Independência: fórmula",
+      "v": "P(A ∩ B) = P(A)·P(B)."
+    },
+    {
+      "f": "Independência: versão condicional",
+      "v": "P(A|B) = P(A)."
+    },
+    {
+      "f": "Disjuntos com probabilidades positivas são independentes?",
+      "v": "Não. São dependentes."
+    },
+    {
+      "f": "P(A ∩ B) = 0 significa",
+      "v": "Eventos disjuntos (mutuamente exclusivos)."
+    },
+    {
+      "f": "Dado: P(par) e P(maior que 4)",
+      "v": "1/2 e 1/3, respectivamente."
+    },
+    {
+      "f": "Dado: P(par e maior que 4)",
+      "v": "1/6 (só o 6); igual a 1/2 × 1/3, logo independentes."
+    },
+    {
+      "f": "Duas moedas: P(duas caras)",
+      "v": "1/4."
+    },
+    {
+      "f": "Três moedas: P(três caras)",
+      "v": "1/8."
+    },
+    {
+      "f": "Três moedas: P(pelo menos uma coroa)",
+      "v": "7/8."
+    },
+    {
+      "f": "Dois dados: P(soma = 7)",
+      "v": "6/36 = 1/6."
+    },
+    {
+      "f": "Dois dados: P(soma par)",
+      "v": "1/2."
+    },
+    {
+      "f": "Urna 3 vermelhas e 2 azuis, sem reposição: P(2 vermelhas)",
+      "v": "3/5 × 2/4 = 3/10."
+    },
+    {
+      "f": "Urna 3 vermelhas e 2 azuis, com reposição: P(2 vermelhas)",
+      "v": "(3/5)² = 9/25."
+    },
+    {
+      "f": "Probabilidade total: fórmula",
+      "v": "P(A) = Σ P(A|B_i)·P(B_i)."
+    },
+    {
+      "f": "Bayes: fórmula",
+      "v": "P(B|A) = P(A|B)·P(B) ÷ P(A)."
+    },
+    {
+      "f": "Bayes: denominador",
+      "v": "Calculado pela probabilidade total."
+    },
+    {
+      "f": "Sensibilidade",
+      "v": "P(teste positivo | doente)."
+    },
+    {
+      "f": "Especificidade",
+      "v": "P(teste negativo | não doente)."
+    },
+    {
+      "f": "Prevalência baixa e teste positivo",
+      "v": "Pode haver muitos falsos positivos, com P(doente | positivo) baixa."
+    },
+    {
+      "f": "Pegadinha de P(A|B) e P(B|A)",
+      "v": "Trocar a condição muda o valor em geral."
+    },
+    {
+      "f": "Condicional com P(B) = 0",
+      "v": "Não definida."
+    },
+    {
+      "f": "Diferença entre espaço amostral e evento",
+      "v": "Ω contém todos os resultados; evento é subconjunto de Ω."
+    },
+    {
+      "f": "Probabilidade de evento impossível",
+      "v": "Zero."
+    },
+    {
+      "f": "Probabilidade de evento certo",
+      "v": "Um."
+    },
+    {
+      "f": "Número de subconjuntos de 2 elementos de 6",
+      "v": "C(6,2) = 15."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em lançamento de um dado honesto, A é o evento 'sair número par' e B é 'sair número maior que 4'. Considere os itens a seguir. I) P(A) = 1/2. II) P(B) = 1/3. III) A e B são independentes. IV) A e B são mutuamente exclusivos. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "A = {2,4,6}, B = {5,6}, A ∩ B = {6}. P(A ∩ B) = 1/6 = 1/2 × 1/3: independentes. Não são disjuntos, pois 6 está nos dois."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma urna tem 3 bolas vermelhas e 2 azuis. Duas bolas são sorteadas com reposição. Considere os itens a seguir. I) a probabilidade de duas vermelhas é 9/25. II) a probabilidade de duas azuis é 4/25. III) a probabilidade de uma vermelha e uma azul é 12/25. IV) a probabilidade de duas vermelhas é 3/10. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Com reposição: (3/5)² = 9/25; (2/5)² = 4/25; 2 × (3/5)(2/5) = 12/25. Sem reposição, duas vermelhas dão 3/10, mas a questão diz com reposição."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sejam P(A) = 0,5, P(B) = 0,4 e P(A ∩ B) = 0,1. Considere os itens a seguir. I) P(A ∪ B) = 0,8. II) P(A | B) = 0,25. III) A e B são independentes. IV) P(Ā) = 0,6. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "P(A ∪ B) = 0,5 + 0,4 - 0,1 = 0,8. P(A|B) = 0,1 ÷ 0,4 = 0,25. Como 0,5 × 0,4 = 0,2 ≠ 0,1, não são independentes. P(Ā) = 1 - 0,5 = 0,5, e não 0,6."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma fábrica tem as máquinas A (60% das peças, 2% de defeito) e B (40%, 5% de defeito). Uma peça é sorteada. Considere os itens a seguir. I) P(defeituosa) = 3,2%. II) P(veio de A | defeituosa) = 37,5%. III) P(veio de B | defeituosa) = 40%. IV) P(veio de A | defeituosa) = 60%. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "P(def) = 0,032. P(A|def) = 0,012 ÷ 0,032 = 0,375. P(B|def) = 0,02 ÷ 0,032 = 0,625, não 40%. A probabilidade de A não é 60% dada a defeituosa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Eventos A e B são disjuntos, com P(A) = 0,3 e P(B) = 0,4. Considere os itens a seguir. I) P(A ∩ B) = 0. II) P(A ∪ B) = 0,12. III) A e B são independentes. IV) P(A | B) = 0,3. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "B",
+      "comentario": "Disjuntos: P(A ∩ B) = 0 e P(A ∪ B) = 0,7 (não 0,12). Disjuntos com probabilidades positivas não são independentes. P(A|B) = 0."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sejam P(A) = 0,5, P(B) = 0,6 e P(A ∩ B) = 0,2. Considere os itens a seguir. I) P(A | B) = 1/3. II) P(B | A) = 0,4. III) A e B são independentes. IV) P(A ∪ B) = 0,9. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "P(A|B) = 0,2 ÷ 0,6 = 1/3. P(B|A) = 0,2 ÷ 0,5 = 0,4. Independência exigiria 0,3. P(A ∪ B) = 0,5 + 0,6 - 0,2 = 0,9."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um teste com prevalência de 1%, sensibilidade de 90% e 5% de falsos positivos. Considere os itens a seguir. I) a probabilidade de resultado positivo é 5,85%. II) P(doente | positivo) é cerca de 15,4%. III) P(doente | positivo) é 90%, a sensibilidade. IV) P(positivo | doente) é 95%. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "P(positivo) = 0,009 + 0,99·0,05 = 0,0585. P(doente|positivo) = 0,009 ÷ 0,0585 = 0,154. A sensibilidade é P(positivo|doente) = 90%, que não é a P(doente|positivo)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em dois lançamentos de dados honestos, considere os itens a seguir. I) P(soma = 7) = 1/6. II) P(soma par) = 1/2. III) P(soma = 7 e primeiro dado = 1) = 1/36. IV) P(soma = 7 e primeiro dado = 3) = 1/36. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "E",
+      "comentario": "Soma 7: 6 casos em 36 (1/6). Soma par: 18 casos (1/2). Soma 7 com primeiro 1: (1,6), 1/36. Com primeiro 3: (3,4), 1/36."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um espaço amostral equiprovável, considere os itens a seguir. I) uma moeda honesta lançada três vezes tem P(três caras) = 1/8. II) P(exatamente duas caras) = 1/2. III) P(pelo menos uma coroa) = 7/8. IV) P(exatamente duas caras) = 3/8. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Três moedas: 8 resultados. Três caras: 1/8. Exatamente duas caras: 3/8. Pelo menos uma coroa: 1 - 1/8 = 7/8."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere o evento A com P(A) = 0,3 e o evento B com P(B) = 0,6, e P(A ∩ B) = 0,1. Considere os itens a seguir. I) P(Ā) = 0,7. II) P(A ∪ B) = 0,8. III) P(B | A) = 0,6. IV) A e B são independentes. A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "P(Ā) = 0,7. P(A ∪ B) = 0,3 + 0,6 - 0,1 = 0,8. P(B|A) = 0,1 ÷ 0,3 = 1/3, e não 0,6 (que é P(B)). Independência exigiria P(A ∩ B) = 0,18, e não 0,1."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Os eventos B_1, ..., B_n formam uma partição do espaço amostral e A é outro evento, com as probabilidades P(A|B_i) conhecidas. Considere os itens a seguir. I) a probabilidade total de A é a soma dos produtos P(A|B_i)·P(B_i). II) a probabilidade total dispensa que os B_i formem partição. III) Bayes inverte a condicional, usando P(A) no denominador. IV) Bayes usa P(B|A) para obter P(A|B). A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "A probabilidade total exige partição e soma dos produtos (I certo, II errado). Bayes usa P(A|B_i) para obter P(B_i|A), com P(A) no denominador (III certo). O item IV troca os papéis: P(B|A) é o resultado, e não a entrada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere uma pergunta sobre condicionais e independência, com os itens a seguir. I) P(A|B) = P(A) implica independência. II) eventos disjuntos com probabilidade positiva são independentes. III) P(A|B) só é definida se P(B) > 0. IV) P(A|B) é sempre igual a P(B|A). A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Independência equivale a P(A|B) = P(A). Disjuntos são dependentes. A condicional exige P(B) > 0. Em geral, P(A|B) ≠ P(B|A)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os axiomas de Kolmogorov, assinale a opção correta.",
+      "alternativas": [
+        "A) A probabilidade do espaço amostral é 1, e a de qualquer evento está entre 0 e 1.",
+        "B) Eventos disjuntos sempre são independentes.",
+        "C) P(A ∪ B) = P(A) + P(B) vale sempre, mesmo sem disjunção.",
+        "D) P(Ā) = P(A).",
+        "E) P(∅) = 1."
+      ],
+      "gabarito": "A",
+      "comentario": "Os axiomas dão P(Ω) = 1 e 0 ≤ P ≤ 1. Disjuntos são dependentes; a soma simples exige disjunção; P(Ā) = 1 - P(A); P(∅) = 0."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sabendo que P(A ∩ B) = 0,15 e P(B) = 0,30, assinale a opção correta.",
+      "alternativas": [
+        "A) P(A | B) = 0,5",
+        "B) P(A | B) = 0,15",
+        "C) P(A | B) = 0,45",
+        "D) P(A | B) = 2",
+        "E) P(A | B) = 0,3"
+      ],
+      "gabarito": "A",
+      "comentario": "P(A|B) = 0,15 ÷ 0,30 = 0,5."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Duas moedas honestas são lançadas. A é 'cara na primeira', B é 'cara na segunda'. Assinale a opção correta.",
+      "alternativas": [
+        "A) A e B são independentes.",
+        "B) A e B são mutuamente exclusivos.",
+        "C) P(A ∩ B) = 0.",
+        "D) P(A ∪ B) = 1.",
+        "E) P(A ∩ B) = 1/2."
+      ],
+      "gabarito": "A",
+      "comentario": "P(A) = P(B) = 1/2 e P(A ∩ B) = 1/4 = P(A)·P(B). Eles não são disjuntos, pois podem ocorrer juntos. P(A ∪ B) = 3/4."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sejam P(A) = 0,4, P(B|A) = 0,5 e P(B|Ā) = 0,2. Assinale a opção correta.",
+      "alternativas": [
+        "A) P(B) = 0,10",
+        "B) P(B) = 0,32 e P(A | B) = 0,625",
+        "C) P(B) = 0,40",
+        "D) P(A | B) = 0,5",
+        "E) P(B) = 0,70"
+      ],
+      "gabarito": "B",
+      "comentario": "P(B) = 0,4·0,5 + 0,6·0,2 = 0,32. P(A|B) = P(A∩B) ÷ P(B) = 0,2 ÷ 0,32 = 0,625."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma população, P(homem) = 0,5, P(fumante | homem) = 0,2 e P(fumante | mulher) = 0,1. Assinale a opção correta.",
+      "alternativas": [
+        "A) P(fumante) = 0,2",
+        "B) P(homem | fumante) = 2/3",
+        "C) P(homem | fumante) = 0,5",
+        "D) P(fumante | mulher) = 0,2",
+        "E) P(fumante) = 0,3"
+      ],
+      "gabarito": "B",
+      "comentario": "P(fumante) = 0,5·0,2 + 0,5·0,1 = 0,15. P(homem|fumante) = 0,10 ÷ 0,15 = 2/3."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em dois dados honestos, sabendo que o primeiro é 3, a probabilidade de a soma ser 7 é:",
+      "alternativas": [
+        "A) 1/36",
+        "B) 1/6",
+        "C) 1/12",
+        "D) 1/5",
+        "E) 1/2"
+      ],
+      "gabarito": "B",
+      "comentario": "Com o primeiro dado 3, a soma 7 exige o segundo dado 4: 1 caso em 6, ou 1/6."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um evento A tem P(A) = 0,3, B tem P(B) = 0,5 e P(A ∩ B) = 0,1. A probabilidade de A ∪ B é:",
+      "alternativas": [
+        "A) 0,6",
+        "B) 0,65",
+        "C) 0,75",
+        "D) 0,8",
+        "E) 0,7"
+      ],
+      "gabarito": "E",
+      "comentario": "P(A ∪ B) = 0,3 + 0,5 - 0,1 = 0,7."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em um espaço amostral equiprovável com 20 resultados, um evento tem 5 resultados. Sua probabilidade é:",
+      "alternativas": [
+        "A) 1/5",
+        "B) 1/20",
+        "C) 1/2",
+        "D) 4/5",
+        "E) 1/4"
+      ],
+      "gabarito": "E",
+      "comentario": "P = 5 ÷ 20 = 1/4."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre P(A|B), P(B|A) e independência, assinale a opção correta.",
+      "alternativas": [
+        "A) Sempre são iguais.",
+        "B) P(A|B) = P(B|A) · P(A) sempre.",
+        "C) P(A|B) = P(A) sempre.",
+        "D) P(A|B) = P(A ∩ B)·P(B).",
+        "E) Em geral são diferentes: trocar a condição altera o valor, salvo se P(A) = P(B)."
+      ],
+      "gabarito": "E",
+      "comentario": "P(A|B) = P(A∩B)/P(B) e P(B|A) = P(A∩B)/P(A). São iguais só se P(A) = P(B). A independência é o caso particular P(A|B) = P(A)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Se P(A|B) = 0,6 e P(B) = 0,5, a probabilidade de A ∩ B é:",
+      "alternativas": [
+        "A) 0,1",
+        "B) 0,3",
+        "C) 0,2",
+        "D) 0,8",
+        "E) 1,1"
+      ],
+      "gabarito": "B",
+      "comentario": "P(A ∩ B) = P(A|B)·P(B) = 0,6 × 0,5 = 0,3."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

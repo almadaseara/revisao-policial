@@ -1,0 +1,986 @@
+{
+ "id": "p8c",
+ "titulo": "Lesões corporais (art. 129)",
+ "resumo": [
+  {
+   "titulo": "A. Visão geral: bem jurídico, classificação e formas do crime",
+   "texto": [
+    "O art. 129 protege a **integridade corporal e a saúde** (incolumidade física) de **outra pessoa**. Lesão é qualquer dano ao funcionamento normal do corpo, físico ou mental. É crime **comum**, de **forma livre** (soco, faca, veneno, omissão) e a **autolesão não é crime**, pelo princípio da alteridade (só se pune a ofensa ao bem jurídico de terceiro). Se há agressão sem dano à integridade ou à saúde (empurrão, puxão de cabelo), o fato é a contravenção de **vias de fato** (LCP, art. 21).",
+    "O Código organiza o crime em várias formas: **simples** (caput, a lesão leve, definida por exclusão), **qualificada pelo resultado** (grave, §1º; gravíssima, §2º; seguida de morte, §3º), **privilegiada** (§4º), **culposa** (§6º), **majorada** (§§7º, 8º-A, 10, 11 e 12) e as figuras especiais da **violência doméstica** (§9º) e da **violência de gênero** (§13). A divisão entre \"grave\" e \"gravíssima\" é doutrinária: o CP trata os §§1º e 2º como lesão de natureza grave, mas as penas são diferentes, e a prova usa os dois nomes.",
+    "As qualificadoras dos §§1º a 3º são **objetivas**: dependem do **resultado** produzido, e não do motivo do agente. O privilégio do §4º é **subjetivo**. Por isso a doutrina majoritária admite a lesão **qualificada-privilegiada** (resultado grave com relevante valor moral, por exemplo). Motivo torpe ou fútil **não qualifica** a lesão: pesa na pena-base ou como agravante."
+   ],
+   "lei": "Art. 129. Ofender a integridade corporal ou a saúde de outrem:\nPena - detenção, de três meses a um ano.",
+   "itens": [
+    "Bem jurídico: [[integridade corporal e saúde]] de outra pessoa; crime comum e de forma livre.",
+    "Autolesão: [[não é crime]] (princípio da alteridade).",
+    "Agressão sem lesão: contravenção de [[vias de fato]] (LCP, art. 21).",
+    "Lesão leve é definida por [[exclusão]]: o que não for grave, gravíssima ou morte.",
+    "Qualificadoras dos §§1º a 3º: [[objetivas]] (dependem do resultado).",
+    "Privilégio do §4º: [[subjetivo]]; admite combinação com resultado qualificador.",
+    "Motivo torpe ou fútil não qualifica a lesão: vai para pena-base ou agravante."
+   ],
+   "exemplo": "Pedro dá um empurrão em Lucas, que não sofre nenhum dano: vias de fato. Se o empurrão derruba Lucas e quebra seu braço, há lesão corporal.",
+   "atencao": "\"Lesão gravíssima\" não é expressão do Código: é o nome que a doutrina dá ao §2º. Se a questão disser \"lesão grave\", pense no §1º (1 a 5 anos); \"gravíssima\", no §2º (2 a 8 anos)."
+  },
+  {
+   "titulo": "B. Lesão corporal leve (caput) e ação penal",
+   "texto": [
+    "A lesão leve é a do caput: **detenção de 3 meses a 1 ano**. A pena máxima não passa de 2 anos, então é **infração de menor potencial ofensivo**, de competência do Juizado Especial Criminal, com transação penal e composição civil.",
+    "A ação penal, em regra, é **pública incondicionada**, porque o CP não diz o contrário. Mas o art. 88 da Lei 9.099/95 exige **representação** para a lesão **leve** e a **culposa**. Isso vale quando a lesão é leve e não há outra regra especial.",
+    "A grande exceção é a **violência doméstica contra a mulher**: a ação é **pública incondicionada**, qualquer que seja a extensão da lesão (STF, ADI 4424; Súmula 542 do STJ). Nesses casos não há JECrim (Lei 11.340, art. 41), então também não cabem transação penal nem suspensão condicional do processo (Súmula 536 do STJ)."
+   ],
+   "lei": "Lei 9.099/95, Art. 88. Além das hipóteses do Código Penal e da legislação especial, dependerá de representação a ação penal relativa aos crimes de lesões corporais leves e lesões culposas.",
+   "itens": [
+    "Lesão leve: detenção de [[3 meses a 1 ano]]; infração de menor potencial ofensivo.",
+    "Leve e culposa: ação pública [[condicionada à representação]] (Lei 9.099, art. 88).",
+    "Lesão grave, gravíssima e seguida de morte: ação pública [[incondicionada]].",
+    "Violência doméstica contra a mulher: ação [[incondicionada]], mesmo se leve (Súmula 542).",
+    "Lei Maria da Penha afasta a Lei 9.099: sem [[transação penal]] nem sursis processual (Súmula 536)."
+   ],
+   "exemplo": "Uma briga de vizinhos que termina com um soco e escoriações leves depende de representação da vítima. Já o marido que causa as mesmas escoriações na esposa responde em ação incondicionada.",
+   "juris": [
+    {
+     "t": "STJ, Súmula 542: a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.",
+     "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+     "status": "vigente"
+    },
+    {
+     "t": "STF, ADI 4424 (Plenário, 09/02/2012): interpretação conforme à Lei Maria da Penha para assentar a natureza incondicionada da ação penal na lesão corporal contra a mulher no ambiente doméstico, pouco importando a extensão da lesão.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Súmula 536: a suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.",
+     "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Lesão leve = representação, salvo violência doméstica contra a mulher. A banca costuma trocar \"mulher\" por \"qualquer vítima de violência doméstica\": para o homem agredido pela esposa, a regra da Súmula 542 não se aplica."
+  },
+  {
+   "titulo": "C. Lesão privilegiada e substituição da detenção por multa (§§4º e 5º)",
+   "texto": [
+    "O §4º permite ao juiz **reduzir a pena de 1/6 a 1/3** quando o agente age por **relevante valor social ou moral** ou **sob domínio de violenta emoção, logo em seguida a injusta provocação da vítima**. São as mesmas hipóteses do privilégio do homicídio. O verbo é \"pode\", mas a jurisprudência trata o privilégio como **direito subjetivo do réu** quando reconhecido (e, no júri, o quesito é obrigatório).",
+    "O §5º autoriza o juiz a **substituir a detenção por multa** quando as lesões **não forem graves** e (I) ocorrer alguma hipótese do §4º ou (II) as **lesões forem recíprocas**. Como só a lesão **leve** dolosa é punida com detenção, a substituição só cabe nela. Não alcança lesão grave, gravíssima ou seguida de morte, nem a culposa por si só (a culposa tem sua pena própria).",
+    "Para a lesão grave ou gravíssima privilegiada (qualificada-privilegiada), a doutrina majoritária admite a redução do §4º, porque as qualificadoras são objetivas e o privilégio é subjetivo."
+   ],
+   "lei": "§ 4° Se o agente comete o crime impelido por motivo de relevante valor social ou moral ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço.\n§ 5° O juiz, não sendo graves as lesões, pode ainda substituir a pena de detenção pela de multa:\nI - se ocorre qualquer das hipóteses do parágrafo anterior;\nII - se as lesões são recíprocas.",
+   "itens": [
+    "Privilégio: redução de [[1/6 a 1/3]] (valor social ou moral; violenta emoção após injusta provocação).",
+    "Substituição por multa (§5º): só se as lesões [[não forem graves]].",
+    "Hipóteses da multa: privilégio ou lesões [[recíprocas]].",
+    "Só a lesão [[leve]] é punida com detenção, logo só nela cabe a substituição.",
+    "Privilégio [[subjetivo]] + qualificadora do resultado [[objetiva]] = combinação possível."
+   ],
+   "exemplo": "José está lavando o carro quando Pedro risca a lataria com uma chave. Enfurecido, José dá um soco em Pedro, causando lesão leve. Há violenta emoção logo em seguida a injusta provocação: José merece a redução de 1/6 a 1/3 e pode ter a detenção trocada por multa.",
+   "atencao": "A violenta emoção do privilégio exige que a reação seja **logo em seguida** à provocação injusta. Se houve tempo para esfriar a cabeça, não há privilégio (cai na atenuante genérica, se for o caso). Reciprocidade de lesões também permite a multa."
+  },
+  {
+   "titulo": "D. Lesão corporal de natureza grave (§1º)",
+   "texto": [
+    "A lesão grave é punida com **reclusão de 1 a 5 anos** e ocorre se resulta: (I) **incapacidade para as ocupações habituais por mais de 30 dias**; (II) **perigo de vida**; (III) **debilidade permanente de membro, sentido ou função**; (IV) **aceleração de parto**.",
+    "**Incapacidade por mais de 30 dias** quer dizer 31 dias ou mais, para **qualquer ocupação habitual lícita** (trabalho, estudo, lazer, esporte). Se a ocupação habitual é ilícita (o ladrão que fica sem poder furtar), não há resultado agravador. Exige exame complementar após o 30º dia (CPP, art. 168, §2º), suprível por prova testemunhal. **Perigo de vida** é o risco **concreto** de morte, atestado por perícia, e exige **dolo apenas de lesão**: com dolo de matar, seria tentativa de homicídio.",
+    "**Debilidade** é o enfraquecimento da função (audição parcialmente comprometida). Em **órgãos duplos** (olhos, rins), perder um deles é só debilidade, portanto lesão **grave**. **Aceleração de parto** é o nascimento prematuro, com o bebê vivo, causado pela agressão: o agente precisa saber da gravidez. Se queria o aborto e só acelerou o parto, responde por **tentativa de aborto sem consentimento (art. 125)** em concurso com a lesão leve da gestante.",
+    "Como a pena mínima é de 1 ano, a lesão grave **admite suspensão condicional do processo** (Lei 9.099, art. 89), salvo se for violência doméstica contra a mulher (Súmula 536 do STJ)."
+   ],
+   "lei": "§ 1º Se resulta:\nI - Incapacidade para as ocupações habituais, por mais de trinta dias;\nII - perigo de vida;\nIII - debilidade permanente de membro, sentido ou função;\nIV - aceleração de parto:\nPena - reclusão, de um a cinco anos.",
+   "itens": [
+    "Lesão grave: reclusão de [[1 a 5 anos]].",
+    "Incapacidade: mais de [[30 dias]] (31 ou mais), para ocupação habitual [[lícita]].",
+    "Perigo de vida: risco [[concreto]]; o agente não pode ter dolo de matar.",
+    "Debilidade permanente: [[enfraquecimento]] de membro, sentido ou função.",
+    "Perda de um órgão duplo (um olho, um rim): lesão [[grave]] (debilidade), não gravíssima.",
+    "Aceleração de parto: o agente deve [[conhecer a gravidez]]; bebê nasce vivo.",
+    "Dolo de aborto + só aceleração de parto: tentativa do art. [[125]] + lesão leve.",
+    "Pena mínima de 1 ano: cabe [[suspensão condicional do processo]]."
+   ],
+   "exemplo": "Pedro é agredido e fica 45 dias sem poder trabalhar nem fazer sua atividade física habitual: lesão grave (§1º, I). Se a agressão tivesse deixado só 30 dias de afastamento, seria leve.",
+   "atencao": "\"Mais de 30 dias\" não inclui o 30º dia. E a incapacidade é para as ocupações **habituais**, não só para o trabalho: estudo, lazer e esporte contam, desde que lícitos."
+  },
+  {
+   "titulo": "E. Lesão corporal gravíssima (§2º)",
+   "texto": [
+    "A lesão gravíssima é punida com **reclusão de 2 a 8 anos** e ocorre se resulta: (I) **incapacidade permanente para o trabalho**; (II) **enfermidade incurável**; (III) **perda ou inutilização de membro, sentido ou função**; (IV) **deformidade permanente**; (V) **aborto**.",
+    "A **incapacidade permanente** é, para a corrente que prevalece, para o **trabalho em geral**, mas com cautela: se a restrição for muito severa (o jogador de futebol que não pode mais praticar nenhum esporte profissional), aplica-se a qualificadora. **Enfermidade incurável** é a que não tem cura segundo a medicina da época do crime; se há tratamento e a vítima o recusa, não incide. A **perda** pode ser por **mutilação** (a própria conduta) ou **amputação** (intervenção médica necessária); a **inutilização** é a perda **total** da função com o membro ainda presente. Inutilização parcial é só debilidade (grave).",
+    "A **deformidade permanente** é o dano estético relevante e duradouro, que causa repulsa a quem vê e vergonha a quem porta. Prevalece que **não precisa estar em parte visível** do corpo. O STJ entende que cirurgia reparadora posterior, a que a vítima não é obrigada a se submeter, não afasta a qualificadora. Quanto ao **aborto**, o resultado é **culposo** (preterdolo): se o agente quis o aborto, responde pelo art. 125 em concurso com a lesão.",
+    "Na lesão gravíssima **não cabe** suspensão condicional do processo, porque a pena mínima é de 2 anos."
+   ],
+   "lei": "§ 2° Se resulta:\nI - Incapacidade permanente para o trabalho;\nII - enfermidade incurável;\nIII - perda ou inutilização do membro, sentido ou função;\nIV - deformidade permanente;\nV - aborto:\nPena - reclusão, de dois a oito anos.",
+   "itens": [
+    "Lesão gravíssima: reclusão de [[2 a 8 anos]].",
+    "Incapacidade [[permanente]] para o trabalho (em geral, com cautela nos casos severos).",
+    "Enfermidade incurável: sem cura pela medicina da [[época do crime]]; recusa de tratamento não qualifica.",
+    "Perda: por [[mutilação]] (conduta) ou [[amputação]] (cirurgia); inutilização: perda [[total]] da função.",
+    "Deformidade permanente: dano [[estético]] relevante, ainda que em parte não exposta.",
+    "Aborto como resultado é [[culposo]]; com dolo de aborto, é art. 125 + lesão.",
+    "Perda de [[um só]] membro (braço, perna) é gravíssima; perda de um olho ou rim é só grave."
+   ],
+   "exemplo": "Em uma briga, José decepa o dedo indicador de Pedro: perda de membro (mutilação), lesão gravíssima. Se o chute no ouvido só deixa Pedro com audição reduzida, é debilidade de sentido: lesão grave.",
+   "atencao": "Deformidade permanente é dano **estético** (físico). Alteração de personalidade ou sequela psicológica não a configura, como cobrou a FCC. E nunca confunda debilidade (grave, §1º) com perda/inutilização (gravíssima, §2º)."
+  },
+  {
+   "titulo": "F. Lesão corporal seguida de morte (§3º) e a versão antifacção (§3º-A)",
+   "texto": [
+    "É o **crime preterdoloso** por excelência: **dolo na lesão e culpa na morte**. A lei exige que as circunstâncias evidenciem que o agente **não quis o resultado nem assumiu o risco de produzi-lo**. Pena: **reclusão de 4 a 12 anos**. Exemplo clássico: um soco com intenção de lesionar, a vítima cai, bate a cabeça e morre.",
+    "Se houve dolo quanto à morte, **direto ou eventual**, o crime é **homicídio doloso**. **Não existe \"homicídio preterdoloso\"**: a lesão seguida de morte não recebe as qualificadoras do art. 121. Como não é crime doloso contra a vida, **não vai a júri**: é julgado pelo juiz singular. Por ser preterdoloso, **não admite tentativa**. Se o resultado morte era imprevisível (concausa que rompe o nexo, como o fio de alta tensão exposto), o agente responde só pela lesão dolosa.",
+    "A **Lei 15.358/2026** criou o **§3º-A**: se a lesão seguida de morte é cometida no contexto da atuação (ou para os objetivos) de **organização criminosa ultraviolenta (facção)**, **milícia privada ou grupo paramilitar**, a pena é de **reclusão de 20 a 40 anos**. Não basta pertencer ao grupo: o crime deve ocorrer **no contexto da atuação** do grupo. Facção, para a lei, é o agrupamento de 3 ou mais pessoas que usa violência, grave ameaça ou coação para impor controle territorial ou social, intimidar populações ou autoridades, ou atacar serviços e infraestrutura essenciais."
+   ],
+   "lei": "§ 3° Se resulta morte e as circunstâncias evidenciam que o agente não quis o resultado, nem assumiu o risco de produzi-lo:\nPena - reclusão, de quatro a doze anos.\n§ 3º-A. No crime previsto no § 3º deste artigo, se cometido no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:\nPena - reclusão, de 20 (vinte) a 40 (quarenta) anos.",
+   "itens": [
+    "Lesão seguida de morte: dolo na [[lesão]], culpa na [[morte]] (preterdolo).",
+    "Pena: reclusão de [[4 a 12 anos]].",
+    "Dolo de matar (direto ou eventual): crime de [[homicídio]].",
+    "Competência: [[juiz singular]]; não vai ao Tribunal do Júri.",
+    "Crime preterdoloso: [[não admite tentativa]].",
+    "Facção, milícia ou grupo paramilitar no contexto de sua atuação: §3º-A, [[20 a 40 anos]].",
+    "Lei 15.358/2026 também criou o §[[8º-A]] (majorante de 2/3 para as demais lesões)."
+   ],
+   "exemplo": "Júlio dá um tapa em Jacinto, que é projetado contra um poste com fio de alta tensão exposto, algo que ninguém poderia prever. A morte não é imputável a Júlio (nem dolo nem culpa): ele responde apenas por lesão corporal dolosa.",
+   "atencao": "Não existe lesão corporal seguida de morte com dolo eventual. Se o agente assumiu o risco da morte, é homicídio doloso e o julgamento é no júri. O §3º-A só substitui a pena do §3º: nas demais lesões do contexto de facção, a regra é a majorante do §8º-A."
+  },
+  {
+   "titulo": "G. Lesão corporal culposa (§6º), majorante do §7º e perdão judicial (§8º)",
+   "texto": [
+    "A lesão culposa decorre da violação do dever objetivo de cuidado (imprudência, negligência ou imperícia). A pena é de **detenção de 2 meses a 1 ano**. É infração de menor potencial ofensivo, com ação condicionada à representação (Lei 9.099, art. 88). **Não há gradação**: a lesão culposa que deixa deformidade permanente continua sendo lesão culposa simples, porque os resultados dos §§1º e 2º só valem para a lesão **dolosa**.",
+    "Na direção de veículo automotor, aplica-se o **art. 303 do CTB**, pelo princípio da **especialidade**, e não o CP.",
+    "O **§7º** aumenta a pena em **1/3** nas hipóteses dos §§4º e 6º do art. 121. Na lesão **culposa**: inobservância de regra técnica de profissão, arte ou ofício; omissão de socorro imediato; não procurar diminuir as consequências do ato; fuga para evitar prisão em flagrante. Na lesão **dolosa**: vítima **menor de 14 ou maior de 60 anos**, ou crime por **milícia privada sob pretexto de segurança** ou por **grupo de extermínio**.",
+    "O **§8º** estende à lesão culposa o **perdão judicial** do homicídio culposo: o juiz pode deixar de aplicar a pena se as consequências atingiram o próprio agente de forma tão grave que a sanção se tornou desnecessária (pai que, sem querer, fere o filho). A sentença concessiva **extingue a punibilidade** e não gera reincidência."
+   ],
+   "lei": "§ 6° Se a lesão é culposa:\nPena - detenção, de dois meses a um ano.\n§ 7º Aumenta-se a pena de 1/3 (um terço) se ocorrer qualquer das hipóteses dos §§ 4º e 6º do art. 121 deste Código.\n§ 8º - Aplica-se à lesão culposa o disposto no § 5º do art. 121.",
+   "itens": [
+    "Lesão culposa: detenção de [[2 meses a 1 ano]].",
+    "Não há [[gradação]] na lesão culposa (nem grave, nem gravíssima).",
+    "Lesão culposa no trânsito: [[art. 303 do CTB]] (especialidade).",
+    "Majorante do §7º: [[1/3]].",
+    "Dolosa: vítima menor de [[14]] ou maior de [[60]], milícia ou grupo de extermínio.",
+    "Culposa: regra técnica, [[omissão de socorro]], não diminuir consequências, fuga.",
+    "§8º: aplica-se o [[perdão judicial]] à lesão culposa; extingue a punibilidade."
+   ],
+   "exemplo": "O médico que, por erro na cirurgia, causa a amputação da perna do paciente responde por lesão culposa (§6º), não por lesão gravíssima. A pena máxima de 1 ano mantém o caso no JECrim.",
+   "atencao": "A pegadinha é aplicar \"gravíssima\" à lesão culposa porque houve perda de membro: a gravidade do resultado só qualifica a lesão **dolosa**. E o aumento do §7º por vítima menor de 14 ou maior de 60 anos vale só para a lesão **dolosa**."
+  },
+  {
+   "titulo": "H. Violência doméstica (§§9º, 10 e 11) e as súmulas da Lei Maria da Penha",
+   "texto": [
+    "O **§9º** pune a lesão praticada contra **ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico, pessoa com quem conviva ou tenha convivido**, ou prevalecendo-se de **relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade**. Pena: **reclusão de 2 a 5 anos** (Lei 14.994/2024; antes, detenção de 3 meses a 3 anos). Protege **qualquer vítima**: homem, mulher, idoso, irmão. O trabalho doméstico foi incluído expressamente pela **Lei 15.455/2026** (patrão que agride o jardineiro ou a empregada).",
+    "A pena de 2 a 5 anos é mais grave que a anterior e **não retroage**: vale para fatos a partir de 10/10/2024. A inclusão expressa do trabalho doméstico pela Lei 15.455/2026 também só alcança fatos posteriores à sua vigência (DOU 02/07/2026, segundo o NEXO). Com a pena mínima de 2 anos, **não cabe suspensão condicional do processo**.",
+    "O §9º qualifica a lesão **leve** pela **relação** entre as partes, e não pelo resultado. Se a lesão é **grave, gravíssima ou seguida de morte** no contexto do §9º, aplica-se o §1º, §2º ou §3º com **aumento de 1/3** (**§10**). O **§11** aumenta em **1/3** a pena do §9º se a vítima é **pessoa com deficiência**. Esses dispositivos valem só para a lesão **dolosa**. Para a violência doméstica, não é necessária a **coabitação** (Súmula 600 do STJ): namorado, ex-companheiro, ex-marido entram.",
+    "Quando a vítima é **mulher**, incidem as súmulas da Lei Maria da Penha: ação **incondicionada** (542), **sem transação ou sursis processual** (536), **sem substituição por pena restritiva de direitos** (588) e **sem insignificância** (589)."
+   ],
+   "lei": "§ 9º Se a lesão for praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido, ou, ainda, prevalecendo-se o agente das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade:\nPena – reclusão, de 2 (dois) a 5 (cinco) anos.\n§ 10. Nos casos previstos nos §§ 1º a 3º deste artigo, se as circunstâncias são as indicadas no § 9º deste artigo, aumenta-se a pena em 1/3 (um terço).\n§ 11. Na hipótese do § 9º deste artigo, a pena será aumentada de um terço se o crime for cometido contra pessoa portadora de deficiência.",
+   "itens": [
+    "§9º: reclusão de [[2 a 5 anos]] desde a Lei 14.994/2024.",
+    "§9º qualifica a lesão [[leve]]; protege qualquer vítima, não só a mulher.",
+    "Lesão grave, gravíssima ou morte em contexto doméstico: pena do resultado + [[1/3]] (§10).",
+    "§11: vítima com [[deficiência]]: +1/3 sobre o §9º.",
+    "Violência doméstica não exige [[coabitação]] (Súmula 600).",
+    "Mulher em contexto doméstico: sem insignificância ([[589]]) e sem restritiva de direitos ([[588]]).",
+    "Pena mínima de 2 anos: [[não cabe]] suspensão condicional do processo."
+   ],
+   "exemplo": "José agride o irmão Pedro, de 18 anos, que se recusou a fazer tarefas domésticas, deixando-o incapacitado por mais de 30 dias: lesão grave (§1º, I) com aumento de 1/3 pelo §10.",
+   "juris": [
+    {
+     "t": "STJ, Súmula 588: a prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.",
+     "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Súmula 589: é inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+     "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, Súmula 600: para configuração da violência doméstica e familiar prevista no art. 5º da Lei 11.340/2006 não se exige a coabitação entre autor e vítima.",
+     "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Contexto doméstico + lesão LEVE = qualificadora do §9º. Contexto doméstico + lesão GRAVE/GRAVÍSSIMA/MORTE = majorante de 1/3 do §10. Quem troca as duas hipóteses erra a questão."
+  },
+  {
+   "titulo": "I. Lesão contra a mulher por razões da condição do sexo feminino (§13)",
+   "texto": [
+    "O §13 (incluído pela Lei 14.188/2021 e com pena atual dada pela Lei 14.994/2024) pune com **reclusão de 2 a 5 anos** a lesão praticada **contra a mulher, por razões da condição do sexo feminino**, nos termos do **§1º do art. 121-A**. São as mesmas razões do feminicídio: **violência doméstica e familiar** ou **menosprezo ou discriminação à condição de mulher**. Antes, a pena era de reclusão de 1 a 4 anos, e a nova pena **não retroage** (vale para fatos a partir de 10/10/2024).",
+    "Não basta que a vítima seja mulher e o contexto seja doméstico: é preciso **motivação de gênero** ou, ao menos, que a **vulnerabilidade** da vítima nas circunstâncias decorra de sua condição de mulher. Exemplo: o marido que, tomado de ciúme possessivo, espanca a esposa.",
+    "Como o §9º, o §13 qualifica apenas a lesão **dolosa leve**. Se a lesão é grave, gravíssima ou seguida de morte, aplicam-se os §§1º a 3º, com o aumento de 1/3 do §10 se estiver em contexto doméstico. A ação é **pública incondicionada** (Súmula 542)."
+   ],
+   "lei": "§ 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:\nPena – reclusão, de 2 (dois) a 5 (cinco) anos.",
+   "itens": [
+    "§13: lesão contra [[a mulher]] por razões da condição do sexo feminino.",
+    "Pena: reclusão de [[2 a 5 anos]] (antes, 1 a 4).",
+    "Razões do sexo feminino: [[violência doméstica e familiar]] ou menosprezo/discriminação à condição de mulher.",
+    "Aplica-se à lesão [[leve]]; para as demais, vale o §10 (aumento de 1/3).",
+    "Ação penal: [[pública incondicionada]]."
+   ],
+   "exemplo": "Hermes, ao ver mensagens de um homem convidando a esposa para um encontro, desfere socos no rosto dela. Há lesão contra a mulher por razões do sexo feminino (§13), em contexto de violência doméstica.",
+   "atencao": "Contra a mulher em violência doméstica, a banca pode oferecer o §9º e o §13 como alternativas. Quando o enunciado mostra motivação de gênero (ciúme possessivo, controle, menosprezo), o gabarito da FGV/DPE-RO 2025 (questão oficial abaixo) foi o §13."
+  },
+  {
+   "titulo": "J. Majorantes: lesão funcional e em instituição de ensino (§12), facção (§8º-A)",
+   "texto": [
+    "O **§12, I, a** aumenta a pena de **1/3 a 2/3** se a lesão dolosa é praticada contra **autoridade ou agente dos arts. 142 e 144 da CF** (Forças Armadas, PF, PRF, PFF, polícias civis, militares, bombeiros, e as guardas e polícias penais), integrantes do **sistema prisional** ou da **Força Nacional**, **no exercício da função ou em decorrência dela**, ou contra seu **cônjuge, companheiro ou parente consanguíneo até o 3º grau**, em razão dessa condição. O **§12, I, b** faz o mesmo para **membros do Judiciário, MP, Defensoria, Advocacia Pública e oficial de justiça** (parentes **inclusive por afinidade**).",
+    "Repare na diferença: na alínea **a**, o parentesco é só **consanguíneo**; na **b**, vale **também por afinidade**. Estender a afinidade à alínea \"a\" seria analogia em prejuízo do réu, vedada. As alterações de 2025 são **novatio legis in pejus** e só valem para fatos posteriores à vigência. No homicídio, o mesmo contexto é **qualificadora**; na lesão, é **majorante** (não muda a pena-base).",
+    "O **§12, I, c** aumenta de 1/3 a 2/3 a lesão dolosa praticada **nas dependências de instituição de ensino** (infantil, fundamental, médio ou superior, públicas ou privadas). O **§12, II** eleva a pena de **2/3 ao dobro** se, nas dependências da instituição, a vítima for **pessoa com deficiência ou doença limitante** ou o autor for **ascendente, padrasto, tio, irmão, cônjuge, tutor, empregador, alguém com autoridade sobre a vítima, professor ou funcionário da instituição** (Lei 15.159/2025).",
+    "O **§8º-A** (Lei 15.358/2026) aumenta a pena em **2/3** quando a lesão é praticada por integrante de **facção, grupo paramilitar ou milícia privada** no contexto da atuação do grupo, **exceto** na lesão seguida de morte, que tem a qualificadora do §3º-A. Evita-se, assim, o bis in idem."
+   ],
+   "lei": "§ 12. Aumenta-se a pena de:\nI - 1/3 (um terço) a 2/3 (dois terços) se a lesão dolosa for praticada:\na) contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal ou integrantes do sistema prisional ou da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até terceiro grau, em razão dessa condição;\nb) contra membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, de que tratam os arts. 131 e 132 da Constituição Federal, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição; ou\nc) nas dependências de instituição de ensino;\nII - 2/3 (dois terços) ao dobro se a lesão dolosa for praticada nas dependências de instituição de ensino e:\na) a vítima for pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental; ou\nb) o autor for ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela ou, ainda, for professor ou funcionário da instituição de ensino.",
+   "itens": [
+    "Lesão funcional: aumento de [[1/3 a 2/3]] (§12, I).",
+    "Exige que a lesão seja no exercício da função ou [[em decorrência dela]].",
+    "Alínea a (agentes de segurança): parentes [[consanguíneos]] até o 3º grau.",
+    "Alínea b (Judiciário, MP, Defensoria, advocacia pública, oficial de justiça): parentes inclusive por [[afinidade]].",
+    "Nas dependências de instituição de ensino: +[[1/3 a 2/3]].",
+    "Em instituição de ensino + vítima vulnerável ou autor com autoridade/professor: +[[2/3 ao dobro]].",
+    "§8º-A: facção, milícia ou grupo paramilitar: +[[2/3]], exceto lesão seguida de morte.",
+    "No homicídio contra agente de segurança é [[qualificadora]]; na lesão é [[majorante]]."
+   ],
+   "exemplo": "José, preso pelo policial militar Ricardo, agride a enteada de Ricardo por vingança. Não incide a majorante: enteada é parente por afinidade, e a alínea \"a\" só alcança consanguíneos. Se a vítima fosse enteada de um juiz, haveria a majorante (alínea \"b\").",
+   "atencao": "Dois erros típicos: (1) aplicar a majorante funcional sem relação com a função; (2) estender a afinidade (alínea b) aos agentes de segurança (alínea a). Em instituição de ensino, se o autor for o professor, o aumento é de 2/3 ao dobro, não 1/3 a 2/3."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Grave × gravíssima: o que cai em cada uma",
+   "cor": "azul",
+   "linhas": [
+    "**Grave (§1º), 1 a 5 anos:** incapacidade [[mais de 30 dias]]; perigo de vida; debilidade permanente; aceleração de parto.",
+    "**Gravíssima (§2º), 2 a 8 anos:** incapacidade [[permanente]] para o trabalho; enfermidade incurável; perda ou inutilização; deformidade permanente; aborto.",
+    "Debilidade = enfraquece (grave). Inutilização = perda total da função (gravíssima).",
+    "Órgão duplo (um olho, um rim): perda de um = [[grave]]."
+   ],
+   "caiEmProva": "Perda de um olho é lesão grave (debilidade), nunca gravíssima."
+  },
+  {
+   "titulo": "Penas da lesão corporal",
+   "cor": "vermelho",
+   "linhas": [
+    "Leve (caput): detenção, [[3 meses a 1 ano]].",
+    "Grave (§1º): reclusão, [[1 a 5 anos]].",
+    "Gravíssima (§2º): reclusão, [[2 a 8 anos]].",
+    "Seguida de morte (§3º): reclusão, [[4 a 12 anos]]; §3º-A: [[20 a 40 anos]].",
+    "Culposa (§6º): detenção, [[2 meses a 1 ano]].",
+    "Violência doméstica (§9º) e de gênero (§13): reclusão, [[2 a 5 anos]]."
+   ],
+   "caiEmProva": "A banca pede a pena de cada forma e a consequência no JECrim e no sursis."
+  },
+  {
+   "titulo": "Ação penal na lesão corporal",
+   "cor": "verde",
+   "linhas": [
+    "Regra geral: pública [[incondicionada]].",
+    "Lesão leve e culposa: [[condicionada à representação]] (Lei 9.099, art. 88).",
+    "Grave, gravíssima e seguida de morte: incondicionada.",
+    "Violência doméstica contra a mulher (qualquer extensão): [[incondicionada]] (ADI 4424; Súmula 542).",
+    "Lesão leve em violência doméstica contra o homem: sem Súmula 542, vale a regra do art. 88."
+   ],
+   "caiEmProva": "Só a violência doméstica contra a MULHER tem a ação incondicionada na lesão leve."
+  },
+  {
+   "titulo": "Privilégio e substituição por multa",
+   "cor": "laranja",
+   "linhas": [
+    "§4º: valor social ou moral, ou violenta emoção após injusta provocação.",
+    "Efeito: redução de [[1/6 a 1/3]].",
+    "§5º: substituir detenção por multa se [[lesões não graves]].",
+    "Hipóteses: privilégio ou lesões [[recíprocas]].",
+    "Só cabe na lesão [[leve]] (único tipo com detenção dolosa)."
+   ],
+   "caiEmProva": "A multa substitutiva só alcança a lesão leve; nunca a grave."
+  },
+  {
+   "titulo": "Lesão culposa: o que vale e o que não vale",
+   "cor": "roxo",
+   "linhas": [
+    "Pena: detenção de 2 meses a 1 ano.",
+    "[[Sem gradação]]: não existe culposa grave ou gravíssima.",
+    "Trânsito: [[art. 303 do CTB]], por especialidade.",
+    "Majorante de 1/3: regra técnica, omissão de socorro, não diminuir consequências, fuga.",
+    "[[Perdão judicial]] (§8º): extingue punibilidade; não gera reincidência."
+   ],
+   "caiEmProva": "Amputação por erro médico é lesão culposa simples; julgada no JECrim."
+  },
+  {
+   "titulo": "Violência doméstica: caput × majorante",
+   "cor": "azul",
+   "linhas": [
+    "Lesão LEVE em contexto doméstico: [[qualificadora do §9º]] (2 a 5 anos).",
+    "Lesão GRAVE, GRAVÍSSIMA ou MORTE em contexto doméstico: pena do resultado + [[1/3]] (§10).",
+    "Vítima com deficiência (§9º): +1/3 (§11).",
+    "Vale para homem e mulher; não exige [[coabitação]] (Súmula 600).",
+    "Só lesão [[dolosa]]."
+   ],
+   "caiEmProva": "§9º qualifica a leve; §10 majora a grave e a que resulta em morte."
+  },
+  {
+   "titulo": "Súmulas da violência doméstica contra a mulher",
+   "cor": "vermelho",
+   "linhas": [
+    "[[542]]: ação penal incondicionada.",
+    "[[536]]: sem suspensão condicional do processo e sem transação penal.",
+    "[[588]]: sem substituição por restritiva de direitos.",
+    "[[589]]: sem princípio da insignificância.",
+    "[[600]]: não exige coabitação."
+   ],
+   "caiEmProva": "Decorar o número e a ideia central de cada súmula; a banca troca os números."
+  },
+  {
+   "titulo": "Majorante funcional: agente × parente",
+   "cor": "laranja",
+   "linhas": [
+    "Alínea a: arts. 142 e 144 da CF, sistema prisional, Força Nacional.",
+    "Parente: cônjuge, companheiro, consanguíneo até [[3º grau]].",
+    "Alínea b: Judiciário, MP, Defensoria, advocacia pública, oficial de justiça.",
+    "Parente: cônjuge, companheiro, até 3º grau, [[inclusive por afinidade]].",
+    "Sempre em razão da [[função]]. Aumento de 1/3 a 2/3."
+   ],
+   "caiEmProva": "Enteada de PM não gera a majorante; enteada de juiz, sim."
+  },
+  {
+   "titulo": "Lesão × homicídio: contra agentes e escola",
+   "cor": "verde",
+   "linhas": [
+    "Homicídio contra agente de segurança ou parente: [[qualificadora]] (12 a 30 anos).",
+    "Lesão contra os mesmos: [[majorante]] de 1/3 a 2/3.",
+    "Instituição de ensino: majorante na lesão, qualificadora no homicídio.",
+    "Lesão gravíssima e seguida de morte nesses contextos: hediondas (Lei 8.072, art. 1º, I-A).",
+    "Facção/milícia: lesão +2/3 (§8º-A); lesão seguida de morte: 20 a 40 anos (§3º-A)."
+   ],
+   "caiEmProva": "Na lesão, a circunstância não muda a pena-base: é só aumento na terceira fase."
+  },
+  {
+   "titulo": "Lesão seguida de morte × homicídio",
+   "cor": "roxo",
+   "linhas": [
+    "Lesão seguida de morte: [[dolo na lesão]] + culpa na morte.",
+    "Homicídio: dolo [[direto ou eventual]] de matar.",
+    "Lesão seguida de morte: juiz singular; homicídio: [[júri]].",
+    "Preterdolo: não admite [[tentativa]].",
+    "Concausa imprevisível (fio de alta tensão): só lesão dolosa."
+   ],
+   "caiEmProva": "Dolo eventual de morte afasta o §3º: é homicídio doloso."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Mais de 30 dias de incapacidade (lesão grave)",
+   "banca": "Ambas",
+   "como": "A banca troca \"mais de 30 dias\" por \"30 dias\" ou por \"mais de 20\". Com exatos 30 dias, é lesão leve. A incapacidade é para ocupações habituais lícitas."
+  },
+  {
+   "ponto": "Perigo de vida e dolo de matar",
+   "banca": "Ambas",
+   "como": "Perigo de vida exige dolo só de lesão. Com dolo de matar, o crime é tentativa de homicídio. Casos de tiros no braço e na perna com perigo de vida aparecem em FGV."
+  },
+  {
+   "ponto": "Perda de um olho ou rim: grave ou gravíssima",
+   "banca": "Cebraspe",
+   "como": "Órgão duplo: perder um é debilidade, logo lesão grave. A pegadinha é chamar de gravíssima."
+  },
+  {
+   "ponto": "Debilidade × perda ou inutilização",
+   "banca": "Ambas",
+   "como": "Debilidade (enfraquece) é grave; perda ou inutilização total é gravíssima. Atenção ao verbo da questão."
+  },
+  {
+   "ponto": "Lesão culposa não tem gradação",
+   "banca": "Ambas",
+   "como": "Caso de erro médico com amputação: responde por lesão culposa simples, julgada no JECrim. A tentação é marcar gravíssima."
+  },
+  {
+   "ponto": "Lesão seguida de morte: preterdolo e júri",
+   "banca": "Ambas",
+   "como": "Dolo na lesão e culpa na morte; não vai a júri e não admite tentativa. Com dolo eventual de morte é homicídio."
+  },
+  {
+   "ponto": "Qualificada-privilegiada",
+   "banca": "Cebraspe",
+   "como": "É possível porque as qualificadoras do resultado são objetivas e o privilégio é subjetivo. A banca pergunta se o privilégio é compatível com a lesão grave."
+  },
+  {
+   "ponto": "Ação penal na lesão leve",
+   "banca": "Ambas",
+   "como": "Condicionada à representação (art. 88 da Lei 9.099), exceto violência doméstica contra a mulher (incondicionada, Súmula 542). A banca testa vítima homem."
+  },
+  {
+   "ponto": "§9º e §10: qualificadora × majorante",
+   "banca": "Ambas",
+   "como": "Lesão leve em contexto doméstico = §9º; lesão grave ou pior = resultado + 1/3 do §10. A pena do §9º (2 a 5 anos) impede o sursis processual."
+  },
+  {
+   "ponto": "Súmulas 536, 542, 588, 589 e 600",
+   "banca": "Cebraspe",
+   "como": "Cobradas em itens certo ou errado, trocando o efeito (por exemplo, dizendo que cabe transação penal ou insignificância na lesão doméstica contra a mulher)."
+  },
+  {
+   "ponto": "Lesão contra mulher por razões do sexo feminino (§13)",
+   "banca": "Ambas",
+   "como": "Caso concreto de marido que agride esposa por ciúme: §13, não só o §9º. Pena de 2 a 5 anos. A questão da FGV/DPE-RO 2025 traz esse gabarito."
+  },
+  {
+   "ponto": "Lesão funcional (§12, I, a e b): agente, parente e função",
+   "banca": "Ambas",
+   "como": "Exige relação com a função; consanguíneos na alínea \"a\" e afinidade também na \"b\". FGV aplicou em policial federal e delegado, com lesão grave e majorante."
+  },
+  {
+   "ponto": "Instituição de ensino: aumento de 1/3 a 2/3 e 2/3 ao dobro",
+   "banca": "Ambas",
+   "como": "Novidade da Lei 15.159/2025. A banca cobra a diferença entre a faixa geral e a faixa maior (autor professor, vítima com deficiência)."
+  },
+  {
+   "ponto": "Facção, milícia e grupo paramilitar (§§3º-A e 8º-A)",
+   "banca": "Ambas",
+   "como": "Lei 15.358/2026, novidade recente. Lesão seguida de morte: 20 a 40 anos; demais lesões: +2/3. Exige o contexto de atuação do grupo."
+  },
+  {
+   "ponto": "Deformidade permanente é dano estético",
+   "banca": "Ambas",
+   "como": "Dano psicológico ou de personalidade não é deformidade. Pode estar em parte não visível do corpo, mas deve ser relevante e duradouro."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Qual a pena da lesão corporal leve e que tipo de infração ela é?",
+   "v": "Detenção de 3 meses a 1 ano. Infração de menor potencial ofensivo (JECrim)."
+  },
+  {
+   "f": "Empurrão que não causa nenhum dano à vítima: que fato é esse?",
+   "v": "Contravenção de vias de fato (LCP, art. 21), e não lesão corporal."
+  },
+  {
+   "f": "Alguém se fere sozinho, sem envolver terceiros. Há crime de lesão corporal do art. 129?",
+   "v": "Não: a autolesão não é crime, pela falta de lesão a bem jurídico de terceiro (alteridade)."
+  },
+  {
+   "f": "Vítima fica 30 dias afastada das ocupações habituais. Grave ou leve?",
+   "v": "Leve. A lei exige mais de 30 dias (31 ou mais)."
+  },
+  {
+   "f": "Ladrão profissional fica 40 dias sem poder furtar após uma agressão. Lesão grave?",
+   "v": "Não. A ocupação habitual precisa ser lícita: lesão leve."
+  },
+  {
+   "f": "Perigo de vida na lesão grave: pode o agente ter dolo de matar?",
+   "v": "Não. Com dolo de matar, o crime é tentativa de homicídio. O perigo de vida é resultado a título de culpa."
+  },
+  {
+   "f": "Vítima perde a visão de um olho. Qual lesão?",
+   "v": "Grave (debilidade de sentido). Órgão duplo: a função persiste com o outro."
+  },
+  {
+   "f": "Debilidade × inutilização",
+   "v": "Debilidade enfraquece a função (grave, §1º, III). Inutilização é a perda total da função (gravíssima, §2º, III)."
+  },
+  {
+   "f": "Agressor quer só provocar aborto, mas só acelera o parto. Responde por quê?",
+   "v": "Tentativa de aborto sem consentimento (art. 125 c/c art. 14, II) mais lesão leve da gestante."
+  },
+  {
+   "f": "Lesão com resultado aborto, sem dolo de aborto: qual lesão e qual pena?",
+   "v": "Gravíssima (§2º, V): reclusão de 2 a 8 anos. O aborto é resultado culposo."
+  },
+  {
+   "f": "Pena da lesão grave e se cabe suspensão condicional do processo.",
+   "v": "Reclusão de 1 a 5 anos; cabe sursis processual (pena mínima de 1 ano), salvo violência doméstica contra a mulher."
+  },
+  {
+   "f": "Lesão gravíssima cabe suspensão condicional do processo?",
+   "v": "Não. Pena mínima de 2 anos (reclusão de 2 a 8 anos)."
+  },
+  {
+   "f": "Cirurgia estética posterior repara a deformidade. A qualificadora some?",
+   "v": "Segundo o STJ, não, se a vítima não é obrigada a se submeter à cirurgia."
+  },
+  {
+   "f": "Deformidade permanente precisa estar no rosto?",
+   "v": "Não. Prevalece que pode estar em qualquer parte do corpo, desde que o dano estético seja relevante."
+  },
+  {
+   "f": "Vítima recusa tratamento disponível e a doença continua. Há enfermidade incurável?",
+   "v": "Não. Incurável é a que não tem cura pela medicina da época do crime."
+  },
+  {
+   "f": "Soco para lesionar; a vítima cai, bate a cabeça e morre. Qual crime e qual pena?",
+   "v": "Lesão corporal seguida de morte (§3º): reclusão de 4 a 12 anos. Preterdolo; juiz singular."
+  },
+  {
+   "f": "Lesão seguida de morte admite tentativa? E dolo eventual?",
+   "v": "Não admite tentativa (preterdolo). Dolo eventual de morte afasta o §3º: é homicídio."
+  },
+  {
+   "f": "Lesão seguida de morte no contexto de facção, milícia ou grupo paramilitar: pena?",
+   "v": "Reclusão de 20 a 40 anos (§3º-A, Lei 15.358/2026)."
+  },
+  {
+   "f": "Lesão leve por integrante de milícia no contexto da atuação do grupo: qual o aumento?",
+   "v": "2/3 (§8º-A). Exceção: se resultar morte, aplica-se o §3º-A."
+  },
+  {
+   "f": "Médico erra e amputa a perna do paciente. Que crime?",
+   "v": "Lesão culposa (§6º), sem gradação. Detenção de 2 meses a 1 ano; JECrim."
+  },
+  {
+   "f": "Lesão culposa no trânsito: art. 129, §6º ou outro?",
+   "v": "Art. 303 do CTB, por especialidade."
+  },
+  {
+   "f": "O que o §7º aumenta, e em quanto, na lesão dolosa?",
+   "v": "1/3 se a vítima é menor de 14 ou maior de 60 anos, ou se o crime é de milícia privada sob pretexto de segurança ou de grupo de extermínio."
+  },
+  {
+   "f": "Pai fere o filho sem querer e fica devastado. O que o juiz pode fazer?",
+   "v": "Aplicar o perdão judicial (§8º c/c art. 121, §5º). Extingue a punibilidade e não gera reincidência."
+  },
+  {
+   "f": "Quantos de redução tem o privilégio da lesão e quais as duas hipóteses?",
+   "v": "1/6 a 1/3. Relevante valor social ou moral; ou violenta emoção logo em seguida a injusta provocação."
+  },
+  {
+   "f": "Condições para trocar a detenção por multa na lesão.",
+   "v": "Lesões não graves e (privilégio ou lesões recíprocas). Só na lesão leve."
+  },
+  {
+   "f": "Pena do §9º (violência doméstica) após a Lei 14.994/2024.",
+   "v": "Reclusão de 2 a 5 anos. Antes: detenção de 3 meses a 3 anos. Não retroage."
+  },
+  {
+   "f": "Irmão de 25 anos agride o irmão de 18 que faz tarefas domésticas com incapacidade por mais de 30 dias. Enquadramento?",
+   "v": "Lesão grave (§1º, I) com aumento de 1/3 (§10), pelas circunstâncias do §9º."
+  },
+  {
+   "f": "Violência doméstica exige coabitação?",
+   "v": "Não (Súmula 600 do STJ): vale para namorado, ex-companheiro, ex-marido."
+  },
+  {
+   "f": "Patrão agride o jardineiro. Há §9º?",
+   "v": "Sim, pela relação de trabalho doméstico incluída expressamente pela Lei 15.455/2026. Confira a vigência para o fato."
+  },
+  {
+   "f": "Lesão leve em violência doméstica contra a mulher: ação penal?",
+   "v": "Pública incondicionada (ADI 4424; Súmula 542)."
+  },
+  {
+   "f": "Súmula 589 do STJ, em uma linha.",
+   "v": "Não se aplica a insignificância aos crimes e contravenções contra a mulher no âmbito doméstico."
+  },
+  {
+   "f": "Lesão contra policial federal em razão da função: qualificadora ou majorante?",
+   "v": "Majorante de 1/3 a 2/3 (§12, I, a). No homicídio, seria qualificadora."
+  },
+  {
+   "f": "José agride a enteada de um policial militar por vingança. Há a majorante funcional?",
+   "v": "Não: na alínea a, só parente consanguíneo. Enteada é parente por afinidade."
+  },
+  {
+   "f": "Agressão em escola de ensino médio por pai de aluno contra outro pai. Aumento?",
+   "v": "1/3 a 2/3 (§12, I, c). Se o autor fosse professor, seria 2/3 ao dobro (§12, II)."
+  },
+  {
+   "f": "Marido agride a esposa por ciúme possessivo causando lesão leve: §9º ou §13?",
+   "v": "§13: lesão contra a mulher por razões do sexo feminino (violência doméstica de gênero). Reclusão de 2 a 5 anos."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em razão de uma agressão dolosa, a vítima ficou impedida de exercer suas ocupações habituais por exatamente trinta dias. Nessa situação, estará configurada a lesão corporal de natureza grave.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O art. 129, §1º, I, exige incapacidade por mais de trinta dias (31 ou mais). Com trinta dias exatos, a lesão é leve (caput)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Bruno atingiu Carlos com um soco, apenas com intenção de machucar, e Carlos, por consequência, perdeu a visão de um olho. Como o olho é órgão duplo e a função permanece com o outro, Bruno responderá por lesão corporal grave, por debilidade permanente de sentido.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A perda de um dos órgãos duplos (olhos, rins) configura apenas debilidade permanente do sentido ou função, hipótese do §1º, III. Só haveria gravíssima com a perda ou inutilização total do sentido."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Dolosamente, Pedro agrediu Lucas, causando-lhe perigo de vida atestado por perícia. Como houve risco concreto de morte, ficará caracterizada tentativa de homicídio, independentemente do dolo do agente.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O perigo de vida do §1º, II, é resultado agravador que exige apenas dolo de lesão. Tentativa de homicídio exige dolo de matar, e não decorre só do risco concreto."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em contexto doméstico, a lesão corporal leve praticada pelo marido contra a esposa é de ação penal pública incondicionada, ainda que a vítima manifeste desejo de não representar.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Conforme a ADI 4424 e a Súmula 542 do STJ, a lesão corporal em violência doméstica contra a mulher, qualquer que seja a extensão, é de ação pública incondicionada."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O médico que, por imperícia durante cirurgia, provoca a amputação da perna do paciente responde por lesão corporal gravíssima, ainda que sem dolo, pois a perda de membro é resultado previsto no §2º do art. 129.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Os resultados dos §§1º e 2º qualificam apenas a lesão dolosa. Na culposa não há gradação: aplica-se o §6º (detenção de 2 meses a 1 ano), de competência do JECrim."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A lesão corporal seguida de morte, prevista no §3º do art. 129, é crime preterdoloso, não admite tentativa e não é julgada pelo tribunal do júri.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É o crime preterdoloso (dolo na lesão e culpa na morte). Como não é crime doloso contra a vida, a competência é do juiz singular. Preterdolo não admite tentativa."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Ana, grávida, foi agredida por João, que sabia da gestação e quis apenas lesioná-la. Em consequência, Ana entrou em trabalho de parto antes do tempo e o bebê nasceu vivo. João responderá por lesão corporal grave por aceleração de parto.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A aceleração de parto (§1º, IV) pressupõe nascimento antecipado com vida e conhecimento da gravidez. Com dolo de aborto, o caso mudaria para tentativa de aborto (art. 125) com lesão."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Nas hipóteses de violência doméstica contra a mulher, é cabível a suspensão condicional do processo para a lesão corporal leve, em razão da pequena gravidade da conduta.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A Súmula 536 do STJ veda a suspensão condicional do processo e a transação penal nos delitos sujeitos ao rito da Lei Maria da Penha. Além disso, a pena do §9º (2 a 5 anos) já impede o sursis processual."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "José agrediu seu irmão mais novo, causando-lhe incapacidade para as ocupações habituais por 45 dias. Nesse caso, José responde por lesão corporal grave, com aumento de pena de um terço, por força do §10 do art. 129.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O contexto do §9º com resultado do §1º gera lesão grave (§1º, I) majorada em 1/3 pelo §10. O §9º só qualifica a lesão leve."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "É admissível a lesão corporal qualificada-privilegiada, desde que a qualificadora seja objetiva, pois o privilégio do §4º do art. 129 tem natureza subjetiva.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A doutrina majoritária admite a redução do §4º na lesão grave ou gravíssima, porque os resultados dos §§1º a 3º são objetivos e o privilégio é subjetivo."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Durante abordagem regular, Matheus agrediu o policial civil Tadeu, causando-lhe incapacidade para as ocupações habituais por mais de trinta dias. Como a lesão ocorreu contra agente de segurança em razão da função, a circunstância funcional é qualificadora do crime e eleva a pena-base.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Na lesão corporal, a circunstância funcional do §12 é causa de aumento (majorante), e não qualificadora, ao contrário do homicídio. O crime é qualificado pelo resultado (§1º, I), com majorante de 1/3 a 2/3 sobre a pena."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Se o agente, nas dependências de uma escola, agride dolosamente um aluno, sendo ele próprio professor da instituição, a pena da lesão será aumentada de dois terços ao dobro.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O §12, II, b, do art. 129 prevê aumento de 2/3 ao dobro quando a lesão ocorre nas dependências da instituição de ensino e o autor é professor ou funcionário dela, ou tem autoridade sobre a vítima."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em relação à lesão corporal contra parente de agente do art. 144 da CF, em razão da função, o parentesco por afinidade até o terceiro grau é suficiente para a incidência da majorante do §12, I, a.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Na alínea a, a lei fala em parente consanguíneo até o terceiro grau. Só a alínea b (Judiciário, MP, Defensoria, advocacia pública e oficial de justiça) menciona parentes inclusive por afinidade. Estender seria analogia in malam partem."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A deformidade permanente que qualifica a lesão corporal (§2º, IV) pode ser configurada por dano estético em parte do corpo não exposta habitualmente, desde que seja relevante e duradouro.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Prevalece que a deformidade não precisa estar em parte visível: basta dano estético relevante que cause desconforto a quem vê e vergonha a quem porta."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Durante uma discussão, Rafael desferiu um soco no rosto de Tiago, com intenção de lesionar. Tiago caiu, bateu a cabeça no meio-fio e faleceu. As circunstâncias evidenciam que Rafael não quis a morte nem assumiu o risco de produzi-la. Rafael deverá responder por:",
+   "alternativas": [
+    "A) homicídio culposo, em concurso com lesão corporal leve.",
+    "B) lesão corporal seguida de morte, julgada pelo juiz singular.",
+    "C) homicídio doloso, com dolo eventual, julgado pelo júri.",
+    "D) lesão corporal gravíssima, pois a morte é o maior resultado possível.",
+    "E) lesão corporal leve, pois o resultado morte não pode ser imputado."
+   ],
+   "gabarito": "B",
+   "comentario": "É a lesão corporal seguida de morte (art. 129, §3º), preterdolosa, com pena de 4 a 12 anos, julgada pelo juiz singular. A) é errada, porque o crime é único e preterdoloso, não um concurso. C) pressupõe dolo eventual, que a questão exclui. D) a morte não é hipótese do §2º. E) a morte era previsível, então há culpa no resultado."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a lesão corporal de natureza grave (art. 129, §1º, do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) A incapacidade para as ocupações habituais por trinta dias já a caracteriza.",
+    "B) A perda de um dos olhos configura a hipótese de lesão gravíssima.",
+    "C) O perigo de vida exige que o agente tenha atuado com dolo apenas de lesão.",
+    "D) A aceleração de parto independe de a vítima estar grávida.",
+    "E) A ocupação habitual pode ser ilícita, como a de um ladrão profissional."
+   ],
+   "gabarito": "C",
+   "comentario": "O perigo de vida é resultado do §1º, II, e exige que o dolo seja só de lesão: com dolo de matar, haveria tentativa de homicídio. A) exige mais de 30 dias. B) é debilidade (grave), por ser órgão duplo. D) pressupõe gravidez. E) a ocupação habitual precisa ser lícita."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Um médico, por imperícia, durante uma cirurgia no joelho de um paciente, provoca a necessária amputação da perna. Assinale a alternativa correta quanto à responsabilidade penal do médico.",
+   "alternativas": [
+    "A) Responde por lesão corporal gravíssima culposa, de 2 a 8 anos.",
+    "B) Responde por lesão corporal grave, por inutilização de membro.",
+    "C) Responde por lesão corporal culposa, de 2 meses a 1 ano, de competência do Juizado Especial Criminal.",
+    "D) Não responde por crime, pois a amputação foi necessária.",
+    "E) Responde por lesão corporal dolosa, com dolo eventual."
+   ],
+   "gabarito": "C",
+   "comentario": "O resultado da amputação só qualifica a lesão dolosa. Na culposa não há gradação: aplica-se o §6º (detenção de 2 meses a 1 ano), que cabe no JECrim. A) e B) aplicam resultados qualificadores à culpa. D) o crime existe pela imperícia. E) nada indica dolo."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação à ação penal na lesão corporal, assinale a alternativa correta.",
+   "alternativas": [
+    "A) A lesão leve é sempre de ação pública incondicionada.",
+    "B) A lesão culposa exige sempre queixa-crime do ofendido.",
+    "C) A lesão leve em violência doméstica contra a mulher é de ação pública incondicionada.",
+    "D) A lesão grave depende de representação da vítima.",
+    "E) A lesão leve contra o homem, em contexto doméstico, é de ação privada."
+   ],
+   "gabarito": "C",
+   "comentario": "Conforme a ADI 4424 e a Súmula 542, a lesão em violência doméstica contra a mulher é incondicionada. A) a lesão leve, em regra, depende de representação (Lei 9.099, art. 88). B) a lesão culposa depende de representação, não de queixa. D) a grave é incondicionada. E) não há ação privada na lesão."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em uma briga com o policial civil Marcos, Dexter, por vingança por prisão anterior, golpeia o policial com faca, sem intenção de matar, ocasionando debilidade permanente de membro. Nos termos do CP, Dexter deverá responder por lesão corporal:",
+   "alternativas": [
+    "A) leve, com aumento de pena pela condição da vítima.",
+    "B) grave, com causa de aumento por ser agente de segurança no exercício da função ou em decorrência dela.",
+    "C) gravíssima, qualificada pela condição de agente público.",
+    "D) grave, sem qualquer causa de aumento, pois o CP só prevê a qualificadora no homicídio.",
+    "E) culposa, pois não houve dolo de matar."
+   ],
+   "gabarito": "B",
+   "comentario": "A debilidade permanente de membro é lesão grave (§1º, III) e a vítima é agente do art. 144 da CF, em razão da função: majorante de 1/3 a 2/3 (§12, I, a). A) ignora o resultado. C) debilidade não é gravíssima, e a condição é majorante. D) a lesão tem majorante funcional. E) o dolo de lesão existe."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a violência doméstica na lesão corporal (art. 129, §§9º a 11, do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) Aplica-se apenas quando a vítima for mulher e coabitar com o agressor.",
+    "B) A pena do §9º é de detenção de 3 meses a 3 anos, cabendo suspensão condicional do processo.",
+    "C) Se a lesão é grave e há contexto doméstico, aplica-se o §1º com aumento de 1/3.",
+    "D) A lesão culposa em contexto doméstico recebe o mesmo aumento do §10.",
+    "E) A pessoa com relação de trabalho doméstico não é protegida pelo §9º."
+   ],
+   "gabarito": "C",
+   "comentario": "Nos casos dos §§1º a 3º, em contexto do §9º, o §10 aumenta a pena em 1/3. A) o §9º protege qualquer vítima, sem exigir coabitação (Súmula 600). B) a pena atual é de reclusão de 2 a 5 anos. D) a regra vale só para a lesão dolosa. E) a Lei 15.455/2026 inclui expressamente o trabalho doméstico."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto às causas de aumento do §12 do art. 129 do CP (lesão funcional e em instituição de ensino), assinale a alternativa correta.",
+   "alternativas": [
+    "A) A lesão dolosa contra agente do art. 144 da CF qualifica o crime, elevando a pena-base.",
+    "B) O aumento nas dependências de instituição de ensino é sempre de 2/3 ao dobro.",
+    "C) Se o autor for professor da instituição onde a lesão ocorre, o aumento é de 2/3 ao dobro.",
+    "D) A majorante funcional dispensa relação com a função exercida pela vítima.",
+    "E) O parentesco por afinidade integra a alínea a do inciso I do §12."
+   ],
+   "gabarito": "C",
+   "comentario": "O §12, II, b, prevê 2/3 ao dobro quando o autor é professor ou funcionário da instituição onde ocorre a lesão. A) é majorante, não qualificadora. B) a regra geral do ensino é 1/3 a 2/3. D) a majorante exige relação com a função. E) a afinidade só consta na alínea b."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a lesão corporal privilegiada e a substituição da pena (art. 129, §§4º e 5º, do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) O juiz pode reduzir a pena de 1/6 a 1/3 se o agente agiu por motivo fútil.",
+    "B) A substituição da detenção por multa pode ocorrer na lesão gravíssima privilegiada.",
+    "C) A substituição por multa é possível nas lesões leves recíprocas.",
+    "D) O privilégio é incompatível com qualquer lesão qualificada pelo resultado.",
+    "E) A violenta emoção dispensa que a reação seja logo em seguida à provocação."
+   ],
+   "gabarito": "C",
+   "comentario": "O §5º, II, permite a multa substitutiva quando as lesões, não graves, são recíprocas. A) motivo fútil não privilegia. B) só a lesão leve tem detenção e a substituição exige que as lesões não sejam graves. D) o privilégio é compatível com resultados objetivos. E) o art. exige reação logo em seguida a injusta provocação."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "DPE RO/ADP",
+   "tipo": "me",
+   "enunciado": "Hermes consultou as redes sociais de sua esposa Adélia, tendo constatado mensagens de um homem que a convidava para um encontro amoroso, sem que Adélia tivesse respondido. Diante disso, Hermes, movido por violenta emoção, desferiu dois socos no rosto de Adélia, causando equimoses em sua face. Adélia prontamente dirigiu-se à delegacia de atendimento à mulher a fim lavrar o registro de ocorrência. Assinale a alternativa que indica corretamente a conduta praticada por Hermes:",
+   "alternativas": [
+    "A) Hermes deverá responder pelo crime de lesão corporal leve (art. 129 caput do CP).",
+    "B) Hermes não deverá responder por crime algum, tendo em vista que está isento de pena por ter agido mediante violenta emoção ou paixão.",
+    "C) Hermes deverá responder pelo crime de lesão corporal grave (art. 129, § 1º do CP).",
+    "D) Hermes deverá responder pelo crime de lesão corporal doméstica (art. 129, § 9º do CP).",
+    "E) Hermes deverá responder pelo crime de lesão corporal contra a mulher por razões de condições de sexo feminino (art. 129, § 13º do CP)."
+   ],
+   "gabarito": "E",
+   "comentario": "O caso mostra violência doméstica com motivação de gênero (ciúme possessivo contra a esposa): configura-se a lesão contra a mulher por razões da condição do sexo feminino, §13 do art. 129 (reclusão de 2 a 5 anos). A violenta emoção não afasta o crime nem o enquadramento no caput."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "MPU/Analista - Direito",
+   "tipo": "me",
+   "enunciado": "Após a expedição de mandado de busca e apreensão por parte do juízo federal competente, policiais federais, em março de 2025, se dirigiram ao domicílio do investigado, localizado no interior do estado de Goiás. Ao chegarem ao local, os agentes da lei foram recebidos a tiros por Caio, que agiu sem intenção de matá-los. Contudo, o policial federal Mário foi atingido por dois disparos de arma de fogo em seu braço, ensejando debilidade permanente do referido membro. Nesse cenário, considerando as disposições do Código Penal sobre os crimes contra a pessoa, Caio responderá, tendo como vítima o policial federal Mário, pelo delito de lesão corporal:",
+   "alternativas": [
+    "A) gravíssima, já que a vítima é um policial federal no exercício da função, com a incidência de uma causa de aumento de pena, em razão da debilidade permanente de membro;",
+    "B) grave, em razão da debilidade permanente de membro, com a incidência de uma causa de aumento de pena, já que a vítima é um policial federal no exercício da função;",
+    "C) grave, já que a vítima é um policial federal no exercício da função, com a incidência de uma causa de aumento de pena, em razão da debilidade permanente de membro;",
+    "D) gravíssima, em razão da debilidade permanente de membro, sem causas de aumento de pena;",
+    "E) grave, em razão da debilidade permanente de membro, sem causas de aumento de pena."
+   ],
+   "gabarito": "B",
+   "comentario": "Os tiros causaram debilidade permanente de membro, resultado do §1º, III (lesão grave), e não houve dolo de matar. Como a vítima é policial federal em razão da função, incide ainda a majorante do §12, I, a. As alternativas que classificam como gravíssima confundem debilidade com perda ou inutilização."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "PC MG/Delegado de Polícia",
+   "tipo": "me",
+   "enunciado": "Durante o cumprimento de mandado de busca e apreensão, Marcos, Delegado de Polícia, foi atingido por um golpe de faca efetuado por Dexter, que buscava se evadir. Em razão dos eventos, a autoridade policial sofreu debilidade permanente de membro. Registre-se, ainda, que, após investigações, apurou-se que Dexter agiu com dolo de lesionar, não havendo intenção de matar o referido agente público. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Dexter responderá pelo crime de lesão corporal",
+   "alternativas": [
+    "A) simples, com a incidência de duas causas de aumento de pena, em razão da debilidade permanente de membro e pelo fato de que a conduta foi praticada contra um Delegado de Polícia no exercício da função.",
+    "B) qualificada, em razão da debilidade permanente de membro, com a incidência de uma causa de aumento de pena, pois a conduta foi praticada contra um Delegado de Polícia no exercício da função.",
+    "C) qualificada, por ter sido praticada contra um Delegado de Polícia no exercício da função, com a incidência de uma causa de aumento de pena em razão da debilidade permanente de membro.",
+    "D) duplamente qualificada, em razão da debilidade permanente de membro e pelo fato de que a conduta foi praticada contra um Delegado de Polícia no exercício da função.",
+    "E) qualificada, em razão da debilidade permanente de membro, sem causas de aumento de pena."
+   ],
+   "gabarito": "B",
+   "comentario": "Debilidade permanente de membro é lesão grave (§1º, III). Contra Delegado de Polícia no exercício da função, soma-se a majorante do §12, I, a (1/3 a 2/3). Na lesão corporal essa condição não é qualificadora: só o resultado qualifica o crime."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2025",
+   "cargo": "PC MG/Investigador de Polícia",
+   "tipo": "me",
+   "enunciado": "Lucas, investigador de polícia, cumprindo ordens da autoridade policial, compareceu ao imóvel de Matheus, localizado na cidade de Divinópolis/MG, com o objetivo de intimá-lo para ser ouvido em um inquérito policial em curso. Nesse contexto, ao tomar ciência dos fatos, Matheus, irritado e agindo com dolo de lesionar, desferiu dois socos no rosto de Lucas. Em razão da conduta praticada, o policial permaneceu afastado de suas funções por uma semana. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Matheus responderá pelo crime de lesão corporal",
+   "alternativas": [
+    "A) simples, sendo certo que a pena será aumentada de um a dois terços, já que a conduta foi praticada contra policial civil, no exercício da função.",
+    "B) culposa, sendo certo que o fato de a vítima ser policial civil, no exercício da função, não dá azo ao aumento da pena.",
+    "C) simples, sendo certo que o fato de a vítima ser policial civil, no exercício da função, não dá azo ao aumento da pena.",
+    "D) gravíssima, já que a conduta foi praticada contra policial civil, no exercício da função.",
+    "E) grave, já que a conduta foi praticada contra policial civil, no exercício da função."
+   ],
+   "gabarito": "A",
+   "comentario": "Duas semanas de afastamento não chegam a mais de 30 dias, então a lesão é simples (leve). Como a vítima é policial civil, agindo em razão da função, incide a majorante do §12, I, a, de 1/3 a 2/3. A alternativa A, apesar de escrever \"um a dois terços\", é a única que traz lesão simples com aumento."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "NAC UNI OAB",
+   "tipo": "me",
+   "enunciado": "Júlio desferiu um tapa no rosto de Jacinto, que foi projetado contra um poste em que havia um fio de alta tensão exposto, algo que não foi visto nem poderia ser imaginado por Júlio, pois já era noite e havia pouca iluminação. Jacinto recebeu uma forte descarga elétrica, que foi causa suficiente de sua morte. Sobre a responsabilidade de Júlio pelo resultado morte, assinale a afirmativa correta.",
+   "alternativas": [
+    "A) Júlio deve responder pelo homicídio doloso de Jacinto, tendo em vista que o resultado morte não teria ocorrido se não fosse a agressão dolosa.",
+    "B) A descarga elétrica é uma concausa superveniente relativamente independente que, por si só, produziu o resultado morte, devendo Júlio responder por lesão corporal.",
+    "C) Júlio agiu com dolo no delito antecedente e culpa no consequente, devendo responder por delito preterdoloso de lesão corporal seguida de morte.",
+    "D) A descarga elétrica pode ser imputada a Júlio, ante a violação objetiva de um dever de cuidado, devendo Júlio ser responsabilizado por homicídio culposo."
+   ],
+   "gabarito": "B",
+   "comentario": "Júlio agiu com dolo de lesionar e a morte foi provocada por circunstância imprevisível (fio de alta tensão exposto à noite). Não há dolo nem culpa quanto à morte, então Júlio responde apenas por lesão corporal dolosa (art. 129). Não é lesão seguida de morte, pois o resultado morte não lhe é imputável."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "NAC UNI OAB",
+   "tipo": "me",
+   "enunciado": "O médico João dos Santos, durante a realização de uma cirurgia na perna de um paciente, cometeu um erro que acabou provocando a necessária amputação do membro do paciente. A pena cominada à lesão corporal culposa é de dois meses a um ano, à lesão corporal grave é de um a cinco anos e à lesão corporal gravíssima, de dois a oito anos. Sobre a atuação do médico João Santos, assinale a afirmativa correta.",
+   "alternativas": [
+    "A) Ele cometeu o crime de lesão corporal culposa, devendo sua conduta ser julgada perante o Juizado Especial Criminal, o que, pela pena abstratamente cominada, torna aplicáveis, em tese, as medidas despenalizadoras da Lei nº 9.099/95.",
+    "B) Ele, apesar de não ter atuado com dolo, cometeu o crime de lesão corporal gravíssima em razão da perda de membro do paciente, não fazendo jus a nenhuma das medidas despenalizadoras da Lei nº 9.099/95, devendo o caso ser julgado perante a Vara Criminal.",
+    "C) Ele, apesar de não ter atuado com dolo, cometeu o crime de lesão corporal grave em razão da inutilização do membro e, apesar de ser julgado perante a Vara Criminal, fará jus à suspensão condicional do processo, medida despenalizadora prevista na Lei nº 9.099/95.",
+    "D) Ele cometeu o crime de lesão corporal gravíssima em razão da perda de membro do paciente, apesar de não ter atuado com dolo, e, em função da pena cominada ao delito, fará jus à suspensão condicional do processo, medida despenalizadora prevista na Lei nº 9.099/95."
+   ],
+   "gabarito": "A",
+   "comentario": "O erro médico é conduta culposa, e os resultados dos §§1º e 2º só qualificam a lesão dolosa. Aplica-se o §6º (detenção de 2 meses a 1 ano). Como a pena máxima não passa de 2 anos, o caso é do JECrim, com as medidas despenalizadoras da Lei 9.099/95."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2024",
+   "cargo": "AJ (TJ AP)",
+   "tipo": "me",
+   "enunciado": "Caio, motivado por ciúmes, efetua dois disparos de arma de fogo em detrimento de João, seu desafeto, atingindo-o no braço direito e na perna esquerda. Ato contínuo, ao apontar o aparato bélico para o rosto da vítima, Caio se lembra dos ensinamentos de sua genitora e acaba por fugir do local, sem realizar o último disparo que havia planejado. Em seguida, o ofendido é socorrido, sobrevivendo aos eventos. Durante as investigações deflagradas para apurar o crime perpetrado, verifica-se, à luz do laudo pericial produzido, que, em razão da empreitada delituosa, houve perigo à vida de João. Nesse cenário, considerando as disposições do Código Penal e os entendimentos doutrinário e jurisprudencial dominantes, Caio responderá pelo crime de:",
+   "alternativas": [
+    "A) lesão corporal de natureza gravíssima, em razão do arrependimento posterior;",
+    "B) lesão corporal de natureza grave, em razão da desistência voluntária;",
+    "C) homicídio simples tentado, em razão do arrependimento posterior;",
+    "D) homicídio qualificado tentado, em razão do arrependimento eficaz;",
+    "E) lesão corporal de natureza leve, em razão do arrependimento eficaz."
+   ],
+   "gabarito": "B",
+   "comentario": "O perigo de vida (§1º, II) decorreu de lesão dolosa, e Caio desistiu voluntariamente de prosseguir. Pela desistência voluntária, responde só pelos atos já praticados, que configuram lesão corporal grave. Não é tentativa de homicídio, e o arrependimento posterior ou eficaz não se aplica ao caso."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2023",
+   "cargo": "GCM (Pref SJC)",
+   "tipo": "me",
+   "enunciado": "Tadeu, guarda municipal, em patrulhamento de rotina, abordou sem qualquer excesso e em conformidade com a lei o cidadão Matheus. Inconformado com a abordagem, Matheus agrediu Tadeu, causando lesões que afastaram o guarda municipal do serviço por mais de 30 dias. De acordo com o Código Penal, Matheus",
+   "alternativas": [
+    "A) praticou crime de lesão corporal de natureza leve.",
+    "B) praticou crime de lesão corporal de natureza grave.",
+    "C) praticou crime de excesso de exação.",
+    "D) pode receber pena de multa em substituição à pena de detenção.",
+    "E) praticou o crime de infanticídio."
+   ],
+   "gabarito": "B",
+   "comentario": "A vítima ficou afastada por mais de 30 dias, resultado do §1º, I: lesão grave. A substituição por multa (§5º) só cabe quando as lesões não são graves e o crime é punido com detenção. As demais alternativas desconsideram o prazo de afastamento."
+  },
+  {
+   "banca": "FCC",
+   "ano": "2022",
+   "cargo": "DPE-AP/DEFENSOR",
+   "tipo": "me",
+   "enunciado": "Em meio a uma discussão, Lucas empurrou com força seu vizinho José, que caiu no chão e bateu a cabeça, desmaiando. Imediatamente, Lucas socorreu José e o conduziu ao hospital, onde ficou internado. Em decorrência da lesão sofrida, constatou-se por perícia que José teve alteração permanente de sua personalidade. Lucas foi denunciado, processado e ao final condenado pela prática do delito de lesão corporal qualificada pela deformidade permanente (art. 129, § 2º , IV, do Código Penal). Com base no entendimento do Superior Tribunal de Justiça, no caso apresentado, a incidência da qualificadora pela deformidade permanente está",
+   "alternativas": [
+    "A) incorreta, pois essa qualificadora abrange somente lesões que resultam em danos físicos.",
+    "B) correta, pois essa qualificadora abrange lesões que resultam em danos físicos ou psicológicos.",
+    "C) incorreta, pois resta ausente previsão legal para a aplicação dessa qualificadora.",
+    "D) correta, desde que haja a comprovação de incapacidade permanente da vítima para o trabalho.",
+    "E) correta, pois essa qualificadora abrange somente lesões que resultam em danos psicológicos."
+   ],
+   "gabarito": "A",
+   "comentario": "A deformidade permanente (§2º, IV) é dano estético, físico. A alteração permanente da personalidade, de natureza psíquica, não se enquadra na qualificadora. Fique atento à diferença entre dano estético e sequela psicológica."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2023",
+   "cargo": "OJ (TJ SP)",
+   "tipo": "me",
+   "enunciado": "Sob a denominação de lesão corporal grave o CP agrupa dois níveis de consequências. O primeiro, que tem pena de 1 a 5 anos, e o segundo, que tem pena de 2 a 8 anos. Assinale a alternativa que apresenta, apenas, hipóteses de lesão corporal do primeiro grupo.",
+   "alternativas": [
+    "A) Deformidade permanente; incapacidade permanente para o trabalho.",
+    "B) Aceleração de parto; enfermidade incurável.",
+    "C) Perigo de vida; debilidade permanente de membro, sentido ou função.",
+    "D) Inutilização do membro, sentido ou função; incapacidade para as ocupações habituais, por mais de trinta dias.",
+    "E) Aborto; perigo de vida."
+   ],
+   "gabarito": "C",
+   "comentario": "O primeiro grupo (1 a 5 anos) é o do §1º: incapacidade por mais de 30 dias, perigo de vida, debilidade permanente e aceleração de parto. Só a alternativa C traz duas hipóteses do §1º. As demais misturam resultados do §2º (deformidade, incapacidade permanente, enfermidade incurável, inutilização, aborto)."
+  },
+  {
+   "banca": "VUNESP",
+   "ano": "2022",
+   "cargo": "PCSP/ESCRIVÃO",
+   "tipo": "me",
+   "enunciado": "Tício, técnico em manutenção de equipamentos, de forma imperita, instalou, em sua própria casa, suporte de ar-condicionado não compatível com o peso do aparelho que, passados poucos dias da instalação, desprendeu-se da parede, vindo a atingir seu próprio filho, que brincava no quintal. A criança, atingida na cabeça, teve traumatismo craniano, com sequela de convulsões periódicas. Haja vista a situação hipotética, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Tício praticou o crime de lesão corporal culposa, com causa de aumento em razão de a vítima ser criança, nos exatos termos do parágrafo 7º, do artigo 129, CP.",
+    "B) Tício praticou o crime de lesão corporal, de natureza grave, nos termos do parágrafo 1º, do artigo 129, CP.",
+    "C) Ticio praticou o crime de lesão corporal, nos exatos termos do “caput”, do artigo 129, do CP.",
+    "D) A Tício, dadas as circunstâncias, é possível a aplicação de perdão judicial, nos exatos termos do parágrafo 8º do artigo 129, CP.",
+    "E) Tício praticou o crime de lesão corporal culposa, de natureza grave, nos exatos termos do artigo 129, parágrafo 6º, do CP"
+   ],
+   "gabarito": "D",
+   "comentario": "A lesão foi culposa, por imperícia. Não existe lesão culposa grave ou gravíssima, e o §8º do art. 129 permite o perdão judicial na lesão culposa quando as consequências atingem o próprio agente de modo tão grave que a pena se torna desnecessária. Vale lembrar que o aumento do §7º por idade da vítima só vale para a lesão dolosa."
+  }
+ ],
+ "lei": []
+}

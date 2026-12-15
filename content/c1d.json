@@ -1,0 +1,802 @@
+{
+ "id": "c1d",
+ "titulo": "Incomunicabilidade e indiciamento",
+ "resumo": [
+  {
+   "titulo": "A. Defesa técnica no inquérito: obrigatória ou não?",
+   "texto": [
+    "A regra geral é que o inquérito policial é **inquisitivo**: não há acusado, não há contraditório pleno e **ninguém é obrigado a ter advogado** nessa fase. A doutrina se dividiu sobre o que a Lei 13.245/2016 (que mexeu no Estatuto da OAB) teria criado. A corrente que **prevalece** entende que a lei não criou a obrigatoriedade de advogado; criou um **dever para o advogado já constituído**: se o investigado constituiu defensor, este deve assisti-lo (por exemplo, no interrogatório), sob pena de **nulidade** do ato. Se o investigado não quer advogado, não há como impor.",
+    "Há uma **exceção legal**: o art. 14-A do CPP, incluído pelo pacote anticrime (Lei 13.964/2019), assegurou **defesa técnica** (o caput diz que o indiciado \"poderá constituir defensor\", e os §§ 2º a 5º garantem a indicação de defensor pela instituição) quando agentes de segurança pública (art. 144 da CF) são investigados por fatos ligados ao **uso de força letal** no exercício da função. O investigado é citado, tem **48 horas** para indicar defensor e, se não o fizer, a instituição a que pertence é intimada para indicar um defensor em mais 48 horas. A lógica é proteger o agente que age em serviço, sem deixá-lo sem assistência técnica logo no início da apuração.",
+    "Não confunda: **defesa técnica obrigatória** (14-A, exceção) com **direito de ser assistido** (regra, facultativo). A banca costuma trocar uma pela outra."
+   ],
+   "lei": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem.",
+   "itens": [
+    "Regra: advogado no inquérito é [[facultativo]]; a obrigatoriedade é exceção.",
+    "Corrente que prevalece: a Lei 13.245/2016 criou um [[dever para o advogado constituído]], não a obrigatoriedade de constituir defensor.",
+    "O art. 14-A do CPP prevê defesa técnica obrigatória para [[agentes de segurança pública]] investigados por uso de [[força letal]].",
+    "No art. 14-A, o investigado é citado e tem [[48 horas]] para constituir defensor.",
+    "Se não constituir, a [[instituição]] a que pertence o agente indica o defensor.",
+    "A falta do advogado constituído no ato em que a lei exige sua assistência pode gerar [[nulidade]] do ato."
+   ],
+   "exemplo": "Policial militar atira e mata durante abordagem e passa a ser investigado. Citado, não indica advogado em 48 horas. A autoridade intima a corporação (ou o órgão competente) para indicar defensor. Já um suspeito de furto comum que não quer advogado pode ser interrogado sem ele, porque não há obrigatoriedade na regra geral.",
+   "juris": [],
+   "atencao": "Cuidado com a assertiva «o advogado é indispensável no inquérito». Errada, salvo na hipótese específica do art. 14-A. Outra pegadinha: o art. 14-A só vale para força letal por agentes do art. 144, não para qualquer investigado."
+  },
+  {
+   "titulo": "B. Direitos do advogado e acesso aos autos",
+   "texto": [
+    "Mesmo sem contraditório pleno, o **advogado tem direitos** no inquérito. O Estatuto da OAB (Lei 8.906/1994, art. 7º) assegura, entre outros, comunicar-se pessoal e reservadamente com o cliente preso (mesmo sem procuração e ainda que considerado incomunicável), examinar autos de flagrante e de inquérito e assistir o cliente investigado durante o interrogatório, sob pena de nulidade.",
+    "A **Súmula Vinculante 14** do STF dá ao defensor acesso amplo aos elementos de prova **já documentados** no procedimento investigatório de polícia judiciária que digam respeito ao direito de defesa. O que fica de fora é a **diligência em andamento e ainda não documentada** (por exemplo, uma interceptação em curso): o sigilo é necessário para que a diligência surta efeito. Por isso, o sigilo do inquérito é **externo** (oponível à imprensa e a terceiros), nunca contra o advogado quanto ao que já foi documentado.",
+    "O STJ, no RHC 200.979-SP (Informativo 881, 2026), reconheceu que, salvo demonstração concreta de risco de embaraço às investigações, o investigado tem direito a **assistente técnico** habilitado nos autos, que pode formular quesitos ao perito oficial. Item recente: confira o acórdão."
+   ],
+   "lei": "SV 14 (STF): é direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.",
+   "itens": [
+    "A [[Súmula Vinculante 14]] garante ao defensor acesso aos elementos de prova já [[documentados]].",
+    "Diligências em andamento e [[não documentadas]] podem ficar sigilosas para a defesa.",
+    "O sigilo do inquérito é oponível a terceiros e à imprensa, mas não ao [[advogado]] quanto ao já documentado.",
+    "O advogado pode se comunicar com o cliente preso [[pessoal e reservadamente]], mesmo sem procuração.",
+    "O investigado pode requerer diligências, que serão realizadas ou não a juízo da [[autoridade policial]].",
+    "Salvo risco concreto de embaraço, o investigado pode ter [[assistente técnico]] no inquérito (STJ, 2026)."
+   ],
+   "exemplo": "O delegado nega ao advogado a cópia do depoimento de uma testemunha já juntado aos autos. Isso viola a SV 14. Já negar acesso ao relatório de uma interceptação que ainda está em andamento é possível, porque a diligência não foi documentada.",
+   "juris": [
+    {
+     "t": "STF, Súmula Vinculante 14: é direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova já documentados em procedimento investigatório de polícia judiciária e que digam respeito ao direito de defesa.",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    },
+    {
+     "t": "STJ, RHC 200.979-SP (Informativo 881, 2026): salvo demonstração concreta de risco de embaraço às investigações, é direito do investigado ter assistente técnico habilitado nos autos do inquérito, com prerrogativa de formular quesitos ao perito do Estado (item recente do material de estudo, confira).",
+     "fonte": "https://scon.stj.jus.br/SCON/",
+     "status": "atencao"
+    }
+   ],
+   "atencao": "Pegadinha clássica: «o sigilo impede o advogado de ver qualquer peça». Errado. A SV 14 libera o que já foi documentado; só a diligência em curso pode ser preservada."
+  },
+  {
+   "titulo": "C. Incomunicabilidade do preso (art. 21 do CPP)",
+   "texto": [
+    "**Incomunicabilidade** é deixar o preso **sem nenhum contato com o mundo exterior**, nem com a família, nem com o advogado. O art. 21 do CPP a prevê para o indiciado quando o interesse da sociedade ou a conveniência da investigação exigir, mediante despacho nos autos. O parágrafo único limita a medida a **3 dias**, decretada por despacho fundamentado do **juiz**, a requerimento da autoridade policial ou do Ministério Público, sempre respeitado o direito do advogado de se comunicar com o cliente (Estatuto da OAB).",
+    "Apesar de o texto continuar formalmente no Código, a **doutrina é pacífica** (com raras vozes em contrário) em dizer que o art. 21 **não foi recepcionado** pela CF/88. Dois fundamentos: (1) a Constituição garante ao preso o contato com a família e com o advogado (art. 5º, LXII e LXIII); (2) o art. 136, § 3º, IV, **veda a incomunicabilidade do preso durante o estado de defesa**, momento em que as garantias individuais já estão flexibilizadas. Se nem nessa situação extrema é possível, com mais razão não é em situação de normalidade.",
+    "Em prova, há dois cenários. Se a questão pedir a **letra do CPP**, o art. 21 está lá, com o prazo de 3 dias e decreto judicial. Se pedir o **entendimento atual**, a incomunicabilidade não é admitida. Leia o comando com cuidado."
+   ],
+   "lei": "Art. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)\nCF, art. 136, § 3º, IV: é vedada a incomunicabilidade do preso (durante o estado de defesa).",
+   "itens": [
+    "Incomunicabilidade é o preso sem contato com [[família e advogado]].",
+    "Pelo texto do art. 21, o prazo máximo é de [[três dias]].",
+    "Quem decreta a incomunicabilidade (texto do CPP) é o [[juiz]], por despacho fundamentado.",
+    "Podem requerer a medida a [[autoridade policial]] e o [[Ministério Público]].",
+    "A doutrina pacífica diz que o art. 21 [[não foi recepcionado]] pela CF/88.",
+    "O art. 136, § 3º, IV, da CF veda a incomunicabilidade até durante o [[estado de defesa]].",
+    "O delegado, sozinho, [[nunca]] pode decretar incomunicabilidade."
+   ],
+   "exemplo": "Em operação contra organização criminosa, o delegado pede ao juiz a incomunicabilidade de um preso por 3 dias para evitar combinação de versões. Pelo art. 21, seria possível; pela doutrina e pela CF, a medida não é admitida, e o advogado sempre poderá falar com o cliente.",
+   "juris": [],
+   "atencao": "Questão que apresenta a redação literal do art. 21 como «correta» pode ser considerada certa por ser cópia da lei, mas uma assertiva que diga que a incomunicabilidade é plenamente compatível com a CF/88 é errada. Observe se a banca pede a lei seca ou a doutrina."
+  },
+  {
+   "titulo": "D. Indiciamento: conceito e ato privativo do delegado",
+   "texto": [
+    "**Indiciamento** é o ato pelo qual a autoridade policial, de forma **fundamentada**, direciona a investigação para um ou alguns suspeitos, apontando-os como prováveis autores da infração e indicando os elementos de **materialidade e autoria**. Na prática, o delegado começa com vários suspeitos, vai descartando alguns e, ao final, indicia aquele (ou aqueles) contra quem reuniu indícios. Pode haver um só suspeito e ele ser indiciado; pode haver vários e todos serem indiciados; e pode não haver indiciamento nenhum.",
+    "O ato é **privativo do delegado de polícia**, nos termos do art. 2º, § 6º, da Lei 12.830/2013: dar-se-á por ato fundamentado, mediante **análise técnico-jurídica do fato**, indicando autoria, materialidade e circunstâncias. Mesmo sem essa lei, a conclusão decorreria da lógica do inquérito: quem instaura, preside e conduz o IP é a autoridade policial, e só ela tem atribuição para indiciar. Assim, **nem o juiz nem o Ministério Público** podem determinar o indiciamento, e a requisição do MP nesse sentido seria ilegal.",
+    "O indiciamento **não retira o sigilo** do inquérito. É apenas uma forma de a autoridade policial concentrar a investigação sobre determinadas pessoas. Também **não é condição** para o oferecimento da denúncia: o MP pode denunciar quem não foi indiciado."
+   ],
+   "lei": "Lei 12.830/2013, art. 2º, § 6º: O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias.",
+   "itens": [
+    "Indiciamento é a imputação formal, pela autoridade policial, de [[autoria]] com base em indícios.",
+    "O ato é [[privativo do delegado de polícia]] (Lei 12.830/2013, art. 2º, § 6º).",
+    "Deve ser [[fundamentado]], com análise [[técnico-jurídica]] do fato.",
+    "Deve indicar [[autoria, materialidade e circunstâncias]].",
+    "Juiz e promotor [[não podem]] determinar o indiciamento.",
+    "O indiciamento [[não desconstitui o sigilo]] do inquérito.",
+    "A denúncia [[não depende]] de indiciamento prévio."
+   ],
+   "exemplo": "O promotor requisita ao delegado que indicie João. O delegado, avaliando que não há indícios suficientes, não indicia, e justifica. Está correto: o indiciamento é decisão técnica do delegado, e o MP pode, se entender suficiente a prova, denunciar João mesmo assim.",
+   "juris": [],
+   "atencao": "A banca costuma colocar «o juiz poderá determinar o indiciamento» ou «o MP pode requisitar o indiciamento». Ambos errados. Outra confusão: indiciar não equivale a acusar; acusar é função do MP, por meio da denúncia."
+  },
+  {
+   "titulo": "E. Suspeito, investigado, indiciado, acusado e réu",
+   "texto": [
+    "O vocabulário muda conforme a fase. **Suspeito** é quem desperta atenção da polícia, sem ainda haver direcionamento formal. **Investigado** é quem figura como alvo de procedimento investigatório. **Indiciado** é o investigado contra quem, ao fim, a autoridade policial formalizou a imputação por meio do indiciamento. **Acusado** é aquele contra quem foi oferecida denúncia ou queixa, e **réu** é o acusado cuja denúncia foi recebida pelo juiz.",
+    "Essa distinção importa porque os direitos e as consequências mudam. O indiciado ainda não é acusado: não há ação penal, não há processo, e por isso as garantias do contraditório e da ampla defesa incidem apenas de forma atenuada.",
+    "O indiciamento também gera efeitos práticos de registro: ao fazer a remessa dos autos do inquérito ao juiz, a autoridade policial oficia ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos e os dados relativos à infração penal e à pessoa do indiciado (art. 23 do CPP)."
+   ],
+   "lei": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado.",
+   "itens": [
+    "Sequência: suspeito, [[investigado]], [[indiciado]], acusado, réu.",
+    "Indiciado é o investigado formalmente apontado pelo [[delegado]].",
+    "Acusado é quem foi alvo de [[denúncia ou queixa]].",
+    "Réu é o acusado cuja denúncia foi [[recebida]].",
+    "O indiciamento ocorre na fase [[pré-processual]], antes da ação penal.",
+    "Ao remeter os autos, a autoridade comunica o [[Instituto de Identificação]] (art. 23)."
+   ],
+   "exemplo": "Pedro foi apontado por testemunhas (suspeito), ouvido na delegacia (investigado), formalmente indiciado no relatório final (indiciado), denunciado pelo MP (acusado) e, com o recebimento da denúncia, tornou-se réu.",
+   "juris": [],
+   "atencao": "Questões com a expressão «indiciado» em ação penal já iniciada são suspeitas: após a denúncia ser recebida, o termo correto é réu."
+  },
+  {
+   "titulo": "F. Indiciamento: controle, limites e pontos de atenção",
+   "texto": [
+    "Por produzir efeitos concretos sobre a pessoa (constrangimento, registro de antecedentes policiais), o indiciamento **precisa ser fundamentado**. Quando é feito sem qualquer base ou de forma abusiva, o prejudicado pode usar **habeas corpus** para pedir o desfazimento do ato, por constrangimento ilegal. O inquérito instaurado sem justa causa também pode ser trancado pela mesma via.",
+    "Quando a investigação atinge autoridade com **foro por prerrogativa de função**, discute-se se o indiciamento pelo delegado depende de autorização do tribunal competente. O material de estudo traz a ADI 7.447 como referência, com marca de **atenção**: o tema é controvertido e há posições diferentes no STJ. Só use isso em prova se o edital cobrar jurisprudência recente.",
+    "Lembre-se também de que o delegado conduz a investigação com **autonomia técnica**. A Lei 12.830/2013 dispõe que o inquérito só pode ser avocado ou redistribuído por superior hierárquico por despacho fundamentado, por motivo de interesse público ou nas hipóteses de descumprimento de normas da corporação que prejudique a eficácia da investigação. A isso se liga a independência para decidir indiciar ou não."
+   ],
+   "lei": "",
+   "itens": [
+    "Indiciamento abusivo ou sem base pode ser combatido por [[habeas corpus]].",
+    "O delegado tem [[autonomia técnica]] para decidir sobre indiciar.",
+    "O inquérito só pode ser [[avocado ou redistribuído]] por despacho fundamentado (Lei 12.830/2013).",
+    "Indiciar autoridade com foro por prerrogativa é tema [[controvertido]] (confira a jurisprudência).",
+    "Indiciamento [[não é obrigatório]]: o relatório pode concluir sem indiciar ninguém."
+   ],
+   "exemplo": "Em inquérito sobre fato claramente atípico, o delegado indicia o investigado mesmo assim. O advogado impetra habeas corpus pedindo o desfazimento do indiciamento e o trancamento do IP por falta de justa causa.",
+   "juris": [
+    {
+     "t": "STF, ADI 7.447 (Plenário, j. 20/11/2023, rel. Min. Alexandre de Moraes): a instauração de inquérito contra agente com foro por prerrogativa de função depende de autorização do órgão judicial competente, que supervisiona a investigação (julgada no caso do TJ-PA).",
+     "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+     "status": "vigente"
+    }
+   ],
+   "atencao": "Não responda com certeza absoluta sobre indiciamento de detentores de foro sem checar o enunciado: se a questão pedir apenas a regra geral, vale a Lei 12.830/2013 (ato privativo do delegado, fundamentado)."
+  }
+ ],
+ "mnem": [],
+ "quadros": [
+  {
+   "titulo": "Incomunicabilidade: texto x entendimento",
+   "cor": "vermelho",
+   "linhas": [
+    "Art. 21 CPP: despacho nos autos, interesse da sociedade",
+    "Prazo máximo: [[3 dias]]",
+    "Quem decreta: [[juiz]], a requerimento da polícia ou do MP",
+    "Doutrina pacífica: [[não recepcionado]] pela CF/88",
+    "CF, art. 136, § 3º, IV: vedada até no [[estado de defesa]]",
+    "Advogado sempre pode falar com o cliente preso"
+   ],
+   "caiEmProva": "A lei seca traz 3 dias e decreto judicial; o entendimento é que o art. 21 não vale mais."
+  },
+  {
+   "titulo": "Indiciamento em um olhar",
+   "cor": "azul",
+   "linhas": [
+    "Ato [[privativo do delegado]]",
+    "Base: Lei 12.830/2013, art. 2º, § 6º",
+    "Exige [[ato fundamentado]]",
+    "Análise [[técnico-jurídica]] do fato",
+    "Indica autoria, materialidade e circunstâncias",
+    "Não depende de requisição do juiz ou do MP"
+   ],
+   "caiEmProva": "Juiz e MP não determinam indiciamento."
+  },
+  {
+   "titulo": "O que o indiciamento NÃO faz",
+   "cor": "laranja",
+   "linhas": [
+    "Não [[quebra o sigilo]] do inquérito",
+    "Não é [[condição da denúncia]]",
+    "Não equivale a acusação formal",
+    "Não é obrigatório em todo inquérito",
+    "Não impede o MP de denunciar outros"
+   ],
+   "caiEmProva": "Indiciar é direcionar a investigação, não acusar."
+  },
+  {
+   "titulo": "Defesa técnica no IP",
+   "cor": "verde",
+   "linhas": [
+    "Regra: advogado [[facultativo]]",
+    "Prevalece: lei criou [[dever para o advogado constituído]]",
+    "Exceção: art. 14-A (força letal)",
+    "Citação com prazo de [[48 horas]]",
+    "Sem indicação: [[instituição]] indica defensor",
+    "Falta de assistência exigida em lei: nulidade do ato"
+   ],
+   "caiEmProva": "Obrigatória só no art. 14-A; no resto, facultativa."
+  },
+  {
+   "titulo": "Acesso do advogado (SV 14)",
+   "cor": "roxo",
+   "linhas": [
+    "Acesso a [[elementos já documentados]]",
+    "Que digam respeito ao [[direito de defesa]]",
+    "Diligência em curso e não documentada: pode ficar [[sigilosa]]",
+    "Sigilo é oponível a [[terceiros e imprensa]]",
+    "Comunicação com cliente preso: [[pessoal e reservada]]"
+   ],
+   "caiEmProva": "Sigilo nunca barra o que já está documentado nos autos."
+  },
+  {
+   "titulo": "Terminologia por fase",
+   "cor": "azul",
+   "linhas": [
+    "[[Suspeito]]: sob atenção, sem direcionamento formal",
+    "[[Investigado]]: alvo do procedimento",
+    "[[Indiciado]]: apontado formalmente pelo delegado",
+    "[[Acusado]]: denunciado ou querelado",
+    "[[Réu]]: denúncia recebida pelo juiz"
+   ],
+   "caiEmProva": "Indiciado é termo do inquérito; réu é termo do processo."
+  },
+  {
+   "titulo": "Quem faz o quê",
+   "cor": "laranja",
+   "linhas": [
+    "Delegado: instaura, preside, [[indicia]]",
+    "MP: titular da ação, [[denuncia]]",
+    "Juiz: decide cautelares (incomunicabilidade pelo texto do CPP)",
+    "Advogado: assiste o investigado",
+    "Nenhum outro agente pode indiciar"
+   ],
+   "caiEmProva": "Indiciar é atribuição exclusiva da autoridade policial."
+  },
+  {
+   "titulo": "Armadilhas de redação",
+   "cor": "vermelho",
+   "linhas": [
+    "«Advogado é indispensável no IP»: [[errado]]",
+    "«Juiz determina indiciamento»: [[errado]]",
+    "«Indiciamento é obrigatório»: [[errado]]",
+    "«Delegado decreta incomunicabilidade»: [[errado]]",
+    "«Indiciamento acaba com o sigilo»: [[errado]]"
+   ],
+   "caiEmProva": "Cinco assertivas que a banca repete com pequenas variações."
+  },
+  {
+   "titulo": "Art. 14-A: pontos-chave",
+   "cor": "verde",
+   "linhas": [
+    "Investigados: servidores do [[art. 144 da CF]]",
+    "Objeto: uso de [[força letal]] em serviço",
+    "Vale para IP, IPM e outros procedimentos",
+    "Citação do investigado",
+    "[[48 horas]] para constituir defensor",
+    "Depois, intimação da instituição para indicar"
+   ],
+   "caiEmProva": "Defesa técnica obrigatória só para agentes de segurança em casos de força letal."
+  }
+ ],
+ "prova": [
+  {
+   "ponto": "Indiciamento é privativo do delegado",
+   "banca": "Ambas",
+   "como": "A afirmativa pede a Lei 12.830/2013, art. 2º, § 6º. A pegadinha diz que o juiz ou o MP podem determinar o indiciamento, ou que o promotor pode requisitá-lo."
+  },
+  {
+   "ponto": "Fundamentação do indiciamento",
+   "banca": "Cebraspe",
+   "como": "Exige-se ato fundamentado, com análise técnico-jurídica, indicando autoria, materialidade e circunstâncias. A pegadinha retira a fundamentação ou diz que basta a convicção do delegado."
+  },
+  {
+   "ponto": "Indiciamento e sigilo do inquérito",
+   "banca": "Ambas",
+   "como": "O indiciamento não desconstitui o caráter sigiloso do IP. A pegadinha diz que, após indiciar, o inquérito se torna público."
+  },
+  {
+   "ponto": "Indiciamento não condiciona a denúncia",
+   "banca": "Cebraspe",
+   "como": "O MP pode denunciar quem não foi indiciado. A assertiva errada diz que a denúncia depende do indiciamento prévio."
+  },
+  {
+   "ponto": "Art. 21 do CPP e a não recepção",
+   "banca": "Ambas",
+   "como": "A lei seca prevê 3 dias e decreto judicial; a doutrina pacífica diz que não foi recepcionado pela CF. Leia se a questão pede texto ou entendimento."
+  },
+  {
+   "ponto": "Quem decreta a incomunicabilidade",
+   "banca": "AOCP",
+   "como": "Pelo texto do CPP é o juiz, a requerimento da autoridade policial ou do MP. A pegadinha atribui ao delegado ou fala em prazo de 5 ou 10 dias."
+  },
+  {
+   "ponto": "CF, art. 136, § 3º, IV",
+   "banca": "Cebraspe",
+   "como": "Vedada a incomunicabilidade do preso no estado de defesa. A banca usa isso como argumento a fortiori contra o art. 21 do CPP."
+  },
+  {
+   "ponto": "Obrigatoriedade de advogado no IP",
+   "banca": "Ambas",
+   "como": "Regra: não é obrigatória. Prevalece que a Lei 13.245/2016 criou dever do advogado constituído. A pegadinha afirma que o IP é nulo sem advogado."
+  },
+  {
+   "ponto": "Art. 14-A do CPP",
+   "banca": "Cebraspe",
+   "como": "Agente de segurança pública investigado por uso de força letal tem defesa técnica obrigatória, com citação e prazo de 48 horas. A pegadinha amplia para qualquer investigado ou troca o prazo."
+  },
+  {
+   "ponto": "SV 14 e acesso do advogado",
+   "banca": "Ambas",
+   "como": "Acesso amplo ao que está documentado; diligências em curso podem ser preservadas. A pegadinha nega qualquer acesso, ou garante acesso até ao não documentado."
+  },
+  {
+   "ponto": "Terminologia: indiciado, acusado e réu",
+   "banca": "AOCP",
+   "como": "Pede a fase correta de cada termo. A pegadinha chama de indiciado quem já foi denunciado, ou de réu quem ainda está no inquérito."
+  },
+  {
+   "ponto": "Autonomia do delegado (Lei 12.830/2013)",
+   "banca": "Ambas",
+   "como": "O inquérito só é avocado ou redistribuído por despacho fundamentado, por interesse público ou descumprimento de normas que prejudique a investigação. A pegadinha diz que o superior pode avocar livremente."
+  },
+  {
+   "ponto": "Indiciamento abusivo e habeas corpus",
+   "banca": "Cebraspe",
+   "como": "Constrangimento ilegal na investigação é combatido por HC. A pegadinha diz que não cabe HC contra ato da autoridade policial na fase de IP."
+  }
+ ],
+ "flash": [
+  {
+   "f": "Quem pode indiciar alguém no inquérito policial?",
+   "v": "Somente o delegado de polícia (Lei 12.830/2013, art. 2º, § 6º). Juiz e MP não determinam o indiciamento."
+  },
+  {
+   "f": "O promotor requisita ao delegado que indicie o suspeito. O delegado é obrigado a cumprir?",
+   "v": "Não. O indiciamento é ato privativo e técnico do delegado; o MP pode, se tiver provas, denunciar mesmo sem indiciamento."
+  },
+  {
+   "f": "O indiciamento exige ato ___, com análise ___",
+   "v": "Fundamentado; técnico-jurídica do fato (indicando autoria, materialidade e circunstâncias)."
+  },
+  {
+   "f": "O indiciamento faz cessar o sigilo do inquérito?",
+   "v": "Não. Ele só direciona a investigação para os prováveis autores."
+  },
+  {
+   "f": "A denúncia depende do prévio indiciamento?",
+   "v": "Não. O MP pode denunciar quem não foi indiciado."
+  },
+  {
+   "f": "Indiciamento obrigatório em todo inquérito?",
+   "v": "Não. É possível haver relatório sem indiciamento (por exemplo, sem indícios de autoria)."
+  },
+  {
+   "f": "Indiciado × acusado",
+   "v": "Indiciado: fase de inquérito, apontado pelo delegado. Acusado: já denunciado ou querelado."
+  },
+  {
+   "f": "Denúncia recebida pelo juiz: o acusado passa a ser chamado de...",
+   "v": "Réu."
+  },
+  {
+   "f": "Qual dispositivo do CPP trata da incomunicabilidade do indiciado?",
+   "v": "Art. 21."
+  },
+  {
+   "f": "Prazo máximo da incomunicabilidade pelo art. 21 do CPP",
+   "v": "3 dias (não pode exceder)."
+  },
+  {
+   "f": "Pelo texto do art. 21, quem decreta a incomunicabilidade?",
+   "v": "O juiz, por despacho fundamentado, a requerimento da autoridade policial ou do MP."
+  },
+  {
+   "f": "O delegado, por conta própria, decreta incomunicabilidade do preso por 24h. Pode?",
+   "v": "Não. Mesmo pelo texto do CPP, exige decisão judicial; e a doutrina pacífica entende que a figura não foi recepcionada."
+  },
+  {
+   "f": "Por que se diz que o art. 21 do CPP não foi recepcionado?",
+   "v": "Porque a CF garante ao preso contato com família e advogado e veda a incomunicabilidade até no estado de defesa (art. 136, § 3º, IV)."
+  },
+  {
+   "f": "CF, art. 136, § 3º, IV: «é vedada a ___ do preso»",
+   "v": "Incomunicabilidade (durante o estado de defesa)."
+  },
+  {
+   "f": "O que é incomunicabilidade?",
+   "v": "Deixar o preso sem qualquer contato exterior, nem com família, nem com advogado."
+  },
+  {
+   "f": "O art. 21 do CPP está formalmente revogado?",
+   "v": "Não, continua no texto, mas a doutrina pacífica o considera não recepcionado pela CF/88."
+  },
+  {
+   "f": "Advogado é obrigatório no inquérito policial?",
+   "v": "Em regra, não. Prevalece que a lei criou apenas o dever do advogado constituído de assistir o investigado."
+  },
+  {
+   "f": "Qual a exceção em que a defesa técnica é obrigatória na investigação?",
+   "v": "Art. 14-A do CPP: agentes de segurança pública investigados por fatos com uso de força letal em serviço."
+  },
+  {
+   "f": "No art. 14-A, qual o prazo para o investigado constituir defensor após a citação?",
+   "v": "48 horas. Depois, a instituição é intimada para indicar defensor."
+  },
+  {
+   "f": "Lei 13.964/2019 incluiu no CPP qual dispositivo sobre defesa de agentes de segurança?",
+   "v": "O art. 14-A."
+  },
+  {
+   "f": "SV 14: o defensor tem acesso a quê?",
+   "v": "A elementos de prova já documentados no procedimento investigatório que digam respeito ao direito de defesa."
+  },
+  {
+   "f": "O delegado pode manter em sigilo uma interceptação ainda em andamento diante do advogado?",
+   "v": "Sim: diligência em curso e não documentada não está coberta pela SV 14."
+  },
+  {
+   "f": "Estatuto da OAB: o advogado pode falar com o cliente preso incomunicável?",
+   "v": "Sim, pessoal e reservadamente, mesmo sem procuração (art. 7º, III, da Lei 8.906/94)."
+  },
+  {
+   "f": "Sigilo do inquérito: contra quem vale?",
+   "v": "É sigilo externo (imprensa e terceiros); não vale contra o advogado quanto ao documentado."
+  },
+  {
+   "f": "STJ (2026): investigado pode ter assistente técnico no IP?",
+   "v": "Sim, salvo demonstração concreta de risco de embaraço às investigações (RHC 200.979-SP; confira o acórdão)."
+  },
+  {
+   "f": "O que o delegado faz ao remeter o IP ao juiz, com relação ao registro do indiciado (art. 23)?",
+   "v": "Oficia ao Instituto de Identificação e Estatística, informando o juízo de distribuição e os dados da infração e do indiciado."
+  },
+  {
+   "f": "Indiciamento abusivo: qual remédio cabe?",
+   "v": "Habeas corpus, por constrangimento ilegal (e trancamento do IP se faltar justa causa)."
+  },
+  {
+   "f": "Lei 12.830/2013: inquérito pode ser avocado por superior hierárquico?",
+   "v": "Só por despacho fundamentado, por interesse público ou por descumprimento de normas da corporação que prejudique a investigação."
+  },
+  {
+   "f": "A autoridade policial pode negar o acesso do advogado ao depoimento de testemunha já juntado aos autos?",
+   "v": "Não, viola a SV 14."
+  },
+  {
+   "f": "O que o indiciamento aponta, além da autoria?",
+   "v": "A materialidade e as circunstâncias do fato (Lei 12.830/2013)."
+  },
+  {
+   "f": "O indiciamento é ato do titular da ação penal ou da polícia judiciária?",
+   "v": "Da polícia judiciária (delegado). O titular da ação penal pública é o MP, que denuncia."
+  },
+  {
+   "f": "Qual o efeito do indiciamento sobre a investigação?",
+   "v": "Concentra e direciona a apuração sobre os prováveis autores, sem tornar o IP público."
+  }
+ ],
+ "quest": [
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Durante inquérito policial para apurar um roubo, o promotor de justiça requisitou ao delegado o indiciamento de um dos suspeitos. O delegado, por entender que não havia indícios suficientes, deixou de indiciá-lo, justificando por escrito. Nessa situação, o delegado agiu em conformidade com a lei.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O indiciamento é ato privativo do delegado, fundamentado e baseado em análise técnico-jurídica (Lei 12.830/2013, art. 2º, § 6º). O MP não pode impor o indiciamento; se entender haver prova suficiente, pode denunciar mesmo sem ele."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O indiciamento realizado pelo delegado de polícia implica o fim do sigilo do inquérito policial, de modo que, a partir desse ato, qualquer pessoa pode ter acesso aos autos.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O indiciamento não desconstitui o caráter sigiloso do inquérito; ele apenas direciona a investigação para os prováveis autores. O sigilo é externo, e o advogado tem acesso ao já documentado pela Súmula Vinculante 14."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Segundo o entendimento doutrinário pacífico, o art. 21 do CPP, que admite a incomunicabilidade do indiciado por até três dias mediante decisão judicial, não foi recepcionado pela Constituição Federal de 1988.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "A CF assegura ao preso contato com família e advogado e, no art. 136, § 3º, IV, veda a incomunicabilidade até durante o estado de defesa. Com mais razão, não se admite em período normal, embora o art. 21 continue formalmente no CPP."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em investigação de organização criminosa, o delegado de polícia, entendendo conveniente à apuração, decretou por despacho nos autos a incomunicabilidade de um preso pelo prazo de três dias. Segundo a literalidade do CPP, a medida foi regular.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Pelo texto do art. 21, parágrafo único, a incomunicabilidade é decretada por despacho fundamentado do juiz, a requerimento da autoridade policial ou do MP. O delegado não a decreta sozinho, e ainda por cima o advogado deve ter sempre acesso ao cliente."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A denúncia oferecida pelo Ministério Público só será válida se o investigado tiver sido formalmente indiciado pela autoridade policial no curso do inquérito.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O indiciamento não é condição para a denúncia. O MP é o titular da ação penal pública e pode denunciar quem não foi indiciado, desde que tenha indícios de autoria e prova da materialidade."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O ato de indiciamento deve ser fundamentado e indicar autoria, materialidade e suas circunstâncias, mediante análise técnico-jurídica do fato.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a redação do art. 2º, § 6º, da Lei 12.830/2013. O ato é privativo do delegado e exige fundamentação."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Em regra, no inquérito policial, é obrigatória a constituição de advogado pelo investigado, sob pena de nulidade de todos os atos praticados.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Prevalece que a lei não criou obrigatoriedade; criou dever para o advogado já constituído de assistir o investigado. O inquérito é inquisitivo e o investigado pode optar por não ter defensor. A exceção está no art. 14-A do CPP."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Policial militar que figure como investigado em inquérito por fato ligado ao uso de força letal em serviço será citado e terá 48 horas para constituir defensor; não o fazendo, a instituição a que pertence será intimada para indicá-lo.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É a sistemática do art. 14-A do CPP, incluído pela Lei 13.964/2019, que torna obrigatória a defesa técnica nesses casos para servidores do art. 144 da CF."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Por ser o inquérito sigiloso, o delegado pode negar ao advogado do investigado acesso a depoimentos de testemunhas já documentados nos autos, desde que o faça por decisão fundamentada.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "A Súmula Vinculante 14 garante acesso amplo aos elementos já documentados que digam respeito ao direito de defesa. A restrição possível é apenas quanto a diligências em andamento e não documentadas."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A Constituição Federal veda a incomunicabilidade do preso durante o estado de defesa, o que é utilizado pela doutrina como argumento para sustentar a não recepção do art. 21 do CPP.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "O art. 136, § 3º, IV, da CF veda a incomunicabilidade do preso no estado de defesa, momento de maior restrição de garantias. Se nem nele é possível, não o será em situação de normalidade."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O juiz que verifica, durante a instrução, que determinado coautor não foi indiciado pode, de ofício, determinar à autoridade policial que o indicie, em razão do princípio da obrigatoriedade da ação penal.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O indiciamento é privativo do delegado e a iniciativa do juiz na investigação contraria o sistema acusatório (art. 3º-A do CPP). Cabe ao MP, se for o caso, aditar a denúncia."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Ao concluir o inquérito, a autoridade policial deve indiciar obrigatoriamente todos os investigados, ainda que não tenha reunido indícios de autoria contra alguns deles.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "O indiciamento depende de fundamentação com indícios de autoria e materialidade. A autoridade descarta suspeitos sem indícios e pode inclusive concluir sem indiciar ninguém."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Fábio, advogado constituído de preso em flagrante tido como incomunicável, tem o direito de se comunicar pessoal e reservadamente com seu cliente, ainda que sem procuração.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "É prerrogativa prevista no art. 7º, III, do Estatuto da OAB (Lei 8.906/94), que alcança até o preso considerado incomunicável. O próprio art. 21, parágrafo único, ressalva o direito do advogado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O indiciado é o acusado contra quem já foi oferecida denúncia, e o réu é o investigado que ainda está na fase de inquérito policial.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Os conceitos estão invertidos. Indiciado é o investigado formalmente apontado pelo delegado no inquérito; acusado é quem foi denunciado ou querelado; réu é o acusado cuja denúncia foi recebida."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre o indiciamento no inquérito policial, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O juiz pode determinar o indiciamento quando entender haver indícios de autoria.",
+    "B) O Ministério Público pode requisitar o indiciamento de qualquer investigado.",
+    "C) O indiciamento é ato privativo do delegado de polícia e deve ser fundamentado.",
+    "D) O indiciamento torna público o inquérito policial.",
+    "E) A denúncia só pode ser oferecida contra quem foi indiciado."
+   ],
+   "gabarito": "C",
+   "comentario": "A Lei 12.830/2013, art. 2º, § 6º, fixa o indiciamento como ato privativo do delegado, fundamentado, com análise técnico-jurídica. A e B violam essa privatividade; D erra porque o indiciamento não afasta o sigilo; E erra porque a denúncia não depende de indiciamento."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "De acordo com o texto do CPP, a incomunicabilidade do indiciado",
+   "alternativas": [
+    "A) pode ser decretada pelo delegado, pelo prazo de até dez dias.",
+    "B) deve ser decretada pelo juiz, por despacho fundamentado, por prazo não superior a três dias.",
+    "C) depende apenas de despacho nos autos da autoridade policial, sem limite de prazo.",
+    "D) é obrigatória nos crimes hediondos.",
+    "E) afasta o direito de contato do preso com seu advogado."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 21, parágrafo único, fala em prazo não superior a três dias e decreto fundamentado do juiz. A e C atribuem a decisão ao delegado; D inventa obrigatoriedade; E contraria a ressalva do Estatuto da OAB, e a doutrina pacífica nem admite a medida hoje."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Qual o principal argumento doutrinário para sustentar que o art. 21 do CPP não foi recepcionado pela Constituição Federal de 1988?",
+   "alternativas": [
+    "A) A CF atribuiu ao delegado, com exclusividade, a decisão sobre prisões.",
+    "B) A CF garante ao preso contato com a família e o advogado e proíbe a incomunicabilidade até no estado de defesa.",
+    "C) A CF extinguiu o inquérito policial.",
+    "D) A CF proíbe qualquer prisão antes do trânsito em julgado.",
+    "E) A CF determina que o juiz presida o inquérito."
+   ],
+   "gabarito": "B",
+   "comentario": "Os dois fundamentos clássicos são a garantia de comunicação do preso (art. 5º, LXII e LXIII) e o art. 136, § 3º, IV, que veda a incomunicabilidade no estado de defesa. As demais alternativas inventam regras inexistentes."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em regra, no inquérito policial, a presença de advogado",
+   "alternativas": [
+    "A) é obrigatória sob pena de nulidade do inquérito.",
+    "B) é obrigatória apenas para o interrogatório do investigado preso.",
+    "C) é facultativa, salvo no caso do art. 14-A do CPP.",
+    "D) é proibida na fase de investigação.",
+    "E) é obrigatória para o indiciado, mas facultativa para o investigado."
+   ],
+   "gabarito": "C",
+   "comentario": "A regra é a facultatividade: prevalece que a Lei 13.245/2016 gerou dever ao advogado constituído, não obrigatoriedade. A exceção é o art. 14-A, para agentes de segurança investigados por uso de força letal. A, B e E criam obrigatoriedades que a regra não traz; D é absurda."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em conformidade com a Súmula Vinculante 14 do STF, o delegado de polícia",
+   "alternativas": [
+    "A) pode negar ao advogado qualquer acesso aos autos em razão do sigilo.",
+    "B) deve permitir o acesso a elementos de prova já documentados e pertinentes à defesa, podendo preservar diligências em curso.",
+    "C) só deve permitir o acesso após o oferecimento da denúncia.",
+    "D) deve permitir acesso apenas ao investigado, e não ao advogado.",
+    "E) só deve permitir o acesso mediante autorização judicial."
+   ],
+   "gabarito": "B",
+   "comentario": "A SV 14 garante acesso amplo aos elementos já documentados que digam respeito ao direito de defesa. A diligência em andamento e não documentada pode ficar sigilosa. As demais alternativas criam restrições que a súmula não prevê."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa que apresenta a sequência correta de designações de uma pessoa ao longo da persecução penal.",
+   "alternativas": [
+    "A) acusado, indiciado, investigado, réu",
+    "B) suspeito, indiciado, investigado, condenado",
+    "C) suspeito, investigado, indiciado, acusado, réu",
+    "D) investigado, suspeito, réu, acusado",
+    "E) indiciado, suspeito, réu, investigado"
+   ],
+   "gabarito": "C",
+   "comentario": "Suspeito é quem desperta atenção; investigado é alvo do procedimento; indiciado é apontado pelo delegado; acusado é o denunciado ou querelado; réu é o acusado cuja denúncia foi recebida. As outras ordens misturam as fases."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Um sargento da Polícia Militar, investigado por homicídio tentado praticado em serviço mediante disparos de arma de fogo, foi citado, mas não constituiu defensor em 48 horas. Nessa situação, segundo o CPP,",
+   "alternativas": [
+    "A) o inquérito deve ser arquivado.",
+    "B) a autoridade deve interrogá-lo sem defensor.",
+    "C) a instituição a que o sargento pertence deve ser intimada para indicar defensor.",
+    "D) o juiz deve nomear advogado dativo diretamente, sem intimação da instituição.",
+    "E) o prazo de 48 horas é substituído por 10 dias."
+   ],
+   "gabarito": "C",
+   "comentario": "Pelo art. 14-A do CPP, esgotado o prazo sem indicação de defensor, a autoridade intima a instituição a que o investigado está vinculado para que indique defensor. A e B contrariam a obrigatoriedade; D e E não têm base no dispositivo."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Quanto aos efeitos do indiciamento, é correto afirmar que ele",
+   "alternativas": [
+    "A) é condição de procedibilidade da ação penal pública.",
+    "B) desconstitui o sigilo do inquérito policial.",
+    "C) direciona a investigação sobre determinadas pessoas, sem tornar o inquérito público.",
+    "D) equivale ao recebimento da denúncia.",
+    "E) impede o desarquivamento do inquérito."
+   ],
+   "gabarito": "C",
+   "comentario": "O indiciamento é ato de direcionamento da investigação e não afeta o sigilo. Não é condição da ação penal (A), não substitui o recebimento da denúncia pelo juiz (D) e nada tem a ver com o desarquivamento (E)."
+  }
+ ],
+ "ofic": [
+  {
+   "banca": "FGV",
+   "ano": "2019",
+   "cargo": "Técnico Judiciário - Área Judiciária (TJ CE)",
+   "tipo": "me",
+   "enunciado": "Lauro figura como indiciado em inquérito policial em que se investiga a prática do crime de concussão. Intimado a comparecer na Delegacia para prestar declarações, fica preocupado com as medidas que poderiam ser determinadas pela autoridade policial, razão pela qual procura seu advogado. Com base nas informações expostas, a defesa técnica de Lauro deverá esclarecer que:",
+   "alternativas": [
+    "A) a reprodução simulada dos fatos poderá ser determinada pela autoridade policial, não podendo, contudo, ser Lauro obrigado a participar contra sua vontade;",
+    "B) a defesa técnica do indiciado não poderá ter acesso às peças de informação constantes do inquérito, ainda que já documentadas, em razão do caráter sigiloso do procedimento;",
+    "C) o indiciado e o eventual ofendido, diante do caráter inquisitivo do inquérito policial, não poderão requerer a realização de diligências durante a fase de investigações;",
+    "D) o procedimento investigatório, caso venha a ser arquivado com base na falta de justa causa, não poderá vir a ser desarquivado, ainda que surjam novas provas;",
+    "E) a autoridade policial, em sendo de interesse das investigações, poderá determinar a incomunicabilidade do indiciado pelo prazo de 10 (dez) dias."
+   ],
+   "gabarito": "A",
+   "comentario": "A reprodução simulada é possível desde que não ofenda a moralidade ou a ordem pública, e o investigado não é obrigado a participar (nemo tenetur se detegere). B contraria a SV 14; C ignora o art. 14 do CPP; D contraria o art. 18 e a Súmula 524; E erra no prazo (máximo de 3 dias) e na autoridade (o juiz, pelo texto do CPP)."
+  },
+  {
+   "banca": "FGV",
+   "ano": "2023",
+   "cargo": "Juiz Substituto (TJ ES)",
+   "tipo": "me",
+   "enunciado": "Quanto à atuação do órgão jurisdicional no curso das investigações realizadas no inquérito policial, é correto afirmar que o juiz:",
+   "alternativas": [
+    "A) poderá requisitar a instauração de inquérito policial em crimes de ação de iniciativa privativa do ofendido;",
+    "B) poderá oferecer de ofício proposta de suspensão condicional do processo ao indiciado, sem manifestação do Ministério Público;",
+    "C) poderá decretar a prisão temporária do indiciado mediante representação da autoridade policial, ouvido o Ministério Público;",
+    "D) poderá oferecer de ofício acordo de não persecução penal ao indiciado, sem manifestação do Ministério Público;",
+    "E) poderá decretar de ofício a incomunicabilidade do indiciado por cinco dias, se assim o requerer o Ministério Público."
+   ],
+   "gabarito": "C",
+   "comentario": "A prisão temporária depende de representação da autoridade policial ou requerimento do MP, e o juiz não a decreta de ofício. A e B/D ignoram a iniciativa das partes e o sistema acusatório; E erra duas vezes: o prazo máximo é de três dias e o requerimento é que provoca, não de ofício, além de a medida não ser admitida pela doutrina."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Analista Judiciário - Área Administrativa (Poder Judiciário da União)",
+   "tipo": "me",
+   "enunciado": "No que concerne ao Inquérito Policial, de acordo com o Código de Processo Penal, é correto afirmar que:",
+   "alternativas": [
+    "A) Do despacho que indeferir o requerimento do ofendido de abertura de inquérito caberá recurso administrativo ao Juiz Corregedor da Comarca.",
+    "B) Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, ainda que esta contrarie a moralidade ou a ordem pública.",
+    "C) O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado.",
+    "D) A autoridade policial poderá mandar arquivar autos de inquérito em situações excepcionais previstas em lei.",
+    "E) A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 5º, § 4º, é literal. A está errada (o recurso vai ao chefe de Polícia, art. 5º, § 2º), B contraria o art. 7º, D contraria o art. 17. E reproduz o art. 21, mas, como a incomunicabilidade não foi recepcionada, a banca tratou a alternativa C como a melhor resposta."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Auxiliar Técnico Pericial - Técnico em Enfermagem (POLITEC AP)",
+   "tipo": "me",
+   "enunciado": "Durante o inquérito policial, Bernardo, advogado de Júlia, indiciada pela suposta prática do crime de roubo, foi impedido pelo delegado de polícia de ter acesso às provas já produzidas e documentadas nos autos do inquérito. Nesse caso, é correto afirmar que",
+   "alternativas": [
+    "A) agiu bem o delegado, porque o inquérito é sigiloso.",
+    "B) agiu mal o delegado. De acordo com enunciado de súmula vinculante, o delegado de polícia é obrigado a permitir o acesso a todos elementos já documentados nos autos do inquérito ao advogado. Contudo, o delegado pode deixar de exibir diligência em curso ainda não documentada.",
+    "C) agiu bem o delegado, visto que somente Júlia poderia ter acesso aos autos do inquérito, inclusive aos elementos decorrentes de diligências em curso, ainda não documentadas.",
+    "D) cabe à autoridade policial decidir fundamentadamente se permitirá ao advogado o acesso a todos elementos já documentados nos autos do inquérito. Portanto, agiu bem o delegado de polícia.",
+    "E) agiu mal o delegado, visto que ao advogado é sempre permitido o acesso aos elementos já documentados nos autos do inquérito e a todos os elementos decorrentes de diligências em curso, ainda que não documentadas."
+   ],
+   "gabarito": "B",
+   "comentario": "Esta é a aplicação direta da SV 14: acesso amplo ao já documentado, com possibilidade de preservar diligência em curso não documentada. A, C e D legitimam a negativa; E exagera ao liberar também o que não está documentado."
+  },
+  {
+   "banca": "Não informada no PDF",
+   "ano": "s/d",
+   "cargo": "Técnico Legislativo - Polícia Legislativa Federal (SF)",
+   "tipo": "me",
+   "enunciado": "Quanto ao sigilo do inquérito policial, é correto afirmar que a autoridade policial poderá negar a vista dos autos ao advogado sempre que entender pertinente, desde que o faça em",
+   "alternativas": [
+    "A) decisão fundamentada.",
+    "B) o advogado somente poderá ter acesso aos autos do inquérito policial com autorização judicial.",
+    "C) a autoridade policial poderá negar ao advogado o acesso aos elementos de prova que ainda não tenham sido documentados no procedimento investigatório.",
+    "D) a autoridade policial poderá negar a vista dos autos ao advogado somente quando o suspeito tiver sido indiciado formalmente.",
+    "E) visando resguardar o sigilo do inquérito policial e a eficácia da investigação, a autoridade policial poderá negar ao advogado que esteja atuando com procuração o acesso aos depoimentos prestados pelas vítimas."
+   ],
+   "gabarito": "C",
+   "comentario": "A única restrição legítima à luz da SV 14 é quanto a elementos ainda não documentados. As demais alternativas ampliam indevidamente o poder de negar acesso ao que já consta dos autos."
+  }
+ ],
+ "lei": [
+  {
+   "a": "Art. 4º",
+   "x": "Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.\nParágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função."
+  },
+  {
+   "a": "Art. 6º",
+   "x": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:\nI - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;\nII - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais;\nIII - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;\nIV - ouvir o ofendido;\nV - ouvir o indiciado, com observância, no que for aplicável, do disposto no Capítulo III do Título VII, deste Livro, devendo o respectivo termo ser assinado por duas testemunhas que lhe tenham ouvido a leitura;\nVI - proceder a reconhecimento de pessoas e coisas e a acareações;\nVII - determinar, se for caso, que se proceda a exame de corpo de delito e a quaisquer outras perícias;\nVIII - ordenar a identificação do indiciado pelo processo datiloscópico, se possível, e fazer juntar aos autos sua folha de antecedentes;\nIX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter.\nX - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa."
+  },
+  {
+   "a": "Art. 14",
+   "x": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade."
+  },
+  {
+   "a": "Art. 14-A",
+   "x": "Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.\n§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.\n§ 2º Esgotado o prazo disposto no § 1º deste artigo com ausência de nomeação de defensor pelo investigado, a autoridade responsável pela investigação deverá intimar a instituição a que estava vinculado o investigado à época da ocorrência dos fatos, para que essa, no prazo de 48 (quarenta e oito) horas, indique defensor para a representação do investigado.\n§ 3º Havendo necessidade de indicação de defensor nos termos do § 2º deste artigo, a defesa caberá preferencialmente à Defensoria Pública, e, nos locais em que ela não estiver instalada, a União ou a Unidade da Federação correspondente à respectiva competência territorial do procedimento instaurado deverá disponibilizar profissional para acompanhamento e realização de todos os atos relacionados à defesa administrativa do investigado.\n§ 4º A indicação do profissional a que se refere o § 3º deste artigo deverá ser precedida de manifestação de que não existe defensor público lotado na área territorial onde tramita o inquérito e com atribuição para nele atuar, hipótese em que poderá ser indicado profissional que não integre os quadros próprios da Administração.\n§ 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados.\n§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem."
+  },
+  {
+   "a": "Art. 15",
+   "x": "Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial."
+  },
+  {
+   "a": "Art. 20",
+   "x": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.\nParágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes."
+  },
+  {
+   "a": "Art. 21",
+   "x": "Art. 21. A incomunicabilidade do indiciado dependerá sempre de despacho nos autos e somente será permitida quando o interesse da sociedade ou a conveniência da investigação o exigir.\nParágrafo único. A incomunicabilidade, que não excederá de três dias, será decretada por despacho fundamentado do Juiz, a requerimento da autoridade policial, ou do órgão do Ministério Público, respeitado, em qualquer hipótese, o disposto no artigo 89, inciso III, do Estatuto da Ordem dos Advogados do Brasil (Lei n. 4.215, de 27 de abril de 1963)"
+  },
+  {
+   "a": "Art. 22",
+   "x": "Art. 22. No Distrito Federal e nas comarcas em que houver mais de uma circunscrição policial, a autoridade com exercício em uma delas poderá, nos inquéritos a que esteja procedendo, ordenar diligências em circunscrição de outra, independentemente de precatórias ou requisições, e bem assim providenciará, até que compareça a autoridade competente, sobre qualquer fato que ocorra em sua presença, noutra circunscrição."
+  },
+  {
+   "a": "Art. 23",
+   "x": "Art. 23. Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, mencionando o juízo a que tiverem sido distribuídos, e os dados relativos à infração penal e à pessoa do indiciado."
+  }
+ ]
+}

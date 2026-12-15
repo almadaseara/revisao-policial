@@ -1,0 +1,808 @@
+{
+  "id": "a04",
+  "titulo": "Poderes administrativos e uso e abuso do poder",
+  "resumo": [
+    {
+      "titulo": "A. Poder hierárquico e competência",
+      "texto": [
+        "O poder hierárquico organiza a relação entre órgãos de uma mesma pessoa jurídica. Permite **ordenar, coordenar, controlar e corrigir** a atuação dos subordinados, além de **delegar** e **avocar** competência.",
+        "A competência é **irrenunciável** (Lei 9.784, art. 11) e se exerce pelo órgão a que foi atribuída como própria. Delegação e avocação são exceções, só válidas nos casos legalmente admitidos."
+      ],
+      "lei": "Lei 9.784/1999, arts. 11 a 15 (competência, delegação e avocação).",
+      "itens": [
+        "Poder hierárquico: ordenar, coordenar, controlar, corrigir, [[delegar e avocar]] dentro da mesma pessoa jurídica.",
+        "A competência é [[irrenunciável]] e se exerce pelo órgão a que foi atribuída como própria.",
+        "Para delegar, a lei não exige subordinação: a delegação pode ir a órgão [[não subordinado]] (art. 12).",
+        "A avocação é [[excepcional e temporária]] e só alcança órgão hierarquicamente inferior (art. 15)."
+      ],
+      "exemplo": "Secretário delega a órgão de outra Secretaria, não subordinado a ele, a emissão de certidões: é possível, se não houver vedação legal (art. 12).",
+      "juris": [],
+      "atencao": "A banca mistura os dois limites: a delegação alcança órgão não subordinado; a avocação só alcança órgão inferior."
+    },
+    {
+      "titulo": "B. Delegação: o que pode e o que não pode",
+      "texto": [
+        "A delegação transfere parte da competência a outro órgão ou titular, desde que não haja impedimento legal e exista conveniência por razões técnicas, sociais, econômicas, jurídicas ou territoriais (art. 12).",
+        "Três matérias ficam fora da delegação: a edição de **atos normativos**, a decisão de **recursos administrativos** e as matérias de **competência exclusiva** (art. 13). O ato de delegação é **revogável a qualquer tempo**, e a decisão tomada por delegação **considera-se editada pelo delegado** (art. 14, §§ 2º e 3º)."
+      ],
+      "lei": "Lei 9.784/1999, arts. 12 a 14.",
+      "itens": [
+        "Delegação de parte da competência, inclusive a órgão [[não subordinado]] (art. 12).",
+        "Não se delegam atos [[normativos]], [[recursos administrativos]] e matérias de competência exclusiva (art. 13).",
+        "O ato praticado por delegação [[considera-se editado pelo delegado]] (art. 14, §3º).",
+        "A delegação é [[revogável a qualquer tempo]] pela autoridade delegante (art. 14, §2º)."
+      ],
+      "exemplo": "Subsecretário decide recurso administrativo que lhe foi delegado: a decisão é inválida, porque recursos não se delegam (art. 13, II).",
+      "juris": [],
+      "atencao": "Contra ato delegado, o mandado de segurança é impetrado contra o delegado (Súmula 510/STF). Confira a súmula no site do STF antes da prova."
+    },
+    {
+      "titulo": "C. Avocação e poder disciplinar",
+      "texto": [
+        "A avocação chama para o órgão superior competência de órgão hierarquicamente inferior. É permitida em caráter **excepcional e temporário**, por motivos relevantes devidamente justificados (art. 15).",
+        "O poder disciplinar permite apurar infrações e aplicar sanções a servidores e a particulares com **vínculo especial** com a Administração, como contratados e alunos de escola pública. Apurar a infração é **dever**; a escolha da sanção tem margem limitada pela lei e pela proporcionalidade."
+      ],
+      "lei": "Lei 9.784/1999, art. 15 (avocação).",
+      "itens": [
+        "Avocação: [[excepcional e temporária]], com motivo relevante justificado.",
+        "Só se avoca competência de órgão [[hierarquicamente inferior]].",
+        "O poder disciplinar alcança servidores e particulares com [[vínculo especial]].",
+        "Apurar infração disciplinar é [[dever]] da Administração."
+      ],
+      "exemplo": "Chefe avoca, sem qualquer justificativa e por prazo indeterminado, decisão de órgão inferior: a avocação é irregular.",
+      "juris": [],
+      "atencao": "Particular sem vínculo especial não está sujeito ao poder disciplinar. Nesse caso, a relação é de poder de polícia."
+    },
+    {
+      "titulo": "D. Poder regulamentar: decreto executivo e autônomo",
+      "texto": [
+        "O poder regulamentar produz normas gerais para dar execução à lei. O decreto **executivo** serve à fiel execução da lei e não inova na ordem jurídica (CF, art. 84, IV). O decreto **autônomo** trata de organização administrativa quando não há aumento de despesa nem criação ou extinção de órgãos, além da extinção de cargos vagos (CF, art. 84, VI). Os textos são do modelo federal; confira o equivalente estadual em PE.",
+        "Regulamento que extrapola a lei pode ser **sustado** pelo Congresso (CF, art. 49, V). Isso é controle de legalidade, não de constitucionalidade. As agências reguladoras editam normas técnicas no espaço deixado pela lei."
+      ],
+      "lei": "CF, art. 84, IV e VI, e art. 49, V (modelo federal, sem texto literal aqui; confira).",
+      "itens": [
+        "Decreto executivo: [[fiel execução da lei]], sem inovar na ordem jurídica.",
+        "Decreto autônomo: organização sem [[aumento de despesa]] nem criação ou extinção de órgãos.",
+        "Decreto autônomo pode extinguir [[cargos vagos]].",
+        "Regulamento que extrapola a lei pode ser [[sustado pelo Congresso]] (art. 49, V)."
+      ],
+      "exemplo": "Decreto que cria nova secretaria não é decreto autônomo, porque a criação de órgão não está entre as matérias que ele pode tratar.",
+      "juris": [],
+      "atencao": "A pegadinha clássica é dizer que decreto autônomo cria órgão. Ele não cria nem extingue órgão."
+    },
+    {
+      "titulo": "E. Poder de polícia: conceito, atributos e ciclo",
+      "texto": [
+        "O CTN define o poder de polícia como atividade da Administração que limita ou disciplina direito, interesse ou liberdade, para regular a prática de ato ou abstenção de fato em razão do interesse público (art. 78). O exercício regular do poder de polícia é fato gerador de taxa (art. 77).",
+        "Seus atributos são a **discricionariedade** (em regra), a **autoexecutoriedade** (agir sem ordem judicial) e a **coercibilidade** (imposição mesmo contra a vontade do particular). A autoexecutoriedade não vale para multas, que se cobram por execução fiscal. O ciclo tem quatro fases: **ordem**, **consentimento**, **fiscalização** e **sanção**."
+      ],
+      "lei": "CTN, art. 78, caput (conceito de poder de polícia).",
+      "itens": [
+        "Poder de polícia: atividade que [[limita ou disciplina direito]] em razão do interesse público (CTN, art. 78).",
+        "Autoexecutoriedade: agir [[sem ordem judicial]], mas não vale para [[multas]].",
+        "Ciclo de polícia: [[ordem, consentimento, fiscalização e sanção]].",
+        "Os atributos são discricionariedade (em regra), autoexecutoriedade e [[coercibilidade]]."
+      ],
+      "exemplo": "Vigilância sanitária interdita restaurante com alimentos estragados, sem ordem judicial: válido, pela autoexecutoriedade em situação de urgência.",
+      "juris": [],
+      "atencao": "Multa não é autoexecutória. Quem a cobra precisa de execução fiscal."
+    },
+    {
+      "titulo": "F. Delegação do poder de polícia a estatais (Tema 532)",
+      "texto": [
+        "O STF considerou constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da Administração indireta com capital majoritariamente público que prestem exclusivamente serviço público próprio do Estado, em regime não concorrencial. O caso concreto envolveu multas de trânsito. Podem ser delegadas as fases de consentimento, fiscalização e sanção.",
+        "A fase de **ordem**, ou seja, a edição de legislação, nunca é delegada. A particulares, a delegação só alcança atos materiais e instrumentais."
+      ],
+      "lei": "CTN, art. 78; Tema 532 do STF (RE 633.782).",
+      "itens": [
+        "Estatal delegatária: capital [[majoritariamente público]], serviço exclusivo e regime [[não concorrencial]].",
+        "Podem ser delegadas as fases de [[consentimento, fiscalização e sanção]].",
+        "A fase de [[ordem]] (edição de legislação) nunca é delegada.",
+        "A particulares, a delegação alcança só atos [[materiais e instrumentais]]."
+      ],
+      "exemplo": "Empresa pública municipal de trânsito, com capital majoritariamente público e serviço exclusivo, aplica multas por delegação legal: constitucional.",
+      "juris": [
+        {
+          "t": "STF, Tema 532 (RE 633.782): é constitucional a delegação do poder de polícia, por lei, a pessoas jurídicas de direito privado da Administração indireta com capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado em regime não concorrencial.",
+          "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/pesquisarProcesso.asp",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca costuma incluir a fase de ordem entre as delegáveis. Não é."
+    },
+    {
+      "titulo": "G. Polícia administrativa, judiciária, licença e autorização",
+      "texto": [
+        "A polícia administrativa incide sobre bens, direitos e atividades. É, em regra, preventiva, pode ser exercida por vários órgãos e segue o direito administrativo. A polícia judiciária incide sobre pessoas, ligada ao ilícito penal, é repressiva em regra e segue o processo penal. A distinção é de função, não de órgão: a PM exerce polícia administrativa ostensiva, e a Polícia Civil exerce polícia judiciária.",
+        "**Licença** é ato vinculado e definitivo (alvará de construção, CNH). **Autorização** é ato discricionário e precário (porte de arma). A ação punitiva da Administração federal no exercício do poder de polícia prescreve em 5 anos, com prescrição intercorrente de 3 anos (Lei 9.873/1999, modelo federal)."
+      ],
+      "lei": "Lei 9.873/1999 (modelo federal, sem texto literal aqui; confira).",
+      "itens": [
+        "Polícia administrativa: incide sobre [[bens e atividades]] e, em regra, é preventiva.",
+        "Polícia judiciária: incide sobre [[pessoas]] e o ilícito penal, e é repressiva em regra.",
+        "Licença é [[vinculada]] e definitiva; autorização é [[discricionária e precária]].",
+        "Prescrição da ação punitiva federal: [[5 anos]], com intercorrente de 3 anos."
+      ],
+      "exemplo": "Porte de arma concedido e depois cassado por conveniência da Administração: trata-se de autorização, ato precário.",
+      "juris": [],
+      "atencao": "Quem preenche os requisitos tem direito à licença. Na autorização, a Administração avalia a conveniência."
+    },
+    {
+      "titulo": "H. Abuso de poder: excesso e desvio de finalidade",
+      "texto": [
+        "O abuso de poder ocorre por **excesso de poder**, quando a autoridade age além da sua competência, e por **desvio de poder ou de finalidade**, quando age com fim diverso do previsto em lei, ainda que seja competente.",
+        "Nos atos vinculados, a lei define todos os elementos e não há escolha. Nos discricionários, a escolha recai sobre o motivo e o objeto, que formam o mérito. Competência, finalidade e forma são, em regra, vinculados mesmo nos atos discricionários. O Judiciário controla a legalidade, inclusive a razoabilidade e a proporcionalidade, mas não substitui o mérito."
+      ],
+      "lei": "Conceito doutrinário; não há dispositivo literal específico nesta seção.",
+      "itens": [
+        "Excesso de poder: agir [[além da competência]].",
+        "Desvio de finalidade: agir com [[fim diverso do previsto em lei]], mesmo sendo competente.",
+        "Mérito, nos atos discricionários, = [[motivo e objeto]].",
+        "O Judiciário controla a [[legalidade]], mas não substitui o mérito administrativo."
+      ],
+      "exemplo": "Remoção de servidor usada como castigo: desvio de finalidade. Delegado que decreta prisão temporária por conta própria: excesso de poder, pois a competência é do juiz.",
+      "juris": [],
+      "atencao": "Excesso é quanto ao tamanho (competência); desvio é quanto ao rumo (finalidade)."
+    }
+  ],
+  "mnem": [
+    {
+      "sigla": "NoRE",
+      "significado": "Normativo, Recurso, Exclusiva: o que não se delega (Lei 9.784, art. 13)."
+    }
+  ],
+  "quadros": [
+    {
+      "titulo": "Delegação: pode e não pode",
+      "cor": "azul",
+      "linhas": [
+        "Pode: parte da competência, até a órgão [[não subordinado]] (art. 12)",
+        "Pode: é [[revogável a qualquer tempo]] (art. 14, §2º)",
+        "Não pode: [[ato normativo]] (art. 13, I)",
+        "Não pode: [[decisão de recurso administrativo]] (art. 13, II)",
+        "Não pode: matéria de [[competência exclusiva]] (art. 13, III)",
+        "Ato delegado: considera-se editado pelo [[delegado]] (art. 14, §3º)"
+      ],
+      "caiEmProva": "Indelegável: normativos, recursos e competência exclusiva."
+    },
+    {
+      "titulo": "Delegação × avocação",
+      "cor": "vermelho",
+      "linhas": [
+        "Delegação: transfere parte da competência",
+        "Avocação: chama competência do órgão [[inferior]]",
+        "Delegação: vai a órgão [[não subordinado]]",
+        "Avocação: só de órgão [[hierarquicamente inferior]]",
+        "Avocação: [[excepcional e temporária]], com motivo relevante",
+        "Delegação: [[revogável]] a qualquer tempo"
+      ],
+      "caiEmProva": "A banca troca o alcance: delegação vai a não subordinado; avocação só a inferior."
+    },
+    {
+      "titulo": "Decreto executivo × autônomo",
+      "cor": "verde",
+      "linhas": [
+        "Executivo: [[fiel execução]] da lei (CF, art. 84, IV)",
+        "Executivo: não [[inova]] na ordem jurídica",
+        "Autônomo: organização sem [[aumento de despesa]] (CF, art. 84, VI, a)",
+        "Autônomo: extinção de [[cargos vagos]] (art. 84, VI, b)",
+        "Autônomo: não cria nem extingue [[órgãos]]",
+        "Regulamento que extrapola a lei: [[sustável]] pelo Congresso (art. 49, V)"
+      ],
+      "caiEmProva": "Decreto autônomo não cria órgão: é a pegadinha clássica."
+    },
+    {
+      "titulo": "Atributos do poder de polícia",
+      "cor": "roxo",
+      "linhas": [
+        "Discricionariedade: em [[regra]]",
+        "Autoexecutoriedade: agir [[sem ordem judicial]]",
+        "Autoexecutoriedade: não vale para [[multa]]",
+        "Coercibilidade: [[imposição]] mesmo contra a vontade",
+        "Ciclo: ordem, consentimento, fiscalização e [[sanção]]"
+      ],
+      "caiEmProva": "Multa não é autoexecutória: cobra-se por execução fiscal."
+    },
+    {
+      "titulo": "Ciclo de polícia e delegação (Tema 532)",
+      "cor": "laranja",
+      "linhas": [
+        "Ordem (legislação): [[indelegável]]",
+        "Consentimento: delegável a estatal",
+        "Fiscalização: delegável a estatal",
+        "Sanção: delegável a estatal",
+        "A particulares: só atos [[materiais e instrumentais]]"
+      ],
+      "caiEmProva": "Na estatal, a ordem é a única fase que não se delega."
+    },
+    {
+      "titulo": "Licença × autorização",
+      "cor": "azul",
+      "linhas": [
+        "Natureza: licença é [[vinculada]]; autorização, [[discricionária]]",
+        "Estabilidade: licença é [[definitiva]]; autorização, [[precária]]",
+        "Direito: na licença, preenchidos os requisitos, há direito ao ato",
+        "Exemplos: licença (alvará de construção, CNH); autorização (porte de arma)"
+      ],
+      "caiEmProva": "Licença é porta aberta; autorização é favor."
+    },
+    {
+      "titulo": "Polícia administrativa × judiciária",
+      "cor": "verde",
+      "linhas": [
+        "Administrativa: incide sobre [[bens e atividades]]",
+        "Judiciária: incide sobre [[pessoas]] e o ilícito penal",
+        "Administrativa: em regra [[preventiva]]",
+        "Judiciária: em regra [[repressiva]]",
+        "Administrativa: segue o [[direito administrativo]]",
+        "Judiciária: segue o [[processo penal]]",
+        "A distinção é de função, não de órgão"
+      ],
+      "caiEmProva": "A PM exerce polícia administrativa; a Polícia Civil, judiciária."
+    },
+    {
+      "titulo": "Excesso × desvio de poder",
+      "cor": "vermelho",
+      "linhas": [
+        "Excesso: agir [[além da competência]]",
+        "Desvio: agir com [[fim diverso]] do previsto em lei",
+        "Remoção como punição: [[desvio de finalidade]]",
+        "Prisão temporária decretada pelo delegado: [[excesso]] (competência do juiz)",
+        "Judiciário controla a [[legalidade]], não o mérito"
+      ],
+      "caiEmProva": "Excesso é quanto à competência; desvio é quanto à finalidade."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Delegação a órgão não subordinado (Lei 9.784, art. 12)",
+      "banca": "Cebraspe",
+      "como": "A banca cobra a falsa exigência de subordinação. O art. 12 admite delegação a órgão não subordinado, mas a avocação só alcança órgão inferior."
+    },
+    {
+      "ponto": "O que não se delega (art. 13)",
+      "banca": "Cebraspe",
+      "como": "Atos normativos, recursos administrativos e competência exclusiva. A pegadinha é incluir a decisão de recurso entre as matérias delegáveis."
+    },
+    {
+      "ponto": "Autoria do ato delegado",
+      "banca": "Cebraspe",
+      "como": "O ato considera-se editado pelo delegado (art. 14, §3º). A banca troca para dizer que ele é do delegante."
+    },
+    {
+      "ponto": "Revogabilidade da delegação",
+      "banca": "Cebraspe",
+      "como": "A delegação é revogável a qualquer tempo pela autoridade delegante. Cuidado com afirmativas que dizem que ela é irrevogável."
+    },
+    {
+      "ponto": "Avocação",
+      "banca": "Cebraspe",
+      "como": "Exige caráter excepcional, temporário e motivo relevante justificado, e só alcança órgão hierarquicamente inferior."
+    },
+    {
+      "ponto": "Poder disciplinar × poder de polícia",
+      "banca": "Cebraspe",
+      "como": "O disciplinar alcança quem tem vínculo especial. Particular sem vínculo está sujeito ao poder de polícia."
+    },
+    {
+      "ponto": "Decreto executivo × autônomo",
+      "banca": "Cebraspe",
+      "como": "Executivo serve à fiel execução da lei; autônomo cuida de organização sem aumento de despesa. A banca troca os dois."
+    },
+    {
+      "ponto": "Autoexecutoriedade e multa",
+      "banca": "Cebraspe",
+      "como": "Multa não é autoexecutória e se cobra por execução fiscal. Afirmativa que diz o contrário está errada."
+    },
+    {
+      "ponto": "Licença × autorização",
+      "banca": "Cebraspe",
+      "como": "Licença é vinculada e definitiva; autorização é discricionária e precária. A banca inverte os conceitos em quase toda prova."
+    },
+    {
+      "ponto": "Tema 532: delegação a estatal",
+      "banca": "Cebraspe",
+      "como": "Consentimento, fiscalização e sanção são delegáveis. A ordem (legislação) não é. Muitas afirmativas erram nesse ponto."
+    },
+    {
+      "ponto": "Polícia administrativa × judiciária",
+      "banca": "Cebraspe",
+      "como": "Administrativa: bens e atividades, em regra preventiva. Judiciária: pessoas e ilícito penal, em regra repressiva."
+    },
+    {
+      "ponto": "Excesso × desvio de finalidade",
+      "banca": "Cebraspe",
+      "como": "Excesso é agir além da competência; desvio é agir com fim diverso do previsto em lei. Os casos concretos costumam ser a pegadinha."
+    },
+    {
+      "ponto": "Mérito e controle judicial",
+      "banca": "Cebraspe",
+      "como": "O Judiciário controla a legalidade, inclusive razoabilidade e proporcionalidade, mas não substitui o mérito do ato discricionário."
+    },
+    {
+      "ponto": "Prescrição da ação punitiva federal (Lei 9.873/1999)",
+      "banca": "Cebraspe",
+      "como": "5 anos, com prescrição intercorrente de 3 anos. A banca troca os números. Como é lei federal, confira a regra de PE."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quais matérias não podem ser delegadas (Lei 9.784, art. 13)?",
+      "v": "Atos normativos, decisão de recursos administrativos e matérias de competência exclusiva."
+    },
+    {
+      "f": "A delegação pode ir a órgão não subordinado?",
+      "v": "Sim (art. 12). Para delegar, não é exigida subordinação hierárquica."
+    },
+    {
+      "f": "A delegação é revogável?",
+      "v": "Sim, a qualquer tempo, pela autoridade delegante (art. 14, §2º)."
+    },
+    {
+      "f": "O ato praticado por delegação de quem é?",
+      "v": "Considera-se editado pelo delegado (art. 14, §3º)."
+    },
+    {
+      "f": "Quem pode ser avocado?",
+      "v": "Só competência de órgão hierarquicamente inferior, em caráter excepcional e temporário, com motivo relevante."
+    },
+    {
+      "f": "Quais são os verbos do poder hierárquico?",
+      "v": "Ordenar, coordenar, controlar, corrigir, delegar e avocar."
+    },
+    {
+      "f": "O poder disciplinar alcança quem?",
+      "v": "Servidores e particulares com vínculo especial, como contratados e alunos de escola pública."
+    },
+    {
+      "f": "Particular sem vínculo especial está sujeito a qual poder?",
+      "v": "Ao poder de polícia, não ao disciplinar."
+    },
+    {
+      "f": "Apurar infração disciplinar é dever ou faculdade?",
+      "v": "Dever da Administração."
+    },
+    {
+      "f": "Qual a função do decreto executivo?",
+      "v": "Fiel execução da lei (CF, art. 84, IV). Não inova na ordem jurídica."
+    },
+    {
+      "f": "O que pode o decreto autônomo?",
+      "v": "Organização sem aumento de despesa nem criação ou extinção de órgãos; extinguir cargos vagos (CF, art. 84, VI)."
+    },
+    {
+      "f": "Quem pode sustar regulamento que extrapola a lei?",
+      "v": "O Congresso Nacional (CF, art. 49, V). É controle de legalidade."
+    },
+    {
+      "f": "Conceito de poder de polícia (CTN)",
+      "v": "Atividade que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público (art. 78)."
+    },
+    {
+      "f": "Atributos do poder de polícia",
+      "v": "Discricionariedade (em regra), autoexecutoriedade e coercibilidade."
+    },
+    {
+      "f": "A multa é autoexecutória?",
+      "v": "Não. Cobra-se por execução fiscal."
+    },
+    {
+      "f": "Fases do ciclo de polícia",
+      "v": "Ordem, consentimento, fiscalização e sanção."
+    },
+    {
+      "f": "Licença: vinculada ou discricionária? Definitiva ou precária?",
+      "v": "Vinculada e definitiva (ex.: alvará de construção, CNH)."
+    },
+    {
+      "f": "Autorização: natureza?",
+      "v": "Discricionária e precária (ex.: porte de arma)."
+    },
+    {
+      "f": "Tema 532: quais fases a estatal pode receber por delegação?",
+      "v": "Consentimento, fiscalização e sanção. A ordem não se delega."
+    },
+    {
+      "f": "Requisitos da estatal delegatária (Tema 532)",
+      "v": "Direito privado, capital majoritariamente público, serviço exclusivo do Estado, regime não concorrencial, por lei."
+    },
+    {
+      "f": "Polícia administrativa incide sobre o quê?",
+      "v": "Bens, direitos e atividades; em regra preventiva; segue o direito administrativo."
+    },
+    {
+      "f": "Polícia judiciária incide sobre o quê?",
+      "v": "Pessoas e o ilícito penal; em regra repressiva; segue o processo penal."
+    },
+    {
+      "f": "Quem exerce polícia administrativa e quem exerce judiciária?",
+      "v": "A PM exerce a administrativa ostensiva; a Polícia Civil exerce a judiciária."
+    },
+    {
+      "f": "Prazo da ação punitiva federal (Lei 9.873/1999)",
+      "v": "5 anos, com prescrição intercorrente de 3 anos."
+    },
+    {
+      "f": "Excesso de poder",
+      "v": "Agir além da competência."
+    },
+    {
+      "f": "Desvio de finalidade",
+      "v": "Agir com fim diverso do previsto em lei, mesmo sendo competente."
+    },
+    {
+      "f": "Remoção de servidor como punição: qual vício?",
+      "v": "Desvio de finalidade. Remoção não é sanção."
+    },
+    {
+      "f": "Mérito administrativo nos atos discricionários",
+      "v": "Motivo e objeto. O Judiciário não o substitui."
+    },
+    {
+      "f": "Nos atos vinculados, há margem de escolha?",
+      "v": "Não. A lei define todos os elementos."
+    },
+    {
+      "f": "Competência, finalidade e forma são, em regra, vinculados?",
+      "v": "Sim, mesmo nos atos discricionários."
+    },
+    {
+      "f": "Vigilância sanitária interdita restaurante sem ordem judicial: é válido?",
+      "v": "Sim, pela autoexecutoriedade em situação de urgência."
+    },
+    {
+      "f": "NoRE: o que significa?",
+      "v": "Normativo, Recurso, Exclusiva: o que não se delega."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da delegação de competência prevista na Lei 9.784/1999, considere os itens a seguir. I - A edição de atos de caráter normativo pode ser delegada. II - A delegação pode ser feita a órgão que não seja hierarquicamente subordinado ao delegante. III - As decisões adotadas por delegação devem mencionar essa qualidade e considerar-se-ão editadas pelo delegado. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas II e III estão certos.",
+        "B) Apenas I está certo.",
+        "C) Apenas II está certo.",
+        "D) I, II e III estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "A",
+      "comentario": "O item I está errado: o art. 13, I, veda a delegação de atos normativos. Os itens II e III estão certos (arts. 12 e 14, §3º). Por isso, a alternativa A. As alternativas B e C ignoram um item certo; a D aceita o item I; a E nega dois itens certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um chefe de unidade avoca, sem qualquer justificativa e por prazo indeterminado, a competência de decisão atribuída a órgão hierarquicamente inferior. Assinale a opção correta.",
+      "alternativas": [
+        "A) A avocação é válida, pois o superior hierárquico pode praticar qualquer ato do subordinado.",
+        "B) A avocação é válida, desde que seja definitiva, para evitar insegurança jurídica.",
+        "C) A avocação é irregular, pois a lei a admite apenas em caráter excepcional e temporário, por motivos relevantes devidamente justificados.",
+        "D) A avocação só é irregular se o órgão avocado tiver competência exclusiva.",
+        "E) A avocação é válida, pois não há limite ao poder hierárquico no direito administrativo."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 15 da Lei 9.784 admite a avocação só em caráter excepcional e temporário, por motivos relevantes devidamente justificados. O caso descreve avocação sem justificativa e por prazo indeterminado, logo irregular. As demais alternativas afirmam a validade do ato ou criam limites inexistentes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um secretário de Estado delega a um subsecretário a decisão de um recurso administrativo interposto contra ato de sua pasta, para desafogar a rotina. Sobre essa delegação, assinale a opção correta.",
+      "alternativas": [
+        "A) É válida, pois a delegação pode abranger qualquer matéria que o delegante escolher.",
+        "B) É válida somente se o subsecretário for hierarquicamente subordinado ao secretário.",
+        "C) É válida, desde que publicada no diário oficial.",
+        "D) É válida, mas o ato deve ser considerado editado pelo secretário, que responde por ele.",
+        "E) É inválida, pois a decisão de recursos administrativos não pode ser objeto de delegação."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 13, II, da Lei 9.784 veda a delegação da decisão de recursos administrativos. As alternativas A e C não tratam da vedação; a B exige subordinação, que o art. 12 não exige; a D atribui a autoria ao delegante, quando o art. 14, §3º, a atribui ao delegado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os itens a seguir, relativos ao poder de polícia segundo o CTN e a doutrina. I - A licença é ato vinculado e definitivo. II - A autorização é ato discricionário e precário. III - A multa é autoexecutória e pode ser cobrada diretamente pela Administração, sem execução fiscal. Assinale a opção correta.",
+      "alternativas": [
+        "A) I, II e III estão certos.",
+        "B) Apenas I e II estão certos.",
+        "C) Apenas I e III estão certos.",
+        "D) Apenas III está certo.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos: licença é vinculada e definitiva; autorização é discricionária e precária. O item III está errado, porque a multa não é autoexecutória e se cobra por execução fiscal. Por isso a alternativa B. As demais incluem o item III ou negam os itens I e II."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Empresa pública de direito privado, com capital majoritariamente público e prestadora exclusiva de serviço público próprio do Estado, em regime não concorrencial, recebeu delegação legal do poder de polícia. Considerando a jurisprudência do STF (Tema 532), julgue os itens: I - Pode abranger a fase de consentimento. II - Pode abranger a fase de fiscalização. III - Pode abranger a fase de sanção. IV - Pode abranger a fase de ordem (edição de legislação). A quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 4.",
+        "D) 3.",
+        "E) 0."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I, II e III estão certos, porque o STF admite a delegação de consentimento, fiscalização e sanção. O item IV está errado, pois a ordem, isto é, a edição de legislação, não se delega. Logo, três itens certos, alternativa D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um chefe de departamento, competente para remover servidores, remove para cidade distante um servidor que criticou publicamente sua gestão, sem interesse do serviço e com o declarado propósito de puni-lo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Há excesso de poder, pois o chefe agiu além da sua competência.",
+        "B) Há desvio de finalidade, pois a remoção foi usada com fim diverso do previsto em lei.",
+        "C) Não há vício, pois a remoção é ato discricionário e dispensa motivação.",
+        "D) Há vício de forma, por falta de publicação do ato.",
+        "E) Há excesso de poder, pois a remoção ultrapassou a competência do secretário."
+      ],
+      "gabarito": "B",
+      "comentario": "A remoção não é sanção. Como o servidor foi removido com o fim de puni-lo, o chefe usou o ato com finalidade diversa da prevista em lei, o que caracteriza desvio de finalidade. A alternativa A descreve excesso, mas o chefe era competente. A C e a D não se sustentam no caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um delegado de polícia decreta, por conta própria, a prisão temporária de um suspeito, sem ordem do juiz. Assinale a opção correta.",
+      "alternativas": [
+        "A) Não há abuso, pois o delegado é autoridade policial e a prisão é ato discricionário.",
+        "B) Há desvio de finalidade, pois a prisão foi decretada por motivo pessoal.",
+        "C) Há abuso apenas se a prisão for mantida por mais de 30 dias.",
+        "D) Há excesso de poder, pois a competência para decretar a prisão temporária é do juiz.",
+        "E) Não há abuso, pois a prisão temporária pode ser decretada por qualquer autoridade administrativa."
+      ],
+      "gabarito": "D",
+      "comentario": "Decretar prisão temporária é competência do juiz. Quem a decreta sem competência age além dela, o que caracteriza excesso de poder. A alternativa B pressupõe um motivo pessoal que o caso não informa. As alternativas A, C e E afirmam a validade do ato ou criam prazos inexistentes para a configuração do abuso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os itens a seguir, relativos aos atos administrativos. I - Decreto executivo pode inovar a ordem jurídica para criar obrigação não prevista em lei. II - Decreto autônomo pode dispor sobre organização administrativa que não implique aumento de despesa nem criação ou extinção de órgãos. III - Decreto autônomo pode extinguir cargos públicos vagos. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certo.",
+        "B) Apenas II e III estão certos.",
+        "C) Apenas I e II estão certos.",
+        "D) Todos os itens estão certos.",
+        "E) Nenhum item está certo."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens II e III estão certos (CF, art. 84, VI, a e b). O item I está errado, porque o decreto executivo serve à fiel execução da lei e não inova na ordem jurídica (CF, art. 84, IV). Por isso a alternativa B."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os itens sobre o poder hierárquico. I - O superior pode ordenar, coordenar, controlar e corrigir a atuação de órgãos subordinados. II - A delegação só pode ser feita a órgão hierarquicamente subordinado. III - A avocação é permitida em caráter permanente, para órgão de qualquer nível. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I está certo.",
+        "B) Apenas II está certo.",
+        "C) Apenas I e II estão certos.",
+        "D) Apenas II e III estão certos.",
+        "E) I, II e III estão certos."
+      ],
+      "gabarito": "A",
+      "comentario": "O item I está certo, pois descreve o conteúdo do poder hierárquico. O item II está errado, porque a delegação pode ir a órgão não subordinado (art. 12). O item III está errado, pois a avocação é excepcional e temporária, e só alcança órgão inferior (art. 15). Por isso a alternativa A."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito do poder disciplinar.",
+      "alternativas": [
+        "A) Alcança qualquer particular, mesmo sem vínculo com a Administração.",
+        "B) Alcança servidores e particulares com vínculo especial, como contratados e alunos de escola pública.",
+        "C) Dispensa apuração prévia para a aplicação de sanção.",
+        "D) Alcança apenas servidores efetivos.",
+        "E) É exercido exclusivamente pelo Poder Judiciário."
+      ],
+      "gabarito": "B",
+      "comentario": "O poder disciplinar alcança servidores e também particulares com vínculo especial. Particular sem esse vínculo está sujeito ao poder de polícia. A apuração é dever da Administração, e a alternativa C a dispensa indevidamente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um governador edita decreto, sem lei específica, para extinguir cargos públicos que estão vagos, sem aumento de despesa. Assinale a opção correta conforme a CF, art. 84, VI.",
+      "alternativas": [
+        "A) Inválido, pois só a lei pode tratar de qualquer matéria administrativa, inclusive de cargos vagos.",
+        "B) Válido somente se houver criação de órgão correspondente.",
+        "C) Válido, pois o decreto autônomo pode dispor sobre extinção de cargos públicos vagos (art. 84, VI, b).",
+        "D) Inválido, pois decreto autônomo não pode tratar de cargos públicos.",
+        "E) Válido somente se o decreto também criar novos órgãos."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 84, VI, b, da CF permite ao decreto autônomo dispor sobre extinção de cargos públicos vagos. A alternativa A e a D negam essa competência. As alternativas B e E condicionam a validade à criação de órgãos, o que não é exigido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre os atributos do poder de polícia, assinale a opção correta.",
+      "alternativas": [
+        "A) A autoexecutoriedade alcança a cobrança de multa, dispensando execução fiscal.",
+        "B) A coercibilidade não é atributo do poder de polícia.",
+        "C) O exercício regular do poder de polícia não é fato gerador de taxa.",
+        "D) A discricionariedade é, em regra, atributo do poder de polícia.",
+        "E) A fiscalização é fase exclusiva da sanção, sem relação com o consentimento."
+      ],
+      "gabarito": "D",
+      "comentario": "A discricionariedade é, em regra, atributo do poder de polícia, ao lado da autoexecutoriedade e da coercibilidade. A multa não é autoexecutória e se cobra por execução fiscal. Pelo CTN (art. 77), o exercício regular do poder de polícia é fato gerador de taxa. A fiscalização é fase própria do ciclo, distinta da sanção."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um particular preenche todos os requisitos legais para obter alvará de construção. A Administração pode negá-lo sob a alegação de conveniência? Assinale a opção correta.",
+      "alternativas": [
+        "A) Sim, porque o alvará é ato discricionário.",
+        "B) Sim, porque o alvará é ato precário.",
+        "C) Sim, pois a Administração sempre avalia a conveniência.",
+        "D) Sim, pois licença e autorização se equivalem.",
+        "E) Não, pois o alvará de construção é licença, ato vinculado e definitivo, devido a quem preenche os requisitos."
+      ],
+      "gabarito": "E",
+      "comentario": "O alvará de construção é licença, ato vinculado e definitivo: preenchidos os requisitos, o particular tem direito ao ato. Na autorização, ao contrário, a Administração avalia a conveniência. As alternativas A, B, C e D estão erradas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Ao controlar um ato discricionário, assinale a opção correta quanto aos limites do Judiciário.",
+      "alternativas": [
+        "A) O Judiciário pode substituir o mérito administrativo pelo seu próprio entendimento.",
+        "B) O Judiciário só controla a competência, e não a legalidade.",
+        "C) O Judiciário não pode examinar a razoabilidade do ato.",
+        "D) O Judiciário controla a legalidade apenas no ato vinculado.",
+        "E) O Judiciário controla a legalidade do ato discricionário, inclusive a razoabilidade e a proporcionalidade, mas não substitui o mérito administrativo."
+      ],
+      "gabarito": "E",
+      "comentario": "O controle judicial alcança a legalidade, inclusive razoabilidade e proporcionalidade, mas não o mérito, que é a escolha de motivo e objeto. As demais alternativas negam ou ampliam indevidamente esse controle."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um prefeito, competente para nomear servidores em cargo em comissão, nomeia um parente para o cargo com a intenção de favorecê-lo pessoalmente, sem qualquer interesse público. Assinale a opção correta.",
+      "alternativas": [
+        "A) Há desvio de finalidade, pois o ato foi praticado com fim diverso do previsto em lei.",
+        "B) Há excesso de poder, pois o prefeito era incompetente.",
+        "C) Não há vício, pois a nomeação é ato discricionário.",
+        "D) Há vício de forma, por falta de publicação.",
+        "E) Há excesso de poder, pois a nomeação ultrapassou a competência do prefeito."
+      ],
+      "gabarito": "A",
+      "comentario": "O prefeito era competente para nomear. O vício está na finalidade: o ato foi praticado para favorecer pessoalmente o nomeado. Isso é desvio de finalidade. As alternativas B e E afirmam excesso de poder, mas o prefeito era competente; a C ignora o vício de finalidade, que existe mesmo em ato discricionário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um secretário delega ao secretário adjunto de outra pasta, não subordinada a ele, a competência para autorizar contratos administrativos de pequeno valor, sem impedimento legal e por conveniência técnica. Assinale a opção correta.",
+      "alternativas": [
+        "A) A delegação é inválida, pois só pode ser feita a órgão subordinado.",
+        "B) A delegação é válida, pois admite-se delegação a órgão não subordinado, desde que não haja impedimento legal e haja conveniência.",
+        "C) A delegação é válida, mas só pode ser feita por decreto do governador.",
+        "D) A delegação é inválida, pois é vedada a delegação de atos de qualquer natureza.",
+        "E) A delegação é válida, mas é irrevogável."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 12 da Lei 9.784 admite a delegação a órgão não subordinado, se não houver impedimento legal e houver conveniência. As demais alternativas afirmam exigências ou vedações que a lei não prevê. A E é errada, pois a delegação é revogável (art. 14, §2º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das polícias administrativa e judiciária.",
+      "alternativas": [
+        "A) A polícia judiciária incide sobre bens e atividades e é, em regra, preventiva.",
+        "B) A polícia administrativa incide sobre pessoas ligadas ao ilícito penal.",
+        "C) A polícia administrativa incide, em regra, sobre bens e atividades e é preventiva.",
+        "D) A distinção entre elas é de órgão, e não de função.",
+        "E) A polícia judiciária é exercida apenas pela Polícia Militar."
+      ],
+      "gabarito": "C",
+      "comentario": "A polícia administrativa incide sobre bens, direitos e atividades, em regra de forma preventiva. A alternativa A inverte as duas. A B inverte o objeto. A D inverte a lógica, pois a distinção é de função, e não de órgão. A E atribui à PM a polícia judiciária, quando a PM exerce a administrativa ostensiva."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta conforme o entendimento do STF no Tema 532.",
+      "alternativas": [
+        "A) A delegação de poder de polícia a estatal de capital majoritariamente público é inconstitucional em qualquer hipótese.",
+        "B) Admite-se a delegação a particular da fase de ordem.",
+        "C) A delegação a estatal é válida mesmo que ela atue em regime concorrencial.",
+        "D) É constitucional a delegação, por lei, a estatal com capital majoritariamente público que preste exclusivamente serviço público próprio do Estado em regime não concorrencial.",
+        "E) A delegação a estatal só é válida se a fase delegada for a de ordem."
+      ],
+      "gabarito": "D",
+      "comentario": "O Tema 532 admite a delegação, por lei, a estatal com capital majoritariamente público, serviço público exclusivo do Estado e regime não concorrencial. As alternativas A e C negam ou ampliam indevidamente o entendimento. A B admite a delegação de ordem a particular, o que não é permitido. A E inverte a regra, pois a ordem não se delega."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um regulamento editado pelo Executivo extrapola os limites da lei. Assinale a opção correta.",
+      "alternativas": [
+        "A) Pode ser revogado pelo Presidente, por controle de constitucionalidade.",
+        "B) É inconstitucional em qualquer hipótese, e só o STF pode anulá-lo.",
+        "C) Pode ser sustado pelo Congresso Nacional, por controle de legalidade (CF, art. 49, V).",
+        "D) Não pode ser sustado, pois o regulamento é ato discricionário.",
+        "E) Pode ser sustado apenas pelo Tribunal de Contas."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 49, V, da CF permite ao Congresso sustar atos normativos do Executivo que exorbitem do poder regulamentar. Trata-se de controle de legalidade, e não de constitucionalidade. As alternativas A, B e E atribuem competências que não se aplicam a esse caso, e a D nega a sustação sem fundamento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um órgão superior avoca, de forma temporária e justificada, a competência de órgão hierarquicamente inferior, para resolver caso de grande repercussão. Assinale a opção correta.",
+      "alternativas": [
+        "A) A avocação é válida, por ser excepcional, temporária e justificada.",
+        "B) A avocação é inválida, pois o superior nunca pode avocar competência.",
+        "C) A avocação é válida somente se for feita por decreto.",
+        "D) A avocação é válida somente se o órgão inferior concordar.",
+        "E) A avocação é inválida, pois só é permitida a órgão de mesmo nível."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 15 da Lei 9.784 admite a avocação temporária, excepcional e justificada, de competência de órgão inferior. As alternativas B e E negam a possibilidade sem base legal; a C exige forma que a lei não prevê; a D exige concordância do inferior, que não é requisito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito do poder regulamentar.",
+      "alternativas": [
+        "A) O decreto autônomo pode criar órgãos públicos, desde que não haja aumento de despesa.",
+        "B) O decreto executivo pode inovar a ordem jurídica para criar direitos não previstos em lei.",
+        "C) A função do decreto executivo é criar cargos públicos.",
+        "D) O decreto autônomo pode criar obrigação sem lei.",
+        "E) O decreto executivo serve à fiel execução da lei e não inova na ordem jurídica."
+      ],
+      "gabarito": "E",
+      "comentario": "O decreto executivo serve à fiel execução da lei (CF, art. 84, IV) e não inova na ordem jurídica. A alternativa A é errada, porque o decreto autônomo não cria órgãos. As alternativas B, C e D atribuem ao decreto competências que ele não tem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta a respeito das polícias no Brasil.",
+      "alternativas": [
+        "A) A PM exerce, em regra, polícia judiciária, por ser força armada.",
+        "B) A polícia judiciária é regida pelo direito administrativo.",
+        "C) A polícia administrativa incide sobre pessoas ligadas ao ilícito penal.",
+        "D) A Polícia Civil exerce, em regra, polícia judiciária, de natureza repressiva e regida pelo processo penal.",
+        "E) A distinção entre as duas é de órgão, e não de função."
+      ],
+      "gabarito": "D",
+      "comentario": "A polícia judiciária, em regra exercida pela Polícia Civil, incide sobre pessoas e sobre o ilícito penal, é repressiva e segue o processo penal. A alternativa A inverte o papel da PM, que exerce a administrativa ostensiva. A B e a C invertem o regime e o objeto. A E está errada, porque a distinção é de função, e não de órgão."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Após investigação, foi localizada, no interior da residência de Paulo, farta quantidade de Cannabis sativa, vulgarmente conhecida por maconha, razão por que Paulo foi preso em flagrante pelo crime de tráfico de drogas. No momento de sua prisão, Paulo tentou resistir, motivo pelo qual os policiais, utilizando da força necessária, efetuaram sua imobilização.\nNessa situação hipotética, foi exercido o poder administrativo denominado",
+      "alternativas": [
+        "A) poder disciplinar, o qual permite que se detenham todos quantos estejam em desconformidade com a lei.",
+        "B) poder regulamentar, que corresponde ao poder estatal de determinar quais práticas serão penalizadas no caso de o particular as cometer.",
+        "C) poder hierárquico, devido ao fato de o Estado, representado na ocasião pelos policiais, ser um ente superior ao particular.",
+        "D) poder discricionário, mas houve abuso no exercício desse poder, caracterizado pela utilização da força para proceder à prisão.",
+        "E) poder de polícia, que corresponde ao direito do Estado em limitar o exercício dos direitos individuais em benefício do interesse público."
+      ],
+      "gabarito": "E",
+      "comentario": "O poder de polícia restringe direitos individuais em favor do interesse coletivo (art. 78 do CTN), e a atuação policial com uso proporcional da força para efetivar a prisão em flagrante é exemplo. A) O poder disciplinar apura infrações de quem tem vínculo especial com a Administração, não de qualquer pessoa. B) O poder regulamentar é a edição de normas para fiel execução das leis; quem define crimes é a lei. C) O poder hierárquico organiza a relação de subordinação interna entre órgãos e agentes. D) O uso moderado da força necessária diante de resistência não configura abuso."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Lei 9.784/1999, art. 12",
+      "x": "Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 13",
+      "x": "Não podem ser objeto de delegação: I - a edição de atos de caráter normativo; II - a decisão de recursos administrativos; III - as matérias de competência exclusiva do órgão ou autoridade."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 14, §§ 2º e 3º",
+      "x": "§ 2º O ato de delegação é revogável a qualquer tempo pela autoridade delegante.\n§ 3º As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado."
+    },
+    {
+      "a": "Lei 9.784/1999, art. 15",
+      "x": "Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior."
+    },
+    {
+      "a": "CTN, art. 78, caput",
+      "x": "Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranquilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos."
+    }
+  ]
+}

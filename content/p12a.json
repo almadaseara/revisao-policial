@@ -1,0 +1,1215 @@
+{
+  "id": "p12a",
+  "titulo": "Conceito de funcionário público e peculato",
+  "resumo": [
+    {
+      "titulo": "A. Crimes funcionais: próprios e impróprios",
+      "texto": [
+        "Os crimes dos arts. 312 a 326 do CP formam o Capítulo I do Título XI: são os **crimes praticados por funcionário público contra a administração em geral**, também chamados de **crimes funcionais**. A qualidade de funcionário público é **elementar** desses tipos: sem ela, o fato não se encaixa no crime funcional.",
+        "A doutrina divide esses crimes em dois grupos. Nos **funcionais próprios (puros)**, se faltar a condição de funcionário, o fato fica **atípico** (atipicidade absoluta). Exemplo: prevaricação (art. 319) praticada por particular não é crime nenhum. Nos **funcionais impróprios (impuros)**, se faltar a condição, o fato **migra para outro crime** (atipicidade relativa). Exemplo: o peculato-furto cometido por quem não é funcionário vira furto (art. 155).",
+        "Embora próprios, esses crimes admitem **concurso de pessoas com particular**. Como a condição de funcionário é elementar, ela **se comunica** ao coautor ou partícipe (art. 30 do CP), **desde que ele saiba** dessa condição. Se o particular desconhecia que o comparsa era servidor, responde pelo crime comum correspondente."
+      ],
+      "lei": "Art. 30 - Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.",
+      "itens": [
+        "Crime funcional **próprio**: sem a condição de funcionário, o fato é [[atípico]].",
+        "Crime funcional **impróprio**: sem a condição, o fato vira [[outro crime]] (peculato-furto vira furto).",
+        "A condição de funcionário é [[elementar]] e se comunica ao particular (art. 30).",
+        "O particular só responde pelo crime funcional se [[sabia]] da condição de funcionário do comparsa.",
+        "Exemplo de funcional próprio: prevaricação; de impróprio: peculato-furto e peculato-apropriação (que viraria apropriação indébita).",
+        "Particular que desconhece a condição do servidor responde pelo crime comum (furto, apropriação indébita etc.)."
+      ],
+      "exemplo": "João, servidor, combina com José, amigo que sabe de sua condição, a subtração de notebooks da repartição. João abre a porta valendo-se do cargo e ambos levam os aparelhos. Os dois respondem por peculato-furto; se José não soubesse que João era servidor, responderia por furto.",
+      "atencao": "A banca afirma que o particular “nunca” responde por crime funcional por ser crime próprio. Errado: responde em concurso, porque a condição de funcionário é elementar e se comunica (art. 30), desde que conhecida."
+    },
+    {
+      "titulo": "B. Conceito penal de funcionário público (art. 327, caput)",
+      "texto": [
+        "O conceito do Direito Penal é **bem mais amplo** que o do Direito Administrativo. Para o CP, é funcionário público quem exerce **cargo, emprego ou função pública**, ainda que **transitoriamente** ou **sem remuneração**. O que importa é o exercício da função pública, não o vínculo formal.",
+        "Por isso entram no conceito: servidores efetivos e comissionados, empregados públicos, **estagiários**, **mesários** da Justiça Eleitoral, **jurados**, juízes, membros do MP e agentes políticos. O STJ também considera funcionário público, para fins penais, o **defensor (advogado) dativo** que atua por convênio entre OAB e Defensoria em local sem Defensoria.",
+        "Não confunda **função pública** com **múnus público**. Quem exerce múnus público (tutor, curador dativo, inventariante judicial) cumpre um encargo imposto por lei no interesse privado e, para a doutrina amplamente majoritária, **não é funcionário público** para fins penais."
+      ],
+      "lei": "Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.",
+      "itens": [
+        "Basta exercer cargo, emprego ou função pública, ainda que [[transitoriamente]] ou [[sem remuneração]].",
+        "Estagiário, mesário e jurado [[são]] funcionários públicos para fins penais.",
+        "Tutor, curador dativo e inventariante judicial exercem [[múnus público]]: não são funcionários.",
+        "Advogado dativo (convênio OAB/Defensoria) é funcionário público para fins penais, segundo o [[STJ]].",
+        "Juiz é funcionário público para fins penais (função jurisdicional é função pública).",
+        "O conceito penal é mais amplo que o administrativo (que pensa em cargo efetivo)."
+      ],
+      "exemplo": "Advogado nomeado como dativo por convênio OAB/Defensoria exige R$ 2 mil do assistido para “caprichar” na defesa. Por ser funcionário público para fins penais, responde por concussão.",
+      "juris": [
+        {
+          "t": "STJ, EDcl no RHC 126.207/SP (6ª Turma, 2020): o defensor dativo que atua por convênio entre OAB e Defensoria Pública pode ser considerado funcionário público para fins penais (art. 327).",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "“Sem remuneração” e “transitoriamente” são as palavras que a banca tira do enunciado para dizer que estagiário não remunerado ou jurado não seria funcionário. Eles são."
+    },
+    {
+      "titulo": "C. Funcionário público por equiparação (art. 327, § 1º)",
+      "texto": [
+        "O § 1º amplia ainda mais o conceito e **equipara** a funcionário público duas categorias: (1) quem exerce cargo, emprego ou função em **entidade paraestatal**; e (2) quem trabalha para **empresa prestadora de serviço contratada ou conveniada** para executar **atividade típica** da Administração Pública.",
+        "A palavra-chave é **atividade típica**. O empregado de empresa contratada para atividade **atípica** (um bufê para a recepção de uma autoridade, por exemplo) **não** é equiparado. Já o médico de hospital privado conveniado ao SUS, que presta atendimento público de saúde, é equiparado.",
+        "O STJ já reconheceu que dirigentes de **Organização Social** que gerem serviço público são equiparados a funcionário público, por se tratar de entidade paraestatal (REsp 1.519.662/DF)."
+      ],
+      "lei": "Art. 327, § 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública.",
+      "itens": [
+        "Equiparados: quem atua em entidade [[paraestatal]].",
+        "Equiparados: quem trabalha em empresa contratada ou conveniada para atividade [[típica]] da Administração.",
+        "Empresa contratada para atividade [[atípica]] (ex.: bufê) não gera equiparação.",
+        "Médico de hospital privado conveniado ao SUS: [[equiparado]].",
+        "Dirigentes de Organização Social que gere serviço público: equiparados (STJ).",
+        "A majorante do § 2º também pode alcançar o equiparado, se ocupar função de direção nas entidades listadas."
+      ],
+      "exemplo": "Empregado de empresa terceirizada que opera o sistema de emissão de CNH para o Detran recebe propina para liberar uma carteira. É equiparado a funcionário público e responde por corrupção passiva.",
+      "juris": [
+        {
+          "t": "STJ, REsp 1.519.662/DF (6ª Turma, 2015): dirigentes de Organização Social são equiparados a funcionários públicos para os efeitos penais (art. 327, § 1º).",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A FGV cobra a frase “não se incluem no conceito de funcionário público os empregados de empresa contratada que prestam serviço atípico”. Está certa."
+    },
+    {
+      "titulo": "D. Causa de aumento do art. 327, § 2º",
+      "texto": [
+        "O § 2º traz uma **majorante obrigatória de um terço** para os autores dos crimes do capítulo que ocupem **cargo em comissão** ou **função de direção ou assessoramento** de órgão da **administração direta**, **sociedade de economia mista**, **empresa pública** ou **fundação instituída pelo poder público**.",
+        "Repare no que **não** está no texto: **autarquia**. Pela legalidade estrita, o STJ (Corte Especial, APn 746/MT) afastou a majorante para dirigente de autarquia. Não se pode ampliar norma penal incriminadora por analogia.",
+        "E o detentor de **mandato eletivo**? Para o STF, o **mero exercício do mandato parlamentar** não atrai o aumento; exige-se **imposição hierárquica ou de direção** (Inq 3.983 e Inq 3.997). Assim, o deputado comum não recebe a majorante; o presidente da Assembleia, que exerce gestão, pode recebê-la. O STF também já aplicou a majorante a Governador, por ser cargo de gestão."
+      ],
+      "lei": "Art. 327, § 2º - A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.",
+      "itens": [
+        "Aumento de [[um terço]] (fração fixa).",
+        "Alcança cargo em comissão ou função de [[direção ou assessoramento]].",
+        "Entidades: administração direta, sociedade de economia mista, empresa pública e [[fundação]] pública.",
+        "[[Autarquia]] não está no rol: majorante inaplicável ao seu dirigente (STJ, APn 746).",
+        "Mandato parlamentar, por si só, [[não]] gera o aumento (STF).",
+        "Presidente de casa legislativa, Governador ou Prefeito (gestão) podem ter a majorante.",
+        "Só vale para os crimes do Capítulo I (arts. 312 a 326)."
+      ],
+      "exemplo": "José, deputado estadual sem cargo diretivo, pratica peculato: sem majorante. Se José fosse o presidente da Assembleia, a pena seria aumentada de 1/3.",
+      "juris": [
+        {
+          "t": "STJ, APn 746/MT (Corte Especial, 2016): não havendo previsão legal quanto aos dirigentes de autarquias, é inaplicável a majorante do § 2º do art. 327.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, Inq 3.997 (2ª Turma, 2016) e Inq 3.983: a causa de aumento do art. 327, § 2º, é incabível pelo mero exercício do mandato parlamentar; exige-se imposição hierárquica ou de direção.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Cargo efetivo comum não atrai a majorante. Ela exige cargo em comissão ou função de direção/assessoramento, nas entidades listadas, sem autarquia."
+    },
+    {
+      "titulo": "E. Peculato-apropriação e peculato-desvio (art. 312, caput)",
+      "texto": [
+        "O caput reúne duas condutas, por isso se fala em **peculato próprio**: **apropriar-se** (inverter a posse, passando a agir como dono) ou **desviar** (dar ao bem destino diverso, em proveito próprio ou alheio) de dinheiro, valor ou qualquer bem móvel de que o funcionário tem a **posse em razão do cargo**.",
+        "O bem pode ser **público ou particular**. Basta que tenha chegado às mãos do funcionário por causa do cargo: carro particular apreendido e guardado em depósito público, bens de preso sob custódia, doações recebidas pelo órgão. O **sujeito passivo** é sempre o Estado e, secundariamente, o particular dono do bem.",
+        "A **posse em razão do cargo** é o que separa o peculato próprio do peculato-furto e da apropriação indébita. Se o funcionário recebe o bem por razões estranhas ao cargo, não há peculato. Pena: **reclusão de 2 a 12 anos e multa**. Consuma-se com a apropriação ou o desvio; admite tentativa."
+      ],
+      "lei": "Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:\nPena - reclusão, de dois a doze anos, e multa.",
+      "itens": [
+        "Núcleos do caput: [[apropriar-se]] ou [[desviar]].",
+        "O bem pode ser público ou [[particular]].",
+        "O funcionário tem a [[posse em razão do cargo]].",
+        "Pena: reclusão de [[2 a 12 anos]] e multa.",
+        "Desviar em proveito alheio também é peculato (não precisa ser para si).",
+        "Particular que ajusta e recebe o bem desviado, sabendo da condição do servidor, é coautor do peculato (não receptador).",
+        "Servidor que recebe salário sem trabalhar não comete peculato (STJ)."
+      ],
+      "exemplo": "Omar, gestor da folha de pagamento, desconta dos servidores as parcelas de empréstimos consignados e, em vez de repassá-las aos bancos, transfere o dinheiro para a namorada, que ajustou tudo com ele. Ambos respondem por peculato (desvio), a namorada por força do art. 30.",
+      "juris": [
+        {
+          "t": "STJ, AgRg no AREsp 2.073.825/RS (5ª Turma, 2022): não é típico o ato do servidor que se apropria de valores que já lhe pertenceriam em razão do cargo (salário recebido sem prestar o serviço). A “rachadinha” é situação diversa: desvio em favor de quem nomeou.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca diz que o objeto do peculato precisa ser “sempre público”. Errado: o art. 312 fala em bem “público ou particular”."
+    },
+    {
+      "titulo": "F. Peculato de uso: a divergência",
+      "texto": [
+        "Imagine o servidor que usa a viatura para levar a esposa ao cinema e a devolve depois. Há peculato-desvio? Uma corrente exige a intenção de ter a coisa para si (**animus rem sibi habendi**); sem ela, há só **peculato de uso**, fato **atípico** penalmente (ilícito administrativo e, eventualmente, improbidade). Outra corrente entende que **desviar** é dar ao bem finalidade diversa, de modo que o simples uso irregular já configuraria o crime.",
+        "O **STJ** adota a primeira corrente (HC 94.168/MG): peculato de uso não é crime. O **STF** tem precedente antigo no mesmo sentido, mas no **RHC 103.559** (1ª Turma, 2014) entendeu que o juiz que emprestou armas apreendidas, das quais era depositário, a um policial cometeu peculato-desvio. Para a prova objetiva, a posição majoritária ainda é a da **atipicidade**.",
+        "Dois limites: (1) só se fala em peculato de uso de bem **infungível e não consumível**; usar dinheiro público, ainda que para devolver depois, é peculato; (2) para **Prefeito**, não há dúvida: o uso indevido de bens públicos é crime do **DL 201/67 (art. 1º, II)**."
+      ],
+      "itens": [
+        "STJ: peculato de uso é [[atípico]] (falta animus rem sibi habendi).",
+        "STF já decidiu em sentido contrário no RHC [[103.559]].",
+        "Não existe peculato de uso de bem [[fungível]] ou consumível, como dinheiro.",
+        "Prefeito que usa bem público em proveito próprio comete crime do [[DL 201/67]].",
+        "Peculato de uso pode ser ilícito administrativo ou improbidade, embora não seja crime para o STJ.",
+        "Trocar o estepe da viatura pelo estepe gasto do carro particular não é uso: é apropriação (peculato)."
+      ],
+      "exemplo": "Servidor usa o carro oficial no fim de semana para levar a família à praia e o devolve na segunda: para o STJ, peculato de uso, atípico. Se o mesmo servidor fosse Prefeito, responderia pelo DL 201/67.",
+      "juris": [
+        {
+          "t": "STJ, HC 94.168/MG (6ª Turma, 2008): analogamente ao furto de uso, o peculato de uso não configura ilícito penal, apenas administrativo; o peculato-desvio, porém, é modalidade típica.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        },
+        {
+          "t": "STF, RHC 103.559 (1ª Turma, 2014): juiz depositário que entregou pistolas apreendidas a policial praticou peculato-desvio, pois deu ao bem finalidade diversa (posição contrária à atipicidade do peculato de uso).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
+      ],
+      "atencao": "Se a questão fala em dinheiro “usado e depois devolvido”, não caia no peculato de uso: dinheiro é fungível, e há peculato consumado. A devolução pode, no máximo, gerar arrependimento posterior (art. 16)."
+    },
+    {
+      "titulo": "G. Peculato-furto ou peculato impróprio (art. 312, § 1º)",
+      "texto": [
+        "Aqui o funcionário **não tem a posse** do bem. Ele **subtrai** ou **concorre para que seja subtraído**, valendo-se da **facilidade que lhe proporciona a qualidade de funcionário** (acesso ao prédio, conhecimento da rotina, crachá, chaves). É um furto qualificado pela condição funcional, e por isso tem a **mesma pena do caput** (2 a 12 anos e multa).",
+        "Sem a facilidade do cargo, não há peculato-furto: o servidor que furta algo como qualquer pessoa faria responde por furto. Também não há peculato-furto se o agente já tinha a posse: aí é peculato-apropriação.",
+        "É crime **doloso**, que se consuma quando o agente obtém a posse da coisa subtraída. Admite **tentativa** (ex.: servidor surpreendido pelos seguranças dentro do almoxarifado)."
+      ],
+      "lei": "Art. 312, § 1º - Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.",
+      "itens": [
+        "No peculato-furto o funcionário [[não tem a posse]] do bem.",
+        "Núcleos: [[subtrair]] ou concorrer para que seja subtraído.",
+        "Elemento indispensável: valer-se da [[facilidade]] que a qualidade de funcionário proporciona.",
+        "Pena: a [[mesma]] do caput (2 a 12 anos e multa).",
+        "Admite tentativa.",
+        "Policial que, sem ter a guarda, subtrai joias apreendidas do cofre da delegacia: peculato-furto."
+      ],
+      "exemplo": "Caio, policial civil, não é o responsável pelo cofre, mas usa o acesso que tem à delegacia para subtrair dinheiro e joias apreendidos numa operação. Peculato-furto (art. 312, § 1º).",
+      "atencao": "A VUNESP afirma que o peculato-furto é punido de forma mais grave que o peculato-apropriação. Errado: o § 1º manda aplicar a mesma pena."
+    },
+    {
+      "titulo": "H. Peculato culposo e reparação do dano (art. 312, §§ 2º e 3º)",
+      "texto": [
+        "O peculato culposo é o **único crime culposo** do capítulo dos crimes funcionais. O funcionário **concorre culposamente** (negligência, imprudência ou imperícia) para o **crime de outrem**: deixa a porta do almoxarifado destrancada, esquece o notebook funcional sobre o balcão, descumpre regras de segurança. Pena: **detenção de 3 meses a 1 ano**.",
+        "Se o terceiro que se aproveita é um **particular** (que comete furto, e não peculato), há divergência: parte da doutrina exige que o crime de outrem seja peculato. As bancas, porém, costumam reconhecer o peculato culposo também nesse caso.",
+        "O § 3º traz o benefício que mais cai: a **reparação do dano** **antes da sentença irrecorrível** (trânsito em julgado) **extingue a punibilidade**; **depois** do trânsito, **reduz de metade** a pena imposta. A fração é fixa (metade), não “até metade”. E o benefício é **exclusivo do peculato culposo**: no doloso, a reparação pode gerar no máximo o arrependimento posterior (art. 16) ou a atenuante (art. 65, III, b)."
+      ],
+      "lei": "Art. 312, § 2º - Se o funcionário concorre culposamente para o crime de outrem:\nPena - detenção, de três meses a um ano.\n§ 3º - No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+      "itens": [
+        "Peculato culposo: concorrer culposamente para o [[crime de outrem]].",
+        "Pena: detenção de [[3 meses a 1 ano]].",
+        "Reparação antes da sentença irrecorrível: [[extingue a punibilidade]].",
+        "Reparação depois do trânsito em julgado: reduz [[de metade]] a pena (fração fixa).",
+        "O § 3º vale [[só]] para o peculato culposo.",
+        "Quem deixa a porta aberta de propósito para o outro subtrair é partícipe do peculato doloso, não autor de peculato culposo.",
+        "É o único crime funcional do capítulo com modalidade culposa."
+      ],
+      "exemplo": "Matheus esquece, por negligência, de trancar o almoxarifado; Lucas, comissionado, entra e subtrai três notebooks. Lucas: peculato-furto. Matheus: peculato culposo; se ressarcir o município antes do trânsito em julgado, extingue-se sua punibilidade.",
+      "atencao": "Três armadilhas: (1) o marco é a sentença irrecorrível, não o recebimento da denúncia; (2) depois do trânsito a redução é de metade, e não “até a metade” ou “de 1/3 a 2/3”; (3) no peculato doloso a reparação não extingue a punibilidade."
+    },
+    {
+      "titulo": "I. Peculato mediante erro de outrem (art. 313)",
+      "texto": [
+        "Também chamado de **peculato-estelionato**, embora se pareça mais com a apropriação de coisa havida por erro (art. 169). O funcionário, **no exercício do cargo**, recebe dinheiro ou utilidade **por erro de outra pessoa** e **depois** decide se apropriar dele. Pena: **reclusão de 1 a 4 anos e multa**.",
+        "O erro deve ser **espontâneo** da vítima. Se o próprio funcionário **provocou** o erro, enganando o particular para receber, o crime é **estelionato** (art. 171). O dolo surge **depois** do recebimento, quando o agente percebe o engano e resolve ficar com o valor.",
+        "Consuma-se quando o agente inverte o ânimo e se apropria da coisa. A doutrina admite tentativa, embora rara."
+      ],
+      "lei": "Art. 313 - Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:\nPena - reclusão, de um a quatro anos, e multa.",
+      "itens": [
+        "O funcionário recebe o bem por [[erro de outrem]], no exercício do cargo.",
+        "Pena: reclusão de [[1 a 4 anos]] e multa.",
+        "Se o funcionário [[provocou]] o erro, responde por estelionato.",
+        "O dolo de se apropriar surge [[depois]] do recebimento.",
+        "É tipo autônomo, não majorante do art. 312.",
+        "Apelido doutrinário: peculato-estelionato."
+      ],
+      "exemplo": "Contribuinte paga taxa em dobro por engano no guichê; o servidor percebe o erro mais tarde e embolsa a diferença. Art. 313. Se o servidor tivesse dito que a taxa era maior para receber a mais, seria estelionato.",
+      "atencao": "Não confunda com excesso de exação: no art. 313 o funcionário não exige nada, apenas se aproveita de um erro espontâneo."
+    },
+    {
+      "titulo": "J. Crimes de sistema: arts. 313-A e 313-B",
+      "texto": [
+        "O **art. 313-A** (inserção de dados falsos em sistema de informações, chamado por parte da doutrina de “peculato eletrônico”) pune o **funcionário autorizado** que **insere ou facilita a inserção de dados falsos**, ou **altera ou exclui indevidamente dados corretos** nos sistemas ou bancos de dados da Administração, **com o fim de obter vantagem indevida ou causar dano**. Pena: **reclusão de 2 a 12 anos e multa**, igual à do peculato.",
+        "É crime próprio qualificado: só pratica quem tem **autorização para operar** o sistema. Exige **dolo específico** (fim de vantagem ou de dano), mas é **formal**: consuma-se com a inserção, alteração ou exclusão, ainda que a vantagem não seja obtida. Na modalidade facilitar, há necessariamente outra pessoa envolvida.",
+        "O **art. 313-B** (modificação ou alteração não autorizada de sistema) pune o funcionário que **modifica ou altera o próprio sistema ou programa** sem autorização ou solicitação da autoridade competente. Não exige fim especial. Pena: **detenção de 3 meses a 2 anos e multa**, **aumentada de 1/3 até a metade** se resultar dano para a Administração ou para o administrado."
+      ],
+      "lei": "Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano:\nPena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.\nArt. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:\nPena – detenção, de 3 (três) meses a 2 (dois) anos, e multa.\nParágrafo único. As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado.",
+      "itens": [
+        "313-A: sujeito ativo é o funcionário [[autorizado]] a operar o sistema.",
+        "313-A exige o fim de obter [[vantagem indevida]] ou causar dano.",
+        "313-A é crime [[formal]]: não precisa obter a vantagem.",
+        "313-A: pena de reclusão de [[2 a 12 anos]] e multa.",
+        "313-B: alterar o [[próprio sistema]] ou programa, sem autorização.",
+        "313-B: detenção de 3 meses a 2 anos e multa; +[[1/3 até a metade]] se houver dano.",
+        "Facilitar a inserção de dados falsos também tipifica o 313-A."
+      ],
+      "exemplo": "Alberto, do RH da Câmara, com acesso aos dados da folha, cadastra uma pessoa que nunca trabalhou ali para ficar com a remuneração dela. Art. 313-A. A restituição voluntária antes do recebimento da denúncia permite a redução do arrependimento posterior (art. 16), não a extinção da punibilidade.",
+      "atencao": "313-A mexe nos dados (inserir, alterar, excluir); 313-B mexe no sistema ou programa. E o 313-A não exige dano efetivo: basta a finalidade."
+    },
+    {
+      "titulo": "K. Extravio, sonegação ou inutilização de livro ou documento (art. 314)",
+      "texto": [
+        "Pune o funcionário que **extravia** (faz desaparecer), **sonega** (esconde, deixa de apresentar) ou **inutiliza** (destrói, total ou parcialmente) **livro oficial ou documento** de que tem a **guarda em razão do cargo**. O bem jurídico é a regularidade dos serviços públicos.",
+        "Pena: **reclusão de 1 a 4 anos**, **se o fato não constitui crime mais grave** (tipo **expressamente subsidiário**). Se o documento é destruído para ocultar prova, por exemplo, pode haver crime mais grave que absorve o art. 314.",
+        "O ponto mais cobrado: **não existe forma culposa**. O servidor que, sem querer, joga um processo no lixo ou o perde não comete crime (pode responder administrativamente). Consuma-se com o extravio, a sonegação ou a inutilização; admite tentativa."
+      ],
+      "lei": "Art. 314 - Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente:\nPena - reclusão, de um a quatro anos, se o fato não constitui crime mais grave.",
+      "itens": [
+        "Núcleos: [[extraviar]], [[sonegar]] ou inutilizar.",
+        "Pena: reclusão de [[1 a 4 anos]].",
+        "Tipo [[subsidiário]]: só se não houver crime mais grave.",
+        "Só é punido na forma [[dolosa]].",
+        "O funcionário deve ter a guarda do livro ou documento em razão do cargo.",
+        "A inutilização pode ser total ou parcial."
+      ],
+      "exemplo": "Oficial de justiça perde, por descuido, os autos que levava para cumprir um mandado. Fato atípico: o art. 314 não tem modalidade culposa.",
+      "atencao": "Não confunda com o art. 356 (sonegação de papel ou objeto de valor probatório pelo advogado ou procurador) nem com o art. 337 (subtração ou inutilização de livro ou documento, crime de particular)."
+    },
+    {
+      "titulo": "L. Emprego irregular de verbas ou rendas públicas (art. 315)",
+      "texto": [
+        "O funcionário com poder de decidir a destinação de verbas dá a elas **aplicação diversa da estabelecida em lei**. Não há desvio em proveito próprio ou alheio (isso seria peculato-desvio): o dinheiro **continua no interesse da Administração**, só que aplicado em finalidade diferente da prevista em lei.",
+        "Não se exige fim especial, e a motivação pode até ser nobre (trocar bebedouros quebrados com a verba do material escolar). O que se pune é a quebra da vinculação legal da verba. Pena: **detenção de 1 a 3 meses, ou multa**.",
+        "Para **Prefeito**, aplica-se o **DL 201/67**, norma especial. Só há forma dolosa. Consuma-se com a efetiva aplicação irregular; admite tentativa."
+      ],
+      "lei": "Art. 315 - Dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei:\nPena - detenção, de um a três meses, ou multa.",
+      "itens": [
+        "Conduta: dar às verbas aplicação [[diversa da estabelecida em lei]].",
+        "A verba segue no interesse da Administração: não há [[proveito próprio]].",
+        "Pena: detenção de [[1 a 3 meses]], ou multa.",
+        "Para Prefeito aplica-se o [[DL 201/67]].",
+        "A finalidade nobre não afasta o crime.",
+        "Desviar a verba em proveito próprio ou de terceiro é peculato-desvio, não art. 315."
+      ],
+      "exemplo": "Diretor de escola usa os R$ 10 mil vinculados por lei à compra de material escolar para trocar os bebedouros quebrados. Emprego irregular de verbas públicas (art. 315).",
+      "atencao": "A lei fala em destino previsto “em lei”. Se a destinação estava apenas em ato administrativo interno, a doutrina discute o enquadramento; na prova, procure a palavra lei no enunciado."
+    },
+    {
+      "titulo": "M. Insignificância, perda do cargo e dosimetria",
+      "texto": [
+        "A **Súmula 599 do STJ** diz que o princípio da insignificância é **inaplicável aos crimes contra a administração pública**: o bem protegido é também a moralidade administrativa, que não se mede em reais. O próprio STJ, porém, admite **afastar a súmula excepcionalmente** quando a lesão for ínfima (Jurisprudência em Teses, ed. 220), e o descaminho (crime tributário) tem regra própria. Em prova objetiva, siga a súmula, salvo se o enunciado mencionar a exceção.",
+        "Como efeito da condenação, o art. 92, I, a, prevê a **perda do cargo, função ou mandato** quando aplicada pena privativa de liberdade **igual ou superior a 1 ano** em crime praticado com **abuso de poder ou violação de dever** para com a Administração. O efeito **não é automático**: deve ser motivadamente declarado na sentença.",
+        "Na dosimetria, a condição de funcionário é elementar e não pode elevar a pena-base (bis in idem). Mas o STF admitiu valorar negativamente a culpabilidade de **policial** que comete concussão (RHC 117.488 AgR), e o STJ, a de **Promotor** que pratica corrupção passiva (REsp 1.251.621/AM), pelo maior dever de obediência à norma."
+      ],
+      "lei": "Art. 92 - São também efeitos da condenação:\nI - a perda de cargo, função pública ou mandato eletivo:\na) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública;\nParágrafo único - Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença.",
+      "itens": [
+        "Súmula [[599]] do STJ: sem insignificância nos crimes contra a administração pública.",
+        "STJ admite afastar a Súmula 599 [[excepcionalmente]], com lesão ínfima.",
+        "Perda do cargo: pena igual ou superior a [[1 ano]] em crime com abuso de poder ou violação de dever.",
+        "A perda do cargo [[não é automática]]: precisa de fundamentação na sentença.",
+        "Ser funcionário público não eleva a pena-base (é elementar).",
+        "O cargo de policial ou de promotor pode justificar maior culpabilidade (STF e STJ)."
+      ],
+      "exemplo": "Servidor se apropria de R$ 30 de material de escritório. Pela Súmula 599, não cabe insignificância, ainda que o valor seja baixo.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 599: o princípio da insignificância é inaplicável aos crimes contra a administração pública.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, RHC 117.488 AgR (2ª Turma, 2013): a inserção do servidor no quadro estrutural do Estado (ex.: policial) pode ser considerada no juízo de culpabilidade, sem bis in idem.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, REsp 1.251.621/AM (2014): o fato de a corrupção passiva ter sido praticada por Promotor de Justiça pode ser valorado como circunstância judicial desfavorável.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A FGV já considerou errada a frase “não se aplica a insignificância aos crimes contra a Administração em qualquer hipótese”, justamente pela exceção admitida pelo próprio STJ e pelo descaminho."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Quem é funcionário público para o CP",
+      "cor": "azul",
+      "linhas": [
+        "É: servidor efetivo, comissionado, empregado público",
+        "É: estagiário, mesário, jurado (ainda que [[sem remuneração]])",
+        "É: advogado dativo por convênio OAB/Defensoria (STJ)",
+        "Equiparado: quem atua em entidade [[paraestatal]]",
+        "Equiparado: empresa contratada para atividade [[típica]]",
+        "Não é: tutor, curador dativo, inventariante ([[múnus público]])",
+        "Não é: empregado de empresa contratada para atividade atípica"
+      ],
+      "caiEmProva": "A banca troca atividade típica por atípica e inclui o múnus público no conceito."
+    },
+    {
+      "titulo": "Majorante do art. 327, § 2º",
+      "cor": "roxo",
+      "linhas": [
+        "Fração: [[+1/3]], obrigatória",
+        "Quem: cargo em comissão ou função de direção ou assessoramento",
+        "Onde: administração direta, economia mista, empresa pública, fundação pública",
+        "Fora: [[autarquia]] (STJ, APn 746)",
+        "Mandato parlamentar sozinho: [[não]] incide (STF)",
+        "Presidente de casa legislativa, Governador: pode incidir"
+      ],
+      "caiEmProva": "Dirigente de autarquia com majorante é o erro mais cobrado."
+    },
+    {
+      "titulo": "As formas de peculato",
+      "cor": "verde",
+      "linhas": [
+        "Apropriação/desvio (312, caput): [[tem a posse]] em razão do cargo — 2 a 12",
+        "Furto (312, § 1º): [[não tem a posse]], usa a facilidade do cargo — 2 a 12",
+        "Culposo (312, § 2º): concorre culposamente para crime de outrem — 3 meses a 1 ano",
+        "Mediante erro de outrem (313): recebe por erro alheio — 1 a 4",
+        "Inserção de dados falsos (313-A): funcionário autorizado — 2 a 12",
+        "Alteração de sistema (313-B): detenção 3 meses a 2 anos"
+      ],
+      "caiEmProva": "A pergunta é quase sempre: o servidor tinha ou não a posse do bem?"
+    },
+    {
+      "titulo": "Reparação do dano no peculato",
+      "cor": "vermelho",
+      "linhas": [
+        "Culposo, antes da sentença irrecorrível: [[extingue a punibilidade]]",
+        "Culposo, depois do trânsito: reduz [[de metade]]",
+        "Doloso, antes do recebimento da denúncia: arrependimento posterior (1/3 a 2/3)",
+        "Doloso, depois: atenuante do art. 65, III, b",
+        "Mediante erro de outrem (313): [[sem]] a regra do § 3º"
+      ],
+      "caiEmProva": "Trocam o marco (denúncia × sentença irrecorrível) e estendem o § 3º ao peculato doloso."
+    },
+    {
+      "titulo": "Crime funcional próprio × impróprio",
+      "cor": "laranja",
+      "linhas": [
+        "Próprio: sem a condição de funcionário, fato [[atípico]]",
+        "Ex.: prevaricação, condescendência criminosa",
+        "Impróprio: sem a condição, vira [[outro crime]]",
+        "Ex.: peculato-furto vira furto; peculato-apropriação vira apropriação indébita",
+        "Particular em concurso responde pelo funcional se [[sabia]] da condição (art. 30)"
+      ],
+      "caiEmProva": "Classificação teórica cobrada em itens certo/errado."
+    },
+    {
+      "titulo": "Peculato de uso",
+      "cor": "azul",
+      "linhas": [
+        "STJ: [[atípico]] (falta animus rem sibi habendi)",
+        "STF, RHC 103.559: viu peculato-desvio no uso irregular",
+        "Só para bem [[infungível]] e não consumível",
+        "Dinheiro usado e devolvido: peculato consumado",
+        "Prefeito: crime do [[DL 201/67]], art. 1º, II"
+      ],
+      "caiEmProva": "Viatura usada para fins particulares e devolvida: atípico para o STJ."
+    },
+    {
+      "titulo": "313-A × 313-B",
+      "cor": "roxo",
+      "linhas": [
+        "313-A: mexe nos [[dados]] (insere, facilita, altera, exclui)",
+        "313-A: só funcionário [[autorizado]]; fim de vantagem ou dano",
+        "313-A: formal; reclusão 2 a 12 e multa",
+        "313-B: mexe no [[sistema ou programa]]",
+        "313-B: sem fim especial; detenção 3 meses a 2 anos e multa",
+        "313-B: +1/3 até metade se houver dano"
+      ],
+      "caiEmProva": "A banca pergunta se o 313-A exige dano ou vantagem efetiva: não exige."
+    },
+    {
+      "titulo": "Arts. 314 e 315",
+      "cor": "verde",
+      "linhas": [
+        "314: extraviar, sonegar ou inutilizar livro/documento sob guarda",
+        "314: reclusão 1 a 4; [[subsidiário]]; sem forma culposa",
+        "315: aplicação [[diversa da estabelecida em lei]]",
+        "315: verba fica no interesse público; detenção 1 a 3 meses, ou multa",
+        "315: Prefeito responde pelo DL 201/67"
+      ],
+      "caiEmProva": "Perda culposa de documento é fato atípico."
+    },
+    {
+      "titulo": "Peculato × figuras vizinhas",
+      "cor": "laranja",
+      "linhas": [
+        "Posse em razão do cargo + apropriação: [[peculato]]",
+        "Posse sem relação com o cargo: apropriação indébita (168)",
+        "Funcionário provoca o erro e recebe: [[estelionato]]",
+        "Erro espontâneo do particular: art. 313",
+        "Salário sem trabalho: atípico (STJ); rachadinha: desvio"
+      ],
+      "caiEmProva": "Enunciados de caso concreto cobram a distinção com apropriação indébita e estelionato."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Conceito amplo do art. 327",
+      "banca": "Ambas",
+      "como": "Item dizendo que estagiário não remunerado, jurado ou mesário não seria funcionário público. Errado: basta exercer função pública, ainda que transitória e sem remuneração."
+    },
+    {
+      "ponto": "Equiparação por atividade típica",
+      "banca": "Ambas",
+      "como": "A banca troca típica por atípica ou diz que todo terceirizado é equiparado. Só a atividade típica gera equiparação."
+    },
+    {
+      "ponto": "Múnus público",
+      "banca": "Cebraspe",
+      "como": "Afirma que tutor, curador ou inventariante judicial respondem por peculato. Pela doutrina majoritária, não são funcionários públicos."
+    },
+    {
+      "ponto": "Majorante do § 2º e autarquia",
+      "banca": "Ambas",
+      "como": "Caso de presidente de autarquia com aumento de 1/3. Errado: o rol não inclui autarquia (STJ, APn 746)."
+    },
+    {
+      "ponto": "Majorante e mandato eletivo",
+      "banca": "Cebraspe",
+      "como": "Diz que todo parlamentar tem a pena aumentada. O STF exige função de direção ou imposição hierárquica."
+    },
+    {
+      "ponto": "Posse em razão do cargo",
+      "banca": "Ambas",
+      "como": "Caso concreto em que o servidor tem ou não a posse: apropriação/desvio × peculato-furto. Ler com atenção quem guardava o bem."
+    },
+    {
+      "ponto": "Bem particular no peculato",
+      "banca": "AOCP",
+      "como": "Alternativa dizendo que o objeto precisa ser público. O art. 312 inclui bem particular sob a posse do funcionário."
+    },
+    {
+      "ponto": "Mesma pena do peculato-furto",
+      "banca": "AOCP",
+      "como": "Afirma que o § 1º tem pena maior ou menor. É a mesma pena do caput."
+    },
+    {
+      "ponto": "Reparação no peculato culposo",
+      "banca": "Ambas",
+      "como": "Troca sentença irrecorrível por recebimento da denúncia, ou diz “até metade”. Antes do trânsito extingue; depois, reduz de metade."
+    },
+    {
+      "ponto": "Reparação no peculato doloso",
+      "banca": "Cebraspe",
+      "como": "Afirma que a devolução no peculato doloso extingue a punibilidade. Errado: no máximo arrependimento posterior."
+    },
+    {
+      "ponto": "Peculato culposo × doloso por omissão proposital",
+      "banca": "AOCP",
+      "como": "Servidor deixa a porta aberta de propósito: não é peculato culposo, é participação no peculato doloso."
+    },
+    {
+      "ponto": "Peculato de uso",
+      "banca": "Cebraspe",
+      "como": "Uso de viatura e devolução: atípico para o STJ; exceção para Prefeito (DL 201/67). Dinheiro não admite peculato de uso."
+    },
+    {
+      "ponto": "Art. 313 × estelionato",
+      "banca": "Ambas",
+      "como": "Se o erro foi provocado pelo funcionário, a banca espera estelionato; se espontâneo, peculato mediante erro de outrem."
+    },
+    {
+      "ponto": "313-A formal",
+      "banca": "AOCP",
+      "como": "Alternativa exigindo dano efetivo ou vantagem efetiva. Basta o fim de obter vantagem ou causar dano."
+    },
+    {
+      "ponto": "Art. 314 sem modalidade culposa",
+      "banca": "Ambas",
+      "como": "Servidor perde documento por descuido: fato atípico."
+    },
+    {
+      "ponto": "Art. 315 com finalidade nobre",
+      "banca": "Cebraspe",
+      "como": "Aplicar a verba em outra área importante continua sendo crime, porque a destinação legal foi quebrada."
+    },
+    {
+      "ponto": "Súmula 599 do STJ",
+      "banca": "Ambas",
+      "como": "Insignificância nos crimes contra a Administração: regra é não aplicar. Cuidado com o “em qualquer hipótese”, por causa da exceção admitida pelo STJ."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Estagiário de prefeitura, sem bolsa, se apropria de tablet funcional. Responde por quê?",
+      "v": "Peculato (art. 312): é funcionário público para fins penais, ainda que transitoriamente e sem remuneração (art. 327)."
+    },
+    {
+      "f": "Inventariante judicial se apropria de bens do espólio. Peculato?",
+      "v": "Não, para a doutrina majoritária: inventariante exerce múnus público, não função pública. Pode haver apropriação indébita majorada (art. 168, § 1º)."
+    },
+    {
+      "f": "Advogado dativo (convênio OAB/Defensoria) exige dinheiro do assistido.",
+      "v": "Concussão: o STJ o considera funcionário público para fins penais."
+    },
+    {
+      "f": "Empregado de bufê contratado para uma solenidade furta talheres do órgão. É equiparado?",
+      "v": "Não. A equiparação do § 1º exige empresa contratada para atividade típica da Administração."
+    },
+    {
+      "f": "Médico de hospital privado conveniado ao SUS cobra “taxa extra” do paciente do SUS.",
+      "v": "É equiparado a funcionário público (atividade típica, art. 327, § 1º); responde por crime funcional (concussão, se exigir)."
+    },
+    {
+      "f": "Art. 327, § 2º: fração e quem alcança.",
+      "v": "+1/3 para cargo em comissão ou função de direção ou assessoramento em administração direta, economia mista, empresa pública ou fundação pública."
+    },
+    {
+      "f": "Presidente de autarquia comete peculato. Incide o § 2º?",
+      "v": "Não. Autarquia não está no rol; legalidade estrita (STJ, APn 746)."
+    },
+    {
+      "f": "Deputado sem cargo diretivo comete corrupção passiva. Majorante do § 2º?",
+      "v": "Não. O mero mandato parlamentar não atrai o aumento (STF, Inq 3.997)."
+    },
+    {
+      "f": "Crime funcional próprio × impróprio.",
+      "v": "Próprio: sem a condição de funcionário, o fato é atípico (prevaricação). Impróprio: vira outro crime (peculato-furto vira furto)."
+    },
+    {
+      "f": "Particular ajuda servidor a desviar verba, sabendo que ele é servidor.",
+      "v": "Responde por peculato em concurso: a condição de funcionário é elementar e se comunica (art. 30)."
+    },
+    {
+      "f": "Pena do peculato (caput e § 1º).",
+      "v": "Reclusão de 2 a 12 anos e multa."
+    },
+    {
+      "f": "Servidor tinha a guarda do carro apreendido e o vende. Qual peculato?",
+      "v": "Peculato-apropriação (art. 312, caput): tinha a posse em razão do cargo; o bem pode ser particular."
+    },
+    {
+      "f": "Servidor sem a guarda usa o crachá para entrar no depósito e subtrai um notebook.",
+      "v": "Peculato-furto (art. 312, § 1º): não tinha a posse e se valeu da facilidade do cargo."
+    },
+    {
+      "f": "Servidor furta a carteira de um colega no refeitório, sem usar facilidade do cargo.",
+      "v": "Furto comum (art. 155): sem a facilidade proporcionada pela qualidade de funcionário não há peculato-furto."
+    },
+    {
+      "f": "Peculato culposo: pena.",
+      "v": "Detenção de 3 meses a 1 ano (art. 312, § 2º)."
+    },
+    {
+      "f": "Peculato culposo: reparação antes da sentença irrecorrível.",
+      "v": "Extingue a punibilidade (art. 312, § 3º)."
+    },
+    {
+      "f": "Peculato culposo: reparação depois do trânsito em julgado.",
+      "v": "Reduz de metade a pena imposta (fração fixa)."
+    },
+    {
+      "f": "Peculato doloso: servidor devolve tudo antes da denúncia.",
+      "v": "Não extingue a punibilidade. Pode haver arrependimento posterior (art. 16: redução de 1/3 a 2/3)."
+    },
+    {
+      "f": "Servidor deixa a porta do almoxarifado aberta de propósito para o colega subtrair.",
+      "v": "Partícipe do peculato-furto doloso, não peculato culposo."
+    },
+    {
+      "f": "Servidor usa viatura para passeio e devolve. STJ?",
+      "v": "Peculato de uso: atípico penalmente (HC 94.168/MG); pode ser ilícito administrativo."
+    },
+    {
+      "f": "Prefeito usa carro da prefeitura para viagem particular.",
+      "v": "Crime do DL 201/67, art. 1º, II (para Prefeito, o uso indevido é crime)."
+    },
+    {
+      "f": "Tesoureiro pega R$ 5 mil do caixa e devolve no dia seguinte.",
+      "v": "Peculato consumado: dinheiro é fungível, não cabe peculato de uso."
+    },
+    {
+      "f": "Servidor recebe salário sem trabalhar. Peculato?",
+      "v": "Não, para o STJ (AgRg no AREsp 2.073.825/RS): apropria-se de valores que já lhe pertenceriam. Rachadinha é outra coisa."
+    },
+    {
+      "f": "Art. 313: pena e núcleo.",
+      "v": "Apropriar-se de dinheiro ou utilidade recebidos por erro de outrem no exercício do cargo; reclusão de 1 a 4 anos e multa."
+    },
+    {
+      "f": "Servidor engana o contribuinte sobre o valor da taxa para receber a mais e embolsar.",
+      "v": "Estelionato (art. 171): o erro foi provocado pelo funcionário."
+    },
+    {
+      "f": "313-A: quem pode praticar?",
+      "v": "Só o funcionário autorizado a operar o sistema ou banco de dados."
+    },
+    {
+      "f": "313-A: precisa obter a vantagem?",
+      "v": "Não. É formal; basta inserir, facilitar, alterar ou excluir com o fim de vantagem ou dano."
+    },
+    {
+      "f": "313-B: aumento de pena.",
+      "v": "De 1/3 até a metade se a modificação ou alteração resultar dano para a Administração ou para o administrado."
+    },
+    {
+      "f": "Oficial de justiça perde os autos por descuido.",
+      "v": "Fato atípico: o art. 314 não tem forma culposa."
+    },
+    {
+      "f": "Art. 314: pena e natureza.",
+      "v": "Reclusão de 1 a 4 anos, se o fato não constitui crime mais grave (subsidiário)."
+    },
+    {
+      "f": "Diretor aplica verba da merenda, vinculada por lei, na reforma do telhado.",
+      "v": "Emprego irregular de verbas públicas (art. 315): detenção de 1 a 3 meses, ou multa."
+    },
+    {
+      "f": "Art. 315 × peculato-desvio.",
+      "v": "No 315 a verba fica no interesse da Administração; no peculato-desvio, vai para proveito próprio ou alheio."
+    },
+    {
+      "f": "Súmula 599 do STJ.",
+      "v": "O princípio da insignificância é inaplicável aos crimes contra a administração pública (com exceção excepcional admitida pelo próprio STJ)."
+    },
+    {
+      "f": "Perda do cargo pelo art. 92, I, a.",
+      "v": "Pena privativa de liberdade igual ou superior a 1 ano, em crime com abuso de poder ou violação de dever; não é automática."
+    },
+    {
+      "f": "Único crime funcional (arts. 312 a 326) com modalidade culposa.",
+      "v": "Peculato culposo (art. 312, § 2º)."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Mesário convocado pela Justiça Eleitoral que, no dia da votação, se apropria de equipamento entregue para os trabalhos da seção comete peculato, pois exerce função pública, ainda que transitoriamente e sem remuneração.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 327 adota conceito amplo: basta exercer função pública, ainda que de forma transitória e sem remuneração. O mesário tinha a posse do bem em razão da função, o que configura peculato-apropriação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O curador dativo nomeado pelo juiz é funcionário público para fins penais, de modo que, se desviar valores do curatelado, responderá por peculato.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Curador dativo exerce múnus público, e não função pública; pela doutrina majoritária, não é funcionário público para fins penais. O desvio pode configurar apropriação indébita majorada (art. 168, § 1º, II)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Equipara-se a funcionário público, para fins penais, o empregado de empresa privada contratada para prestar serviço típico da Administração Pública.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a literalidade do art. 327, § 1º, que equipara quem trabalha para empresa contratada ou conveniada para a execução de atividade típica da Administração."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Presidente de autarquia estadual condenado por peculato terá a pena aumentada da terça parte, por ocupar função de direção na administração indireta.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O § 2º do art. 327 menciona administração direta, sociedade de economia mista, empresa pública e fundação pública, mas não autarquia. O STJ (APn 746/MT) afastou a majorante por legalidade estrita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o STF, a causa de aumento do art. 327, § 2º, do CP não incide pelo simples exercício de mandato parlamentar, exigindo-se que o agente exerça função de direção ou imposição hierárquica.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Foi o que o STF decidiu nos Inq 3.983 e 3.997. O deputado comum não recebe a majorante; o presidente da casa legislativa, que exerce gestão, pode recebê-la."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Policial civil que, sem ser o responsável pelo cofre da delegacia, se vale do acesso que o cargo lhe dá para subtrair dinheiro apreendido pratica peculato-apropriação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Como o policial não tinha a posse do dinheiro e se valeu da facilidade do cargo para subtraí-lo, o crime é peculato-furto (art. 312, § 1º), e não peculato-apropriação (caput)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Servidor que, por negligência, deixa destrancada a sala do arquivo, permitindo que colega subtraia equipamentos do órgão, responde por peculato culposo, e a reparação do dano antes da sentença irrecorrível extingue sua punibilidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Ele concorreu culposamente para o crime de outrem (art. 312, § 2º). Pelo § 3º, a reparação antes da sentença irrecorrível extingue a punibilidade; depois dela, reduz a pena de metade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No peculato-apropriação, a restituição integral do valor pelo servidor antes do recebimento da denúncia extingue a punibilidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A extinção pela reparação do dano (art. 312, § 3º) é exclusiva do peculato culposo. No peculato doloso, a restituição antes do recebimento da denúncia pode gerar apenas o arrependimento posterior (art. 16)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para o STJ, o servidor que utiliza veículo oficial para fins particulares e o devolve em seguida, sem intenção de se apropriar dele, não comete crime de peculato, salvo se for Prefeito.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O STJ considera o peculato de uso atípico, por falta de animus rem sibi habendi (HC 94.168/MG). Para Prefeitos, o DL 201/67 (art. 1º, II) tipifica expressamente o uso indevido de bens públicos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Tesoureiro que retira dinheiro do caixa da repartição para pagar uma dívida pessoal e o repõe no dia seguinte pratica peculato de uso, fato atípico.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Peculato de uso só se cogita para bem infungível e não consumível. Dinheiro é fungível: há peculato consumado, e a reposição pode ser no máximo arrependimento posterior."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Servidor que, ao perceber que um contribuinte pagou no guichê valor superior ao devido por erro espontâneo, decide ficar com a diferença pratica peculato mediante erro de outrem.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 313 pune quem se apropria do que recebeu por erro de outrem no exercício do cargo. O erro foi espontâneo e o dolo surgiu depois do recebimento; se o servidor tivesse provocado o erro, seria estelionato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de inserção de dados falsos em sistema de informações (art. 313-A) só se consuma com a efetiva obtenção da vantagem indevida pelo funcionário.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O 313-A é formal: consuma-se com a inserção, facilitação, alteração ou exclusão dos dados, realizada com o fim de obter vantagem ou causar dano. A obtenção da vantagem é exaurimento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Servidor que, por descuido, inutiliza documento oficial de que tinha a guarda em razão do cargo não comete o crime do art. 314 do CP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 314 só é punido na forma dolosa. A inutilização culposa é penalmente atípica, podendo gerar responsabilidade administrativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O diretor de escola que aplica verba vinculada por lei à compra de material didático na reforma dos banheiros da própria escola não comete crime, pois o dinheiro foi usado em benefício da Administração.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 315 pune exatamente dar à verba aplicação diversa da estabelecida em lei, ainda que no interesse público. A finalidade nobre não afasta o crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o conceito de funcionário público para fins penais (art. 327 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Somente é funcionário público quem ocupa cargo efetivo e recebe remuneração dos cofres públicos.",
+        "B) O jurado não é funcionário público para fins penais, pois exerce a função de forma transitória.",
+        "C) Equipara-se a funcionário público quem trabalha para empresa contratada para executar atividade atípica da Administração.",
+        "D) O tutor nomeado judicialmente é funcionário público, pois exerce encargo atribuído pelo Estado.",
+        "E) Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal."
+      ],
+      "gabarito": "E",
+      "comentario": "A alternativa E reproduz o § 1º do art. 327. A está errada porque o conceito abrange quem atua transitoriamente ou sem remuneração; B, porque o jurado exerce função pública; C, porque a equiparação exige atividade típica; D, porque o tutor exerce múnus público, que não se confunde com função pública."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lucas, servidor da Secretaria de Saúde, sem ter a guarda dos medicamentos do almoxarifado, utiliza a senha de acesso que o cargo lhe proporciona para entrar no local à noite e subtrair caixas de remédio, que vende a uma farmácia. Lucas praticou:",
+      "alternativas": [
+        "A) peculato-apropriação.",
+        "B) peculato-furto.",
+        "C) furto qualificado pelo abuso de confiança.",
+        "D) peculato mediante erro de outrem.",
+        "E) apropriação indébita majorada."
+      ],
+      "gabarito": "B",
+      "comentario": "Lucas não tinha a posse e se valeu da facilidade do cargo para subtrair: art. 312, § 1º (peculato-furto). A exigiria posse em razão do cargo; C ignora a facilidade funcional, que torna o crime funcional; D pressupõe erro de terceiro; E exige posse prévia."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Funcionário público condenado por peculato culposo repara integralmente o dano após o trânsito em julgado da sentença. Nesse caso:",
+      "alternativas": [
+        "A) extingue-se a punibilidade.",
+        "B) a pena imposta é reduzida de metade.",
+        "C) a pena imposta é reduzida de um a dois terços.",
+        "D) não há qualquer efeito, pois a reparação foi tardia.",
+        "E) incide apenas a atenuante genérica da reparação do dano."
+      ],
+      "gabarito": "B",
+      "comentario": "Pelo art. 312, § 3º, a reparação posterior à sentença irrecorrível reduz de metade a pena imposta. A só vale se a reparação preceder a sentença irrecorrível; C confunde com o arrependimento posterior; D e E ignoram a regra especial do § 3º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta hipótese em que incide a causa de aumento do art. 327, § 2º, do CP.",
+      "alternativas": [
+        "A) Presidente de autarquia federal que pratica peculato.",
+        "B) Deputado estadual, sem cargo de direção na Assembleia, que pratica corrupção passiva.",
+        "C) Ocupante de cargo em comissão em sociedade de economia mista que pratica peculato.",
+        "D) Servidor efetivo, sem função de chefia, de empresa pública que pratica concussão.",
+        "E) Particular que, em concurso com servidor comissionado, pratica crime contra a ordem tributária."
+      ],
+      "gabarito": "C",
+      "comentario": "C reúne cargo em comissão e entidade do rol (sociedade de economia mista). A está fora por envolver autarquia; B, porque o mero mandato não atrai a majorante; D, porque o servidor não ocupa cargo em comissão nem função de direção; E trata de crime fora do Capítulo I."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Joana, servidora do setor de arrecadação, recebe de um contribuinte, que se enganou de guichê, valor destinado a outro órgão. Ao perceber o engano horas depois, decide ficar com o dinheiro. Joana cometeu:",
+      "alternativas": [
+        "A) estelionato.",
+        "B) peculato mediante erro de outrem.",
+        "C) apropriação de coisa achada.",
+        "D) concussão.",
+        "E) fato atípico, por ausência de dolo no recebimento."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 313 pune o funcionário que se apropria do que recebeu, no exercício do cargo, por erro de outrem; o dolo pode surgir depois do recebimento. A exigiria erro provocado; C não se aplica a quem recebe no exercício do cargo; D exige exigência de vantagem; E ignora que o dolo posterior basta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de inserção de dados falsos em sistema de informações (art. 313-A do CP), é correto afirmar:",
+      "alternativas": [
+        "A) pode ser praticado por qualquer funcionário público, ainda que não autorizado a operar o sistema.",
+        "B) exige efetivo dano à Administração para sua consumação.",
+        "C) não pune a exclusão indevida de dados corretos.",
+        "D) exige o fim de obter vantagem indevida para si ou para outrem ou de causar dano.",
+        "E) tem pena de detenção, de três meses a dois anos, e multa."
+      ],
+      "gabarito": "D",
+      "comentario": "O 313-A exige dolo específico (fim de vantagem ou dano), mas é formal. A está errada porque o tipo exige funcionário autorizado; B, porque não se exige dano efetivo; C, porque excluir dados corretos é um dos núcleos; E traz a pena do 313-B (a do 313-A é reclusão de 2 a 12 anos e multa)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao peculato, assinale a alternativa INCORRETA.",
+      "alternativas": [
+        "A) O bem objeto do peculato-apropriação pode ser particular, desde que esteja na posse do funcionário em razão do cargo.",
+        "B) O particular que concorre para o peculato, conhecendo a condição de funcionário do autor, também responde por peculato.",
+        "C) O peculato-furto tem pena menor que a do peculato-apropriação.",
+        "D) A reparação do dano só extingue a punibilidade no peculato culposo.",
+        "E) Para o STJ, o servidor que recebe salário sem prestar serviço não comete peculato."
+      ],
+      "gabarito": "C",
+      "comentario": "C é a incorreta: o § 1º do art. 312 manda aplicar a mesma pena do caput. A reproduz o “público ou particular”; B decorre do art. 30; D é a regra do § 3º; E corresponde ao AgRg no AREsp 2.073.825/RS."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a Súmula 599 do STJ e a perda do cargo como efeito da condenação, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A Súmula 599 admite a insignificância nos crimes contra a Administração quando o valor for inferior a um salário mínimo.",
+        "B) A perda do cargo é efeito automático de toda condenação por crime funcional.",
+        "C) A perda do cargo pelo art. 92, I, a, exige pena privativa de liberdade igual ou superior a um ano em crime com abuso de poder ou violação de dever para com a Administração, motivadamente declarada.",
+        "D) A perda do cargo exige pena superior a quatro anos em qualquer crime.",
+        "E) A condição de funcionário público sempre pode ser usada para aumentar a pena-base no peculato."
+      ],
+      "gabarito": "C",
+      "comentario": "C reproduz o art. 92, I, a, e seu parágrafo único. A contraria a súmula, que afasta a insignificância; B ignora que o efeito não é automático; D descreve a alínea b (pena superior a 4 anos nos demais crimes), não a regra dos crimes funcionais; E gera bis in idem, pois a condição é elementar."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Notário TJ-ES",
+      "tipo": "me",
+      "enunciado": "Bernardo, servidor público do Estado do Espírito Santo, agindo de forma negligente, concorreu culposamente para que Jonas subtraísse bens públicos, pertencentes ao referido ente federativo, avaliados em R$ 2.000,00. Registre- se que Bernardo só logrou êxito em reparar o dano causado ao erário após a prolação da sentença irrecorrível na esfera penal, que o condenou pela prática do crime de peculato culposo. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que:",
+      "alternativas": [
+        "a) a condenação de Bernardo é inadequada, na medida em que a caracterização do crime de peculato culposo pressupõe a ocorrência de grave prejuízo ao poder público;",
+        "b) como a reparação do dano ocorreu apenas após a prolação da sentença irrecorrível, não haverá qualquer reflexo nas sanções aplicadas a Bernardo;",
+        "c) como Bernardo reparou o dano causado pela infração penal, é caso de reconhecimento da extinção de punibilidade em seu benefício;",
+        "d) a reparação do dano efetivada por Bernardo ensejará a redução da pena imposta pela metade;",
+        "e) a condenação de Bernardo é inadequada, na medida em que não existe a figura do peculato culposo."
+      ],
+      "gabarito": "D",
+      "comentario": "A reparação veio depois da sentença irrecorrível, então não extingue a punibilidade, mas reduz a pena de metade (art. 312, § 3º). O peculato culposo existe e não exige prejuízo grave."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Promotor de Justiça MPE-RJ",
+      "tipo": "me",
+      "enunciado": "Omar é administrador e gestor da folha de pagamento dos servidores públicos do Município Alfa. Ele descontou dos contracheques dos servidores os valores relativos a empréstimos que foram consignados regularmente pelos servidores junto a instituições financeiras. Omar, no entanto, não repassou os valores para as instituições, transferindo-os para a conta- corrente de Paulina, sua namorada e estudante universitária, que ajustara com ele toda a dinâmica dos fatos. Diante do caso apresentado, à luz do Código Penal, assinale a afirmativa correta.",
+      "alternativas": [
+        "a) Omar e Paulina cometeram crime de peculato próprio.",
+        "b) Omar e Paulina cometeram crime de peculato impróprio.",
+        "c) Omar cometeu crime de peculato próprio e Paulina, crime de receptação.",
+        "d) Omar cometeu crime de estelionato e Paulina, crime de receptação.",
+        "e) Omar cometeu crime de peculato impróprio e Paulina, crime de receptação."
+      ],
+      "gabarito": "A",
+      "comentario": "Omar tinha a posse dos valores em razão do cargo e os desviou: peculato próprio (art. 312, caput). Paulina ajustou previamente a empreitada sabendo da condição dele, de modo que a elementar se comunica (art. 30) e ela é coautora, não receptadora."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Juiz Estadual TJ-TO",
+      "tipo": "me",
+      "enunciado": "Sobre os crimes contra a Administração Pública, é correto afirmar que:",
+      "alternativas": [
+        "a) comete crime de prevaricação o funcionário público que, por indulgência, deixar de responsabilizar subordinado que tenha cometido infração no exercício do cargo ou, quando lhe falte competência, não tenha levado o fato ao conhecimento da autoridade competente;",
+        "b) patrocinar, direta ou indiretamente, interesse privado perante a Administração Pública, valendo-se da qualidade de funcionário, configura o delito de tráfico de influência;",
+        "c) não se incluem no conceito de funcionário público para fins penais jurados e mesários eleitorais;",
+        "d) não se incluem no conceito de funcionário público para fins penais empregados de empresa contratada que prestam serviço atípico para a Administração Pública;",
+        "e) não se aplica o princípio da insignificância nos casos de crimes contra a Administração Pública, em qualquer hipótese."
+      ],
+      "gabarito": "D",
+      "comentario": "A equiparação do art. 327, § 1º, exige atividade típica; serviço atípico não gera equiparação. A descreve a condescendência criminosa, B a advocacia administrativa, C contraria o conceito amplo do caput, e E ignora a exceção que o próprio STJ admite à Súmula 599."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Analista Processual MPE-RJ",
+      "tipo": "me",
+      "enunciado": "Matheus, servidor público no âmbito do Município Alfa, agindo de forma negligente, se esqueceu de trancar a porta do almoxarifado da repartição pública, embora devesse fazê-lo. Aproveitando-se da situação apresentada, Lucas, titular de um cargo em comissão, adentrou no local e subtraiu, para si, em proveito próprio, três notebooks de titularidade da municipalidade, valendo-se, para tanto, da facilidade que lhe proporcionou a qualidade de agente público. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Matheus",
+      "alternativas": [
+        "a) responderá por peculato culposo, sendo certo que a reparação do dano, se precede ao recebimento da denúncia, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+        "b) responderá por peculato culposo, sendo certo que a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+        "c) responderá por prevaricação culposa, sendo certo que a reparação do dano, se precede ao recebimento da denúncia, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+        "d) não responderá criminalmente, porquanto a ordem jurídica pátria não prevê a figura da prevaricação culposa.",
+        "e) não responderá criminalmente, porquanto a ordem jurídica pátria não prevê a figura do peculato culposo."
+      ],
+      "gabarito": "B",
+      "comentario": "Matheus concorreu culposamente para o peculato-furto de Lucas: peculato culposo (art. 312, § 2º). O marco do § 3º é a sentença irrecorrível, e não o recebimento da denúncia; prevaricação culposa não existe."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Analista DPE-RO",
+      "tipo": "me",
+      "enunciado": "Após complexa operação policial, que culminou na arrecadação de milhares de reais e joias, os bens apreendidos foram colocados no cofre da Delegacia de Polícia do Município Alfa. Nesse contexto, Caio, policial civil, embora não tivesse a posse dos valores pecuniários e das joias, os subtraiu, em proveito próprio, valendo-se de facilidade que a qualidade de funcionário lhe proporcionou para acessar o local onde os bens estavam guardados. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de",
+      "alternativas": [
+        "a) condescendência criminosa.",
+        "b) excesso de exação.",
+        "c) prevaricação.",
+        "d) concussão.",
+        "e) peculato."
+      ],
+      "gabarito": "E",
+      "comentario": "Sem a posse e valendo-se da facilidade do cargo, Caio subtraiu os bens: peculato-furto (art. 312, § 1º). As demais figuras não envolvem subtração de bens."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Delegado de Polícia PC-MG",
+      "tipo": "me",
+      "enunciado": "Célio, agente público, concorreu culposamente, mediante conduta negligente, para que João, funcionário público, se apropriasse, em proveito próprio e agindo com dolo, de bens móveis públicos de que tinha a posse em razão do cargo ocupado. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Célio responderá pelo crime de",
+      "alternativas": [
+        "a) corrupção passiva, sendo certo que a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade do agente.",
+        "b) corrupção passiva, sendo certo que a reparação do dano, se precede à sentença irrecorrível, reduz pela metade a pena imposta.",
+        "c) corrupção ativa, sendo certo que a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade do agente.",
+        "d) peculato culposo, sendo certo que a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade do agente.",
+        "e) peculato culposo, sendo certo que a reparação do dano, se precede à sentença irrecorrível, reduz pela metade a pena imposta."
+      ],
+      "gabarito": "D",
+      "comentario": "Célio concorreu culposamente para o peculato doloso de João: art. 312, § 2º. A reparação anterior à sentença irrecorrível extingue a punibilidade; a redução de metade só vale para a reparação posterior."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Juiz Estadual TJ-SC",
+      "tipo": "me",
+      "enunciado": "Alberto, servidor lotado na área de recursos humanos da Câmara Municipal de Blumenau, com livre acesso aos dados cadastrais a partir dos quais é gerada a folha de pagamento do referido ente público, neles insere informações de pessoa que não exercia qualquer atividade laborativa na Casa Legislativa, com o propósito de ficar com a remuneração destinada a tal pessoa, que sequer tinha conhecimento do fato. Diante do caso narrado, Alberto:",
+      "alternativas": [
+        "a) não cometeu qualquer crime;",
+        "b) cometeu o crime de inserção de dados falsos em sistema de informações e, caso restitua voluntariamente ao erário todos os valores recebidos indevidamente, antes do recebimento da denúncia, deverá ter a pena reduzida;",
+        "c) cometeu o crime de peculato impróprio e, caso restitua voluntariamente ao erário todos os valores recebidos indevidamente, antes da sentença irrecorrível, deverá o juiz declarar extinta a punibilidade do fato;",
+        "d) cometeu o crime de inserção de dados falsos em sistema de informações e, caso restitua voluntariamente ao erário todos os valores recebidos indevidamente, antes da sentença irrecorrível, deverá o juiz declarar extinta a punibilidade do fato;",
+        "e) cometeu o crime de estelionato, com pena aumentada, por ter sido o crime cometido em detrimento de entidade de direito público e, caso restitua voluntariamente ao erário todos os valores recebidos indevidamente, antes do recebimento da denúncia, deverá ter a pena reduzida."
+      ],
+      "gabarito": "B",
+      "comentario": "Alberto, com acesso autorizado aos dados, inseriu informação falsa para obter vantagem: art. 313-A. Como é crime doloso sem violência, a restituição antes do recebimento da denúncia gera o arrependimento posterior (art. 16); a extinção da punibilidade só existe no peculato culposo."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Guarda Municipal Pref. São José dos Campos",
+      "tipo": "me",
+      "enunciado": "João, guarda municipal, se aproveita da sua condição de funcionário público e do fácil acesso aos bens da Prefeitura que o cargo lhe proporciona para subtrair, sem violência ou grave ameaça, dois computadores do ente público. De acordo com o Código Penal, João praticou o crime de",
+      "alternativas": [
+        "a) peculato.",
+        "b) furto.",
+        "c) roubo.",
+        "d) corrupção passiva.",
+        "e) concussão."
+      ],
+      "gabarito": "A",
+      "comentario": "A subtração valendo-se da facilidade do cargo configura peculato-furto (art. 312, § 1º), crime funcional impróprio que afasta o furto comum."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Exame de Ordem OAB",
+      "tipo": "me",
+      "enunciado": "Francisco, funcionário público concursado de uma autarquia federal, recebeu de seu órgão de atuação um notebook funcional, tendo assinado o livro de carga referente ao objeto e assumido o compromisso de zelar pelo bem da administração. Durante suas férias, Francisco viaja para uma pousada no interior do estado de São Paulo e leva o computador na mochila, uma vez que tinha o costume de assistir séries através do aparelho. Durante sua estadia na pousada, Francisco leva o notebook para a piscina e o coloca na mesa onde deixara seus demais pertences. Após se ausentar por cerca de 40 minutos para jogar uma partida de futebol, retorna para a piscina e constata que o notebook fora furtado. Desesperado, procura a administração do local que após analisar as câmeras de segurança não consegue identificar quem teria subtraído o computador. Diante dos fatos, o órgão funcional ao qual Francisco era vinculado instaura procedimento administrativo e, ato contínuo, encaminha pedido de instauração de Inquérito na Polícia Federal que culmina no oferecimento de denúncia por parte do Ministério Público Federal pela prática do crime de peculato culposo. Francisco procura a repartição pública e se oferece para pagar o valor referente ao notebook, o que é aceito, sendo certo que o ressarcimento ao erário se deu antes do julgamento da ação penal. Diante dos fatos narrados, é correto afirmar que Francisco",
+      "alternativas": [
+        "a) terá direito à redução de metade da pena pelo fato de o ressarcimento ter sido feito após o recebimento da denúncia.",
+        "b) terá direito à extinção da punibilidade pelo fato de o ressarcimento ter sido feito antes da sentença irrecorrível.",
+        "c) não terá direito à atenuante referente à reparação do dano, prevista no Art. 65, inciso III, alínea b, do CP, na medida em que esta exige a reparação do dano antes do recebimento da denúncia.",
+        "d) poderá ser beneficiado pelo arrependimento posterior, previsto no Art. 16 do Código Penal em razão de ter reparado o dano antes da sentença."
+      ],
+      "gabarito": "B",
+      "comentario": "No peculato culposo, a reparação antes da sentença irrecorrível extingue a punibilidade (art. 312, § 3º). O recebimento da denúncia é irrelevante para essa regra especial, que prevalece sobre o arrependimento posterior."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2025",
+      "cargo": "Analista Judiciário TRF 4",
+      "tipo": "me",
+      "enunciado": "Josias, funcionário público de um determinado município do Estado do Rio Grande do Sul, em meados do mês de Maio de 2024, durante o período em que o Estado foi atingido por uma enchente histórica que deixou milhares de cidadãos desabrigados, foi designado para trabalhar em uma base montada para recebimento de doações que chegaram de todo o país. Contudo, Josias passou a desviar para proveito próprio e de sua família inúmeros bens doados, dentre eles colchões, móveis, além de alimentos, os quais foram recebidos na base em que estava atuando. Nos termos preconizados pelo Código Penal, Josias cometeu, em tese, crime de",
+      "alternativas": [
+        "a) corrupção passiva.",
+        "b) prevaricação.",
+        "c) peculato.",
+        "d) apropriação indébita.",
+        "e) emprego irregular de verbas ou rendas públicas."
+      ],
+      "gabarito": "C",
+      "comentario": "Josias tinha a posse das doações em razão da função e as desviou em proveito próprio: peculato-desvio (art. 312, caput). A apropriação indébita fica afastada pela posse funcional, e o art. 315 exige aplicação no interesse da Administração."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2025",
+      "cargo": "Agente de Correição CGM-SP",
+      "tipo": "me",
+      "enunciado": "Poseidon, diretor de uma penitenciária, desviava parte dos alimentos recebidos daquela unidade, destinados às pessoas ali custodiadas, para o restaurante de seu irmão, Morfeu, empresário local, com a completa ciência deste da origem ilícita dos produtos recebidos, bem como da condição de funcionário público de Poseidon. Diante dos fatos acima descritos,",
+      "alternativas": [
+        "a) Poseidon praticou o crime de corrupção ativa, enquanto seu irmão, Morfeu, o crime de corrupção passiva.",
+        "b) ambos praticaram o crime de peculato em concurso de agentes.",
+        "c) ambos praticaram o crime de emprego irregular de verbas ou rendas públicas.",
+        "d) somente Poseidon praticou o crime de peculato, por somente ele ser funcionário público.",
+        "e) ambos praticaram o crime de corrupção ativa."
+      ],
+      "gabarito": "B",
+      "comentario": "Poseidon desviou bens de que tinha a posse em razão do cargo; Morfeu sabia de sua condição de funcionário. A elementar se comunica (art. 30), e ambos respondem por peculato em concurso."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2026",
+      "cargo": "Controlador SAAEB",
+      "tipo": "me",
+      "enunciado": "Considere que Jorge concorreu culposamente para o crime de peculato cometido por João e que ambos são empregados públicos. Com base na situação hipotética apresentada e no disposto no Código Penal, é correto afirmar:",
+      "alternativas": [
+        "a) Jorge e João estão sujeitos à pena de detenção e ao pagamento de multa.",
+        "b) se Jorge reparar o dano antes do início da investigação penal, a pena será reduzida em até dois terços.",
+        "c) para que a punibilidade de Jorge seja extinta, é preciso que João confesse o crime e repare o dano até a decisão prolatada na segunda instância.",
+        "d) Jorge só será considerado culpado se ele for o destinatário do proveito criminoso obtido por João.",
+        "e) se Jorge reparar o dano antes da sentença irrecorrível, sua punibilidade será extinta."
+      ],
+      "gabarito": "E",
+      "comentario": "Jorge responde por peculato culposo, e a reparação antes da sentença irrecorrível extingue sua punibilidade (art. 312, § 3º). João, autor do peculato doloso, está sujeito a reclusão; o peculato culposo nem tem multa cominada."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2025",
+      "cargo": "Motorista MPE-SP",
+      "tipo": "me",
+      "enunciado": "Simone é Auxiliar de Promotoria III do Ministério Público (motorista) e, na última sexta-feira, enquanto aguardava o fim de uma reunião no estacionamento, escutou um motorista de outro órgão público confessar a troca de estepe de veículo oficial, utilizado por ele na realização do serviço, pelo estepe do seu veículo privado, mais desgastado. Com base na situação hipotética, pode-se afirmar corretamente que Simone presenciou a descrição de comportamento que se enquadra, de acordo com o Código Penal Brasileiro, como crime de",
+      "alternativas": [
+        "a) corrupção ativa.",
+        "b) peculato.",
+        "c) prevaricação.",
+        "d) extravio.",
+        "e) advocacia administrativa."
+      ],
+      "gabarito": "B",
+      "comentario": "O motorista tinha a posse do veículo oficial em razão do cargo e se apropriou do estepe novo, trocando-o pelo seu: peculato-apropriação (art. 312, caput). Não é mero uso, porque houve apropriação definitiva do bem."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2025",
+      "cargo": "Escrevente TJ-SP",
+      "tipo": "me",
+      "enunciado": "Com relação ao crime previsto no art. 313-A do CP (inserção de dados falsos em sistema de informações), é correto afirmar que, para que o crime se configure,",
+      "alternativas": [
+        "a) é necessário que o funcionário efetivamente insira dados falsos, não caracterizando figura típica a facilitação para inserção.",
+        "b) é necessário que haja efetivo dano a administrado, não caracterizando figura típica a mera intenção de causar dano.",
+        "c) basta o mero fim de obtenção de vantagem indevida para si ou terceiro, não sendo necessário que o agente obtenha vantagem efetiva.",
+        "d) é necessário que haja efetivo dano à Administração, não caracterizando figura típica a mera intenção de causar dano.",
+        "e) é necessário que o funcionário efetivamente insira dados falsos, não caracterizando figura típica a exclusão de dados corretos."
+      ],
+      "gabarito": "C",
+      "comentario": "O 313-A é crime formal com dolo específico: basta o fim de obter vantagem ou causar dano. Facilitar a inserção e excluir dados corretos também são núcleos do tipo."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2025",
+      "cargo": "Analista MPE-SP (adaptada)",
+      "tipo": "ce",
+      "enunciado": "Caio, funcionário público, ao deixar a porta do armário aberta, propositalmente, para que Mévio subtraia insumos da repartição pública, incorre no crime de peculato culposo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A conduta foi dolosa (propositalmente), o que afasta a culpa. Caio concorreu dolosamente para a subtração e responde pelo peculato doloso (peculato-furto), não pelo § 2º."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2025",
+      "cargo": "Auditor Pref. Itatiba-SP (adaptada)",
+      "tipo": "ce",
+      "enunciado": "O crime de peculato-furto, previsto no parágrafo 1º , do art. 312, do CP, é punido de forma mais grave que o crime de peculato-apropriação, previsto no “caput” do mesmo dispositivo penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O § 1º diz expressamente que se aplica a mesma pena do caput: reclusão de 2 a 12 anos e multa."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2024",
+      "cargo": "Advogado Pref. Mogi das Cruzes-SP",
+      "tipo": "me",
+      "enunciado": "Funcionário público que se apropria de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem",
+      "alternativas": [
+        "A) pratica concussão.",
+        "B) pratica apropriação indébita.",
+        "C) pratica excesso de exação.",
+        "D) pratica uma modalidade de peculato.",
+        "E) não pratica crime algum."
+      ],
+      "gabarito": "D",
+      "comentario": "É o peculato mediante erro de outrem (art. 313), tipo autônomo que a doutrina chama de peculato-estelionato. Não há exigência, o que afasta concussão e excesso de exação."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2024",
+      "cargo": "Escrevente TJ-SP",
+      "tipo": "me",
+      "enunciado": "A respeito da reparação do dano no crime de peculato, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Extingue a punibilidade, no peculato culposo, e implica diminuição da pena, da metade, no peculato mediante erro de outrem, desde que feita antes da sentença irrecorrível.",
+        "B) Extingue a punibilidade, no peculato culposo, quando feita antes da sentença irrecorrível. Se feita posteriormente, implica diminuição da pena, da metade.",
+        "C) Extingue a punibilidade, no crime de peculato mediante erro de outrem, desde que feita antes da denúncia. Se feita posteriormente, implica diminuição da pena, da metade.",
+        "D) Extingue a punibilidade, no peculato culposo, e implica diminuição da pena, da metade, no peculato mediante erro de outrem, desde que feita antes da denúncia.",
+        "E) Extingue a punibilidade, no peculato culposo e no peculato mediante erro de outrem, desde que feita antes da sentença irrecorrível."
+      ],
+      "gabarito": "B",
+      "comentario": "O § 3º do art. 312 só se aplica ao peculato culposo: antes da sentença irrecorrível extingue a punibilidade; depois, reduz de metade. O art. 313 não tem essa regra."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2023",
+      "cargo": "Procurador Jurídico Pref. Piracicaba",
+      "tipo": "me",
+      "enunciado": "Com relação ao crime de peculato, é correto afirmar que",
+      "alternativas": [
+        "a) por tratar-se de crime próprio, somente praticado por funcionário público, terceiro que tenha contribuído para a execução do delito responde por crime diverso.",
+        "b) na hipótese de o funcionário público se apropriar de coisa particular que não esteja sob a guarda ou custódia do Estado, responderá por peculato culposo, nos termos do § 2o, do artigo 312.",
+        "c) somente restará caracterizado o crime de peculato se o sujeito pratica a apropriação, o desvio ou a subtração, em razão do cargo. Se não for em razão das facilidades que o cargo proporciona, o sujeito responderá por crime diverso de peculato.",
+        "d) o objeto material do peculato-apropriação é dinheiro, valor ou qualquer outro bem móvel, sempre de natureza pública, de que tenha posse o funcionário público, em razão do cargo.",
+        "e) a posse mencionada no caput do artigo 312 do Código Penal pode ser obtida mediante fraude, dissimulação, grave ameaça ou engano."
+      ],
+      "gabarito": "C",
+      "comentario": "O vínculo com o cargo (posse em razão dele ou facilidade que ele proporciona) é essencial ao peculato. O terceiro responde pelo mesmo crime (art. 30), o bem pode ser particular e a posse deve ser lícita, decorrente do cargo."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2023",
+      "cargo": "Procurador Legislativo Câmara de Santa Bárbara d'Oeste",
+      "tipo": "me",
+      "enunciado": "O funcionário público autorizado que facilita a inserção de dados falsos nos sistemas informatizados da Administração Pública, com o fim de obter vantagem indevida para si ou para outrem, comete o crime de",
+      "alternativas": [
+        "a) falsidade ideológica.",
+        "b) violação de sigilo funcional.",
+        "c) usurpação de função pública.",
+        "d) inserção de dados falsos em sistema de informações.",
+        "e) alteração não autorizada de sistema de informações."
+      ],
+      "gabarito": "D",
+      "comentario": "Facilitar a inserção de dados falsos é um dos núcleos do art. 313-A, que prevalece sobre a falsidade ideológica por especialidade. O 313-B trata da alteração do próprio sistema ou programa."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta com relação a crimes contra a administração pública.",
+      "alternativas": [
+        "A) Policial que exigir propina para liberar a passagem de pessoas por uma estrada cometerá corrupção passiva.",
+        "B) O agente penitenciário que não recolher aparelhos celulares de pessoas em privação de liberdade cometerá crime de condescendência criminosa.",
+        "C) Um governador que ordenar a aquisição de viaturas policiais e o pagamento destas com recurso legalmente destinado à educação infantil cometerá o crime de peculato.",
+        "D) Se forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público, os autores de crimes contra a administração pública terão direito a redução de suas penas.",
+        "E) A circunstância de funcionário público é comunicável a particular que cometa o crime sabendo dessa condição especial do funcionário."
+      ],
+      "gabarito": "E",
+      "comentario": "Pelo art. 30 do CP, as condições de caráter pessoal não se comunicam, salvo quando elementares do crime; ser funcionário público é elementar dos crimes funcionais, então se comunica ao particular que conhece essa condição (concurso de pessoas). A) Exigir vantagem indevida em razão da função é concussão (art. 316), não corrupção passiva. B) O agente que deixa de cumprir o dever de vedar o acesso do preso a celular comete o crime do art. 319-A; a condescendência criminosa (art. 320) é outra figura. C) Aplicar verba pública em fim diverso do previsto em lei é emprego irregular de verbas ou rendas públicas (art. 315), não peculato. D) Para esses ocupantes de cargos em comissão ou funções de direção e assessoramento, a pena é aumentada de um terço (art. 327, § 2º), não reduzida."
+    }
+  ],
+  "lei": []
+}

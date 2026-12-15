@@ -1,0 +1,500 @@
+{
+  "id": "p3a",
+  "titulo": "Conceito de crime e elementos do fato típico (conduta, resultado, nexo, tipicidade)",
+  "resumo": [
+    {
+      "titulo": "A. Conceito de crime: material, legal e analítico",
+      "texto": [
+        "O crime pode ser visto por três ângulos, e os três convivem no nosso sistema. No **aspecto material**, crime é a conduta humana que lesa ou expõe a perigo um bem jurídico relevante de terceiro. Esse olhar pergunta pelo conteúdo: uma lei que proibisse chorar em público criaria um crime só no papel, porque nenhum bem jurídico é atingido.",
+        "No **aspecto legal (formal)**, o que define o crime é a pena cominada. O art. 1º da Lei de Introdução ao Código Penal chama de crime a infração punida com **reclusão ou detenção** (isoladas, alternativas ou cumulativas com multa) e de contravenção a infração punida apenas com **prisão simples ou multa**.",
+        "No **aspecto analítico**, o crime é decomposto em elementos para ser estudado. A teoria **quadripartida** (típico, ilícito, culpável e punível) praticamente sumiu. Disputam hoje a **tripartida** (fato típico, ilícito e culpável), majoritária e mais segura em prova objetiva, e a **bipartida** (típico e ilícito, sendo a culpabilidade mero pressuposto de aplicação da pena).",
+        "É do conceito analítico que sai o roteiro de estudo da teoria do crime: primeiro o **fato típico**, depois a ilicitude e, por fim, a culpabilidade."
+      ],
+      "lei": "LICP (Decreto-Lei 3.914/1941), art. 1º: Considera-se crime a infração penal que a lei comina pena de reclusão ou de detenção, quer isoladamente, quer alternativa ou cumulativamente com a pena de multa; contravenção, a infração penal a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou ambas, alternativa ou cumulativamente.",
+      "itens": [
+        "Aspecto material: lesão ou perigo de lesão a [[bem jurídico]] relevante de terceiro.",
+        "Aspecto legal: crime = reclusão ou detenção; contravenção = [[prisão simples]] ou multa.",
+        "Teoria majoritária no Brasil: [[tripartida]] (típico, ilícito e culpável).",
+        "Para a bipartida, a culpabilidade é [[pressuposto da pena]], não elemento do crime.",
+        "A teoria quadripartida (que incluía a punibilidade) é praticamente inexistente hoje.",
+        "Uma conduta pode ser materialmente danosa e não ser crime por falta de lei, e uma lei pode criar crime formal sem ofensa material a bem jurídico."
+      ],
+      "exemplo": "Furtar é materialmente crime e também legalmente (art. 155). Já uma lei que punisse quem chora em público criaria um crime formal, mas não material, pois ninguém sofre lesão.",
+      "atencao": "Na prova objetiva, adote a tripartida, salvo se o enunciado deixar claro que a banca segue a bipartida. Não confunda: na bipartida o crime existe sem culpabilidade, mas a pena não pode ser aplicada."
+    },
+    {
+      "titulo": "B. Infração penal: crime × contravenção (sistema dicotômico)",
+      "texto": [
+        "O Brasil adota o **sistema dicotômico**: infração penal é o gênero, e crime (ou delito, que no Brasil é sinônimo) e contravenção penal são as espécies. Quando a prova fala em infração penal, está usando o termo genérico, que abrange as duas.",
+        "A distinção não é ontológica, é de escolha legislativa e de pena. Por serem infrações menores, a doutrina chama as contravenções de **crime anão** ou crime liliputiano.",
+        "Além da pena, as espécies têm regras próprias que caem em prova: a **tentativa de contravenção não é punível** (LCP, art. 4º) e a lei brasileira só se aplica à contravenção praticada **no território nacional** (LCP, art. 2º)."
+      ],
+      "lei": "LCP (Decreto-Lei 3.688/1941), art. 2º: A lei brasileira só é aplicável à contravenção praticada no território nacional.\nLCP, art. 4º: Não é punível a tentativa de contravenção.",
+      "itens": [
+        "Infração penal é [[gênero]]; crime e contravenção são espécies.",
+        "No Brasil, delito é [[sinônimo de crime]].",
+        "Tentativa de contravenção: [[não é punível]] (LCP, art. 4º).",
+        "Contravenção praticada no exterior não sofre aplicação da lei brasileira (LCP, art. 2º).",
+        "Contravenção é chamada de crime anão ou liliputiano."
+      ],
+      "exemplo": "Se a lei comina 'prisão simples ou multa', é contravenção; se comina 'detenção, de um a seis meses, ou multa' (como a omissão de socorro), é crime.",
+      "atencao": "A tentativa de contravenção pode até ocorrer no mundo dos fatos; o que a lei diz é que ela não é punível."
+    },
+    {
+      "titulo": "C. Fato típico e teorias da conduta",
+      "texto": [
+        "O fato típico é o primeiro elemento do crime e se compõe de **conduta, resultado naturalístico, nexo causal e tipicidade**. Resultado e nexo só aparecem por inteiro nos crimes **materiais consumados**; nos formais, de mera conduta e nos tentados, a análise é diferente.",
+        "Para a **teoria causal-naturalista (clássica)**, conduta é o movimento corporal voluntário que causa o resultado, sem olhar para o conteúdo da vontade; dolo e culpa ficavam na culpabilidade. O motorista prudente que atropela quem atravessa fora da faixa já teria conduta penalmente relevante.",
+        "Para a **teoria finalista** (Hans Welzel), adotada pelo CP, conduta é a **ação ou omissão voluntária dirigida a uma finalidade**. Com isso, **dolo e culpa saíram da culpabilidade e foram para a conduta**, isto é, para o fato típico. Se a vontade se dirige ao resultado criminoso, o crime é doloso; se se dirige a outro fim, mas o resultado decorre da falta de cuidado, o crime é culposo. No culposo, a conduta é voluntária; involuntário é o resultado.",
+        "A **teoria social** exige ainda relevância social da conduta. É criticada por imprecisa e por usar elementos próprios da ilicitude. O sinal de que o CP é finalista está no **art. 20**: o erro sobre elemento do tipo exclui o dolo, o que só faz sentido se o dolo estiver no tipo."
+      ],
+      "lei": "CP, art. 20: O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+      "itens": [
+        "Fato típico = conduta + resultado + [[nexo causal]] + tipicidade.",
+        "Finalismo: conduta é ação ou omissão voluntária dirigida a um [[fim]].",
+        "No finalismo, dolo e culpa integram a [[conduta]] (fato típico).",
+        "No causalismo, dolo e culpa ficavam na [[culpabilidade]].",
+        "No crime culposo a conduta é voluntária e o resultado é involuntário.",
+        "Prova do finalismo no CP: o erro de tipo exclui o dolo (art. 20).",
+        "Teoria social: exige relevância social; criticada pela imprecisão."
+      ],
+      "exemplo": "José joga o carro contra Maria para matá-la: conduta dolosa. José dirige distraído e a atropela: a conduta (dirigir sem cuidado) foi voluntária, mas o resultado não; crime culposo.",
+      "atencao": "Questão que diga que, para o finalismo, dolo e culpa estão na culpabilidade está errada. Essa era a visão causalista."
+    },
+    {
+      "titulo": "D. Conduta comissiva, omissiva (própria e imprópria) e mista",
+      "texto": [
+        "Na **conduta comissiva** o agente faz algo (golpeia, subtrai, falsifica); é a forma da imensa maioria dos tipos. Na **conduta omissiva** o agente deixa de fazer o que a norma esperava. A omissão importa ao Direito pela **ação esperada que não ocorreu** (teoria normativa): do nada, nada surge, mas a norma mandava agir.",
+        "Na **omissão própria (pura)**, o próprio tipo descreve um não fazer, e o crime se consuma com a simples abstenção, sem depender de resultado: omissão de socorro (art. 135), prevaricação na forma deixar de praticar ato de ofício (art. 319). Qualquer pessoa na situação descrita pode praticá-la.",
+        "Na **omissão imprópria (impura, ou crime comissivo por omissão)**, o tipo descreve uma ação (matar, estuprar), mas é atribuído a quem tinha o **dever específico de evitar o resultado** e se omitiu. A omissão é juridicamente equiparada à causação do resultado: a mãe que deixa de alimentar o bebê para que ele morra responde por homicídio; a mãe que sabe que o companheiro abusa da filha e nada faz responde por estupro de vulnerável.",
+        "Há ainda a **conduta mista**, em que o tipo exige uma ação e uma omissão, como na apropriação de coisa achada (art. 169, parágrafo único, II): o agente se apropria da coisa e deixa de devolvê-la ou de entregá-la à autoridade em quinze dias."
+      ],
+      "lei": "CP, art. 135: Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública: Pena - detenção, de um a seis meses, ou multa.\nCP, art. 169, parágrafo único, II: quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro no prazo de quinze dias.",
+      "itens": [
+        "Omissão: o relevante é a [[ação esperada]] que não foi realizada (teoria normativa).",
+        "Omissão própria: o tipo descreve um [[não fazer]]; consuma com a simples abstenção.",
+        "Omissão imprópria: o tipo descreve uma ação, imputada ao [[garantidor]] omisso.",
+        "Omissivo próprio não admite tentativa; omissivo impróprio [[admite]].",
+        "No omissivo impróprio, a consumação ocorre com o resultado que devia ser evitado.",
+        "Conduta mista: ação + omissão no mesmo tipo (apropriação de coisa achada).",
+        "Tipo mandamental é o tipo incriminador que descreve uma omissão."
+      ],
+      "exemplo": "Pedro vê Maria caída pedindo ajuda, pode socorrer sem risco e vai embora: omissão de socorro (omissivo próprio), seja qual for o desfecho. Já a babá contratada que vê a criança cair na piscina e nada faz responde pelo resultado (homicídio, doloso ou culposo), como garantidora.",
+      "atencao": "Na omissão imprópria, o agente responde pelo crime comissivo (homicídio, estupro), não por omissão de socorro. E o garantidor não responde por responsabilidade objetiva: é preciso dolo ou culpa e possibilidade real de agir."
+    },
+    {
+      "titulo": "E. Quem é garantidor: art. 13, § 2º",
+      "texto": [
+        "A omissão só é penalmente relevante, para fins de omissão imprópria, quando o omitente **devia e podia** agir para evitar o resultado. São dois requisitos cumulativos: **dever jurídico** de agir e **possibilidade física** de agir.",
+        "O dever de agir tem três fontes: (a) **obrigação legal** de cuidado, proteção ou vigilância (pais em relação aos filhos, tutores); (b) quem, **de outra forma, assumiu a responsabilidade** de impedir o resultado (a vizinha que se oferece para cuidar da criança, a cuidadora contratada, o guarda-vidas em serviço); (c) quem, com seu **comportamento anterior, criou o risco** da ocorrência do resultado (ingerência).",
+        "O garantidor que **não podia agir** não responde: quem não sabe nadar não é obrigado a se lançar ao mar; a nadadora arrastada pela correnteza que não consegue salvar a amiga não responde pela morte. Também não responde quem não estava presente quando o fato ocorreu sem culpa sua."
+      ],
+      "lei": "CP, art. 13, § 2º: A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem: a) tenha por lei obrigação de cuidado, proteção ou vigilância; b) de outra forma, assumiu a responsabilidade de impedir o resultado; c) com seu comportamento anterior, criou o risco da ocorrência do resultado.",
+      "itens": [
+        "Requisitos da omissão relevante: o omitente [[devia e podia]] agir.",
+        "Alínea a: obrigação [[por lei]] de cuidado, proteção ou vigilância.",
+        "Alínea b: quem, de outra forma, [[assumiu a responsabilidade]] de impedir o resultado.",
+        "Alínea c: quem, com seu comportamento anterior, [[criou o risco]].",
+        "A lei fala em 'por lei', e não em 'convenção social'.",
+        "Garantidor impossibilitado de agir não responde pelo resultado.",
+        "Mesmo o garantidor só responde se houver dolo ou culpa quanto ao resultado."
+      ],
+      "exemplo": "Lidiane, exímia nadadora, convida Karen para atravessar um rio e promete socorrê-la. Um redemoinho arrasta as duas; Lidiane escapa, mas não consegue salvar Karen. Ela assumiu a posição de garantidora, mas não responde pela morte, pois não podia agir.",
+      "atencao": "Pegadinha comum: trocar 'por lei' por 'por lei ou convenção social' na alínea a. Outra: afirmar que o garantidor responde pelo simples fato de o resultado ter ocorrido (responsabilidade objetiva)."
+    },
+    {
+      "titulo": "F. Resultado naturalístico e resultado jurídico",
+      "texto": [
+        "**Resultado naturalístico** é a modificação no mundo exterior provocada pela conduta (a morte, a perda do bem). Só os **crimes materiais** exigem esse resultado para se consumar. Nos **formais** (de consumação antecipada ou de resultado cortado), o tipo descreve o resultado, mas ele é dispensável; se ocorrer, é mero exaurimento. Nos **de mera conduta**, o tipo nem descreve resultado naturalístico.",
+        "Exemplos: homicídio é material (sem morte há tentativa); extorsão (art. 158) e concussão (art. 316) são formais (basta constranger ou exigir); violação de domicílio (art. 150) é de mera conduta (basta entrar ou permanecer indevidamente).",
+        "**Resultado jurídico (normativo)** é a lesão ou o perigo de lesão ao bem jurídico protegido. Ele **existe em todo crime**. Na concussão, mesmo que o servidor não receba nada, a moralidade administrativa já foi ofendida. Por isso, não existe crime sem resultado jurídico."
+      ],
+      "itens": [
+        "Crime material: exige o resultado [[naturalístico]] para consumar.",
+        "Crime formal: resultado previsto, mas [[dispensável]] para a consumação.",
+        "Crime de mera conduta: o tipo [[não descreve]] resultado naturalístico.",
+        "Todo crime tem resultado [[jurídico]]; nem todo tem resultado naturalístico.",
+        "No crime formal, o recebimento da vantagem é exaurimento.",
+        "Nexo causal (no sentido físico) só interessa aos crimes materiais."
+      ],
+      "exemplo": "Funcionário exige propina e não recebe: concussão consumada (crime formal), com resultado jurídico (ofensa à probidade), mas sem resultado naturalístico.",
+      "atencao": "Se a assertiva disser que existe crime sem resultado, verifique de qual resultado se fala: sem resultado naturalístico, sim; sem resultado jurídico, nunca."
+    },
+    {
+      "titulo": "G. Nexo causal: equivalência dos antecedentes",
+      "texto": [
+        "Nexo causal é o vínculo entre a conduta e o resultado naturalístico. Como regra, o CP adota a **teoria da equivalência dos antecedentes (conditio sine qua non)**: causa é toda ação ou omissão **sem a qual o resultado não teria ocorrido**. Não se distingue entre causa, condição ou concausa: tudo o que contribuiu é causa.",
+        "Para testar, usa-se o **processo hipotético de eliminação de Thyrén**: retira-se mentalmente a conduta da cadeia de fatos; se o resultado desaparecer, ela é causa. Quem toma café, compra uma arma e atira no desafeto: o café não é causa; a compra da arma e os tiros são.",
+        "O defeito da teoria é o **regresso ao infinito** (até o vendedor da arma ou os pais do assassino seriam causa). O freio é o **elemento subjetivo**: só responde quem deu causa com **dolo ou culpa**. O comerciante que vendeu a arma legalmente contribuiu fisicamente, mas não responde."
+      ],
+      "lei": "CP, art. 13, caput: O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.",
+      "itens": [
+        "Regra do CP: [[equivalência dos antecedentes]] (conditio sine qua non).",
+        "Teste: processo hipotético de eliminação de [[Thyrén]].",
+        "Não se distingue causa, condição e concausa.",
+        "Problema da teoria: [[regresso ao infinito]].",
+        "Filtro do regresso: exigência de [[dolo ou culpa]].",
+        "Exceção (causalidade adequada): art. 13, § 1º."
+      ],
+      "exemplo": "Marcelo toma café (1), compra uma arma (2) e mata Júlio a tiros (3). Eliminando (1), a morte ocorre igual; eliminando (2) ou (3), não. Fisicamente, (2) e (3) são causas; o vendedor da arma, porém, não responde, por não ter dolo nem culpa.",
+      "atencao": "O CP não adotou a causalidade adequada como regra. Ela aparece só na hipótese de causa superveniente relativamente independente que, por si só, produz o resultado."
+    },
+    {
+      "titulo": "H. Concausas absolutas e relativas; art. 13, § 1º",
+      "texto": [
+        "Concausas são fatores que atuam junto com a conduta. As **absolutamente independentes** não têm relação com o que o agente fez e podem ser **preexistentes** (a vítima baleada morre, na verdade, de veneno ingerido antes), **concomitantes** (o teto desaba sobre a vítima durante os disparos) ou **supervenientes** (a vítima envenenada morre atingida por um raio antes de o veneno agir). Eliminada a conduta, o resultado ocorreria do mesmo jeito: o agente **não responde pelo resultado**, mas pela **tentativa** (os atos praticados).",
+        "As **relativamente independentes** só produzem o resultado porque se somaram à conduta. Se são **preexistentes** (vítima hemofílica, golpeada, morre por sangramento) ou **concomitantes** (duas pessoas, sem combinação, põem doses insuficientes de veneno na mesma bebida e a soma mata), o agente **responde pelo resultado**, desde que tenha dolo ou culpa quanto a ele.",
+        "As **supervenientes relativamente independentes** pedem atenção. Se a nova causa **produziu o resultado por si só**, fugindo do desdobramento normal da conduta (a ambulância bate numa carreta; o hospital pega fogo; vazamento de gás no hospital), o nexo se rompe e o agente responde **só pelos atos já praticados** (tentativa). Se a nova causa se soma ao desdobramento natural do ferimento (**infecção hospitalar**, complicação cirúrgica), o agente responde pelo **resultado consumado**. Aqui o CP adotou a **teoria da causalidade adequada**.",
+        "A diferença: no acidente da ambulância, a conduta só criou a situação (a vítima estar ali); na infecção, a conduta criou a situação e contribuiu para o próprio resultado, pois o ferimento infeccionou."
+      ],
+      "lei": "CP, art. 13, § 1º: A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.",
+      "itens": [
+        "Concausa absolutamente independente (qualquer momento): [[rompe]] o nexo; responde por tentativa.",
+        "Relativamente independente preexistente (ex.: [[hemofilia]]): não rompe o nexo.",
+        "Relativamente independente concomitante: não rompe o nexo.",
+        "Superveniente que por si só produziu o resultado: exclui a imputação; responde pelos [[fatos anteriores]].",
+        "Infecção hospitalar: [[não rompe]] o nexo; responde pelo resultado.",
+        "Acidente com a ambulância ou incêndio no hospital: rompe o nexo.",
+        "O art. 13, § 1º consagra a teoria da [[causalidade adequada]]."
+      ],
+      "exemplo": "Pedro dispara contra João, que é levado ao hospital. Cenário 1: a ambulância bate numa carreta e João morre do acidente; Pedro responde por tentativa de homicídio. Cenário 2: João morre de infecção no ferimento; Pedro responde por homicídio consumado.",
+      "atencao": "Na hemofilia, a banca costuma dizer que a doença 'rompe o nexo'. Errado: concausa preexistente relativamente independente não rompe; o agente responde pelo resultado se tiver dolo ou culpa quanto a ele."
+    },
+    {
+      "titulo": "I. Teoria da imputação objetiva",
+      "texto": [
+        "Desenvolvida sobretudo por **Roxin**, a imputação objetiva acrescenta filtros **normativos** à causalidade física. Não basta o nexo físico: é preciso também uma relação de causalidade normativa.",
+        "Para imputar o resultado, a conduta precisa: (1) **criar ou aumentar um risco** (quem empurra o amigo para salvá-lo de um vaso que cai, fraturando-lhe o braço, **diminuiu** o risco e não responde); (2) o risco precisa ser **proibido** pelo Direito (presentear os pais com uma passagem aérea na esperança de que o avião caia cria risco permitido); (3) o resultado precisa estar **no alcance do risco criado** (quem incendeia a casa responde pelo incêndio, mas não pela morte da moradora que, por decisão própria, entra nas chamas para salvar uma fotografia, numa autocolocação em perigo).",
+        "Em prova, a teoria aparece como fundamento para afastar a responsabilidade de quem tem nexo físico com o resultado, mas não criou risco proibido relevante."
+      ],
+      "itens": [
+        "A imputação objetiva soma à causalidade física um filtro [[normativo]].",
+        "1º filtro: criar ou [[aumentar]] um risco.",
+        "Quem diminui o risco não tem o resultado imputado.",
+        "2º filtro: o risco deve ser [[proibido]] (não permitido).",
+        "3º filtro: o resultado deve estar no [[alcance do risco]] criado.",
+        "Autocolocação da vítima em perigo afasta a imputação ao agente."
+      ],
+      "exemplo": "B presenteia o pai com uma passagem da companhia aérea com mais acidentes, torcendo pela queda do avião. O avião cai e o pai morre. B não responde por homicídio: comprar passagem regular é risco permitido.",
+      "atencao": "Na imputação objetiva, o resultado pode não ser imputado mesmo havendo nexo físico. A FGV gosta de dizer exatamente isso: 'o resultado não pode ser imputado, ainda que exista nexo de causalidade'."
+    },
+    {
+      "titulo": "J. Causalidade nos crimes omissivos",
+      "texto": [
+        "Nos **omissivos próprios** não há resultado naturalístico derivado da conduta: pune-se o simples descumprimento da norma mandamental. Não há nexo causal físico, apenas **nexo normativo** entre a abstenção e a violação da norma.",
+        "Nos **omissivos impróprios** há um resultado naturalístico imputado ao omitente, mas a omissão não o causou fisicamente. O resultado é atribuído por **equiparação legal** (não impedir equivale a causar): fala-se em **causalidade normativa** (ou jurídica).",
+        "Exige-se ainda um juízo hipotético, o **nexo de evitação**: é preciso demonstrar, com probabilidade próxima da certeza, que a ação devida teria evitado o resultado. Se o resultado ocorreria de qualquer forma, não há como imputá-lo ao garantidor."
+      ],
+      "itens": [
+        "Omissivo próprio: nexo [[normativo]] com a violação da norma; não há nexo físico.",
+        "Omissivo impróprio: causalidade [[normativa]] (jurídica), por equiparação legal.",
+        "Nexo de [[evitação]]: a ação devida teria evitado o resultado.",
+        "O garantidor responde pelo resultado porque devia e podia evitá-lo, não porque o causou fisicamente."
+      ],
+      "exemplo": "O pai vê o filho de 4 anos se afogando e nada faz. Se ficar provado que, agindo, ele teria salvo a criança, o resultado morte lhe é imputado.",
+      "atencao": "FCC já perguntou: 'crimes omissivos impróprios são aqueles em que a relação de causalidade é...'. Resposta: normativa."
+    },
+    {
+      "titulo": "K. Tipicidade formal, material e conglobante",
+      "texto": [
+        "A **tipicidade formal** é a subsunção: a conduta real corresponde ao modelo da lei. A adequação pode ser **imediata (direta)**, quando a conduta é exatamente a descrita (matar e a vítima morre), ou **mediata (indireta)**, quando depende de uma **norma de extensão**: a tentativa (art. 14, II) amplia o tipo no tempo; a participação (art. 29) amplia o tipo quanto às pessoas; a omissão imprópria (art. 13, § 2º) amplia quanto à conduta.",
+        "A **tipicidade material** exige ofensa **significativa** ao bem jurídico. Falta, por exemplo, na subtração de uma folha de papel em branco da escola: formalmente furto, materialmente irrelevante (princípio da insignificância). A adequação social também afasta a tipicidade material.",
+        "A **tipicidade conglobante** (Zaffaroni) afirma que não é típico o que o próprio ordenamento **ordena ou fomenta**. A tipicidade pressupõe norma proibitiva e **ausência de normas permissivas ou mandamentais** no mesmo ordenamento. O oficial de justiça que arromba a porta para cumprir mandado não praticaria fato típico. Pela **doutrina tradicional**, que você deve usar salvo comando expresso, o fato é típico, mas lícito (estrito cumprimento do dever legal)."
+      ],
+      "lei": "CP, art. 14, II: [diz-se o crime] tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.\nCP, art. 29, caput: Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",
+      "itens": [
+        "Tipicidade formal = adequação da conduta ao [[tipo penal]] (subsunção).",
+        "Adequação imediata: encaixe direto; adequação mediata: depende de [[norma de extensão]].",
+        "Normas de extensão: tentativa (art. 14, II), participação (art. 29) e omissão imprópria (art. 13, § 2º).",
+        "Tipicidade material: ofensa [[significativa]] ao bem jurídico.",
+        "Insignificância e adequação social excluem a tipicidade [[material]].",
+        "Conglobante: não é típico o que o ordenamento [[ordena ou fomenta]].",
+        "Doutrina clássica: estrito cumprimento do dever legal exclui a ilicitude, não a tipicidade."
+      ],
+      "exemplo": "Abreu atira em Adriano para matá-lo, mas Adriano sobrevive. O art. 121 diz 'matar alguém', o que não ocorreu; o fato só é típico pela combinação art. 121 + art. 14, II (adequação mediata).",
+      "atencao": "Se a questão não mencionar a tipicidade conglobante, responda pela doutrina clássica: o oficial de justiça pratica fato típico, mas não ilícito."
+    },
+    {
+      "titulo": "L. Tipo penal: espécies, elementos e funções",
+      "texto": [
+        "Tipo penal é o **modelo abstrato de comportamento** proibido ou permitido. **Incriminadores** descrevem o proibido, com preceito primário (conduta) e secundário (pena); **permissivos** descrevem o permitido (legítima defesa, art. 25). Quando a prova fala só em tipo penal, quase sempre se refere ao incriminador. O chamado tipo **mandamental** é o incriminador que descreve uma omissão (art. 135).",
+        "Elementos do tipo: **objetivos ou descritivos**, compreensíveis por simples constatação ('matar', 'alguém'); **normativos**, que exigem juízo de valor jurídico ('documento', 'funcionário público') ou extrajurídico ('decoro', 'moléstia grave'), incluindo expressões de antijuridicidade típica ('indevidamente', 'sem justa causa'); e **subjetivos**, ligados ao ânimo do agente: o dolo ou a culpa e, às vezes, o **especial fim de agir** ('com o fim de', 'para si ou para outrem'). Objetivos e normativos formam o tipo objetivo; os subjetivos, o tipo subjetivo.",
+        "Funções do tipo: **garantia** (o que não está descrito é permitido); **fundamentadora e limitadora** do poder de punir; **seletiva** (escolhe os bens jurídicos protegidos); **diferenciadora do erro** (o dolo deve abranger todos os elementos; desconhecer um deles é erro de tipo); e **indiciária da ilicitude**.",
+        "Pela função indiciária, o CP adota a **teoria da indiciariedade (ratio cognoscendi**, de Mayer): o fato típico faz presumir, de forma relativa, que é ilícito, até que se prove uma excludente."
+      ],
+      "lei": "CP, art. 25, caput: Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+      "itens": [
+        "Preceito primário: a conduta; preceito [[secundário]]: a pena.",
+        "Tipo permissivo: descreve conduta [[permitida]] (ex.: legítima defesa).",
+        "Elemento normativo exige [[juízo de valor]] (ex.: 'documento', 'indevidamente').",
+        "Especial fim de agir é elemento [[subjetivo]] específico do tipo.",
+        "Função de garantia: o que não está no tipo é permitido.",
+        "Função indiciária: tipicidade é indício (presunção relativa) de [[ilicitude]].",
+        "Teoria adotada na relação tipicidade × ilicitude: [[ratio cognoscendi]]."
+      ],
+      "exemplo": "No art. 313-A do CP, 'funcionário autorizado', 'indevidamente' e 'Administração Pública' são elementos normativos; 'com o fim de obter vantagem indevida' é elemento subjetivo especial.",
+      "atencao": "Tipicidade não é certeza de ilicitude: quem mata em legítima defesa pratica fato típico, mas lícito."
+    },
+    {
+      "titulo": "M. Classificação dos tipos penais",
+      "texto": [
+        "**Congruentes (simétricos)**: o que o agente quer coincide com o que o tipo exige objetivamente (homicídio doloso consumado). **Incongruentes (assimétricos)**: o tipo subjetivo vai além do objetivo; na extorsão mediante sequestro, o agente quer o resgate, mas o crime se consuma sem ele.",
+        "**Fechados**: descrição completa da conduta (homicídio, furto). **Abertos**: precisam de complemento valorativo do juiz, como os tipos **culposos**, que não descrevem em que consiste a imprudência.",
+        "**Simples**: um só verbo (matar alguém). **Mistos alternativos**: vários verbos, e a prática de mais de um no mesmo contexto gera **crime único** (tráfico do art. 33 da Lei de Drogas: importar, transportar, guardar e vender a mesma droga = um tráfico), por força do princípio da alternatividade. **Mistos cumulativos**: cada conduta é um crime (art. 198 do CP).",
+        "**Fundamentais**: forma básica, em geral no caput (furto simples). **Derivados**: qualificados, privilegiados ou equiparados (furto com chave falsa, art. 155, § 4º, III; homicídio qualificado, art. 121, § 2º)."
+      ],
+      "itens": [
+        "Tipo incongruente: tipo subjetivo [[vai além]] do objetivo (extorsão mediante sequestro).",
+        "Tipos culposos são, em regra, tipos [[abertos]].",
+        "Misto alternativo: vários verbos no mesmo contexto = [[crime único]].",
+        "Misto cumulativo: cada conduta gera um crime (art. 198).",
+        "Tipo fundamental: forma básica, em regra no caput.",
+        "Tipo derivado: qualificado, privilegiado ou equiparado."
+      ],
+      "exemplo": "José importa 10 kg de cocaína, transporta, guarda por três meses e vende a mesma droga: um único crime de tráfico (tipo misto alternativo).",
+      "atencao": "O crime único no tipo misto alternativo pressupõe o mesmo contexto fático e o mesmo objeto. Contextos distintos podem gerar crimes diversos."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Três aspectos do conceito de crime",
+      "cor": "azul",
+      "linhas": [
+        "Material: lesão ou perigo a [[bem jurídico]] relevante",
+        "Legal/formal: pena de reclusão ou detenção (LICP, art. 1º)",
+        "Analítico: decomposição em elementos",
+        "Tripartida (majoritária): típico + ilícito + [[culpável]]",
+        "Bipartida: típico + ilícito; culpabilidade = pressuposto da pena",
+        "Quadripartida: incluía a punibilidade (abandonada)"
+      ],
+      "caiEmProva": "Em prova objetiva, adote a tripartida salvo indicação clara da banca."
+    },
+    {
+      "titulo": "Crime × contravenção",
+      "cor": "verde",
+      "linhas": [
+        "Pena do crime: reclusão ou detenção",
+        "Pena da contravenção: [[prisão simples]] ou multa",
+        "Tentativa: punível no crime; não punível na contravenção (LCP, art. 4º)",
+        "Fato no exterior: crime pode ter extraterritorialidade; contravenção, não (LCP, art. 2º)",
+        "Gênero: infração penal (sistema dicotômico)"
+      ],
+      "caiEmProva": "Tentativa de contravenção não é punível."
+    },
+    {
+      "titulo": "Teorias da conduta",
+      "cor": "roxo",
+      "linhas": [
+        "Causal-naturalista: movimento corporal voluntário; dolo e culpa na [[culpabilidade]]",
+        "Finalista (CP): ação/omissão voluntária dirigida a um fim; dolo e culpa no [[fato típico]]",
+        "Social: exige relevância social; criticada pela imprecisão",
+        "Sinal do finalismo no CP: erro de tipo exclui o dolo (art. 20)"
+      ],
+      "caiEmProva": "Para o finalismo, o dolo integra a tipicidade (conduta), não a culpabilidade."
+    },
+    {
+      "titulo": "Omissão própria × imprópria",
+      "cor": "vermelho",
+      "linhas": [
+        "Própria: o tipo descreve um não fazer | Imprópria: o tipo descreve uma ação",
+        "Própria: qualquer pessoa | Imprópria: só o [[garantidor]] (art. 13, § 2º)",
+        "Própria: resultado irrelevante | Imprópria: o resultado é imputado",
+        "Própria: não admite tentativa | Imprópria: [[admite]]",
+        "Própria: nexo normativo | Imprópria: causalidade normativa + nexo de evitação",
+        "Exemplos: omissão de socorro × mãe que deixa o filho morrer de fome"
+      ],
+      "caiEmProva": "A mãe que tolera o estupro da filha responde por estupro de vulnerável (omissão imprópria)."
+    },
+    {
+      "titulo": "Garantidor (art. 13, § 2º)",
+      "cor": "laranja",
+      "linhas": [
+        "Requisitos: devia + [[podia]] agir",
+        "a) obrigação por lei de cuidado, proteção ou vigilância (pais, tutores)",
+        "b) assumiu a responsabilidade de impedir o resultado (babá, cuidadora, vizinha)",
+        "c) comportamento anterior criou o risco (ingerência)",
+        "Não podia agir: não responde",
+        "Sem dolo ou culpa: não responde (não há responsabilidade objetiva)"
+      ],
+      "caiEmProva": "A alínea a fala em 'por lei', não em 'convenção social'."
+    },
+    {
+      "titulo": "Material × formal × mera conduta",
+      "cor": "azul",
+      "linhas": [
+        "Material: resultado naturalístico [[exigido]] (homicídio)",
+        "Formal: resultado previsto, mas dispensável (extorsão, concussão)",
+        "Mera conduta: sem resultado naturalístico no tipo (violação de domicílio)",
+        "Resultado jurídico: presente em [[todo]] crime",
+        "No formal, obter a vantagem é exaurimento"
+      ],
+      "caiEmProva": "Não existe crime sem resultado jurídico."
+    },
+    {
+      "titulo": "Concausas: rompe o nexo?",
+      "cor": "vermelho",
+      "linhas": [
+        "Absolutamente independente (pré, concomitante ou superveniente): rompe → tentativa",
+        "Relativa preexistente (hemofilia): [[não rompe]] → resultado",
+        "Relativa concomitante (doses somadas de veneno): não rompe → resultado",
+        "Relativa superveniente que por si só produziu (ambulância, incêndio, gás): rompe → atos praticados",
+        "Relativa superveniente no desdobramento normal (infecção hospitalar): [[não rompe]] → resultado",
+        "Regra: equivalência dos antecedentes; exceção do § 1º: causalidade adequada"
+      ],
+      "caiEmProva": "Infecção hospitalar não rompe o nexo; acidente com a ambulância rompe."
+    },
+    {
+      "titulo": "Imputação objetiva: três filtros",
+      "cor": "roxo",
+      "linhas": [
+        "1. Criar ou aumentar um risco (quem diminui o risco não responde)",
+        "2. Risco [[proibido]] (risco permitido não gera imputação)",
+        "3. Resultado no alcance do risco criado (autocolocação em perigo exclui)",
+        "Pode haver nexo físico sem imputação do resultado"
+      ],
+      "caiEmProva": "Empurrar alguém para salvá-lo do vaso que cai: nexo físico existe, imputação não."
+    },
+    {
+      "titulo": "Tipicidade",
+      "cor": "verde",
+      "linhas": [
+        "Formal: subsunção da conduta ao tipo",
+        "Imediata: encaixe direto | Mediata: norma de [[extensão]] (arts. 14, II; 29; 13, § 2º)",
+        "Material: ofensa significativa ao bem jurídico",
+        "Excluem a material: insignificância e [[adequação social]]",
+        "Conglobante: proibição + ausência de norma que ordene ou fomente a conduta",
+        "Prova: use a doutrina clássica salvo comando expresso"
+      ],
+      "caiEmProva": "Insignificância exclui a tipicidade material, não a ilicitude."
+    },
+    {
+      "titulo": "Elementos e funções do tipo",
+      "cor": "laranja",
+      "linhas": [
+        "Objetivos/descritivos: 'matar', 'alguém'",
+        "Normativos: 'documento', 'funcionário público', 'indevidamente'",
+        "Subjetivos: dolo, culpa e [[especial fim de agir]]",
+        "Funções: garantia, fundamentadora/limitadora, seletiva, diferenciadora do erro, indiciária",
+        "Relação tipicidade × ilicitude: [[ratio cognoscendi]] (indiciariedade)"
+      ],
+      "caiEmProva": "O fato típico é presumidamente ilícito até prova de uma excludente."
+    },
+    {
+      "titulo": "Classificação dos tipos",
+      "cor": "azul",
+      "linhas": [
+        "Congruente × incongruente (extorsão mediante sequestro)",
+        "Fechado × aberto (tipos [[culposos]])",
+        "Simples × misto alternativo (crime único) × misto cumulativo (vários crimes)",
+        "Fundamental (caput) × derivado (qualificado, privilegiado, equiparado)"
+      ],
+      "caiEmProva": "Tráfico com vários verbos no mesmo contexto = um crime (alternatividade)."
+    }
+  ],
+  "prova": [
+    {"ponto": "Teoria finalista e localização do dolo e da culpa", "banca": "Ambas", "como": "Afirmam que, no finalismo, dolo e culpa estão na culpabilidade. Errado: estão na conduta, portanto na tipicidade."},
+    {"ponto": "Conceito analítico de crime", "banca": "Ambas", "como": "Cobram a tripartida como majoritária e a bipartida como a que trata a culpabilidade como pressuposto da pena; trocam uma pela outra."},
+    {"ponto": "Crime × contravenção", "banca": "AOCP", "como": "Pedem o critério de distinção (pena: reclusão/detenção × prisão simples/multa) e a não punição da tentativa de contravenção."},
+    {"ponto": "Omissão própria × imprópria", "banca": "Ambas", "como": "Casos de mãe que tolera abuso da filha ou babá que deixa a criança se afogar; a pegadinha é enquadrar como omissão de socorro em vez do crime comissivo por omissão."},
+    {"ponto": "Requisitos do garantidor (devia e podia)", "banca": "Cebraspe", "como": "Trocam 'por lei' por 'lei ou convenção social', ou ignoram a impossibilidade física de agir."},
+    {"ponto": "Garantidor sem dolo ou culpa", "banca": "Ambas", "como": "Guarda-vidas atrasado ou cuidadora diligente: não há responsabilidade objetiva; sem culpa, não há crime."},
+    {"ponto": "Teoria da equivalência dos antecedentes", "banca": "Ambas", "como": "Pedem o conceito literal de causa do art. 13 ou dizem que o CP adotou a causalidade adequada como regra (errado)."},
+    {"ponto": "Concausas supervenientes", "banca": "Ambas", "como": "Ambulância que bate, incêndio ou vazamento de gás no hospital (rompe, tentativa) × infecção hospitalar (não rompe, consumado)."},
+    {"ponto": "Hemofilia e concausa preexistente", "banca": "Cebraspe", "como": "Afirmam que a doença rompe o nexo. Errado: o agente responde pelo resultado se tiver dolo ou culpa quanto a ele."},
+    {"ponto": "Imputação objetiva", "banca": "Ambas", "como": "Diminuição do risco (empurrão para salvar), risco permitido (passagem aérea) e autocolocação em perigo."},
+    {"ponto": "Resultado naturalístico × jurídico", "banca": "Cebraspe", "como": "Assertiva 'há crime sem resultado': precisa saber que falta o naturalístico, nunca o jurídico."},
+    {"ponto": "Crime material, formal e de mera conduta", "banca": "Ambas", "como": "Pedem o momento consumativo de extorsão, concussão ou violação de domicílio."},
+    {"ponto": "Adequação típica mediata", "banca": "Cebraspe", "como": "Tentativa e participação como normas de extensão; a banca pode chamar a adequação de 'indireta'."},
+    {"ponto": "Tipicidade material e insignificância", "banca": "Ambas", "como": "Dizem que a insignificância exclui a ilicitude ou a culpabilidade; o correto é a tipicidade material."},
+    {"ponto": "Tipicidade conglobante", "banca": "Cebraspe", "como": "Cobram o conceito de Zaffaroni e a solução clássica (fato típico, mas lícito) para o estrito cumprimento do dever legal."},
+    {"ponto": "Elementos normativos e subjetivos do tipo", "banca": "AOCP", "como": "Pedem para identificar 'indevidamente', 'documento' (normativos) e 'com o fim de' (subjetivo especial)."},
+    {"ponto": "Função indiciária do tipo", "banca": "Cebraspe", "como": "Ratio cognoscendi: a tipicidade é indício, não certeza, de ilicitude."}
+  ],
+  "flash": [
+    {"f": "Quais são os elementos do fato típico (crime material consumado)?", "v": "Conduta, resultado naturalístico, nexo causal e tipicidade."},
+    {"f": "Causal × finalista: onde ficam dolo e culpa?", "v": "Causal: na culpabilidade. Finalista (CP): na conduta, portanto no fato típico."},
+    {"f": "Qual dispositivo do CP revela a adoção do finalismo?", "v": "O art. 20: o erro sobre elemento do tipo exclui o dolo, o que pressupõe o dolo no tipo."},
+    {"f": "Tripartida × bipartida.", "v": "Tripartida: crime = típico, ilícito e culpável. Bipartida: típico e ilícito; culpabilidade é pressuposto da pena."},
+    {"f": "LICP, art. 1º: crime é a infração punida com ______ ou ______.", "v": "reclusão · detenção (isoladamente, alternativa ou cumulativamente com multa)."},
+    {"f": "A tentativa de contravenção é punível?", "v": "Não (LCP, art. 4º)."},
+    {"f": "Omissão própria × imprópria: o que o tipo descreve?", "v": "Própria: um não fazer (art. 135). Imprópria: uma ação (matar), imputada ao garantidor omisso."},
+    {"f": "Mãe vê o companheiro estuprar a filha de 12 anos e nada faz. Crime da mãe?", "v": "Estupro de vulnerável por omissão imprópria (garantidora por lei, art. 13, § 2º, a)."},
+    {"f": "Art. 13, § 2º: a omissão é relevante quando o omitente ______ e ______ agir.", "v": "devia · podia."},
+    {"f": "Três fontes do dever de agir.", "v": "Lei (cuidado, proteção, vigilância); assunção da responsabilidade; comportamento anterior que criou o risco."},
+    {"f": "Nadadora promete socorrer a amiga, mas a correnteza a impede. Responde pela morte?", "v": "Não. Era garantidora, mas não podia agir."},
+    {"f": "Guarda-vidas chega atrasado porque o ônibus atrasou e encontra criança afogada. Crime?", "v": "Não há crime: sem dolo ou culpa e sem possibilidade de agir no momento, não há responsabilidade objetiva."},
+    {"f": "Omissivo próprio admite tentativa? E o impróprio?", "v": "Próprio: não. Impróprio: sim."},
+    {"f": "Exemplo de conduta mista.", "v": "Apropriação de coisa achada (art. 169, parágrafo único, II): apropriar-se e deixar de devolver em 15 dias."},
+    {"f": "Crime material × formal × de mera conduta.", "v": "Material exige o resultado (homicídio); formal o prevê, mas dispensa (extorsão); mera conduta nem o descreve (violação de domicílio)."},
+    {"f": "Existe crime sem resultado jurídico?", "v": "Não. Pode faltar o resultado naturalístico, nunca o jurídico."},
+    {"f": "Art. 13: considera-se causa a ação ou omissão ______.", "v": "sem a qual o resultado não teria ocorrido."},
+    {"f": "Nome do método de teste da conditio sine qua non.", "v": "Processo hipotético de eliminação de Thyrén."},
+    {"f": "Como se evita o regresso ao infinito na equivalência dos antecedentes?", "v": "Exigindo dolo ou culpa: só é causa relevante quem contribuiu com dolo ou culpa."},
+    {"f": "A envenena B; antes do efeito, B morre atingido por um raio. A responde por quê?", "v": "Tentativa de homicídio: concausa absolutamente independente superveniente rompe o nexo."},
+    {"f": "A golpeia levemente B, hemofílico (fato que A conhecia), e B morre. Rompe o nexo?", "v": "Não. Concausa preexistente relativamente independente: A responde pelo resultado (dolo ou culpa quanto à morte)."},
+    {"f": "Duas pessoas, sem ajuste, põem doses insuficientes de veneno na mesma bebida e a vítima morre. Respondem por quê?", "v": "Homicídio consumado, cada uma (concausa concomitante relativamente independente não rompe o nexo)."},
+    {"f": "Vítima baleada morre no hospital por vazamento de gás. Atirador responde por quê?", "v": "Tentativa de homicídio: causa superveniente relativamente independente que por si só produziu o resultado (art. 13, § 1º)."},
+    {"f": "Vítima baleada morre de infecção no ferimento. Atirador responde por quê?", "v": "Homicídio consumado: a infecção está no desdobramento normal da conduta."},
+    {"f": "Regra e exceção do CP quanto ao nexo causal.", "v": "Regra: equivalência dos antecedentes (art. 13, caput). Exceção: causalidade adequada (art. 13, § 1º)."},
+    {"f": "Imputação objetiva: três filtros.", "v": "Criar ou aumentar risco; risco proibido; resultado no alcance do risco criado."},
+    {"f": "José empurra Antônio para salvá-lo de um vaso que cai, e Antônio fratura o braço. O resultado é imputável a José?", "v": "Não (imputação objetiva: José diminuiu o risco), embora haja nexo físico."},
+    {"f": "Incendiário e moradora que entra nas chamas para salvar uma foto e morre: ele responde pela morte?", "v": "Não, pela imputação objetiva: autocolocação da vítima em perigo, fora do alcance do risco criado. Responde pelo incêndio."},
+    {"f": "Que tipo de causalidade há no omissivo impróprio?", "v": "Normativa (jurídica), com exigência do nexo de evitação."},
+    {"f": "Adequação típica imediata × mediata.", "v": "Imediata: encaixe direto. Mediata: depende de norma de extensão (tentativa, art. 14, II; participação, art. 29)."},
+    {"f": "Insignificância exclui qual elemento?", "v": "A tipicidade material."},
+    {"f": "Tipicidade conglobante: oficial de justiça arromba porta cumprindo mandado. Fato típico?", "v": "Para a conglobante, não. Para a doutrina clássica (use em prova), típico, mas lícito (estrito cumprimento do dever legal)."},
+    {"f": "'Indevidamente', 'documento' e 'funcionário público' são elementos de que tipo?", "v": "Normativos (exigem juízo de valor)."},
+    {"f": "Teoria adotada na relação entre tipicidade e ilicitude.", "v": "Indiciariedade (ratio cognoscendi): o fato típico presume-se ilícito, salvo excludente."},
+    {"f": "Tipo misto alternativo × cumulativo.", "v": "Alternativo: vários verbos no mesmo contexto = crime único (art. 33 da Lei de Drogas). Cumulativo: cada conduta é um crime (art. 198)."},
+    {"f": "Por que os tipos culposos são abertos?", "v": "Porque não descrevem a conduta descuidada; o juiz completa comparando com o comportamento prudente."},
+    {"f": "Tipo congruente × incongruente.", "v": "Congruente: intenção = exigência objetiva (homicídio consumado). Incongruente: intenção vai além (extorsão mediante sequestro)."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a teoria finalista da ação, adotada pelo Código Penal, o dolo e a culpa integram a conduta e, por consequência, o fato típico.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Para Welzel, a conduta é dirigida a um fim; por isso dolo e culpa saíram da culpabilidade e passaram a integrar a conduta. O art. 20 do CP, ao dizer que o erro de tipo exclui o dolo, confirma essa opção."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com a Lei de Introdução ao Código Penal, contravenção penal é a infração a que a lei comina, isoladamente, pena de detenção ou de multa.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Detenção é pena de crime. Contravenção é a infração a que se comina, isoladamente, prisão simples ou multa, ou ambas (LICP, art. 1º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Joana se ofereceu para cuidar do filho de dois anos da vizinha enquanto esta fazia compras. Distraída por vontade própria com o celular, deixou a criança cair na piscina e, embora pudesse resgatá-la, nada fez, e a criança morreu. Nessa situação, Joana responderá pelo resultado morte, na condição de garantidora.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Joana assumiu a responsabilidade de impedir o resultado (art. 13, § 2º, b) e podia agir. Responde pelo homicídio por omissão imprópria, doloso ou culposo conforme o elemento subjetivo apurado."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O dever de agir para evitar o resultado incumbe a quem tenha, por lei ou por convenção social, obrigação de cuidado, proteção ou vigilância.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 13, § 2º, a, fala apenas em obrigação imposta por lei. A expressão 'convenção social' é a pegadinha clássica."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Caio desferiu golpes leves em Mário, sabendo que ele era hemofílico, e Mário morreu em razão de hemorragia. Nessa situação, a hemofilia, por ser causa preexistente, rompe o nexo causal, e Caio responde apenas pelas lesões.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A hemofilia é concausa preexistente relativamente independente e não rompe o nexo. Como Caio conhecia a doença, o resultado morte lhe é imputado, conforme o dolo ou a culpa quanto a ele."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro disparou contra João com intenção de matá-lo; a ambulância que o socorria colidiu com uma carreta e João morreu em razão do acidente. Nessa situação, Pedro responderá por tentativa de homicídio.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O acidente é causa superveniente relativamente independente que, por si só, produziu o resultado (art. 13, § 1º). Excluída a imputação da morte, Pedro responde pelos atos praticados: tentativa de homicídio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A vítima de disparo de arma de fogo que morre em razão de infecção hospitalar no ferimento faz com que o autor do disparo, que agiu com dolo de matar, responda apenas por tentativa de homicídio, pois a infecção rompe o nexo causal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A infecção hospitalar se soma ao desdobramento natural do ferimento e não produz o resultado por si só. O agente responde por homicídio consumado."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Como regra, o Código Penal adota a teoria da causalidade adequada para a definição do nexo de causalidade.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A regra é a equivalência dos antecedentes (art. 13, caput). A causalidade adequada aparece apenas na exceção do § 1º."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Todo crime possui resultado jurídico, mas nem todo crime possui resultado naturalístico.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Todo crime lesa ou expõe a perigo um bem jurídico. Os crimes formais e de mera conduta se consumam sem resultado naturalístico."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a teoria da imputação objetiva, aquele que empurra violentamente um amigo para salvá-lo de um vaso que cai do alto de um prédio, causando-lhe fratura no braço, responde por lesão corporal, pois há nexo causal entre o empurrão e a lesão.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Embora haja nexo físico, a conduta diminuiu o risco para o bem jurídico. Pela imputação objetiva, o resultado não é imputado a quem não criou nem aumentou risco proibido."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime omissivo próprio se consuma com a simples abstenção do agente, independentemente da ocorrência de resultado naturalístico, e não admite tentativa.", "alternativas": [], "gabarito": "C", "comentario": "Correto. No omissivo próprio o tipo descreve um não fazer: ou o agente se omite e o crime está consumado, ou age e não há crime. Por isso não cabe tentativa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na tentativa de homicídio, a adequação típica é imediata, pois a conduta do agente corresponde diretamente ao verbo matar previsto no art. 121 do Código Penal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Na tentativa a vítima não morre, então o 'matar alguém' não se realiza. A tipicidade depende da norma de extensão do art. 14, II: adequação mediata."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "De acordo com a função indiciária do tipo penal, a prática de fato típico gera presunção relativa de ilicitude, que pode ser afastada pela comprovação de causa excludente.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É a teoria da indiciariedade (ratio cognoscendi): o fato típico é indício de ilicitude, que cede diante de uma excludente como a legítima defesa."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "José, mediante grave ameaça, obrigou Pedro a celebrar com ele contrato de trabalho e também a não fornecer produtos agrícolas a Marcelo. Por se tratar de tipo misto alternativo, José responderá por crime único do art. 198 do Código Penal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 198 é exemplo de tipo misto cumulativo: cada conduta configura um crime. José responde por dois crimes. Crime único é a regra dos tipos mistos alternativos, como o tráfico."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acerca do conceito de crime e dos elementos do fato típico, assinale a alternativa correta.", "alternativas": ["A) Pela teoria bipartida, crime é o fato típico, ilícito e culpável.", "B) O sistema adotado no Brasil é tricotômico, distinguindo crime, delito e contravenção.", "C) Para a teoria finalista, adotada pelo Código Penal, dolo e culpa integram a conduta.", "D) A contravenção penal é punida com reclusão ou prisão simples.", "E) A tentativa de contravenção é punida com a pena da contravenção consumada reduzida de um a dois terços."], "gabarito": "C", "comentario": "C está correta: no finalismo dolo e culpa estão na conduta. A descreve a tripartida, não a bipartida. B está errada porque o sistema é dicotômico e delito é sinônimo de crime. D erra ao incluir reclusão, pena de crime. E contraria o art. 4º da LCP: a tentativa de contravenção não é punível."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos do art. 13, § 2º, do Código Penal, o dever de agir para evitar o resultado incumbe a quem:", "alternativas": ["A) tenha, por lei ou por costume, obrigação de cuidado, proteção ou vigilância.", "B) de outra forma, assumiu a responsabilidade de impedir o resultado.", "C) presenciou o fato, ainda que não pudesse agir sem risco pessoal.", "D) com seu comportamento posterior, agravou o resultado.", "E) seja parente da vítima até o terceiro grau."], "gabarito": "B", "comentario": "B reproduz a alínea b do art. 13, § 2º. A inclui 'costume', que a lei não prevê. C ignora que a omissão só é relevante se o omitente podia agir. D troca 'comportamento anterior que criou o risco' por comportamento posterior. E cria hipótese inexistente: parentesco por si só não gera dever de agir."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Tício, com intenção de matar, disparou contra Mévio, que foi levado ao hospital. Durante a internação, um incêndio atingiu a ala em que ele estava e Mévio morreu queimado. Tício responderá por:", "alternativas": ["A) homicídio consumado, pela teoria da equivalência dos antecedentes, pois sem os disparos Mévio não estaria no hospital.", "B) tentativa de homicídio, pois o incêndio é causa superveniente relativamente independente que, por si só, produziu o resultado.", "C) lesão corporal seguida de morte, pois a morte não era desejada nessa forma.", "D) homicídio culposo, pois a morte decorreu de fato imprevisível.", "E) nenhum crime, pois a concausa absolutamente independente exclui toda a responsabilidade."], "gabarito": "B", "comentario": "B aplica o art. 13, § 1º: o incêndio foge do desdobramento normal do tiro e exclui a imputação da morte; respondem-se os atos anteriores (tentativa). A ignora a exceção do § 1º. C e D não cabem, pois Tício agiu com dolo de matar. E erra duas vezes: a concausa é relativamente independente e, mesmo nas absolutas, o agente responde pelos atos praticados."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o resultado como elemento do fato típico, assinale a alternativa correta.", "alternativas": ["A) Nos crimes formais, o tipo não descreve resultado naturalístico.", "B) Nos crimes de mera conduta, o resultado naturalístico é previsto, mas dispensável.", "C) A extorsão é crime material, pois se consuma com a obtenção da vantagem.", "D) O resultado jurídico está presente em todos os crimes, ainda que não haja resultado naturalístico.", "E) A violação de domicílio é crime material."], "gabarito": "D", "comentario": "D está correta: todo crime ofende bem jurídico. A e B trocam os conceitos: no formal o resultado é previsto e dispensável; no de mera conduta, nem é descrito. C erra: a extorsão é formal, e a vantagem é exaurimento. E erra: violação de domicílio é de mera conduta."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à omissão penalmente relevante, é correto afirmar que:", "alternativas": ["A) os crimes omissivos impróprios não admitem tentativa.", "B) no crime omissivo próprio, o omitente responde pelo resultado naturalístico que deixou de evitar.", "C) a mãe que, ciente do abuso sexual praticado pelo companheiro contra a filha de onze anos, nada faz para impedi-lo responde por estupro de vulnerável.", "D) a omissão de socorro é exemplo de crime omissivo impróprio.", "E) o garantidor responde pelo resultado ainda que estivesse fisicamente impossibilitado de agir."], "gabarito": "C", "comentario": "C está correta: a mãe é garantidora por lei e responde pelo crime comissivo por omissão. A está errada: o impróprio admite tentativa. B descreve o impróprio, não o próprio. D erra: omissão de socorro é omissivo próprio. E contraria o 'podia agir' do art. 13, § 2º."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito da tipicidade, assinale a alternativa correta.", "alternativas": ["A) O princípio da insignificância exclui a ilicitude do fato.", "B) A participação em crime alheio gera adequação típica imediata.", "C) Para a doutrina tradicional, o estrito cumprimento do dever legal exclui a tipicidade.", "D) A tipicidade material exige ofensa significativa ao bem jurídico tutelado.", "E) A tipicidade é prova absoluta da ilicitude da conduta."], "gabarito": "D", "comentario": "D define corretamente a tipicidade material. A erra: a insignificância exclui a tipicidade material. B erra: a participação depende do art. 29 (adequação mediata). C confunde com a tipicidade conglobante; para a doutrina clássica, o estrito cumprimento exclui a ilicitude. E erra: a tipicidade é mero indício (ratio cognoscendi)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "No tipo penal do art. 313-A do Código Penal, que pune o funcionário autorizado que insere dados falsos em sistema da Administração Pública 'com o fim de obter vantagem indevida', a expressão 'com o fim de obter vantagem indevida' constitui:", "alternativas": ["A) elemento objetivo descritivo.", "B) elemento normativo extrajurídico.", "C) elemento subjetivo especial do tipo.", "D) condição objetiva de punibilidade.", "E) circunstância agravante genérica."], "gabarito": "C", "comentario": "C está correta: a finalidade especial do agente é elemento subjetivo específico do tipo (especial fim de agir). A e B não servem: não se trata de constatação fática nem de juízo de valor sobre termo. D e E são institutos diversos, que não integram o tipo dessa forma."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta hipótese em que, pela teoria da imputação objetiva, o resultado NÃO deve ser imputado ao agente, embora haja nexo físico.", "alternativas": ["A) Agente que dispara contra a vítima, que morre por infecção hospitalar.", "B) Agente que vende arma ilegalmente, sabendo que o comprador a usaria para matar.", "C) Filho que compra passagem aérea regular para os pais, desejando que o avião caia, e o avião efetivamente cai.", "D) Mãe que deixa de alimentar o bebê para que ele morra.", "E) Motorista que dirige a 150 km/h em área escolar e atropela uma criança."], "gabarito": "C", "comentario": "C é o exemplo de risco permitido: comprar passagem regular não cria risco proibido, então a morte não é imputada. Em A, a infecção está no desdobramento normal. Em B e E, há criação de risco proibido. Em D, há omissão imprópria dolosa da garantidora."}
+  ],
+  "ofic": [
+    {"banca": "FGV", "ano": "2025", "cargo": "Exame de Ordem (OAB)", "tipo": "me", "enunciado": "Após ter seu pedido de aumento salarial negado, Sara, empregada doméstica, adicionou, com intenção de matar, veneno na feijoada que preparou para Raquel, sua patroa.\nRaquel sentiu-se mal, sendo socorrida por terceiros e levada ao hospital, onde contraiu uma infecção. Ela veio a falecer dois meses após ser internada, pois a infecção fora agravada pela ingestão de veneno.\nSobre tal situação hipotética, assinale a opção que indica, corretamente, o delito praticado por Sara.", "alternativas": ["A) Homicídio doloso tentado.", "B) Homicídio culposo tentado.", "C) Homicídio doloso consumado.", "D) Lesão corporal seguida de morte."], "gabarito": "C", "comentario": "A infecção hospitalar é concausa superveniente relativamente independente que não produziu o resultado sozinha: somou-se aos efeitos do veneno. Não há ruptura do nexo (art. 13, § 1º, a contrario), e Sara, que agiu com dolo de matar, responde por homicídio doloso consumado."},
+    {"banca": "FGV", "ano": "2023", "cargo": "Exame de Ordem (OAB)", "tipo": "me", "enunciado": "Fernanda trabalha como cuidadora de idosos e foi contratada para assistir ao idoso Luís Fernando, de 89 anos, que, não obstante a idade, seguia ativo, caminhando com algum apoio e realizando suas atividades de forma habitual, com relativa independência.\nCerto dia, Luís Fernando descia as escadas rolantes de um shopping-center, quando a barra de sua calça se prendeu nos degraus, o que levou Luís Fernando a se desequilibrar, e o suporte dado por Fernanda não foi suficiente para impedir a sua queda. O idoso fraturou o fêmur. Preocupada com eventual responsabilização criminal, Fernanda procura aconselhamento.\nComo advogado(a) de Fernanda, assinale a opção que apresenta sua orientação sobre os fatos e as possíveis consequências.", "alternativas": ["A) Fernanda ocupa a posição de garantidora, devendo ser responsabilizada por delito comissivo por omissão por ter se operado o resultado danoso.", "B) A responsabilização de Fernanda dependeria de comprovação de efetiva negligência, imprudência ou imperícia, sem o que, não será responsabilizada pelo resultado danoso.", "C) Fernanda pode ser responsabilizada por crime omissivo próprio, diante do resultado danoso.", "D) Fernanda incidiu em conduta tipificada no Estatuto do Idoso."], "gabarito": "B", "comentario": "Fernanda é garantidora por ter assumido contratualmente o cuidado (art. 13, § 2º, b), mas isso não gera responsabilidade objetiva. Para responder pela lesão, seria preciso demonstrar dolo ou, no mínimo, culpa (imprudência, negligência ou imperícia); sem isso, o fato não lhe é imputável."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Juiz Estadual TJ-SC", "tipo": "me", "enunciado": "Bianca é acordada de madrugada por ruídos provenientes do quarto de sua filha de 12 anos de idade. Deslocando-se ao cômodo de onde provinham os ruídos, surpreende a menor tendo relações sexuais com o padrasto. Após assistir ao fato por alguns segundos, sem tomar qualquer medida em relação ao que presenciava, a mãe retorna para sua cama.\nDiante do caso narrado, é correto afirmar que Bianca:", "alternativas": ["A) deverá responder pelo crime de omissão de socorro;", "B) deverá responder pelo crime de estupro de vulnerável, sem a incidência de qualquer causa de aumento de pena;", "C) deverá responder pelo crime de estupro de vulnerável, com a incidência da causa de aumento de pena decorrente do concurso de pessoas;", "D) não deverá responder por crime algum, pois não concorreu para o estupro de vulnerável cometido pelo padrasto da vítima;", "E) deverá responder pelo crime de estupro de vulnerável, com a incidência da causa de aumento de pena decorrente de ser genitora da vítima."], "gabarito": "C", "comentario": "A mãe é garantidora por lei e, podendo agir, omitiu-se: responde por estupro de vulnerável por omissão imprópria, em concurso com o padrasto. A banca considerou incidente o aumento do concurso de pessoas; o aumento pela condição de ascendente, por ser da essência da posição de garantidora dela, não foi o eleito."},
+    {"banca": "FGV", "ano": "2024", "cargo": "Residência Jurídica TJ-RJ", "tipo": "me", "enunciado": "Caio, com intenção de matar, desferiu um disparo de arma de fogo no peito de Tício. Tício caiu, severamente machucado, porém, ainda vivo, quando se iniciou uma tempestade, um raio o atingiu, de maneira que Tício veio a falecer em decorrência da forte descarga elétrica.\nNesse caso, sobre a responsabilidade de Caio, assinale a afirmativa correta.", "alternativas": ["A) Houve causa superveniente relativamente independente, sem ruptura do nexo de causalidade, de forma que Caio responde pelo resultado.", "B) A causa superveniente produziu por si só o resultado, de forma a afastar a responsabilidade de Caio pelo evento morte, subsistindo a tentativa.", "C) Caio deve responder pelo resultado caso comprovado que o tiro mataria Tício de qualquer maneira.", "D) Caio responde apenas pelos atos já praticados, em razão da ruptura do nexo de causalidade, tal como ocorre na desistência voluntária.", "E) Tendo em vista que o evento morte teria ocorrido independentemente da ação de Caio, não subsiste qualquer responsabilidade penal de Caio."], "gabarito": "B", "comentario": "O raio produziu, sozinho, a morte, o que afasta a imputação do resultado a Caio. Mas os atos já praticados continuam imputáveis: ele responde por tentativa de homicídio. A alternativa E erra ao afastar toda responsabilidade, e a D confunde o fenômeno com a desistência voluntária."},
+    {"banca": "FGV", "ano": "2022", "cargo": "Juiz Substituto TJ-PE", "tipo": "me", "enunciado": "Marcos e João são vizinhos com histórico de discussões em razão dos ruídos noturnos provocados pelas festas produzidas por João. Certa noite, Marcos, em um acesso de raiva, efetua disparo de arma de fogo contra João, com intenção de matar seu alvo. O disparo atinge a perna da vítima, que é prontamente levada ao hospital, onde fica internada. No segundo dia de internação, em razão de um vazamento de gás não percebido, João morre por asfixia.\nDiante do caso narrado, Marcos deverá responder pelo crime de:", "alternativas": ["A) homicídio, uma vez que João só se encontrava no hospital em razão das lesões decorrentes da conduta criminosa de Marcos (conditio sine qua non);", "B) lesão corporal seguida de morte, uma vez que a morte por asfixia no hospital não era previsível;", "C) lesão corporal, já que eliminando-se em abstrato o vazamento de gás, não haveria a morte como resultado naturalístico de sua conduta;", "D) tentativa de homicídio, com fundamento na teoria da causalidade adequada, também adotada pelo ordenamento jurídico;", "E) tentativa de homicídio, em razão da existência de concausa concomitante para o resultado morte: o disparo de arma de fogo e o vazamento de gás."], "gabarito": "D", "comentario": "O vazamento de gás é causa superveniente relativamente independente que, por si só, causou a morte, fora do desdobramento normal do tiro. Pelo art. 13, § 1º (causalidade adequada), exclui-se a imputação da morte e Marcos responde por tentativa de homicídio. A concausa não é concomitante, o que derruba a E."},
+    {"banca": "FGV", "ano": "2021", "cargo": "Auditor Fiscal SEFAZ-ES", "tipo": "me", "enunciado": "José trabalha como guarda-vidas da piscina do Clube Romano, aberto ao público das 8h às 22h, diariamente. A piscina do clube funciona das 9h às 21h, de terça a domingo, sendo aberta por Antônio, que trabalha como zelador no mesmo clube.\nJosé é sempre o primeiro a entrar na área da piscina, tão logo ela é aberta, para assumir seu posto no alto da cadeira de guarda-vidas. Contudo, no dia 1º de novembro de 2020, ele não chegou no horário porque sua condução atrasou. O espaço da piscina foi aberto por Antônio no horário habitual, mas José somente chegou ao clube às 10h. Ao entrar na área da piscina deparou-se com um cena terrível: o corpo de uma criança morta, boiando na piscina.\nSobre a conduta de José, assinale a afirmativa correta.", "alternativas": ["A) José não praticou nenhum crime.", "B) José omitiu-se na prestação de socorro (Art. 135 do CP).", "C) José cometeu homicídio culposo (Art. 121, § 3º, do CP).", "D) José cometeu homicídio culposo na modalidade comissiva por omissão, pois exercia a função de garantidor (Art. 121, § 3º, c/c. o Art. 13, § 2º, ambos do CP).", "E) José cometeu homicídio doloso na modalidade comissiva por omissão, pois exercia a função de garantidor (Art. 121, caput, c/c. o Art. 13, § 2º, ambos do CP)."], "gabarito": "A", "comentario": "José é garantidor, mas o atraso decorreu de fato alheio (a condução atrasou) e ele não estava no local quando a criança se afogou, de modo que não podia agir nem agiu com culpa. Sem dolo, culpa ou possibilidade de agir, não há crime: o Direito Penal não admite responsabilidade objetiva."},
+    {"banca": "FGV", "ano": "2020", "cargo": "Delegado de Polícia PC-RN", "tipo": "me", "enunciado": "Lidiane, exímia nadadora, convida sua amiga Karen para realizarem a travessia a nado de um rio, afirmando que poderia socorrê-la caso tivesse qualquer dificuldade. Durante a travessia, Karen e Lidiane foram pegas por um forte redemoinho que as puxou para o fundo do rio. Lidiane conseguiu escapar, mas, em razão da forte correnteza, não conseguiu salvar Karen, que veio a falecer por afogamento.\nConsiderando o fato acima narrado, Lidiane:", "alternativas": ["A) será responsabilizada pelo homicídio de Karen por omissão imprópria, visto que criou a situação de perigo e assumiu a posição de garantidora;", "B) assumiu a função de garantidora, devendo responder pela omissão de socorro com resultado morte;", "C) assumiu a função de garantidora, mas não responderá pela morte de Karen, pois estava impossibilitada de agir;", "D) não será responsabilizada pela morte de Karen, visto que não possuía o dever de agir;", "E) não assumiu a função de garantidora, devendo, contudo, responder pelo crime de omissão de socorro com resultado morte."], "gabarito": "C", "comentario": "Ao prometer socorro, Lidiane assumiu a responsabilidade de impedir o resultado (art. 13, § 2º, b). Mas a omissão só é relevante se o omitente devia e podia agir, e a correnteza a impediu. Faltando o poder de agir, ela não responde pela morte."},
+    {"banca": "FGV", "ano": "2012", "cargo": "Exame de Ordem (OAB)", "tipo": "me", "enunciado": "José conversava com Antônio em frente a um prédio. Durante a conversa, José percebe que João, do alto do edifício, jogara um vaso mirando a cabeça de seu interlocutor. Assustado, e com o fim de evitar a possível morte de Antônio, José o empurra com força. Antônio cai e, na queda, fratura o braço. Do alto do prédio, João vê a cena e fica irritado ao perceber que, pela atuação rápida de José, não conseguira acertar o vaso na cabeça de Antônio.\nCom base no caso apresentado, segundo os estudos acerca da teoria da imputação objetiva, assinale a afirmativa correta.", "alternativas": ["A) José praticou lesão corporal culposa.", "B) José praticou lesão corporal dolosa", "C) O resultado não pode ser imputado a José, ainda que entre a lesão e sua conduta exista nexo de causalidade.", "D) O resultado pode ser imputado a José, que agiu com excesso e sem a observância de devido cuidado."], "gabarito": "C", "comentario": "Há nexo físico entre o empurrão e a fratura, mas José diminuiu o risco que pesava sobre Antônio. Pela imputação objetiva, só se imputa o resultado a quem cria ou aumenta risco proibido; por isso a lesão não lhe é atribuída."},
+    {"banca": "FGV", "ano": "2014", "cargo": "Exame de Ordem (OAB)", "tipo": "me", "enunciado": "Isadora, mãe da adolescente Larissa, de 12 anos de idade, saiu um pouco mais cedo do trabalho e, ao chegar à sua casa, da janela da sala, vê seu companheiro, Frederico, mantendo relações sexuais com sua filha no sofá. Chocada com a cena, não teve qualquer reação. Não tendo sido vista por ambos, Isadora decidiu, a partir de então, chegar à sua residência naquele mesmo horário e verificou que o fato se repetia por semanas. Isadora tinha efetiva ciência dos abusos perpetrados por Frederico, porém, muito apaixonada por ele, nada fez. Assim, Isadora, sabendo dos abusos cometidos por seu companheiro contra sua filha, deixa de agir para impedi-los. Nesse caso, é correto afirmar que o crime cometido por Isadora é", "alternativas": ["A) omissivo impróprio.", "B) omissivo próprio.", "C) comissivo.", "D) omissivo por comissão."], "gabarito": "A", "comentario": "Isadora tem, por lei, dever de proteção da filha e podia agir. Sua omissão é equiparada à prática do estupro de vulnerável: crime comissivo por omissão, isto é, omissivo impróprio (art. 13, § 2º, a)."},
+    {"banca": "FCC", "ano": "2025", "cargo": "Defensor Público DPE-RS", "tipo": "me", "enunciado": "Sobre conduta punível:", "alternativas": ["A) O agente que comete o crime de roubo e que restitui a coisa antes do recebimento da denúncia, caso não tenha a vítima sido ferida e sendo de pequeno valor o objeto material da subtração, terá sua pena reduzida de um a dois terços.", "B) Pela teoria da imputação objetiva, na qual o nexo de causalidade é relativizado, o agente que vende arma de fogo, de forma legal, pode ser responsabilizado criminalmente por homicídio posterior praticado com o objeto adquirido, caso se comprove que sabia da intenção homicida do comprador, visto que assumiu um risco juridicamente relevante ao vender o artefato, por saber da pretensão ilegal do adquirente.", "C) Nos crimes por omissão impróprios, a responsabilização pela conduta omissiva penalmente relevante é afastada quando o omitente tem o dever de cuidado, mas sua conduta é culposa.", "D) Na análise da relação de causalidade entre a conduta e o resultado, havendo superveniência de causa relativamente independente que por si só produziu o resultado, exclui-se a imputação, mas o agente responde pelos fatos anteriores praticados.", "E) Os crimes omissivos próprios permitem o fracionamento da conduta e admitem a tentativa."], "gabarito": "D", "comentario": "D reproduz o art. 13, § 1º. A erra porque o roubo tem violência ou grave ameaça, o que impede o arrependimento posterior. C erra: o garantidor pode responder por crime culposo, se houver tipo culposo. E erra: omissivo próprio é unissubsistente e não admite tentativa."},
+    {"banca": "FCC", "ano": "2023", "cargo": "Defensor Público DPE-SP (adaptada)", "tipo": "ce", "enunciado": "A consumação do crime omissivo impróprio se dá com a superveniência do evento que configura o resultado do tipo.", "alternativas": [], "gabarito": "C", "comentario": "No omissivo impróprio, o garantidor responde pelo resultado do tipo comissivo (a morte, no homicídio). Por isso a consumação ocorre quando sobrevém esse resultado, que ele devia e podia evitar."},
+    {"banca": "FCC", "ano": "2015", "cargo": "Conselheiro Substituto TCE-CE", "tipo": "me", "enunciado": "O Código Penal adota no seu art. 13 a teoria conditio sine qua non (condição sem a qual não). Por ela,", "alternativas": ["A) imputa-se o resultado a quem também não deu causa.", "B) a causa dispensa a adequação para o resultado.", "C) a ação e a omissão são desconsideradas para o resultado.", "D) tudo que contribui para o resultado é causa, não se distinguindo entre causa e condição ou concausa.", "E) a omissão é penalmente irrelevante."], "gabarito": "D", "comentario": "Na equivalência dos antecedentes, todo antecedente sem o qual o resultado não ocorreria é causa, sem hierarquia entre causa, condição e concausa. As demais alternativas contrariam o próprio texto do art. 13, que fala em ação ou omissão."},
+    {"banca": "FCC", "ano": "2014", "cargo": "Defensor Público DPE-RS", "tipo": "me", "enunciado": "A respeito da tipicidade penal, é correto afirmar:", "alternativas": ["A) Para a teoria da tipicidade conglobante, a tipicidade penal pressupõe a existência de normas proibitivas e a inexistência de preceitos permissivos da conduta em uma mesma ordem jurídica.", "B) As causas excludentes da ilicitude restringem-se àquelas previstas na Parte Geral do Código Penal.", "C) A figura do crime impossível prevista no art. 17 do Código Penal retrata hipótese de fato típico, mas inculpável.", "D) Pelo Código Penal, aquele que concretiza conduta prevista hipoteticamente como crime, mas que age em obediência à ordem de superior hierárquico que não seja notoriamente ilegal, pratica ação atípica penalmente.", "E) Nas hipóteses de estado de necessidade, o Código Penal prevê que o excesso doloso disposto no parágrafo único do art. 23 do Código Penal torna ilícita conduta originalmente permitida, o que não ocorre com o excesso culposo, que mantém a ação excessiva impunível."], "gabarito": "A", "comentario": "A sintetiza a tipicidade conglobante de Zaffaroni. B erra: há excludentes na Parte Especial e supralegais. C erra: o crime impossível é fato atípico. D erra: a obediência hierárquica afasta a culpabilidade. E erra: o excesso culposo também é punível (art. 23, parágrafo único)."},
+    {"banca": "FCC", "ano": "2013", "cargo": "Técnico Judiciário TRF-3", "tipo": "me", "enunciado": "Não há crime sem", "alternativas": ["A) dolo.", "B) resultado naturalístico.", "C) imprudência.", "D) conduta.", "E) lesão."], "gabarito": "D", "comentario": "A conduta é o elemento indispensável de qualquer fato típico. Há crime sem dolo (culposos), sem resultado naturalístico (formais e de mera conduta), sem imprudência (dolosos) e sem lesão efetiva (crimes de perigo)."},
+    {"banca": "FCC", "ano": "2014", "cargo": "Auditor de Controle Externo TCM-GO", "tipo": "me", "enunciado": "Fernando deu início à execução de um delito material, praticando atos capazes de produzir o resultado lesivo. Todavia, aliou-se à sua ação uma concausa\nI. preexistente, absolutamente independente em relação à conduta do agente que, por si só, produziu o resultado.\nII. concomitante, absolutamente independente em relação à conduta do agente que, por si só, produziu o resultado.\nIII. superveniente, relativamente independente em relação à conduta do agente, situada na mesma linha de desdobramento físico da conduta do agente, concorrendo para a produção do resultado.\nIV. superveniente, relativamente independente em relação à conduta do agente, sem guardar posição de homogeneidade em relação à conduta do agente e que, por si só, produziu o resultado.\nO resultado lesivo NÃO será imputado a Fernando, que responderá apenas pelos atos praticados, nas situações indicadas em", "alternativas": ["A) I, II e IV.", "B) III e IV.", "C) I e III.", "D) I e II.", "E) II, III e IV."], "gabarito": "A", "comentario": "Concausas absolutamente independentes (I e II) sempre rompem o nexo, e a superveniente relativamente independente que por si só produz o resultado (IV) exclui a imputação (art. 13, § 1º). Já a III está no desdobramento natural da conduta e não rompe o nexo."},
+    {"banca": "FCC", "ano": "2011", "cargo": "Procurador TCE-SP", "tipo": "me", "enunciado": "Para a doutrina finalista, o dolo integra a", "alternativas": ["A) culpabilidade.", "B) tipicidade.", "C) ilicitude.", "D) antijuridicidade.", "E) punibilidade."], "gabarito": "B", "comentario": "O finalismo levou dolo e culpa para a conduta, que é elemento do fato típico. Integrar a culpabilidade era a visão causalista."},
+    {"banca": "VUNESP", "ano": "2018", "cargo": "Administrador Judiciário TJ-SP", "tipo": "me", "enunciado": "A doutrina dominante define tipicidade como", "alternativas": ["A) a adequação de um ato praticado pelo agente com as características que o enquadram à norma descrita na lei penal como crime.", "B) um juízo de valor negativo ou desvalor, indicando que a ação humana foi contrária às exigências do Direito.", "C) a voluntária omissão de diligência em calcular as consequências possíveis e previsíveis do próprio fato.", "D) um juízo de reprovação pessoal que recai sobre o autor do crime, que opta em praticar atos ou omissões de forma contrária ao Direito.", "E) uma ação delitiva de maneira consciente e voluntária."], "gabarito": "A", "comentario": "Tipicidade (formal) é a adequação da conduta ao modelo legal. B descreve a ilicitude, C se aproxima da definição de culpa, D descreve a culpabilidade e E lembra o conceito de dolo."},
+    {"banca": "VUNESP", "ano": "2017", "cargo": "Advogado CRBio-1 (adaptada)", "tipo": "ce", "enunciado": "De acordo com o Código Penal Brasileiro, responde penalmente, a título de omissão, aquele que deixa de agir para evitar o resultado quando, por lei ou convenção social, tenha obrigação de cuidado, proteção ou vigilância.", "alternativas": [], "gabarito": "E", "comentario": "O art. 13, § 2º, a, exige obrigação imposta por lei; 'convenção social' não é fonte do dever de agir. Além disso, a lei exige que o omitente pudesse agir."},
+    {"banca": "VUNESP", "ano": "2014", "cargo": "Inspetor PC-CE", "tipo": "me", "enunciado": "O indivíduo “B” descobre que a companhia aérea “X” é a que esteve envolvida no maior número de acidentes aéreos nos últimos anos. O indivíduo “B” então compra, regularmente, uma passagem aérea desta companhia e presenteia seu pai com esta passagem, pois tem interesse que ele morra para receber sua herança. O pai recebe a passagem e durante o respectivo vôo ocorre um acidente aéreo que ocasiona sua morte. Diante dessas circunstâncias, é correto afirmar que", "alternativas": ["A) o indivíduo “B” será responsabilizado pelo crime de homicídio doloso se for demonstrado que o piloto do avião em que seu pai se encontrava agiu com culpa no acidente que o vitimou.", "B) o indivíduo “B” será responsabilizado pelo crime de homicídio culposo, tendo em vista que sem a sua ação o resultado não teria ocorrido.", "C) o indivíduo “B” será responsabilizado pelo crime de homicídio doloso, tendo em vista que sem a sua ação o resultado não teria ocorrido.", "D) o indivíduo “B” será responsabilizado pelo crime de homicídio culposo se for demonstrado que o piloto do avião em que seu pai se encontrava agiu com culpa no acidente que o vitimou.", "E) o indivíduo “B” não praticou e não poderá ser responsabilizado pelo crime de homicídio."], "gabarito": "E", "comentario": "Comprar uma passagem regular cria, no máximo, um risco permitido; a vontade de que o pai morra não basta para imputar o resultado. Pela imputação objetiva (e pela ausência de domínio sobre o acidente), B não responde por homicídio, haja ou não culpa do piloto."},
+    {"banca": "VUNESP", "ano": "2014", "cargo": "Inspetor PC-CE", "tipo": "me", "enunciado": "Nos termos do Código Penal considera-se causa do crime", "alternativas": ["A) a ação ou omissão praticada pelo autor, independentemente de qualquer causa superveniente.", "B) a ação ou omissão sem a qual o resultado não teria ocorrido.", "C) a ação ou omissão praticada pelo autor, independentemente da sua relação com o resultado.", "D) exclusivamente a ação ou omissão que mais contribui para o resultado.", "E) exclusivamente a ação ou omissão que mais se relaciona com a intenção do autor."], "gabarito": "B", "comentario": "É a literalidade do art. 13, caput (equivalência dos antecedentes). A ignora o § 1º, C desconsidera o próprio vínculo causal, e D e E inventam critérios de causa preponderante que o CP não adota."}
+  ],
+  "lei": []
+}

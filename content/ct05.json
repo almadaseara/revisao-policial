@@ -1,0 +1,687 @@
+{
+  "id": "ct05",
+  "titulo": "Balancete, balanço patrimonial, DRE e normas brasileiras de contabilidade",
+  "resumo": [
+    {
+      "titulo": "A. Balancete de verificação",
+      "texto": [
+        "O balancete de verificação relaciona todas as contas de um período com seus saldos devedores ou credores. Ele é o ponto de partida para elaborar as demonstrações, porque reúne ativo, passivo, patrimônio líquido, receitas e despesas em uma única lista.",
+        "Em cada conta, o saldo é devedor quando predomina o débito e credor quando predomina o crédito. Contas redutoras têm natureza oposta à da conta a que se referem: depreciação acumulada, por exemplo, é credora."
+      ],
+      "itens": [
+        "O balancete reúne saldos de [[todas]] as contas do período.",
+        "Depreciação acumulada tem saldo [[credor]].",
+        "Soma dos saldos devedores igual à dos credores indica [[equilíbrio]], não ausência de erro.",
+        "Saldo devedor em conta credora pode indicar [[erro]] ou adiantamento a investigar."
+      ],
+      "exemplo": "Com saldos de caixa de R$ 10.000, clientes de R$ 5.000, estoques de R$ 3.000, imobilizado de R$ 20.000, CMV de R$ 12.000, despesas administrativas de R$ 8.000, juros de R$ 1.000, depreciação acumulada de R$ 2.000 (credor), fornecedores de R$ 4.000, empréstimos de R$ 6.000, capital de R$ 17.000 e receita de R$ 30.000, a soma dos devedores é R$ 59.000, igual à dos credores.",
+      "atencao": "Balancete equilibrado não garante que as contas estejam certas. Ele mostra igualdade de somas, e nada mais."
+    },
+    {
+      "titulo": "B. Balanço patrimonial: estrutura e classificação",
+      "texto": [
+        "O balanço patrimonial mostra, em uma data, o ativo, o passivo e o patrimônio líquido, com a equação A = P + PL. O ativo se divide em circulante e não circulante; o passivo, em circulante e não circulante; e o patrimônio líquido reúne capital, reservas e lucros ou prejuízos acumulados.",
+        "São circulantes os itens que se realizam ou se vencem no curto prazo, em até doze meses ou no ciclo operacional. O que vence depois desse prazo é não circulante. O imobilizado, por ser bem de uso, é não circulante."
+      ],
+      "itens": [
+        "Ativo circulante é realizável no [[curto prazo]], em até 12 meses ou no ciclo operacional.",
+        "A equação fundamental é [[A = P + PL]].",
+        "Depreciação acumulada é [[redutora]] do imobilizado no não circulante.",
+        "Obrigação com vencimento em prazo superior a 12 meses é passivo [[não circulante]]."
+      ],
+      "exemplo": "Ativo: caixa de R$ 10.000, clientes de R$ 5.000, estoques de R$ 3.000 e imobilizado líquido de R$ 18.000. Circulante de R$ 18.000 e não circulante de R$ 18.000, totalizando R$ 36.000.",
+      "atencao": "Imobilizado não é circulante, mesmo quando é utilizado com frequência. A classificação segue o prazo de realização, não o uso."
+    },
+    {
+      "titulo": "C. Demonstração do resultado (DRE)",
+      "texto": [
+        "A DRE, pelo art. 187 da Lei 6.404/76, parte da receita bruta, deduz devoluções e tributos sobre vendas para chegar à receita líquida, subtrai o custo das vendas para chegar ao lucro bruto, e então deduz as despesas operacionais.",
+        "Depois do resultado antes das receitas e despesas financeiras, a DRE apresenta o resultado financeiro, como juros, e chega ao resultado antes do imposto de renda e da contribuição social. O lucro líquido é o resultado final, depois dos tributos sobre o lucro."
+      ],
+      "itens": [
+        "Receita líquida é a receita bruta menos as [[deduções]].",
+        "Lucro bruto é a receita líquida menos o [[CMV]].",
+        "O resultado financeiro vem [[depois]] do resultado antes das receitas e despesas financeiras.",
+        "Juros são [[despesa financeira]], e não compõem o CMV."
+      ],
+      "exemplo": "Receita de R$ 30.000, CMV de R$ 12.000, despesas administrativas de R$ 8.000 e juros de R$ 1.000: lucro bruto de R$ 18.000 e resultado antes do imposto de renda de R$ 9.000.",
+      "atencao": "Juros não entram no CMV nem nas despesas operacionais, e sim no resultado financeiro. Atenção à estrutura: pelo art. 187 da Lei 6.404/76, as despesas financeiras (deduzidas das receitas) figuram entre as despesas operacionais, enquanto o CPC 26 destaca o resultado financeiro; siga a estrutura que o enunciado apresentar (confira)."
+    },
+    {
+      "titulo": "D. Demonstrações obrigatórias (CPC 26)",
+      "texto": [
+        "O CPC 26 prevê, como conjunto completo, o balanço patrimonial, a demonstração do resultado, a demonstração do resultado abrangente, a demonstração das mutações do patrimônio líquido, a demonstração dos fluxos de caixa e as notas explicativas.",
+        "No Brasil, a legislação societária exige a DRE como demonstração **separada** (CPC 26, R1, item 10B), e a DRA vem em seguida, como demonstração própria, partindo do lucro líquido; o quadro único previsto na norma internacional não vale para a DRE brasileira. A demonstração do valor adicionado (CPC 09) é exigida das companhias abertas, pela legislação e pela CVM, e não de todas as entidades."
+      ],
+      "itens": [
+        "O conjunto completo inclui balanço, DRE, DRA, DMPL, DFC e notas.",
+        "A DRE é apresentada como demonstração [[separada]]; a DRA é outra demonstração, que parte do lucro líquido.",
+        "A DVA é exigida das [[companhias abertas]], e não de todas as entidades."
+      ],
+      "exemplo": "Uma companhia aberta apresenta o balanço, a DRE, a DMPL, a DFC e a DVA. Uma entidade menor pode dispensar a DVA, se não for companhia aberta.",
+      "atencao": "Não confunda a DRA com a DRE: a DRA inclui os resultados abrangentes, que não passam pela DRE. Confira o enunciado se a banca tratar a DVA como obrigatória para todos. Observação: o CPC 51 (NBC TG 51, 2025, equivalente à IFRS 18) trata de nova forma de apresentação das demonstrações, com vigência a confirmar (confira); esta revisão segue o CPC 26 (R1)."
+    },
+    {
+      "titulo": "E. Normas brasileiras de contabilidade",
+      "texto": [
+        "O Comitê de Pronunciamentos Contábeis (CPC) emite pronunciamentos técnicos baseados nas normas internacionais (IFRS). O Conselho Federal de Contabilidade (CFC) incorpora esses pronunciamentos como NBC TG, normas técnicas de natureza profissional. A CVM normatiza as companhias abertas e costuma exigir a aplicação dos pronunciamentos do CPC.",
+        "A Lei 11.638/2007 e a Lei 11.941/2009 alteraram a Lei 6.404/76 para promover a convergência às normas internacionais. A NBC TG 1000 é a norma das pequenas e médias empresas, não das companhias abertas. A DRE continua obrigatória."
+      ],
+      "itens": [
+        "CPC emite pronunciamentos técnicos baseados nas normas [[IFRS]].",
+        "CFC incorpora pronunciamentos como [[NBC TG]].",
+        "NBC TG 1000 é aplicável às [[pequenas e médias]] empresas.",
+        "A DRE segue obrigatória após as leis de convergência."
+      ],
+      "exemplo": "Uma companhia aberta aplica os pronunciamentos do CPC homologados pela CVM. Uma pequena empresa de capital fechado pode aplicar a NBC TG 1000.",
+      "atencao": "Quem emite o pronunciamento importa: CPC emite, CFC incorpora como NBC TG e a CVM regula as companhias abertas."
+    },
+    {
+      "titulo": "F. Estrutura conceitual e regime de competência",
+      "texto": [
+        "A estrutura conceitual (CPC 00, R2) define os conceitos de ativo, passivo, patrimônio líquido, receita e despesa, e as características qualitativas da informação contábil. Ela orienta a elaboração das normas, mas não é uma norma de mensuração específica.",
+        "As demonstrações contábeis são elaboradas pelo regime de competência, exceto a DFC, que usa o caixa. A DFC classifica os fluxos em operacionais, de investimento e de financiamento, conforme o CPC 03."
+      ],
+      "itens": [
+        "A estrutura conceitual é o [[CPC 00]] (R2).",
+        "As demonstrações são elaboradas pela [[competência]], com exceção da DFC.",
+        "A DFC classifica fluxos em operacionais, de [[investimento]] e de financiamento."
+      ],
+      "exemplo": "A venda a prazo, reconhecida na data da venda, aparece na DRE na data da venda, e não no recebimento.",
+      "atencao": "A DFC é a exceção à regra da competência. A DRE não é elaborada pelo caixa."
+    },
+    {
+      "titulo": "G. Encerramento e apuração do resultado",
+      "texto": [
+        "No encerramento do exercício, as contas de receita e despesa são zeradas, e o resultado líquido é transferido para o patrimônio líquido, em lucros acumulados ou em reservas, conforme a destinação. Lucro não distribuído aumenta o PL.",
+        "Se o lucro é distribuído como dividendo pago, o caixa diminui e o PL volta ao valor do capital e das reservas. A distribuição não é despesa; é destinação do lucro."
+      ],
+      "itens": [
+        "Receitas e despesas são [[zeradas]] no encerramento.",
+        "Lucro não distribuído [[aumenta]] o patrimônio líquido.",
+        "Dividendo pago reduz o [[caixa]] e o PL."
+      ],
+      "exemplo": "Capital de R$ 17.000 e lucro de R$ 9.000 não distribuído: PL de R$ 26.000. Se todo o lucro for pago como dividendo, o PL volta a R$ 17.000.",
+      "atencao": "Distribuição de lucro não é despesa. Ela não passa pela DRE."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Balancete: natureza das contas",
+      "cor": "azul",
+      "linhas": [
+        "Ativo e despesa: saldo [[devedor]]",
+        "Passivo, PL e receita: saldo [[credor]]",
+        "Redutoras (depreciação acumulada): natureza [[oposta]]"
+      ],
+      "caiEmProva": "Identificar a natureza do saldo de uma conta redutora."
+    },
+    {
+      "titulo": "Balanço: ativo",
+      "cor": "verde",
+      "linhas": [
+        "Circulante: realizável em até [[12 meses]] ou no ciclo",
+        "Não circulante: realizável a longo prazo, investimentos, [[imobilizado]] e intangível",
+        "Imobilizado: [[não circulante]], mesmo quando usado com frequência"
+      ],
+      "caiEmProva": "Classificar caixa, clientes, estoques e imobilizado em circulante ou não circulante."
+    },
+    {
+      "titulo": "Balanço: passivo e PL",
+      "cor": "roxo",
+      "linhas": [
+        "Passivo circulante: vence em até [[12 meses]]",
+        "Passivo não circulante: vence depois do [[exercício seguinte]]",
+        "PL: capital, reservas e [[lucros ou prejuízos]] acumulados"
+      ],
+      "caiEmProva": "Classificar um empréstimo com parcela de curto e de longo prazo."
+    },
+    {
+      "titulo": "DRE: ordem de apuração",
+      "cor": "laranja",
+      "linhas": [
+        "Receita bruta - [[deduções]] = receita líquida",
+        "Receita líquida - CMV = [[lucro bruto]]",
+        "Lucro bruto - despesas operacionais = resultado antes das [[financeiras]]"
+      ],
+      "caiEmProva": "Montar a sequência da DRE e identificar o lucro bruto e o lucro antes do IR."
+    },
+    {
+      "titulo": "Demonstrações do CPC 26",
+      "cor": "azul",
+      "linhas": [
+        "Balanço patrimonial e DRE",
+        "DRA, [[DMPL]] e DFC",
+        "Notas explicativas; DVA exigida das [[companhias abertas]]"
+      ],
+      "caiEmProva": "Listar as demonstrações do conjunto completo e identificar quais são obrigatórias apenas para companhias abertas."
+    },
+    {
+      "titulo": "Quem emite o quê",
+      "cor": "vermelho",
+      "linhas": [
+        "CPC: pronunciamentos baseados nas [[IFRS]]",
+        "CFC: [[NBC TG]], normas técnicas de natureza profissional",
+        "CVM: regula as [[companhias abertas]]"
+      ],
+      "caiEmProva": "Associar cada órgão à norma que emite ou aplica."
+    },
+    {
+      "titulo": "Equação e resultado",
+      "cor": "verde",
+      "linhas": [
+        "A = P + PL",
+        "Lucro não distribuído: [[aumenta]] o PL",
+        "Dividendo pago: reduz o [[caixa]] e o PL"
+      ],
+      "caiEmProva": "Calcular o PL após lucro não distribuído e após distribuição integral."
+    },
+    {
+      "titulo": "Encerramento do exercício",
+      "cor": "laranja",
+      "linhas": [
+        "Receitas e despesas: [[zeradas]]",
+        "Lucro líquido: transferido ao PL",
+        "Distribuição de lucro: [[não é despesa]]"
+      ],
+      "caiEmProva": "Identificar o destino do lucro e a diferença entre apuração e distribuição."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Balancete de verificação",
+      "banca": "Cebraspe",
+      "como": "Equilíbrio das somas não prova ausência de erro. A pegadinha é tratar o balancete como prova de registro correto."
+    },
+    {
+      "ponto": "Saldo da depreciação acumulada",
+      "banca": "Cebraspe",
+      "como": "Conta redutora de natureza credora. A banca troca para devedora em afirmativa de gabarito errado."
+    },
+    {
+      "ponto": "Classificação circulante e não circulante",
+      "banca": "Cebraspe",
+      "como": "Critério é o prazo de realização ou vencimento, de até 12 meses ou do ciclo operacional. O imobilizado é não circulante."
+    },
+    {
+      "ponto": "Equação fundamental A = P + PL",
+      "banca": "Cebraspe",
+      "como": "Cobra-se o cálculo de um dos três termos a partir dos outros dois."
+    },
+    {
+      "ponto": "Lucro bruto e lucro antes do IR na DRE",
+      "banca": "Cebraspe",
+      "como": "Juros são despesa financeira, e não CMV nem despesa operacional. Trocar juros de lugar é a pegadinha."
+    },
+    {
+      "ponto": "Ordem da DRE",
+      "banca": "Cebraspe",
+      "como": "O resultado financeiro vem depois do resultado antes das receitas e despesas financeiras. A inversão é item errado."
+    },
+    {
+      "ponto": "Demonstrações do conjunto completo (CPC 26)",
+      "banca": "Cebraspe",
+      "como": "O conjunto inclui balanço, DRE, DRA, DMPL, DFC e notas; a DRE é separada da DRA. A DVA é exigida das companhias abertas, não de todas as entidades."
+    },
+    {
+      "ponto": "CPC, CFC e CVM",
+      "banca": "Cebraspe",
+      "como": "O CPC emite, o CFC incorpora como NBC TG e a CVM regula as companhias abertas. A banca troca os órgãos."
+    },
+    {
+      "ponto": "NBC TG 1000",
+      "banca": "Cebraspe",
+      "como": "Aplicável às pequenas e médias empresas, e não às companhias abertas."
+    },
+    {
+      "ponto": "Estrutura conceitual (CPC 00, R2)",
+      "banca": "Cebraspe",
+      "como": "Define conceitos e características, mas não é norma de mensuração específica."
+    },
+    {
+      "ponto": "DFC e regime de competência",
+      "banca": "Cebraspe",
+      "como": "A DFC é a exceção, pois usa o caixa. A afirmativa 'todas as demonstrações são pelo caixa' é errada."
+    },
+    {
+      "ponto": "Encerramento e distribuição de lucro",
+      "banca": "Cebraspe",
+      "como": "Lucro não distribuído aumenta o PL. Dividendo pago não é despesa e não passa pela DRE."
+    }
+  ],
+  "flash": [
+    {
+      "f": "O balancete reúne quais contas?",
+      "v": "Todas as contas do período, com saldos devedores ou credores."
+    },
+    {
+      "f": "Natureza do saldo de depreciação acumulada?",
+      "v": "Credora, por ser conta redutora do ativo."
+    },
+    {
+      "f": "Soma dos devedores igual à dos credores prova…",
+      "v": "Equilíbrio, mas não ausência de erro."
+    },
+    {
+      "f": "Saldo devedor em conta de passivo pode indicar…",
+      "v": "Erro de lançamento ou adiantamento a investigar."
+    },
+    {
+      "f": "Equação fundamental da contabilidade?",
+      "v": "A = P + PL."
+    },
+    {
+      "f": "Ativo circulante é o que se realiza…",
+      "v": "Em até 12 meses ou no ciclo operacional."
+    },
+    {
+      "f": "Passivo circulante é o que vence…",
+      "v": "Em até 12 meses ou no ciclo operacional."
+    },
+    {
+      "f": "Imobilizado é circulante ou não circulante?",
+      "v": "Não circulante, por ser bem de uso."
+    },
+    {
+      "f": "Depreciação acumulada aparece em qual grupo?",
+      "v": "Redutora do imobilizado, no ativo não circulante."
+    },
+    {
+      "f": "Patrimônio líquido reúne…",
+      "v": "Capital, reservas e lucros ou prejuízos acumulados."
+    },
+    {
+      "f": "Primeiro item da DRE após a receita bruta?",
+      "v": "As deduções, como devoluções e tributos sobre vendas."
+    },
+    {
+      "f": "Lucro bruto é…",
+      "v": "Receita líquida menos o CMV."
+    },
+    {
+      "f": "Juros em que parte da DRE?",
+      "v": "No resultado financeiro, nunca no CMV."
+    },
+    {
+      "f": "O resultado financeiro vem antes ou depois do resultado operacional?",
+      "v": "Depois, após o resultado antes das receitas e despesas financeiras."
+    },
+    {
+      "f": "Demonstrações do conjunto completo do CPC 26 incluem…",
+      "v": "Balanço, DRE, DRA, DMPL, DFC e notas explicativas."
+    },
+    {
+      "f": "No Brasil, como a DRE e a DRA são apresentadas (CPC 26)?",
+      "v": "A DRE é demonstração separada (exigência da lei societária), e a DRA vem em seguida, partindo do lucro líquido."
+    },
+    {
+      "f": "DVA é exigida de…",
+      "v": "Companhias abertas, e não de todas as entidades."
+    },
+    {
+      "f": "CPC emite…",
+      "v": "Pronunciamentos técnicos baseados nas normas IFRS."
+    },
+    {
+      "f": "CFC incorpora pronunciamentos como…",
+      "v": "NBC TG, normas técnicas de natureza profissional."
+    },
+    {
+      "f": "CVM regula…",
+      "v": "As companhias abertas."
+    },
+    {
+      "f": "NBC TG 1000 se aplica a…",
+      "v": "Pequenas e médias empresas."
+    },
+    {
+      "f": "Estrutura conceitual é o…",
+      "v": "CPC 00 (R2)."
+    },
+    {
+      "f": "Demonstração que é exceção ao regime de competência?",
+      "v": "A DFC, que usa o caixa."
+    },
+    {
+      "f": "A DFC classifica fluxos em quais grupos?",
+      "v": "Operacionais, de investimento e de financiamento."
+    },
+    {
+      "f": "No encerramento, receitas e despesas são…",
+      "v": "Zeradas, e o resultado vai ao PL."
+    },
+    {
+      "f": "Lucro não distribuído…",
+      "v": "Aumenta o patrimônio líquido."
+    },
+    {
+      "f": "Dividendo pago reduz…",
+      "v": "O caixa e o PL, e não é despesa."
+    },
+    {
+      "f": "Capital de R$ 17.000 e lucro de R$ 9.000 não distribuído: PL?",
+      "v": "R$ 26.000."
+    },
+    {
+      "f": "Ativo de R$ 36.000 com passivo de R$ 10.000: PL?",
+      "v": "R$ 26.000."
+    },
+    {
+      "f": "Lei 11.638/2007 promoveu…",
+      "v": "A convergência da Lei 6.404/76 às normas internacionais."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o balancete de verificação. I. Um balancete com soma de débitos igual à soma de créditos confirma que não houve erro de registro. II. O balancete reúne saldos devedores e credores de ativo, passivo, patrimônio líquido, receitas e despesas. III. A depreciação acumulada tem saldo devedor. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e II.",
+        "E) Apenas II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Só o item II está certo. O item I está errado, pois o equilíbrio não prova ausência de erro. O item III está errado, porque a depreciação acumulada é conta redutora de natureza credora."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um balancete apresenta os seguintes saldos: caixa de R$ 10.000, clientes de R$ 5.000, estoques de R$ 3.000, imobilizado de R$ 20.000, CMV de R$ 12.000, despesas administrativas de R$ 8.000 e juros de R$ 1.000 (devedores); depreciação acumulada de R$ 2.000, fornecedores de R$ 4.000, empréstimos de R$ 6.000, capital de R$ 17.000 e receita de R$ 30.000 (credores). Assinale a opção que indica a soma dos saldos devedores.",
+      "alternativas": [
+        "A) R$ 67.000.",
+        "B) R$ 36.000.",
+        "C) R$ 59.000.",
+        "D) R$ 26.000.",
+        "E) R$ 10.000."
+      ],
+      "gabarito": "C",
+      "comentario": "A soma dos devedores é 10.000 + 5.000 + 3.000 + 20.000 + 12.000 + 8.000 + 1.000 = R$ 59.000, igual à soma dos credores."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um balanço apresenta caixa de R$ 10.000, clientes de R$ 5.000, estoques de R$ 3.000 e imobilizado de R$ 20.000, com depreciação acumulada de R$ 2.000. Assinale a opção que indica o ativo total.",
+      "alternativas": [
+        "A) R$ 40.000.",
+        "B) R$ 38.000.",
+        "C) R$ 59.000.",
+        "D) R$ 26.000.",
+        "E) R$ 36.000."
+      ],
+      "gabarito": "E",
+      "comentario": "O ativo é 10.000 + 5.000 + 3.000 + (20.000 - 2.000) = R$ 36.000, pois a depreciação acumulada reduz o imobilizado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com o capital de R$ 17.000 e o lucro de R$ 9.000 não distribuído, assinale a opção que indica o patrimônio líquido do balanço.",
+      "alternativas": [
+        "A) R$ 26.000.",
+        "B) R$ 17.000.",
+        "C) R$ 9.000.",
+        "D) R$ 36.000.",
+        "E) R$ 10.000."
+      ],
+      "gabarito": "A",
+      "comentario": "O PL é o capital de R$ 17.000 somado ao lucro não distribuído de R$ 9.000, totalizando R$ 26.000."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com receita de R$ 30.000, CMV de R$ 12.000, despesas administrativas de R$ 8.000 e juros de R$ 1.000, assinale a opção que indica, respectivamente, o lucro bruto e o resultado antes do imposto de renda.",
+      "alternativas": [
+        "A) R$ 18.000 e R$ 10.000.",
+        "B) R$ 22.000 e R$ 9.000.",
+        "C) R$ 18.000 e R$ 8.000.",
+        "D) R$ 18.000 e R$ 9.000.",
+        "E) R$ 30.000 e R$ 9.000."
+      ],
+      "gabarito": "D",
+      "comentario": "Lucro bruto = 30.000 - 12.000 = R$ 18.000. Resultado antes do IR = 18.000 - 8.000 - 1.000 = R$ 9.000, com os juros como despesa financeira."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a estrutura da DRE. I. A receita líquida é a receita bruta menos as deduções, como devoluções e tributos sobre vendas. II. O resultado financeiro é apurado antes do resultado operacional. III. Juros são despesa financeira, e não compõem o CMV. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e II.",
+        "E) Apenas I e III."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e III estão certos. O item II está errado: o resultado financeiro vem depois do resultado antes das receitas e despesas financeiras."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a classificação no balanço patrimonial. I. Ativo circulante é o que se realiza em até 12 meses ou no ciclo operacional. II. Passivo circulante é o que vence em até 12 meses ou no ciclo operacional. III. O imobilizado é classificado como circulante por ser bem de uso. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II.",
+        "B) Apenas III.",
+        "C) Apenas I e III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e II estão certos. O item III está errado: o imobilizado é não circulante, independentemente do uso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à depreciação acumulada no balanço patrimonial.",
+      "alternativas": [
+        "A) É ativo circulante, porque representa valores a receber.",
+        "B) É passivo circulante, porque representa obrigação com o fisco.",
+        "C) É conta redutora do ativo imobilizado, no grupo do não circulante.",
+        "D) É reserva do patrimônio líquido.",
+        "E) É receita financeira acumulada."
+      ],
+      "gabarito": "C",
+      "comentario": "A depreciação acumulada reduz o valor do imobilizado e é apresentada no não circulante, junto do bem a que se refere."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre os órgãos que tratam de normas contábeis no Brasil. I. O CPC emite pronunciamentos técnicos baseados nas normas internacionais. II. O CFC incorpora os pronunciamentos como NBC TG. III. A CVM emite as normas de contabilidade para todas as entidades, substituindo o CFC. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e II.",
+        "E) I, II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e II estão certos. O item III está errado: a CVM regula as companhias abertas, e não substitui o CFC para todas as entidades."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a legislação contábil brasileira. I. A Lei 11.638/2007 promoveu a convergência da Lei 6.404/76 às normas internacionais. II. A NBC TG 1000 é aplicável às pequenas e médias empresas. III. A Lei 11.941/2009 revogou a obrigatoriedade da DRE. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e III.",
+        "E) Apenas I e II."
+      ],
+      "gabarito": "E",
+      "comentario": "Os itens I e II estão certos. O item III está errado: a DRE continua obrigatória, e a Lei 11.941/2009 não a revogou."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre as demonstrações do conjunto completo pelo CPC 26. I. O conjunto inclui balanço, DRE, DRA, DMPL, DFC e notas explicativas. II. A legislação societária brasileira admite substituir a DRE e a DRA por um quadro único, sem DRE separada. III. A DVA é exigida de todas as entidades, sem exceção. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "Só o item I está certo (conjunto completo do CPC 26). O item II está errado: no Brasil, a DRE é exigida como demonstração separada (CPC 26, item 10B). O item III está errado: a DVA é exigida das companhias abertas, e não de todas as entidades."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um empréstimo de R$ 6.000 tem parcela que vence em até 12 meses e parcela que vence em três anos. Julgue os itens. I. A parcela que vence em até 12 meses é passivo circulante. II. A parcela que vence em três anos é passivo não circulante. III. A parcela que vence em três anos integra o passivo circulante. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I e II.",
+        "B) Apenas III.",
+        "C) Apenas I e III.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "Os itens I e II estão certos, pelo prazo de vencimento. O item III está errado: a parcela com vencimento além de 12 meses é passivo não circulante."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um balancete apresenta saldo devedor de R$ 500 em uma conta de fornecedores, que é conta de natureza credora. Assinale a opção correta.",
+      "alternativas": [
+        "A) Trata-se de situação normal, sem necessidade de análise.",
+        "B) Pode indicar erro de lançamento ou adiantamento a fornecedor, a ser investigado.",
+        "C) Indica redução automática do patrimônio líquido.",
+        "D) Indica receita não reconhecida.",
+        "E) Indica aumento do caixa."
+      ],
+      "gabarito": "B",
+      "comentario": "Saldo devedor em conta de natureza credora é anomalia que precisa de investigação, podendo ser erro de registro ou adiantamento concedido ao fornecedor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um balancete apresenta soma de saldos devedores de R$ 61.000 e soma de saldos credores de R$ 59.000. Assinale a opção correta.",
+      "alternativas": [
+        "A) O balancete está correto, pois a diferença é normal.",
+        "B) A diferença indica erro de registro, como lançamento a débito sem o crédito correspondente, que deve ser investigado.",
+        "C) A diferença indica lucro de R$ 2.000.",
+        "D) A diferença indica que a depreciação foi lançada a débito.",
+        "E) A diferença indica aumento de R$ 2.000 no caixa."
+      ],
+      "gabarito": "B",
+      "comentario": "Balancete com somas diferentes indica erro de partida dobrada, que deve ser localizado. A diferença não representa lucro nem aumento de caixa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma companhia tem capital de R$ 17.000 e lucro de R$ 9.000 no exercício. Se todo o lucro for distribuído como dividendos pagos, assinale a opção que indica o patrimônio líquido ao final.",
+      "alternativas": [
+        "A) R$ 26.000.",
+        "B) R$ 9.000.",
+        "C) R$ 17.000.",
+        "D) R$ 8.000.",
+        "E) R$ 36.000."
+      ],
+      "gabarito": "C",
+      "comentario": "Com distribuição integral do lucro, o PL volta ao capital de R$ 17.000. A distribuição de dividendos reduz o caixa e o PL, mas não é despesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com os dados de caixa de R$ 10.000, clientes de R$ 5.000, estoques de R$ 3.000 e imobilizado líquido de R$ 18.000, assinale a opção que indica o ativo circulante e o não circulante.",
+      "alternativas": [
+        "A) Circulante de R$ 18.000 e não circulante de R$ 18.000.",
+        "B) Circulante de R$ 15.000 e não circulante de R$ 21.000.",
+        "C) Circulante de R$ 20.000 e não circulante de R$ 16.000.",
+        "D) Circulante de R$ 10.000 e não circulante de R$ 26.000.",
+        "E) Circulante de R$ 36.000 e não circulante de zero."
+      ],
+      "gabarito": "A",
+      "comentario": "O circulante é caixa, clientes e estoques: 10.000 + 5.000 + 3.000 = R$ 18.000. O imobilizado líquido, de R$ 18.000, é não circulante."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre as normas contábeis. I. O CPC 00 (R2) trata da estrutura conceitual para elaboração das demonstrações. II. A NBC TG 1000 é obrigatória para todas as companhias abertas. III. Para companhias abertas, a CVM costuma exigir a aplicação dos pronunciamentos do CPC homologados. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas II.",
+        "C) Apenas III.",
+        "D) Apenas I e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "Os itens I e III estão certos. O item II está errado: a NBC TG 1000 é destinada às pequenas e médias empresas, e não às companhias abertas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma empresa tem receita bruta de R$ 40.000, devoluções de R$ 2.000, tributos sobre vendas de R$ 4.000 (10% da receita bruta, alíquota hipotética) e CMV de R$ 20.000. Assinale a opção que indica o lucro bruto.",
+      "alternativas": [
+        "A) R$ 18.000.",
+        "B) R$ 20.000.",
+        "C) R$ 11.000.",
+        "D) R$ 13.000.",
+        "E) R$ 14.000."
+      ],
+      "gabarito": "E",
+      "comentario": "A receita líquida é 40.000 - 2.000 - 4.000 = R$ 34.000. O lucro bruto é 34.000 - 20.000 = R$ 14.000."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o passivo. I. Dividendos a pagar são passivo circulante quando devidos em até 12 meses. II. Adiantamentos de clientes são passivo. III. A receita diferida é ativo. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas I e II.",
+        "C) Apenas III.",
+        "D) I, II e III.",
+        "E) Apenas II e III."
+      ],
+      "gabarito": "B",
+      "comentario": "Os itens I e II estão certos. O item III está errado: a receita diferida, ou recebida antecipadamente, é passivo, pois representa obrigação de entregar o bem ou serviço."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta quanto à demonstração dos fluxos de caixa (DFC) pelo CPC 03.",
+      "alternativas": [
+        "A) A DFC é exigida apenas para instituições financeiras.",
+        "B) A DFC substitui o balanço patrimonial.",
+        "C) A DFC evidencia as entradas e saídas de caixa classificadas em operacionais, de investimento e de financiamento.",
+        "D) A DFC mostra apenas o lucro líquido do período.",
+        "E) A DFC é elaborada pelo regime de competência."
+      ],
+      "gabarito": "C",
+      "comentario": "A DFC classifica os fluxos em operacionais, de investimento e de financiamento. Ela é elaborada pelo caixa, que é a exceção ao regime de competência."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre competência e patrimônio líquido. I. Pelo regime de competência, a despesa de juros é reconhecida no período a que se refere. II. Lucro não distribuído aumenta o patrimônio líquido. III. Dividendo pago é despesa do exercício e passa pela DRE. Assinale a opção correta.",
+      "alternativas": [
+        "A) Apenas I.",
+        "B) Apenas III.",
+        "C) Apenas I e II.",
+        "D) Apenas II e III.",
+        "E) I, II e III."
+      ],
+      "gabarito": "C",
+      "comentario": "Os itens I e II estão certos. O item III está errado: dividendo é destinação do lucro, não despesa, e não passa pela DRE."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Com receita de R$ 30.000 e lucro bruto de R$ 18.000, assinale a opção que indica a margem bruta, em relação à receita.",
+      "alternativas": [
+        "A) 40%.",
+        "B) 60%.",
+        "C) 45%.",
+        "D) 30%.",
+        "E) 50%."
+      ],
+      "gabarito": "B",
+      "comentario": "A margem bruta é 18.000 / 30.000 = 60%. Ela compara o lucro bruto com a receita, sem considerar despesas operacionais."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

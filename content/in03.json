@@ -1,0 +1,764 @@
+{
+  "id": "in03",
+  "titulo": "Excel: fórmulas, funções e gráficos",
+  "resumo": [
+    {
+      "titulo": "A. Conceitos básicos e entrada de fórmulas",
+      "texto": [
+        "Uma **fórmula** começa sempre com o sinal de igual (=). Ela pode conter valores, referências a células, operadores (+, -, *, /, ^, &) e **funções**. A barra de fórmulas mostra o conteúdo da célula ativa, e é nela que se confere a fórmula.",
+        "Uma célula é identificada pela coluna e pela linha, como **A1**. Um **intervalo** é um bloco de células, como **C2:C6**. Para que as funções funcionem, o separador de argumentos no Excel em português (Brasil) é o **ponto e vírgula**, como em =SE(A1>5;\"sim\";\"não\"). O **dois-pontos** indica intervalo: =SOMA(C2:C6)."
+      ],
+      "lei": "",
+      "itens": [
+        "Toda fórmula começa com o sinal de [[=]].",
+        "O intervalo C2:C6 vai da célula [[C2]] até a [[C6]].",
+        "Separador de argumentos em pt-BR: [[ponto e vírgula]].",
+        "Texto digitado sem aspas em uma fórmula gera erro de [[nome]]."
+      ],
+      "exemplo": "Na célula D7, a fórmula =SOMA(D2:D6) soma os valores de D2 até D6, enquanto =SOMA(D2;D6) soma apenas D2 e D6. Se a planilha for em inglês, o separador muda, por isso o candidato precisa reconhecer o padrão em português.",
+      "juris": [],
+      "atencao": "Nunca use vírgula como separador em fórmula no Excel em português. A vírgula é separador decimal, e o erro de sintaxe é a pegadinha típica."
+    },
+    {
+      "titulo": "B. Referências relativas, absolutas e mistas",
+      "texto": [
+        "Uma **referência relativa** (A1) muda ao ser copiada ou arrastada: se a fórmula desce uma linha, a referência também desce. Uma **referência absoluta** ($A$1) fica fixa em qualquer cópia. Uma **referência mista** fixa só a coluna ($A1) ou só a linha (A$1).",
+        "A tecla **F4**, com o cursor sobre a referência na barra de fórmulas, alterna entre os tipos: A1, $A$1, A$1 e $A1. Isso é útil quando uma taxa ou um valor fixo deve permanecer constante em uma tabela inteira."
+      ],
+      "lei": "",
+      "itens": [
+        "Referência relativa: A1; muda ao [[copiar]].",
+        "Referência absoluta: [[$A$1]], fixa linha e coluna.",
+        "Referência mista: $A1 fixa a [[coluna]]; A$1 fixa a [[linha]].",
+        "A tecla [[F4]] alterna os tipos de referência."
+      ],
+      "exemplo": "Na célula D2, a fórmula =C2*$E$1 usa a taxa fixa em E1. Copiada para D3, ela vira =C3*$E$1: o C muda, o $E$1 permanece.",
+      "juris": [],
+      "atencao": "Sem o cifrão, a referência à taxa muda a cada linha e a fórmula retorna resultados errados. Essa é a pegadinha mais cobrada sobre referências."
+    },
+    {
+      "titulo": "C. Funções estatísticas básicas",
+      "texto": [
+        "**SOMA** soma valores numéricos de um intervalo. **MÉDIA** calcula a média aritmética. **MÁXIMO** e **MÍNIMO** retornam o maior e o menor valor. Essas funções ignoram células vazias e texto dentro do intervalo.",
+        "Para contar células, use **CONT.NÚM**, que conta apenas números; **CONT.VALORES**, que conta células não vazias; e **CONTAR.VAZIO**, que conta células vazias. **ARRED(número; núm_dígitos)** arredonda para a quantidade de casas indicada."
+      ],
+      "lei": "",
+      "itens": [
+        "SOMA(núm1; núm2; ...) soma [[números]] do intervalo.",
+        "CONT.NÚM conta apenas [[números]]; CONT.VALORES conta células [[não vazias]].",
+        "CONTAR.VAZIO conta células [[vazias]].",
+        "ARRED(núm; núm_dígitos) arredonda para a quantidade de [[casas decimais]]."
+      ],
+      "exemplo": "Com C2:C6 = 1200, 800, 1500, 950 e 2100, =SOMA(C2:C6) retorna 6550 e =MÉDIA(C2:C6) retorna 1310.",
+      "juris": [],
+      "atencao": "CONT.NÚM não conta texto. Se o intervalo tiver valores digitados como texto, a contagem sai menor que o esperado."
+    },
+    {
+      "titulo": "D. Funções lógicas: SE, E, OU e SEERRO",
+      "texto": [
+        "**SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)** devolve um valor conforme a condição. Para mais de duas faixas, use SE dentro de SE, o que se chama aninhamento. **E** e **OU** combinam condições e retornam VERDADEIRO ou FALSO.",
+        "**SEERRO(valor; valor_se_erro)** substitui um erro por um valor escolhido, como 0 ou um texto. Ela é útil para esconder #N/D em tabelas, mas não corrige a causa do erro."
+      ],
+      "lei": "",
+      "itens": [
+        "SE tem três argumentos: teste, valor se verdadeiro e [[valor se falso]].",
+        "E(...) retorna VERDADEIRO apenas se [[todas]] as condições forem verdadeiras.",
+        "OU(...) retorna VERDADEIRO se [[pelo menos uma]] condição for verdadeira.",
+        "SEERRO troca um erro por um [[valor]] escolhido."
+      ],
+      "exemplo": "=SE(B2>=1000;\"Meta\";\"Abaixo\"), com B2 = 1200, retorna Meta. Com B2 = 800, retorna Abaixo.",
+      "juris": [],
+      "atencao": "Ao aninhar SE, a ordem das condições importa. Testar primeiro a faixa menor faz todos os valores caírem na primeira faixa."
+    },
+    {
+      "titulo": "E. Funções condicionais: CONT.SE, SOMASE e MÉDIASE",
+      "texto": [
+        "**CONT.SE(intervalo; critérios)** conta as células que atendem ao critério. **SOMASE(intervalo; critérios; intervalo_soma)** soma os valores de outro intervalo, quando o critério é atendido. **MÉDIASE** calcula a média condicional de forma análoga.",
+        "**CONT.SES** e **SOMASES** aceitam mais de um critério. Na SOMASES, o intervalo da soma vem **primeiro**, e na SOMASE vem por último. Esse é o ponto que mais confunde quem estuda pela primeira vez."
+      ],
+      "lei": "",
+      "itens": [
+        "CONT.SE conta por [[um critério]]; CONT.SES aceita [[vários critérios]].",
+        "SOMASE: intervalo de critérios, critérios e, por último, o intervalo da [[soma]].",
+        "SOMASES: o intervalo da soma vem [[primeiro]].",
+        "Critérios de texto e de número vão entre aspas, como \">=1000\"."
+      ],
+      "exemplo": "=SOMASE(B2:B6;\"Norte\";C2:C6) soma os valores de C2:C6 cuja região em B é Norte: 1200 + 1500 = 2700.",
+      "juris": [],
+      "atencao": "Na SOMASE, o intervalo da soma fica por último. Inverter essa ordem gera resultado errado sem erro aparente."
+    },
+    {
+      "titulo": "F. Pesquisa: PROCV, PROCX, ÍNDICE e CORRESP",
+      "texto": [
+        "**PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo])** procura o valor na **primeira coluna** da matriz e devolve o conteúdo da coluna indicada. Com FALSO no último argumento, a busca é exata. A PROCV só olha para a direita da chave.",
+        "**PROCX(valor_pesquisado; matriz_pesquisada; matriz_retorno; [se_não_encontrado])** é a versão moderna. Ela pode buscar à esquerda e não depende do número de índice. **ÍNDICE** e **CORRESP** são a combinação clássica: CORRESP encontra a posição e ÍNDICE devolve o valor dessa posição."
+      ],
+      "lei": "",
+      "itens": [
+        "PROCV procura apenas na [[primeira coluna]] da matriz.",
+        "FALSO no PROCV indica correspondência [[exata]].",
+        "PROCX pode buscar à [[esquerda]] e tem argumento para valor se não encontrado.",
+        "CORRESP(valor; matriz; 0) devolve a [[posição]] do valor."
+      ],
+      "exemplo": "=PROCV(\"Carla\";A2:C6;3;FALSO) retorna 1500. =PROCX(\"Diego\";A2:A6;C2:C6) retorna 950.",
+      "juris": [],
+      "atencao": "PROCV sem FALSO faz busca aproximada e pode retornar valor errado. A banca cobra esse argumento."
+    },
+    {
+      "titulo": "G. Funções de texto e de data",
+      "texto": [
+        "**ESQUERDA** e **DIREITA** extraem caracteres do início ou do fim de um texto. **EXT.TEXTO** extrai a partir de uma posição. **NÚM.CARACT** conta os caracteres de um texto, incluindo espaços. **CONCAT** une textos de vários intervalos.",
+        "**HOJE()** retorna a data atual e **AGORA()** retorna data e hora. Ambas são funções voláteis, recalculadas a cada alteração da planilha. Use Ctrl+ponto e vírgula para inserir a data atual como valor fixo."
+      ],
+      "lei": "",
+      "itens": [
+        "ESQUERDA extrai do [[início]] do texto.",
+        "NÚM.CARACT conta [[caracteres]], incluindo espaços.",
+        "HOJE() retorna a [[data]] atual; AGORA() retorna data e hora.",
+        "Ctrl+ponto e vírgula insere a data como [[valor fixo]]."
+      ],
+      "exemplo": "=ESQUERDA(\"Relatório\";4) retorna Rela. =NÚM.CARACT(\"Ana\") retorna 3.",
+      "juris": [],
+      "atencao": "HOJE() muda todo dia, enquanto a data inserida por atalho permanece fixa. Confira qual das duas a questão descreve."
+    },
+    {
+      "titulo": "H. Gráficos",
+      "texto": [
+        "Para criar um gráfico, selecione os dados e use **Inserir > Gráficos**. A escolha do tipo depende do que se quer mostrar. **Colunas** e **barras** comparam categorias. **Linhas** mostram evolução no tempo. **Pizza** mostra partes de um todo, com poucas categorias. **Dispersão** relaciona duas variáveis numéricas.",
+        "Os botões ao lado do gráfico permitem alterar **Elementos do Gráfico** (título, legenda, rótulos), **Filtros** e estilo. A guia **Design do Gráfico** traz **Alterar Tipo de Gráfico** e **Alternar Linha/Coluna**."
+      ],
+      "lei": "",
+      "itens": [
+        "Evolução de vendas ao longo de meses: gráfico de [[linhas]].",
+        "Partes de um total com poucas categorias: gráfico de [[pizza]].",
+        "Relação entre duas variáveis numéricas: gráfico de [[dispersão]].",
+        "Alterar o tipo do gráfico: guia [[Design do Gráfico]]."
+      ],
+      "exemplo": "Para mostrar a participação de cada região no faturamento anual, use pizza com poucas regiões. Para comparar o faturamento de cada mês, use colunas.",
+      "juris": [],
+      "atencao": "Gráfico de pizza com muitas categorias fica ilegível. A banca pode oferecer pizza como resposta para evolução no tempo, que é errado."
+    },
+    {
+      "titulo": "I. Erros comuns e atalhos úteis",
+      "texto": [
+        "O Excel exibe mensagens de erro com #. **#DIV/0!** aparece na divisão por zero. **#N/D** indica que um valor não foi encontrado, como em PROCV sem correspondência. **#VALOR!** indica tipo de dado errado. **#REF!** indica referência inválida, como célula excluída. **#NOME?** indica nome de função ou de intervalo não reconhecido, como uma função digitada errada.",
+        "Atalhos úteis: **Alt+=** insere SOMA automática; **F2** edita a célula; **F9** recalcula; **Ctrl+Shift+L** liga e desliga filtros; **Ctrl+acento grave** mostra as fórmulas no lugar dos valores."
+      ],
+      "lei": "",
+      "itens": [
+        "Divisão por zero gera [[#DIV/0!]].",
+        "Valor não encontrado em PROCV gera [[#N/D]].",
+        "Função digitada de forma errada gera [[#NOME?]].",
+        "Alt+= insere a função [[SOMA]] automaticamente."
+      ],
+      "exemplo": "Em =PROCV(\"Zélia\";A2:C6;3;FALSO), se Zélia não existir na lista, o resultado é #N/D. Com =SEERRO(...;0), o resultado vira 0.",
+      "juris": [],
+      "atencao": "Não confunda #N/D com #VALOR!. O primeiro indica busca sem resultado; o segundo indica tipo de dado incompatível."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Tipos de referência",
+      "cor": "azul",
+      "linhas": [
+        "A1: [[relativa]], muda ao copiar",
+        "$A$1: [[absoluta]], fixa linha e coluna",
+        "A$1: fixa a [[linha]]",
+        "$A1: fixa a [[coluna]]",
+        "F4: alterna os [[tipos]] na barra de fórmulas"
+      ],
+      "caiEmProva": "Pedir a taxa fixa em todas as linhas é caso de referência absoluta."
+    },
+    {
+      "titulo": "Contar: qual função usar",
+      "cor": "verde",
+      "linhas": [
+        "CONT.NÚM: conta apenas [[números]]",
+        "CONT.VALORES: conta células [[não vazias]]",
+        "CONTAR.VAZIO: conta células [[vazias]]",
+        "CONT.SE: conta por [[um]] critério",
+        "CONT.SES: conta por [[vários]] critérios"
+      ],
+      "caiEmProva": "CONT.NÚM não conta texto: a questão que pergunta sobre texto costuma errar aqui."
+    },
+    {
+      "titulo": "Somar com condição",
+      "cor": "roxo",
+      "linhas": [
+        "SOMASE: intervalo, critério, [[intervalo da soma]] por último",
+        "SOMASES: intervalo da soma vem [[primeiro]]",
+        "MÉDIASE: média com critério",
+        "Critério com comparação: \">=1000\", entre [[aspas]]"
+      ],
+      "caiEmProva": "A troca de ordem entre SOMASE e SOMASES é a pegadinha clássica."
+    },
+    {
+      "titulo": "Pesquisa: PROCV x PROCX x ÍNDICE",
+      "cor": "vermelho",
+      "linhas": [
+        "PROCV: busca só na [[primeira]] coluna, à direita",
+        "PROCV com FALSO: busca [[exata]]",
+        "PROCX: busca à [[esquerda]] também",
+        "PROCX: quarto argumento é o valor [[se não encontrado]]",
+        "ÍNDICE + CORRESP: devolve valor pela [[posição]]"
+      ],
+      "caiEmProva": "PROCV sem FALSO é aproximado, e isso pode retornar valor errado."
+    },
+    {
+      "titulo": "Funções lógicas",
+      "cor": "laranja",
+      "linhas": [
+        "SE(teste; verdadeiro; [[falso]])",
+        "E: todas as condições [[verdadeiras]]",
+        "OU: pelo menos [[uma]] condição verdadeira",
+        "SEERRO(valor; valor se [[erro]])",
+        "SE aninhado: teste da faixa [[maior]] primeiro"
+      ],
+      "caiEmProva": "Trocar E por OU muda o resultado de forma sutil; confira o conector."
+    },
+    {
+      "titulo": "Tipos de gráfico",
+      "cor": "verde",
+      "linhas": [
+        "Colunas e barras: comparar [[categorias]]",
+        "Linhas: evolução no [[tempo]]",
+        "Pizza: partes de um [[todo]], poucas categorias",
+        "Dispersão: relação entre duas [[variáveis numéricas]]"
+      ],
+      "caiEmProva": "Pizza para evolução mensal está errado: o tipo certo é linhas."
+    },
+    {
+      "titulo": "Erros do Excel",
+      "cor": "vermelho",
+      "linhas": [
+        "#DIV/0!: divisão por [[zero]]",
+        "#N/D: valor [[não encontrado]]",
+        "#VALOR!: tipo de dado [[incompatível]]",
+        "#REF!: referência [[inválida]]",
+        "#NOME?: nome de função [[não reconhecido]]"
+      ],
+      "caiEmProva": "#N/D é busca sem resultado, e não erro de tipo de dado."
+    },
+    {
+      "titulo": "Atalhos úteis",
+      "cor": "azul",
+      "linhas": [
+        "Alt+=: [[SOMA]] automática",
+        "F2: editar a [[célula]]",
+        "F4: alternar [[referência]]",
+        "F9: [[recalcular]]",
+        "Ctrl+Shift+L: ligar e desligar [[filtros]]"
+      ],
+      "caiEmProva": "F4 alterna o tipo de referência; quem recalcula a planilha é a tecla F9."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Separador de argumentos em português: ponto e vírgula",
+      "banca": "Cebraspe",
+      "como": "Apresenta fórmula com vírgula como separador e pede a sintaxe correta. O padrão pt-BR é ponto e vírgula."
+    },
+    {
+      "ponto": "Referência absoluta com cifrão, fixa na cópia",
+      "banca": "Cebraspe",
+      "como": "Pergunta o que muda ao copiar uma fórmula com e sem cifrão. Sem cifrão, a referência é relativa e muda."
+    },
+    {
+      "ponto": "Tecla F4 alterna tipos de referência",
+      "banca": "Cebraspe",
+      "como": "Atribui a F4 a função de recalcular. A F4 alterna o tipo de referência; recalcular é a F9."
+    },
+    {
+      "ponto": "CONT.NÚM não conta texto",
+      "banca": "Cebraspe",
+      "como": "Afirma que CONT.NÚM conta todas as células preenchidas. A função conta apenas números."
+    },
+    {
+      "ponto": "Ordem dos argumentos de SOMASE e SOMASES",
+      "banca": "Cebraspe",
+      "como": "Troca a ordem de SOMASE e SOMASES. Na SOMASE o intervalo da soma vem por último; na SOMASES vem primeiro."
+    },
+    {
+      "ponto": "PROCV procura apenas na primeira coluna da matriz",
+      "banca": "Cebraspe",
+      "como": "Afirma que PROCV procura em qualquer coluna. A chave precisa estar na primeira coluna da matriz."
+    },
+    {
+      "ponto": "FALSO no PROCV para correspondência exata",
+      "banca": "Cebraspe",
+      "como": "Omite o argumento final ou troca por VERDADEIRO e pergunta o resultado. Sem FALSO, a busca é aproximada."
+    },
+    {
+      "ponto": "PROCX busca à esquerda e tem valor se não encontrado",
+      "banca": "Cebraspe",
+      "como": "Compara PROCV e PROCX como se fossem idênticas. A PROCX é mais flexível."
+    },
+    {
+      "ponto": "SE aninhado: ordem das faixas",
+      "banca": "Cebraspe",
+      "como": "Apresenta um SE aninhado com faixas fora de ordem e pergunta o resultado para um valor. A ordem decide a faixa."
+    },
+    {
+      "ponto": "SEERRO substitui erros, mas não corrige a causa",
+      "banca": "Cebraspe",
+      "como": "Afirma que SEERRO elimina a origem do erro. Ela só troca o resultado de erro."
+    },
+    {
+      "ponto": "Tipo de gráfico: linhas para evolução no tempo, pizza para partes de um todo",
+      "banca": "Cebraspe",
+      "como": "Associa pizza à evolução temporal. A forma adequada é o gráfico de linhas."
+    },
+    {
+      "ponto": "Erros: #DIV/0!, #N/D, #VALOR!, #REF! e #NOME?",
+      "banca": "Cebraspe",
+      "como": "Troca o significado de #N/D e #VALOR!. #N/D indica valor não encontrado."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Com que sinal toda fórmula do Excel começa?",
+      "v": "Com o sinal de igual (=)."
+    },
+    {
+      "f": "Qual o separador de argumentos no Excel em português (Brasil)?",
+      "v": "O ponto e vírgula, como em =SOMA(A1;A2)."
+    },
+    {
+      "f": "O que é uma referência relativa?",
+      "v": "Uma referência, como A1, que muda ao ser copiada para outra célula."
+    },
+    {
+      "f": "O que é uma referência absoluta e como ela se escreve?",
+      "v": "Uma referência que fica fixa na cópia, como $A$1."
+    },
+    {
+      "f": "O que é uma referência mista?",
+      "v": "Uma referência que fixa só a linha (A$1) ou só a coluna ($A1)."
+    },
+    {
+      "f": "Qual tecla alterna os tipos de referência na barra de fórmulas?",
+      "v": "F4."
+    },
+    {
+      "f": "Qual a função de SOMA()?",
+      "v": "Somar valores numéricos de um intervalo ou de vários argumentos."
+    },
+    {
+      "f": "Qual a diferença entre CONT.NÚM e CONT.VALORES?",
+      "v": "CONT.NÚM conta apenas números; CONT.VALORES conta células não vazias, incluindo texto."
+    },
+    {
+      "f": "O que faz CONTAR.VAZIO?",
+      "v": "Conta as células vazias de um intervalo."
+    },
+    {
+      "f": "Qual a sintaxe de ARRED?",
+      "v": "ARRED(número; núm_dígitos)."
+    },
+    {
+      "f": "Qual a sintaxe da função SE?",
+      "v": "SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)."
+    },
+    {
+      "f": "Quando E() retorna VERDADEIRO?",
+      "v": "Quando todas as condições forem verdadeiras."
+    },
+    {
+      "f": "Quando OU() retorna VERDADEIRO?",
+      "v": "Quando pelo menos uma condição for verdadeira."
+    },
+    {
+      "f": "Para que serve SEERRO?",
+      "v": "Substituir um erro por um valor escolhido, sem corrigir a causa."
+    },
+    {
+      "f": "Qual a sintaxe de CONT.SE?",
+      "v": "CONT.SE(intervalo; critérios)."
+    },
+    {
+      "f": "Qual a ordem dos argumentos de SOMASE?",
+      "v": "SOMASE(intervalo; critérios; intervalo_soma): o intervalo da soma vem por último."
+    },
+    {
+      "f": "Qual a ordem dos argumentos de SOMASES?",
+      "v": "SOMASES(intervalo_soma; intervalo_critérios1; critérios1; ...): o intervalo da soma vem primeiro."
+    },
+    {
+      "f": "Qual função conta com dois ou mais critérios?",
+      "v": "CONT.SES."
+    },
+    {
+      "f": "Qual a sintaxe do PROCV?",
+      "v": "PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo])."
+    },
+    {
+      "f": "Onde o PROCV procura o valor da chave?",
+      "v": "Na primeira coluna da matriz, e devolve dados das colunas à direita."
+    },
+    {
+      "f": "O que o argumento FALSO no PROCV indica?",
+      "v": "Correspondência exata."
+    },
+    {
+      "f": "Qual a sintaxe de PROCX?",
+      "v": "PROCX(valor_pesquisado; matriz_pesquisada; matriz_retorno; [se_não_encontrado])."
+    },
+    {
+      "f": "Qual a principal vantagem de PROCX sobre PROCV?",
+      "v": "Buscar à esquerda da chave, sem depender de número de índice."
+    },
+    {
+      "f": "Como ÍNDICE e CORRESP se combinam?",
+      "v": "CORRESP encontra a posição do valor e ÍNDICE devolve o conteúdo dessa posição."
+    },
+    {
+      "f": "O que o erro #N/D indica?",
+      "v": "Valor não encontrado, como em busca sem correspondência."
+    },
+    {
+      "f": "O que o erro #DIV/0! indica?",
+      "v": "Divisão por zero."
+    },
+    {
+      "f": "O que o erro #REF! indica?",
+      "v": "Referência inválida, como célula excluída."
+    },
+    {
+      "f": "O que o erro #NOME? indica?",
+      "v": "Nome de função ou de intervalo não reconhecido."
+    },
+    {
+      "f": "Qual gráfico é mais indicado para evolução de vendas ao longo de meses?",
+      "v": "Gráfico de linhas."
+    },
+    {
+      "f": "Qual gráfico é indicado para partes de um todo com poucas categorias?",
+      "v": "Gráfico de pizza."
+    },
+    {
+      "f": "Qual gráfico relaciona duas variáveis numéricas?",
+      "v": "Gráfico de dispersão."
+    },
+    {
+      "f": "Qual atalho insere SOMA automática?",
+      "v": "Alt+=."
+    },
+    {
+      "f": "Qual atalho liga e desliga os filtros de uma tabela?",
+      "v": "Ctrl+Shift+L."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na planilha, A2:A6 contêm os vendedores (Ana, Bruno, Carla, Diego e Elisa), B2:B6 as regiões (Norte, Sul, Norte, Leste e Sul) e C2:C6 os valores (1200, 800, 1500, 950 e 2100). Assinale a opção que apresenta o resultado de =SOMA(C2:C6).",
+      "alternativas": [
+        "A) 6550",
+        "B) 6250",
+        "C) 6650",
+        "D) 5450",
+        "E) 7050"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: 1200 + 800 + 1500 + 950 + 2100 = 6550. B) Errada: soma com erro de conta. C) Errada: erro de adição. D) Errada: subtração de valor. E) Errada: soma com valor inexistente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha (C2:C6 com 1200, 800, 1500, 950 e 2100), assinale a opção que apresenta o resultado de =MÉDIA(C2:C6).",
+      "alternativas": [
+        "A) 1250",
+        "B) 1310",
+        "C) 1310,50",
+        "D) 1380",
+        "E) 1500"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: 6550 / 5 = 1310. A) Errada: não é a média. C) Errada: a média é exata. D) Errada: não corresponde à soma dividida por cinco. E) Errada: é a mediana de outro conjunto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha (B2:B6 com Norte, Sul, Norte, Leste e Sul), assinale a opção que apresenta o resultado de =CONT.SE(B2:B6;\"Sul\").",
+      "alternativas": [
+        "A) 1",
+        "B) 3",
+        "C) 2",
+        "D) 5",
+        "E) 0"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: Sul aparece nas linhas 3 e 6, duas vezes. A) Errada: só conta uma. B) Errada: Sul não aparece três vezes. D) Errada: a planilha tem cinco linhas, mas só duas são Sul. E) Errada: Sul aparece."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha, assinale a opção que apresenta o resultado de =SOMASE(B2:B6;\"Norte\";C2:C6).",
+      "alternativas": [
+        "A) 1200",
+        "B) 2300",
+        "C) 3000",
+        "D) 2700",
+        "E) 4500"
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: as linhas de Norte são Ana (1200) e Carla (1500), e 1200 + 1500 = 2700. A) Errada: só uma linha. B), C) e E) Erradas: não correspondem à soma dos valores das linhas de Norte."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha (C2:C6 com 1200, 800, 1500, 950 e 2100), assinale a opção que apresenta o resultado de =CONT.SE(C2:C6;\">=1000\").",
+      "alternativas": [
+        "A) 2",
+        "B) 1",
+        "C) 4",
+        "D) 5",
+        "E) 3"
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: são 1200, 1500 e 2100. A) Errada: falta um valor. B) Errada: há mais de um. C) Errada: 950 e 800 são menores que mil. D) Errada: só cinco valores e dois são menores que mil."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha, assinale a opção que apresenta o resultado de =PROCV(\"Carla\";A2:C6;3;FALSO).",
+      "alternativas": [
+        "A) 1500",
+        "B) 1200",
+        "C) #N/D",
+        "D) Norte",
+        "E) 950"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: Carla está na linha 4 e a coluna 3 é o valor, 1500. B) Errada: é o valor de Ana. C) Errada: Carla existe na lista. D) Errada: a coluna 2 traz a região, e a coluna 3 é o índice pedido. E) Errada: é o valor de Diego."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o argumento de PROCV.",
+      "alternativas": [
+        "A) O PROCV procura o valor em qualquer coluna da matriz.",
+        "B) O PROCV procura o valor apenas na primeira coluna da matriz, e o índice conta a partir dessa coluna.",
+        "C) O argumento FALSO indica correspondência aproximada.",
+        "D) O índice pode ser zero, e nesse caso retorna a chave.",
+        "E) O PROCV aceita um quinto argumento de matriz de retorno."
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: a chave deve estar na primeira coluna, e o índice 1 é essa coluna. A) Errada: a busca é na primeira coluna. C) Errada: FALSO indica correspondência exata. D) Errada: índice zero gera erro. E) Errada: PROCV não tem esse argumento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha, assinale a opção que apresenta o resultado de =PROCX(\"Diego\";A2:A6;C2:C6).",
+      "alternativas": [
+        "A) 1200",
+        "B) Diego",
+        "C) 950",
+        "D) Leste",
+        "E) #N/D"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: Diego está na linha 5 e o valor de C5 é 950. A) Errada: valor de Ana. B) Errada: PROCX devolve a matriz de retorno, que é a coluna C. D) Errada: região está em B, e não é a matriz de retorno. E) Errada: Diego existe na lista."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha, assinale a opção que apresenta o resultado de =PROCX(\"Zélia\";A2:A6;C2:C6;\"Não encontrado\").",
+      "alternativas": [
+        "A) #N/D",
+        "B) 0",
+        "C) Zélia",
+        "D) Não encontrado",
+        "E) #VALOR!"
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: como Zélia não está na lista, PROCX devolve o texto do quarto argumento. A) Errada: o erro só aparece sem o argumento. B) Errada: 0 não é o argumento usado. C) Errada: a chave não é devolvida. E) Errada: não há erro de tipo de dado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Usando a mesma planilha, assinale a opção que apresenta o resultado de =ÍNDICE(C2:C6;CORRESP(\"Elisa\";A2:A6;0)).",
+      "alternativas": [
+        "A) 800",
+        "B) 2",
+        "C) 5",
+        "D) 1200",
+        "E) 2100"
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: Elisa é o quinto item, então CORRESP devolve 5, e ÍNDICE devolve o quinto valor de C2:C6, que é 2100. A) Errada: valor de Bruno. B) Errada: a posição não é o resultado. C) Errada: é a posição, e não o valor. D) Errada: valor de Ana."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na célula D2 há a fórmula =C2*$E$1, com E1 igual a 0,10. Ao copiar D2 para D3, assinale a opção que indica a fórmula resultante em D3.",
+      "alternativas": [
+        "A) =C3*$E$1",
+        "B) =C2*$E$2",
+        "C) =C3*$E2",
+        "D) =C2*$E$1",
+        "E) =D3*$E$1"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: a referência relativa C2 muda para C3, e a absoluta $E$1 permanece. B) Errada: a absoluta não muda para E2. C) Errada: $E2 não fixa a linha. D) Errada: a relativa deveria mudar. E) Errada: a referência à coluna C não muda para D."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a referência mista que fixa a coluna C e deixa a linha variar ao ser copiada.",
+      "alternativas": [
+        "A) C$2",
+        "B) $C2",
+        "C) $C$2",
+        "D) C2",
+        "E) $2C"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: $C2 fixa a coluna e deixa a linha relativa. A) Errada: fixa a linha, e não a coluna. C) Errada: é absoluta, e fixa a linha também. D) Errada: é relativa. E) Errada: não é referência válida nesse formato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a tecla F4 na barra de fórmulas do Excel.",
+      "alternativas": [
+        "A) Insere a data atual na célula.",
+        "B) Recalcula toda a pasta de trabalho.",
+        "C) Alterna o tipo de referência, entre A1, $A$1, A$1 e $A1.",
+        "D) Exibe as fórmulas em lugar dos valores.",
+        "E) Cria um gráfico com a seleção."
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: F4 alterna os tipos de referência. A) Errada: a data é Ctrl+ponto e vírgula. B) Errada: recalcular é a tecla F9. D) Errada: a exibição de fórmulas é Ctrl+acento grave. E) Errada: gráficos são inseridos pela guia Inserir."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta o resultado de =ARRED(1310/7;2).",
+      "alternativas": [
+        "A) 187",
+        "B) 187,1",
+        "C) 187,15",
+        "D) 187,14",
+        "E) 188"
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: 1310 / 7 = 187,142857..., e ARRED com duas casas retorna 187,14. A) Errada: arredonda sem as casas pedidas. B) Errada: são só uma casa decimal. C) Errada: o arredondamento de 187,142857 é 187,14. E) Errada: arredonda para inteiro, e a questão pede duas casas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Na célula C2 há =SE(B2>=1000;\"Meta\";\"Abaixo\") e o valor de B2 é 1200. Assinale a opção que apresenta o resultado de C2.",
+      "alternativas": [
+        "A) Abaixo",
+        "B) 1200",
+        "C) VERDADEIRO",
+        "D) #VALOR!",
+        "E) Meta"
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: 1200 é maior ou igual a 1000, então SE retorna o valor se verdadeiro, Meta. A) Errada: seria o caso falso. B) Errada: SE não devolve a condição. C) Errada: o resultado é o texto, não o teste. D) Errada: a fórmula é válida."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a fórmula que classifica B2 como Alto se for maior ou igual a 2000, Médio se for maior ou igual a 1000 e Baixo nos demais casos.",
+      "alternativas": [
+        "A) =SE(B2>=2000;\"Alto\";SE(B2>=1000;\"Médio\";\"Baixo\"))",
+        "B) =SE(B2>=1000;\"Médio\";SE(B2>=2000;\"Alto\";\"Baixo\"))",
+        "C) =SE(B2>=2000;\"Alto\";\"Médio\";\"Baixo\")",
+        "D) =SOMA(B2>=2000;\"Alto\";\"Médio\")",
+        "E) =PROCV(B2;\"Alto\";\"Médio\";\"Baixo\")"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: testa a faixa maior primeiro. B) Errada: testa a faixa menor primeiro, e todo valor acima de mil cai em Médio. C) Errada: SE não aceita mais de três argumentos. D) Errada: SOMA não classifica. E) Errada: PROCV não tem essa forma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta o resultado de =SEERRO(PROCV(\"Zélia\";A2:C6;3;FALSO);0), sabendo que Zélia não está na lista.",
+      "alternativas": [
+        "A) #N/D",
+        "B) 0",
+        "C) Zélia",
+        "D) vazio",
+        "E) #VALOR!"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: o PROCV retorna erro, e SEERRO troca por 0. A) Errada: o erro foi substituído. C) Errada: a chave não é devolvida. D) Errada: o resultado é zero, não vazio. E) Errada: o erro original seria #N/D, e foi tratado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que apresenta a função de SOMASES na ordem correta de argumentos.",
+      "alternativas": [
+        "A) SOMASES(intervalo_critérios; critérios; intervalo_soma)",
+        "B) SOMASES(intervalo_soma; intervalo_critérios1; critérios1; ...)",
+        "C) SOMASES(critérios; intervalo_soma; intervalo_critérios)",
+        "D) SOMASES(intervalo_soma; critérios; intervalo_critérios)",
+        "E) SOMASES(intervalo_critérios1; intervalo_soma; critérios1)"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: na SOMASES, o intervalo da soma vem primeiro. A) Errada: é a ordem da SOMASE, que coloca a soma por último. C) Errada: inverte critérios e intervalo. D) Errada: falta o intervalo de critérios antes dos critérios. E) Errada: os argumentos estão na ordem errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um analista precisa mostrar a evolução do faturamento de uma empresa ao longo de 12 meses. Assinale a opção com o tipo de gráfico mais adequado no Excel.",
+      "alternativas": [
+        "A) Pizza, pois mostra a evolução ao longo do tempo.",
+        "B) Dispersão, pois só funciona com categorias de texto.",
+        "C) Rosca, pois mostra partes de um todo em cada mês.",
+        "D) Colunas empilhadas em 3D sem eixo.",
+        "E) Linhas, pois mostra a evolução de uma série no tempo."
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: o gráfico de linhas é o adequado para série temporal. A) Errada: pizza mostra partes de um todo, e não evolução. B) Errada: dispersão relaciona duas variáveis numéricas. C) Errada: rosca é variante de pizza. D) Errada: gráficos 3D sem eixo prejudicam a leitura."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica onde, no Excel, se adiciona o título do eixo e a legenda de um gráfico já criado.",
+      "alternativas": [
+        "A) Botão Elementos do Gráfico, no sinal de mais ao lado do gráfico.",
+        "B) Botão Filtros do Gráfico, com o ícone de funil.",
+        "C) Alterar Tipo de Gráfico, na guia Design do Gráfico.",
+        "D) Mover Gráfico, na guia Página Inicial.",
+        "E) Formatar Células, no menu de contexto da planilha."
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: o botão Elementos do Gráfico concentra título, eixos e legenda. B) Errada: Filtros escolhe séries e categorias. C) Errada: altera o tipo, e não os elementos. D) Errada: move o gráfico de lugar. E) Errada: formata células, não o gráfico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o erro exibido pelo Excel ao dividir um número por zero.",
+      "alternativas": [
+        "A) #VALOR!",
+        "B) #DIV/0!",
+        "C) #N/D",
+        "D) #REF!",
+        "E) #NOME?"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: #DIV/0! indica divisão por zero. A) Errada: indica tipo de dado incompatível. C) Errada: indica valor não encontrado. D) Errada: indica referência inválida. E) Errada: indica nome não reconhecido."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica corretamente a diferença entre os resultados de =CONT.NÚM e =CONT.VALORES em um intervalo que contém os números 5 e 8, o texto Ana e uma célula vazia.",
+      "alternativas": [
+        "A) CONT.NÚM retorna 3, e CONT.VALORES retorna 2.",
+        "B) CONT.NÚM retorna 2, e CONT.VALORES retorna 3.",
+        "C) Ambas retornam 2.",
+        "D) Ambas retornam 3.",
+        "E) CONT.NÚM retorna 4, e CONT.VALORES retorna 3."
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: CONT.NÚM conta 5 e 8, ou seja, 2; CONT.VALORES conta 5, 8 e Ana, ou seja, 3, pois a célula vazia não entra. A) Errada: inverte os resultados. C) Errada: CONT.VALORES conta o texto. D) Errada: CONT.NÚM não conta texto. E) Errada: a célula vazia não é contada."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

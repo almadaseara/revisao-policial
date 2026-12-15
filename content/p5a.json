@@ -1,0 +1,287 @@
+{
+  "id": "p5a",
+  "titulo": "Culpabilidade: imputabilidade, embriaguez, potencial consciência e exigibilidade",
+  "resumo": [
+    {
+      "titulo": "A. Conceito e lugar da culpabilidade",
+      "texto": [
+        "A **culpabilidade** é o juízo de **reprovabilidade** sobre a conduta do agente, levando em conta suas circunstâncias pessoais. Ela responde a uma pergunta diferente da do fato típico e da ilicitude: não se pergunta se o fato é crime, mas se aquele agente, que praticou um fato típico e ilícito, pode ser responsabilizado criminalmente.",
+        "Por isso a culpabilidade é o elemento que olha para o **agente**, e não para o fato. Alguns autores dizem que ela não integra o crime, mas na sistemática do CP ela é tratada como elemento. Em concursos, a pergunta costuma ser sobre o modelo tripartido: crime é fato típico, ilícito e culpável."
+      ],
+      "lei": "",
+      "itens": [
+        "Culpabilidade é juízo de [[reprovabilidade]] sobre o agente.",
+        "Crime tripartido: fato [[típico]], [[ilícito]] e [[culpável]].",
+        "Culpabilidade analisa o [[agente]], e não o fato.",
+        "Culpabilidade é pressuposto da [[pena]] na bipartida."
+      ],
+      "exemplo": "Dois agentes praticam o mesmo fato típico e ilícito. Só o imputável que conhecia a ilicitude e podia agir de outro modo será considerado culpável.",
+      "juris": [],
+      "atencao": "Não confunda a culpabilidade com a culpa. A culpa é espécie de elemento subjetivo, que na teoria finalista está no fato típico, e não na culpabilidade."
+    },
+    {
+      "titulo": "B. Teorias da culpabilidade",
+      "texto": [
+        "A **teoria psicológica** via a culpabilidade como o vínculo psíquico entre o agente e o fato: bastava ser imputável e agir com dolo ou culpa. Essa teoria só faz sentido para quem adota a teoria causalista da conduta, porque o dolo e a culpa ficavam na culpabilidade.",
+        "A **teoria psicológico-normativa** mantém dolo e culpa, mas acrescenta a exigibilidade de conduta diversa e a consciência da ilicitude. A **teoria normativa pura**, adotada pelo finalismo, tira dolo e culpa da culpabilidade e os coloca no fato típico. Para ela, a culpabilidade só tem elementos normativos: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+        "A normativa pura se divide em extremada e limitada. A diferença está no erro sobre as causas de justificação (descriminantes putativas). Para o CP, a doutrina majoritária diz que a adoção é da **teoria limitada**: erro sobre o pressuposto de fato é tratado como erro de tipo permissivo, e erro sobre a existência ou os limites da excludente é tratado como erro de proibição indireto."
+      ],
+      "lei": "",
+      "itens": [
+        "Teoria [[psicológica]]: dolo e culpa ficam na culpabilidade.",
+        "Teoria psicológico-normativa: acrescenta [[exigibilidade]] e consciência da ilicitude.",
+        "Teoria normativa pura: dolo e culpa vão para o [[fato típico]].",
+        "CP: teoria [[limitada]] da culpabilidade, dentro da normativa pura."
+      ],
+      "exemplo": "Um agente acredita que está em legítima defesa, mas não está. Pela teoria limitada, se o erro é sobre um fato que tornaria a ação lícita, trata-se de erro de tipo permissivo.",
+      "juris": [],
+      "atencao": "Teoria extremada e limitada dizem a mesma coisa, mudando apenas o tratamento das descriminantes putativas. Se a banca pedir a diferença, a resposta é essa."
+    },
+    {
+      "titulo": "C. Imputabilidade: conceito e critérios",
+      "texto": [
+        "O CP não define imputabilidade; descreve apenas as hipóteses em que ela não existe. Doutrinariamente, a imputabilidade é a capacidade mental do agente, ao tempo do fato, de entender o caráter ilícito da conduta e de se comportar conforme esse entendimento. Ela compreende a capacidade de **discernimento** e a capacidade de **autodeterminação**.",
+        "Há três sistemas: o **biológico** (basta a doença ou a idade), o **psicológico** (só a análise do caso concreto) e o **biopsicológico**, que mistura os dois, com fator biológico e avaliação concreta. O CP adota o biopsicológico como regra, no art. 26, e o biológico para menores de 18 anos, no art. 27. A imputabilidade é a regra; a inimputabilidade é a exceção e precisa ser provada."
+      ],
+      "lei": "Art. 26 - É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+      "itens": [
+        "Imputabilidade: capacidade de [[discernimento]] e de [[autodeterminação]].",
+        "Sistema biológico: basta a [[doença]] ou a [[idade]].",
+        "Sistema psicológico: só a análise do [[caso concreto]].",
+        "CP: regra [[biopsicológica]], e biológica para menores de 18 anos."
+      ],
+      "exemplo": "Um agente com doença mental grave é inimputável só se, no caso concreto, era inteiramente incapaz de entender a ilicitude ou de se comportar conforme esse entendimento. A doença sozinha não basta.",
+      "juris": [],
+      "atencao": "A imputabilidade deve ser aferida no momento da conduta (art. 4º do CP), e não no momento do resultado. Pegadinha clássica: o jovem que atira na véspera dos 18 anos e a vítima morre depois."
+    },
+    {
+      "titulo": "D. Doença mental, desenvolvimento incompleto e semi-imputabilidade",
+      "texto": [
+        "O art. 26 separa dois casos. Se o agente era **inteiramente incapaz** de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento, é inimputável e isento de pena. Se era **parcialmente incapaz**, é semi-imputável: continua culpável, e a pena pode ser reduzida de um a dois terços.",
+        "Para o inimputável, o juiz profere sentença absolutória imprópria e aplica medida de segurança (internação ou tratamento ambulatorial), por causa da periculosidade. Para o semi-imputável, a lei permite que o juiz substitua a pena por medida de segurança se houver periculosidade concreta, num sistema vicariante. O sonâmbulo, por não ter vontade, não pratica conduta: afasta-se o fato típico, e não a culpabilidade."
+      ],
+      "lei": "Art. 26, parágrafo único - A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+      "itens": [
+        "Inteiramente incapaz: [[inimputável]], isento de pena, com medida de segurança.",
+        "Parcialmente incapaz: [[semi-imputável]], pena reduzida de um a dois terços.",
+        "Sentença absolutória [[imprópria]]: absolve, mas aplica medida de segurança.",
+        "Sonâmbulo: afasta o fato típico, por [[ausência de conduta]]."
+      ],
+      "exemplo": "Um agente com perturbação mental que o torna inteiramente incapaz de entender o caráter ilícito é absolvido impropriamente, com internação. Se for só parcialmente incapaz, responde com pena reduzida.",
+      "juris": [],
+      "atencao": "Cuidado com a banca que troca inimputável por semi-imputável. Inimputável não é condenado; semi-imputável é condenado com pena reduzida ou medida de segurança substitutiva."
+    },
+    {
+      "titulo": "E. Menoridade e momento do fato",
+      "texto": [
+        "O art. 27 é taxativo e puramente biológico: o menor de 18 anos é inimputável, independentemente de seu desenvolvimento psíquico. Ele responde perante o ECA, e não pelo CP. Não há processo penal nesses casos.",
+        "A idade é aferida no momento da conduta. Se o agente tinha 17 anos e 11 meses quando atirou, e a vítima morreu depois de completar 18, o agente continua inimputável. Já no crime permanente, como o sequestro, o tempo do crime se estende por toda a permanência. Se o agente completa 18 anos durante a permanência, ele é imputável, pois continuou praticando a conduta depois da maioridade. A prova da menoridade exige documento hábil, conforme a Súmula 74 do STJ."
+      ],
+      "lei": "",
+      "itens": [
+        "Menor de 18 anos: [[inimputável]] por critério [[biológico]], responde pelo ECA.",
+        "Momento da conduta: 17 anos e 11 meses, morte depois dos 18: continua [[inimputável]].",
+        "Crime permanente: se completa 18 anos durante a permanência, é [[imputável]].",
+        "Prova da menoridade: documento [[hábil]], conforme a Súmula 74 do STJ."
+      ],
+      "exemplo": "Marcelo, com 17 anos, sequestra Juliana. O sequestro dura seis meses e ele completa 18 anos no meio. Marcelo é imputável, porque continuou praticando o crime depois da maioridade.",
+      "juris": [
+        {"t": "STJ, Súmula 74: para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+      ],
+      "atencao": "No crime instantâneo a idade vale no momento do fato. No permanente, vale o período inteiro: qualquer parte da permanência feita após os 18 anos torna o agente imputável."
+    },
+    {
+      "titulo": "F. Emoção, paixão e embriaguez",
+      "texto": [
+        "O art. 28, I, diz que **emoção e paixão não excluem a imputabilidade**. Elas podem, no máximo, atenuar a pena ou gerar um privilégio, como no homicídio cometido sob violenta emoção logo após injusta provocação da vítima.",
+        "A **embriaguez voluntária ou culposa** não exclui a imputabilidade, como regra. O agente responde pelo crime, pois a teoria da *actio libera in causa* (ação livre na causa, ou ALIC) diz que ele era imputável no momento em que decidiu se embriagar. Só a embriaguez **acidental** pode afastar a imputabilidade: se for completa, proveniente de caso fortuito ou força maior, isenta de pena (art. 28, §1º); se for incompleta, reduz a pena de um a dois terços (art. 28, §2º). Em qualquer caso acidental não cabe medida de segurança, porque o agente é sadio."
+      ],
+      "lei": "Art. 28, II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos. § 1º - É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
+      "itens": [
+        "Emoção e paixão: [[não excluem]] a imputabilidade (art. 28, I).",
+        "Embriaguez voluntária ou culposa: [[não exclui]] a imputabilidade, por ação livre na causa (ALIC).",
+        "Embriaguez acidental completa: [[isenta]] de pena (art. 28, §1º).",
+        "Embriaguez acidental incompleta: pena [[reduzida]] de um a dois terços (art. 28, §2º)."
+      ],
+      "exemplo": "José vai a uma festa sem intenção de se embriagar, bebe demais e, embriagado, agride alguém. Ele responde pela agressão, porque a embriaguez culposa não exclui a imputabilidade.",
+      "juris": [],
+      "atencao": "Não é o crime praticado que define a embriaguez como dolosa ou culposa, e sim a vontade de se embriagar. É possível estar em embriaguez culposa e praticar um crime doloso."
+    },
+    {
+      "titulo": "G. Embriaguez preordenada e patológica",
+      "texto": [
+        "A **embriaguez preordenada** é aquela em que o agente se embriaga para praticar o crime. Ela não afeta a imputabilidade e ainda é circunstância agravante (art. 61, II, l, do CP). A pena sobe porque o agente planejou o delito com o estado de embriaguez.",
+        "A **embriaguez patológica** pode excluir a imputabilidade, desde que seja verdadeiramente doentia, e não apenas um hábito. Nesse caso o agente é tratado como doente mental e recebe o mesmo tratamento dispensado a eles. Já a embriaguez habitual, por si, não basta."
+      ],
+      "lei": "",
+      "itens": [
+        "Preordenada: [[imputável]], e agravante, art. 61, II, l.",
+        "Patológica: pode [[excluir]] a imputabilidade, como doença mental.",
+        "Habitual não é, por si, [[patológica]].",
+        "Preordenada é a embriaguez feita para [[praticar o crime]]."
+      ],
+      "exemplo": "Um agente bebe para ter coragem de matar o desafeto. Responde pelo homicídio com a agravante da embriaguez preordenada.",
+      "juris": [],
+      "atencao": "Embriaguez preordenada é agravante; patológica é causa de inimputabilidade. Trocar uma pela outra é o erro mais comum."
+    },
+    {
+      "titulo": "H. Potencial consciência da ilicitude",
+      "texto": [
+        "A **potencial consciência da ilicitude** é a possibilidade, segundo as características do próprio agente, de ele conhecer o caráter ilícito do fato. O parâmetro não é o homem médio, e sim a pessoa do agente. Quem é formado em Direito tem, em tese, maior potencial de conhecer a ilicitude do que quem viveu isolado, com pouca instrução.",
+        "Não se exige conhecimento técnico, ou seja, não é preciso saber exatamente o nome do crime. Basta saber que a conduta é contrária ao Direito. Quando o agente age acreditando que sua conduta é lícita, comete erro de proibição, que o art. 21 do CP trata: o erro inevitável isenta de pena, e o evitável pode diminuí-la."
+      ],
+      "lei": "Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.",
+      "itens": [
+        "Analisa-se a [[pessoa do agente]], e não o homem médio.",
+        "Não se exige conhecimento [[técnico]] do nome do crime.",
+        "Erro sobre a ilicitude inevitável: [[isenta]] de pena (art. 21).",
+        "Erro sobre a ilicitude evitável: pode [[diminuir]] a pena (art. 21)."
+      ],
+      "exemplo": "Homicídio e roubo são de conhecimento geral. Bigamia nem todos conhecem como ilícita. A potencial consciência varia de crime para crime e de pessoa para pessoa.",
+      "juris": [],
+      "atencao": "Não confunda potencial consciência da ilicitude com dolo. O dolo do fato típico é natural; a consciência potencial da ilicitude fica na culpabilidade."
+    },
+    {
+      "titulo": "I. Exigibilidade de conduta diversa e coação",
+      "texto": [
+        "A **exigibilidade de conduta diversa** pergunta se, na situação concreta, era possível exigir do agente outro comportamento, de acordo com o Direito. Se não era, há **inexigibilidade**, que afasta a culpabilidade. Ela fundamenta a coação moral irresistível e a obediência hierárquica.",
+        "A **coação moral irresistível** é a ameaça de mal grave que obriga alguém a praticar o crime. O agente tem vontade, mas viciada, e por isso exclui a culpabilidade, e só o coator responde (art. 22). A **obediência hierárquica** exige ordem de superior não manifestamente ilegal; quem cumpre a ordem é acobertado, e a doutrina prevalecente só aplica a excludente a funcionário público. Já a **coação física irresistível** afasta o fato típico, porque sem controle sobre os próprios movimentos não há conduta."
+      ],
+      "lei": "Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.",
+      "itens": [
+        "Coação moral irresistível: afasta a [[culpabilidade]], e só o coator responde.",
+        "Coação física irresistível: afasta o [[fato típico]], por ausência de conduta.",
+        "Obediência hierárquica: ordem [[não manifestamente ilegal]].",
+        "Obediência hierárquica: prevalece que se aplica a [[funcionário público]]."
+      ],
+      "exemplo": "Alberto ameaça matar o filho de Poliana se ela não furtar um veículo. Poliana comete fato típico e ilícito, mas não é culpável: não se pode exigir outra postura de quem está sob ameaça de morte do filho.",
+      "juris": [],
+      "atencao": "Coação física e moral são opostas: física exclui a conduta (tipicidade); moral exclui a culpabilidade. Vale também para o obediente: ordem manifestamente ilegal não protege, e quem a cumpre responde junto com quem a deu."
+    }
+  ],
+  "mnem": [
+    {"sigla": "ALIC", "significado": "Actio libera in causa (ação livre na causa): o agente responde porque era imputável quando decidiu se embriagar."}
+  ],
+  "quadros": [
+    {"titulo": "Elementos da culpabilidade", "cor": "azul", "linhas": ["Imputabilidade: [[discernimento]] e [[autodeterminação]]", "Potencial consciência da [[ilicitude]]", "Exigibilidade de conduta [[diversa]]", "Culpabilidade: juízo de [[reprovabilidade]]", "Dolo e culpa: ficam no [[fato típico]] (finalismo)"], "caiEmProva": "A teoria normativa pura, adotada pelo finalismo, tem exatamente esses três elementos de culpabilidade."},
+    {"titulo": "Teorias da culpabilidade", "cor": "roxo", "linhas": ["Psicológica: dolo e culpa [[na culpabilidade]]", "Psicológico-normativa: acrescenta [[exigibilidade]]", "Normativa pura: dolo e culpa no [[fato típico]]", "Extremada: erro sobre descriminante é [[erro de proibição]]", "CP: teoria [[limitada]]"], "caiEmProva": "A diferença entre extremada e limitada está só nas descriminantes putativas."},
+    {"titulo": "Sistemas de imputabilidade", "cor": "verde", "linhas": ["Biológico: basta [[doença ou idade]]", "Psicológico: só o [[caso concreto]]", "Biopsicológico: [[regra]] do CP (art. 26)", "Menor de 18: critério [[biológico]] (art. 27)", "Imputabilidade é a [[regra]]; inimputabilidade é exceção"], "caiEmProva": "O CP mistura o biológico para menores e o biopsicológico para doença mental."},
+    {"titulo": "Inimputável x semi-imputável", "cor": "vermelho", "linhas": ["Inteiramente incapaz: [[inimputável]], isento de pena", "Inimputável: sentença [[absolutória imprópria]] com medida de segurança", "Parcialmente incapaz: [[semi-imputável]], pena reduzida de 1/3 a 2/3", "Semi-imputável: sistema [[vicariante]], juiz pode trocar a pena por medida", "Sonâmbulo: afasta o fato [[típico]]"], "caiEmProva": "Inimputável não é condenado; semi-imputável é condenado, com pena reduzida ou medida de segurança substitutiva."},
+    {"titulo": "Embriaguez", "cor": "laranja", "linhas": ["Voluntária ou culposa: [[não exclui]] a imputabilidade (ALIC)", "Acidental completa (fortuita): [[isenta]] de pena", "Acidental incompleta (fortuita): pena [[reduzida]] de 1/3 a 2/3", "Preordenada: [[imputável]] e agravante (art. 61, II, l)", "Patológica: pode [[excluir]] a imputabilidade"], "caiEmProva": "Preordenada e patológica são as duas embriaguezes mais trocadas na prova."},
+    {"titulo": "Coação física x coação moral", "cor": "azul", "linhas": ["Física irresistível: [[sem conduta]], exclui o fato típico", "Moral irresistível: vontade viciada, exclui a [[culpabilidade]]", "Moral irresistível: só o [[coator]] responde (art. 22)", "Física: sem controle dos [[movimentos corporais]]", "Coação moral: ameaça de mal [[grave]]"], "caiEmProva": "A pergunta clássica é se a coação exclui o fato típico ou a culpabilidade, e depende de física ou moral."},
+    {"titulo": "Obediência hierárquica", "cor": "verde", "linhas": ["Ordem [[não manifestamente ilegal]] de superior", "Quem cumpre: acobertado pela [[inexigibilidade]]", "Ordem manifestamente ilegal: quem cumpre responde [[junto]] com quem deu", "Doutrina prevalecente: só para [[funcionário público]]", "Excludente de [[culpabilidade]], não de ilicitude"], "caiEmProva": "Obediência hierárquica é excludente de culpabilidade, e não de ilicitude."},
+    {"titulo": "Erro de proibição e potencial consciência", "cor": "roxo", "linhas": ["Potencial consciência: análise da [[pessoa do agente]]", "Erro de proibição inevitável: [[isenta]] (art. 21)", "Erro de proibição evitável: [[diminui]] de 1/6 a 1/3", "Não se exige saber o [[nome]] do crime", "Homem médio: [[não]] é o parâmetro"], "caiEmProva": "A distinção entre erro inevitável e evitável define se isenta ou apenas diminui a pena."},
+    {"titulo": "Menoridade e crime permanente", "cor": "vermelho", "linhas": ["Momento da [[conduta]] define a idade", "Crime instantâneo: [[17 anos e 11 meses]] no fato é inimputável", "Crime permanente: completa 18 durante a permanência é [[imputável]]", "Prova da menoridade: documento [[hábil]] (Súmula 74 STJ)", "Menor de 18: responde pelo [[ECA]]"], "caiEmProva": "No crime permanente a idade vale para todo o período da permanência, não apenas para o início."}
+  ],
+  "prova": [
+    {"ponto": "Inimputabilidade por doença mental e critério biopsicológico", "banca": "Ambas", "como": "A banca pede o critério adotado pelo CP. A resposta é biopsicológico, que exige doença e incapacidade no caso concreto."},
+    {"ponto": "Menor de 18 anos e critério biológico", "banca": "Ambas", "como": "O art. 27 é taxativo. A pegadinha é dizer que o menor é semi-imputável ou que a análise do desenvolvimento psíquico é necessária."},
+    {"ponto": "Momento da conduta e crime permanente", "banca": "Cebraspe", "como": "Cobra-se se o agente completou 18 anos antes ou depois do fato. No permanente, a idade vale para toda a permanência."},
+    {"ponto": "Semi-imputabilidade e pena reduzida", "banca": "Ambas", "como": "Cobra-se a redução de um a dois terços. A pegadinha é tratar o semi-imputável como inimputável, com absolvição."},
+    {"ponto": "Sentença absolutória imprópria", "banca": "AOCP", "como": "Pede-se a consequência para o inimputável por doença mental: absolvição com aplicação de medida de segurança."},
+    {"ponto": "Emoção e paixão não excluem a imputabilidade", "banca": "Ambas", "como": "Cobra-se o art. 28, I. Emoção e paixão podem atenuar ou gerar privilégio, mas não afastam a imputabilidade."},
+    {"ponto": "Embriaguez voluntária ou culposa e ALIC", "banca": "Cebraspe", "como": "A regra é que a embriaguez voluntária ou culposa não exclui a imputabilidade. A justificativa é a actio libera in causa."},
+    {"ponto": "Embriaguez acidental completa e incompleta", "banca": "AOCP", "como": "A completa e fortuita isenta de pena; a incompleta reduz. A pegadinha é trocar as duas consequências."},
+    {"ponto": "Embriaguez preordenada e patológica", "banca": "Ambas", "como": "A preordenada não exclui a imputabilidade e agrava a pena. A patológica pode excluí-la. Cobra-se a diferença entre elas."},
+    {"ponto": "Potencial consciência e erro de proibição", "banca": "Cebraspe", "como": "A banca testa se o candidato sabe que a análise é da pessoa do agente e que o erro inevitável isenta de pena (art. 21)."},
+    {"ponto": "Inexigibilidade de conduta diversa", "banca": "Ambas", "como": "A coação moral irresistível exclui a culpabilidade, e não o fato típico. Trocar a coação física pela moral é a pegadinha."},
+    {"ponto": "Coação física irresistível e ausência de conduta", "banca": "AOCP", "como": "Cobra-se que a coação física afasta a conduta, e por isso exclui o fato típico. Quem não controla os movimentos não age."},
+    {"ponto": "Obediência hierárquica e ordem manifestamente ilegal", "banca": "Ambas", "como": "Só a ordem não manifestamente ilegal protege quem a cumpre. Na ordem manifestamente ilegal, os dois respondem."},
+    {"ponto": "Elementos da culpabilidade na teoria normativa pura", "banca": "Ambas", "como": "A alternativa certa traz imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa. Dolo e culpa não entram."},
+    {"ponto": "Sonâmbulo e ausência de conduta", "banca": "Cebraspe", "como": "Cobra-se que o sonambulismo afasta o fato típico por ausência de conduta, e não a culpabilidade."},
+    {"ponto": "Prova da menoridade", "banca": "AOCP", "como": "Súmula 74 do STJ: a menoridade exige documento hábil. Cobra-se a necessidade de prova documental."}
+  ],
+  "flash": [
+    {"f": "O que é culpabilidade, em uma frase?", "v": "Juízo de reprovabilidade sobre a conduta do agente, considerando suas circunstâncias pessoais."},
+    {"f": "Pela teoria tripartida, o crime é formado por quais elementos?", "v": "Fato típico, ilícito e culpável."},
+    {"f": "A culpabilidade analisa o fato ou o agente?", "v": "O agente, e não o fato."},
+    {"f": "Qual teoria põe dolo e culpa dentro da culpabilidade?", "v": "Teoria psicológica, própria da causalista."},
+    {"f": "Qual teoria o CP adota dentro da normativa pura?", "v": "A teoria limitada da culpabilidade."},
+    {"f": "Quais são os três elementos da culpabilidade na normativa pura?", "v": "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa."},
+    {"f": "Qual é o sistema biológico de imputabilidade?", "v": "Basta a doença mental ou a idade, sem análise concreta."},
+    {"f": "Qual é o critério do CP para doença mental?", "v": "Biopsicológico: fator biológico mais avaliação concreta do discernimento."},
+    {"f": "Qual é o critério do CP para menores de 18 anos?", "v": "Biológico: são inimputáveis por critério puramente cronológico."},
+    {"f": "Quando a imputabilidade deve ser aferida?", "v": "No momento da ação ou omissão (art. 4º do CP)."},
+    {"f": "Agente de 17 anos e 11 meses atira; a vítima morre aos 18 anos. É imputável?", "v": "Não. Era menor no momento da conduta."},
+    {"f": "Sequestro iniciado aos 17 anos que dura até os 18. Imputável?", "v": "Sim. A conduta permanente continuou após a maioridade."},
+    {"f": "Inteiramente incapaz de entender a ilicitude por doença mental: qual é a consequência?", "v": "Isenção de pena, com absolvição imprópria e medida de segurança."},
+    {"f": "Parcialmente incapaz por doença mental: qual é a consequência?", "v": "Semi-imputável: pena reduzida de um a dois terços, ou medida de segurança substitutiva."},
+    {"f": "O que é o sistema vicariante?", "v": "O juiz pode substituir a pena do semi-imputável por medida de segurança, se houver periculosidade concreta."},
+    {"f": "Emoção e paixão excluem a imputabilidade?", "v": "Não (art. 28, I). Podem atenuar ou gerar privilégio."},
+    {"f": "Embriaguez voluntária exclui a imputabilidade?", "v": "Não (art. 28, II). O agente responde pelo crime."},
+    {"f": "Qual é a sigla usada para actio libera in causa?", "v": "ALIC: ação livre na causa."},
+    {"f": "Embriaguez acidental completa, por caso fortuito, qual consequência?", "v": "Isenção de pena (art. 28, §1º)."},
+    {"f": "Embriaguez acidental incompleta, por caso fortuito, qual consequência?", "v": "Redução de pena de um a dois terços (art. 28, §2º)."},
+    {"f": "Embriaguez preordenada: exclui a imputabilidade?", "v": "Não. É agravante (art. 61, II, l)."},
+    {"f": "Embriaguez patológica pode excluir a imputabilidade?", "v": "Sim, se verdadeiramente doentia, e não apenas habitual."},
+    {"f": "Na embriaguez acidental, cabe medida de segurança?", "v": "Não, pois o agente é sadio."},
+    {"f": "Potencial consciência da ilicitude analisa qual pessoa?", "v": "A pessoa do agente, e não o homem médio."},
+    {"f": "É preciso saber o nome técnico do crime para ter consciência da ilicitude?", "v": "Não. Basta saber que a conduta é contrária ao Direito."},
+    {"f": "Erro de proibição inevitável tem qual efeito?", "v": "Isenta de pena (art. 21)."},
+    {"f": "Erro de proibição evitável tem qual efeito?", "v": "Pode diminuir a pena de um sexto a um terço (art. 21)."},
+    {"f": "Coação moral irresistível exclui qual elemento?", "v": "A culpabilidade, por inexigibilidade de conduta diversa."},
+    {"f": "Coação física irresistível exclui qual elemento?", "v": "O fato típico, por ausência de conduta."},
+    {"f": "Na coação moral irresistível, quem responde?", "v": "Só o autor da coação (art. 22)."},
+    {"f": "Qual requisito torna a obediência hierárquica excludente?", "v": "A ordem não manifestamente ilegal do superior hierárquico."},
+    {"f": "Na ordem manifestamente ilegal, quem responde?", "v": "Quem cumpre responde junto com quem deu a ordem."},
+    {"f": "Qual é a Súmula do STJ sobre prova da menoridade?", "v": "Súmula 74: exige documento hábil."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A culpabilidade, para o conceito analítico de crime, consiste no juízo de reprovabilidade sobre a conduta do agente, considerando suas circunstâncias pessoais.", "alternativas": [], "gabarito": "C", "comentario": "A culpabilidade é o juízo de reprovação sobre o agente, e não sobre o fato. Esse é o conceito doutrinário que orienta a análise, e a formulação do item corresponde a ele."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pela teoria finalista adotada pelo CP, o dolo e a culpa integram a culpabilidade do agente, e não o fato típico.", "alternativas": [], "gabarito": "E", "comentario": "Na teoria finalista o dolo e a culpa ficam na conduta, dentro do fato típico. Foi a teoria psicológica, própria da causalista, que os colocou na culpabilidade."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O Código Penal adota, como regra, o critério biopsicológico para a imputabilidade, exigindo a presença de doença mental e a incapacidade concreta de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento.", "alternativas": [], "gabarito": "C", "comentario": "O art. 26 combina o fator biológico, a doença mental, com o critério psicológico, a capacidade no caso concreto. Por isso o sistema é biopsicológico."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para o Código Penal, o menor de dezoito anos é semi-imputável e responde pelo crime com pena reduzida de um a dois terços.", "alternativas": [], "gabarito": "E", "comentario": "O menor de 18 anos é inimputável, por critério puramente biológico (art. 27). Ele responde perante o ECA, e não há pena reduzida nem processo penal."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um agente, aos dezessete anos, inicia o sequestro de uma vítima, que dura seis meses. Ao completar dezoito anos durante a permanência, ele passa a ser imputável, pois continuou praticando a conduta após a maioridade.", "alternativas": [], "gabarito": "C", "comentario": "No crime permanente a conduta se estende no tempo, e a idade vale para toda a permanência. Quem continua praticando o crime depois dos 18 anos é imputável."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A emoção e a paixão excluem a imputabilidade penal quando são intensas o bastante para tirar do agente a capacidade de entender o caráter ilícito do fato.", "alternativas": [], "gabarito": "E", "comentario": "O art. 28, I, diz expressamente que emoção e paixão não excluem a imputabilidade. Podem, no máximo, atenuar a pena ou gerar privilégio."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem se embriaga voluntariamente e, nesse estado, pratica um crime responde pelo fato, pois a embriaguez voluntária ou culposa não exclui a imputabilidade, por força da teoria da ação livre na causa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 28, II, do CP afasta a exclusão da imputabilidade pela embriaguez voluntária ou culposa. A ALIC explica por que o agente é imputável mesmo sem discernimento no momento do fato."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A embriaguez acidental completa, decorrente de caso fortuito ou força maior, apenas reduz a pena de um a dois terços, mas nunca afasta a imputabilidade do agente.", "alternativas": [], "gabarito": "E", "comentario": "A embriaguez completa e fortuita isenta de pena (art. 28, §1º). A redução de um a dois terços é consequência da embriaguez incompleta (art. 28, §2º)."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A embriaguez preordenada, em que o agente se embriaga para cometer o crime, não afasta a imputabilidade e ainda configura circunstância agravante da pena.", "alternativas": [], "gabarito": "C", "comentario": "Na preordenada o agente é imputável, porque se embriagou para praticar o delito. A agravante está no art. 61, II, l, do CP."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A potencial consciência da ilicitude exige que o agente conheça o nome técnico do crime que está praticando e a norma penal específica que o tipifica.", "alternativas": [], "gabarito": "E", "comentario": "Basta que o agente conheça, ainda que potencialmente, que a conduta é contrária ao Direito. Não se exige conhecimento técnico do tipo penal."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O erro sobre a ilicitude do fato, quando inevitável, isenta o agente de pena.", "alternativas": [], "gabarito": "C", "comentario": "O art. 21 do CP trata o erro sobre a ilicitude como erro de proibição. Se o erro é inevitável, há isenção de pena; se evitável, a pena pode ser diminuída."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na coação física irresistível, a vítima da coação age sem vontade, o que afasta a culpabilidade, e não o fato típico, porque a conduta existe.", "alternativas": [], "gabarito": "E", "comentario": "Na coação física o agente não controla os próprios movimentos, então não há conduta, e o fato típico é afastado. A coação moral é que afasta a culpabilidade."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na coação moral irresistível, somente o autor da coação é punível, pois não se pode exigir do coagido conduta diversa, o que afasta a culpabilidade do coagido.", "alternativas": [], "gabarito": "C", "comentario": "O art. 22 do CP prevê que só o autor da coação ou da ordem é punível. A inexigibilidade de conduta diversa afasta a culpabilidade de quem sofreu a coação."},
+    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O sonâmbulo, durante o sonambulismo, pratica um fato que, por ausência de conduta, afasta a culpabilidade, e não o fato típico.", "alternativas": [], "gabarito": "E", "comentario": "Sem voluntariedade não há conduta penalmente relevante, e por isso é o fato típico que se afasta. A análise da culpabilidade nem chega a ocorrer."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre imputabilidade penal, assinale a alternativa correta.", "alternativas": ["A) A emoção e a paixão excluem a imputabilidade penal.", "B) O menor de dezoito anos é inimputável por critério puramente biológico, nos termos do art. 27 do CP.", "C) A embriaguez voluntária exclui a imputabilidade penal.", "D) O semi-imputável é isento de pena, com absolvição obrigatória.", "E) A imputabilidade é aferida no momento do resultado, e não da conduta."], "gabarito": "B", "comentario": "O art. 27 do CP é taxativo e biológico. As demais estão erradas: emoção não exclui (art. 28, I), a embriaguez voluntária não exclui (art. 28, II), o semi-imputável é condenado com pena reduzida, e a aferição se faz no momento da conduta (art. 4º)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Ricardo, com 17 anos e 11 meses de idade, atira contra Ana, que entra em coma e só morre quando Ricardo já tem 18 anos. Assinale a alternativa correta.", "alternativas": ["A) Ricardo é imputável, pois a morte ocorreu após os 18 anos.", "B) Ricardo é inimputável, pois, no momento da conduta, era menor de 18 anos.", "C) Ricardo é semi-imputável, com pena reduzida de um a dois terços.", "D) Ricardo responde pelo crime, com a agravante de idade.", "E) Ricardo é imputável, porque a imputabilidade se aferia pelo resultado."], "gabarito": "B", "comentario": "A imputabilidade é aferida no momento da ação ou omissão (art. 4º do CP). Como Ricardo era menor no momento da conduta, é inimputável por critério biológico (art. 27)."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Lucas bebe voluntariamente para ter coragem de agredir um desafeto, o que faz em seguida, em estado de embriaguez. Assinale a alternativa correta.", "alternativas": ["A) Lucas é isento de pena, nos termos do art. 28, §1º, do CP.", "B) Lucas é imputável, pois a embriaguez preordenada não exclui a imputabilidade e agrava a pena.", "C) Lucas é inimputável por doença mental transitória.", "D) Lucas deve ser absolvido por ausência de culpabilidade.", "E) Lucas responde apenas por contravenção penal."], "gabarito": "B", "comentario": "A embriaguez preordenada não exclui a imputabilidade e é circunstância agravante (art. 61, II, l). A isenção do §1º vale só para a embriaguez fortuita, e não para a voluntária."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Marcos, sem saber, teve sua bebida adulterada por um amigo em uma festa e ficou completamente embriagado, perdendo totalmente o discernimento. Nesse estado, causou lesão em terceiro. Assinale a alternativa correta.", "alternativas": ["A) Marcos é imputável, pois a embriaguez não exclui a imputabilidade.", "B) Marcos é isento de pena, pois a embriaguez completa decorreu de caso fortuito ou força maior.", "C) Marcos responde com pena reduzida de um a dois terços, pela embriaguez completa.", "D) Marcos responde por tentativa, pois não houve resultado pretendido.", "E) Marcos responde pelo crime com a agravante da embriaguez preordenada."], "gabarito": "B", "comentario": "A embriaguez completa e proveniente de caso fortuito ou força maior isenta de pena (art. 28, §1º). A redução de um a dois terços é para a embriaguez incompleta, e a preordenada exigiria o plano de se embriagar."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre coação irresistível.", "alternativas": ["A) A coação física irresistível exclui a culpabilidade, porque o agente age sem vontade.", "B) A coação moral irresistível exclui o fato típico, por ausência de conduta.", "C) A coação moral irresistível exclui a culpabilidade, pois não se pode exigir do coagido conduta diversa.", "D) A coação física irresistível exclui a culpabilidade e não o fato típico.", "E) A coação moral é sempre resistível, portanto nunca exclui nenhum elemento do crime."], "gabarito": "C", "comentario": "A coação moral irresistível afasta a culpabilidade por inexigibilidade de conduta diversa. A física é que afasta o fato típico, por ausência de conduta."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos do art. 22 do Código Penal, se o fato é cometido em estrita obediência a ordem não manifestamente ilegal de superior hierárquico, assinale a alternativa correta.", "alternativas": ["A) Somente o executor da ordem é punido.", "B) Somente o autor da ordem é punível.", "C) Ambos são punidos com pena reduzida.", "D) Nenhum deles é punido, em qualquer hipótese.", "E) Ambos são punidos, pois a ordem não exclui a culpabilidade."], "gabarito": "B", "comentario": "O art. 22 do CP prevê que só o autor da coação ou da ordem é punível. A obediência afasta a culpabilidade de quem cumpre a ordem não manifestamente ilegal."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre potencial consciência da ilicitude, assinale a alternativa correta.", "alternativas": ["A) Exige que o agente conheça o nome técnico do crime praticado.", "B) É analisada pela pessoa do agente, e não pelo parâmetro do homem médio.", "C) Integra o dolo do fato típico na teoria finalista.", "D) Fica excluída sempre que o agente for formado em Direito.", "E) É presumida apenas nos crimes de homicídio."], "gabarito": "B", "comentario": "A análise é individualizada: quem é formado em Direito tem, em tese, maior potencial de conhecer a ilicitude, mas isso não é presunção absoluta. Não se exige conhecimento técnico do crime, e a consciência potencial fica na culpabilidade."},
+    {"estilo": "AOCP", "tipo": "me", "enunciado": "Segundo a teoria normativa pura, na forma limitada adotada pelo Código Penal, os elementos da culpabilidade são:", "alternativas": ["A) Dolo, culpa e imputabilidade.", "B) Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.", "C) Conduta, resultado e nexo causal.", "D) Tipicidade, ilicitude e punibilidade.", "E) Dolo, consciência da ilicitude e exigibilidade."], "gabarito": "B", "comentario": "Na normativa pura, dolo e culpa saem da culpabilidade e vão para o fato típico. Restam os elementos normativos: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa."}
+  ],
+  "ofic": [
+    {
+      "banca": "FGV (OAB)",
+      "ano": "2013",
+      "cargo": "Advogado (OAB), Exame XI, 1ª fase",
+      "tipo": "me",
+      "enunciado": "Para aferição da inimputabilidade por doença mental ou desenvolvimento mental incompleto ou retardado, assinale a alternativa que indica o critério adotado pelo Código Penal vigente.",
+      "alternativas": [
+        "A) Biológico.",
+        "B) Psicológico.",
+        "C) Psiquiátrico.",
+        "D) Biopsicológico."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 26 do CP combina a doença mental, critério biológico, com a verificação, no caso concreto, da capacidade de entender a ilicitude e de se determinar. Por isso o critério é biopsicológico, e não puramente biológico ou psicológico."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Com relação à imputabilidade penal, assinale a opção correta. Nesse sentido, considere que a sigla ECA, sempre que empregada, se refere ao Estatuto da Criança e do Adolescente.",
+      "alternativas": [
+        "A) A embriaguez, quando culposa, é causa excludente de imputabilidade.",
+        "B) A emoção e a paixão são causas excludentes de imputabilidade, como pode ocorrer nos chamados crimes passionais.",
+        "C) A embriaguez não exclui a imputabilidade, mesmo quando o agente se embriaga completamente em razão de caso fortuito ou força maior.",
+        "D) São inimputáveis os menores de dezoito anos de idade, ficando eles, no entanto, sujeitos ao cumprimento de medidas socioeducativas e(ou) outras medidas previstas no ECA.",
+        "E) São inimputáveis os menores de vinte e um anos de idade, ficando eles, no entanto, sujeitos ao cumprimento de medidas socioeducativas e(ou) outras medidas previstas no ECA."
+      ],
+      "gabarito": "D",
+      "comentario": "Os menores de 18 anos são penalmente inimputáveis (art. 27 do CP e art. 228 da CF) e respondem pelas medidas do ECA. A) A embriaguez voluntária ou culposa não exclui a imputabilidade (art. 28, II). B) Emoção e paixão não excluem a imputabilidade (art. 28, I). C) A embriaguez completa decorrente de caso fortuito ou força maior isenta de pena (art. 28, § 1º). E) O limite é 18 anos, não 21."
+    }
+  ],
+  "lei": []
+}

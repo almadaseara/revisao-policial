@@ -1,0 +1,350 @@
+{
+  "id": "rd01",
+  "titulo": "Redação discursiva (Cebraspe): dissertação sobre segurança pública",
+  "resumo": [
+    {
+      "titulo": "A. Como a banca pontua: NC, NE e NPD",
+      "texto": [
+        "A redação vale **30 pontos** e a nota é o **NPD** (nota na prova discursiva). O **NC** é a nota de conteúdo (apresentação, estrutura e desenvolvimento do tema), com máximo de 30 pontos, e é a média de duas notas dadas por examinadores diferentes. O **NE** é o número de erros gramaticais (grafia, morfossintaxe e propriedade vocabular). O **TL** é o número de linhas efetivamente escritas, até o máximo de 30.",
+        "A fórmula do edital é **NPD = NC − 6 × NE ÷ TL**. O erro não tira um ponto cheio: ele tira uma fração proporcional ao tamanho do texto. Por isso, o mesmo número de erros pesa menos num texto longo do que num texto curto. Se o NPD ficar abaixo de zero, a nota da redação é zero.",
+        "Na prática, quem fica com NPD abaixo de 15 é eliminado, mesmo com boa escrita. Recebe nota zero quem foge do tema ou deixa a redação em branco (ausência de texto). O que passar da 30ª linha, ou for escrito fora do local apropriado, não é avaliado. A redação só é corrigida para quem for aprovado nas provas objetivas."
+      ],
+      "lei": "",
+      "itens": [
+        "NPD = NC − 6 × NE ÷ TL: o desconto é [[proporcional ao total de linhas]].",
+        "NPD mínimo para aprovação na redação: [[15 pontos]].",
+        "Fuga ao tema ou ausência de texto: nota [[zero]].",
+        "Texto além da 30ª linha: [[não é avaliado]]."
+      ],
+      "exemplo": "NC = 24, NE = 6 e TL = 30. Desconto = 6 × (6 ÷ 30) = 1,2. NPD = 24 − 1,2 = 22,8.",
+      "juris": [],
+      "atencao": "Edital nº 1 do PC-PE (02/10/2026), item 9.8.5: a fórmula, o piso de 15 pontos e as hipóteses de nota zero estão ali. O edital pede texto de até 30 linhas e não fixa mínimo, mas texto muito curto aumenta o peso de cada erro. Conte linhas, não palavras."
+    },
+    {
+      "titulo": "B. Estrutura dissertativo-argumentativa em 30 linhas",
+      "texto": [
+        "Em 30 linhas, a divisão mais segura são quatro parágrafos: introdução de 4 a 5 linhas, dois desenvolvimentos de cerca de 8 a 9 linhas cada e conclusão de 5 a 6 linhas. A tese aparece na introdução e volta na conclusão, com outras palavras.",
+        "Cada argumento segue a lógica afirmação, fundamentação, exemplo ou repertório e ligação com a tese. Argumento solto, sem fundamentação, é o que mais enfraquece o conteúdo."
+      ],
+      "lei": "",
+      "itens": [
+        "Introdução: [[contextualiza o tema e apresenta a tese]].",
+        "Desenvolvimento: cada argumento com [[fundamentação e exemplo]].",
+        "Conclusão: [[retoma a tese]] e, se o tema pedir, traz a proposta."
+      ],
+      "exemplo": "Tema: violência urbana. Tese: a prevenção reduz a criminalidade de forma mais duradoura do que só aumentar o efetivo policial.",
+      "juris": [],
+      "atencao": "Parágrafo de uma linha só e conclusão que repete a introdução palavra por palavra são fraquezas comuns."
+    },
+    {
+      "titulo": "C. Repertório sociocultural produtivo",
+      "texto": [
+        "Repertório é a referência legítima (dado, lei, fato histórico, conceito de ciências humanas ou autor) que sustenta um argumento. Ele vale nota quando é pertinente ao tema e quando é explicado e ligado à tese. Citar sem explicar não rende nota de conteúdo.",
+        "Em segurança pública, a Constituição Federal é repertório forte: o caput do art. 144 diz que a segurança pública é dever do Estado, direito e responsabilidade de todos. A Lei 13.675/2018 institui a Política Nacional de Segurança Pública e Defesa Social e cria o Sistema Único de Segurança Pública (Susp), que busca integrar os órgãos da área."
+      ],
+      "lei": "",
+      "itens": [
+        "Repertório só conta quando [[é explicado e ligado à tese]].",
+        "Lei citada com [[número e ano corretos]]; em dúvida, cite só o nome da lei."
+      ],
+      "exemplo": "Argumento: a prevenção depende de integração entre órgãos. Repertório: a Lei 13.675/2018 cria o Susp. Explicação: sem integração, dados e ações se dispersam.",
+      "juris": [],
+      "atencao": "Dado inventado ou número sem fonte pesa no conteúdo. Nunca invente estatística, nome de autor ou número de lei."
+    },
+    {
+      "titulo": "D. Proposta de intervenção",
+      "texto": [
+        "Se o tema pedir solução, a conclusão traz uma proposta. O método mais usado tem cinco elementos: **agente** (quem executa), **ação** (o que se faz), **modo** (como se faz), **finalidade** (para quê) e **detalhamento** (um pormenor da execução).",
+        "Esse método é usual em concursos e não é uma exigência formal da banca. A proposta deve ser viável e ligada ao problema da tese; proposta fora do tema não ganha nota extra."
+      ],
+      "lei": "",
+      "itens": [
+        "Agente: [[quem executa a ação]].",
+        "Finalidade: [[para quê]] a ação serve.",
+        "Detalhamento: [[um pormenor]] da execução."
+      ],
+      "exemplo": "Agente: prefeituras, em parceria com escolas. Ação: ampliar programas de contraturno. Modo: com metas de frequência. Finalidade: afastar jovens do recrutamento. Detalhamento: horário ampliado nas férias.",
+      "juris": [],
+      "atencao": "Confira no edital e no caderno de orientações da prova se há exigência formal de algum elemento."
+    },
+    {
+      "titulo": "E. Coesão e coerência",
+      "texto": [
+        "Coesão é a ligação entre frases e parágrafos. Ela se faz com conectivos adequados, com pronomes e sinônimos que retomam termos anteriores e com ordem lógica das ideias. Repetir a mesma palavra em toda frase cansa o leitor e também conta como falha de vocabulário.",
+        "Coerência é a ausência de contradição: o que a introdução afirma precisa ser sustentado no desenvolvimento e na conclusão."
+      ],
+      "lei": "",
+      "itens": [
+        "Conectivo indica [[a relação entre as ideias]].",
+        "Retomada por [[pronome ou sinônimo]] evita repetição."
+      ],
+      "exemplo": "A violência cresce quando faltam oportunidades. Essa ausência, contudo, pode ser combatida com políticas de prevenção.",
+      "juris": [],
+      "atencao": "Conectivo de sentido errado também é falha: contudo opõe, não soma; além disso soma."
+    },
+    {
+      "titulo": "F. Os erros que mais descontam",
+      "texto": [
+        "Os erros que mais aparecem em redação são de crase, concordância, regência e verbos impessoais. Cada um tem uma regra simples. Erro repetido conta a cada ocorrência: se o mesmo deslize aparece em todos os parágrafos, o NE sobe.",
+        "Vale revisar cada frase procurando o verbo e o sujeito, e conferindo se o verbo pede preposição."
+      ],
+      "lei": "",
+      "itens": [
+        "Crase: [[refiro-me a esse]] (sem crase antes de demonstrativo como esse), mas [[refiro-me àquele]] (com crase).",
+        "Impessoal: [[há dois anos]] e [[faz dois anos]], sempre no singular.",
+        "Haver no sentido de existir: [[houve muitas denúncias]], sem plural.",
+        "Regência: [[obedecer às]] normas, [[assistir a]] um debate (no sentido de ver)."
+      ],
+      "exemplo": "Erro: Fazem dois anos que a lei mudou. Correção: Faz dois anos que a lei mudou.",
+      "juris": [],
+      "atencao": "Porque, por que, porquê e por quê não são intercambiáveis. Use por que quando indica motivo: não sei por que o índice caiu."
+    },
+    {
+      "titulo": "G. Fuga ao tema e tangenciamento",
+      "texto": [
+        "Fuga é escrever sobre outro assunto, ou responder a outra pergunta. A fuga zera a redação. Tangenciar é falar do assunto de lado, sem o núcleo pedido: não zera, mas derruba o conteúdo.",
+        "Antes de escrever, reformule o tema com as suas palavras e confira se a tese responde exatamente a ele. Textos motivadores ajudam, mas trecho copiado não é argumento."
+      ],
+      "lei": "",
+      "itens": [
+        "Fuga ao tema: [[nota zero]].",
+        "Tangenciamento: [[derruba o NC]], sem zerar a redação."
+      ],
+      "exemplo": "Tema: como a prevenção reduz a violência urbana. Fuga: falar só de punições penais. Tangência: falar de violência urbana sem ligar à prevenção.",
+      "juris": [],
+      "atencao": "Reelabore o texto motivador com palavras próprias; copiar trechos longos gasta linhas e não rende argumento."
+    },
+    {
+      "titulo": "H. Planejamento e uso das 30 linhas",
+      "texto": [
+        "Use de 5 a 10 minutos para planejar: tema, tese, dois argumentos, repertório e proposta. Ao escrever, conte linhas, pois o que passar da 30ª linha não é considerado.",
+        "Escreva letra legível e sem rasuras excessivas. Respeite o espaço da folha definitiva e não identifique o candidato no texto."
+      ],
+      "lei": "",
+      "itens": [
+        "Planeje antes de escrever: [[tese e dois argumentos]].",
+        "Limite do texto: [[30 linhas]]."
+      ],
+      "exemplo": "Rascunho de cinco minutos: tese (prevenção e integração), argumento 1 (causas sociais), argumento 2 (integração de forças), proposta (quem faz o quê e para quê).",
+      "juris": [],
+      "atencao": "Confira no edital se o rascunho é avaliado e como a folha definitiva é recebida e identificada."
+    },
+    {
+      "titulo": "I. Modelo curto comentado (texto original)",
+      "texto": [
+        "A violência nas grandes cidades brasileiras não se combate apenas com mais policiamento. Embora a segurança pública seja dever do Estado, sua eficácia depende de ações preventivas contínuas e da cooperação entre os órgãos responsáveis.",
+        "Em primeiro lugar, a prevenção atua sobre as causas do problema. Jovens sem escola, sem lazer e sem perspectiva de trabalho tornam-se alvos fáceis do recrutamento por grupos criminosos. Assim, programas de acolhimento e de formação profissional reduzem a entrada no crime antes que ela aconteça.",
+        "Em segundo lugar, a integração entre as forças é indispensável. Quando polícias e guardas municipais atuam de forma isolada, informações se perdem e investigações se arrastam. Nesse sentido, a Lei 13.675/2018 criou o Sistema Único de Segurança Pública, justamente para organizar essa cooperação.",
+        "Portanto, enfrentar a violência urbana exige unir repressão qualificada e prevenção. Cabe ao poder público ampliar programas de juventude e de inteligência policial, com metas e indicadores divulgados, e à sociedade acompanhar sua execução. Somente assim a segurança deixará de ser promessa e se tornará direito efetivo."
+      ],
+      "lei": "",
+      "itens": [
+        "Introdução: apresenta o tema e a tese (prevenção e cooperação).",
+        "Primeiro argumento: ataca a causa, com exemplo social e ligação com a tese.",
+        "Segundo argumento: integração entre forças, com repertório legal explicado.",
+        "Conclusão: retoma a tese e traz proposta com agente, ação, modo e finalidade."
+      ],
+      "exemplo": "Texto com cerca de 230 palavras, o que dá aproximadamente 22 a 24 linhas manuscritas. Estimativa: confira na sua letra antes de contar com ela.",
+      "juris": [],
+      "atencao": "Modelo para estudo da estrutura. Não decore frases para reproduzir na prova: a banca pede argumentação sobre o tema proposto."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Notas: NC, NE, NPD",
+      "cor": "azul",
+      "linhas": [
+        "NC: conteúdo, até 30 pontos",
+        "NE: erros de grafia, morfossintaxe e vocabulário",
+        "TL: total de linhas escritas",
+        "NPD = NC − 6 × NE ÷ TL (se der negativo, a nota é zero)",
+        "Aprovação: NPD mínimo de [[15 pontos]]"
+      ],
+      "caiEmProva": "Cálculo de NPD: faça primeiro o desconto (6 × NE ÷ TL) e só depois subtraia do NC."
+    },
+    {
+      "titulo": "Divisão das 30 linhas",
+      "cor": "verde",
+      "linhas": [
+        "Introdução: 4 a 5 linhas, com tese",
+        "Desenvolvimento 1: 8 a 9 linhas",
+        "Desenvolvimento 2: 8 a 9 linhas",
+        "Conclusão: 5 a 6 linhas, com proposta se o tema pedir",
+        "Acima de 30 linhas: [[desconsiderado]]"
+      ],
+      "caiEmProva": "O que passa da 30ª linha não é lido, mesmo que seja bom."
+    },
+    {
+      "titulo": "Eliminatórias e zeros",
+      "cor": "vermelho",
+      "linhas": [
+        "Fuga ao tema: [[nota zero]]",
+        "NPD abaixo de 15: [[reprova]] na redação",
+        "Texto além de 30 linhas: [[não é avaliado]]",
+        "Marca que identifique o candidato no espaço da transcrição: [[prova anulada]] (edital, item 9.5)"
+      ],
+      "caiEmProva": "A fuga ao tema é o erro que mais zera: decorar modelo e encaixá-lo num tema diferente não funciona."
+    },
+    {
+      "titulo": "Repertório: bom e ruim",
+      "cor": "laranja",
+      "linhas": [
+        "Bom: Constituição Federal, art. 144 (segurança pública)",
+        "Bom: Lei 13.675/2018 (cria o Susp)",
+        "Ruim: dado inventado ou sem fonte",
+        "Ruim: citação solta, sem explicação",
+        "Regra: explique e ligue à tese"
+      ],
+      "caiEmProva": "Repertório pertinente e explicado é o que separa conteúdo bom de conteúdo mediano."
+    },
+    {
+      "titulo": "Proposta de intervenção (método usual)",
+      "cor": "roxo",
+      "linhas": [
+        "Agente: [[quem executa]]",
+        "Ação: [[o que se faz]]",
+        "Modo: [[como se faz]]",
+        "Finalidade: [[para quê]]",
+        "Detalhamento: [[um pormenor]] da execução"
+      ],
+      "caiEmProva": "Proposta que não resolve o problema apontado na tese perde coerência."
+    },
+    {
+      "titulo": "Crase: quando sim, quando não",
+      "cor": "azul",
+      "linhas": [
+        "Antes de palavra feminina com artigo: crase (chegou à delegacia)",
+        "Antes de esse, essa, isso: sem crase (refiro-me a esse)",
+        "Antes de aquele, aquela: com crase (refiro-me àquele)",
+        "Nome de Estado sem artigo: sem crase (enviado a Pernambuco)",
+        "Recorrer a algo: com crase se o termo for feminino com artigo (recorreu à Justiça)"
+      ],
+      "caiEmProva": "Crase antes de pronome demonstrativo é a pegadinha mais comum."
+    },
+    {
+      "titulo": "Concordância e verbos impessoais",
+      "cor": "vermelho",
+      "linhas": [
+        "Haver no sentido de existir: impessoal, sem plural (houve denúncias)",
+        "Fazer temporal: impessoal (faz dois anos)",
+        "Há e haver com tempo: [[há dois anos]], singular",
+        "Existir com sujeito: concorda (existem leis)",
+        "Sujeito depois do verbo: concorda (chegaram denúncias)"
+      ],
+      "caiEmProva": "Erro típico de quem usa o plural por hábito com haver e fazer impessoais."
+    },
+    {
+      "titulo": "Regência verbal essencial",
+      "cor": "laranja",
+      "linhas": [
+        "Assistir a (ver): assistiram ao debate",
+        "Obedecer a: obedeceram às normas",
+        "Atender a: atendeu a todas as demandas",
+        "Aspirar a: aspira a uma polícia mais preparada",
+        "Preferir X a Y: prefiro a prevenção à repressão"
+      ],
+      "caiEmProva": "Cada regência errada conta como erro no NE, e aparece com frequência em textos de concurso."
+    },
+    {
+      "titulo": "Por que, porque, porquê, por quê",
+      "cor": "verde",
+      "linhas": [
+        "por que (motivo): não sei por que o índice caiu",
+        "porque (resposta, causa): faltou porque chovia",
+        "porquê (substantivo, com artigo): o porquê do atraso",
+        "por quê (fim de frase): você faltou por quê?"
+      ],
+      "caiEmProva": "Confundir porque com por que é erro de NE, e costuma aparecer em frases curtas."
+    },
+    {
+      "titulo": "Conectivos por função",
+      "cor": "roxo",
+      "linhas": [
+        "Soma: além disso, também, ademais",
+        "Oposição: contudo, no entanto, todavia",
+        "Causa: porque, visto que, já que",
+        "Consequência: portanto, logo, assim",
+        "Conclusão: em suma, em síntese"
+      ],
+      "caiEmProva": "Conectivo trocado por outro de sentido diferente gera falha de coerência."
+    }
+  ],
+  "prova": [
+    {"ponto": "Fórmula do NPD e cálculo do desconto", "banca": "Cebraspe", "como": "O desconto é proporcional a TL, não é fixo. Pegadinha: tratar 6 × NE ÷ TL como se fosse um desconto de um ponto por erro."},
+    {"ponto": "Fuga ao tema", "banca": "Cebraspe", "como": "Zera a redação. Pegadinha: decorar modelo e encaixar num tema vizinho ou diferente."},
+    {"ponto": "Limite de 30 linhas", "banca": "Cebraspe", "como": "O que passar da 30ª linha é desconsiderado. Pegadinha: escrever muito e perder a conclusão."},
+    {"ponto": "Repertório legítimo e pertinente", "banca": "Cebraspe", "como": "Vale nota quando é explicado e ligado à tese. Dado inventado ou número errado pesa no conteúdo."},
+    {"ponto": "Tese defendida em todo o texto", "banca": "Cebraspe", "como": "Tese que não aparece no desenvolvimento perde conteúdo. Pegadinha: introdução bonita e argumentos desconectados."},
+    {"ponto": "Proposta de intervenção coerente", "banca": "Cebraspe", "como": "Deve responder ao problema apresentado. Pegadinha: proposta genérica ou fora do tema."},
+    {"ponto": "Coesão com conectivos e retomadas", "banca": "Cebraspe", "como": "Conectivo de sentido trocado gera falha. Pegadinha: contudo usado como soma, ou além disso usado como oposição."},
+    {"ponto": "Crase", "banca": "Cebraspe", "como": "Erro mais cobrado de língua. Pegadinha: crase antes de esse e de nomes de Estado sem artigo."},
+    {"ponto": "Regência verbal", "banca": "Cebraspe", "como": "Pegadinha: obedecer o em vez de obedecer a; assistir a no sentido de ver."},
+    {"ponto": "Haver e fazer impessoais", "banca": "Cebraspe", "como": "Não vão para o plural. Pegadinha: houveram, fazem dois anos e haviam pessoas, todos errados."},
+    {"ponto": "Por que, porque, porquê, por quê", "banca": "Cebraspe", "como": "Cada grafia tem uma função. Pegadinha: não sei porque em vez de não sei por que."},
+    {"ponto": "Uso do texto motivador", "banca": "Cebraspe", "como": "Apoio legítimo, mas reelaborado com palavras próprias. Trecho longo copiado não vale como argumento."},
+    {"ponto": "Vocabulário no sentido correto", "banca": "Cebraspe", "como": "Palavra usada no sentido errado conta como erro. Pegadinha: ao encontro de (a favor) e de encontro a (contra)."},
+    {"ponto": "Estrutura de quatro parágrafos", "banca": "Cebraspe", "como": "Introdução, dois desenvolvimentos e conclusão distribuídos nas 30 linhas. Pegadinha: parágrafo único ou conclusão que só repete a introdução."}
+  ],
+  "flash": [
+    {"f": "NPD é igual a quê?", "v": "NC − 6 × NE ÷ TL (Edital nº 1/2026, item 9.8.5)."},
+    {"f": "O que é NE?", "v": "Número de erros de grafia, morfossintaxe e vocabulário."},
+    {"f": "O que é TL?", "v": "Total de linhas escritas."},
+    {"f": "NPD mínimo para aprovação na redação", "v": "15 pontos."},
+    {"f": "Nota da fuga ao tema", "v": "Zero. Também zera quem deixa a redação sem texto."},
+    {"f": "Texto além da 30ª linha", "v": "É desconsiderado."},
+    {"f": "Nota máxima de conteúdo (NC)", "v": "30 pontos."},
+    {"f": "Divisão mais segura de 30 linhas", "v": "Quatro parágrafos: introdução, dois desenvolvimentos e conclusão."},
+    {"f": "Linhas da introdução", "v": "Cerca de 4 a 5."},
+    {"f": "Onde a tese aparece?", "v": "Na introdução, e volta na conclusão com outras palavras."},
+    {"f": "Qual é a função do repertório?", "v": "Sustentar o argumento: deve ser pertinente e explicado."},
+    {"f": "Repertório inventado", "v": "Pesa no conteúdo: nunca invente dado, número ou autor."},
+    {"f": "O que a Lei 13.675/2018 faz?", "v": "Institui a Política Nacional de Segurança Pública e Defesa Social e cria o Susp."},
+    {"f": "O que diz o caput do art. 144 da CF?", "v": "Segurança pública é dever do Estado, direito e responsabilidade de todos."},
+    {"f": "Os cinco elementos usuais da proposta", "v": "Agente, ação, modo, finalidade e detalhamento."},
+    {"f": "Crase antes de esse?", "v": "Não: refiro-me a esse."},
+    {"f": "Crase antes de aquele?", "v": "Sim: refiro-me àquele."},
+    {"f": "Há dois anos ou têm dois anos?", "v": "Há dois anos: haver temporal é impessoal."},
+    {"f": "Fazem ou faz dois anos?", "v": "Faz dois anos: fazer temporal é impessoal."},
+    {"f": "Houve ou houveram denúncias?", "v": "Houve: haver no sentido de existir não vai ao plural."},
+    {"f": "Obedecer a quem ou a quê?", "v": "Obedecer a: obedeceram às normas."},
+    {"f": "Assistir no sentido de ver", "v": "Assistir a: assistiram ao debate."},
+    {"f": "Não sei ___ o índice caiu (motivo)", "v": "Por que."},
+    {"f": "O ___ do atraso (substantivo)", "v": "Porquê, com artigo."},
+    {"f": "Contudo: soma ou oposição?", "v": "Oposição, não soma."},
+    {"f": "Além disso: soma ou oposição?", "v": "Soma."},
+    {"f": "Ao encontro de x de encontro a", "v": "Ao encontro de: a favor. De encontro a: contra."},
+    {"f": "A conclusão retoma o quê?", "v": "A tese e, se o tema pedir, a proposta."},
+    {"f": "Texto motivador: como usar?", "v": "Como apoio, reelaborado com palavras próprias."},
+    {"f": "Tangenciamento", "v": "Falar do assunto de lado, sem o núcleo pedido: derruba o conteúdo, mas não zera."},
+    {"f": "Coesão", "v": "Ligação entre frases e parágrafos, com conectivos, pronomes e sinônimos."},
+    {"f": "Coerência", "v": "Ausência de contradição entre o que o texto afirma e o que sustenta."},
+    {"f": "Rascunho é avaliado?", "v": "O que vale é o texto definitivo. Marcas identificadoras no espaço de transcrição anulam a prova (edital, item 9.5)."}
+  ],
+  "quest": [
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma redação com NC = 26, NE = 5 e TL = 30, o NPD é igual a:", "alternativas": ["A) 25", "B) 26", "C) 24", "D) 21", "E) 20"], "gabarito": "A", "comentario": "Desconto = 6 × (5 ÷ 30) = 1. NPD = 26 − 1 = 25. A opção 26 é o próprio NC; a 24 resulta de desconto dobrado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a correção da redação discursiva.\nI. A fuga ao tema zera a redação.\nII. O texto que ultrapassa 30 linhas tem todas as linhas avaliadas.\nIII. Para aprovação, o NPD deve ser igual ou superior a 15 pontos.", "alternativas": ["A) Apenas I.", "B) Apenas I e III.", "C) Apenas II e III.", "D) I, II e III.", "E) Nenhuma está correta."], "gabarito": "B", "comentario": "I e III estão corretas. O item II está errado: o que passa da 30ª linha é desconsiderado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a regência verbal está de acordo com a norma-padrão.", "alternativas": ["A) Os agentes obedeceram as normas da corporação.", "B) A população aspira uma polícia mais preparada.", "C) O delegado atendeu a todas as demandas da população.", "D) O delegado visou os resultados imediatos.", "E) Ela lembrou do caso que ocorreu ontem."], "gabarito": "C", "comentario": "Atender a (dar atenção a) é regido de preposição a. Obedecer pede a (obedeceram às normas), aspirar pede a, visar no sentido de ter como objetivo pede a (visou aos resultados), e lembrar, como verbo transitivo direto, não pede de."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o emprego da crase está correto.", "alternativas": ["A) A população recorreu a Justiça para cobrar providências.", "B) Refiro-me à esse fato, não àquele.", "C) Os agentes dirigiram-se a à delegacia.", "D) A nova lei se refere à prevenção, e não à repressão.", "E) A informação foi enviada à Pernambuco."], "gabarito": "D", "comentario": "Recorrer a pede crase antes de Justiça (à Justiça). Antes de esse não há crase. Dirigir-se a delegacia pede apenas a, sem o artigo duplicado. Estado sem artigo não recebe crase."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Acerca da segurança pública, segundo o caput do art. 144 da Constituição Federal, assinale a opção correta.", "alternativas": ["A) A segurança pública é responsabilidade exclusiva dos estados e dos municípios.", "B) A segurança pública é dever apenas da União, cabendo aos estados apoio complementar.", "C) Compete exclusivamente às polícias militares a preservação da ordem pública.", "D) A segurança pública é atribuição das Forças Armadas, em tempo integral.", "E) A segurança pública, dever do Estado, é direito e responsabilidade de todos."], "gabarito": "E", "comentario": "Esse é o texto do caput do art. 144. As demais atribuem a segurança a um ente ou órgão de forma exclusiva, o que não corresponde ao dispositivo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma tese dissertativa sobre prevenção à violência, assinale a opção correta quanto ao repertório.", "alternativas": ["A) O repertório vale nota quando é pertinente ao tema e é explicado e ligado à tese.", "B) O repertório pode ser inventado, desde que pareça verossímil.", "C) O repertório deve ser sempre uma citação literal longa.", "D) O repertório dispensa qualquer relação com a tese.", "E) O repertório só é válido se for de autor estrangeiro."], "gabarito": "A", "comentario": "Repertório legítimo é o que é verdadeiro, pertinente e articulado ao argumento. Invenção e citação solta não rendem nota de conteúdo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que descreve corretamente a função da introdução em um texto dissertativo-argumentativo.", "alternativas": ["A) Trazer apenas dados estatísticos, sem apresentar tese.", "B) Reproduzir a conclusão do texto.", "C) Apresentar o tema e a tese que será defendida.", "D) Dividir o tema em dois textos separados.", "E) Repetir o enunciado do tema, palavra por palavra."], "gabarito": "C", "comentario": "A introdução contextualiza o tema e apresenta a tese. Dado sem tese não defende posição, e repetir o enunciado não acrescenta argumento."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica um elemento usual de uma proposta de intervenção.", "alternativas": ["A) Tese central do texto.", "B) Dado estatístico sem fonte.", "C) Lista de sinônimos para ampliar o vocabulário.", "D) Agente executor da ação proposta.", "E) Epígrafe com citação de autor."], "gabarito": "D", "comentario": "Agente, ação, modo, finalidade e detalhamento são os elementos do método usual. A tese pertence à introdução, e o dado e a epígrafe não são elementos da proposta."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o principal recurso de coesão textual.", "alternativas": ["A) Repetição de uma mesma palavra em todas as frases.", "B) Uso de gírias e expressões informais.", "C) Parágrafos sem relação entre si.", "D) Ausência de tese no texto.", "E) Conectivos adequados e retomadas por pronomes ou sinônimos."], "gabarito": "E", "comentario": "Coesão liga partes do texto com conectivos e retomadas. Repetição excessiva e parágrafos desconexos são falhas, não recursos de coesão."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a frase em que o verbo impessoal está empregado de acordo com a norma-padrão.", "alternativas": ["A) Há dois anos que a delegacia foi reformada.", "B) Fazem dois anos que a delegacia foi reformada.", "C) Têm dois anos que a delegacia foi reformada.", "D) Houveram dois anos de obras na delegacia.", "E) Devem haver dois anos de obras na delegacia."], "gabarito": "A", "comentario": "Haver com sentido de tempo decorrido é impessoal e fica no singular: há. Fazer temporal também é impessoal (faz), e ter e haver não vão ao plural nesse sentido."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que o emprego de por que, porque, porquê ou por quê está correto.", "alternativas": ["A) Não sei porque o índice caiu.", "B) Não sei por que o índice caiu.", "C) Ele não veio, por que chovia.", "D) Diga-me o por que do atraso.", "E) Ele saiu, porquê estava cansado."], "gabarito": "B", "comentario": "Por que indica motivo. Porque introduz causa. Porquê é substantivo e vem com artigo, por isso o por que da frase D está errado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção com concordância verbal correta.", "alternativas": ["A) Houveram muitas denúncias na semana passada.", "B) Fazem cinco anos da última reforma.", "C) Existe-se muitas denúncias.", "D) Houve muitas denúncias na semana passada.", "E) Haviam muitas denúncias na semana passada."], "gabarito": "D", "comentario": "Haver no sentido de existir é impessoal e não vai ao plural. Fazer temporal também fica no singular (faz)."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma redação com NC = 20, NE = 9 e TL = 30, o NPD é igual a:", "alternativas": ["A) 17,4", "B) 20,0", "C) 19,2", "D) 18,0", "E) 18,2"], "gabarito": "E", "comentario": "Desconto = 6 × (9 ÷ 30) = 1,8. NPD = 20 − 1,8 = 18,2. A opção 20,0 é o NC sem desconto; as demais resultam de contas erradas."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma redação com NC = 28, NE = 10 e TL = 25, o NPD é igual a:", "alternativas": ["A) 25,6", "B) 26,0", "C) 24,0", "D) 25,0", "E) 28,0"], "gabarito": "A", "comentario": "Desconto = 6 × (10 ÷ 25) = 2,4. NPD = 28 − 2,4 = 25,6. Atenção ao TL: ele é o número de linhas, não o de erros."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a Lei 13.675/2018.", "alternativas": ["A) Criou a Polícia Federal.", "B) Instituiu a Política Nacional de Segurança Pública e Defesa Social e criou o Sistema Único de Segurança Pública (Susp).", "C) Revogou o Código Penal.", "D) Disciplinou o estatuto do desarmamento.", "E) Estabeleceu o calendário eleitoral."], "gabarito": "B", "comentario": "A lei organiza os órgãos de segurança pública, institui a PNSPDS e cria o Susp. Confira o texto no Planalto ou na Câmara antes de usar em prova."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre tipos de argumento.", "alternativas": ["A) A exemplificação substitui a necessidade de tese.", "B) A citação de autoridade dispensa qualquer explicação.", "C) A exemplificação ilustra a tese com um caso concreto.", "D) O argumento por causa não pode ser usado em texto dissertativo.", "E) A comparação é proibida em redação oficial."], "gabarito": "C", "comentario": "Exemplificação ilustra a tese com caso concreto e precisa estar ligada a ela. Citação de autoridade também precisa de explicação, e argumento por causa é um recurso comum em dissertação."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a conclusão de um texto dissertativo-argumentativo.", "alternativas": ["A) Deve trazer um argumento novo, não tratado antes.", "B) Deve repetir a introdução palavra por palavra.", "C) Deve sempre encerrar com uma pergunta sem resposta.", "D) Deve retomar a ideia central e, se o tema pedir, apresentar a proposta de intervenção.", "E) Deve ocupar metade do texto."], "gabarito": "D", "comentario": "A conclusão fecha o raciocínio: retoma a tese e, quando o tema pede, traz a proposta. Argumento novo na conclusão enfraquece a coerência."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre o uso de texto motivador na redação.", "alternativas": ["A) Deve ser copiado integralmente.", "B) É ignorado pela banca.", "C) Substitui o repertório e a tese.", "D) Deve aparecer apenas no título.", "E) Pode servir de apoio, mas deve ser reelaborado com palavras próprias, sem cópia de trechos longos."], "gabarito": "E", "comentario": "Texto motivador é apoio. Trecho longo copiado não é argumento próprio e ocupa linhas sem render conteúdo."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em uma redação com NC = 22, NE = 4 e TL = 20, o NPD é igual a:", "alternativas": ["A) 21,0", "B) 20,8", "C) 18,8", "D) 22,0", "E) 20,0"], "gabarito": "B", "comentario": "Desconto = 6 × (4 ÷ 20) = 1,2. NPD = 22 − 1,2 = 20,8. Num texto mais curto, o mesmo número de erros pesa mais, pois o TL é menor."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a proposta de intervenção em um texto dissertativo-argumentativo.", "alternativas": ["A) Pode ser genérica, como o governo deve agir.", "B) Dispensa a indicação de quem executa a ação.", "C) Deve ser viável e coerente com o problema discutido no texto.", "D) Não precisa ter relação com a tese defendida.", "E) Deve ser apresentada como primeira frase do texto."], "gabarito": "C", "comentario": "A proposta responde ao problema discutido e precisa ser viável. Proposta genérica ou fora da tese perde coerência, e a proposta costuma vir na conclusão."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a tese de um texto dissertativo-argumentativo.", "alternativas": ["A) Pode ser omitida quando o texto traz muitos dados.", "B) Deve ser apresentada apenas na conclusão.", "C) É dispensável em textos de concurso.", "D) Deve ser defendida ao longo dos parágrafos de desenvolvimento.", "E) Deve ser idêntica ao enunciado do tema."], "gabarito": "D", "comentario": "A tese é a posição defendida pelo texto e precisa ser sustentada no desenvolvimento. Dados sem tese não bastam, e a tese não é cópia do enunciado."},
+    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção em que a frase está redigida de acordo com a norma-padrão.", "alternativas": ["A) Ele foi à delegacia.", "B) Ele foi a delegacia.", "C) Ele foi na delegacia.", "D) Ele foi pra delegacia.", "E) Ele foi à a delegacia."], "gabarito": "A", "comentario": "Ir a com delegacia, substantivo feminino precedido de artigo, pede crase: foi à delegacia. As demais usam forma coloquial ou esquecem a crase, ou repetem a preposição."}
+  ],
+  "ofic": [],
+  "lei": []
+}

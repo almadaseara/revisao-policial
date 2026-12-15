@@ -1,0 +1,802 @@
+{
+  "id": "l25",
+  "titulo": "ECA (Lei 8.069/1990): crimes e ato infracional",
+  "resumo": [
+    {
+      "titulo": "A. Criança, adolescente e a regra da idade",
+      "texto": [
+        "O ECA define **criança** como a pessoa até 12 anos incompletos e **adolescente** quem tem entre 12 e 18 anos. A divisão muda por completo a resposta do Estado: quem tem menos de 18 anos é **inimputável**, ou seja, não comete crime, pratica **ato infracional**.",
+        "A idade que vale é a da **data da conduta**, não a do resultado. Quem atira aos 17 anos responde pelo ECA mesmo que a vítima morra depois de ele completar 18. Se o crime for permanente e a permanência continuar após os 18 anos, essa parte responde como adulto. A menoridade prova-se por **documento hábil** (Súmula 74 do STJ)."
+      ],
+      "lei": "Art. 2º: Considera-se criança, para os efeitos desta Lei, a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade.\nArt. 104: São penalmente inimputáveis os menores de 18 (dezoito) anos, sujeitos às medidas previstas nesta Lei. Parágrafo único: Para os efeitos desta Lei, deve ser considerada a idade do adolescente à data do fato.",
+      "itens": [
+        "Criança: até **12 anos incompletos**. Adolescente: entre **12 e 18 anos**.",
+        "Critério **biológico**: a maturidade do adolescente não altera a inimputabilidade.",
+        "Vale a idade na [[data da conduta]] (art. 104, parágrafo único).",
+        "Inimputável não é irresponsável: o adolescente responde por [[ato infracional]] e fica sujeito a medidas.",
+        "Menoridade provada por [[documento hábil]] (Súmula 74 do STJ)."
+      ],
+      "exemplo": "Adolescente de 17 anos atira contra um homem, que morre meses depois, já com o autor com 18 anos. O fato é ato infracional, julgado pelo ECA, porque a idade é a da data do disparo.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 74: para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=74.num.",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Pegadinha clássica: 'adolescente maduro responde como adulto'. Não responde. O critério é objetivo, pela idade."
+    },
+    {
+      "titulo": "B. Ato infracional e medidas socioeducativas",
+      "texto": [
+        "**Ato infracional** é a conduta descrita como crime ou contravenção penal (art. 103). O adolescente não é condenado criminalmente, e a resposta é uma **medida socioeducativa**, com finalidade pedagógica, mas com controle: pode ser cumprida em meio aberto ou fechado.",
+        "O art. 112 lista seis medidas, da mais branda à mais grave: advertência, obrigação de reparar o dano, prestação de serviços à comunidade, liberdade assistida, semiliberdade e internação. O juiz escolhe considerando a capacidade do adolescente e as circunstâncias do fato. **Medida socioeducativa não é pena**, mas a prescrição penal se aplica a ela (Súmula 338 do STJ)."
+      ],
+      "lei": "Art. 103: Considera-se ato infracional a conduta descrita como crime ou contravenção penal.",
+      "itens": [
+        "Ato infracional = conduta descrita como [[crime ou contravenção penal]] (art. 103).",
+        "Seis medidas do art. 112: [[advertência]], reparação do dano, prestação de serviços, liberdade assistida, [[semiliberdade]] e [[internação]].",
+        "Medida socioeducativa [[não é pena]], mas a prescrição penal se aplica a ela.",
+        "Internação: prazo máximo de [[três anos]] e reavaliação a cada seis meses.",
+        "Ato infracional não gera condenação criminal."
+      ],
+      "exemplo": "Adolescente de 15 anos pichou muro de prédio público. O juiz pode aplicar prestação de serviços à comunidade ou reparação do dano, sem internação, porque não houve grave ameaça nem violência.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 338: a prescrição penal é aplicável nas medidas sócio-educativas (Terceira Seção, 9/5/2007).",
+          "fonte": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=338.num.",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca cobra a diferença entre medida (não é pena) e prescrição (aplica-se a prescrição penal, Súmula 338 do STJ)."
+    },
+    {
+      "titulo": "C. Apreensão do adolescente e o flagrante",
+      "texto": [
+        "Adolescente que pratica ato infracional em flagrante **não é preso em flagrante**: ele sofre **apreensão**, com procedimento próprio do ECA. A apreensão só ocorre em flagrante de ato infracional ou por **ordem escrita e fundamentada** da autoridade judiciária (art. 106).",
+        "Apreendido o adolescente, a autoridade deve comunicar de imediato o juiz competente e a família ou a pessoa indicada (art. 107). O adolescente também tem direito à identificação dos responsáveis pela sua apreensão e a ser informado de seus direitos (art. 106, parágrafo único). Antes de iniciado o procedimento judicial, o Ministério Público pode conceder **remissão** (art. 126). Privar a liberdade do adolescente fora dessas hipóteses é crime (art. 230, detenção de 6 meses a 2 anos), ao qual, desde a **Lei 15.163/2025**, não se aplica a Lei 9.099/1995 (art. 230, §2º)."
+      ],
+      "lei": "Art. 230, §2º: Ao crime previsto neste artigo não se aplica a Lei nº 9.099, de 26 de setembro de 1995.",
+      "itens": [
+        "Adolescente: [[apreensão]], não prisão em flagrante.",
+        "Apreensão só em [[flagrante de ato infracional]] ou por ordem escrita e fundamentada (art. 106).",
+        "Comunicar imediatamente ao [[juiz]] e à [[família]] (art. 107).",
+        "[[Remissão]] é concedida pelo Ministério Público antes do processo judicial (art. 126).",
+        "Direito de saber quem o apreendeu.",
+        "Art. 230: privar a liberdade sem flagrante ou ordem escrita: detenção de [[6 meses a 2 anos]]; não se aplica a [[Lei 9.099]] (§2º)."
+      ],
+      "exemplo": "Policiais flagram adolescente de 16 anos furtando um celular. Lavra-se o auto de apreensão, comunica-se o juiz e a mãe, e o caso segue pelo rito do ECA, sem auto de prisão em flagrante.",
+      "juris": [
+        {
+          "t": "Lei 15.163/2025, art. 5º: acrescentou o §2º ao art. 230 do ECA, afastando a Lei 9.099/1995 do crime de apreensão indevida.",
+          "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15163.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Pegadinha: a banca troca 'apreensão' por 'prisão em flagrante' para testar. Quem tem menos de 18 anos é apreendido."
+    },
+    {
+      "titulo": "D. Internação: hipóteses e prazos",
+      "texto": [
+        "A internação é a medida mais grave e só cabe nas hipóteses do art. 122: ato infracional cometido com **grave ameaça ou violência a pessoa**; **reiteração** no cometimento de outras infrações graves; ou **descumprimento reiterado e injustificável** da medida anteriormente imposta. Não basta ser reincidente em qualquer ato infracional.",
+        "A internação provisória, antes da sentença, tem prazo máximo de 45 dias (art. 108). Na internação-sanção, decorrente de descumprimento, o prazo não passa de três meses (art. 122, §1º). Em nenhuma hipótese a internação excede três anos (art. 121, §3º), e a liberação é compulsória aos 21 anos (art. 121, §5º)."
+      ],
+      "lei": "Art. 122, caput: A medida de internação só poderá ser aplicada quando: I - tratar-se de ato infracional cometido mediante grave ameaça ou violência a pessoa; II - por reiteração no cometimento de outras infrações graves; III - por descumprimento reiterado e injustificável da medida anteriormente imposta.",
+      "itens": [
+        "Hipóteses (art. 122): [[grave ameaça ou violência]]; [[reiteração]] em infrações graves; descumprimento reiterado e injustificável.",
+        "Internação provisória: [[45 dias]] (art. 108).",
+        "Internação-sanção: até [[três meses]] (art. 122, §1º).",
+        "Prazo máximo: [[três anos]] (art. 121, §3º).",
+        "Liberação compulsória aos [[21 anos]] (art. 121, §5º).",
+        "Reavaliação da medida a cada [[seis meses]] (art. 121, §2º)."
+      ],
+      "exemplo": "Adolescente que furtou uma bicicleta sem violência, pela primeira vez, não pode ser internado. Se ele roubar com arma, a grave ameaça autoriza a internação.",
+      "juris": [
+        {
+          "t": "ECA, arts. 108, 121 (§§2º, 3º e 5º) e 122 (§§1º e 2º): prazos de 45 dias, reavaliação a cada 6 meses, máximo de 3 anos, liberação aos 21 anos e internação-sanção de até 3 meses.",
+          "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca cobra o número exato: 45 dias (internação provisória, art. 108), 3 meses (internação-sanção), 3 anos (máximo) e 21 anos (liberação compulsória). Conferido no texto do Planalto."
+    },
+    {
+      "titulo": "E. Crimes sexuais contra criança e adolescente (arts. 240 a 241-E)",
+      "texto": [
+        "Os crimes sexuais contra criança e adolescente estão no próprio ECA (arts. 240 a 241-E). A **Lei 15.487/2026** (de 6/8/2026, publicada e em vigor em 7/8/2026) elevou as penas de vários deles, trocou a referência a 'pornografia' por **violência sexual contra criança ou adolescente** (art. 241-E define o conceito, inclusive conteúdo fictício ou gerado por IA) e criou novas figuras. O tipo se define pelo **verbo**: produzir, vender, divulgar, adquirir ou simular são condutas diferentes, com penas diferentes.",
+        "Pela Lei 8.072/1990 (art. 1º, parágrafo único, VII), são **hediondos** apenas as formas indicadas: art. 240 (caput e §§1º e 2º), art. 241 (caput e parágrafo único), art. 241-A (caput e §§1º e 3º), art. 241-B (caput), art. 241-D (caput e §§1º e 2º) e art. 244-A (caput e §1º). O art. 241-C **não** foi incluído. O art. 241-D (aliciar menor de 14 anos) tem aumento de **1/3 a 2/3** se o agente usa IA ou deepfake, perfil falso, apps e jogos online, promessa de vantagem ou abusa de confiança ou autoridade."
+      ],
+      "lei": "Art. 240, caput (redação da Lei 15.487/2026, texto resumido): Produzir, reproduzir, dirigir, fotografar, filmar ou registrar, por qualquer meio, conteúdo de violência sexual contra criança ou adolescente: Pena - reclusão, de 4 (quatro) a 10 (dez) anos, e multa.",
+      "itens": [
+        "Art. 240: [[produzir ou registrar]] conteúdo de violência sexual; reclusão de 4 a 10 anos e multa.",
+        "Art. 241: [[vender ou expor à venda]]; 4 a 10 anos, com aumento de 1/3 se pela internet ou redes sociais.",
+        "Art. 241-A: [[divulgar]] (oferecer, trocar, transmitir, publicar); 4 a 10 anos.",
+        "Art. 241-B: [[adquirir, possuir ou armazenar]]; 3 a 6 anos. Acessar ou visualizar por streaming para satisfazer lascívia (§4º) tem a mesma pena.",
+        "Art. 241-C: [[simular]] participação por montagem ou inteligência artificial; 3 a 5 anos.",
+        "Art. 241-D: [[aliciar]] menor de 14 anos; 3 a 5 anos, com aumento de 1/3 a 2/3 em hipóteses como uso de IA ou perfil falso.",
+        "Hediondos: 240, 241, 241-A, 241-B, 241-D e 244-A, nas formas indicadas na Lei 8.072; o [[241-C]] não é hediondo."
+      ],
+      "exemplo": "Atílio, de 18 anos, monta com IA fotos de colegas adolescentes em cenas de nudez e guarda no celular. Quanto à vítima adolescente, responde pelo art. 241-C do ECA (simulação por montagem ou IA); quanto à colega maior de idade, pelo art. 216-B, parágrafo único, do CP.",
+      "juris": [
+        {
+          "t": "Lei 15.487/2026: alterou os arts. 240 a 241-D e 244-A do ECA, criou o art. 241-E, e incluiu essas figuras no rol de hediondos (Lei 8.072, art. 1º, parágrafo único, VII). Vigência: 7/8/2026.",
+          "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15487.htm",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Antes de responder, veja a data do fato: a redação anterior à Lei 15.487/2026 tinha penas menores (240 com 4 a 8 anos; 241-B com 1 a 4; 241-D com 1 a 3; 241-C com 1 a 3) e falava em 'cena de sexo explícito ou pornográfica'. A lei penal mais gravosa não retroage. Hediondez: não vale para todo e qualquer dispositivo; cuidado com o 241-C."
+    },
+    {
+      "titulo": "F. Crimes de violação de direitos (arts. 228 a 239)",
+      "texto": [
+        "Os arts. 228 a 236 tratam de condutas de omissão, documentação e violação de direitos de criança e adolescente (o art. 233 foi revogado). Em regra, a pena é de **detenção de seis meses a dois anos**; nos arts. 228 e 229 há forma culposa, com detenção de dois a seis meses ou multa. Os arts. 237 a 239 são mais graves e têm **reclusão**: subtrair criança de quem a tem sob guarda para colocá-la em lar substituto, prometer ou efetivar entrega de filho mediante paga ou recompensa e enviar criança ao exterior sem formalidades legais ou com fim de lucro.",
+        "Os crimes do ECA são de **ação penal pública incondicionada** (art. 227). O Ministério Público atua sem depender de representação. Além disso, o art. 226, §1º, afasta a **Lei 9.099/1995** de qualquer crime cometido contra criança ou adolescente, independentemente da pena, e o art. 226-A prevê aumento de 1/3 a 2/3 quando o agente mascara o IP ou outro identificador digital."
+      ],
+      "lei": "",
+      "itens": [
+        "Arts. 228 a 236: regra de [[detenção de seis meses a dois anos]] (o art. 233 foi revogado).",
+        "Art. 237: subtrair criança ou adolescente de quem tem sua guarda legal, para colocação em lar substituto: [[reclusão de dois a seis anos]] e multa.",
+        "Art. 238: prometer ou efetivar entrega de filho mediante [[paga ou recompensa]]: reclusão de 1 a 4 anos e multa (quem paga ou oferece também responde).",
+        "Art. 239: envio ao exterior com [[inobservância das formalidades]] ou com fim de lucro: reclusão de 4 a 6 anos e multa; 6 a 8 anos se há violência, grave ameaça ou fraude.",
+        "Ação penal [[pública incondicionada]] (art. 227); Lei 9.099 não se aplica (art. 226, §1º)."
+      ],
+      "exemplo": "Mãe que entrega o filho a terceiro em troca de dinheiro comete o crime do art. 238. Sem o pagamento, a conduta pode não se enquadrar nesse artigo.",
+      "juris": [],
+      "atencao": "Cuidado com a espécie de pena: 228 a 236 são detenção; 237, 238 e 239 são reclusão. Texto conferido no Planalto."
+    },
+    {
+      "titulo": "G. Armas, bebidas, fogos, exploração sexual e corrupção de menor (arts. 242 a 244-B)",
+      "texto": [
+        "O ECA pune quem vende, fornece ou entrega a criança ou adolescente arma, munição ou explosivo (art. 242, **reclusão de 3 a 6 anos**), bebida alcoólica ou produto que cause dependência (art. 243, **detenção de 2 a 4 anos** e multa, se o fato não constitui crime mais grave) e fogos de estampido ou de artifício, salvo os de baixo potencial (art. 244, detenção de 6 meses a 2 anos e multa). A expressão 'ainda que gratuitamente' alcança quem entrega sem cobrar nada. No art. 243, a expressão 'sem justa causa' vale para os outros produtos que causam dependência, e não para a bebida alcoólica.",
+        "O art. 244-A pune submeter criança ou adolescente à exploração sexual (reclusão de 4 a 10 anos e multa), com a mesma pena para o dono ou responsável pelo local, e cassação da licença do estabelecimento como efeito da condenação. O art. 244-B pune corromper ou facilitar a corrupção de menor de 18 anos, praticando infração penal com ele ou induzindo-o a praticá-la; também alcança a conduta por meios eletrônicos (§1º) e tem aumento de 1/3 se a infração é hedionda (§2º). O STJ entende que o crime é **formal** (Súmula 500)."
+      ],
+      "lei": "Art. 244-B, caput: Corromper ou facilitar a corrupção de pessoa menor de 18 (dezoito) anos, com ela praticando infração penal ou induzindo-a a praticá-la: Pena - reclusão, de 1 (um) a 4 (quatro) anos.",
+      "itens": [
+        "Art. 242: arma, munição ou explosivo; [[reclusão de 3 a 6 anos]].",
+        "Art. 243: bebida alcoólica ou substância que cause dependência; [[detenção de 2 a 4 anos]] e multa.",
+        "Art. 244: fogos de estampido ou artifício; detenção de 6 meses a 2 anos e multa.",
+        "Art. 244-A: exploração sexual; [[reclusão de 4 a 10 anos]] e multa.",
+        "Art. 244-B: corrupção de menor; [[reclusão de 1 a 4 anos]], com aumento de 1/3 se a infração é hedionda.",
+        "Corrupção de menor é [[delito formal]] (Súmula 500 do STJ).",
+        "Fornecimento [[ainda que gratuito]] também é crime (arts. 242 a 244)."
+      ],
+      "exemplo": "Adulto dá bebida alcoólica a adolescente de 16 anos, sem cobrar. A gratuidade não afasta o crime do art. 243.",
+      "juris": [
+        {
+          "t": "STJ, Súmula 500: a configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal (DJe 28/10/2013).",
+          "fonte": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=500.num.",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "Pegadinha: a banca pergunta se é preciso provar que o menor foi corrompido. Não é preciso (Súmula 500). Outra troca comum: o art. 242 é reclusão e o art. 243 é detenção."
+    },
+    {
+      "titulo": "H. Adolescente e adulto no mesmo crime",
+      "texto": [
+        "Quando um adulto usa um adolescente sem vontade própria para cometer o crime, o adulto responde pelo crime e o adolescente não responde penalmente. Se o adolescente entende o que faz e decide participar, ele não é instrumento: responde por **ato infracional**, e o adulto responde pelo crime, inclusive com as majorantes ou qualificadoras de concurso de pessoas quando a lei as prevê.",
+        "Na doutrina, prevalece que o produto de ato infracional também serve de objeto para a receptação, porque o crime de origem não precisa ser crime pelo CP, basta que seja ilícito penal, como o ato infracional."
+      ],
+      "lei": "",
+      "itens": [
+        "Adolescente que decide participar com adulto: responde por [[ato infracional]].",
+        "Adulto que o usa como instrumento: responde pelo [[crime]], e o adolescente não responde penalmente.",
+        "O adulto pode responder com a [[majorante de concurso]] quando a lei prevê.",
+        "Corrupção de menor (244-B) pode existir junto, sem prova de corrupção efetiva.",
+        "Produto de ato infracional pode ser objeto de [[receptação]]."
+      ],
+      "exemplo": "Adolescente de 17 anos decide participar de um roubo ao lado de um adulto. Ele responde por ato infracional análogo ao roubo, e o adulto responde pelo roubo com a majorante, se houver.",
+      "juris": [],
+      "atencao": "Confira a classificação da receptação de produto de ato infracional na doutrina antes de citar em prova (ponto não verificado em fonte oficial), porque a questão é controversa."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Criança × adolescente × imputabilidade",
+      "cor": "azul",
+      "linhas": [
+        "Criança: até 12 anos incompletos (medidas de proteção, art. 101)",
+        "Adolescente: entre 12 e 18 anos (responde por ato infracional)",
+        "Maior de 18 anos: imputável, responde pelo CP e leis penais",
+        "Idade: a da data da conduta (art. 104, parágrafo único)"
+      ],
+      "caiEmProva": "A idade vale na data da conduta, não na do resultado."
+    },
+    {
+      "titulo": "Ato infracional × crime",
+      "cor": "verde",
+      "linhas": [
+        "Ato infracional: conduta descrita como crime ou contravenção (art. 103)",
+        "Julgado pelo ECA, com procedimento próprio",
+        "Resposta: medida socioeducativa, com finalidade pedagógica",
+        "Não é pena e não gera condenação criminal"
+      ],
+      "caiEmProva": "A banca troca 'medida' por 'pena' para testar a diferença."
+    },
+    {
+      "titulo": "Medidas socioeducativas (art. 112)",
+      "cor": "roxo",
+      "linhas": [
+        "Advertência",
+        "Obrigação de reparar o dano",
+        "Prestação de serviços à comunidade",
+        "Liberdade assistida",
+        "Semiliberdade",
+        "Internação"
+      ],
+      "caiEmProva": "As seis medidas do art. 112 aparecem em sequência nas questões."
+    },
+    {
+      "titulo": "Apreensão × prisão em flagrante",
+      "cor": "vermelho",
+      "linhas": [
+        "Adolescente: apreensão (procedimento do ECA)",
+        "Adulto: prisão em flagrante (CPP)",
+        "Apreensão em flagrante de ato infracional ou por ordem escrita e fundamentada (art. 106)",
+        "Comunicar juiz e família de imediato (art. 107)"
+      ],
+      "caiEmProva": "Adolescente é apreendido, não preso em flagrante."
+    },
+    {
+      "titulo": "Prazos da internação",
+      "cor": "laranja",
+      "linhas": [
+        "Hipóteses: art. 122 (grave ameaça ou violência; reiteração; descumprimento)",
+        "Provisória: 45 dias (art. 108)",
+        "Por descumprimento (sanção): até 3 meses (art. 122, §1º)",
+        "Máximo: 3 anos (art. 121, §3º)",
+        "Liberação compulsória: 21 anos (art. 121, §5º)"
+      ],
+      "caiEmProva": "Prazo máximo de três anos e liberação compulsória aos 21."
+    },
+    {
+      "titulo": "Crimes sexuais do ECA (Lei 15.487/2026)",
+      "cor": "vermelho",
+      "linhas": [
+        "240: produzir ou registrar, 4 a 10 anos",
+        "241: vender ou expor à venda, 4 a 10 anos",
+        "241-A: divulgar, 4 a 10 anos",
+        "241-B: adquirir, possuir ou armazenar, 3 a 6 anos",
+        "241-C: simular por montagem ou IA, 3 a 5 anos (não é hediondo)",
+        "241-D: aliciar menor de 14 anos, 3 a 5 anos"
+      ],
+      "caiEmProva": "O verbo define o crime, e as penas mudaram em 2026."
+    },
+    {
+      "titulo": "Detenção × reclusão no ECA",
+      "cor": "azul",
+      "linhas": [
+        "Arts. 228 a 236: detenção de 6 meses a 2 anos (regra; 233 revogado)",
+        "Art. 237 (subtração de criança): reclusão de 2 a 6 anos",
+        "Art. 238 (entrega mediante paga): reclusão de 1 a 4 anos",
+        "Art. 239 (envio ao exterior): reclusão de 4 a 6 anos",
+        "Art. 242 (arma): reclusão de 3 a 6 anos; art. 243 (bebida): detenção de 2 a 4 anos",
+        "Art. 244-A (exploração sexual): reclusão de 4 a 10 anos",
+        "Art. 244-B (corrupção de menor): reclusão de 1 a 4 anos"
+      ],
+      "caiEmProva": "Cuidado com a espécie de pena em cada artigo: detenção ou reclusão."
+    },
+    {
+      "titulo": "Ação penal e hediondez",
+      "cor": "verde",
+      "linhas": [
+        "Crimes do ECA: ação pública incondicionada (art. 227)",
+        "Lei 9.099 não se aplica a crimes contra criança e adolescente (art. 226, §1º)",
+        "Hediondos: 240, 241, 241-A, 241-B, 241-D e 244-A, nas formas da Lei 8.072 (art. 1º, parágrafo único, VII)",
+        "Art. 241-C: não é hediondo",
+        "Art. 244-B: delito formal (Súmula 500 do STJ)"
+      ],
+      "caiEmProva": "Crime do ECA não depende de representação da vítima."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Inimputabilidade do menor de 18 anos (critério biológico)",
+      "banca": "Ambas",
+      "como": "A pegadinha é achar que adolescente maduro responde como adulto. A resposta é não."
+    },
+    {
+      "ponto": "Idade na data da conduta (art. 104, parágrafo único)",
+      "banca": "Ambas",
+      "como": "Quem completa 18 anos antes do resultado continua no ECA, se a conduta foi antes."
+    },
+    {
+      "ponto": "Ato infracional × crime",
+      "banca": "Cebraspe",
+      "como": "Questões trocam 'medida socioeducativa' por 'pena' para testar a natureza da resposta."
+    },
+    {
+      "ponto": "Apreensão do adolescente (não prisão em flagrante)",
+      "banca": "Ambas",
+      "como": "O termo errado aparece em alternativas para testar quem conhece o procedimento do ECA."
+    },
+    {
+      "ponto": "Hipóteses de internação (art. 122)",
+      "banca": "Cebraspe",
+      "como": "A banca separa reincidência simples de reiteração em infrações graves, e pede o caso concreto."
+    },
+    {
+      "ponto": "Prazos: 45 dias, 3 meses, 3 anos e 21 anos",
+      "banca": "AOCP",
+      "como": "Cobra-se o número exato: 45 dias (art. 108), 3 meses (art. 122, §1º), 3 anos e 21 anos (art. 121)."
+    },
+    {
+      "ponto": "Remissão do Ministério Público (art. 126)",
+      "banca": "AOCP",
+      "como": "Remissão é ato do MP antes do procedimento judicial. Não é sentença nem medida judicial."
+    },
+    {
+      "ponto": "Crimes sexuais do ECA e penas atuais (240, 241-A a 241-D)",
+      "banca": "Ambas",
+      "como": "A prova pode trazer a redação antiga ('cena de sexo explícito ou pornográfica', penas menores). Verifique a data do fato e a Lei 15.487/2026."
+    },
+    {
+      "ponto": "Hediondez dos crimes do ECA",
+      "banca": "Cebraspe",
+      "como": "A lista (240, 241, 241-A, 241-B, 241-D, 244-A) é cobrada item por item, e o 241-C fica de fora. Só valem as formas indicadas na Lei 8.072."
+    },
+    {
+      "ponto": "Corrupção de menor (art. 244-B) como delito formal",
+      "banca": "Ambas",
+      "como": "Súmula 500 do STJ: basta a conduta, sem prova de corrupção efetiva."
+    },
+    {
+      "ponto": "Ação penal pública incondicionada (art. 227)",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: não se exige representação para os crimes do ECA."
+    },
+    {
+      "ponto": "Subtrair criança (237) × entregar mediante paga (238)",
+      "banca": "AOCP",
+      "como": "A banca troca os verbos e as penas para confundir os dois artigos."
+    },
+    {
+      "ponto": "Fornecer bebida alcoólica a adolescente, mesmo gratuitamente (243)",
+      "banca": "Cebraspe",
+      "como": "A gratuidade não afasta o crime. Esse ponto cai como item certo ou errado."
+    },
+    {
+      "ponto": "Adolescente instrumento × participante",
+      "banca": "Ambas",
+      "como": "Adolescente que decide participar responde por ato infracional. Adulto que o usa como instrumento responde pelo crime."
+    },
+    {
+      "ponto": "Prescrição nas medidas socioeducativas (Súmula 338 do STJ)",
+      "banca": "Cebraspe",
+      "como": "Item que cobra a aplicação da prescrição penal, não a imprescritibilidade."
+    },
+    {
+      "ponto": "Menoridade provada por documento hábil (Súmula 74 do STJ)",
+      "banca": "AOCP",
+      "como": "Alternativa que aceita qualquer prova, inclusive testemunhal, costuma estar errada."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Adolescente de 12 anos incompletos ou completos? Quem tem 12 anos incompletos é o quê?",
+      "v": "Criança (art. 2º). Adolescente é quem tem de 12 a 18 anos."
+    },
+    {
+      "f": "Adolescente de 17 anos atira; a vítima morre depois de ele completar 18. Quem responde pelo ECA?",
+      "v": "Ele responde pelo ECA, porque a idade vale na data da conduta (art. 104, parágrafo único)."
+    },
+    {
+      "f": "Adolescente de 16 anos é muito maduro. Ele responde como adulto?",
+      "v": "Não. O critério é biológico: menos de 18 anos é inimputável."
+    },
+    {
+      "f": "Adolescente em flagrante de roubo: prisão em flagrante ou apreensão?",
+      "v": "Apreensão, com procedimento do ECA."
+    },
+    {
+      "f": "Fora de flagrante, quem pode determinar a apreensão do adolescente?",
+      "v": "Só a autoridade judiciária, por ordem escrita e fundamentada (art. 106)."
+    },
+    {
+      "f": "Após apreender adolescente, a quem a autoridade comunica de imediato?",
+      "v": "Ao juiz competente e à família ou pessoa indicada (art. 107)."
+    },
+    {
+      "f": "Quem concede a remissão, e em que fase do procedimento?",
+      "v": "O Ministério Público, antes de iniciado o procedimento judicial (art. 126)."
+    },
+    {
+      "f": "Quais são as seis medidas socioeducativas, em ordem?",
+      "v": "Advertência, reparação do dano, prestação de serviços, liberdade assistida, semiliberdade e internação (art. 112)."
+    },
+    {
+      "f": "Medida socioeducativa prescreve?",
+      "v": "Sim: aplica-se a prescrição penal (Súmula 338 do STJ)."
+    },
+    {
+      "f": "Adolescente de 15 anos furta sem violência, pela primeira vez. Pode ser internado?",
+      "v": "Não. Só nas hipóteses do art. 122: grave ameaça ou violência, reiteração em infrações graves ou descumprimento reiterado."
+    },
+    {
+      "f": "Prazo da internação provisória?",
+      "v": "45 dias (art. 108)."
+    },
+    {
+      "f": "Prazo da internação-sanção por descumprimento?",
+      "v": "Até três meses (art. 122, §1º)."
+    },
+    {
+      "f": "Prazo máximo de internação?",
+      "v": "Três anos, em nenhuma hipótese (art. 121, §3º)."
+    },
+    {
+      "f": "Em que idade a liberação do internado é compulsória?",
+      "v": "Aos 21 anos (art. 121, §5º)."
+    },
+    {
+      "f": "De quanto em quanto tempo a internação é reavaliada?",
+      "v": "A cada seis meses (art. 121, §2º)."
+    },
+    {
+      "f": "Art. 240 do ECA: qual é a conduta central?",
+      "v": "Produzir, reproduzir, dirigir, fotografar, filmar ou registrar conteúdo de violência sexual contra criança ou adolescente (antes da Lei 15.487/2026, 'cena de sexo explícito ou pornográfica')."
+    },
+    {
+      "f": "Pena do art. 240 após a Lei 15.487/2026?",
+      "v": "Reclusão de 4 a 10 anos e multa (antes: 4 a 8)."
+    },
+    {
+      "f": "Adquirir ou armazenar material do art. 241-B: pena?",
+      "v": "Reclusão de 3 a 6 anos e multa (antes: 1 a 4)."
+    },
+    {
+      "f": "Montar com IA cena sexual de adolescente: qual artigo?",
+      "v": "Art. 241-C do ECA (simulação por montagem ou inteligência artificial)."
+    },
+    {
+      "f": "Aliciar menor de 14 anos para ato libidinoso: artigo e pena?",
+      "v": "Art. 241-D, reclusão de 3 a 5 anos e multa (antes: 1 a 3), com aumento de 1/3 a 2/3 se usar IA, perfil falso etc."
+    },
+    {
+      "f": "Quais crimes do ECA são hediondos?",
+      "v": "Arts. 240, 241, 241-A, 241-B, 241-D e 244-A, nas formas indicadas na Lei 8.072 (art. 1º, parágrafo único, VII). O 241-C não é hediondo."
+    },
+    {
+      "f": "Crimes do ECA dependem de representação da vítima?",
+      "v": "Não. São de ação pública incondicionada (art. 227)."
+    },
+    {
+      "f": "Subtrair criança de quem tem sua guarda legal: artigo e pena?",
+      "v": "Art. 237: reclusão de 2 a 6 anos e multa."
+    },
+    {
+      "f": "Entregar filho mediante paga: artigo e pena?",
+      "v": "Art. 238: reclusão de 1 a 4 anos e multa."
+    },
+    {
+      "f": "Enviar criança ao exterior sem formalidades: artigo e pena?",
+      "v": "Art. 239: reclusão de 4 a 6 anos e multa."
+    },
+    {
+      "f": "Corrupção de menor (244-B): pena?",
+      "v": "Reclusão de 1 a 4 anos."
+    },
+    {
+      "f": "Para a corrupção de menor, é preciso provar que o menor foi corrompido?",
+      "v": "Não. É delito formal (Súmula 500 do STJ)."
+    },
+    {
+      "f": "Vender bebida alcoólica a adolescente sem cobrar nada é crime?",
+      "v": "Sim: o art. 243 alcança o fornecimento 'ainda que gratuitamente' (detenção de 2 a 4 anos e multa)."
+    },
+    {
+      "f": "Entregar arma a adolescente: artigo e pena?",
+      "v": "Art. 242 do ECA: reclusão de 3 a 6 anos."
+    },
+    {
+      "f": "Produto de ato infracional pode ser objeto de receptação?",
+      "v": "Prevalece que sim na doutrina (ponto controverso; confira)."
+    },
+    {
+      "f": "Adolescente que decide participar de roubo com um adulto: responde por quê?",
+      "v": "Por ato infracional. O adulto responde pelo crime."
+    },
+    {
+      "f": "Adulto que usa adolescente como instrumento sem vontade própria: quem responde pelo crime?",
+      "v": "O adulto. O adolescente não responde penalmente."
+    },
+    {
+      "f": "Como se prova a menoridade?",
+      "v": "Por documento hábil (Súmula 74 do STJ)."
+    },
+    {
+      "f": "Adolescente apreendido: tem direito a saber quem o apreendeu?",
+      "v": "Sim (art. 106, parágrafo único)."
+    },
+    {
+      "f": "Art. 230 do ECA: privar adolescente de liberdade sem flagrante nem ordem escrita. Pena e Lei 9.099?",
+      "v": "Detenção de 6 meses a 2 anos; desde a Lei 15.163/2025 não se aplica a Lei 9.099 (§2º)."
+    },
+    {
+      "f": "Art. 241-C: é crime hediondo?",
+      "v": "Não. A Lei 15.487/2026 incluiu como hediondos outros dispositivos (240, 241, 241-A, 241-B, 241-D, 244-A), mas não o 241-C."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Adolescente de dezessete anos que pratica roubo responde por ato infracional, e não por crime, e fica sujeito às medidas previstas no ECA.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Ato infracional é a conduta descrita como crime ou contravenção (art. 103). O menor de 18 anos é inimputável (art. 104), por isso responde com as medidas do ECA."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A maturidade intelectual e emocional do adolescente de dezesseis anos deve ser avaliada caso a caso para definir se ele responde como adulto.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O critério de inimputabilidade é biológico: basta ter menos de 18 anos na data da conduta. A maturidade do adolescente não é avaliada caso a caso (art. 104)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o adolescente completa 18 anos antes de o resultado do crime ocorrer, ele responde pelo ECA, porque a idade se apura na data da conduta.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A idade vale na data da conduta (art. 104, parágrafo único). O exemplo do atirador de 17 anos, cuja vítima morre depois, mostra a regra na prática."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Adolescente flagrado em ato infracional é submetido à prisão em flagrante, com lavratura de auto de prisão nos termos do CPP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Adolescente não é preso em flagrante: sofre apreensão com procedimento próprio do ECA (arts. 106 e 107). A troca do termo é a pegadinha do item."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A internação por ato infracional não pode durar mais de três anos, em nenhuma hipótese.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 121, §3º, fixa três anos como limite máximo da internação, independentemente do número de infrações."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Basta a reincidência em qualquer ato infracional para autorizar a internação do adolescente.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 122 exige grave ameaça ou violência, reiteração em infrações graves ou descumprimento reiterado e injustificável. A reincidência simples não basta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A prescrição penal se aplica às medidas socioeducativas, segundo a jurisprudência do STJ.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A Súmula 338 do STJ reconhece a prescrição penal nas medidas socioeducativas, embora elas não sejam penas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para comprovar a menoridade, admite-se qualquer meio de prova, inclusive a prova testemunhal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A jurisprudência do STJ (Súmula 74) exige documento hábil para provar a menoridade. Testemunha não substitui o documento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Vender bebida alcoólica a adolescente configura crime do ECA mesmo quando a entrega é feita sem cobrança de valor.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 243 alcança quem vende, fornece ou entrega 'ainda que gratuitamente' bebida alcoólica a criança ou adolescente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A corrupção de menor, prevista no art. 244-B do ECA, exige prova de que o menor foi efetivamente corrompido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 500 do STJ afirma que o crime independe da prova da efetiva corrupção, por ser delito formal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes definidos no ECA são de ação penal pública incondicionada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 227 do ECA estabelece a ação pública incondicionada. O Ministério Público não depende de representação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de divulgar registro de violência sexual envolvendo adolescente (art. 241-A do ECA) depende de representação da vítima.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Os crimes do ECA são de ação pública incondicionada (art. 227). Não há representação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes dos arts. 240, 241, 241-A, 241-B, 241-D e 244-A do ECA, nas formas indicadas na Lei 8.072/1990, são hediondos, e o art. 241-C não está nesse rol.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A Lei 15.487/2026 incluiu essas figuras no art. 1º, parágrafo único, VII, da Lei 8.072, apenas nas formas ali indicadas (por exemplo, caput e §§1º e 2º do art. 240). O art. 241-C não foi incluído."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O art. 240 do ECA pune quem produz ou registra conteúdo de violência sexual envolvendo criança, e também quem apenas adquire o material, com a mesma pena.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Adquirir ou armazenar é conduta do art. 241-B, com pena própria, menor que a do art. 240. Cada verbo tem sua pena."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Segundo o ECA, considera-se criança a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos. Assinale a alternativa correta sobre a responsabilização de um adolescente de 16 anos que pratica conduta descrita como crime.",
+      "alternativas": [
+        "A) Responde penalmente como adulto, pois tem discernimento.",
+        "B) Não comete crime, mas ato infracional, sujeito às medidas previstas no ECA.",
+        "C) Responde pelo Código Penal, com a pena reduzida em um terço.",
+        "D) Não responde por nada, pois é inimputável e o ECA não se aplica.",
+        "E) Fica sujeito à prisão em flagrante, sem apreensão."
+      ],
+      "gabarito": "B",
+      "comentario": "A conduta descrita como crime é ato infracional (art. 103), e o inimputável sujeita-se às medidas do ECA (art. 104). A alternativa A erra pelo critério biológico, e a C aplica o CP, que não vale para menor de 18 anos. A D erra porque o ECA se aplica e a E confunde apreensão com prisão em flagrante."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um adolescente foi apreendido em flagrante por ato infracional equivalente a roubo. Assinale a alternativa correta sobre a apreensão e a comunicação.",
+      "alternativas": [
+        "A) O adolescente deve ser preso em flagrante e levado à delegacia comum.",
+        "B) A apreensão só pode ser feita em flagrante ou por ordem escrita e fundamentada da autoridade judiciária.",
+        "C) Não é necessário comunicar ao juiz nem à família.",
+        "D) A apreensão depende de representação da vítima.",
+        "E) Somente a família pode determinar a apreensão."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 106 limita a apreensão ao flagrante de ato infracional ou à ordem escrita e fundamentada. O art. 107 exige comunicação imediata ao juiz e à família, o que torna a alternativa C falsa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a internação de adolescente, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser aplicada por reincidência em qualquer ato infracional.",
+        "B) O prazo máximo é de cinco anos.",
+        "C) Em nenhuma hipótese o período máximo de internação excederá três anos.",
+        "D) A liberação é compulsória aos dezoito anos.",
+        "E) A internação provisória pode durar até um ano."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 121, §3º, fixa o teto de três anos. A liberação compulsória é aos 21 anos (art. 121, §5º), e a internação provisória tem prazo máximo de 45 dias (art. 108), o que afasta as alternativas D e E."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à corrupção de menores, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Exige prova da efetiva corrupção do menor.",
+        "B) Só se configura se o agente for maior de 21 anos.",
+        "C) É crime de ação penal privada.",
+        "D) É crime formal: independe da prova da efetiva corrupção do menor.",
+        "E) Foi revogado pela Lei 14.344/2022."
+      ],
+      "gabarito": "D",
+      "comentario": "A Súmula 500 do STJ trata a corrupção de menor como delito formal, do art. 244-B do ECA. A alternativa E é falsa, porque a Lei 14.344/2022 trata de violência doméstica e não revoga o ECA."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos do ECA e da jurisprudência do STJ, assinale a alternativa correta sobre a prescrição das medidas socioeducativas.",
+      "alternativas": [
+        "A) Não se aplica a prescrição, pois a medida é imprescritível.",
+        "B) Aplica-se a prescrição penal, segundo a Súmula 338 do STJ.",
+        "C) Aplica-se a prescrição civil de cinco anos.",
+        "D) Só se aplica a prescrição para medidas em meio aberto.",
+        "E) A prescrição conta-se somente após os 21 anos."
+      ],
+      "gabarito": "B",
+      "comentario": "A Súmula 338 do STJ reconhece a prescrição penal nas medidas socioeducativas. As demais alternativas criam regras que não existem, como a imprescritibilidade ou a distinção entre meio aberto e fechado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o fornecimento de bebida alcoólica a criança ou adolescente, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Só é crime a venda onerosa.",
+        "B) Ainda que gratuitamente, o fornecimento pode configurar o crime do art. 243 do ECA.",
+        "C) Não é crime se o adolescente tiver 17 anos.",
+        "D) É contravenção penal.",
+        "E) Depende de representação do adolescente."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 243 do ECA alcança a entrega 'ainda que gratuitamente'. A idade de 17 anos ainda caracteriza adolescente, e o crime é de ação pública incondicionada (art. 227)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de divulgar, por qualquer meio, registro de violência sexual envolvendo adolescente (art. 241-A do ECA), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Só se configura com divulgação onerosa.",
+        "B) É crime de ação penal privada.",
+        "C) Adquirir o material é conduta do tipo do art. 241-A.",
+        "D) Pune quem divulga o material, sem exigir pagamento.",
+        "E) Só se aplica a maiores de 21 anos."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 241-A não exige pagamento. Adquirir é conduta do art. 241-B, e a ação penal é pública incondicionada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a remissão no procedimento de apuração de ato infracional, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É concedida pelo juiz, depois da sentença.",
+        "B) É concedida pelo Ministério Público, antes de iniciado o procedimento judicial.",
+        "C) É uma espécie de medida de internação.",
+        "D) Exclui a necessidade de comunicação à família do apreendido.",
+        "E) Depende sempre de pagamento de reparação pelo adolescente."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 126 do ECA atribui ao Ministério Público a remissão antes de iniciado o procedimento judicial. A remissão não é medida de internação nem sentença."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Del Pol (PC SC)",
+      "tipo": "me",
+      "enunciado": "Atílio, 18 anos, aluno do ensino médio de uma escola privada, por meio de um aplicativo que se vale de inteligência artificial, fez montagens de fotos de duas colegas de classe, Samantha, 17 anos, e Diana, 18 anos, e as armazenou em seu aparelho de telefone celular. Nas montagens, as alunas apareciam nuas. Desta forma, é correto afirmar que",
+      "alternativas": [
+        "a) não deverá responder criminalmente, em razão da atipicidade de suas condutas.",
+        "b) deverá responder exclusivamente pelo crime previsto no art. 216-B, § único do Código Penal.",
+        "c) deverá responder exclusivamente pelo crime previsto no art. 241-C do ECA.",
+        "d) deverá responder pelos crimes do art. 216-B, § único do Código Penal e pelo art. 241-C do ECA.",
+        "e) deverá responder pelos crimes do art. 216-B, § único e pelo art. 139, ambos do Código Penal, e pelo art. 241-C do ECA."
+      ],
+      "gabarito": "D",
+      "comentario": "A vítima maior de idade (Diana) é protegida pelo art. 216-B, parágrafo único, do CP (montagem de nudez íntima). A vítima adolescente (Samantha) atrai o art. 241-C do ECA, que pune a simulação de participação de adolescente por montagem, o que afasta as alternativas que a deixam sem tipificação. O gabarito segue a redação da época da prova (2024); o art. 241-C foi alterado pela Lei 15.487/2026 (pena de 3 a 5 anos e referência a violência sexual)."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Art. 2º",
+      "x": "Considera-se criança, para os efeitos desta Lei, a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade."
+    },
+    {
+      "a": "Art. 103",
+      "x": "Considera-se ato infracional a conduta descrita como crime ou contravenção penal."
+    },
+    {
+      "a": "Art. 104, caput e parágrafo único",
+      "x": "São penalmente inimputáveis os menores de 18 (dezoito) anos, sujeitos às medidas previstas nesta Lei.\nParágrafo único. Para os efeitos desta Lei, deve ser considerada a idade do adolescente à data do fato."
+    },
+    {
+      "a": "Art. 121, §§ 3º e 5º",
+      "x": "§ 3º Em nenhuma hipótese o período máximo de internação excederá a três anos.\n§ 5º A liberação será compulsória aos vinte e um anos de idade."
+    },
+    {
+      "a": "Art. 122, caput",
+      "x": "A medida de internação só poderá ser aplicada quando: I - tratar-se de ato infracional cometido mediante grave ameaça ou violência a pessoa; II - por reiteração no cometimento de outras infrações graves; III - por descumprimento reiterado e injustificável da medida anteriormente imposta."
+    },
+    {
+      "a": "Art. 226, §1º",
+      "x": "Aos crimes cometidos contra a criança e o adolescente, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995."
+    },
+    {
+      "a": "Art. 230, §2º (Lei 15.163/2025)",
+      "x": "Ao crime previsto neste artigo não se aplica a Lei nº 9.099, de 26 de setembro de 1995."
+    },
+    {
+      "a": "Art. 240, caput (redação da Lei 15.487/2026, texto resumido)",
+      "x": "Produzir, reproduzir, dirigir, fotografar, filmar ou registrar, por qualquer meio, conteúdo de violência sexual contra criança ou adolescente: Pena - reclusão, de 4 (quatro) a 10 (dez) anos, e multa."
+    },
+    {
+      "a": "Art. 244-B, caput",
+      "x": "Corromper ou facilitar a corrupção de pessoa menor de 18 (dezoito) anos, com ela praticando infração penal ou induzindo-a a praticá-la: Pena - reclusão, de 1 (um) a 4 (quatro) anos."
+    }
+  ]
+}

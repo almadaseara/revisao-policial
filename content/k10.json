@@ -1,0 +1,928 @@
+{
+  "id": "k10",
+  "titulo": "Poder Judiciário",
+  "resumo": [
+    {
+      "titulo": "A. Garantias dos magistrados (art. 95, I a III)",
+      "texto": [
+        "Os juízes têm **vitaliciedade**, **inamovibilidade** e **irredutibilidade de subsídio**. Essas garantias existem para que o juiz decida sem medo de perder o cargo ou ser removido por retaliação.",
+        "A vitaliciedade no 1º grau só é adquirida após **2 anos de exercício**. Nesse período, a perda do cargo depende de **deliberação do tribunal** a que o juiz está vinculado. Depois dos 2 anos, só por **sentença transitada em julgado**.",
+        "Vitaliciedade não é estabilidade de servidor público. O juiz vitalício perde o cargo somente por sentença, e não por ato administrativo."
+      ],
+      "lei": "Art. 95. Os juízes gozam das seguintes garantias: I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado; II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII; III - irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I.",
+      "itens": [
+        "A vitaliciedade no 1º grau é adquirida após [[2 anos de exercício]].",
+        "Antes da vitaliciedade, a perda do cargo depende de [[deliberação do tribunal]] a que o juiz está vinculado.",
+        "Depois da vitaliciedade, a perda do cargo só ocorre por [[sentença transitada em julgado]].",
+        "A inamovibilidade cede apenas por [[interesse público]], na forma do art. 93, VIII.",
+        "A irredutibilidade protege o [[subsídio]] contra redução."
+      ],
+      "exemplo": "Juíza com 1 ano de exercício no 1º grau comete falta grave. Quem decide sobre a perda do cargo é o tribunal ao qual ela está vinculada, e não o Executivo.",
+      "juris": [],
+      "atencao": "Não confunda vitaliciedade com estabilidade. A banca cobra o marco de 2 anos e a diferença entre a deliberação do tribunal (antes) e a sentença transitada em julgado (depois)."
+    },
+    {
+      "titulo": "B. Vedações aos magistrados (art. 95, parágrafo único)",
+      "texto": [
+        "As vedações protegem a imparcialidade. O juiz não pode acumular atividades que o aproximem de interesses em disputa.",
+        "A única acumulação permitida é a de **uma função de magistério**. O juiz não pode exercer outro cargo ou função, ainda que em disponibilidade, salvo essa exceção.",
+        "A **quarentena** de **3 anos** impede o juiz que deixou o cargo, por aposentadoria ou exoneração, de advogar no juízo ou tribunal do qual se afastou."
+      ],
+      "itens": [
+        "É vedado ao juiz exercer outro cargo ou função, [[salvo uma de magistério]].",
+        "É vedado ao juiz receber custas ou participação em processo, a qualquer título.",
+        "É vedado ao juiz dedicar-se à [[atividade político-partidária]].",
+        "É vedado receber auxílios de particulares, [[ressalvadas as exceções previstas em lei]].",
+        "A quarentena para advogar no juízo ou tribunal de origem é de [[3 anos]]."
+      ],
+      "exemplo": "Juiz aposentado em março quer advogar no mesmo tribunal em janeiro do ano seguinte. Não pode: a quarentena de 3 anos ainda está em curso.",
+      "juris": [],
+      "atencao": "A quarentena vale para o juízo ou tribunal do qual o juiz se afastou, e não para qualquer tribunal do país."
+    },
+    {
+      "titulo": "C. Ingresso na magistratura e quinto constitucional (arts. 93, I, e 94)",
+      "texto": [
+        "O ingresso na carreira da magistratura de 1º grau se dá por **concurso público** com participação da OAB, exigidos **3 anos de atividade jurídica** do bacharel.",
+        "O **quinto constitucional** reserva 1/5 dos lugares dos TRFs, dos TJs e do TJDFT a membros do Ministério Público e a advogados de notório saber jurídico, com **mais de 10 anos** de carreira ou de efetiva atividade profissional.",
+        "O procedimento é escalonado: os órgãos de classe formam **lista sêxtupla**; o tribunal reduz a **lista tríplice**; o Poder Executivo escolhe um nome em **20 dias**."
+      ],
+      "lei": "Art. 94. Um quinto dos lugares dos Tribunais Regionais Federais, dos Tribunais dos Estados, e do Distrito Federal e Territórios será composto de membros, do Ministério Público, com mais de dez anos de carreira, e de advogados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes. Parágrafo único. Recebidas as indicações, o tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, nos vinte dias subseqüentes, escolherá um de seus integrantes para nomeação.",
+      "itens": [
+        "No quinto constitucional, o requisito é de mais de [[10 anos]] de carreira ou de atividade profissional.",
+        "A indicação inicial é feita em [[lista sêxtupla]] pelos órgãos de representação da classe.",
+        "O tribunal forma a [[lista tríplice]] e a envia ao Executivo.",
+        "O Executivo escolhe em [[20 dias]] um dos integrantes da lista tríplice."
+      ],
+      "exemplo": "Advogado com 12 anos de atividade é indicado pela OAB em lista sêxtupla. O TJ reduz a lista a três nomes e o Governador escolhe um deles em 20 dias.",
+      "juris": [],
+      "atencao": "A banca troca os números: 10 anos (e não 5), 6 nomes na primeira lista (e não 3), 20 dias para o Executivo (e não 30)."
+    },
+    {
+      "titulo": "D. Autonomia dos tribunais e decisões administrativas (art. 96, I, a)",
+      "texto": [
+        "Os tribunais elegem seus órgãos diretivos e elaboram seus regimentos internos. Essa autonomia administrativa e financeira é a base da independência do Judiciário.",
+        "As decisões administrativas dos tribunais são **motivadas** e tomadas em **sessão pública**. As decisões disciplinares exigem **maioria absoluta**.",
+        "A EC 134/2024 alterou a eleição dos órgãos diretivos dos TJs com mais de 170 desembargadores (eleição entre os membros do pleno, com mandato de 2 anos). Pelo parágrafo único do art. 96: eleição entre os membros do tribunal pleno, por maioria absoluta e voto direto e secreto, com mandato de 2 anos e vedada mais de 1 recondução sucessiva."
+      ],
+      "itens": [
+        "Os tribunais elegem seus [[órgãos diretivos]] (art. 96, I, a).",
+        "As decisões administrativas dos tribunais devem ser motivadas e em [[sessão pública]].",
+        "As decisões disciplinares exigem [[maioria absoluta]].",
+        "Nos TJs com mais de 170 desembargadores, é vedada mais de uma [[recondução sucessiva]] dos dirigentes, com mandato de 2 anos (EC 134/2024)."
+      ],
+      "exemplo": "Corregedoria de um TJ aplica sanção disciplinar a juiz com votação apenas da maioria simples. A decisão pode ser questionada por falta de quórum.",
+      "juris": [],
+      "atencao": "Tratar o tema de autonomia sem a EC 134/2024 pode levar a erro (art. 96, parágrafo único)."
+    },
+    {
+      "titulo": "E. STF: composição e competências principais (arts. 101 e 102)",
+      "texto": [
+        "O STF tem **11 Ministros**, escolhidos entre cidadãos com **mais de 35 e menos de 70 anos**, de notável saber jurídico e reputação ilibada. A nomeação é do Presidente da República, após aprovação pela **maioria absoluta do Senado**.",
+        "Nos crimes comuns, o STF julga o Presidente, o Vice-Presidente, os membros do Congresso, seus próprios Ministros e o Procurador-Geral da República. Nos crimes comuns e de responsabilidade, julga os Ministros de Estado e os Comandantes das Forças Armadas.",
+        "Também cabe ao STF julgar as ações do controle concentrado (ADI, ADC e ADPF). É o guardião da Constituição."
+      ],
+      "lei": "Art. 101. O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada. Parágrafo único. Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.",
+      "itens": [
+        "O STF tem [[11 Ministros]].",
+        "Os Ministros devem ter mais de [[35]] e menos de [[70]] anos de idade (EC 122/2022).",
+        "A aprovação do nome pelo Senado exige [[maioria absoluta]].",
+        "Nos crimes comuns, o STF julga o [[Procurador-Geral da República]] e os membros do Congresso Nacional."
+      ],
+      "exemplo": "Membro do Congresso acusado de crime comum é processado perante o STF. O mesmo vale para o Presidente da República e para o PGR.",
+      "juris": [],
+      "atencao": "Os Governadores não estão nessa lista. Nos crimes comuns, eles são julgados pelo STJ."
+    },
+    {
+      "titulo": "F. STJ: composição e competências originárias (arts. 104 e 105, I, a)",
+      "texto": [
+        "O STJ tem **no mínimo 33 Ministros**. Julga originariamente, nos crimes comuns, os **Governadores** dos Estados e do DF.",
+        "Nos crimes comuns e de responsabilidade, o STJ julga os **desembargadores** dos TJs, os membros dos TCEs, dos TRFs, dos TREs e dos TRTs, os membros de tribunais de contas municipais e os membros do MPU que oficiem perante tribunais.",
+        "O recurso especial exige a **relevância da questão federal** (EC 125/2022). Essa exigência limita o acesso ao tribunal. Pelo art. 105, § 3º, há relevância nas ações penais, nas ações de improbidade administrativa, nas ações com valor da causa acima de 500 salários mínimos, nas ações que possam gerar inelegibilidade, quando o acórdão contrariar jurisprudência dominante do STJ e nas outras hipóteses previstas em lei."
+      ],
+      "lei": "Art. 105. Compete ao Superior Tribunal de Justiça: I - processar e julgar, originariamente: a) nos crimes comuns, os Governadores dos Estados e do Distrito Federal, e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal, os membros dos Tribunais de Contas dos Estados e do Distrito Federal, os dos Tribunais Regionais Federais, dos Tribunais Regionais Eleitorais e do Trabalho, os membros dos Conselhos ou Tribunais de Contas dos Municípios e os do Ministério Público da União que oficiem perante tribunais;",
+      "itens": [
+        "O STJ tem no mínimo [[33 Ministros]].",
+        "Nos crimes comuns, o STJ julga o [[Governador]] do Estado.",
+        "Nos crimes comuns e de responsabilidade, o STJ julga o [[desembargador]] de TJ.",
+        "O recurso especial exige [[relevância da questão federal]]."
+      ],
+      "exemplo": "Governador da Bahia acusado de crime comum é julgado no STJ. Um desembargador do TJ-BA, pelos mesmos crimes, também é julgado no STJ.",
+      "juris": [],
+      "atencao": "Governador vai ao STJ; Prefeito vai ao Tribunal de Justiça (art. 29, X). A banca costuma misturar os dois."
+    },
+    {
+      "titulo": "G. Quem julga quem: competências penais originárias",
+      "texto": [
+        "A competência penal originária depende da função exercida, e não só do crime. Por isso, o mesmo fato pode ser julgado por tribunais diferentes conforme o autor.",
+        "O **Prefeito** é julgado pelo Tribunal de Justiça. Um **juiz federal** é julgado pelo TRF da sua região, nos crimes comuns e de responsabilidade. Um **Ministro de Estado** é julgado pelo STF.",
+        "Para o Tribunal do Júri, a competência é determinada pelo tipo de crime doloso contra a vida, e não pela função do autor."
+      ],
+      "lei": "",
+      "itens": [
+        "Prefeito, nos crimes comuns: [[Tribunal de Justiça]] (art. 29, X).",
+        "Juiz federal, nos crimes comuns: [[TRF]] da respectiva região (art. 108, I, a).",
+        "Ministro de Estado, nos crimes comuns: [[STF]] (art. 102, I, c).",
+        "Governador, nos crimes comuns: [[STJ]] (art. 105, I, a)."
+      ],
+      "exemplo": "Prefeito e Governador são acusados do mesmo crime comum. O prefeito responde no TJ e o governador no STJ.",
+      "juris": [],
+      "atencao": "A pegadinha clássica é trocar o STJ pelo STF quando o autor é Governador ou desembargador."
+    },
+    {
+      "titulo": "H. Controle de constitucionalidade pelos tribunais: reserva de plenário (art. 97)",
+      "texto": [
+        "Somente pelo voto da **maioria absoluta** dos membros do tribunal, ou do órgão especial, pode-se declarar a inconstitucionalidade de lei ou ato normativo.",
+        "A reserva de plenário alcança também a decisão que, sem declarar a inconstitucionalidade, **afasta a incidência** da lei no todo ou em parte. Isso é o que diz a Súmula Vinculante 10.",
+        "A exigência não se aplica ao juiz singular, que pode deixar de aplicar a lei no caso concreto (controle difuso). Também se dispensa o plenário quando já houver pronunciamento do próprio tribunal ou do STF sobre a questão."
+      ],
+      "lei": "Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.",
+      "itens": [
+        "Declarar a inconstitucionalidade exige [[maioria absoluta]] do tribunal ou do órgão especial.",
+        "Afastar a lei sem dizer \"inconstitucional\" também viola a reserva de plenário, segundo a [[SV 10]].",
+        "O juiz singular [[não]] está sujeito à reserva de plenário.",
+        "Há dispensa quando já houver [[pronunciamento]] do plenário ou do STF sobre a questão."
+      ],
+      "exemplo": "Câmara do TJ deixa de aplicar uma lei estadual por considerá-la incompatível com a CF, sem declarar a inconstitucionalidade. A decisão viola a reserva de plenário.",
+      "juris": [
+        {
+          "t": "STF, SV 10: viola a cláusula de reserva de plenário a decisão de órgão fracionário que afasta a incidência de lei, no todo ou em parte, sem declarar sua inconstitucionalidade.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "A banca cobra a SV 10 como pegadinha: não basta não declarar a inconstitucionalidade para evitar a reserva."
+    },
+    {
+      "titulo": "I. Súmula vinculante e controle concentrado (arts. 102, § 1º, 103 e 103-A)",
+      "texto": [
+        "A **súmula vinculante** é aprovada pelo STF com **2/3 dos seus membros** (8 Ministros), de ofício ou por provocação, após reiteradas decisões sobre matéria constitucional.",
+        "Ela vincula o Judiciário e a administração pública direta e indireta. O descumprimento autoriza **reclamação** ao STF.",
+        "Podem propor ADI, ADC, ADO e ADPF os legitimados do art. 103: Presidente da República, Mesas do Senado, da Câmara, de Assembleia ou da Câmara Legislativa, Governador, PGR, Conselho Federal da OAB, partido político com representação no Congresso e confederação sindical ou entidade de classe de **âmbito nacional**.",
+        "Alguns legitimados precisam demonstrar **pertinência temática**: Mesa de Assembleia, Governador, confederação e entidade de classe. Já a Presidência da República, a Mesa do Senado, a Câmara, a PGR, a OAB e o partido político não precisam."
+      ],
+      "itens": [
+        "A súmula vinculante exige [[dois terços]] dos membros do STF, ou seja, 8 Ministros.",
+        "A súmula vincula a administração pública [[direta e indireta]].",
+        "O descumprimento da súmula autoriza [[reclamação]] ao STF.",
+        "Entidade de classe precisa ser de âmbito [[nacional]] para propor ADI."
+      ],
+      "exemplo": "Associação estadual de delegados propõe ADI no STF contra lei estadual. A entidade não é legitimada, porque não é de âmbito nacional.",
+      "juris": [],
+      "atencao": "A banca cobra a diferença entre legitimidade e pertinência temática. Conselho Federal da OAB e partido político não precisam demonstrar pertinência."
+    },
+    {
+      "titulo": "J. CNJ, Justiça Militar estadual e IDC (arts. 103-B, 109, § 5º, e 125, § 4º)",
+      "texto": [
+        "O **CNJ** tem **15 membros** e é presidido pelo Presidente do STF. Exerce controle administrativo, financeiro e disciplinar do Judiciário. Não tem função jurisdicional e não tem ascendência sobre o STF. Pela EC 142/2026, o CNJ pode expedir atos regulamentares em sua competência, **vedada a adoção de medidas que atentem contra as competências do Congresso Nacional** (art. 103-B, §4º, I), e o Congresso pode sustar os atos do CNJ que exorbitem o poder regulamentar em segurança pública e matéria penal (art. 49, V-A).",
+        "O **incidente de deslocamento de competência (IDC)** é suscitado pelo PGR perante o STJ, em qualquer fase, em caso de grave violação de direitos humanos. Desloca a causa para a Justiça Federal.",
+        "A **Justiça Militar estadual** julga os militares dos Estados nos crimes militares definidos em lei. Há ressalva: se a vítima for civil, a competência é do **Tribunal do Júri** no caso de crime doloso contra a vida."
+      ],
+      "lei": "§ 4º Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças. [Art. 109] § 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal.",
+      "itens": [
+        "O CNJ tem [[15 membros]] e é presidido pelo Presidente do STF.",
+        "O CNJ não exerce [[função jurisdicional]].",
+        "O IDC é suscitado pelo [[PGR]] perante o STJ.",
+        "Crime doloso contra a vida de vítima civil, praticado por PM, é julgado pelo [[Tribunal do Júri]]."
+      ],
+      "exemplo": "Chacina com indícios de omissão das autoridades locais. O PGR pode suscitar o IDC perante o STJ para levar o caso à Justiça Federal.",
+      "juris": [
+        {
+          "t": "STF, ADI 3.367: o CNJ é órgão interno do Judiciário, de natureza administrativa, sem competência jurisdicional e sem ascendência sobre o STF.",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
+      ],
+      "atencao": "O CNJ não julga processos nem controla atos do STF. Cuidado com a alternativa que atribui função jurisdicional ao Conselho."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Vitaliciedade × estabilidade × inamovibilidade",
+      "cor": "azul",
+      "linhas": [
+        "Vitaliciedade (juiz): após [[2 anos]] no 1º grau",
+        "Antes dos 2 anos: perda por [[deliberação do tribunal]]",
+        "Depois dos 2 anos: só por [[sentença transitada em julgado]]",
+        "Inamovibilidade: cede por [[interesse público]]"
+      ],
+      "caiEmProva": "A banca troca o marco de 2 anos e a instância que decide a perda do cargo."
+    },
+    {
+      "titulo": "Quinto constitucional em três passos",
+      "cor": "verde",
+      "linhas": [
+        "Requisito: [[mais de 10 anos]] de carreira ou atividade",
+        "Classe: lista [[sêxtupla]]",
+        "Tribunal: lista [[tríplice]]",
+        "Executivo: escolhe em [[20 dias]]"
+      ],
+      "caiEmProva": "Os números 10, 6, 3 e 20 são os mais trocados nas alternativas."
+    },
+    {
+      "titulo": "STF × STJ",
+      "cor": "roxo",
+      "linhas": [
+        "STF: [[11 Ministros]], entre 35 e 70 anos",
+        "STJ: no mínimo [[33 Ministros]]",
+        "STF: julga o PGR e os membros do Congresso nos crimes comuns",
+        "STJ: julga o Governador nos crimes comuns"
+      ],
+      "caiEmProva": "A pegadinha é atribuir ao STF a competência do STJ para Governador."
+    },
+    {
+      "titulo": "Quem julga nos crimes comuns",
+      "cor": "vermelho",
+      "linhas": [
+        "Presidente da República: [[STF]]",
+        "Governador: [[STJ]]",
+        "Prefeito: [[Tribunal de Justiça]]",
+        "Desembargador de TJ: [[STJ]]",
+        "Juiz federal: [[TRF]]"
+      ],
+      "caiEmProva": "Governador e desembargador vão ao STJ; prefeito vai ao TJ."
+    },
+    {
+      "titulo": "Reserva de plenário",
+      "cor": "laranja",
+      "linhas": [
+        "Declarar inconstitucionalidade: [[maioria absoluta]]",
+        "Afastar a lei sem declarar: também [[viola]] (SV 10)",
+        "Juiz singular: [[não]] se sujeita",
+        "Dispensa: já há [[pronunciamento]] do plenário ou do STF"
+      ],
+      "caiEmProva": "Afastar a lei sem dizer inconstitucional continua sendo violação."
+    },
+    {
+      "titulo": "Súmula vinculante",
+      "cor": "verde",
+      "linhas": [
+        "Aprovação: [[2/3]] do STF (8 votos)",
+        "Vincula: Judiciário e administração [[direta e indireta]]",
+        "Descumprimento: [[reclamação]] ao STF",
+        "Iniciativa: de ofício ou por [[provocação]]"
+      ],
+      "caiEmProva": "O quórum de 8 votos e a reclamação são pegadinhas recorrentes."
+    },
+    {
+      "titulo": "Legitimados da ADI (art. 103)",
+      "cor": "azul",
+      "linhas": [
+        "Sem pertinência temática: Presidente, Mesas do Congresso, PGR, OAB, partido político",
+        "Com pertinência temática: Mesa de Assembleia, Governador, [[confederação sindical]], [[entidade de classe nacional]]"
+      ],
+      "caiEmProva": "A OAB e o partido político não precisam demonstrar pertinência temática."
+    },
+    {
+      "titulo": "CNJ",
+      "cor": "vermelho",
+      "linhas": [
+        "Composição: [[15 membros]]",
+        "Presidência: [[Presidente do STF]]",
+        "Função: controle [[administrativo, financeiro e disciplinar]]",
+        "Limite: sem função [[jurisdicional]] e sem poder sobre o STF"
+      ],
+      "caiEmProva": "Qualquer alternativa que atribua função jurisdicional ao CNJ está errada."
+    },
+    {
+      "titulo": "Justiça Militar estadual e IDC",
+      "cor": "roxo",
+      "linhas": [
+        "Justiça Militar estadual: julga [[PMs e bombeiros]] nos crimes militares",
+        "Vítima civil em crime doloso contra a vida: [[Tribunal do Júri]]",
+        "IDC: suscitado pelo [[PGR]] perante o [[STJ]]"
+      ],
+      "caiEmProva": "A ressalva do júri é a pegadinha mais frequente nesse tema."
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Vitaliciedade e perda do cargo do juiz",
+      "banca": "Cebraspe",
+      "como": "Cobra o marco de 2 anos e quem decide a perda: tribunal antes, sentença transitada em julgado depois."
+    },
+    {
+      "ponto": "Vedações da magistratura e quarentena",
+      "banca": "Cebraspe",
+      "como": "A única acumulação permitida é de uma função de magistério. A quarentena é de 3 anos e vale só para o juízo ou tribunal de origem."
+    },
+    {
+      "ponto": "Quinto constitucional",
+      "banca": "Cebraspe",
+      "como": "Troca os números: 10 anos, lista sêxtupla, lista tríplice e 20 dias para o Executivo."
+    },
+    {
+      "ponto": "Composição do STF e do STJ",
+      "banca": "Cebraspe",
+      "como": "Cobra 11 Ministros e a faixa etária de 35 a 70 anos no STF e no mínimo 33 no STJ."
+    },
+    {
+      "ponto": "Competências penais originárias",
+      "banca": "Cebraspe",
+      "como": "Pegadinha clássica: Governador no STJ e não no STF; prefeito no TJ; desembargador no STJ."
+    },
+    {
+      "ponto": "Reserva de plenário e SV 10",
+      "banca": "Cebraspe",
+      "como": "Afastar a lei sem declarar a inconstitucionalidade também viola a reserva. O juiz singular não se sujeita a ela."
+    },
+    {
+      "ponto": "Súmula vinculante",
+      "banca": "Cebraspe",
+      "como": "Quórum de 2/3 (8 Ministros), efeito vinculante para a administração e reclamação em caso de descumprimento."
+    },
+    {
+      "ponto": "Legitimados para ADI, ADC e ADPF",
+      "banca": "Cebraspe",
+      "como": "Cobra quem precisa de pertinência temática e quem precisa de âmbito nacional."
+    },
+    {
+      "ponto": "CNJ",
+      "banca": "Cebraspe",
+      "como": "15 membros, presidido pelo Presidente do STF, sem função jurisdicional e sem ascendência sobre o STF."
+    },
+    {
+      "ponto": "Incidente de deslocamento de competência",
+      "banca": "Cebraspe",
+      "como": "Quem suscita é o PGR, perante o STJ, em qualquer fase, para a Justiça Federal."
+    },
+    {
+      "ponto": "Justiça Militar estadual e Tribunal do Júri",
+      "banca": "Cebraspe",
+      "como": "PM em crime militar é da Justiça Militar estadual, mas o crime doloso contra a vida de vítima civil vai ao júri."
+    },
+    {
+      "ponto": "Recurso especial no STJ",
+      "banca": "Cebraspe",
+      "como": "Relevância da questão federal (EC 125/2022) é a exigência que mais aparece como alternativa falsa."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Vitaliciedade no 1º grau: quanto tempo?",
+      "v": "2 anos de exercício. Antes, perda por deliberação do tribunal; depois, só por sentença transitada em julgado."
+    },
+    {
+      "f": "Juiz aposentado quer advogar no tribunal de origem em 1 ano. Pode?",
+      "v": "Não. Quarentena de 3 anos no juízo ou tribunal do qual se afastou (art. 95, parágrafo único, V)."
+    },
+    {
+      "f": "Única função acumulável pelo juiz?",
+      "v": "Uma de magistério (art. 95, parágrafo único, I)."
+    },
+    {
+      "f": "Quinto constitucional: requisito de tempo?",
+      "v": "Mais de 10 anos de carreira (MP) ou de efetiva atividade profissional (advogados)."
+    },
+    {
+      "f": "Quinto constitucional: sequência de listas",
+      "v": "Classe: lista sêxtupla. Tribunal: lista tríplice. Executivo: escolhe em 20 dias."
+    },
+    {
+      "f": "Ingresso do juiz substituto: exigências",
+      "v": "Concurso com participação da OAB e 3 anos de atividade jurídica do bacharel (art. 93, I)."
+    },
+    {
+      "f": "Decisão administrativa de tribunal: como deve ser?",
+      "v": "Motivada e em sessão pública. Decisão disciplinar exige maioria absoluta."
+    },
+    {
+      "f": "STF: número de Ministros",
+      "v": "11, entre mais de 35 e menos de 70 anos; nomeados após maioria absoluta do Senado."
+    },
+    {
+      "f": "STJ: número mínimo de Ministros",
+      "v": "33 (art. 104)."
+    },
+    {
+      "f": "Governador nos crimes comuns: qual tribunal?",
+      "v": "STJ (art. 105, I, a)."
+    },
+    {
+      "f": "Prefeito nos crimes comuns: qual tribunal?",
+      "v": "Tribunal de Justiça (art. 29, X)."
+    },
+    {
+      "f": "Desembargador de TJ nos crimes comuns e de responsabilidade",
+      "v": "STJ (art. 105, I, a)."
+    },
+    {
+      "f": "Juiz federal nos crimes comuns",
+      "v": "TRF da respectiva região (art. 108, I, a)."
+    },
+    {
+      "f": "Ministro de Estado nos crimes comuns",
+      "v": "STF (art. 102, I, c)."
+    },
+    {
+      "f": "Membros do Congresso nos crimes comuns",
+      "v": "STF (art. 102, I, b)."
+    },
+    {
+      "f": "Reserva de plenário: quórum para declarar inconstitucionalidade",
+      "v": "Maioria absoluta do tribunal ou do órgão especial (art. 97)."
+    },
+    {
+      "f": "SV 10: o que viola a reserva de plenário?",
+      "v": "Afastar a incidência da lei, no todo ou em parte, sem declarar a inconstitucionalidade."
+    },
+    {
+      "f": "Juiz singular e reserva de plenário",
+      "v": "Não se sujeita, porque a reserva se dirige aos tribunais."
+    },
+    {
+      "f": "Quórum da súmula vinculante",
+      "v": "2/3 dos membros do STF, ou seja, 8 Ministros (art. 103-A)."
+    },
+    {
+      "f": "A quem a súmula vinculante vincula?",
+      "v": "Ao Judiciário e à administração pública direta e indireta (não ao legislador)."
+    },
+    {
+      "f": "Descumprimento de súmula vinculante: remédio cabível",
+      "v": "Reclamação ao STF (art. 103-A, § 3º)."
+    },
+    {
+      "f": "Legitimados que precisam de pertinência temática",
+      "v": "Mesa de Assembleia Legislativa, Governador, confederação sindical e entidade de classe de âmbito nacional."
+    },
+    {
+      "f": "Legitimados que não precisam de pertinência temática",
+      "v": "Presidente, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB e partido político."
+    },
+    {
+      "f": "Entidade de classe propõe ADI: exigência",
+      "v": "Âmbito nacional. Associação estadual não é legitimada (art. 103, IX)."
+    },
+    {
+      "f": "CNJ: composição e presidência",
+      "v": "15 membros, presidido pelo Presidente do STF."
+    },
+    {
+      "f": "CNJ tem função jurisdicional?",
+      "v": "Não. Exerce controle administrativo, financeiro e disciplinar, sem ascendência sobre o STF (ADI 3.367)."
+    },
+    {
+      "f": "Incidente de deslocamento de competência (IDC): quem suscita?",
+      "v": "O PGR, perante o STJ, em grave violação de direitos humanos (art. 109, § 5º)."
+    },
+    {
+      "f": "IDC: para onde a causa vai?",
+      "v": "Para a Justiça Federal."
+    },
+    {
+      "f": "PM mata civil dolosamente em serviço: quem julga?",
+      "v": "Tribunal do Júri, pela ressalva do art. 125, § 4º."
+    },
+    {
+      "f": "Justiça Militar estadual: quem julga?",
+      "v": "Militares dos Estados nos crimes militares definidos em lei (art. 125, § 4º)."
+    },
+    {
+      "f": "STJ: recurso especial exige qual requisito?",
+      "v": "Relevância da questão federal (EC 125/2022)."
+    },
+    {
+      "f": "Garantia da irredutibilidade",
+      "v": "Protege o subsídio contra redução (art. 95, III)."
+    },
+    {
+      "f": "Inamovibilidade: exceção principal",
+      "v": "Interesse público, pelo voto da maioria absoluta do tribunal ou do CNJ (art. 93, VIII)."
+    },
+    {
+      "f": "CNJ após a EC 142/2026: que limite foi expresso no art. 103-B, §4º, I?",
+      "v": "Pode expedir atos regulamentares na sua competência, mas é vedada a adoção de medidas que atentem contra as competências do Congresso Nacional."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca das garantias e das vedações da magistratura, julgue os itens a seguir.\nI. O juiz vitalício só perde o cargo por sentença judicial transitada em julgado.\nII. Antes de completar dois anos de exercício no primeiro grau, a perda do cargo do juiz depende de deliberação do tribunal a que está vinculado.\nIII. O juiz pode exercer, além da judicatura, uma função de magistério.\nIV. O juiz aposentado pode advogar no juízo do qual se afastou logo após a aposentadoria.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas os itens I e IV estão certos.",
+        "C) Apenas os itens II e IV estão certos.",
+        "D) Apenas os itens III e IV estão certos.",
+        "E) Estão certos os itens I, II e III."
+      ],
+      "gabarito": "E",
+      "comentario": "I e II estão certos: o marco dos dois anos separa a deliberação do tribunal da sentença (art. 95, I, a). III está certo, porque a única acumulação permitida é a de uma função de magistério (art. 95, parágrafo único, I). IV está errado: a quarentena de três anos veda advogar no juízo ou tribunal do qual o juiz se afastou (art. 95, parágrafo único, V)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens a seguir, relativos ao Supremo Tribunal Federal.\nI. O STF compõe-se de onze Ministros.\nII. Os Ministros devem ter mais de trinta e cinco e menos de setenta anos de idade.\nIII. A nomeação dos Ministros depende de aprovação pela maioria absoluta do Senado Federal.\nIV. A súmula vinculante exige o voto de dois terços dos membros do Tribunal, mas a declaração de inconstitucionalidade pelos tribunais exige apenas maioria simples.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "C",
+      "comentario": "I, II e III estão certos (art. 101, caput e parágrafo único). IV está errado na segunda parte: a declaração de inconstitucionalidade pelos tribunais exige maioria absoluta do tribunal ou do órgão especial (art. 97), e não maioria simples. A primeira parte, sobre a súmula vinculante, está certa (art. 103-A)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Conselho Nacional de Justiça (CNJ), julgue os itens.\nI. É presidido pelo Presidente do Supremo Tribunal Federal.\nII. Exerce função jurisdicional e pode rever decisões do STF.\nIII. Tem quinze membros.\nIV. Exerce controle administrativo, financeiro e disciplinar da magistratura.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, III e IV.",
+        "B) Estão certos apenas os itens I e II.",
+        "C) Estão certos apenas os itens II e III.",
+        "D) Estão certos apenas os itens II e IV.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, III e IV estão certos (art. 103-B). O item II está errado: o CNJ é órgão administrativo, sem competência jurisdicional e sem ascendência sobre o STF (ADI 3.367)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre o quinto constitucional nos Tribunais Regionais Federais e nos Tribunais de Justiça, considere:\nI. Advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público com mais de dez anos de carreira podem ocupar essas vagas.\nII. Os órgãos de classe indicam lista sêxtupla.\nIII. O tribunal reduz a lista a três nomes, formando a lista tríplice.\nIV. O Poder Executivo escolhe o nomeado no prazo de trinta dias.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos apenas os itens I e II.",
+        "B) Estão certos os itens I, II e III.",
+        "C) Estão certos apenas os itens III e IV.",
+        "D) Estão certos apenas os itens II e IV.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "B",
+      "comentario": "I, II e III estão certos (art. 94 e parágrafo único). O item IV está errado: o Executivo escolhe em vinte dias, e não em trinta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere a cláusula de reserva de plenário e a Súmula Vinculante 10 do STF. Julgue os itens.\nI. A declaração de inconstitucionalidade de lei por tribunal exige o voto da maioria absoluta de seus membros ou dos membros do órgão especial.\nII. Órgão fracionário que afasta a aplicação de lei, no todo ou em parte, sem declarar sua inconstitucionalidade, viola a cláusula de reserva de plenário.\nIII. Juiz singular que afasta lei inconstitucional no caso concreto está sujeito à reserva de plenário.\nIV. A reserva de plenário é dispensada quando já houver pronunciamento do plenário do próprio tribunal ou do STF sobre a questão.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens II e III estão certos.",
+        "C) Apenas o item I está certo.",
+        "D) Estão certos os itens I, II e IV.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "D",
+      "comentario": "I, II e IV estão certos (art. 97; SV 10; art. 949, parágrafo único, do CPC). O item III está errado: a reserva de plenário se dirige aos tribunais, e o juiz singular não está sujeito a ela."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da legitimidade para propor ação direta de inconstitucionalidade perante o STF, julgue os itens.\nI. Possui legitimidade o partido político com representação no Congresso Nacional.\nII. Possui legitimidade o Governador de Estado.\nIII. Possui legitimidade a associação estadual de delegados de polícia, de âmbito estadual.\nIV. Possui legitimidade o Conselho Federal da Ordem dos Advogados do Brasil.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, II e IV.",
+        "B) Apenas o item III está certo.",
+        "C) Apenas os itens I e III estão certos.",
+        "D) Apenas os itens II e III estão certos.",
+        "E) Estão certos os itens I, II e III."
+      ],
+      "gabarito": "A",
+      "comentario": "I, II e IV estão certos (art. 103, VIII, V e VII). O Governador precisa demonstrar pertinência temática, mas tem legitimidade. O item III está errado: a entidade de classe precisa ser de âmbito nacional (art. 103, IX)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre a competência penal originária, julgue os itens.\nI. O Governador de Estado, nos crimes comuns, é julgado pelo STJ.\nII. O Prefeito municipal, nos crimes comuns, é julgado pelo STJ.\nIII. O desembargador de Tribunal de Justiça, nos crimes comuns e nos de responsabilidade, é julgado pelo STJ.\nIV. O Ministro de Estado, nos crimes comuns, é julgado pelo STF.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Estão certos os itens I, III e IV.",
+        "C) Apenas os itens II e III estão certos.",
+        "D) Apenas o item II está certo.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "B",
+      "comentario": "I, III e IV estão certos (art. 105, I, a; art. 102, I, c). O item II está errado: o Prefeito é julgado pelo Tribunal de Justiça (art. 29, X)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um policial militar estadual, em serviço, mata dolosamente um civil. Julgue os itens.\nI. A competência é do Tribunal do Júri, porque a vítima é civil.\nII. Se a vítima fosse militar, o crime militar doloso contra a vida seria julgado pela Justiça Militar estadual.\nIII. A Justiça Militar estadual julga os policiais militares nos crimes militares definidos em lei.\nIV. A competência para suscitar o deslocamento de competência para a Justiça Federal é do Governador do Estado.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas o item I está certo.",
+        "B) Apenas o item IV está certo.",
+        "C) Apenas os itens I e IV estão certos.",
+        "D) Apenas os itens II e IV estão certos.",
+        "E) Estão certos os itens I, II e III."
+      ],
+      "gabarito": "E",
+      "comentario": "I, II e III estão certos (art. 125, § 4º). O item IV está errado: o IDC é suscitado pelo PGR perante o STJ (art. 109, § 5º)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o incidente de deslocamento de competência (IDC).\nI. Pode ser suscitado pelo Procurador-Geral da República perante o STJ.\nII. Pressupõe grave violação de direitos humanos decorrente de obrigação assumida em tratado internacional.\nIII. Só pode ser suscitado após o trânsito em julgado da decisão.\nIV. Desloca a causa para a Justiça Federal.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e III estão certos.",
+        "B) Apenas os itens III e IV estão certos.",
+        "C) Estão certos os itens I, II e IV.",
+        "D) Apenas os itens I e II estão certos.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "C",
+      "comentario": "I, II e IV estão certos (art. 109, § 5º). O item III está errado: o PGR pode suscitar o incidente em qualquer fase do inquérito ou do processo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da súmula vinculante, julgue os itens.\nI. Pode ser aprovada pelo STF por dois terços de seus membros, de ofício ou por provocação.\nII. Vincula o Judiciário e a administração pública direta e indireta.\nIII. O seu descumprimento autoriza a reclamação ao STF.\nIV. Vincula o Poder Legislativo no exercício da função de legislar.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos os itens I, II e III.",
+        "B) Apenas os itens I e IV estão certos.",
+        "C) Apenas os itens II e IV estão certos.",
+        "D) Apenas os itens III e IV estão certos.",
+        "E) Estão certos os itens I, II e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I, II e III estão certos (art. 103-A). O item IV está errado: a súmula vincula o Judiciário e a administração, e não o legislador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere as vedações aplicáveis aos juízes. Julgue os itens.\nI. É permitido ao juiz receber participação em custas do processo.\nII. É vedado ao juiz advogar no juízo do qual se afastou, antes de três anos do afastamento.\nIII. É permitido ao juiz dedicar-se à atividade político-partidária.\nIV. É vedado ao juiz receber auxílios de particulares, ressalvadas as exceções previstas em lei.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) Nenhum item está certo.",
+        "B) 2 itens.",
+        "C) 1 item.",
+        "D) 3 itens.",
+        "E) 4 itens."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens II e IV (art. 95, parágrafo único, II, IV e V). Os itens I e III estão errados: o juiz não pode receber custas e não pode se dedicar à atividade político-partidária (art. 95, parágrafo único, II e III)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens acerca do Superior Tribunal de Justiça.\nI. Tem no mínimo trinta e três Ministros.\nII. Para o recurso especial, exige-se a relevância da questão federal.\nIII. Julga originariamente, nos crimes comuns, os Governadores dos Estados.\nIV. Preside o Conselho Nacional de Justiça.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Apenas os itens I e II estão certos.",
+        "B) Apenas os itens III e IV estão certos.",
+        "C) Apenas o item IV está certo.",
+        "D) Estão certos os itens I, II e III.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "D",
+      "comentario": "I, II e III estão certos (art. 104; EC 125/2022; art. 105, I, a). O item IV está errado: o CNJ é presidido pelo Presidente do STF (art. 103-B)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um juiz federal de primeira instância é acusado de crime comum. Qual é o tribunal competente para processá-lo e julgá-lo originariamente?",
+      "alternativas": [
+        "A) Tribunal Regional Federal da respectiva região.",
+        "B) Superior Tribunal de Justiça.",
+        "C) Supremo Tribunal Federal.",
+        "D) Tribunal de Justiça do estado onde ele atua.",
+        "E) Tribunal do Júri."
+      ],
+      "gabarito": "A",
+      "comentario": "O juiz federal é julgado originariamente pelo TRF da sua região nos crimes comuns e de responsabilidade (art. 108, I, a). O STJ e o STF não têm essa competência para juízes federais, e o TJ não julga juízes federais."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um prefeito municipal é acusado de crime comum. Quem o processa e julga originariamente?",
+      "alternativas": [
+        "A) O Supremo Tribunal Federal.",
+        "B) O Superior Tribunal de Justiça.",
+        "C) O juízo de primeiro grau da comarca.",
+        "D) O Tribunal Regional Federal.",
+        "E) O Tribunal de Justiça do respectivo estado."
+      ],
+      "gabarito": "E",
+      "comentario": "O prefeito é julgado pelo Tribunal de Justiça (art. 29, X). A alternativa do STJ é a pegadinha, porque ele julga o Governador, e não o prefeito."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca do Conselho Nacional de Justiça, assinale a opção correta.",
+      "alternativas": [
+        "A) É presidido pelo Procurador-Geral da República.",
+        "B) Tem quinze membros e não exerce função jurisdicional.",
+        "C) Pode rever atos jurisdicionais do Supremo Tribunal Federal.",
+        "D) Tem competência para julgar crimes comuns de juízes estaduais.",
+        "E) Tem onze membros, como o STF."
+      ],
+      "gabarito": "B",
+      "comentario": "O CNJ tem quinze membros e é órgão administrativo, sem função jurisdicional (art. 103-B; ADI 3.367). A alternativa que fala em rever atos do STF contraria a ausência de ascendência sobre o Supremo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma juíza com um ano e meio de exercício no primeiro grau é acusada de falta grave. Quanto à perda do cargo, assinale a opção correta.",
+      "alternativas": [
+        "A) Depende de sentença transitada em julgado, porque o cargo já é vitalício.",
+        "B) Depende de decisão do Presidente da República.",
+        "C) Depende de deliberação do tribunal ao qual a juíza está vinculada.",
+        "D) Independe de qualquer deliberação, porque ela ainda não é vitalícia.",
+        "E) Depende de decreto do Governador do estado."
+      ],
+      "gabarito": "C",
+      "comentario": "Antes de dois anos de exercício no 1º grau, a perda do cargo depende de deliberação do tribunal (art. 95, I, a). A sentença transitada em julgado só é exigida depois da vitaliciedade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Sobre as competências penais originárias do STF, assinale a opção correta.",
+      "alternativas": [
+        "A) O STF julga os Governadores nos crimes comuns.",
+        "B) O STJ julga o Procurador-Geral da República nos crimes comuns.",
+        "C) O STJ julga o Presidente da República nos crimes comuns.",
+        "D) O STF julga os membros do Congresso Nacional nos crimes comuns.",
+        "E) O Tribunal de Justiça julga desembargadores nos crimes comuns."
+      ],
+      "gabarito": "D",
+      "comentario": "O STF julga, nos crimes comuns, o Presidente, o Vice, os membros do Congresso, seus Ministros e o PGR (art. 102, I, b). Os Governadores são julgados pelo STJ, e os desembargadores também, e não pelo TJ."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o Judiciário.\nI. O STF tem onze Ministros.\nII. A súmula vinculante exige o voto de dois terços dos membros do STF.\nIII. O CNJ é presidido pelo Procurador-Geral da República.\nIV. Um juiz de primeiro grau adquire a vitaliciedade após três anos de exercício.\nAssinale a opção correta.",
+      "alternativas": [
+        "A) Estão certos apenas os itens I e II.",
+        "B) Estão certos os itens I e III.",
+        "C) Estão certos os itens II e III.",
+        "D) Apenas os itens III e IV estão certos.",
+        "E) Estão certos os itens I, II, III e IV."
+      ],
+      "gabarito": "A",
+      "comentario": "I e II estão certos (art. 101 e art. 103-A). O item IV está errado: a vitaliciedade no 1º grau exige dois anos (art. 95, I). O item III está errado: o CNJ é presidido pelo Presidente do STF."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre a competência penal originária.\nI. Um desembargador de Tribunal de Justiça, nos crimes comuns, é julgado pelo STJ.\nII. Um Governador de Estado, nos crimes comuns, é julgado pelo STJ.\nIII. Um juiz de direito estadual, nos crimes comuns, é julgado pelo Tribunal de Justiça.\nIV. Um prefeito, nos crimes comuns, é julgado pelo STJ.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 3.",
+        "C) 2.",
+        "D) 4.",
+        "E) 0."
+      ],
+      "gabarito": "B",
+      "comentario": "Estão certos os itens I, II e III (art. 105, I, a, e a competência do TJ para os juízes estaduais). O item IV está errado: o prefeito é julgado pelo Tribunal de Justiça (art. 29, X), e não pelo STJ."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Acerca da legitimidade para propor ação direta perante o STF, assinale a opção correta quanto a quem NÃO precisa demonstrar pertinência temática.",
+      "alternativas": [
+        "A) Governador de Estado.",
+        "B) Confederação sindical de âmbito nacional.",
+        "C) Entidade de classe de âmbito nacional.",
+        "D) Mesa de Assembleia Legislativa.",
+        "E) Conselho Federal da Ordem dos Advogados do Brasil."
+      ],
+      "gabarito": "E",
+      "comentario": "Governador, confederação sindical, entidade de classe e Mesa de Assembleia precisam demonstrar pertinência temática. O Conselho Federal da OAB é legitimado sem essa exigência (art. 103, VII)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um juiz de primeiro grau deixa de aplicar uma lei, por considerá-la inconstitucional, no julgamento de um caso concreto. Considerando a cláusula de reserva de plenário, assinale a opção correta.",
+      "alternativas": [
+        "A) O juiz singular, no controle difuso, não está sujeito à reserva de plenário do art. 97, que se dirige aos tribunais.",
+        "B) Um tribunal pode declarar a inconstitucionalidade pela maioria simples de seus membros.",
+        "C) Um órgão fracionário pode afastar a lei sem declarar a inconstitucionalidade, porque não há declaração formal.",
+        "D) Um órgão especial pode declarar a inconstitucionalidade sem a maioria absoluta de seus membros.",
+        "E) A reserva de plenário aplica-se somente ao Supremo Tribunal Federal."
+      ],
+      "gabarito": "A",
+      "comentario": "A reserva de plenário é exigência dos tribunais (art. 97). O juiz singular pode afastar a lei no caso concreto. As demais alternativas contrariam o art. 97 e a SV 10."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre os números do Judiciário.\nI. O STF tem onze Ministros.\nII. O STJ tem no mínimo trinta e três Ministros.\nIII. O CNJ tem quinze membros.\nIV. Um juiz de primeiro grau adquire vitaliciedade após três anos de exercício.\nA quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1.",
+        "B) 2.",
+        "C) 3.",
+        "D) 4.",
+        "E) nenhum."
+      ],
+      "gabarito": "C",
+      "comentario": "Estão certos os itens I, II e III (arts. 101, 104 e 103-B). O item IV está errado: a vitaliciedade no 1º grau exige dois anos de exercício (art. 95, I)."
+    }
+  ],
+  "ofic": [
+    {
+      "banca": "Cebraspe",
+      "ano": "2016",
+      "cargo": "Agente de Polícia (PC PE)",
+      "tipo": "me",
+      "enunciado": "Com base nas disposições constitucionais acerca do Conselho Nacional de Justiça (CNJ) e do Ministério Público (MP), assinale a opção correta.",
+      "alternativas": [
+        "A) As funções institucionais do MP incluem promover, privativamente, a ação penal pública e exercer o controle externo da atividade policial, assim como a representação judicial e a consultoria jurídica de entidades públicas.",
+        "B) Integram o CNJ o presidente do Supremo Tribunal Federal, o procurador-geral da República e o presidente do Conselho Federal da Ordem dos Advogados do Brasil.",
+        "C) Entre outras atribuições, cabe ao CNJ apreciar a legalidade dos atos administrativos e jurisdicionais praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los para o exato cumprimento da lei.",
+        "D) Entre outras atribuições, cabe ao CNJ avocar processos disciplinares em curso e representar ao MP nos casos de crimes contra a administração pública ou de abuso de autoridade.",
+        "E) Os procuradores-gerais dos MPs dos estados e o do Distrito Federal e Territórios serão nomeados pelos governadores dos estados e do Distrito Federal, conforme o caso, a partir de lista tríplice composta por integrantes da carreira, para mandato de dois anos."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 103-B, § 4º, da CF inclui entre as atribuições do CNJ avocar processos disciplinares em curso e representar ao MP por crimes contra a administração pública ou abuso de autoridade. A) O MP tem privatividade na ação penal pública e controla externamente a polícia (art. 129, I e VII), mas é vedada a representação judicial e a consultoria jurídica de entidades públicas (art. 129, IX). B) O CNJ tem o PGR e dois advogados indicados pelo Conselho Federal da OAB, não o seu presidente. C) O controle do CNJ recai sobre atos administrativos do Judiciário, não sobre atos jurisdicionais. E) O MP do Distrito Federal e Territórios integra o MPU: seu chefe é nomeado pelo presidente da República, não por governador."
+    }
+  ],
+  "lei": [
+    {
+      "a": "Art. 92",
+      "x": "Art. 92. São órgãos do Poder Judiciário:\nI - o Supremo Tribunal Federal;\nI-A - o Conselho Nacional de Justiça;\nII - o Superior Tribunal de Justiça;\nII-A - o Tribunal Superior do Trabalho;\nIII - os Tribunais Regionais Federais e Juízes Federais;\nIV - os Tribunais e Juízes do Trabalho;\nV - os Tribunais e Juízes Eleitorais;\nVI - os Tribunais e Juízes Militares;\nVII - os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios.\n§ 1º O Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede na Capital Federal.\n§ 2º O Supremo Tribunal Federal e os Tribunais Superiores têm jurisdição em todo o território nacional."
+    },
+    {
+      "a": "Art. 93",
+      "x": "Art. 93. Lei complementar, de iniciativa do Supremo Tribunal Federal, disporá sobre o Estatuto da Magistratura, observados os seguintes princípios:\nI - ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e obedecendo-se, nas nomeações, à ordem de classificação;\nII - promoção de entrância para entrância, alternadamente, por antigüidade e merecimento, atendidas as seguintes normas:\na) é obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento;\nb) a promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e integrar o juiz a primeira quinta parte da lista de antigüidade desta, salvo se não houver com tais requisitos quem aceite o lugar vago;\nc) aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade e presteza no exercício da jurisdição e pela freqüência e aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento;\nd) na apuração de antigüidade, o tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação;\ne) não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão;\nIII - o acesso aos tribunais de segundo grau far-se-á por antigüidade e merecimento, alternadamente, apurados na última ou única entrância;\nIV - previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamento a participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados;\nV - o subsídio dos Ministros dos Tribunais Superiores corresponderá a noventa e cinco por cento do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal e os subsídios dos demais magistrados serão fixados em lei e escalonados, em nível federal e estadual, conforme as respectivas categorias da estrutura judiciária nacional, não podendo a diferença entre uma e outra ser superior a dez por cento ou inferior a cinco por cento, nem exceder a noventa e cinco por cento do subsídio mensal dos Ministros dos Tribunais Superiores, obedecido, em qualquer caso, o disposto nos arts. 37, XI, e 39, § 4º;\nVI - a aposentadoria dos magistrados e a pensão de seus dependentes observarão o disposto no art. 40;\nVII - o juiz titular residirá na respectiva comarca, salvo autorização do tribunal;\nVIII - o ato de remoção ou de disponibilidade do magistrado, por interesse público, fundar-se-á em decisão por voto da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada ampla defesa;\nIX - todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação;\nX - as decisões administrativas dos tribunais serão motivadas e em sessão pública, sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros;\nXI - nos tribunais com número superior a vinte e cinco julgadores, poderá ser constituído órgão especial, com o mínimo de onze e o máximo de vinte e cinco membros, para o exercício das atribuições administrativas e jurisdicionais delegadas da competência do tribunal pleno, provendo-se metade das vagas por antigüidade e a outra metade por eleição pelo tribunal pleno;\nVIII-A - a remoção a pedido de magistrados de comarca de igual entrância atenderá, no que couber, ao disposto nas alíneas \"a\", \"b\", \"c\" e \"e\" do inciso II do caput deste artigo e no art. 94 desta Constituição;\nVIII-B - a permuta de magistrados de comarca de igual entrância, quando for o caso, e dentro do mesmo segmento de justiça, inclusive entre os juízes de segundo grau, vinculados a diferentes tribunais, na esfera da justiça estadual, federal ou do trabalho, atenderá, no que couber, ao disposto nas alíneas \"a\", \"b\", \"c\" e \"e\" do inciso II do caput deste artigo e no art. 94 desta Constituição;\nXII - a atividade jurisdicional será ininterrupta, sendo vedado férias coletivas nos juízos e tribunais de segundo grau, funcionando, nos dias em que não houver expediente forense normal, juízes em plantão permanente;\nXIII - o número de juízes na unidade jurisdicional será proporcional à efetiva demanda judicial e à respectiva população;\nXIV - os servidores receberão delegação para a prática de atos de administração e atos de mero expediente sem caráter decisório;\nXV - a distribuição de processos será imediata, em todos os graus de jurisdição."
+    },
+    {
+      "a": "Art. 94",
+      "x": "Art. 94. Um quinto dos lugares dos Tribunais Regionais Federais, dos Tribunais dos Estados, e do Distrito Federal e Territórios será composto de membros, do Ministério Público, com mais de dez anos de carreira, e de advogados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes.\nParágrafo único. Recebidas as indicações, o tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, nos vinte dias subseqüentes, escolherá um de seus integrantes para nomeação."
+    },
+    {
+      "a": "Art. 95",
+      "x": "Art. 95. Os juízes gozam das seguintes garantias:\nI - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado;\nII - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII;\nIII - irredutibilidade de subsídio, ressalvado o disposto nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I.\nParágrafo único. Aos juízes é vedado:\nI - exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério;\nII - receber, a qualquer título ou pretexto, custas ou participação em processo;\nIII - dedicar-se à atividade político-partidária.\nIV - receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;\nV - exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração."
+    },
+    {
+      "a": "Art. 96",
+      "x": "Art. 96. Compete privativamente:\nI - aos tribunais:\na) eleger seus órgãos diretivos e elaborar seus regimentos internos, com observância das normas de processo e das garantias processuais das partes, dispondo sobre a competência e o funcionamento dos respectivos órgãos jurisdicionais e administrativos;\nb) organizar suas secretarias e serviços auxiliares e os dos juízos que lhes forem vinculados, velando pelo exercício da atividade correicional respectiva;\nc) prover, na forma prevista nesta Constituição, os cargos de juiz de carreira da respectiva jurisdição;\nd) propor a criação de novas varas judiciárias;\ne) prover, por concurso público de provas, ou de provas e títulos, obedecido o disposto no art. 169, parágrafo único, os cargos necessários à administração da Justiça, exceto os de confiança assim definidos em lei;\nf) conceder licença, férias e outros afastamentos a seus membros e aos juízes e servidores que lhes forem imediatamente vinculados;\nII - ao Supremo Tribunal Federal, aos Tribunais Superiores e aos Tribunais de Justiça propor ao Poder Legislativo respectivo, observado o disposto no art. 169:\na) a alteração do número de membros dos tribunais inferiores;\nb) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes, inclusive dos tribunais inferiores, onde houver;\nc) a criação ou extinção dos tribunais inferiores;\nd) a alteração da organização e da divisão judiciárias;\nIII - aos Tribunais de Justiça julgar os juízes estaduais e do Distrito Federal e Territórios, bem como os membros do Ministério Público, nos crimes comuns e de responsabilidade, ressalvada a competência da Justiça Eleitoral.\nParágrafo único. Nos Tribunais de Justiça compostos de mais de 170 (cento e setenta) desembargadores em efetivo exercício, a eleição para os cargos diretivos, de que trata a alínea \"a\" do inciso I do caput deste artigo, será realizada entre os membros do tribunal pleno, por maioria absoluta e por voto direto e secreto, para um mandato de 2 (dois) anos, vedada mais de 1 (uma) recondução sucessiva."
+    },
+    {
+      "a": "Art. 97",
+      "x": "Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público."
+    },
+    {
+      "a": "Art. 98",
+      "x": "Art. 98. A União, no Distrito Federal e nos Territórios, e os Estados criarão:\nI - juizados especiais, providos por juízes togados, ou togados e leigos, competentes para a conciliação, o julgamento e a execução de causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo, permitidos, nas hipóteses previstas em lei, a transação e o julgamento de recursos por turmas de juízes de primeiro grau;\nII - justiça de paz, remunerada, composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para, na forma da lei, celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de habilitação e exercer atribuições conciliatórias, sem caráter jurisdicional, além de outras previstas na legislação.\n§ 1º Lei federal disporá sobre a criação de juizados especiais no âmbito da Justiça Federal.\n§ 2º As custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça."
+    },
+    {
+      "a": "Art. 99",
+      "x": "Art. 99. Ao Poder Judiciário é assegurada autonomia administrativa e financeira.\n§ 1º Os tribunais elaborarão suas propostas orçamentárias dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias.\n§ 2º O encaminhamento da proposta, ouvidos os outros tribunais interessados, compete:\nI - no âmbito da União, aos Presidentes do Supremo Tribunal Federal e dos Tribunais Superiores, com a aprovação dos respectivos tribunais;\nII - no âmbito dos Estados e no do Distrito Federal e Territórios, aos Presidentes dos Tribunais de Justiça, com a aprovação dos respectivos tribunais.\n§ 3º Se os órgãos referidos no § 2º não encaminharem as respectivas propostas orçamentárias dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1º deste artigo.\n§ 4º Se as propostas orçamentárias de que trata este artigo forem encaminhadas em desacordo com os limites estipulados na forma do § 1º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual.\n§ 5º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais."
+    },
+    {
+      "a": "Art. 101",
+      "x": "Art. 101. O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada.\nParágrafo único. Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal."
+    },
+    {
+      "a": "Art. 102",
+      "x": "Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:\nI - processar e julgar, originariamente:\na) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;\nb) nas infrações penais comuns, o Presidente da República, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República;\nc) nas infrações penais comuns e nos crimes de responsabilidade, os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica, ressalvado o disposto no art. 52, I, os membros dos Tribunais Superiores, os do Tribunal de Contas da União e os chefes de missão diplomática de caráter permanente;\nd) o habeas corpus, sendo paciente qualquer das pessoas referidas nas alíneas anteriores; o mandado de segurança e o habeas data contra atos do Presidente da República, das Mesas da Câmara dos Deputados e do Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio Supremo Tribunal Federal;\ne) o litígio entre Estado estrangeiro ou organismo internacional e a União, o Estado, o Distrito Federal ou o Território;\nf) as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta;\ng) a extradição solicitada por Estado estrangeiro;\nh) a homologação das sentenças estrangeiras e a concessão do \"exequatur\" às cartas rogatórias, que podem ser conferidas pelo regimento interno a seu Presidente;\ni) o habeas corpus, quando o coator for Tribunal Superior ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do Supremo Tribunal Federal, ou se trate de crime sujeito à mesma jurisdição em uma única instância;\nj) a revisão criminal e a ação rescisória de seus julgados;\nl) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;\nm) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais;\nn) a ação em que todos os membros da magistratura sejam direta ou indiretamente interessados, e aquela em que mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou indiretamente interessados;\no) os conflitos de competência entre o Superior Tribunal de Justiça e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal;\np) o pedido de medida cautelar das ações diretas de inconstitucionalidade;\nq) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas Casas Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo Tribunal Federal;\nr) as ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público;\nII - julgar, em recurso ordinário:\na) o habeas corpus, o mandado de segurança, o habeas data e o mandado de injunção decididos em única instância pelos Tribunais Superiores, se denegatória a decisão;\nb) o crime político;\nIII - julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:\na) contrariar dispositivo desta Constituição;\nb) declarar a inconstitucionalidade de tratado ou lei federal;\nc) julgar válida lei ou ato de governo local contestado em face desta Constituição.\nd) julgar válida lei local contestada em face de lei federal.\n§ 1º A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei.\n§ 2º As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal.\n§ 3º No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo pela manifestação de dois terços de seus membros."
+    },
+    {
+      "a": "Art. 103",
+      "x": "Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade:\nI - o Presidente da República;\nII - a Mesa do Senado Federal;\nIII - a Mesa da Câmara dos Deputados;\nIV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal;\nV - o Governador de Estado ou do Distrito Federal;\nVI - o Procurador-Geral da República;\nVII - o Conselho Federal da Ordem dos Advogados do Brasil;\nVIII - partido político com representação no Congresso Nacional;\nIX - confederação sindical ou entidade de classe de âmbito nacional.\n§ 1º O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal.\n§ 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias.\n§ 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.\n§ 4º A ação declaratória de constitucionalidade poderá ser proposta pelo Presidente da República, pela Mesa do Senado Federal, pela Mesa da Câmara dos Deputados ou pelo Procurador-Geral da República."
+    },
+    {
+      "a": "Art. 103-A",
+      "x": "Art. 103-A. O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei.\n§ 1º A súmula terá por objetivo a validade, a interpretação e a eficácia de normas determinadas, acerca das quais haja controvérsia atual entre órgãos judiciários ou entre esses e a administração pública que acarrete grave insegurança jurídica e relevante multiplicação de processos sobre questão idêntica.\n§ 2º Sem prejuízo do que vier a ser estabelecido em lei, a aprovação, revisão ou cancelamento de súmula poderá ser provocada por aqueles que podem propor a ação direta de inconstitucionalidade.\n§ 3º Do ato administrativo ou decisão judicial que contrariar a súmula aplicável ou que indevidamente a aplicar, caberá reclamação ao Supremo Tribunal Federal que, julgando-a procedente, anulará o ato administrativo ou cassará a decisão judicial reclamada, e determinará que outra seja proferida com ou sem a aplicação da súmula, conforme o caso."
+    },
+    {
+      "a": "Art. 103-B",
+      "x": "Art. 103-B. O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo:\nI - o Presidente do Supremo Tribunal Federal;\nII - um Ministro do Superior Tribunal de Justiça, indicado pelo respectivo tribunal;\nIII - um Ministro do Tribunal Superior do Trabalho, indicado pelo respectivo tribunal;\nIV - um desembargador de Tribunal de Justiça, indicado pelo Supremo Tribunal Federal;\nV - um juiz estadual, indicado pelo Supremo Tribunal Federal;\nVI - um juiz de Tribunal Regional Federal, indicado pelo Superior Tribunal de Justiça;\nVII - um juiz federal, indicado pelo Superior Tribunal de Justiça;\nVIII - um juiz de Tribunal Regional do Trabalho, indicado pelo Tribunal Superior do Trabalho;\nIX - um juiz do trabalho, indicado pelo Tribunal Superior do Trabalho;\nX - um membro do Ministério Público da União, indicado pelo Procurador-Geral da República;\nXI - um membro do Ministério Público estadual, escolhido pelo Procurador-Geral da República dentre os nomes indicados pelo órgão competente de cada instituição estadual;\nXII - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil;\nXIII - dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.\n§ 1º O Conselho será presidido pelo Presidente do Supremo Tribunal Federal e, nas suas ausências e impedimentos, pelo Vice-Presidente do Supremo Tribunal Federal.\n§ 2º Os demais membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.\n§ 3º Não efetuadas, no prazo legal, as indicações previstas neste artigo, caberá a escolha ao Supremo Tribunal Federal.\n§ 4º Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura:\nI - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;\nII - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União;\nIII - receber e conhecer das reclamações contra membros ou órgãos do Poder Judiciário, inclusive contra seus serviços auxiliares, serventias e órgãos prestadores de serviços notariais e de registro que atuem por delegação do poder público ou oficializados, sem prejuízo da competência disciplinar e correicional dos tribunais, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa;\nIV - representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade;\nV - rever, de ofício ou mediante provocação, os processos disciplinares de juízes e membros de tribunais julgados há menos de um ano;\nVI - elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário;\nVII - elaborar relatório anual, propondo as providências que julgar necessárias, sobre a situação do Poder Judiciário no País e as atividades do Conselho, o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional, por ocasião da abertura da sessão legislativa.\n§ 5º O Ministro do Superior Tribunal de Justiça exercerá a função de Ministro-Corregedor e ficará excluído da distribuição de processos no Tribunal, competindo-lhe, além das atribuições que lhe forem conferidas pelo Estatuto da Magistratura, as seguintes:\nI - receber as reclamações e denúncias, de qualquer interessado, relativas aos magistrados e aos serviços judiciários;\nII - exercer funções executivas do Conselho, de inspeção e de correição geral;\nIII - requisitar e designar magistrados, delegando-lhes atribuições, e requisitar servidores de juízos ou tribunais, inclusive nos Estados, Distrito Federal e Territórios.\n§ 6º Junto ao Conselho oficiarão o Procurador-Geral da República e o Presidente do Conselho Federal da Ordem dos Advogados do Brasil.\n§ 7º A União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário, ou contra seus serviços auxiliares, representando diretamente ao Conselho Nacional de Justiça."
+    },
+    {
+      "a": "Art. 104",
+      "x": "Art. 104. O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros.\nParágrafo único. Os Ministros do Superior Tribunal de Justiça serão nomeados pelo Presidente da República, dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, depois de aprovada a escolha pela maioria absoluta do Senado Federal, sendo:\nI - um terço dentre juízes dos Tribunais Regionais Federais e um terço dentre desembargadores dos Tribunais de Justiça, indicados em lista tríplice elaborada pelo próprio Tribunal;\nII - um terço, em partes iguais, dentre advogados e membros do Ministério Público Federal, Estadual, do Distrito Federal e Territórios, alternadamente, indicados na forma do art. 94."
+    },
+    {
+      "a": "Art. 105",
+      "x": "Art. 105. Compete ao Superior Tribunal de Justiça:\nI - processar e julgar, originariamente:\na) nos crimes comuns, os Governadores dos Estados e do Distrito Federal, e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal, os membros dos Tribunais de Contas dos Estados e do Distrito Federal, os dos Tribunais Regionais Federais, dos Tribunais Regionais Eleitorais e do Trabalho, os membros dos Conselhos ou Tribunais de Contas dos Municípios e os do Ministério Público da União que oficiem perante tribunais;\nb) os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal;\nc) os habeas corpus, quando o coator ou paciente for qualquer das pessoas mencionadas na alínea a, ou quando o coator for tribunal sujeito à sua jurisdição, Ministro de Estado ou Comandante da Marinha, do Exército ou da Aeronáutica, ressalvada a competência da Justiça Eleitoral;\nd) os conflitos de competência entre quaisquer tribunais, ressalvado o disposto no art. 102, I, \"o\", bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos;\ne) as revisões criminais e as ações rescisórias de seus julgados;\nf) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;\ng) os conflitos de atribuições entre autoridades administrativas e judiciárias da União, ou entre autoridades judiciárias de um Estado e administrativas de outro ou do Distrito Federal, ou entre as deste e da União;\nh) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal;\ni) a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias;\nj) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V;\nII - julgar, em recurso ordinário:\na) os habeas corpus decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória;\nb) os mandados de segurança decididos em única instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando denegatória a decisão;\nc) as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, Município ou pessoa residente ou domiciliada no País;\nIII - julgar, em recurso especial, as causas decididas, em única ou última instância, pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão recorrida:\na) contrariar tratado ou lei federal, ou negar-lhes vigência;\nb) julgar válido ato de governo local contestado em face de lei federal;\nc) der a lei federal interpretação divergente da que lhe haja atribuído outro tribunal.\n§ 1º Funcionarão junto ao Superior Tribunal de Justiça:\nI - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira;\nII - o Conselho da Justiça Federal, cabendo-lhe exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante.\n§ 2º No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento.\n§ 3º Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos:\nI - ações penais;\nII - ações de improbidade administrativa;\nIII - ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos;\nIV - ações que possam gerar inelegibilidade;\nV - hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do Superior Tribunal de Justiça;\nVI - outras hipóteses previstas em lei."
+    },
+    {
+      "a": "Art. 106",
+      "x": "Art. 106. São órgãos da Justiça Federal:\nI - os Tribunais Regionais Federais;\nII - os Juízes Federais."
+    },
+    {
+      "a": "Art. 107",
+      "x": "Art. 107. Os Tribunais Regionais Federais compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo:\nI - um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de carreira;\nII - os demais, mediante promoção de juízes federais com mais de cinco anos de exercício, por antigüidade e merecimento, alternadamente.\n§ 1º A lei disciplinará a remoção ou a permuta de juízes dos Tribunais Regionais Federais e determinará sua jurisdição e sede.\n§ 2º Os Tribunais Regionais Federais instalarão a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários.\n§ 3º Os Tribunais Regionais Federais poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo."
+    },
+    {
+      "a": "Art. 108",
+      "x": "Art. 108. Compete aos Tribunais Regionais Federais:\nI - processar e julgar, originariamente:\na) os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do Ministério Público da União, ressalvada a competência da Justiça Eleitoral;\nb) as revisões criminais e as ações rescisórias de julgados seus ou dos juízes federais da região;\nc) os mandados de segurança e os habeas data contra ato do próprio Tribunal ou de juiz federal;\nd) os habeas corpus, quando a autoridade coatora for juiz federal;\ne) os conflitos de competência entre juízes federais vinculados ao Tribunal;\nII - julgar, em grau de recurso, as causas decididas pelos juízes federais e pelos juízes estaduais no exercício da competência federal da área de sua jurisdição."
+    },
+    {
+      "a": "Art. 109",
+      "x": "Art. 109. Aos juízes federais compete processar e julgar:\nI - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça do Trabalho;\nII - as causas entre Estado estrangeiro ou organismo internacional e Município ou pessoa domiciliada ou residente no País;\nIII - as causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional;\nIV - os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União ou de suas entidades autárquicas ou empresas públicas, excluídas as contravenções e ressalvada a competência da Justiça Militar e da Justiça Eleitoral;\nV - os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente;\nV-A - as causas relativas a direitos humanos a que se refere o § 5º deste artigo;\nVI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro e a ordem econômico-financeira;\nVII - os habeas corpus, em matéria criminal de sua competência ou quando o constrangimento provier de autoridade cujos atos não estejam diretamente sujeitos a outra jurisdição;\nVIII - os mandados de segurança e os habeas data contra ato de autoridade federal, excetuados os casos de competência dos tribunais federais;\nIX - os crimes cometidos a bordo de navios ou aeronaves, ressalvada a competência da Justiça Militar;\nX - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta rogatória, após o \"exequatur\", e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização;\nXI - a disputa sobre direitos indígenas.\n§ 1º As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a outra parte.\n§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou o fato que deu origem à demanda ou onde esteja situada a coisa.\n§ 3º Lei poderá autorizar que as causas de competência da Justiça Federal em que forem parte instituição de previdência social e segurado possam ser processadas e julgadas na justiça estadual quando a comarca do domicílio do segurado não for sede de vara federal.\n§ 4º Na hipótese do parágrafo anterior, o recurso cabível será sempre para o Tribunal Regional Federal na área de jurisdição do juiz de primeiro grau.\n§ 5º Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal."
+    },
+    {
+      "a": "Art. 110",
+      "x": "Art. 110. Cada Estado, bem como o Distrito Federal, constituirá uma seção judiciária que terá por sede a respectiva Capital, e varas localizadas segundo o estabelecido em lei.\nParágrafo único. Nos Territórios Federais, a jurisdição e as atribuições cometidas aos juízes federais caberão aos juízes da justiça local, na forma da lei."
+    },
+    {
+      "a": "Art. 122",
+      "x": "Art. 122. São órgãos da Justiça Militar:\nI - o Superior Tribunal Militar;\nII - os Tribunais e Juízes Militares instituídos por lei."
+    },
+    {
+      "a": "Art. 123",
+      "x": "Art. 123. O Superior Tribunal Militar compor-se-á de quinze Ministros vitalícios, nomeados pelo Presidente da República, depois de aprovada a indicação pelo Senado Federal, sendo três dentre oficiais-generais da Marinha, quatro dentre oficiais-generais do Exército, três dentre oficiais-generais da Aeronáutica, todos da ativa e do posto mais elevado da carreira, e cinco dentre civis.\nParágrafo único. Os Ministros civis serão escolhidos pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, sendo:\nI - três dentre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional;\nII - dois, por escolha paritária, dentre juízes auditores e membros do Ministério Público da Justiça Militar."
+    },
+    {
+      "a": "Art. 124",
+      "x": "Art. 124. À Justiça Militar compete processar e julgar os crimes militares definidos em lei.\nParágrafo único. A lei disporá sobre a organização, o funcionamento e a competência da Justiça Militar."
+    },
+    {
+      "a": "Art. 125",
+      "x": "Art. 125. Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.\n§ 1º A competência dos tribunais será definida na Constituição do Estado, sendo a lei de organização judiciária de iniciativa do Tribunal de Justiça.\n§ 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.\n§ 3º A lei estadual poderá criar, mediante proposta do Tribunal de Justiça, a Justiça Militar estadual, constituída, em primeiro grau, pelos juízes de direito e pelos Conselhos de Justiça e, em segundo grau, pelo próprio Tribunal de Justiça, ou por Tribunal de Justiça Militar nos Estados em que o efetivo militar seja superior a vinte mil integrantes.\n§ 4º Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.\n§ 5º Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares, cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e julgar os demais crimes militares.\n§ 6º O Tribunal de Justiça poderá funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.\n§ 7º O Tribunal de Justiça instalará a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários."
+    },
+    {
+      "a": "Art. 126",
+      "x": "Art. 126. Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias.\nParágrafo único. Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente no local do litígio."
+    }
+  ]
+}
