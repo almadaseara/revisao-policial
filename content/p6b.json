@@ -132,6 +132,19 @@
       "exemplo": "Atira contra um alvo, acerta outra pessoa, que estava ao lado, e o alvo também é ferido. Há falha de execução, unidade complexa e concurso formal entre lesão dolosa e lesão culposa.",
       "juris": [],
       "atencao": "Não basta constatar que o resultado foi diferente. Verifique sempre se houve falha na execução, se o bem atingido é outro ou se houve apenas confusão de identidade."
+    },
+    {
+      "titulo": "K. Erro acidental: exemplos",
+      "texto": [
+        "Erro acidental não afasta o dolo nem a culpabilidade. Recai sobre dados secundários do crime: o objeto, a pessoa, a execução ou o resultado (art. 20, § 3º, e arts. 73 e 74)."
+      ],
+      "itens": [
+        "Erro sobre a pessoa: atirar em A, pensando ser B; responde como se tivesse atingido B (art. 20, § 3º).",
+        "Aberratio ictus (erro na execução): tiro que atinge outra pessoa, e não a pretendida (art. 73).",
+        "Aberratio criminis (resultado diverso): dano que atinge pessoa diferente (art. 74)."
+      ],
+      "exemplo": "Quem atira em um desafeto e atinge um terceiro responde pelo crime contra o terceiro, por aberratio ictus.",
+      "atencao": "Pegadinha: erro sobre a pessoa (art. 20, § 3º) não se confunde com aberratio ictus (art. 73): no primeiro, o alvo é outro; no segundo, a bala desvia."
     }
   ],
   "mnem": [],
@@ -290,71 +303,444 @@
     }
   ],
   "flash": [
-    {"f": "Erro acidental exclui o dolo?", "v": "Não. Recai sobre elemento não essencial; o dolo permanece e o agente responde pelo crime."},
-    {"f": "Erro sobre a pessoa: qual vítima conta para pena e qualificadoras?", "v": "A visada (art. 20, §3º). A atingida não entra na conta."},
-    {"f": "O erro quanto à pessoa isenta de pena?", "v": "Não. Ele não isenta de pena."},
-    {"f": "Aberratio ictus (art. 73): o que ocorre?", "v": "Erro ou acidente na execução atinge pessoa diversa; responde como se tivesse atingido a visada."},
-    {"f": "Aberratio ictus com dois atingidos?", "v": "Concurso formal (art. 70): lesão dolosa na visada e lesão culposa no terceiro."},
-    {"f": "Aberratio criminis: pessoa visada, coisa atingida. Consequência?", "v": "Só tentativa contra a pessoa, porque o dano não tem forma culposa."},
-    {"f": "Coisa visada, pessoa atingida: pedrada num carro mata o motorista. Resposta?", "v": "Homicídio culposo, se a conduta for culposa e o crime tiver forma culposa."},
-    {"f": "Dano culposo existe no CP?", "v": "Não. O crime de dano só é punível na forma dolosa."},
-    {"f": "Erro sobre o nexo causal: qual a solução?", "v": "Responde pelo nexo efetivamente ocorrido; em regra, um só crime doloso consumado."},
-    {"f": "Dolo geral: quantos atos?", "v": "Dois atos com finalidades diversas; um só homicídio doloso consumado."},
-    {"f": "Erro sobre o objeto: caso do quadro barato no lugar da obra.", "v": "Responde pelo furto do quadro efetivamente subtraído."},
-    {"f": "Erro sobre o objeto tem previsão expressa no CP?", "v": "Não. A solução é doutrinária."},
-    {"f": "Erro de tipo essencial exclui o dolo?", "v": "Sim (art. 20, caput)."},
-    {"f": "Erro de tipo evitável permite punição por culpa?", "v": "Sim, se houver forma culposa prevista em lei."},
-    {"f": "Erro sobre a pessoa é aberratio ictus?", "v": "Não. Não há falha de execução, só confusão sobre quem é a vítima."},
-    {"f": "Aberratio causae é o mesmo que dolo geral?", "v": "São tratados como sinônimos, a propósito do erro sucessivo."},
-    {"f": "Mirou no pai e matou o irmão dele: qual agravante incide?", "v": "A de crime contra ascendente, pela vítima visada (pai)."},
-    {"f": "Aberratio ictus × aberratio criminis: a relação de cada uma?", "v": "Ictus: pessoa × pessoa. Criminis: coisa × pessoa, ou pessoa × coisa."},
-    {"f": "Erro de proibição inevitável: consequência?", "v": "Isenta de pena (art. 21)."},
-    {"f": "Erro de proibição evitável: redução?", "v": "De um sexto a um terço (art. 21)."},
-    {"f": "Legítima defesa putativa por erro sobre a situação de fato: que erro é?", "v": "Erro de tipo permissivo (art. 20, §1º), e não erro acidental."},
-    {"f": "Aberratio ictus com unidade simples: quantos crimes?", "v": "Um só, como se tivesse atingido a vítima visada."},
-    {"f": "Aberratio criminis sem crime culposo correspondente?", "v": "Não há responsabilização pelo resultado produzido; resta a tentativa contra a visada, se for o caso."},
-    {"f": "Atirou no alvo e acertou um terceiro, sem ferir o alvo. Classificação?", "v": "Aberratio ictus com unidade simples: responde como se tivesse atingido o alvo."},
-    {"f": "Erro sobre a pessoa e a idade: mirou num adulto e acertou uma criança. Qual idade vale?", "v": "A do adulto visado (art. 20, §3º)."},
-    {"f": "Qualificadora por asfixia em caso de morte por traumatismo craniano: vale?", "v": "Não. A qualificadora precisa ser compatível com o nexo que efetivamente ocorreu."},
-    {"f": "Teoria da equivalência: o que significa?", "v": "Responde como se tivesse atingido quem o agente queria, com as condições dessa pessoa."},
-    {"f": "O art. 73 remete a que dispositivos?", "v": "Ao art. 20, §3º (erro sobre a pessoa), e ao art. 70 quando a visada também é atingida."},
-    {"f": "O art. 74 remete a que regras?", "v": "Responde por culpa, se previsto; concurso formal (art. 70), se o resultado pretendido também ocorre."},
-    {"f": "Erro sobre a ilicitude inevitável (art. 21): efeito?", "v": "Isenta de pena."},
-    {"f": "Tiro atinge a visada e um terceiro ao mesmo tempo. Resposta?", "v": "Concurso formal (art. 70): dolo na visada e culpa no terceiro, se previsto."},
-    {"f": "Erro sobre o nexo causal afasta o dolo?", "v": "Não. Nenhum dos dois erros afasta o dolo."},
-    {"f": "Qual princípio unifica o dolo geral?", "v": "O princípio unitário: um só crime, o doloso consumado."}
+    {
+      "f": "Erro acidental exclui o dolo?",
+      "v": "Não. Recai sobre elemento não essencial; o dolo permanece e o agente responde pelo crime."
+    },
+    {
+      "f": "Erro sobre a pessoa: qual vítima conta para pena e qualificadoras?",
+      "v": "A visada (art. 20, §3º). A atingida não entra na conta."
+    },
+    {
+      "f": "O erro quanto à pessoa isenta de pena?",
+      "v": "Não. Ele não isenta de pena."
+    },
+    {
+      "f": "Aberratio ictus (art. 73): o que ocorre?",
+      "v": "Erro ou acidente na execução atinge pessoa diversa; responde como se tivesse atingido a visada."
+    },
+    {
+      "f": "Aberratio ictus com dois atingidos?",
+      "v": "Concurso formal (art. 70): lesão dolosa na visada e lesão culposa no terceiro."
+    },
+    {
+      "f": "Aberratio criminis: pessoa visada, coisa atingida. Consequência?",
+      "v": "Só tentativa contra a pessoa, porque o dano não tem forma culposa."
+    },
+    {
+      "f": "Coisa visada, pessoa atingida: pedrada num carro mata o motorista. Resposta?",
+      "v": "Homicídio culposo, se a conduta for culposa e o crime tiver forma culposa."
+    },
+    {
+      "f": "Dano culposo existe no CP?",
+      "v": "Não. O crime de dano só é punível na forma dolosa."
+    },
+    {
+      "f": "Erro sobre o nexo causal: qual a solução?",
+      "v": "Responde pelo nexo efetivamente ocorrido; em regra, um só crime doloso consumado."
+    },
+    {
+      "f": "Dolo geral: quantos atos?",
+      "v": "Dois atos com finalidades diversas; um só homicídio doloso consumado."
+    },
+    {
+      "f": "Erro sobre o objeto: caso do quadro barato no lugar da obra.",
+      "v": "Responde pelo furto do quadro efetivamente subtraído."
+    },
+    {
+      "f": "Erro sobre o objeto tem previsão expressa no CP?",
+      "v": "Não. A solução é doutrinária."
+    },
+    {
+      "f": "Erro de tipo essencial exclui o dolo?",
+      "v": "Sim (art. 20, caput)."
+    },
+    {
+      "f": "Erro de tipo evitável permite punição por culpa?",
+      "v": "Sim, se houver forma culposa prevista em lei."
+    },
+    {
+      "f": "Erro sobre a pessoa é aberratio ictus?",
+      "v": "Não. Não há falha de execução, só confusão sobre quem é a vítima."
+    },
+    {
+      "f": "Aberratio causae é o mesmo que dolo geral?",
+      "v": "São tratados como sinônimos, a propósito do erro sucessivo."
+    },
+    {
+      "f": "Mirou no pai e matou o irmão dele: qual agravante incide?",
+      "v": "A de crime contra ascendente, pela vítima visada (pai)."
+    },
+    {
+      "f": "Aberratio ictus × aberratio criminis: a relação de cada uma?",
+      "v": "Ictus: pessoa × pessoa. Criminis: coisa × pessoa, ou pessoa × coisa."
+    },
+    {
+      "f": "Erro de proibição inevitável: consequência?",
+      "v": "Isenta de pena (art. 21)."
+    },
+    {
+      "f": "Erro de proibição evitável: redução?",
+      "v": "De um sexto a um terço (art. 21)."
+    },
+    {
+      "f": "Legítima defesa putativa por erro sobre a situação de fato: que erro é?",
+      "v": "Erro de tipo permissivo (art. 20, §1º), e não erro acidental."
+    },
+    {
+      "f": "Aberratio ictus com unidade simples: quantos crimes?",
+      "v": "Um só, como se tivesse atingido a vítima visada."
+    },
+    {
+      "f": "Aberratio criminis sem crime culposo correspondente?",
+      "v": "Não há responsabilização pelo resultado produzido; resta a tentativa contra a visada, se for o caso."
+    },
+    {
+      "f": "Atirou no alvo e acertou um terceiro, sem ferir o alvo. Classificação?",
+      "v": "Aberratio ictus com unidade simples: responde como se tivesse atingido o alvo."
+    },
+    {
+      "f": "Erro sobre a pessoa e a idade: mirou num adulto e acertou uma criança. Qual idade vale?",
+      "v": "A do adulto visado (art. 20, §3º)."
+    },
+    {
+      "f": "Qualificadora por asfixia em caso de morte por traumatismo craniano: vale?",
+      "v": "Não. A qualificadora precisa ser compatível com o nexo que efetivamente ocorreu."
+    },
+    {
+      "f": "Teoria da equivalência: o que significa?",
+      "v": "Responde como se tivesse atingido quem o agente queria, com as condições dessa pessoa."
+    },
+    {
+      "f": "O art. 73 remete a que dispositivos?",
+      "v": "Ao art. 20, §3º (erro sobre a pessoa), e ao art. 70 quando a visada também é atingida."
+    },
+    {
+      "f": "O art. 74 remete a que regras?",
+      "v": "Responde por culpa, se previsto; concurso formal (art. 70), se o resultado pretendido também ocorre."
+    },
+    {
+      "f": "Erro sobre a ilicitude inevitável (art. 21): efeito?",
+      "v": "Isenta de pena."
+    },
+    {
+      "f": "Tiro atinge a visada e um terceiro ao mesmo tempo. Resposta?",
+      "v": "Concurso formal (art. 70): dolo na visada e culpa no terceiro, se previsto."
+    },
+    {
+      "f": "Erro sobre o nexo causal afasta o dolo?",
+      "v": "Não. Nenhum dos dois erros afasta o dolo."
+    },
+    {
+      "f": "Qual princípio unifica o dolo geral?",
+      "v": "O princípio unitário: um só crime, o doloso consumado."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Caio, ao atirar contra Diego, errou o alvo e atingiu Paulo, que passava pelo local. Nessa situação, Caio responde pelo crime como se tivesse atingido Diego, consideradas as condições pessoais de Diego.", "alternativas": [], "gabarito": "C", "comentario": "É aberratio ictus (art. 73), com a regra da equivalência do art. 20, §3º. A vítima visada é Diego, e são as condições dele que contam." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o erro sobre a pessoa contra quem o crime é praticado for inevitável, o agente estará isento de pena, pois a conduta será atípica.", "alternativas": [], "gabarito": "E", "comentario": "O erro sobre a pessoa não isenta de pena, nem por ser inevitável, e a conduta continua típica. A isenção por erro inevitável é regra do erro de tipo essencial ou do erro de proibição, não do erro sobre a pessoa." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem pega, por engano, a mochila idêntica de um colega, sem perceber a troca, age sob erro de tipo essencial, o que afasta o dolo de furto.", "alternativas": [], "gabarito": "C", "comentario": "O agente não sabe que a coisa é alheia, que é elemento do tipo de furto. Assim, o dolo cai, e como o erro é inevitável não há punição culposa, pois furto não tem forma culposa." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O erro sobre o objeto é hipótese de erro essencial e, por isso, sempre exclui o dolo do agente.", "alternativas": [], "gabarito": "E", "comentario": "O erro sobre o objeto é acidental, por recair sobre um dado não essencial. O dolo permanece e o agente responde pela conduta efetivamente praticada." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No dolo geral, o agente que, acreditando ter matado a vítima, ocultou o corpo em um rio e causou com isso a morte por afogamento responde por um só homicídio doloso consumado.", "alternativas": [], "gabarito": "C", "comentario": "Trata-se de dolo geral, em que a doutrina majoritária adota a teoria unitária. O agente responde por um só homicídio doloso consumado, considerando o nexo que efetivamente ocorreu." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente, por erro na execução, atinge pessoa diversa da visada e também a visada, responde apenas por um crime, pois se aplica a regra da absorção.", "alternativas": [], "gabarito": "E", "comentario": "Na unidade complexa do art. 73 a regra é o concurso formal (art. 70), e não a absorção. Há dois crimes: um doloso contra a visada e outro, culposo ou doloso, contra o terceiro." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem joga uma pedra contra um veículo para danificá-lo e atinge e mata o motorista, que estava próximo, responde por homicídio culposo, pois o dano não se pune na forma culposa.", "alternativas": [], "gabarito": "C", "comentario": "É aberratio criminis (art. 74): o agente responde pelo resultado produzido a título de culpa, porque o homicídio tem forma culposa. O dano não é punido na forma culposa, e isso também está correto." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente atira contra a vítima, querendo matá-la, e atinge uma planta do jardim, responde por homicídio consumado, pois o resultado pretendido foi alcançado por equivalência.", "alternativas": [], "gabarito": "E", "comentario": "A planta é coisa diversa do alvo pretendido. Na aberratio criminis, quando a pessoa visada não é atingida e a coisa é atingida, o agente responde pela tentativa de homicídio." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem age, por erro de proibição inevitável, na convicção de que a conduta é permitida é isento de pena, nos termos do art. 21 do Código Penal.", "alternativas": [], "gabarito": "C", "comentario": "O erro sobre a ilicitude inevitável isenta de pena (art. 21). Não se trata de erro acidental, mas a questão serve para diferenciar os tipos de erro." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No erro de proibição evitável, a pena deve ser reduzida de um terço a dois terços.", "alternativas": [], "gabarito": "E", "comentario": "A redução do art. 21 é de um sexto a um terço. Confundir essa fração com a de um terço a dois terços é a pegadinha clássica." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Caso o agente atire contra um desafeto adulto, mas acerte uma criança de nove anos, a condição de criança da vítima atingida não deve ser considerada, pois valem as condições da vítima visada.", "alternativas": [], "gabarito": "C", "comentario": "Pelo art. 73 combinado com o art. 20, §3º, valem as condições da vítima visada. A condição da criança atingida não se soma ao caso." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O erro sobre a pessoa afasta a tipicidade da conduta, desde que o agente não tenha como perceber o engano.", "alternativas": [], "gabarito": "E", "comentario": "O erro sobre a pessoa não afasta a tipicidade, nem depende de ser perceptível. O agente responde pelo crime, com as condições da vítima visada." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na aberratio criminis, se o agente queria atingir uma coisa e atinge uma pessoa, responde pelo resultado produzido a título de culpa, desde que o fato seja previsto como crime culposo.", "alternativas": [], "gabarito": "C", "comentario": "É a regra literal do art. 74: responsabilização por culpa, quando o fato tem forma culposa prevista em lei." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No erro sobre o nexo causal, a qualificadora deve ser avaliada pelo nexo imaginado pelo agente, e não pelo que realmente ocorreu.", "alternativas": [], "gabarito": "E", "comentario": "A qualificadora deve ser compatível com o nexo que efetivamente ocorreu. O que o agente imaginava não serve de base para a responsabilização." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre o erro sobre a pessoa.", "alternativas": ["A) O erro acidental exclui o dolo do agente, por atingir elemento essencial do tipo.", "B) No erro sobre a pessoa, consideram-se as condições e qualidades da vítima visada, e o erro não isenta de pena.", "C) No erro sobre a pessoa, a pena é calculada considerando a vítima efetivamente atingida.", "D) A aberratio criminis é hipótese de erro sobre a pessoa, em que a vítima é trocada.", "E) O erro de proibição inevitável reduz a pena em um terço."], "gabarito": "B", "comentario": "A alternativa B reproduz a regra do art. 20, §3º: a vítima visada conta, e o erro não isenta de pena. A letra A troca o erro acidental pelo essencial, a C inverte a regra, a D confunde o erro com a aberratio criminis e a E traz uma fração errada." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação à aberratio ictus, assinale a alternativa correta.", "alternativas": ["A) Ocorre quando o agente confunde a vítima, sem falha na execução.", "B) Na unidade simples, o agente responde por dois crimes, um contra cada vítima.", "C) Se a vítima visada também é atingida, aplica-se a regra da consunção.", "D) O agente responde como se tivesse atingido a vítima visada, consideradas as condições dela.", "E) Não há previsão legal para a hipótese, razão pela qual não há responsabilização."], "gabarito": "D", "comentario": "A aberratio ictus (art. 73) manda responder como se o crime tivesse atingido a vítima visada. A letra A descreve o erro sobre a pessoa, a B ignora a unidade simples, a C erra ao invocar a consunção, pois a regra é o concurso formal, e a E ignora que o art. 73 existe." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a aberratio criminis, é correto afirmar que:", "alternativas": ["A) Se o agente pretendia atingir uma coisa e atingiu uma pessoa, responde pelo resultado produzido a título de culpa, se previsto em lei.", "B) O agente sempre responde por tentativa de crime contra a coisa visada.", "C) O dano culposo é punível, de modo que o agente responde por lesão dolosa e dano culposo.", "D) A pena é aplicada conforme as qualidades da vítima efetivamente atingida, sem exceção.", "E) Trata-se de erro sobre o objeto."], "gabarito": "A", "comentario": "A letra A reproduz o art. 74. A B e a C erram por ignorar que o dano só é punível na forma dolosa, a D inverte a lógica da responsabilidade e a E confunde a aberratio criminis com o erro sobre o objeto." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o erro sobre o nexo causal (dolo geral), assinale a opção correta.", "alternativas": ["A) O agente responde por dois homicídios, um por cada ato praticado.", "B) O crime fica tentado, pois o resultado não foi o que o agente planejou.", "C) Responde-se por um só homicídio doloso consumado, considerando-se o nexo causal que efetivamente ocorreu.", "D) O erro sobre o nexo afasta o dolo e o agente responde por homicídio culposo.", "E) Não é possível responsabilizar o agente, por falta de regra expressa."], "gabarito": "C", "comentario": "No dolo geral prevalece a teoria unitária: um só homicídio doloso consumado, pelo nexo que efetivamente ocorreu. A letra A contraria a teoria unitária, a B e a D erram sobre o resultado e o dolo, e a E confunde ausência de regra expressa com impunidade." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre erro de tipo e erro acidental.", "alternativas": ["A) O erro de tipo essencial inevitável gera responsabilização por culpa.", "B) O erro de tipo acidental afasta a tipicidade do fato.", "C) A legítima defesa putativa por erro evitável é isenta de pena.", "D) O erro sobre a pessoa isenta de pena o agente, se inevitável.", "E) O erro sobre o objeto, por ser acidental, não afasta a responsabilidade pelo crime praticado."], "gabarito": "E", "comentario": "O erro acidental não afasta a responsabilidade, e a letra E resume isso. A letra A contraria o art. 20, a B confunde o acidental com o essencial, a C erra porque a legítima defesa putativa evitável responde por culpa, se houver forma culposa, e a D contraria o art. 20, §3º." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Caio, querendo matar Tício, atira e mata Mévio, que passava pelo local. Assinale a alternativa correta.", "alternativas": ["A) Caio responde por homicídio consumado, como se tivesse matado Tício, consideradas as condições pessoais de Tício.", "B) Caio responde por tentativa de homicídio contra Tício e homicídio culposo contra Mévio, sempre.", "C) Caio não responde por nada, porque errou a vítima.", "D) Caio responde por lesão corporal culposa contra Mévio e por dano culposo contra Tício.", "E) Caio é isento de pena por erro de tipo."], "gabarito": "A", "comentario": "Há aberratio ictus com unidade simples (art. 73): Caio responde por homicídio consumado, com as condições de Tício. A letra B cria responsabilidade culposa sem base legal, a C e a E ignoram o art. 73, e a D inventa dano culposo, que não existe." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um agente pretende lesionar uma mulher grávida e atinge, por engano, outra mulher que não estava grávida. Assinale a alternativa correta.", "alternativas": ["A) Não incide a agravante de crime contra mulher grávida, porque a vítima efetiva não estava grávida.", "B) Incide a agravante de crime contra mulher grávida, pois valem as condições da vítima visada.", "C) O agente é isento de pena por erro sobre a pessoa.", "D) Responde por crime culposo, porque não houve dolo.", "E) Responde por tentativa de lesão, pois o resultado não foi alcançado."], "gabarito": "B", "comentario": "Pelo art. 20, §3º e pelo art. 73, valem as condições da vítima visada, de modo que a agravante do art. 61, II, h, incide. As demais alternativas erram sobre a isenção, sobre o dolo e sobre a consumação." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que classifica corretamente a conduta de quem atira para danificar um carro e atinge, sem querer, o motorista, que morre.", "alternativas": ["A) Erro sobre a pessoa, sem efeito penal.", "B) Aberratio ictus, com resultado doloso.", "C) Erro de tipo essencial, afastando o dolo.", "D) Aberratio criminis, com responsabilização por culpa, se houver crime culposo correspondente.", "E) Erro sobre o nexo causal, sem efeito penal."], "gabarito": "D", "comentario": "Trata-se de aberratio criminis (art. 74), com coisa visada e pessoa atingida. O agente responde pelo homicídio culposo, porque o tipo tem forma culposa. As demais classificações não correspondem ao caso." }
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Caio, ao atirar contra Diego, errou o alvo e atingiu Paulo, que passava pelo local. Nessa situação, Caio responde pelo crime como se tivesse atingido Diego, consideradas as condições pessoais de Diego.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É aberratio ictus (art. 73), com a regra da equivalência do art. 20, §3º. A vítima visada é Diego, e são as condições dele que contam."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o erro sobre a pessoa contra quem o crime é praticado for inevitável, o agente estará isento de pena, pois a conduta será atípica.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O erro sobre a pessoa não isenta de pena, nem por ser inevitável, e a conduta continua típica. A isenção por erro inevitável é regra do erro de tipo essencial ou do erro de proibição, não do erro sobre a pessoa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem pega, por engano, a mochila idêntica de um colega, sem perceber a troca, age sob erro de tipo essencial, o que afasta o dolo de furto.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O agente não sabe que a coisa é alheia, que é elemento do tipo de furto. Assim, o dolo cai, e como o erro é inevitável não há punição culposa, pois furto não tem forma culposa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O erro sobre o objeto é hipótese de erro essencial e, por isso, sempre exclui o dolo do agente.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O erro sobre o objeto é acidental, por recair sobre um dado não essencial. O dolo permanece e o agente responde pela conduta efetivamente praticada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No dolo geral, o agente que, acreditando ter matado a vítima, ocultou o corpo em um rio e causou com isso a morte por afogamento responde por um só homicídio doloso consumado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Trata-se de dolo geral, em que a doutrina majoritária adota a teoria unitária. O agente responde por um só homicídio doloso consumado, considerando o nexo que efetivamente ocorreu."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o agente, por erro na execução, atinge pessoa diversa da visada e também a visada, responde apenas por um crime, pois se aplica a regra da absorção.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Na unidade complexa do art. 73 a regra é o concurso formal (art. 70), e não a absorção. Há dois crimes: um doloso contra a visada e outro, culposo ou doloso, contra o terceiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem joga uma pedra contra um veículo para danificá-lo e atinge e mata o motorista, que estava próximo, responde por homicídio culposo, pois o dano não se pune na forma culposa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É aberratio criminis (art. 74): o agente responde pelo resultado produzido a título de culpa, porque o homicídio tem forma culposa. O dano não é punido na forma culposa, e isso também está correto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o agente atira contra a vítima, querendo matá-la, e atinge uma planta do jardim, responde por homicídio consumado, pois o resultado pretendido foi alcançado por equivalência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A planta é coisa diversa do alvo pretendido. Na aberratio criminis, quando a pessoa visada não é atingida e a coisa é atingida, o agente responde pela tentativa de homicídio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem age, por erro de proibição inevitável, na convicção de que a conduta é permitida é isento de pena, nos termos do art. 21 do Código Penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O erro sobre a ilicitude inevitável isenta de pena (art. 21). Não se trata de erro acidental, mas a questão serve para diferenciar os tipos de erro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No erro de proibição evitável, a pena deve ser reduzida de um terço a dois terços.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A redução do art. 21 é de um sexto a um terço. Confundir essa fração com a de um terço a dois terços é a pegadinha clássica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Caso o agente atire contra um desafeto adulto, mas acerte uma criança de nove anos, a condição de criança da vítima atingida não deve ser considerada, pois valem as condições da vítima visada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Pelo art. 73 combinado com o art. 20, §3º, valem as condições da vítima visada. A condição da criança atingida não se soma ao caso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O erro sobre a pessoa afasta a tipicidade da conduta, desde que o agente não tenha como perceber o engano.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O erro sobre a pessoa não afasta a tipicidade, nem depende de ser perceptível. O agente responde pelo crime, com as condições da vítima visada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na aberratio criminis, se o agente queria atingir uma coisa e atinge uma pessoa, responde pelo resultado produzido a título de culpa, desde que o fato seja previsto como crime culposo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a regra literal do art. 74: responsabilização por culpa, quando o fato tem forma culposa prevista em lei."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No erro sobre o nexo causal, a qualificadora deve ser avaliada pelo nexo imaginado pelo agente, e não pelo que realmente ocorreu.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A qualificadora deve ser compatível com o nexo que efetivamente ocorreu. O que o agente imaginava não serve de base para a responsabilização."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre o erro sobre a pessoa.",
+      "alternativas": [
+        "A) O erro acidental exclui o dolo do agente, por atingir elemento essencial do tipo.",
+        "B) No erro sobre a pessoa, consideram-se as condições e qualidades da vítima visada, e o erro não isenta de pena.",
+        "C) No erro sobre a pessoa, a pena é calculada considerando a vítima efetivamente atingida.",
+        "D) A aberratio criminis é hipótese de erro sobre a pessoa, em que a vítima é trocada.",
+        "E) O erro de proibição inevitável reduz a pena em um terço."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B reproduz a regra do art. 20, §3º: a vítima visada conta, e o erro não isenta de pena. A letra A troca o erro acidental pelo essencial, a C inverte a regra, a D confunde o erro com a aberratio criminis e a E traz uma fração errada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação à aberratio ictus, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Ocorre quando o agente confunde a vítima, sem falha na execução.",
+        "B) Na unidade simples, o agente responde por dois crimes, um contra cada vítima.",
+        "C) Se a vítima visada também é atingida, aplica-se a regra da consunção.",
+        "D) O agente responde como se tivesse atingido a vítima visada, consideradas as condições dela.",
+        "E) Não há previsão legal para a hipótese, razão pela qual não há responsabilização."
+      ],
+      "gabarito": "D",
+      "comentario": "A aberratio ictus (art. 73) manda responder como se o crime tivesse atingido a vítima visada. A letra A descreve o erro sobre a pessoa, a B ignora a unidade simples, a C erra ao invocar a consunção, pois a regra é o concurso formal, e a E ignora que o art. 73 existe."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a aberratio criminis, é correto afirmar que:",
+      "alternativas": [
+        "A) Se o agente pretendia atingir uma coisa e atingiu uma pessoa, responde pelo resultado produzido a título de culpa, se previsto em lei.",
+        "B) O agente sempre responde por tentativa de crime contra a coisa visada.",
+        "C) O dano culposo é punível, de modo que o agente responde por lesão dolosa e dano culposo.",
+        "D) A pena é aplicada conforme as qualidades da vítima efetivamente atingida, sem exceção.",
+        "E) Trata-se de erro sobre o objeto."
+      ],
+      "gabarito": "A",
+      "comentario": "A letra A reproduz o art. 74. A B e a C erram por ignorar que o dano só é punível na forma dolosa, a D inverte a lógica da responsabilidade e a E confunde a aberratio criminis com o erro sobre o objeto."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o erro sobre o nexo causal (dolo geral), assinale a opção correta.",
+      "alternativas": [
+        "A) O agente responde por dois homicídios, um por cada ato praticado.",
+        "B) O crime fica tentado, pois o resultado não foi o que o agente planejou.",
+        "C) Responde-se por um só homicídio doloso consumado, considerando-se o nexo causal que efetivamente ocorreu.",
+        "D) O erro sobre o nexo afasta o dolo e o agente responde por homicídio culposo.",
+        "E) Não é possível responsabilizar o agente, por falta de regra expressa."
+      ],
+      "gabarito": "C",
+      "comentario": "No dolo geral prevalece a teoria unitária: um só homicídio doloso consumado, pelo nexo que efetivamente ocorreu. A letra A contraria a teoria unitária, a B e a D erram sobre o resultado e o dolo, e a E confunde ausência de regra expressa com impunidade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre erro de tipo e erro acidental.",
+      "alternativas": [
+        "A) O erro de tipo essencial inevitável gera responsabilização por culpa.",
+        "B) O erro de tipo acidental afasta a tipicidade do fato.",
+        "C) A legítima defesa putativa por erro evitável é isenta de pena.",
+        "D) O erro sobre a pessoa isenta de pena o agente, se inevitável.",
+        "E) O erro sobre o objeto, por ser acidental, não afasta a responsabilidade pelo crime praticado."
+      ],
+      "gabarito": "E",
+      "comentario": "O erro acidental não afasta a responsabilidade, e a letra E resume isso. A letra A contraria o art. 20, a B confunde o acidental com o essencial, a C erra porque a legítima defesa putativa evitável responde por culpa, se houver forma culposa, e a D contraria o art. 20, §3º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Caio, querendo matar Tício, atira e mata Mévio, que passava pelo local. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) Caio responde por homicídio consumado, como se tivesse matado Tício, consideradas as condições pessoais de Tício.",
+        "B) Caio responde por tentativa de homicídio contra Tício e homicídio culposo contra Mévio, sempre.",
+        "C) Caio não responde por nada, porque errou a vítima.",
+        "D) Caio responde por lesão corporal culposa contra Mévio e por dano culposo contra Tício.",
+        "E) Caio é isento de pena por erro de tipo."
+      ],
+      "gabarito": "A",
+      "comentario": "Há aberratio ictus com unidade simples (art. 73): Caio responde por homicídio consumado, com as condições de Tício. A letra B cria responsabilidade culposa sem base legal, a C e a E ignoram o art. 73, e a D inventa dano culposo, que não existe."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um agente pretende lesionar uma mulher grávida e atinge, por engano, outra mulher que não estava grávida. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) Não incide a agravante de crime contra mulher grávida, porque a vítima efetiva não estava grávida.",
+        "B) Incide a agravante de crime contra mulher grávida, pois valem as condições da vítima visada.",
+        "C) O agente é isento de pena por erro sobre a pessoa.",
+        "D) Responde por crime culposo, porque não houve dolo.",
+        "E) Responde por tentativa de lesão, pois o resultado não foi alcançado."
+      ],
+      "gabarito": "B",
+      "comentario": "Pelo art. 20, §3º e pelo art. 73, valem as condições da vítima visada, de modo que a agravante do art. 61, II, h, incide. As demais alternativas erram sobre a isenção, sobre o dolo e sobre a consumação."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que classifica corretamente a conduta de quem atira para danificar um carro e atinge, sem querer, o motorista, que morre.",
+      "alternativas": [
+        "A) Erro sobre a pessoa, sem efeito penal.",
+        "B) Aberratio ictus, com resultado doloso.",
+        "C) Erro de tipo essencial, afastando o dolo.",
+        "D) Aberratio criminis, com responsabilização por culpa, se houver crime culposo correspondente.",
+        "E) Erro sobre o nexo causal, sem efeito penal."
+      ],
+      "gabarito": "D",
+      "comentario": "Trata-se de aberratio criminis (art. 74), com coisa visada e pessoa atingida. O agente responde pelo homicídio culposo, porque o tipo tem forma culposa. As demais classificações não correspondem ao caso."
+    }
   ],
   "ofic": [
-    {"banca": "Cebraspe", "ano": "2025", "cargo": "Notário (TJ-RO)", "tipo": "me", "enunciado": "Acerca dos tipos de erro no âmbito do direito penal, assinale a opção correta.", "alternativas": ["A) O erro de tipo acidental exclui a tipicidade do crime.", "B) O erro ocasionado por induzimento de terceiro gera responsabilidade penal exclusiva do agente executor da conduta, admitindo-se a imputação ao instigador apenas a título de participação.", "C) No erro quanto à pessoa, o agente não é punido pelas circunstâncias ou qualidades da pessoa efetivamente atingida, salvo se ostentar condição de especial proteção penal, hipótese na qual tal circunstância deve ser considerada para fins de tipificação e dosimetria.", "D) O erro de tipo sempre exclui a culpabilidade do agente, a menos que recaia sobre elemento acessório do tipo penal, hipótese que enseja apenas a redução da pena em razão da menor reprovabilidade da conduta.", "E) Quando inevitável diante das circunstâncias concretas, o erro de proibição isenta de pena o agente, pois revela impossibilidade de consciência da ilicitude, ainda que o fato se mantenha objetivamente típico e antijurídico."], "gabarito": "E", "comentario": "A letra E está correta: o erro de proibição inevitável isenta de pena (art. 21 do CP). A letra A erra ao dizer que o erro acidental exclui a tipicidade, que é regra do erro de tipo, e a C erra ao desconsiderar a regra do art. 20, §3º." },
-    {"banca": "Cebraspe", "ano": "2023", "cargo": "Juiz de Direito Substituto (TJDFT)", "tipo": "me", "enunciado": "A respeito do excludente de ilicitude, assinale a opção correta.", "alternativas": ["A) Não é passível de punição a pessoa que agir por erro sobre elemento constitutivo de crime.", "B) O erro quanto à pessoa contra quem o crime foi praticado não isenta de pena o agente da conduta criminosa, embora se desconsiderem, nesse caso, as qualidades da vítima.", "C) Se o fato delituoso for cometido em obediência a ordem de superior hierárquico, só será punível o autor da ordem.", "D) O erro derivado de culpa não permite punição, uma vez que as circunstâncias tornam legítima a ação.", "E) O erro sobre a ilicitude do fato, se inevitável, diminuirá a pena a ser aplicada."], "gabarito": "B", "comentario": "A letra B é a correta: o erro quanto à pessoa não isenta de pena, e a vítima considerada é a visada. A letra A erra ao afastar a punição do erro de tipo, que admite culpa se houver previsão, e a E erra ao dizer que o erro inevitável diminui a pena, pois ele isenta." },
-    {"banca": "Cebraspe", "ano": "2023", "cargo": "Promotor de Justiça (MPE-SC)", "tipo": "ce", "enunciado": "A respeito dos erros no direito penal, julgue o item a seguir. Considere, a propósito, que a sigla CP, quando empregada, refere-se ao Código Penal. No caso de aberratio causae, há erro de tipo acidental e o CP determina para tal caso a responsabilização do agente pelo resultado efetivamente produzido, em adoção da teoria da concretização.", "alternativas": [], "gabarito": "E", "comentario": "O item está errado porque o Código Penal não traz regra expressa sobre o erro no nexo causal; a responsabilização pelo nexo efetivo é construção doutrinária. Confira a doutrina adotada na prova antes de usar a expressão “teoria da concretização”." },
-    {"banca": "Cebraspe", "ano": "2023", "cargo": "Oficial (PM-SC)", "tipo": "ce", "enunciado": "Ocorre aberratio ictus quando o acidente ou erro no emprego dos meios executórios faz com que se atinja um bem jurídico diferente do pretendido.", "alternativas": [], "gabarito": "E", "comentario": "Quando o bem atingido é de natureza diversa, como coisa no lugar de pessoa, o caso é de aberratio criminis (art. 74). A aberratio ictus envolve pessoa diversa da visada." },
-    {"banca": "Cebraspe", "ano": "2019", "cargo": "Juiz Substituto (TJ-SC)", "tipo": "ce", "enunciado": "No chamado aberratio ictus, quando, por acidente ou erro no uso dos meios de execução, em vez de vitimar a pessoa que pretendia ofender, o agente atingir pessoa diversa, consideram-se as condições e qualidades não da vítima, mas da pessoa que o agente pretendia atingir.", "alternativas": [], "gabarito": "C", "comentario": "O item está certo: na aberratio ictus (art. 73) vale a regra do art. 20, §3º, e se consideram as condições da vítima visada. As condições da vítima efetivamente atingida não entram na conta." },
-    {"banca": "FGV", "ano": "2022", "cargo": "Concurso PC-RJ (cargo não informado)", "tipo": "me", "enunciado": "Perseu, funcionário da loja Olimpo, tem sua atenção chamada para um telefone celular de última geração, exibido por Medusa, outra funcionária do estabelecimento. Ciente de que o salário que ambos recebem não permitiria a aquisição do referido aparelho, Perseu passa a questionar a origem do bem, sendo informado que Medusa o havia recebido de presente de Teseu, seu namorado. Perseu, então, monta um plano para furtar o celular, aproveitando o término antecipado do seu expediente para levar a bolsa de Medusa. Chegando em casa, constata que no interior da bolsa havia uma carteira com cartões e sem dinheiro, maquiagem, guarda-chuva, óculos de sol, óculos de grau, fones de ouvido e o carregador do celular, vindo a descobrir, por terceiros, que o telefone estava em poder de Medusa, permanecendo o tempo todo no bolso traseiro da sua calça. Diante do narrado, Perseu:", "alternativas": ["A) responderá por furto, por erro acidental;", "B) responderá por furto, por erro na execução do crime;", "C) não responderá por furto, por erro acidental;", "D) não responderá por furto, por erro na execução do crime;", "E) não responderá por furto, por erro de proibição."], "gabarito": "A", "comentario": "Perseu queria subtrair o celular, mas o objeto efetivamente levado foi a bolsa, que não continha o aparelho. Trata-se de erro sobre o objeto, que é acidental e não afasta a responsabilidade pelo furto. Confira o enunciado original, pois a descrição do caso é extensa." }
+    {
+      "banca": "Cebraspe",
+      "ano": "2025",
+      "cargo": "Notário (TJ-RO)",
+      "tipo": "me",
+      "enunciado": "Acerca dos tipos de erro no âmbito do direito penal, assinale a opção correta.",
+      "alternativas": [
+        "A) O erro de tipo acidental exclui a tipicidade do crime.",
+        "B) O erro ocasionado por induzimento de terceiro gera responsabilidade penal exclusiva do agente executor da conduta, admitindo-se a imputação ao instigador apenas a título de participação.",
+        "C) No erro quanto à pessoa, o agente não é punido pelas circunstâncias ou qualidades da pessoa efetivamente atingida, salvo se ostentar condição de especial proteção penal, hipótese na qual tal circunstância deve ser considerada para fins de tipificação e dosimetria.",
+        "D) O erro de tipo sempre exclui a culpabilidade do agente, a menos que recaia sobre elemento acessório do tipo penal, hipótese que enseja apenas a redução da pena em razão da menor reprovabilidade da conduta.",
+        "E) Quando inevitável diante das circunstâncias concretas, o erro de proibição isenta de pena o agente, pois revela impossibilidade de consciência da ilicitude, ainda que o fato se mantenha objetivamente típico e antijurídico."
+      ],
+      "gabarito": "E",
+      "comentario": "A letra E está correta: o erro de proibição inevitável isenta de pena (art. 21 do CP). A letra A erra ao dizer que o erro acidental exclui a tipicidade, que é regra do erro de tipo, e a C erra ao desconsiderar a regra do art. 20, §3º."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2023",
+      "cargo": "Juiz de Direito Substituto (TJDFT)",
+      "tipo": "me",
+      "enunciado": "A respeito do excludente de ilicitude, assinale a opção correta.",
+      "alternativas": [
+        "A) Não é passível de punição a pessoa que agir por erro sobre elemento constitutivo de crime.",
+        "B) O erro quanto à pessoa contra quem o crime foi praticado não isenta de pena o agente da conduta criminosa, embora se desconsiderem, nesse caso, as qualidades da vítima.",
+        "C) Se o fato delituoso for cometido em obediência a ordem de superior hierárquico, só será punível o autor da ordem.",
+        "D) O erro derivado de culpa não permite punição, uma vez que as circunstâncias tornam legítima a ação.",
+        "E) O erro sobre a ilicitude do fato, se inevitável, diminuirá a pena a ser aplicada."
+      ],
+      "gabarito": "B",
+      "comentario": "A letra B é a correta: o erro quanto à pessoa não isenta de pena, e a vítima considerada é a visada. A letra A erra ao afastar a punição do erro de tipo, que admite culpa se houver previsão, e a E erra ao dizer que o erro inevitável diminui a pena, pois ele isenta."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2023",
+      "cargo": "Promotor de Justiça (MPE-SC)",
+      "tipo": "ce",
+      "enunciado": "A respeito dos erros no direito penal, julgue o item a seguir. Considere, a propósito, que a sigla CP, quando empregada, refere-se ao Código Penal. No caso de aberratio causae, há erro de tipo acidental e o CP determina para tal caso a responsabilização do agente pelo resultado efetivamente produzido, em adoção da teoria da concretização.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O item está errado porque o Código Penal não traz regra expressa sobre o erro no nexo causal; a responsabilização pelo nexo efetivo é construção doutrinária. Confira a doutrina adotada na prova antes de usar a expressão “teoria da concretização”."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2023",
+      "cargo": "Oficial (PM-SC)",
+      "tipo": "ce",
+      "enunciado": "Ocorre aberratio ictus quando o acidente ou erro no emprego dos meios executórios faz com que se atinja um bem jurídico diferente do pretendido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quando o bem atingido é de natureza diversa, como coisa no lugar de pessoa, o caso é de aberratio criminis (art. 74). A aberratio ictus envolve pessoa diversa da visada."
+    },
+    {
+      "banca": "Cebraspe",
+      "ano": "2019",
+      "cargo": "Juiz Substituto (TJ-SC)",
+      "tipo": "ce",
+      "enunciado": "No chamado aberratio ictus, quando, por acidente ou erro no uso dos meios de execução, em vez de vitimar a pessoa que pretendia ofender, o agente atingir pessoa diversa, consideram-se as condições e qualidades não da vítima, mas da pessoa que o agente pretendia atingir.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O item está certo: na aberratio ictus (art. 73) vale a regra do art. 20, §3º, e se consideram as condições da vítima visada. As condições da vítima efetivamente atingida não entram na conta."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Concurso PC-RJ (cargo não informado)",
+      "tipo": "me",
+      "enunciado": "Perseu, funcionário da loja Olimpo, tem sua atenção chamada para um telefone celular de última geração, exibido por Medusa, outra funcionária do estabelecimento. Ciente de que o salário que ambos recebem não permitiria a aquisição do referido aparelho, Perseu passa a questionar a origem do bem, sendo informado que Medusa o havia recebido de presente de Teseu, seu namorado. Perseu, então, monta um plano para furtar o celular, aproveitando o término antecipado do seu expediente para levar a bolsa de Medusa. Chegando em casa, constata que no interior da bolsa havia uma carteira com cartões e sem dinheiro, maquiagem, guarda-chuva, óculos de sol, óculos de grau, fones de ouvido e o carregador do celular, vindo a descobrir, por terceiros, que o telefone estava em poder de Medusa, permanecendo o tempo todo no bolso traseiro da sua calça. Diante do narrado, Perseu:",
+      "alternativas": [
+        "A) responderá por furto, por erro acidental;",
+        "B) responderá por furto, por erro na execução do crime;",
+        "C) não responderá por furto, por erro acidental;",
+        "D) não responderá por furto, por erro na execução do crime;",
+        "E) não responderá por furto, por erro de proibição."
+      ],
+      "gabarito": "A",
+      "comentario": "Perseu queria subtrair o celular, mas o objeto efetivamente levado foi a bolsa, que não continha o aparelho. Trata-se de erro sobre o objeto, que é acidental e não afasta a responsabilidade pelo furto. Confira o enunciado original, pois a descrição do caso é extensa."
+    }
   ],
   "lei": []
 }

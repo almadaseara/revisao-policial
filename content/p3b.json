@@ -34,7 +34,11 @@
       ],
       "exemplo": "Funcionário público exige propina de R$ 1.000 para liberar um alvará. Ainda que o particular denuncie e nada pague, a concussão já está consumada. Receber o dinheiro depois seria apenas exaurimento.",
       "juris": [
-        {"t": "STJ, Súmula 96: O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 96: O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
       ],
       "atencao": "Cuidado com a frase «crime formal não tem resultado». Errado: o formal **tem** resultado previsto no tipo, só não o exige. Quem não tem é o de mera conduta."
     },
@@ -92,7 +96,11 @@
       ],
       "exemplo": "Uma pessoa é mantida em cárcere por três meses. A polícia pode prender em flagrante no 90º dia, pois o sequestro ainda se consuma. Já no homicídio, depois da morte, o flagrante tem as regras comuns do CPP.",
       "juris": [
-        {"t": "STF, Súmula 711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"}
+        {
+          "t": "STF, Súmula 711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
       ],
       "atencao": "Homicídio é o exemplo de **instantâneo de efeitos permanentes**, não de crime permanente. Quem confunde a morte duradoura com permanência erra a questão."
     },
@@ -184,6 +192,20 @@
       ],
       "exemplo": "Conduta no Brasil e resultado no Chile: crime à distância. Conduta em São Paulo e resultado em Curitiba: crime plurilocal.",
       "atencao": "No resultado cortado, o resultado pretendido depende de **terceiros**; no mutilado de dois atos, depende de **nova conduta do próprio agente**."
+    },
+    {
+      "titulo": "K. Classificação dos crimes: definições e exemplos",
+      "texto": [
+        "Crime material exige resultado (homicídio). Crime formal consuma-se sem resultado (extorsão, em que basta a conduta). Crime de mera conduta não tem resultado (violação de domicílio)."
+      ],
+      "itens": [
+        "Instantâneo: furto, consumado num momento.",
+        "Permanente: sequestro, em que a consumação se prolonga no tempo.",
+        "Habitual: exercício ilegal da medicina, que exige reiteração.",
+        "Plurissubsistente: crime que se compõe de vários atos; unissubsistente: se faz num só ato."
+      ],
+      "exemplo": "Sequestro é crime permanente: a consumação se prolonga enquanto a vítima estiver privada da liberdade.",
+      "atencao": "Pegadinha: a banca troca crime permanente (consumação prolongada) com continuado (várias condutas com nexo)."
     }
   ],
   "mnem": [],
@@ -316,90 +338,558 @@
     }
   ],
   "prova": [
-    {"ponto": "Crime formal x material x mera conduta", "banca": "Ambas", "como": "Dão o conceito e pedem o exemplo. Pegadinha: dizer que no crime formal o resultado não existe no tipo (existe, mas é dispensável)."},
-    {"ponto": "Crime próprio x mão própria", "banca": "Ambas", "como": "Afirmam que no crime de mão própria cabe coautoria. Errado: cabe só participação, e o falso testemunho é o exemplo."},
-    {"ponto": "Permanente x instantâneo de efeitos permanentes", "banca": "Ambas", "como": "Trocam o homicídio pelo sequestro. Homicídio é instantâneo de efeitos permanentes, sequestro é permanente."},
-    {"ponto": "Perigo concreto x abstrato", "banca": "Cebraspe", "como": "Dizem que no perigo abstrato exige-se prova do risco. Errado, a lei o presume (art. 306 do CTB)."},
-    {"ponto": "Crimes que não admitem tentativa", "banca": "Ambas", "como": "Listam um tipo que admite tentativa no rol (por exemplo, o plurissubsistente) ou omitem o de atentado."},
-    {"ponto": "Crime de atentado ou empreendimento (art. 352)", "banca": "AOCP", "como": "Perguntam o nome do crime em que a tentativa equivale à consumação. Resposta: atentado ou empreendimento."},
-    {"ponto": "Ação múltipla e alternatividade", "banca": "Ambas", "como": "Pedem o princípio que torna crime único a prática de vários núcleos no mesmo contexto: alternatividade, não consunção."},
-    {"ponto": "Crime habitual", "banca": "Ambas", "como": "Dizem que o ato isolado já consuma. Errado, ato isolado é indiferente penal; o exemplo é o curandeirismo."},
-    {"ponto": "Crime complexo", "banca": "Ambas", "como": "Pedem exemplo: roubo e extorsão mediante sequestro. Pegadinha: chamar o roubo de crime simples."},
-    {"ponto": "Plurissubjetivo x monossubjetivo", "banca": "Ambas", "como": "Dizem que furto em dupla é plurissubjetivo. Errado, o concurso foi eventual."},
-    {"ponto": "Crime vago", "banca": "Cebraspe", "como": "Descrevem sujeito passivo como coletividade sem personalidade jurídica e pedem o nome: crime vago."},
-    {"ponto": "Crime falho, anão, exaurido, olvido, multitudinário", "banca": "AOCP", "como": "Dão o conceito e pedem o nome, ou o inverso. Memorize um exemplo de cada."},
-    {"ponto": "Crime putativo", "banca": "Ambas", "como": "Misturam o putativo por erro de tipo com crime impossível. No putativo, o agente imagina o crime; no impossível, o meio ou objeto não permite consumar."},
-    {"ponto": "Tendência interna transcendente", "banca": "AOCP", "como": "Pedem a diferença entre resultado cortado e mutilado de dois atos, com extorsão mediante sequestro e moeda falsa."},
-    {"ponto": "Unissubsistente x plurissubsistente", "banca": "Ambas", "como": "Injúria verbal presencial como unissubsistente (sem tentativa) e injúria escrita como plurissubsistente."}
+    {
+      "ponto": "Crime formal x material x mera conduta",
+      "banca": "Ambas",
+      "como": "Dão o conceito e pedem o exemplo. Pegadinha: dizer que no crime formal o resultado não existe no tipo (existe, mas é dispensável)."
+    },
+    {
+      "ponto": "Crime próprio x mão própria",
+      "banca": "Ambas",
+      "como": "Afirmam que no crime de mão própria cabe coautoria. Errado: cabe só participação, e o falso testemunho é o exemplo."
+    },
+    {
+      "ponto": "Permanente x instantâneo de efeitos permanentes",
+      "banca": "Ambas",
+      "como": "Trocam o homicídio pelo sequestro. Homicídio é instantâneo de efeitos permanentes, sequestro é permanente."
+    },
+    {
+      "ponto": "Perigo concreto x abstrato",
+      "banca": "Cebraspe",
+      "como": "Dizem que no perigo abstrato exige-se prova do risco. Errado, a lei o presume (art. 306 do CTB)."
+    },
+    {
+      "ponto": "Crimes que não admitem tentativa",
+      "banca": "Ambas",
+      "como": "Listam um tipo que admite tentativa no rol (por exemplo, o plurissubsistente) ou omitem o de atentado."
+    },
+    {
+      "ponto": "Crime de atentado ou empreendimento (art. 352)",
+      "banca": "AOCP",
+      "como": "Perguntam o nome do crime em que a tentativa equivale à consumação. Resposta: atentado ou empreendimento."
+    },
+    {
+      "ponto": "Ação múltipla e alternatividade",
+      "banca": "Ambas",
+      "como": "Pedem o princípio que torna crime único a prática de vários núcleos no mesmo contexto: alternatividade, não consunção."
+    },
+    {
+      "ponto": "Crime habitual",
+      "banca": "Ambas",
+      "como": "Dizem que o ato isolado já consuma. Errado, ato isolado é indiferente penal; o exemplo é o curandeirismo."
+    },
+    {
+      "ponto": "Crime complexo",
+      "banca": "Ambas",
+      "como": "Pedem exemplo: roubo e extorsão mediante sequestro. Pegadinha: chamar o roubo de crime simples."
+    },
+    {
+      "ponto": "Plurissubjetivo x monossubjetivo",
+      "banca": "Ambas",
+      "como": "Dizem que furto em dupla é plurissubjetivo. Errado, o concurso foi eventual."
+    },
+    {
+      "ponto": "Crime vago",
+      "banca": "Cebraspe",
+      "como": "Descrevem sujeito passivo como coletividade sem personalidade jurídica e pedem o nome: crime vago."
+    },
+    {
+      "ponto": "Crime falho, anão, exaurido, olvido, multitudinário",
+      "banca": "AOCP",
+      "como": "Dão o conceito e pedem o nome, ou o inverso. Memorize um exemplo de cada."
+    },
+    {
+      "ponto": "Crime putativo",
+      "banca": "Ambas",
+      "como": "Misturam o putativo por erro de tipo com crime impossível. No putativo, o agente imagina o crime; no impossível, o meio ou objeto não permite consumar."
+    },
+    {
+      "ponto": "Tendência interna transcendente",
+      "banca": "AOCP",
+      "como": "Pedem a diferença entre resultado cortado e mutilado de dois atos, com extorsão mediante sequestro e moeda falsa."
+    },
+    {
+      "ponto": "Unissubsistente x plurissubsistente",
+      "banca": "Ambas",
+      "como": "Injúria verbal presencial como unissubsistente (sem tentativa) e injúria escrita como plurissubsistente."
+    }
   ],
   "flash": [
-    {"f": "Servidor exige propina e a vítima não paga. O crime de concussão está consumado?", "v": "Sim. A concussão é crime formal: consuma-se com a exigência, e o recebimento da vantagem seria mero exaurimento."},
-    {"f": "Crime formal x crime de mera conduta.", "v": "No formal o tipo prevê resultado naturalístico, mas o dispensa. Na mera conduta o tipo nem descreve resultado."},
-    {"f": "Súmula 96 do STJ.", "v": "A extorsão consuma-se independentemente da obtenção da vantagem indevida (crime formal)."},
-    {"f": "O crime material só se consuma com ______ naturalístico.", "v": "Resultado (a morte, no homicídio)."},
-    {"f": "Um particular, em concurso com um servidor que ele sabe ser funcionário público, desvia verba. Responde por peculato?", "v": "Sim. A qualidade de funcionário é elementar e se comunica ao extraneus que a conhece (art. 30 do CP)."},
-    {"f": "Falso testemunho é crime próprio ou de mão própria? Admite coautoria?", "v": "De mão própria. Só a testemunha executa; terceiros respondem apenas como partícipes (instigação, induzimento)."},
-    {"f": "Art. 250 do CP (incêndio) e art. 306 do CTB: qual é de perigo concreto e qual de abstrato?", "v": "Incêndio: perigo concreto (precisa expor alguém a risco). Embriaguez ao volante: perigo abstrato (risco presumido)."},
-    {"f": "Perigo abstrato dispensa o dolo?", "v": "Não. Dispensa apenas a prova do perigo concreto; o dolo segue exigido."},
-    {"f": "Sequestro: permanente ou instantâneo?", "v": "Permanente necessário. A consumação se prolonga enquanto a vítima estiver privada de liberdade."},
-    {"f": "Homicídio é crime permanente?", "v": "Não. É instantâneo de efeitos permanentes: consuma-se na morte e o resultado dura para sempre."},
-    {"f": "Usurpação de função pública é crime de que espécie quanto ao momento consumativo?", "v": "Eventualmente permanente: nasce instantâneo e pode se prolongar enquanto o agente continuar usurpando."},
-    {"f": "Súmula 711 do STF.", "v": "A lei penal mais grave aplica-se ao crime continuado ou permanente se vigente antes da cessação da continuidade ou da permanência."},
-    {"f": "Roubo é crime simples ou complexo?", "v": "Complexo: funde furto (subtração) e violência ou grave ameaça (lesão corporal, constrangimento ilegal)."},
-    {"f": "Extorsão mediante sequestro funde quais tipos?", "v": "Extorsão (art. 158) e sequestro ou cárcere privado (art. 148)."},
-    {"f": "Injúria verbal presencial admite tentativa?", "v": "Não. É crime unissubsistente: ou o agente profere a ofensa (consumado) ou não profere (nada)."},
-    {"f": "A mesma injúria feita por carta que se extravia: há tentativa?", "v": "Sim. Por escrito o crime é plurissubsistente e o iter pode ser fracionado."},
-    {"f": "Agente induz e depois auxilia materialmente o suicídio, no mesmo contexto. Quantos crimes?", "v": "Um só, do art. 122. É tipo misto alternativo, aplicando-se o princípio da alternatividade."},
-    {"f": "Preso tenta fugir usando violência contra a pessoa, mas é contido. O crime se consumou?", "v": "Sim. É crime de atentado ou empreendimento (art. 352): tentar evadir-se já consuma, com a mesma pena."},
-    {"f": "Curandeirismo (art. 284): quem faz um único ato isolado comete o crime?", "v": "Não. É crime habitual; o ato isolado é indiferente penal."},
-    {"f": "Crime vago: quem é o sujeito passivo?", "v": "Uma coletividade sem personalidade jurídica (incitação ao crime, associação criminosa, crimes ambientais)."},
-    {"f": "Associação criminosa é monossubjetivo ou plurissubjetivo?", "v": "Plurissubjetivo (concurso necessário): o tipo exige pluralidade de agentes."},
-    {"f": "Furto praticado por dois amigos é crime plurissubjetivo?", "v": "Não. Continua monossubjetivo; o concurso de pessoas foi eventual."},
-    {"f": "Crime putativo por erro de tipo.", "v": "O agente imagina cometer crime por erro de fato. Exemplo: transporta farinha achando que é cocaína."},
-    {"f": "José acredita que incesto com a filha maior, consentindo, é crime e se esconde da polícia. Há crime?", "v": "Não. É crime putativo por erro de proibição: a conduta é atípica."},
-    {"f": "Crime falho = tentativa ______.", "v": "Perfeita ou acabada: o agente esgota os meios de que dispunha e mesmo assim não consuma."},
-    {"f": "Crime liliputiano ou anão é o quê?", "v": "A contravenção penal."},
-    {"f": "Crime exaurido: exemplo.", "v": "Concussão em que, além de exigir, o agente chega a receber a vantagem. O exaurimento não era necessário à consumação."},
-    {"f": "Pai esquece o filho pequeno sozinho em casa e a criança se machuca. Qual a classificação do crime?", "v": "Crime de esquecimento ou olvido: culposo omissivo, sem previsão."},
-    {"f": "Linchamento praticado por multidão sem ajuste prévio.", "v": "Crime multitudinário."},
-    {"f": "Perigo de contágio venéreo (art. 130): forma livre ou vinculada?", "v": "Vinculada: só se pratica por relações sexuais ou outro ato libidinoso."},
-    {"f": "Crime à distância x crime plurilocal.", "v": "À distância: percorre dois ou mais países. Plurilocal: vários locais dentro do mesmo país."},
-    {"f": "Extorsão mediante sequestro e moeda falsa: qual é de resultado cortado e qual de mutilado de dois atos?", "v": "Extorsão mediante sequestro: resultado cortado (depende de terceiros). Moeda falsa (para quem exige intenção de circular): mutilado de dois atos (depende de nova conduta do agente)."},
-    {"f": "Lesão corporal grave por incapacidade para as ocupações habituais por mais de 30 dias: classificação?", "v": "Crime a prazo: só se conclui pela forma grave após o decurso do prazo."},
-    {"f": "Estelionato, injúria e constrangimento ilegal: como se classificam como crimes de impressão?", "v": "Estelionato: de inteligência. Injúria: de sentimento. Constrangimento ilegal: de vontade."}
+    {
+      "f": "Servidor exige propina e a vítima não paga. O crime de concussão está consumado?",
+      "v": "Sim. A concussão é crime formal: consuma-se com a exigência, e o recebimento da vantagem seria mero exaurimento."
+    },
+    {
+      "f": "Crime formal x crime de mera conduta.",
+      "v": "No formal o tipo prevê resultado naturalístico, mas o dispensa. Na mera conduta o tipo nem descreve resultado."
+    },
+    {
+      "f": "Súmula 96 do STJ.",
+      "v": "A extorsão consuma-se independentemente da obtenção da vantagem indevida (crime formal)."
+    },
+    {
+      "f": "O crime material só se consuma com ______ naturalístico.",
+      "v": "Resultado (a morte, no homicídio)."
+    },
+    {
+      "f": "Um particular, em concurso com um servidor que ele sabe ser funcionário público, desvia verba. Responde por peculato?",
+      "v": "Sim. A qualidade de funcionário é elementar e se comunica ao extraneus que a conhece (art. 30 do CP)."
+    },
+    {
+      "f": "Falso testemunho é crime próprio ou de mão própria? Admite coautoria?",
+      "v": "De mão própria. Só a testemunha executa; terceiros respondem apenas como partícipes (instigação, induzimento)."
+    },
+    {
+      "f": "Art. 250 do CP (incêndio) e art. 306 do CTB: qual é de perigo concreto e qual de abstrato?",
+      "v": "Incêndio: perigo concreto (precisa expor alguém a risco). Embriaguez ao volante: perigo abstrato (risco presumido)."
+    },
+    {
+      "f": "Perigo abstrato dispensa o dolo?",
+      "v": "Não. Dispensa apenas a prova do perigo concreto; o dolo segue exigido."
+    },
+    {
+      "f": "Sequestro: permanente ou instantâneo?",
+      "v": "Permanente necessário. A consumação se prolonga enquanto a vítima estiver privada de liberdade."
+    },
+    {
+      "f": "Homicídio é crime permanente?",
+      "v": "Não. É instantâneo de efeitos permanentes: consuma-se na morte e o resultado dura para sempre."
+    },
+    {
+      "f": "Usurpação de função pública é crime de que espécie quanto ao momento consumativo?",
+      "v": "Eventualmente permanente: nasce instantâneo e pode se prolongar enquanto o agente continuar usurpando."
+    },
+    {
+      "f": "Súmula 711 do STF.",
+      "v": "A lei penal mais grave aplica-se ao crime continuado ou permanente se vigente antes da cessação da continuidade ou da permanência."
+    },
+    {
+      "f": "Roubo é crime simples ou complexo?",
+      "v": "Complexo: funde furto (subtração) e violência ou grave ameaça (lesão corporal, constrangimento ilegal)."
+    },
+    {
+      "f": "Extorsão mediante sequestro funde quais tipos?",
+      "v": "Extorsão (art. 158) e sequestro ou cárcere privado (art. 148)."
+    },
+    {
+      "f": "Injúria verbal presencial admite tentativa?",
+      "v": "Não. É crime unissubsistente: ou o agente profere a ofensa (consumado) ou não profere (nada)."
+    },
+    {
+      "f": "A mesma injúria feita por carta que se extravia: há tentativa?",
+      "v": "Sim. Por escrito o crime é plurissubsistente e o iter pode ser fracionado."
+    },
+    {
+      "f": "Agente induz e depois auxilia materialmente o suicídio, no mesmo contexto. Quantos crimes?",
+      "v": "Um só, do art. 122. É tipo misto alternativo, aplicando-se o princípio da alternatividade."
+    },
+    {
+      "f": "Preso tenta fugir usando violência contra a pessoa, mas é contido. O crime se consumou?",
+      "v": "Sim. É crime de atentado ou empreendimento (art. 352): tentar evadir-se já consuma, com a mesma pena."
+    },
+    {
+      "f": "Curandeirismo (art. 284): quem faz um único ato isolado comete o crime?",
+      "v": "Não. É crime habitual; o ato isolado é indiferente penal."
+    },
+    {
+      "f": "Crime vago: quem é o sujeito passivo?",
+      "v": "Uma coletividade sem personalidade jurídica (incitação ao crime, associação criminosa, crimes ambientais)."
+    },
+    {
+      "f": "Associação criminosa é monossubjetivo ou plurissubjetivo?",
+      "v": "Plurissubjetivo (concurso necessário): o tipo exige pluralidade de agentes."
+    },
+    {
+      "f": "Furto praticado por dois amigos é crime plurissubjetivo?",
+      "v": "Não. Continua monossubjetivo; o concurso de pessoas foi eventual."
+    },
+    {
+      "f": "Crime putativo por erro de tipo.",
+      "v": "O agente imagina cometer crime por erro de fato. Exemplo: transporta farinha achando que é cocaína."
+    },
+    {
+      "f": "José acredita que incesto com a filha maior, consentindo, é crime e se esconde da polícia. Há crime?",
+      "v": "Não. É crime putativo por erro de proibição: a conduta é atípica."
+    },
+    {
+      "f": "Crime falho = tentativa ______.",
+      "v": "Perfeita ou acabada: o agente esgota os meios de que dispunha e mesmo assim não consuma."
+    },
+    {
+      "f": "Crime liliputiano ou anão é o quê?",
+      "v": "A contravenção penal."
+    },
+    {
+      "f": "Crime exaurido: exemplo.",
+      "v": "Concussão em que, além de exigir, o agente chega a receber a vantagem. O exaurimento não era necessário à consumação."
+    },
+    {
+      "f": "Pai esquece o filho pequeno sozinho em casa e a criança se machuca. Qual a classificação do crime?",
+      "v": "Crime de esquecimento ou olvido: culposo omissivo, sem previsão."
+    },
+    {
+      "f": "Linchamento praticado por multidão sem ajuste prévio.",
+      "v": "Crime multitudinário."
+    },
+    {
+      "f": "Perigo de contágio venéreo (art. 130): forma livre ou vinculada?",
+      "v": "Vinculada: só se pratica por relações sexuais ou outro ato libidinoso."
+    },
+    {
+      "f": "Crime à distância x crime plurilocal.",
+      "v": "À distância: percorre dois ou mais países. Plurilocal: vários locais dentro do mesmo país."
+    },
+    {
+      "f": "Extorsão mediante sequestro e moeda falsa: qual é de resultado cortado e qual de mutilado de dois atos?",
+      "v": "Extorsão mediante sequestro: resultado cortado (depende de terceiros). Moeda falsa (para quem exige intenção de circular): mutilado de dois atos (depende de nova conduta do agente)."
+    },
+    {
+      "f": "Lesão corporal grave por incapacidade para as ocupações habituais por mais de 30 dias: classificação?",
+      "v": "Crime a prazo: só se conclui pela forma grave após o decurso do prazo."
+    },
+    {
+      "f": "Estelionato, injúria e constrangimento ilegal: como se classificam como crimes de impressão?",
+      "v": "Estelionato: de inteligência. Injúria: de sentimento. Constrangimento ilegal: de vontade."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No crime formal, o tipo penal prevê o resultado naturalístico, mas a sua ocorrência é dispensável para a consumação, constituindo mero exaurimento do crime.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É a essência do crime formal (consumação antecipada ou resultado cortado). A concussão e a extorsão (Súmula 96 do STJ) consumam-se sem a obtenção da vantagem."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A violação de domicílio é crime formal, pois o tipo prevê o resultado naturalístico, mas não exige a sua ocorrência para a consumação.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 150 é crime de mera conduta: o tipo sequer descreve resultado naturalístico. A diferença para o formal é justamente essa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Fábio, particular, convenceu um servidor público, sabendo da sua condição, a desviar valores da repartição em proveito de ambos. Fábio responderá por peculato em concurso com o servidor, pois a condição de funcionário público, elementar do tipo, comunica-se a ele.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O peculato é crime próprio, mas o extraneus que conhece a qualidade do comparsa responde pelo crime em concurso, nos termos do art. 30 do CP (as condições pessoais, quando elementares, comunicam-se)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O falso testemunho é crime de mão própria, de modo que admite a coautoria, mas não a participação.", "alternativas": [], "gabarito": "E", "comentario": "Errado. É o inverso. No crime de mão própria, a execução é pessoal e infungível, o que impede a coautoria, mas se admite a participação (por exemplo, o advogado que induz a testemunha a mentir)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Nos crimes de perigo abstrato, a lei presume o risco ao bem jurídico, de modo que é dispensável a prova do perigo efetivo no caso concreto.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O perigo abstrato (ou presumido) dispensa a demonstração do risco, como no art. 306 do CTB. Isso não elimina a exigência de dolo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O homicídio é crime permanente, pois, após a morte da vítima, seus efeitos se prolongam indefinidamente no tempo.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O homicídio é instantâneo de efeitos permanentes: consuma-se em momento certo (morte). Permanente é o crime cuja consumação se prolonga, como o sequestro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante o cárcere privado de uma vítima, que dura cinco dias, os policiais localizam o cativeiro e prendem o autor. Essa prisão em flagrante é válida, pois, nos crimes permanentes, o agente está em flagrante delito enquanto não cessar a permanência.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O sequestro é crime permanente e, nos termos do art. 303 do CPP, o flagrante perdura enquanto a permanência não cessar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O roubo, por reunir em um mesmo tipo penal a subtração de coisa alheia e o emprego de violência ou grave ameaça, é classificado como crime complexo.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O roubo (art. 157) funde o furto com a violência ou a grave ameaça, que isoladamente poderiam configurar outros crimes. É o exemplo clássico de crime complexo, junto com a extorsão mediante sequestro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A injúria praticada verbalmente, de forma presencial, é exemplo de crime plurissubsistente, motivo pelo qual admite a forma tentada.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A injúria verbal presencial é unissubsistente: esgota-se em um único ato, sem fracionamento do iter criminis, e por isso não admite tentativa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem induz e, no mesmo contexto, também auxilia materialmente alguém a se suicidar responde por dois crimes do art. 122 do CP, pois praticou dois núcleos distintos do tipo.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 122 é tipo misto alternativo (crime de ação múltipla). A prática de mais de um núcleo no mesmo contexto configura crime único, pelo princípio da alternatividade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Nos crimes de atentado ou de empreendimento, como a evasão mediante violência contra a pessoa (art. 352 do CP), a forma tentada é equiparada à consumada pelo próprio tipo, o que torna inaplicável a diminuição prevista no art. 14, parágrafo único.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O verbo 'tentar evadir-se' integra o tipo, com a mesma pena do evadir-se. Por isso, não cabe falar em tentativa nem em redução de um a dois terços."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos, ao transportar um pacote de farinha de trigo acreditando que se tratava de cocaína, praticou tráfico de drogas na forma tentada.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Trata-se de crime putativo por erro de tipo: o agente imagina praticar crime, mas o fato é atípico. Não há tentativa nem crime impossível punível."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em crime plurissubjetivo, como a associação criminosa, o concurso de agentes é necessário para a configuração do tipo; no monossubjetivo, como o furto, o concurso é apenas eventual.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O plurissubjetivo (concurso necessário) exige pluralidade de agentes por definição do tipo (art. 288). O monossubjetivo, como o furto, pode ser praticado por uma só pessoa; se houver coautor, o concurso é eventual."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O curandeirismo é crime habitual: a prática de um ato isolado, sem habitualidade, é suficiente para consumar o delito, por se tratar de crime formal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. No crime habitual, o ato isolado é indiferente penal; só a reiteração com habitualidade configura o crime. A premissa de que o ato único consuma desconsidera a natureza do tipo."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à classificação dos crimes, assinale a alternativa que traz, respectivamente, exemplos de crime material, formal e de mera conduta.", "alternativas": ["A) Concussão, homicídio e violação de domicílio.", "B) Homicídio, concussão e violação de domicílio.", "C) Violação de domicílio, homicídio e concussão.", "D) Homicídio, violação de domicílio e concussão.", "E) Furto, violação de domicílio e extorsão."], "gabarito": "B", "comentario": "Homicídio exige resultado (material); a concussão consuma-se com a exigência (formal); a violação de domicílio nem descreve resultado (mera conduta). A, C e D trocam as categorias. E está errada porque o furto é material e a violação de domicílio é de mera conduta, não formal."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "O sequestro e cárcere privado (art. 148 do CP), enquanto a vítima permanecer privada de liberdade, é classificado como crime", "alternativas": ["A) instantâneo de efeitos permanentes.", "B) instantâneo.", "C) habitual.", "D) permanente.", "E) de mera conduta e unissubsistente."], "gabarito": "D", "comentario": "A consumação do sequestro se prolonga no tempo, enquanto durar a privação de liberdade: crime permanente. A é o homicídio. B contraria a ideia de prolongamento. C exige reiteração de atos. E: o sequestro é plurissubsistente e material, e não se enquadra em mera conduta."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "O crime em que o tipo penal exige que o sujeito ativo pratique pessoalmente a conduta, sem possibilidade de delegar a execução, embora seja admitida a participação de terceiros, é denominado", "alternativas": ["A) crime próprio.", "B) crime comum.", "C) crime de mão própria.", "D) crime plurissubjetivo.", "E) crime vago."], "gabarito": "C", "comentario": "É a definição do crime de mão própria (conduta infungível), como o falso testemunho. No crime próprio (A) exige-se qualidade especial, mas a execução pode ser por outro. B: qualquer um pratica. D exige pluralidade de agentes. E tem coletividade como sujeito passivo."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta um crime que, por sua natureza, NÃO admite a modalidade tentada.", "alternativas": ["A) Homicídio por disparo de arma de fogo.", "B) Furto simples.", "C) Roubo mediante grave ameaça.", "D) Evasão de preso mediante violência contra a pessoa (art. 352).", "E) Estelionato."], "gabarito": "D", "comentario": "A evasão é crime de atentado ou empreendimento: o tipo equipara tentar a consumar, então não há tentativa propriamente dita. Todos os demais são plurissubsistentes e materiais, e admitem tentativa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime complexo, é correto afirmar que", "alternativas": ["A) é aquele praticado por mais de uma pessoa.", "B) resulta da fusão de dois ou mais tipos penais em um só.", "C) exige pluralidade de atos para a consumação.", "D) exige habitualidade na conduta.", "E) é aquele cujo sujeito passivo é a coletividade."], "gabarito": "B", "comentario": "Crime complexo é a fusão de tipos penais, como o roubo (furto mais violência ou ameaça). A descreve o plurissubjetivo. C descreve o plurissubsistente. D descreve o habitual. E descreve o crime vago."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "No crime de perigo concreto, como o incêndio (art. 250 do CP), é correto afirmar que", "alternativas": ["A) o perigo é presumido pela lei, dispensando prova.", "B) o crime exige a efetiva lesão ao bem jurídico.", "C) a exposição do bem jurídico a perigo deve ser demonstrada.", "D) a consumação depende de o agente obter vantagem econômica.", "E) o crime só pode ser praticado por funcionário público."], "gabarito": "C", "comentario": "No perigo concreto o risco real ao bem deve ser provado. A descreve o perigo abstrato. B descreve o crime de dano. D e E não têm relação com o tipo do art. 250, que é comum e não exige proveito econômico."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A tentativa de empreender fuga pelo preso, com violência contra a pessoa, já configura o delito do art. 352 do CP. Esse fenômeno é tipicamente observado nos crimes", "alternativas": ["A) habituais.", "B) vagos.", "C) putativos.", "D) de atentado ou de empreendimento.", "E) de forma vinculada."], "gabarito": "D", "comentario": "O art. 352 pune quem se evade ou tenta se evadir, equiparando tentativa e consumação: é o crime de atentado ou empreendimento. Habituais exigem reiteração; vagos têm coletividade como vítima; putativos são imaginários; forma vinculada descreve meio específico."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à classificação do homicídio simples (art. 121, caput, do CP), é correto afirmar que se trata de crime", "alternativas": ["A) formal, de mera conduta e permanente.", "B) material, comum, de dano e instantâneo de efeitos permanentes.", "C) próprio, habitual e unissubsistente.", "D) de mão própria, plurissubjetivo e de perigo abstrato.", "E) formal, vago e de forma vinculada."], "gabarito": "B", "comentario": "O homicídio exige o resultado morte (material), pode ser praticado por qualquer pessoa (comum), lesa o bem jurídico vida (dano) e consuma-se na morte, cujos efeitos são definitivos (instantâneo de efeitos permanentes). As demais alternativas misturam atributos que não pertencem ao tipo: não é formal, próprio, habitual, vago nem de forma vinculada."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No crime formal, o tipo penal prevê o resultado naturalístico, mas a sua ocorrência é dispensável para a consumação, constituindo mero exaurimento do crime.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. É a essência do crime formal (consumação antecipada ou resultado cortado). A concussão e a extorsão (Súmula 96 do STJ) consumam-se sem a obtenção da vantagem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A violação de domicílio é crime formal, pois o tipo prevê o resultado naturalístico, mas não exige a sua ocorrência para a consumação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O art. 150 é crime de mera conduta: o tipo sequer descreve resultado naturalístico. A diferença para o formal é justamente essa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Fábio, particular, convenceu um servidor público, sabendo da sua condição, a desviar valores da repartição em proveito de ambos. Fábio responderá por peculato em concurso com o servidor, pois a condição de funcionário público, elementar do tipo, comunica-se a ele.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O peculato é crime próprio, mas o extraneus que conhece a qualidade do comparsa responde pelo crime em concurso, nos termos do art. 30 do CP (as condições pessoais, quando elementares, comunicam-se)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O falso testemunho é crime de mão própria, de modo que admite a coautoria, mas não a participação.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. É o inverso. No crime de mão própria, a execução é pessoal e infungível, o que impede a coautoria, mas se admite a participação (por exemplo, o advogado que induz a testemunha a mentir)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nos crimes de perigo abstrato, a lei presume o risco ao bem jurídico, de modo que é dispensável a prova do perigo efetivo no caso concreto.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O perigo abstrato (ou presumido) dispensa a demonstração do risco, como no art. 306 do CTB. Isso não elimina a exigência de dolo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O homicídio é crime permanente, pois, após a morte da vítima, seus efeitos se prolongam indefinidamente no tempo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O homicídio é instantâneo de efeitos permanentes: consuma-se em momento certo (morte). Permanente é o crime cuja consumação se prolonga, como o sequestro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante o cárcere privado de uma vítima, que dura cinco dias, os policiais localizam o cativeiro e prendem o autor. Essa prisão em flagrante é válida, pois, nos crimes permanentes, o agente está em flagrante delito enquanto não cessar a permanência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O sequestro é crime permanente e, nos termos do art. 303 do CPP, o flagrante perdura enquanto a permanência não cessar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O roubo, por reunir em um mesmo tipo penal a subtração de coisa alheia e o emprego de violência ou grave ameaça, é classificado como crime complexo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O roubo (art. 157) funde o furto com a violência ou a grave ameaça, que isoladamente poderiam configurar outros crimes. É o exemplo clássico de crime complexo, junto com a extorsão mediante sequestro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A injúria praticada verbalmente, de forma presencial, é exemplo de crime plurissubsistente, motivo pelo qual admite a forma tentada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A injúria verbal presencial é unissubsistente: esgota-se em um único ato, sem fracionamento do iter criminis, e por isso não admite tentativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem induz e, no mesmo contexto, também auxilia materialmente alguém a se suicidar responde por dois crimes do art. 122 do CP, pois praticou dois núcleos distintos do tipo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O art. 122 é tipo misto alternativo (crime de ação múltipla). A prática de mais de um núcleo no mesmo contexto configura crime único, pelo princípio da alternatividade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nos crimes de atentado ou de empreendimento, como a evasão mediante violência contra a pessoa (art. 352 do CP), a forma tentada é equiparada à consumada pelo próprio tipo, o que torna inaplicável a diminuição prevista no art. 14, parágrafo único.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O verbo 'tentar evadir-se' integra o tipo, com a mesma pena do evadir-se. Por isso, não cabe falar em tentativa nem em redução de um a dois terços."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Carlos, ao transportar um pacote de farinha de trigo acreditando que se tratava de cocaína, praticou tráfico de drogas na forma tentada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Trata-se de crime putativo por erro de tipo: o agente imagina praticar crime, mas o fato é atípico. Não há tentativa nem crime impossível punível."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crime plurissubjetivo, como a associação criminosa, o concurso de agentes é necessário para a configuração do tipo; no monossubjetivo, como o furto, o concurso é apenas eventual.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O plurissubjetivo (concurso necessário) exige pluralidade de agentes por definição do tipo (art. 288). O monossubjetivo, como o furto, pode ser praticado por uma só pessoa; se houver coautor, o concurso é eventual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O curandeirismo é crime habitual: a prática de um ato isolado, sem habitualidade, é suficiente para consumar o delito, por se tratar de crime formal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. No crime habitual, o ato isolado é indiferente penal; só a reiteração com habitualidade configura o crime. A premissa de que o ato único consuma desconsidera a natureza do tipo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à classificação dos crimes, assinale a alternativa que traz, respectivamente, exemplos de crime material, formal e de mera conduta.",
+      "alternativas": [
+        "A) Concussão, homicídio e violação de domicílio.",
+        "B) Homicídio, concussão e violação de domicílio.",
+        "C) Violação de domicílio, homicídio e concussão.",
+        "D) Homicídio, violação de domicílio e concussão.",
+        "E) Furto, violação de domicílio e extorsão."
+      ],
+      "gabarito": "B",
+      "comentario": "Homicídio exige resultado (material); a concussão consuma-se com a exigência (formal); a violação de domicílio nem descreve resultado (mera conduta). A, C e D trocam as categorias. E está errada porque o furto é material e a violação de domicílio é de mera conduta, não formal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O sequestro e cárcere privado (art. 148 do CP), enquanto a vítima permanecer privada de liberdade, é classificado como crime",
+      "alternativas": [
+        "A) instantâneo de efeitos permanentes.",
+        "B) instantâneo.",
+        "C) habitual.",
+        "D) permanente.",
+        "E) de mera conduta e unissubsistente."
+      ],
+      "gabarito": "D",
+      "comentario": "A consumação do sequestro se prolonga no tempo, enquanto durar a privação de liberdade: crime permanente. A é o homicídio. B contraria a ideia de prolongamento. C exige reiteração de atos. E: o sequestro é plurissubsistente e material, e não se enquadra em mera conduta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O crime em que o tipo penal exige que o sujeito ativo pratique pessoalmente a conduta, sem possibilidade de delegar a execução, embora seja admitida a participação de terceiros, é denominado",
+      "alternativas": [
+        "A) crime próprio.",
+        "B) crime comum.",
+        "C) crime de mão própria.",
+        "D) crime plurissubjetivo.",
+        "E) crime vago."
+      ],
+      "gabarito": "C",
+      "comentario": "É a definição do crime de mão própria (conduta infungível), como o falso testemunho. No crime próprio (A) exige-se qualidade especial, mas a execução pode ser por outro. B: qualquer um pratica. D exige pluralidade de agentes. E tem coletividade como sujeito passivo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta um crime que, por sua natureza, NÃO admite a modalidade tentada.",
+      "alternativas": [
+        "A) Homicídio por disparo de arma de fogo.",
+        "B) Furto simples.",
+        "C) Roubo mediante grave ameaça.",
+        "D) Evasão de preso mediante violência contra a pessoa (art. 352).",
+        "E) Estelionato."
+      ],
+      "gabarito": "D",
+      "comentario": "A evasão é crime de atentado ou empreendimento: o tipo equipara tentar a consumar, então não há tentativa propriamente dita. Todos os demais são plurissubsistentes e materiais, e admitem tentativa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime complexo, é correto afirmar que",
+      "alternativas": [
+        "A) é aquele praticado por mais de uma pessoa.",
+        "B) resulta da fusão de dois ou mais tipos penais em um só.",
+        "C) exige pluralidade de atos para a consumação.",
+        "D) exige habitualidade na conduta.",
+        "E) é aquele cujo sujeito passivo é a coletividade."
+      ],
+      "gabarito": "B",
+      "comentario": "Crime complexo é a fusão de tipos penais, como o roubo (furto mais violência ou ameaça). A descreve o plurissubjetivo. C descreve o plurissubsistente. D descreve o habitual. E descreve o crime vago."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "No crime de perigo concreto, como o incêndio (art. 250 do CP), é correto afirmar que",
+      "alternativas": [
+        "A) o perigo é presumido pela lei, dispensando prova.",
+        "B) o crime exige a efetiva lesão ao bem jurídico.",
+        "C) a exposição do bem jurídico a perigo deve ser demonstrada.",
+        "D) a consumação depende de o agente obter vantagem econômica.",
+        "E) o crime só pode ser praticado por funcionário público."
+      ],
+      "gabarito": "C",
+      "comentario": "No perigo concreto o risco real ao bem deve ser provado. A descreve o perigo abstrato. B descreve o crime de dano. D e E não têm relação com o tipo do art. 250, que é comum e não exige proveito econômico."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A tentativa de empreender fuga pelo preso, com violência contra a pessoa, já configura o delito do art. 352 do CP. Esse fenômeno é tipicamente observado nos crimes",
+      "alternativas": [
+        "A) habituais.",
+        "B) vagos.",
+        "C) putativos.",
+        "D) de atentado ou de empreendimento.",
+        "E) de forma vinculada."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 352 pune quem se evade ou tenta se evadir, equiparando tentativa e consumação: é o crime de atentado ou empreendimento. Habituais exigem reiteração; vagos têm coletividade como vítima; putativos são imaginários; forma vinculada descreve meio específico."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à classificação do homicídio simples (art. 121, caput, do CP), é correto afirmar que se trata de crime",
+      "alternativas": [
+        "A) formal, de mera conduta e permanente.",
+        "B) material, comum, de dano e instantâneo de efeitos permanentes.",
+        "C) próprio, habitual e unissubsistente.",
+        "D) de mão própria, plurissubjetivo e de perigo abstrato.",
+        "E) formal, vago e de forma vinculada."
+      ],
+      "gabarito": "B",
+      "comentario": "O homicídio exige o resultado morte (material), pode ser praticado por qualquer pessoa (comum), lesa o bem jurídico vida (dano) e consuma-se na morte, cujos efeitos são definitivos (instantâneo de efeitos permanentes). As demais alternativas misturam atributos que não pertencem ao tipo: não é formal, próprio, habitual, vago nem de forma vinculada."
+    }
   ],
   "ofic": [
-    {"banca": "FGV", "ano": "2021", "cargo": "Oficial de Polícia Civil (PC RJ)", "tipo": "me", "enunciado": "Nos crimes de ação múltipla ou conteúdo variado, a prática, pelo agente, de mais de um núcleo da mesma norma penal incriminadora no mesmo contexto fático implica crime único em razão do princípio da:", "alternativas": ["A) especialidade;", "B) subsidiariedade;", "C) consunção;", "D) absorção;", "E) alternatividade."], "gabarito": "E", "comentario": "No tipo misto alternativo, qualquer dos verbos consuma o crime e a prática de vários, no mesmo contexto, não multiplica os delitos. Esse é o princípio da alternatividade. Especialidade, subsidiariedade e consunção resolvem conflitos aparentes de normas distintos."},
-    {"banca": "FGV", "ano": "2021", "cargo": "Oficial de Polícia Civil (PC RJ)", "tipo": "me", "enunciado": "Dentro da teoria geral do crime, entende-se por “crimes de empreendimento” aqueles em que:", "alternativas": ["A) todas as elementares do tipo penal precisam ser praticadas para que o resultado seja alcançado;", "B) o agente pratica os atos de execução, mas a configuração do crime depende da colaboração da própria vítima;", "C) há exigência de reiteração da conduta e finalidade de obtenção de lucro;", "D) o legislador equipara a forma tentada à forma consumada do delito, prevendo a mesma pena para ambas as modalidades;", "E) o crime é cometido por meio da profissão lícita do agente, como meio para realizar uma conduta criminosa."], "gabarito": "D", "comentario": "Crime de empreendimento (ou atentado) é aquele em que o próprio tipo pune a tentativa como o consumado, como a evasão do art. 352 do CP. As demais alternativas inventam conceitos ou descrevem o crime habitual."},
-    {"banca": "VUNESP", "ano": "2013", "cargo": "Juiz Substituto (TJ SP)", "tipo": "me", "enunciado": "Há crime em que a tentativa é punida com a mesma pena do crime consumado, sem a diminuição legal. Exemplo: art. 309 do Código Eleitoral (“votar ou tentar votar, mais de uma vez, ou em lugar de outrem”). Recebe, em doutrina, a denominação de:", "alternativas": ["A) crime consunto.", "B) crime de conduta mista.", "C) crime de atentado ou de empreendimento.", "D) crime multitudinário."], "gabarito": "C", "comentario": "O tipo equipara 'votar' e 'tentar votar', sem aplicar a redução do art. 14, parágrafo único. É o crime de atentado ou empreendimento, o mesmo raciocínio da evasão do art. 352 do CP."},
-    {"banca": "FGV", "ano": "2008", "cargo": "Advogado (Senado Federal)", "tipo": "me", "enunciado": "Relativamente ao Direito Penal Brasileiro, analise as afirmativas a seguir:\nI. Os crimes unissubsistentes, habituais próprios, comissivos e permanentes na forma omissiva não admitem tentativa.\nII. Considera-se desistência voluntária ou arrependimento posterior a conduta do agente que, depois de consumado o crime, repara o dano causado respondendo o agente somente pelos fatos praticados.\nIII. Considera-se impossível o crime quando o meio utilizado pelo agente é relativamente incapaz de alcançar o resultado.\nIV. Nos crimes tentados, aplica-se a pena do crime consumado reduzindo-a de 1/3 a 2/3, ao passo que no arrependimento eficaz se aplica a pena do crime consumado reduzindo-a de 1/6 a 1/3.\nAssinale:", "alternativas": ["A) se apenas as afirmativas I e II estiverem corretas.", "B) se apenas as afirmativas I e III estiverem corretas.", "C) se apenas as afirmativas I e IV estiverem corretas.", "D) se nenhuma afirmativa estiver correta.", "E) se apenas as afirmativas II e III estiverem corretas."], "gabarito": "D", "comentario": "I erra ao incluir os comissivos, que em regra admitem tentativa. II mistura institutos: desistência não ocorre após a consumação. III erra porque o crime impossível exige ineficácia absoluta, não relativa. IV erra porque o arrependimento eficaz não reduz pena: o agente responde só pelos atos já praticados."},
-    {"banca": "FCC", "ano": "2011", "cargo": "Procurador (TCE SP)", "tipo": "me", "enunciado": "Os crimes que resultam do não fazer o que a lei manda, sem dependência de qualquer resultado naturalístico, são chamados de:", "alternativas": ["A) comissivos por omissão.", "B) formais.", "C) omissivos próprios.", "D) comissivos.", "E) omissivos impróprios."], "gabarito": "C", "comentario": "Os omissivos próprios consumam-se com a simples omissão, sem depender de resultado naturalístico (omissão de socorro). Os omissivos impróprios, ou comissivos por omissão, exigem o resultado e o dever de garantidor. Formais podem ser praticados por ação."},
-    {"banca": "FCC", "ano": "2014", "cargo": "Juiz Estadual (TJ CE)", "tipo": "me", "enunciado": "Os crimes omissivos impróprios ou comissivos por omissão são aqueles:", "alternativas": ["A) cuja consumação se protrai no tempo, enquanto perdurar a conduta.", "B) em que a relação de causalidade é normativa.", "C) praticados mediante o “não fazer” o que a lei manda, sem dependência de qualquer resultado naturalístico.", "D) que se consumam antecipadamente, sem dependência de ocorrer ou não o resultado desejado pelo agente.", "E) que o agente deixa de fazer o que estava obrigado, ainda que sem a produção de qualquer resultado."], "gabarito": "B", "comentario": "No omissivo impróprio o garantidor responde pelo resultado que podia e devia evitar (art. 13, § 2º); não há causalidade física, mas normativa. C e E descrevem os omissivos próprios; A, o permanente; D, o formal."},
-    {"banca": "VUNESP", "ano": "2018", "cargo": "Escrivão de Polícia (PC BA)", "tipo": "me", "enunciado": "Dentro do tema do crime consumado e tentado, é correto afirmar que:", "alternativas": ["A) os crimes unissubsistentes admitem tentativa.", "B) os crimes omissivos impróprios consumam-se com a ação ou omissão prevista e punida na norma penal incriminadora.", "C) só haverá consumação do crime quando ocorre resultado naturalístico ou material.", "D) há tentativa cruenta quando o objeto material não é atingido, ou seja, o bem jurídico não é lesionado.", "E) não admitem tentativa os crimes de atentado ou de empreendimento."], "gabarito": "E", "comentario": "Nos atentados, tentar já é consumar, por isso a tentativa é inaplicável. A erra: unissubsistente não se fraciona. B erra: o omissivo impróprio exige o resultado. C ignora os crimes formais e de mera conduta. D descreve a tentativa branca (incruenta), não a cruenta."}
+    {
+      "banca": "FGV",
+      "ano": "2021",
+      "cargo": "Oficial de Polícia Civil (PC RJ)",
+      "tipo": "me",
+      "enunciado": "Nos crimes de ação múltipla ou conteúdo variado, a prática, pelo agente, de mais de um núcleo da mesma norma penal incriminadora no mesmo contexto fático implica crime único em razão do princípio da:",
+      "alternativas": [
+        "A) especialidade;",
+        "B) subsidiariedade;",
+        "C) consunção;",
+        "D) absorção;",
+        "E) alternatividade."
+      ],
+      "gabarito": "E",
+      "comentario": "No tipo misto alternativo, qualquer dos verbos consuma o crime e a prática de vários, no mesmo contexto, não multiplica os delitos. Esse é o princípio da alternatividade. Especialidade, subsidiariedade e consunção resolvem conflitos aparentes de normas distintos."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2021",
+      "cargo": "Oficial de Polícia Civil (PC RJ)",
+      "tipo": "me",
+      "enunciado": "Dentro da teoria geral do crime, entende-se por “crimes de empreendimento” aqueles em que:",
+      "alternativas": [
+        "A) todas as elementares do tipo penal precisam ser praticadas para que o resultado seja alcançado;",
+        "B) o agente pratica os atos de execução, mas a configuração do crime depende da colaboração da própria vítima;",
+        "C) há exigência de reiteração da conduta e finalidade de obtenção de lucro;",
+        "D) o legislador equipara a forma tentada à forma consumada do delito, prevendo a mesma pena para ambas as modalidades;",
+        "E) o crime é cometido por meio da profissão lícita do agente, como meio para realizar uma conduta criminosa."
+      ],
+      "gabarito": "D",
+      "comentario": "Crime de empreendimento (ou atentado) é aquele em que o próprio tipo pune a tentativa como o consumado, como a evasão do art. 352 do CP. As demais alternativas inventam conceitos ou descrevem o crime habitual."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2013",
+      "cargo": "Juiz Substituto (TJ SP)",
+      "tipo": "me",
+      "enunciado": "Há crime em que a tentativa é punida com a mesma pena do crime consumado, sem a diminuição legal. Exemplo: art. 309 do Código Eleitoral (“votar ou tentar votar, mais de uma vez, ou em lugar de outrem”). Recebe, em doutrina, a denominação de:",
+      "alternativas": [
+        "A) crime consunto.",
+        "B) crime de conduta mista.",
+        "C) crime de atentado ou de empreendimento.",
+        "D) crime multitudinário."
+      ],
+      "gabarito": "C",
+      "comentario": "O tipo equipara 'votar' e 'tentar votar', sem aplicar a redução do art. 14, parágrafo único. É o crime de atentado ou empreendimento, o mesmo raciocínio da evasão do art. 352 do CP."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2008",
+      "cargo": "Advogado (Senado Federal)",
+      "tipo": "me",
+      "enunciado": "Relativamente ao Direito Penal Brasileiro, analise as afirmativas a seguir:\nI. Os crimes unissubsistentes, habituais próprios, comissivos e permanentes na forma omissiva não admitem tentativa.\nII. Considera-se desistência voluntária ou arrependimento posterior a conduta do agente que, depois de consumado o crime, repara o dano causado respondendo o agente somente pelos fatos praticados.\nIII. Considera-se impossível o crime quando o meio utilizado pelo agente é relativamente incapaz de alcançar o resultado.\nIV. Nos crimes tentados, aplica-se a pena do crime consumado reduzindo-a de 1/3 a 2/3, ao passo que no arrependimento eficaz se aplica a pena do crime consumado reduzindo-a de 1/6 a 1/3.\nAssinale:",
+      "alternativas": [
+        "A) se apenas as afirmativas I e II estiverem corretas.",
+        "B) se apenas as afirmativas I e III estiverem corretas.",
+        "C) se apenas as afirmativas I e IV estiverem corretas.",
+        "D) se nenhuma afirmativa estiver correta.",
+        "E) se apenas as afirmativas II e III estiverem corretas."
+      ],
+      "gabarito": "D",
+      "comentario": "I erra ao incluir os comissivos, que em regra admitem tentativa. II mistura institutos: desistência não ocorre após a consumação. III erra porque o crime impossível exige ineficácia absoluta, não relativa. IV erra porque o arrependimento eficaz não reduz pena: o agente responde só pelos atos já praticados."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2011",
+      "cargo": "Procurador (TCE SP)",
+      "tipo": "me",
+      "enunciado": "Os crimes que resultam do não fazer o que a lei manda, sem dependência de qualquer resultado naturalístico, são chamados de:",
+      "alternativas": [
+        "A) comissivos por omissão.",
+        "B) formais.",
+        "C) omissivos próprios.",
+        "D) comissivos.",
+        "E) omissivos impróprios."
+      ],
+      "gabarito": "C",
+      "comentario": "Os omissivos próprios consumam-se com a simples omissão, sem depender de resultado naturalístico (omissão de socorro). Os omissivos impróprios, ou comissivos por omissão, exigem o resultado e o dever de garantidor. Formais podem ser praticados por ação."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2014",
+      "cargo": "Juiz Estadual (TJ CE)",
+      "tipo": "me",
+      "enunciado": "Os crimes omissivos impróprios ou comissivos por omissão são aqueles:",
+      "alternativas": [
+        "A) cuja consumação se protrai no tempo, enquanto perdurar a conduta.",
+        "B) em que a relação de causalidade é normativa.",
+        "C) praticados mediante o “não fazer” o que a lei manda, sem dependência de qualquer resultado naturalístico.",
+        "D) que se consumam antecipadamente, sem dependência de ocorrer ou não o resultado desejado pelo agente.",
+        "E) que o agente deixa de fazer o que estava obrigado, ainda que sem a produção de qualquer resultado."
+      ],
+      "gabarito": "B",
+      "comentario": "No omissivo impróprio o garantidor responde pelo resultado que podia e devia evitar (art. 13, § 2º); não há causalidade física, mas normativa. C e E descrevem os omissivos próprios; A, o permanente; D, o formal."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2018",
+      "cargo": "Escrivão de Polícia (PC BA)",
+      "tipo": "me",
+      "enunciado": "Dentro do tema do crime consumado e tentado, é correto afirmar que:",
+      "alternativas": [
+        "A) os crimes unissubsistentes admitem tentativa.",
+        "B) os crimes omissivos impróprios consumam-se com a ação ou omissão prevista e punida na norma penal incriminadora.",
+        "C) só haverá consumação do crime quando ocorre resultado naturalístico ou material.",
+        "D) há tentativa cruenta quando o objeto material não é atingido, ou seja, o bem jurídico não é lesionado.",
+        "E) não admitem tentativa os crimes de atentado ou de empreendimento."
+      ],
+      "gabarito": "E",
+      "comentario": "Nos atentados, tentar já é consumar, por isso a tentativa é inaplicável. A erra: unissubsistente não se fraciona. B erra: o omissivo impróprio exige o resultado. C ignora os crimes formais e de mera conduta. D descreve a tentativa branca (incruenta), não a cruenta."
+    }
   ],
   "lei": []
 }

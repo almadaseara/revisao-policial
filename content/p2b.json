@@ -200,10 +200,26 @@
       ],
       "exemplo": "Condenado no Brasil a 4 anos de reclusão por fato já julgado fora, o réu cumpriu 2 anos de prisão no estrangeiro pelo mesmo crime. Como as penas são idênticas, o tempo é computado e restam 2 anos.",
       "atencao": "A banca inverte: 'atenua quando idênticas e computa quando diversas'. O certo é computar quando idênticas e atenuar quando diversas."
+    },
+    {
+      "titulo": "K. Lugar do crime e extraterritorialidade: exemplos",
+      "texto": [
+        "Aplica-se a lei brasileira aos crimes cometidos no território nacional (princípio da territorialidade, CP, art. 5º). O lugar do crime é onde ocorreu a ação ou omissão ou onde se produziu o resultado (CP, art. 6º, teoria da ubiquidade)."
+      ],
+      "itens": [
+        "Territorialidade: homicídio cometido no Brasil.",
+        "Extraterritorialidade incondicionada (art. 7º, I): crime contra a vida de Presidente da República brasileiro, mesmo no exterior.",
+        "Princípio da nacionalidade ativa: brasileiro que pratica crime no exterior, nos casos previstos."
+      ],
+      "exemplo": "Brasileiro que pratica tráfico de drogas na Bolívia pode ser punido no Brasil, conforme as hipóteses do art. 7º.",
+      "atencao": "Pegadinha: a banca troca lugar do crime (ubiquidade) com tempo do crime (atividade). São critérios diferentes."
     }
   ],
   "mnem": [
-    {"sigla": "LUTA", "significado": "Lugar = Ubiquidade; Tempo = Atividade (macete do curso para as teorias dos arts. 6º e 4º do CP)."}
+    {
+      "sigla": "LUTA",
+      "significado": "Lugar = Ubiquidade; Tempo = Atividade (macete do curso para as teorias dos arts. 6º e 4º do CP)."
+    }
   ],
   "quadros": [
     {
@@ -327,81 +343,445 @@
     }
   ],
   "prova": [
-    {"ponto": "Territorialidade temperada", "banca": "Ambas", "como": "Trocam por 'territorialidade absoluta' ou dizem que a lei brasileira sempre se aplica no território. Errado: o art. 5º ressalva tratados e convenções."},
-    {"ponto": "Território por extensão", "banca": "Ambas", "como": "Afirmam que toda embarcação brasileira é extensão em qualquer lugar. Só as públicas ou a serviço do governo; as privadas só em alto-mar."},
-    {"ponto": "Embarcação privada estrangeira em porto brasileiro", "banca": "Ambas", "como": "Dizem que a lei brasileira não se aplica porque a embarcação é estrangeira. Aplica-se (art. 5º, §2º)."},
-    {"ponto": "Embaixada", "banca": "Ambas", "como": "Tratam a embaixada como território do Estado acreditante. Não é; crime ali ocorre em território do país sede."},
-    {"ponto": "Passagem inocente", "banca": "Cebraspe", "como": "Só entra se o enunciado descrever a passagem; aí a lei brasileira pode ser afastada. Se o Brasil é destino, não há passagem inocente."},
-    {"ponto": "Teoria do lugar do crime", "banca": "Ambas", "como": "Trocam ubiquidade por atividade ou resultado, ou misturam com o tempo. Lugar = ubiquidade (LUTA)."},
-    {"ponto": "Resultado que deveria ocorrer no Brasil", "banca": "Ambas", "como": "Caso de tentativa com conduta no exterior. O Brasil é lugar do crime pelo art. 6º."},
-    {"ponto": "Rol da extraterritorialidade incondicionada", "banca": "Ambas", "como": "Incluem Vice-Presidente, ministros ou crimes de particulares. O rol é taxativo: vida ou liberdade do Presidente, patrimônio/fé pública dos entes, administração pública por quem a serve e genocídio."},
-    {"ponto": "Genocídio", "banca": "Ambas", "como": "Dizem que exige que o agente seja brasileiro. Basta ser brasileiro ou domiciliado no Brasil."},
-    {"ponto": "Efeito da condenação ou absolvição no exterior", "banca": "Ambas", "como": "Na incondicionada pune-se no Brasil ainda que absolvido ou condenado fora (§1º); na condicionada a absolvição ou pena cumprida impede."},
-    {"ponto": "Condições do §2º", "banca": "Ambas", "como": "Omitem uma condição, trocam 'entrar no território' por 'ter representante' ou 'lei mais favorável' por 'lei brasileira'."},
-    {"ponto": "Hipercondicionada", "banca": "Ambas", "como": "Esquecem a requisição do Ministro da Justiça ou a extradição não pedida/negada; ou chamam de condicionada simples."},
-    {"ponto": "Princípio da bandeira", "banca": "Ambas", "como": "Aplicam à aeronave pública brasileira. Esta é território por extensão; a bandeira é para a privada em território estrangeiro, sem julgamento lá."},
-    {"ponto": "Contravenção penal", "banca": "Cebraspe", "como": "Dizem que contravenção cometida no exterior sujeita-se à lei brasileira. Só no território nacional (LCP, art. 2º)."},
-    {"ponto": "Art. 8º", "banca": "Ambas", "como": "Invertem 'atenua' e 'computa'. Computa quando idênticas; atenua quando diversas."}
+    {
+      "ponto": "Territorialidade temperada",
+      "banca": "Ambas",
+      "como": "Trocam por 'territorialidade absoluta' ou dizem que a lei brasileira sempre se aplica no território. Errado: o art. 5º ressalva tratados e convenções."
+    },
+    {
+      "ponto": "Território por extensão",
+      "banca": "Ambas",
+      "como": "Afirmam que toda embarcação brasileira é extensão em qualquer lugar. Só as públicas ou a serviço do governo; as privadas só em alto-mar."
+    },
+    {
+      "ponto": "Embarcação privada estrangeira em porto brasileiro",
+      "banca": "Ambas",
+      "como": "Dizem que a lei brasileira não se aplica porque a embarcação é estrangeira. Aplica-se (art. 5º, §2º)."
+    },
+    {
+      "ponto": "Embaixada",
+      "banca": "Ambas",
+      "como": "Tratam a embaixada como território do Estado acreditante. Não é; crime ali ocorre em território do país sede."
+    },
+    {
+      "ponto": "Passagem inocente",
+      "banca": "Cebraspe",
+      "como": "Só entra se o enunciado descrever a passagem; aí a lei brasileira pode ser afastada. Se o Brasil é destino, não há passagem inocente."
+    },
+    {
+      "ponto": "Teoria do lugar do crime",
+      "banca": "Ambas",
+      "como": "Trocam ubiquidade por atividade ou resultado, ou misturam com o tempo. Lugar = ubiquidade (LUTA)."
+    },
+    {
+      "ponto": "Resultado que deveria ocorrer no Brasil",
+      "banca": "Ambas",
+      "como": "Caso de tentativa com conduta no exterior. O Brasil é lugar do crime pelo art. 6º."
+    },
+    {
+      "ponto": "Rol da extraterritorialidade incondicionada",
+      "banca": "Ambas",
+      "como": "Incluem Vice-Presidente, ministros ou crimes de particulares. O rol é taxativo: vida ou liberdade do Presidente, patrimônio/fé pública dos entes, administração pública por quem a serve e genocídio."
+    },
+    {
+      "ponto": "Genocídio",
+      "banca": "Ambas",
+      "como": "Dizem que exige que o agente seja brasileiro. Basta ser brasileiro ou domiciliado no Brasil."
+    },
+    {
+      "ponto": "Efeito da condenação ou absolvição no exterior",
+      "banca": "Ambas",
+      "como": "Na incondicionada pune-se no Brasil ainda que absolvido ou condenado fora (§1º); na condicionada a absolvição ou pena cumprida impede."
+    },
+    {
+      "ponto": "Condições do §2º",
+      "banca": "Ambas",
+      "como": "Omitem uma condição, trocam 'entrar no território' por 'ter representante' ou 'lei mais favorável' por 'lei brasileira'."
+    },
+    {
+      "ponto": "Hipercondicionada",
+      "banca": "Ambas",
+      "como": "Esquecem a requisição do Ministro da Justiça ou a extradição não pedida/negada; ou chamam de condicionada simples."
+    },
+    {
+      "ponto": "Princípio da bandeira",
+      "banca": "Ambas",
+      "como": "Aplicam à aeronave pública brasileira. Esta é território por extensão; a bandeira é para a privada em território estrangeiro, sem julgamento lá."
+    },
+    {
+      "ponto": "Contravenção penal",
+      "banca": "Cebraspe",
+      "como": "Dizem que contravenção cometida no exterior sujeita-se à lei brasileira. Só no território nacional (LCP, art. 2º)."
+    },
+    {
+      "ponto": "Art. 8º",
+      "banca": "Ambas",
+      "como": "Invertem 'atenua' e 'computa'. Computa quando idênticas; atenua quando diversas."
+    }
   ],
   "flash": [
-    {"f": "Qual o princípio que o CP adota como regra para a lei penal no espaço?", "v": "Territorialidade temperada ou mitigada (art. 5º), pois ressalva convenções, tratados e regras de direito internacional."},
-    {"f": "Como se chama o fenômeno de crime ocorrido no Brasil que não se submete à lei brasileira, por tratado?", "v": "Intraterritorialidade."},
-    {"f": "Qual a extensão do mar territorial para fins penais?", "v": "12 milhas marítimas, contadas da linha de baixa-mar do litoral continental e insular."},
-    {"f": "Navio de guerra brasileiro, em porto estrangeiro, é palco de um crime. Qual a lei?", "v": "A brasileira, por territorialidade: embarcação pública é território por extensão onde quer que esteja (art. 5º, §1º)."},
-    {"f": "Navio mercante brasileiro em alto-mar: crime a bordo. Territorialidade ou extraterritorialidade?", "v": "Territorialidade: é extensão do território nacional em alto-mar (art. 5º, §1º)."},
-    {"f": "Navio mercante brasileiro atracado em porto de Lisboa: crime a bordo. Qual regra?", "v": "Extraterritorialidade condicionada (art. 7º, II, 'c', princípio da bandeira), se não for julgado em Portugal."},
-    {"f": "Aeronave privada estrangeira pousada em aeroporto brasileiro: crime a bordo. Aplica-se a lei brasileira?", "v": "Sim (art. 5º, §2º): está em pouso no território nacional."},
-    {"f": "A embaixada da Itália em Brasília é território de qual país para fins penais?", "v": "Do Brasil. Embaixada não é extensão do território do Estado que representa."},
-    {"f": "O que é passagem inocente e quando afasta a lei brasileira?", "v": "Embarcação privada que apenas atravessa o mar territorial, sem ameaçar paz e segurança e sem destino no Brasil, e o crime não afeta bem jurídico nacional (Montego Bay, 1982). Exceção doutrinária."},
-    {"f": "Qual a teoria do lugar do crime e qual o artigo?", "v": "Ubiquidade (art. 6º): onde houve ação ou omissão, no todo ou em parte, e onde se produziu ou deveria produzir-se o resultado."},
-    {"f": "Conduta em Madri, resultado que deveria ocorrer no Rio, mas a vítima sobreviveu. O Brasil é lugar do crime?", "v": "Sim: o resultado deveria ter ocorrido aqui (art. 6º)."},
-    {"f": "Crime à distância × crime plurilocal.", "v": "À distância: conduta e resultado em países diferentes. Plurilocal: tudo no mesmo país, em comarcas diferentes (só competência)."},
-    {"f": "Complete o macete: LUTA.", "v": "Lugar = Ubiquidade; Tempo = Atividade."},
-    {"f": "Quais crimes se submetem à extraterritorialidade incondicionada?", "v": "Contra a vida ou liberdade do Presidente; contra patrimônio ou fé pública dos entes públicos; contra a administração pública por quem a serve; genocídio por brasileiro ou domiciliado (art. 7º, I)."},
-    {"f": "Crime contra a vida do Vice-Presidente da República cometido no exterior cai no art. 7º, I, 'a'?", "v": "Não: a alínea 'a' fala só no Presidente da República."},
-    {"f": "Estrangeiro domiciliado no Brasil comete genocídio no exterior contra vítima estrangeira. Aplica-se a lei brasileira?", "v": "Sim, de modo incondicionado (art. 7º, I, 'd', princípio do domicílio)."},
-    {"f": "Agente absolvido no exterior por crime contra a administração pública, praticado por quem a serve. Pode ser processado no Brasil?", "v": "Sim: art. 7º, I, 'c', e §1º, punem ainda que absolvido ou condenado no estrangeiro."},
-    {"f": "Cite as alíneas do art. 7º, II (extraterritorialidade condicionada).", "v": "a) crimes que o Brasil se obrigou a reprimir por tratado; b) praticados por brasileiro; c) em aeronaves ou embarcações brasileiras privadas em território estrangeiro, sem julgamento lá."},
-    {"f": "Condições do art. 7º, §2º (cumulativas).", "v": "Entrar no território nacional; fato punível também onde ocorreu; crime extraditável; não absolvido nem pena cumprida no exterior; sem perdão nem extinção da punibilidade, pela lei mais favorável."},
-    {"f": "Brasileiro cometeu crime no exterior, já prescrito lá, mas não prescrito pela lei brasileira. Aplica-se a lei brasileira?", "v": "Não: a extinção da punibilidade é aferida pela lei mais favorável (art. 7º, §2º, 'e')."},
-    {"f": "Que condições a mais exige a extraterritorialidade hipercondicionada?", "v": "Extradição não pedida ou negada e requisição do Ministro da Justiça (art. 7º, §3º)."},
-    {"f": "Argentino mata brasileiro em Buenos Aires e entra no Brasil. Que tipo de extraterritorialidade?", "v": "Hipercondicionada, fundada na personalidade passiva (art. 7º, §3º)."},
-    {"f": "Qual princípio justifica o art. 7º, I, 'a', 'b' e 'c'?", "v": "Defesa ou proteção."},
-    {"f": "Qual princípio justifica o art. 7º, II, 'a'?", "v": "Justiça universal (cosmopolita): crimes que o Brasil se obrigou a reprimir por tratado."},
-    {"f": "Qual princípio justifica o art. 7º, II, 'c'?", "v": "Representação, bandeira ou pavilhão."},
-    {"f": "Personalidade ativa × passiva.", "v": "Ativa: crime praticado por brasileiro (art. 7º, II, 'b'). Passiva: crime de estrangeiro contra brasileiro (art. 7º, §3º)."},
-    {"f": "Contravenção penal cometida por brasileiro no exterior: lei brasileira?", "v": "Não: a LCP (art. 2º) só se aplica à contravenção praticada no território nacional."},
-    {"f": "Pena cumprida no exterior pelo mesmo crime: como o art. 8º a trata?", "v": "Atenua a pena imposta aqui quando diversas; é computada quando idênticas."},
-    {"f": "Aeronave pública brasileira em aeroporto estrangeiro: fundamento da lei brasileira?", "v": "Territorialidade (extensão do território), não bandeira."},
-    {"f": "Condenado no exterior por crime contra o patrimônio da União, cumpre pena e volta ao Brasil. Pode ser punido de novo?", "v": "Sim (art. 7º, I, 'b', e §1º), descontando-se a pena já cumprida (art. 8º)."},
-    {"f": "Quem pratica crime a bordo de navio privado brasileiro, em alto-mar, responde por extraterritorialidade?", "v": "Não, por territorialidade: o navio é extensão do território em alto-mar."},
-    {"f": "O art. 6º do CP serve para definir competência de comarca?", "v": "Não: serve à lei aplicável entre países. A competência interna segue o CPP (art. 70, em regra o lugar da consumação)."},
-    {"f": "O que significa dupla tipicidade no §2º?", "v": "O fato deve ser punível também no país onde foi praticado (art. 7º, §2º, 'b')."},
-    {"f": "Na extraterritorialidade condicionada, o brasileiro absolvido no exterior pode ser processado aqui?", "v": "Não: não ter sido absolvido ou cumprido pena no estrangeiro é condição (§2º, 'd')."}
+    {
+      "f": "Qual o princípio que o CP adota como regra para a lei penal no espaço?",
+      "v": "Territorialidade temperada ou mitigada (art. 5º), pois ressalva convenções, tratados e regras de direito internacional."
+    },
+    {
+      "f": "Como se chama o fenômeno de crime ocorrido no Brasil que não se submete à lei brasileira, por tratado?",
+      "v": "Intraterritorialidade."
+    },
+    {
+      "f": "Qual a extensão do mar territorial para fins penais?",
+      "v": "12 milhas marítimas, contadas da linha de baixa-mar do litoral continental e insular."
+    },
+    {
+      "f": "Navio de guerra brasileiro, em porto estrangeiro, é palco de um crime. Qual a lei?",
+      "v": "A brasileira, por territorialidade: embarcação pública é território por extensão onde quer que esteja (art. 5º, §1º)."
+    },
+    {
+      "f": "Navio mercante brasileiro em alto-mar: crime a bordo. Territorialidade ou extraterritorialidade?",
+      "v": "Territorialidade: é extensão do território nacional em alto-mar (art. 5º, §1º)."
+    },
+    {
+      "f": "Navio mercante brasileiro atracado em porto de Lisboa: crime a bordo. Qual regra?",
+      "v": "Extraterritorialidade condicionada (art. 7º, II, 'c', princípio da bandeira), se não for julgado em Portugal."
+    },
+    {
+      "f": "Aeronave privada estrangeira pousada em aeroporto brasileiro: crime a bordo. Aplica-se a lei brasileira?",
+      "v": "Sim (art. 5º, §2º): está em pouso no território nacional."
+    },
+    {
+      "f": "A embaixada da Itália em Brasília é território de qual país para fins penais?",
+      "v": "Do Brasil. Embaixada não é extensão do território do Estado que representa."
+    },
+    {
+      "f": "O que é passagem inocente e quando afasta a lei brasileira?",
+      "v": "Embarcação privada que apenas atravessa o mar territorial, sem ameaçar paz e segurança e sem destino no Brasil, e o crime não afeta bem jurídico nacional (Montego Bay, 1982). Exceção doutrinária."
+    },
+    {
+      "f": "Qual a teoria do lugar do crime e qual o artigo?",
+      "v": "Ubiquidade (art. 6º): onde houve ação ou omissão, no todo ou em parte, e onde se produziu ou deveria produzir-se o resultado."
+    },
+    {
+      "f": "Conduta em Madri, resultado que deveria ocorrer no Rio, mas a vítima sobreviveu. O Brasil é lugar do crime?",
+      "v": "Sim: o resultado deveria ter ocorrido aqui (art. 6º)."
+    },
+    {
+      "f": "Crime à distância × crime plurilocal.",
+      "v": "À distância: conduta e resultado em países diferentes. Plurilocal: tudo no mesmo país, em comarcas diferentes (só competência)."
+    },
+    {
+      "f": "Complete o macete: LUTA.",
+      "v": "Lugar = Ubiquidade; Tempo = Atividade."
+    },
+    {
+      "f": "Quais crimes se submetem à extraterritorialidade incondicionada?",
+      "v": "Contra a vida ou liberdade do Presidente; contra patrimônio ou fé pública dos entes públicos; contra a administração pública por quem a serve; genocídio por brasileiro ou domiciliado (art. 7º, I)."
+    },
+    {
+      "f": "Crime contra a vida do Vice-Presidente da República cometido no exterior cai no art. 7º, I, 'a'?",
+      "v": "Não: a alínea 'a' fala só no Presidente da República."
+    },
+    {
+      "f": "Estrangeiro domiciliado no Brasil comete genocídio no exterior contra vítima estrangeira. Aplica-se a lei brasileira?",
+      "v": "Sim, de modo incondicionado (art. 7º, I, 'd', princípio do domicílio)."
+    },
+    {
+      "f": "Agente absolvido no exterior por crime contra a administração pública, praticado por quem a serve. Pode ser processado no Brasil?",
+      "v": "Sim: art. 7º, I, 'c', e §1º, punem ainda que absolvido ou condenado no estrangeiro."
+    },
+    {
+      "f": "Cite as alíneas do art. 7º, II (extraterritorialidade condicionada).",
+      "v": "a) crimes que o Brasil se obrigou a reprimir por tratado; b) praticados por brasileiro; c) em aeronaves ou embarcações brasileiras privadas em território estrangeiro, sem julgamento lá."
+    },
+    {
+      "f": "Condições do art. 7º, §2º (cumulativas).",
+      "v": "Entrar no território nacional; fato punível também onde ocorreu; crime extraditável; não absolvido nem pena cumprida no exterior; sem perdão nem extinção da punibilidade, pela lei mais favorável."
+    },
+    {
+      "f": "Brasileiro cometeu crime no exterior, já prescrito lá, mas não prescrito pela lei brasileira. Aplica-se a lei brasileira?",
+      "v": "Não: a extinção da punibilidade é aferida pela lei mais favorável (art. 7º, §2º, 'e')."
+    },
+    {
+      "f": "Que condições a mais exige a extraterritorialidade hipercondicionada?",
+      "v": "Extradição não pedida ou negada e requisição do Ministro da Justiça (art. 7º, §3º)."
+    },
+    {
+      "f": "Argentino mata brasileiro em Buenos Aires e entra no Brasil. Que tipo de extraterritorialidade?",
+      "v": "Hipercondicionada, fundada na personalidade passiva (art. 7º, §3º)."
+    },
+    {
+      "f": "Qual princípio justifica o art. 7º, I, 'a', 'b' e 'c'?",
+      "v": "Defesa ou proteção."
+    },
+    {
+      "f": "Qual princípio justifica o art. 7º, II, 'a'?",
+      "v": "Justiça universal (cosmopolita): crimes que o Brasil se obrigou a reprimir por tratado."
+    },
+    {
+      "f": "Qual princípio justifica o art. 7º, II, 'c'?",
+      "v": "Representação, bandeira ou pavilhão."
+    },
+    {
+      "f": "Personalidade ativa × passiva.",
+      "v": "Ativa: crime praticado por brasileiro (art. 7º, II, 'b'). Passiva: crime de estrangeiro contra brasileiro (art. 7º, §3º)."
+    },
+    {
+      "f": "Contravenção penal cometida por brasileiro no exterior: lei brasileira?",
+      "v": "Não: a LCP (art. 2º) só se aplica à contravenção praticada no território nacional."
+    },
+    {
+      "f": "Pena cumprida no exterior pelo mesmo crime: como o art. 8º a trata?",
+      "v": "Atenua a pena imposta aqui quando diversas; é computada quando idênticas."
+    },
+    {
+      "f": "Aeronave pública brasileira em aeroporto estrangeiro: fundamento da lei brasileira?",
+      "v": "Territorialidade (extensão do território), não bandeira."
+    },
+    {
+      "f": "Condenado no exterior por crime contra o patrimônio da União, cumpre pena e volta ao Brasil. Pode ser punido de novo?",
+      "v": "Sim (art. 7º, I, 'b', e §1º), descontando-se a pena já cumprida (art. 8º)."
+    },
+    {
+      "f": "Quem pratica crime a bordo de navio privado brasileiro, em alto-mar, responde por extraterritorialidade?",
+      "v": "Não, por territorialidade: o navio é extensão do território em alto-mar."
+    },
+    {
+      "f": "O art. 6º do CP serve para definir competência de comarca?",
+      "v": "Não: serve à lei aplicável entre países. A competência interna segue o CPP (art. 70, em regra o lugar da consumação)."
+    },
+    {
+      "f": "O que significa dupla tipicidade no §2º?",
+      "v": "O fato deve ser punível também no país onde foi praticado (art. 7º, §2º, 'b')."
+    },
+    {
+      "f": "Na extraterritorialidade condicionada, o brasileiro absolvido no exterior pode ser processado aqui?",
+      "v": "Não: não ter sido absolvido ou cumprido pena no estrangeiro é condição (§2º, 'd')."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O Código Penal brasileiro adota, quanto à aplicação da lei penal no espaço, o princípio da territorialidade absoluta, de modo que toda infração praticada em território nacional se submete à lei brasileira, sem exceção.", "alternativas": [], "gabarito": "E", "comentario": "O art. 5º ressalva convenções, tratados e regras de direito internacional. A territorialidade é temperada (ou mitigada), e daí decorre a intraterritorialidade, como na imunidade diplomática."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um marinheiro estrangeiro agride um colega a bordo de um navio mercante brasileiro que navega em alto-mar. Nessa situação, aplica-se a lei penal brasileira pelo princípio da territorialidade, pois a embarcação é considerada extensão do território nacional.", "alternativas": [], "gabarito": "C", "comentario": "Embarcações brasileiras mercantes ou privadas são extensão do território quando em alto-mar (art. 5º, §1º). Não é extraterritorialidade, e a nacionalidade do agressor é irrelevante."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Crime cometido no interior da embaixada de país estrangeiro situada em Brasília ocorre em território daquele país, motivo pelo qual não se aplica a lei brasileira.", "alternativas": [], "gabarito": "E", "comentario": "A embaixada não é extensão do território do Estado representado. O crime ocorre em território brasileiro e, em princípio, sujeita-se à lei brasileira, salvo imunidade do autor."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um crime de homicídio tentado, com conduta praticada na Espanha e resultado que deveria ter ocorrido no Brasil, é considerado praticado no Brasil, segundo a teoria da ubiquidade adotada pelo CP para o lugar do crime.", "alternativas": [], "gabarito": "C", "comentario": "O art. 6º considera lugar do crime também onde deveria produzir-se o resultado. Por isso o Brasil é lugar do crime, e a tentativa se submete à lei brasileira."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime contra a vida do Vice-Presidente da República, cometido no exterior por estrangeiro, sujeita-se incondicionalmente à lei brasileira, nos termos do art. 7º, I, do CP.", "alternativas": [], "gabarito": "E", "comentario": "A alínea 'a' do art. 7º, I, alcança apenas os crimes contra a vida ou a liberdade do Presidente da República. O Vice-Presidente não está no rol."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um servidor de consulado brasileiro no exterior comete peculato contra a administração pública brasileira e é condenado e punido no país estrangeiro. Ainda assim, poderá ser processado no Brasil, e a pena cumprida lá será computada ou atenuará a pena aqui imposta.", "alternativas": [], "gabarito": "C", "comentario": "Crime contra a administração pública por quem está a seu serviço cai na extraterritorialidade incondicionada (art. 7º, I, 'c'). O §1º permite a punição mesmo após condenação no exterior, e o art. 8º evita o bis in idem."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Brasileiro que pratica homicídio no exterior e é absolvido lá pelo mesmo fato poderá ser processado no Brasil, pois a extraterritorialidade, nesse caso, é incondicionada.", "alternativas": [], "gabarito": "E", "comentario": "Crime praticado por brasileiro no exterior é hipótese de extraterritorialidade condicionada (art. 7º, II, 'b'). Entre as condições do §2º está não ter sido o agente absolvido no estrangeiro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Estrangeiro que pratica crime contra brasileiro fora do Brasil só poderá ser submetido à lei brasileira se, além das condições do §2º do art. 7º, houver requisição do Ministro da Justiça e a extradição não tiver sido pedida ou tiver sido negada.", "alternativas": [], "gabarito": "C", "comentario": "É a extraterritorialidade hipercondicionada (art. 7º, §3º), fundada na personalidade passiva, com as duas condições adicionais mencionadas."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o fato praticado por brasileiro no exterior já estiver prescrito segundo a lei do país onde ocorreu, mas não segundo a lei brasileira, ainda assim a lei brasileira poderá ser aplicada, por ser mais rigorosa.", "alternativas": [], "gabarito": "E", "comentario": "A condição do art. 7º, §2º, 'e', manda aferir a extinção da punibilidade pela lei mais favorável. Prescrito o fato pela lei do local, a lei brasileira não se aplica."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um estrangeiro domiciliado no Brasil, que pratica genocídio no exterior contra vítimas estrangeiras, sujeita-se à lei penal brasileira.", "alternativas": [], "gabarito": "C", "comentario": "O art. 7º, I, 'd', alcança o genocídio quando o agente for brasileiro ou domiciliado no Brasil, aplicando-se o princípio do domicílio. É extraterritorialidade incondicionada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Contravenção penal praticada por brasileiro no exterior sujeita-se à lei brasileira, desde que preenchidas as condições do art. 7º, §2º, do CP.", "alternativas": [], "gabarito": "E", "comentario": "A Lei das Contravenções Penais (art. 2º) só aplica a lei brasileira à contravenção praticada no território nacional. A extraterritorialidade do art. 7º alcança apenas crimes."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em crime cometido a bordo de aeronave privada brasileira parada em aeroporto estrangeiro, a lei penal brasileira poderá ser aplicada, pelo princípio da bandeira, se o fato não for julgado no país em que ocorreu.", "alternativas": [], "gabarito": "C", "comentario": "A aeronave privada brasileira em solo estrangeiro não é território por extensão. A lei brasileira alcança o fato por extraterritorialidade condicionada (art. 7º, II, 'c'), se não houver julgamento lá."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Uma aeronave pública estrangeira, pousada em aeroporto brasileiro, é considerada território brasileiro, aplicando-se sempre a lei penal brasileira aos crimes praticados a bordo.", "alternativas": [], "gabarito": "E", "comentario": "O art. 5º, §2º, refere-se às aeronaves estrangeiras de propriedade privada. As públicas são extensão do território do Estado de origem, o que afasta a lei brasileira em regra."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em um crime plurilocal, com conduta e resultado ocorridos em comarcas diferentes dentro do Brasil, não há dúvida quanto à aplicação da lei brasileira, restando apenas a definição da competência territorial, matéria de processo penal.", "alternativas": [], "gabarito": "C", "comentario": "No crime plurilocal tudo ocorre no Brasil, então a aplicação da lei brasileira é indiscutível. A questão é apenas de competência territorial (processo penal). A ubiquidade do art. 6º resolve os crimes à distância, entre países."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a aplicação da lei penal no espaço, assinale a alternativa correta.", "alternativas": ["A) O Código Penal adota a territorialidade absoluta, sem qualquer ressalva a tratados.", "B) As embarcações brasileiras privadas são extensão do território nacional onde quer que se encontrem.", "C) O crime de genocídio praticado por agente domiciliado no Brasil, ainda que no exterior, sujeita-se à lei brasileira.", "D) A embaixada estrangeira em território brasileiro é considerada território do país que representa.", "E) A lei brasileira nunca se aplica aos crimes praticados a bordo de aeronaves estrangeiras privadas."], "gabarito": "C", "comentario": "C é o art. 7º, I, 'd'. A está errada porque o art. 5º ressalva tratados (territorialidade temperada). B é falsa: as privadas só são extensão em alto-mar. D é falsa: embaixada não é extensão. E é falsa: o art. 5º, §2º, aplica a lei brasileira a aeronaves privadas estrangeiras em pouso ou voo no espaço aéreo brasileiro."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um brasileiro pratica crime no exterior e retorna ao Brasil. Para que seja punido pela lei brasileira, é condição prevista no art. 7º, §2º, do CP:", "alternativas": ["A) ter havido requisição do Ministro da Justiça.", "B) ter sido o fato punível também no país em que foi praticado.", "C) ter sido negada a extradição pelo país de origem do crime.", "D) ter sido o agente absolvido no estrangeiro.", "E) ser o crime de natureza contravencional."], "gabarito": "B", "comentario": "A dupla tipicidade é a condição do §2º, 'b'. A requisição do Ministro da Justiça e a extradição negada são exigências do §3º (hipercondicionada). A absolvição no exterior impede a aplicação (§2º, 'd'). Contravenção não tem extraterritorialidade."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um navio mercante brasileiro está atracado em porto de país estrangeiro, onde um tripulante é agredido por outro. A lei brasileira poderá ser aplicada com fundamento no princípio da:", "alternativas": ["A) defesa, por proteção de bem jurídico nacional.", "B) territorialidade, pois o navio é extensão do território.", "C) justiça universal, por ser crime reprimido por tratado.", "D) bandeira ou representação, se o crime não for julgado no país estrangeiro.", "E) personalidade passiva, pois a vítima é brasileira."], "gabarito": "D", "comentario": "Navio privado brasileiro em porto estrangeiro não é território por extensão (só em alto-mar). Aplica-se o art. 7º, II, 'c' (bandeira), se o fato não for julgado no local. As demais alternativas não correspondem ao fato descrito."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um estrangeiro, em outro país, mata um brasileiro e depois ingressa no Brasil. Quanto à aplicação da lei brasileira, é correto afirmar:", "alternativas": ["A) É caso de extraterritorialidade incondicionada, pois a vítima é brasileira.", "B) Aplica-se a lei brasileira se, além das condições do §2º, a extradição não foi pedida ou foi negada e houve requisição do Ministro da Justiça.", "C) Não se aplica a lei brasileira, por ser o agente estrangeiro.", "D) Aplica-se a lei brasileira apenas se o agente for domiciliado no Brasil.", "E) Basta a entrada do agente no território nacional."], "gabarito": "B", "comentario": "É a hipercondicionada do art. 7º, §3º. A está errada porque há condições. C ignora a personalidade passiva. D confunde com o domicílio do genocídio. E omite as demais condições."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Com relação ao lugar do crime e à sua teoria, assinale a alternativa correta.", "alternativas": ["A) Adotou-se a teoria da atividade, considerando-se lugar apenas o da conduta.", "B) Adotou-se a teoria do resultado, considerando-se lugar apenas o da consumação.", "C) Adotou-se a teoria da ubiquidade, abrangendo o lugar da conduta e o do resultado, inclusive o do resultado que deveria ocorrer.", "D) Adotou-se a teoria da ubiquidade para o tempo e da atividade para o lugar.", "E) A teoria do art. 6º define a competência de comarca no processo penal."], "gabarito": "C", "comentario": "O art. 6º adota a ubiquidade. A e B descrevem outras teorias. D inverte a LUTA (Lugar = Ubiquidade, Tempo = Atividade). E é errada: a competência interna é regida pelo CPP."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "É hipótese de extraterritorialidade incondicionada da lei penal brasileira o crime:", "alternativas": ["A) praticado por brasileiro no exterior.", "B) que o Brasil, por tratado, se obrigou a reprimir.", "C) contra a administração pública, praticado por quem está a seu serviço.", "D) praticado por estrangeiro contra brasileiro no exterior.", "E) praticado em aeronave privada brasileira em território estrangeiro."], "gabarito": "C", "comentario": "C é o art. 7º, I, 'c'. A, B e E são do inciso II (condicionada). D é a hipercondicionada do §3º."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o território para fins penais, é correto afirmar:", "alternativas": ["A) O mar territorial tem 200 milhas marítimas.", "B) As aeronaves públicas brasileiras são extensão do território nacional somente quando em espaço aéreo brasileiro.", "C) As embaixadas do Brasil no exterior são território nacional.", "D) O espaço aéreo integra o território, adotando-se a soberania absoluta sobre a coluna atmosférica.", "E) O alto-mar é território de todos os Estados."], "gabarito": "D", "comentario": "D reflete a teoria da soberania absoluta sobre o espaço aéreo. O mar territorial tem 12 milhas (A). Aeronaves públicas são território onde quer que estejam (B). Embaixadas não são território (C). O alto-mar não pertence a Estado algum (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Cumprida pelo condenado, no estrangeiro, pena privativa de liberdade pelo mesmo crime pelo qual é condenado no Brasil também a pena privativa de liberdade, a pena cumprida no exterior:", "alternativas": ["A) é desconsiderada, por força da soberania.", "B) apenas atenua a pena imposta no Brasil.", "C) é computada na pena imposta no Brasil.", "D) impede a execução da pena no Brasil.", "E) depende de homologação pelo STF para ser abatida."], "gabarito": "C", "comentario": "Penas idênticas (ambas privativas de liberdade): a pena cumprida fora é computada (art. 8º). A atenuação ocorre quando as penas são diversas. Não há impedimento da execução nem exigência de homologação pelo STF para abater."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O Código Penal brasileiro adota, quanto à aplicação da lei penal no espaço, o princípio da territorialidade absoluta, de modo que toda infração praticada em território nacional se submete à lei brasileira, sem exceção.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 5º ressalva convenções, tratados e regras de direito internacional. A territorialidade é temperada (ou mitigada), e daí decorre a intraterritorialidade, como na imunidade diplomática."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um marinheiro estrangeiro agride um colega a bordo de um navio mercante brasileiro que navega em alto-mar. Nessa situação, aplica-se a lei penal brasileira pelo princípio da territorialidade, pois a embarcação é considerada extensão do território nacional.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Embarcações brasileiras mercantes ou privadas são extensão do território quando em alto-mar (art. 5º, §1º). Não é extraterritorialidade, e a nacionalidade do agressor é irrelevante."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Crime cometido no interior da embaixada de país estrangeiro situada em Brasília ocorre em território daquele país, motivo pelo qual não se aplica a lei brasileira.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A embaixada não é extensão do território do Estado representado. O crime ocorre em território brasileiro e, em princípio, sujeita-se à lei brasileira, salvo imunidade do autor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um crime de homicídio tentado, com conduta praticada na Espanha e resultado que deveria ter ocorrido no Brasil, é considerado praticado no Brasil, segundo a teoria da ubiquidade adotada pelo CP para o lugar do crime.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 6º considera lugar do crime também onde deveria produzir-se o resultado. Por isso o Brasil é lugar do crime, e a tentativa se submete à lei brasileira."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime contra a vida do Vice-Presidente da República, cometido no exterior por estrangeiro, sujeita-se incondicionalmente à lei brasileira, nos termos do art. 7º, I, do CP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A alínea 'a' do art. 7º, I, alcança apenas os crimes contra a vida ou a liberdade do Presidente da República. O Vice-Presidente não está no rol."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um servidor de consulado brasileiro no exterior comete peculato contra a administração pública brasileira e é condenado e punido no país estrangeiro. Ainda assim, poderá ser processado no Brasil, e a pena cumprida lá será computada ou atenuará a pena aqui imposta.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Crime contra a administração pública por quem está a seu serviço cai na extraterritorialidade incondicionada (art. 7º, I, 'c'). O §1º permite a punição mesmo após condenação no exterior, e o art. 8º evita o bis in idem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Brasileiro que pratica homicídio no exterior e é absolvido lá pelo mesmo fato poderá ser processado no Brasil, pois a extraterritorialidade, nesse caso, é incondicionada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Crime praticado por brasileiro no exterior é hipótese de extraterritorialidade condicionada (art. 7º, II, 'b'). Entre as condições do §2º está não ter sido o agente absolvido no estrangeiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Estrangeiro que pratica crime contra brasileiro fora do Brasil só poderá ser submetido à lei brasileira se, além das condições do §2º do art. 7º, houver requisição do Ministro da Justiça e a extradição não tiver sido pedida ou tiver sido negada.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a extraterritorialidade hipercondicionada (art. 7º, §3º), fundada na personalidade passiva, com as duas condições adicionais mencionadas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o fato praticado por brasileiro no exterior já estiver prescrito segundo a lei do país onde ocorreu, mas não segundo a lei brasileira, ainda assim a lei brasileira poderá ser aplicada, por ser mais rigorosa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A condição do art. 7º, §2º, 'e', manda aferir a extinção da punibilidade pela lei mais favorável. Prescrito o fato pela lei do local, a lei brasileira não se aplica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um estrangeiro domiciliado no Brasil, que pratica genocídio no exterior contra vítimas estrangeiras, sujeita-se à lei penal brasileira.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 7º, I, 'd', alcança o genocídio quando o agente for brasileiro ou domiciliado no Brasil, aplicando-se o princípio do domicílio. É extraterritorialidade incondicionada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Contravenção penal praticada por brasileiro no exterior sujeita-se à lei brasileira, desde que preenchidas as condições do art. 7º, §2º, do CP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Lei das Contravenções Penais (art. 2º) só aplica a lei brasileira à contravenção praticada no território nacional. A extraterritorialidade do art. 7º alcança apenas crimes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em crime cometido a bordo de aeronave privada brasileira parada em aeroporto estrangeiro, a lei penal brasileira poderá ser aplicada, pelo princípio da bandeira, se o fato não for julgado no país em que ocorreu.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A aeronave privada brasileira em solo estrangeiro não é território por extensão. A lei brasileira alcança o fato por extraterritorialidade condicionada (art. 7º, II, 'c'), se não houver julgamento lá."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Uma aeronave pública estrangeira, pousada em aeroporto brasileiro, é considerada território brasileiro, aplicando-se sempre a lei penal brasileira aos crimes praticados a bordo.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 5º, §2º, refere-se às aeronaves estrangeiras de propriedade privada. As públicas são extensão do território do Estado de origem, o que afasta a lei brasileira em regra."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em um crime plurilocal, com conduta e resultado ocorridos em comarcas diferentes dentro do Brasil, não há dúvida quanto à aplicação da lei brasileira, restando apenas a definição da competência territorial, matéria de processo penal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "No crime plurilocal tudo ocorre no Brasil, então a aplicação da lei brasileira é indiscutível. A questão é apenas de competência territorial (processo penal). A ubiquidade do art. 6º resolve os crimes à distância, entre países."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a aplicação da lei penal no espaço, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O Código Penal adota a territorialidade absoluta, sem qualquer ressalva a tratados.",
+        "B) As embarcações brasileiras privadas são extensão do território nacional onde quer que se encontrem.",
+        "C) O crime de genocídio praticado por agente domiciliado no Brasil, ainda que no exterior, sujeita-se à lei brasileira.",
+        "D) A embaixada estrangeira em território brasileiro é considerada território do país que representa.",
+        "E) A lei brasileira nunca se aplica aos crimes praticados a bordo de aeronaves estrangeiras privadas."
+      ],
+      "gabarito": "C",
+      "comentario": "C é o art. 7º, I, 'd'. A está errada porque o art. 5º ressalva tratados (territorialidade temperada). B é falsa: as privadas só são extensão em alto-mar. D é falsa: embaixada não é extensão. E é falsa: o art. 5º, §2º, aplica a lei brasileira a aeronaves privadas estrangeiras em pouso ou voo no espaço aéreo brasileiro."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um brasileiro pratica crime no exterior e retorna ao Brasil. Para que seja punido pela lei brasileira, é condição prevista no art. 7º, §2º, do CP:",
+      "alternativas": [
+        "A) ter havido requisição do Ministro da Justiça.",
+        "B) ter sido o fato punível também no país em que foi praticado.",
+        "C) ter sido negada a extradição pelo país de origem do crime.",
+        "D) ter sido o agente absolvido no estrangeiro.",
+        "E) ser o crime de natureza contravencional."
+      ],
+      "gabarito": "B",
+      "comentario": "A dupla tipicidade é a condição do §2º, 'b'. A requisição do Ministro da Justiça e a extradição negada são exigências do §3º (hipercondicionada). A absolvição no exterior impede a aplicação (§2º, 'd'). Contravenção não tem extraterritorialidade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um navio mercante brasileiro está atracado em porto de país estrangeiro, onde um tripulante é agredido por outro. A lei brasileira poderá ser aplicada com fundamento no princípio da:",
+      "alternativas": [
+        "A) defesa, por proteção de bem jurídico nacional.",
+        "B) territorialidade, pois o navio é extensão do território.",
+        "C) justiça universal, por ser crime reprimido por tratado.",
+        "D) bandeira ou representação, se o crime não for julgado no país estrangeiro.",
+        "E) personalidade passiva, pois a vítima é brasileira."
+      ],
+      "gabarito": "D",
+      "comentario": "Navio privado brasileiro em porto estrangeiro não é território por extensão (só em alto-mar). Aplica-se o art. 7º, II, 'c' (bandeira), se o fato não for julgado no local. As demais alternativas não correspondem ao fato descrito."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um estrangeiro, em outro país, mata um brasileiro e depois ingressa no Brasil. Quanto à aplicação da lei brasileira, é correto afirmar:",
+      "alternativas": [
+        "A) É caso de extraterritorialidade incondicionada, pois a vítima é brasileira.",
+        "B) Aplica-se a lei brasileira se, além das condições do §2º, a extradição não foi pedida ou foi negada e houve requisição do Ministro da Justiça.",
+        "C) Não se aplica a lei brasileira, por ser o agente estrangeiro.",
+        "D) Aplica-se a lei brasileira apenas se o agente for domiciliado no Brasil.",
+        "E) Basta a entrada do agente no território nacional."
+      ],
+      "gabarito": "B",
+      "comentario": "É a hipercondicionada do art. 7º, §3º. A está errada porque há condições. C ignora a personalidade passiva. D confunde com o domicílio do genocídio. E omite as demais condições."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Com relação ao lugar do crime e à sua teoria, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Adotou-se a teoria da atividade, considerando-se lugar apenas o da conduta.",
+        "B) Adotou-se a teoria do resultado, considerando-se lugar apenas o da consumação.",
+        "C) Adotou-se a teoria da ubiquidade, abrangendo o lugar da conduta e o do resultado, inclusive o do resultado que deveria ocorrer.",
+        "D) Adotou-se a teoria da ubiquidade para o tempo e da atividade para o lugar.",
+        "E) A teoria do art. 6º define a competência de comarca no processo penal."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 6º adota a ubiquidade. A e B descrevem outras teorias. D inverte a LUTA (Lugar = Ubiquidade, Tempo = Atividade). E é errada: a competência interna é regida pelo CPP."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "É hipótese de extraterritorialidade incondicionada da lei penal brasileira o crime:",
+      "alternativas": [
+        "A) praticado por brasileiro no exterior.",
+        "B) que o Brasil, por tratado, se obrigou a reprimir.",
+        "C) contra a administração pública, praticado por quem está a seu serviço.",
+        "D) praticado por estrangeiro contra brasileiro no exterior.",
+        "E) praticado em aeronave privada brasileira em território estrangeiro."
+      ],
+      "gabarito": "C",
+      "comentario": "C é o art. 7º, I, 'c'. A, B e E são do inciso II (condicionada). D é a hipercondicionada do §3º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o território para fins penais, é correto afirmar:",
+      "alternativas": [
+        "A) O mar territorial tem 200 milhas marítimas.",
+        "B) As aeronaves públicas brasileiras são extensão do território nacional somente quando em espaço aéreo brasileiro.",
+        "C) As embaixadas do Brasil no exterior são território nacional.",
+        "D) O espaço aéreo integra o território, adotando-se a soberania absoluta sobre a coluna atmosférica.",
+        "E) O alto-mar é território de todos os Estados."
+      ],
+      "gabarito": "D",
+      "comentario": "D reflete a teoria da soberania absoluta sobre o espaço aéreo. O mar territorial tem 12 milhas (A). Aeronaves públicas são território onde quer que estejam (B). Embaixadas não são território (C). O alto-mar não pertence a Estado algum (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Cumprida pelo condenado, no estrangeiro, pena privativa de liberdade pelo mesmo crime pelo qual é condenado no Brasil também a pena privativa de liberdade, a pena cumprida no exterior:",
+      "alternativas": [
+        "A) é desconsiderada, por força da soberania.",
+        "B) apenas atenua a pena imposta no Brasil.",
+        "C) é computada na pena imposta no Brasil.",
+        "D) impede a execução da pena no Brasil.",
+        "E) depende de homologação pelo STF para ser abatida."
+      ],
+      "gabarito": "C",
+      "comentario": "Penas idênticas (ambas privativas de liberdade): a pena cumprida fora é computada (art. 8º). A atenuação ocorre quando as penas são diversas. Não há impedimento da execução nem exigência de homologação pelo STF para abater."
+    }
   ],
   "ofic": [
     {

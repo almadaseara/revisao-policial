@@ -98,7 +98,11 @@
       ],
       "exemplo": "José cumpre pena pelo crime X e foi condenado também a indenizar a vítima. Lei nova descriminaliza X. José é solto e a condenação não gera reincidência, mas a obrigação de indenizar continua.",
       "juris": [
-        {"t": "STF, Súmula 611: transitada em julgado a sentença condenatória, compete ao juízo das execuções a aplicação de lei mais benigna.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"}
+        {
+          "t": "STF, Súmula 611: transitada em julgado a sentença condenatória, compete ao juízo das execuções a aplicação de lei mais benigna.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
       ],
       "atencao": "Pegadinha frequente: dizer que a abolitio apaga os efeitos penais e civis. Os civis ficam. Outra: tratar como abolitio a mera mudança de artigo (continuidade típico-normativa)."
     },
@@ -120,7 +124,11 @@
       ],
       "exemplo": "Renato (condenado com trânsito), Bruno (condenado, com recurso pendente) e Diego (em instrução) respondem por roubo majorado por arma branca. Lei nova retira essa majorante. A lei alcança os três; para Renato, aplica-a o juízo da execução.",
       "juris": [
-        {"t": "STF, Súmula 611: transitada em julgado a sentença condenatória, compete ao juízo das execuções a aplicação de lei mais benigna.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"}
+        {
+          "t": "STF, Súmula 611: transitada em julgado a sentença condenatória, compete ao juízo das execuções a aplicação de lei mais benigna.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
       ],
       "atencao": "Item que diz que a lei benéfica não alcança quem já está na fase de execução está errado: o parágrafo único do art. 2º diz expressamente o contrário."
     },
@@ -140,7 +148,11 @@
       ],
       "exemplo": "Condenado por tráfico na vigência da Lei 6.368/76 pede a pena mínima antiga somada ao redutor do art. 33, §4º, da Lei 11.343/06. Não pode: o juiz aplica uma das duas leis por inteiro, a que for mais favorável no resultado.",
       "juris": [
-        {"t": "STJ, Súmula 501: é cabível a aplicação retroativa da Lei 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da Lei 6.368/1976, sendo vedada a combinação de leis.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+        {
+          "t": "STJ, Súmula 501: é cabível a aplicação retroativa da Lei 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da Lei 6.368/1976, sendo vedada a combinação de leis.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
       ],
       "atencao": "Item que afirma que o ordenamento admite a combinação de leis sempre que beneficiar o réu está errado segundo a jurisprudência dominante."
     },
@@ -196,120 +208,878 @@
       ],
       "exemplo": "Vítima sequestrada em outubro; em novembro entra em vigor lei que aumenta a pena da extorsão mediante sequestro; a vítima é libertada em dezembro. Aplica-se a lei nova, mais grave.",
       "juris": [
-        {"t": "STF, Súmula 711: a lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.", "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30", "status": "vigente"}
+        {
+          "t": "STF, Súmula 711: a lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+          "fonte": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30",
+          "status": "vigente"
+        }
       ],
       "atencao": "Se a lei mais grave entrar em vigor depois de cessada a permanência (vítima já libertada), ela não se aplica. O marco é o fim da permanência, não o início."
+    },
+    {
+      "titulo": "K. Lei no tempo: exemplos de cada situação",
+      "texto": [
+        "Como regra, aplica-se a lei vigente à época do fato (tempus regit actum). A exceção é a retroatividade da lei mais benéfica, que vale para fatos passados, mesmo com sentença transitada em julgado."
+      ],
+      "itens": [
+        "Abolitio criminis: lei revoga o crime e cessam os efeitos penais.",
+        "Novatio legis in mellius: lei nova reduz a pena e se aplica ao caso anterior.",
+        "Ultratividade: lei excepcional ou temporária continua valendo para fatos ocorridos durante sua vigência (CP, art. 3º).",
+        "Combinação de leis: o juiz não pode aplicar parte de uma lei e parte de outra (STF)."
+      ],
+      "exemplo": "Lei que reduz a pena de furto aplica-se a fatos anteriores, inclusive a condenados.",
+      "atencao": "Não confunda retroatividade (lei nova para fato antigo) com ultratividade (lei antiga para fato na sua vigência)."
     }
   ],
   "mnem": [
-    {"sigla": "LUTA", "significado": "Lugar = Ubiquidade (art. 6º); Tempo = Atividade (art. 4º)."}
+    {
+      "sigla": "LUTA",
+      "significado": "Lugar = Ubiquidade (art. 6º); Tempo = Atividade (art. 4º)."
+    }
   ],
   "quadros": [
-    {"titulo": "Classificação das normas penais", "cor": "azul", "linhas": ["Incriminadora: tipifica conduta e comina pena (art. 121)", "Não incriminadora permissiva: autoriza a conduta, afasta a [[ilicitude]] (art. 23)", "Não incriminadora explicativa: esclarece conceito (art. 327, [[funcionário público]])", "Nem toda norma penal é incriminadora"], "caiEmProva": "A banca pergunta se o art. 327 é incriminador: é explicativo (complementar)."},
-    {"titulo": "Lei nova x fato anterior", "cor": "vermelho", "linhas": ["Novatio legis incriminadora: [[não retroage]]", "Lex gravior (in pejus): não retroage; lei antiga fica ultra-ativa", "Abolitio criminis: retroage, extingue a punibilidade", "Lex mitior (in mellius): retroage, até após o [[trânsito em julgado]]", "Lei temporária/excepcional: ultra-ativa, ainda que gravosa"], "caiEmProva": "Saber qual das cinco situações o caso descreve resolve a maioria das questões."},
-    {"titulo": "Abolitio criminis: o que cessa e o que fica", "cor": "verde", "linhas": ["Cessa: execução da pena", "Cessa: efeitos penais (reincidência, maus antecedentes)", "Fica: efeitos [[extrapenais]] (reparação do dano)", "Natureza: causa extintiva da punibilidade (art. 107, III)", "Não confundir com continuidade [[típico-normativa]]"], "caiEmProva": "Item que diz que a abolitio apaga os efeitos civis está errado."},
-    {"titulo": "Quem aplica a lei mais benéfica", "cor": "roxo", "linhas": ["Processo em curso: juízo ou tribunal onde tramita", "Após o trânsito: [[juízo da execução]] (Súm. 611 STF)", "Se exigir reexame de provas: [[revisão criminal]] (doutrina)", "Mero cálculo aritmético: o juízo da execução resolve"], "caiEmProva": "Súmula 611 do STF aparece em caso de réu já condenado definitivamente."},
-    {"titulo": "Combinação de leis", "cor": "laranja", "linhas": ["Ponderação unitária/global: aplica uma lei inteira ([[prevalece]])", "Ponderação diferenciada: combina partes boas", "Combinação gera a [[lex tertia]]", "STJ, Súmula 501: vedada a combinação (Lei de Drogas)"], "caiEmProva": "A afirmação de que é possível combinar leis sempre que beneficiar o réu é errada."},
-    {"titulo": "Temporária x excepcional", "cor": "azul", "linhas": ["Temporária: vigência com [[data certa]]", "Excepcional: vigência enquanto durar a [[situação anormal]]", "Ambas: ultra-ativas (art. 3º)", "Ultra-atividade vale mesmo se gravosa", "Lei posterior que descriminaliza expressamente: retroage"], "caiEmProva": "Lei que vale de 01/02 a 30/11: temporária. Lei que vale enquanto durar a crise hídrica: excepcional."},
-    {"titulo": "Extra-atividade da lei penal", "cor": "verde", "linhas": ["Extra-atividade = retroatividade + ultra-atividade", "Retroatividade: alcança fato [[anterior]] à vigência", "Ultra-atividade: aplica-se [[depois de revogada]]", "Lei intermediária benéfica: tem as duas", "Regra: só em benefício do réu (exceção: art. 3º)"], "caiEmProva": "Questões de nomenclatura pedem para identificar retroatividade ou ultra-atividade no caso."},
-    {"titulo": "Crime permanente e continuado no tempo", "cor": "vermelho", "linhas": ["Permanente: lei vigente ao [[fim da permanência]]", "Continuado: lei vigente no [[último ato]]", "Vale mesmo que a lei nova seja mais grave", "Súm. 711 STF: não é retroatividade", "Lei nova após a libertação da vítima: não se aplica"], "caiEmProva": "Sequestro e extorsão mediante sequestro com lei nova no meio do cativeiro."},
-    {"titulo": "Revogação de leis", "cor": "roxo", "linhas": ["Ab-rogação: revogação [[total]]", "Derrogação: revogação [[parcial]]", "Expressa: lei nova declara (ex.: art. 75 da Lei 11.343/06)", "Tácita: incompatibilidade com a lei anterior", "Vacatio legis: lei ainda não vigora"], "caiEmProva": "Pode aparecer como conceito puro ou junto da anterioridade (vacatio legis)."}
+    {
+      "titulo": "Classificação das normas penais",
+      "cor": "azul",
+      "linhas": [
+        "Incriminadora: tipifica conduta e comina pena (art. 121)",
+        "Não incriminadora permissiva: autoriza a conduta, afasta a [[ilicitude]] (art. 23)",
+        "Não incriminadora explicativa: esclarece conceito (art. 327, [[funcionário público]])",
+        "Nem toda norma penal é incriminadora"
+      ],
+      "caiEmProva": "A banca pergunta se o art. 327 é incriminador: é explicativo (complementar)."
+    },
+    {
+      "titulo": "Lei nova x fato anterior",
+      "cor": "vermelho",
+      "linhas": [
+        "Novatio legis incriminadora: [[não retroage]]",
+        "Lex gravior (in pejus): não retroage; lei antiga fica ultra-ativa",
+        "Abolitio criminis: retroage, extingue a punibilidade",
+        "Lex mitior (in mellius): retroage, até após o [[trânsito em julgado]]",
+        "Lei temporária/excepcional: ultra-ativa, ainda que gravosa"
+      ],
+      "caiEmProva": "Saber qual das cinco situações o caso descreve resolve a maioria das questões."
+    },
+    {
+      "titulo": "Abolitio criminis: o que cessa e o que fica",
+      "cor": "verde",
+      "linhas": [
+        "Cessa: execução da pena",
+        "Cessa: efeitos penais (reincidência, maus antecedentes)",
+        "Fica: efeitos [[extrapenais]] (reparação do dano)",
+        "Natureza: causa extintiva da punibilidade (art. 107, III)",
+        "Não confundir com continuidade [[típico-normativa]]"
+      ],
+      "caiEmProva": "Item que diz que a abolitio apaga os efeitos civis está errado."
+    },
+    {
+      "titulo": "Quem aplica a lei mais benéfica",
+      "cor": "roxo",
+      "linhas": [
+        "Processo em curso: juízo ou tribunal onde tramita",
+        "Após o trânsito: [[juízo da execução]] (Súm. 611 STF)",
+        "Se exigir reexame de provas: [[revisão criminal]] (doutrina)",
+        "Mero cálculo aritmético: o juízo da execução resolve"
+      ],
+      "caiEmProva": "Súmula 611 do STF aparece em caso de réu já condenado definitivamente."
+    },
+    {
+      "titulo": "Combinação de leis",
+      "cor": "laranja",
+      "linhas": [
+        "Ponderação unitária/global: aplica uma lei inteira ([[prevalece]])",
+        "Ponderação diferenciada: combina partes boas",
+        "Combinação gera a [[lex tertia]]",
+        "STJ, Súmula 501: vedada a combinação (Lei de Drogas)"
+      ],
+      "caiEmProva": "A afirmação de que é possível combinar leis sempre que beneficiar o réu é errada."
+    },
+    {
+      "titulo": "Temporária x excepcional",
+      "cor": "azul",
+      "linhas": [
+        "Temporária: vigência com [[data certa]]",
+        "Excepcional: vigência enquanto durar a [[situação anormal]]",
+        "Ambas: ultra-ativas (art. 3º)",
+        "Ultra-atividade vale mesmo se gravosa",
+        "Lei posterior que descriminaliza expressamente: retroage"
+      ],
+      "caiEmProva": "Lei que vale de 01/02 a 30/11: temporária. Lei que vale enquanto durar a crise hídrica: excepcional."
+    },
+    {
+      "titulo": "Extra-atividade da lei penal",
+      "cor": "verde",
+      "linhas": [
+        "Extra-atividade = retroatividade + ultra-atividade",
+        "Retroatividade: alcança fato [[anterior]] à vigência",
+        "Ultra-atividade: aplica-se [[depois de revogada]]",
+        "Lei intermediária benéfica: tem as duas",
+        "Regra: só em benefício do réu (exceção: art. 3º)"
+      ],
+      "caiEmProva": "Questões de nomenclatura pedem para identificar retroatividade ou ultra-atividade no caso."
+    },
+    {
+      "titulo": "Crime permanente e continuado no tempo",
+      "cor": "vermelho",
+      "linhas": [
+        "Permanente: lei vigente ao [[fim da permanência]]",
+        "Continuado: lei vigente no [[último ato]]",
+        "Vale mesmo que a lei nova seja mais grave",
+        "Súm. 711 STF: não é retroatividade",
+        "Lei nova após a libertação da vítima: não se aplica"
+      ],
+      "caiEmProva": "Sequestro e extorsão mediante sequestro com lei nova no meio do cativeiro."
+    },
+    {
+      "titulo": "Revogação de leis",
+      "cor": "roxo",
+      "linhas": [
+        "Ab-rogação: revogação [[total]]",
+        "Derrogação: revogação [[parcial]]",
+        "Expressa: lei nova declara (ex.: art. 75 da Lei 11.343/06)",
+        "Tácita: incompatibilidade com a lei anterior",
+        "Vacatio legis: lei ainda não vigora"
+      ],
+      "caiEmProva": "Pode aparecer como conceito puro ou junto da anterioridade (vacatio legis)."
+    }
   ],
   "prova": [
-    {"ponto": "Retroatividade da lei benéfica após o trânsito em julgado", "banca": "Ambas", "como": "Afirmam que a lex mitior não alcança sentença transitada ou réu em execução. Errado: art. 2º, parágrafo único, e Súmula 611 do STF."},
-    {"ponto": "Efeitos da abolitio criminis", "banca": "Ambas", "como": "Trocam efeitos penais por civis. Abolitio apaga execução e efeitos penais (inclusive reincidência), mas não o dever de indenizar."},
-    {"ponto": "Súmula 711 do STF", "banca": "Ambas", "como": "Caso de sequestro ou de guarda de droga com lei mais grave no curso da permanência. Aplica-se a lei nova; a pegadinha é chamar isso de retroatividade."},
-    {"ponto": "Leis temporárias e excepcionais", "banca": "Ambas", "como": "Dizem que, findo o prazo, o fato deixa de ser punível. Errado: são ultra-ativas, mesmo gravosas (art. 3º)."},
-    {"ponto": "Combinação de leis (lex tertia)", "banca": "Cebraspe", "como": "Item afirma que o ordenamento admite combinar leis sempre que favorecer o réu. Errado: prevalece a ponderação unitária (Súmula 501 do STJ)."},
-    {"ponto": "Continuidade típico-normativa", "banca": "Ambas", "como": "Atentado violento ao pudor incorporado ao estupro pela Lei 12.015/2009 apresentado como abolitio. Não é: a conduta continua crime."},
-    {"ponto": "Lex gravior e ultra-atividade da lei anterior", "banca": "AOCP", "como": "Pedem o nome do fenômeno quando a lei nova aumenta a pena: irretroatividade da lei nova e ultra-atividade da lei anterior mais benéfica."},
-    {"ponto": "Lei intermediária", "banca": "Cebraspe", "como": "Item nega a aplicação da lei intermediária mais favorável. Errado: ela retroage e é ultra-ativa."},
-    {"ponto": "Classificação das normas penais", "banca": "AOCP", "como": "Perguntam a natureza do art. 23 (permissiva) ou do art. 327 (explicativa). Erro comum: achar que toda norma penal é incriminadora."},
-    {"ponto": "Legalidade: reserva legal e anterioridade", "banca": "Ambas", "como": "Medida provisória ou decreto criando crime, ou lei em vacatio legis aplicada ao fato. Crime só por lei em sentido estrito e vigente."},
-    {"ponto": "Legalidade alcança medida de segurança e contravenção", "banca": "Cebraspe", "como": "Item diz que o art. 1º só vale para crime e pena. Errado por interpretação teleológica."},
-    {"ponto": "Juízo competente para aplicar lei benéfica", "banca": "AOCP", "como": "Alternativas misturam juízo da condenação, tribunal e juízo da execução. Após o trânsito, juízo da execução."},
-    {"ponto": "Lei que só piora a progressão de regime", "banca": "Cebraspe", "como": "Perguntam se retroage por se tratar de execução. Não: qualquer prejuízo torna a lei in pejus."},
-    {"ponto": "Abolitio e reincidência", "banca": "Ambas", "como": "Afirmam que a reincidência permanece como efeito secundário. Errado: é efeito penal e desaparece."}
+    {
+      "ponto": "Retroatividade da lei benéfica após o trânsito em julgado",
+      "banca": "Ambas",
+      "como": "Afirmam que a lex mitior não alcança sentença transitada ou réu em execução. Errado: art. 2º, parágrafo único, e Súmula 611 do STF."
+    },
+    {
+      "ponto": "Efeitos da abolitio criminis",
+      "banca": "Ambas",
+      "como": "Trocam efeitos penais por civis. Abolitio apaga execução e efeitos penais (inclusive reincidência), mas não o dever de indenizar."
+    },
+    {
+      "ponto": "Súmula 711 do STF",
+      "banca": "Ambas",
+      "como": "Caso de sequestro ou de guarda de droga com lei mais grave no curso da permanência. Aplica-se a lei nova; a pegadinha é chamar isso de retroatividade."
+    },
+    {
+      "ponto": "Leis temporárias e excepcionais",
+      "banca": "Ambas",
+      "como": "Dizem que, findo o prazo, o fato deixa de ser punível. Errado: são ultra-ativas, mesmo gravosas (art. 3º)."
+    },
+    {
+      "ponto": "Combinação de leis (lex tertia)",
+      "banca": "Cebraspe",
+      "como": "Item afirma que o ordenamento admite combinar leis sempre que favorecer o réu. Errado: prevalece a ponderação unitária (Súmula 501 do STJ)."
+    },
+    {
+      "ponto": "Continuidade típico-normativa",
+      "banca": "Ambas",
+      "como": "Atentado violento ao pudor incorporado ao estupro pela Lei 12.015/2009 apresentado como abolitio. Não é: a conduta continua crime."
+    },
+    {
+      "ponto": "Lex gravior e ultra-atividade da lei anterior",
+      "banca": "AOCP",
+      "como": "Pedem o nome do fenômeno quando a lei nova aumenta a pena: irretroatividade da lei nova e ultra-atividade da lei anterior mais benéfica."
+    },
+    {
+      "ponto": "Lei intermediária",
+      "banca": "Cebraspe",
+      "como": "Item nega a aplicação da lei intermediária mais favorável. Errado: ela retroage e é ultra-ativa."
+    },
+    {
+      "ponto": "Classificação das normas penais",
+      "banca": "AOCP",
+      "como": "Perguntam a natureza do art. 23 (permissiva) ou do art. 327 (explicativa). Erro comum: achar que toda norma penal é incriminadora."
+    },
+    {
+      "ponto": "Legalidade: reserva legal e anterioridade",
+      "banca": "Ambas",
+      "como": "Medida provisória ou decreto criando crime, ou lei em vacatio legis aplicada ao fato. Crime só por lei em sentido estrito e vigente."
+    },
+    {
+      "ponto": "Legalidade alcança medida de segurança e contravenção",
+      "banca": "Cebraspe",
+      "como": "Item diz que o art. 1º só vale para crime e pena. Errado por interpretação teleológica."
+    },
+    {
+      "ponto": "Juízo competente para aplicar lei benéfica",
+      "banca": "AOCP",
+      "como": "Alternativas misturam juízo da condenação, tribunal e juízo da execução. Após o trânsito, juízo da execução."
+    },
+    {
+      "ponto": "Lei que só piora a progressão de regime",
+      "banca": "Cebraspe",
+      "como": "Perguntam se retroage por se tratar de execução. Não: qualquer prejuízo torna a lei in pejus."
+    },
+    {
+      "ponto": "Abolitio e reincidência",
+      "banca": "Ambas",
+      "como": "Afirmam que a reincidência permanece como efeito secundário. Errado: é efeito penal e desaparece."
+    }
   ],
   "flash": [
-    {"f": "Lei nova reduz a pena de um crime; o réu já cumpre pena com trânsito em julgado. Aplica-se? Quem aplica?", "v": "Aplica-se (art. 2º, parágrafo único). Quem aplica é o juízo da execução (Súmula 611 do STF)."},
-    {"f": "Abolitio criminis apaga a obrigação de indenizar a vítima?", "v": "Não. Cessam a execução e os efeitos penais; os efeitos extrapenais permanecem."},
-    {"f": "Abolitio criminis × continuidade típico-normativa.", "v": "Abolitio: o fato deixa de ser crime. Continuidade: o artigo é revogado, mas a conduta passa a outro tipo; continua crime."},
-    {"f": "Atentado violento ao pudor após a Lei 12.015/2009: abolitio?", "v": "Não. Houve continuidade típico-normativa: a conduta foi incorporada ao estupro (art. 213)."},
-    {"f": "CP, art. 2º: ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a ____ e os efeitos ____ da sentença condenatória.", "v": "execução · penais"},
-    {"f": "Natureza jurídica da abolitio criminis.", "v": "Causa de extinção da punibilidade (art. 107, III, do CP)."},
-    {"f": "Lex gravior × novatio legis incriminadora.", "v": "Gravior: o fato já era crime e a lei piora a situação. Incriminadora: torna crime o que era atípico. Nenhuma retroage."},
-    {"f": "Lei nova só endurece a progressão de regime. Retroage?", "v": "Não. Qualquer prejuízo ao réu caracteriza novatio legis in pejus."},
-    {"f": "Fato sob a Lei A (branda); sentença sob a Lei B (grave). Qual se aplica e que fenômeno ocorre?", "v": "Lei A, por ultra-atividade da lei anterior mais benéfica."},
-    {"f": "Ponderação unitária × diferenciada.", "v": "Unitária: aplica uma lei inteira (prevalece). Diferenciada: combina as partes benéficas de cada lei."},
-    {"f": "Súmula 501 do STJ, em uma linha.", "v": "Lei 11.343/06 retroage se, na íntegra, for mais favorável que a Lei 6.368/76; vedada a combinação de leis."},
-    {"f": "Por que a combinação de leis é vedada?", "v": "O juiz criaria uma terceira lei (lex tertia), violando a separação de Poderes e a reserva legal."},
-    {"f": "Leis A (fato), B (benéfica) e C (grave) se sucedem antes da sentença. Qual se aplica?", "v": "A Lei B, intermediária: retroativa e ultra-ativa."},
-    {"f": "Lei temporária × lei excepcional.", "v": "Temporária: prazo certo no calendário. Excepcional: dura enquanto persistir a situação anormal."},
-    {"f": "Lei temporária perde a vigência pelo decurso do prazo. Quem praticou o fato durante ela fica impune?", "v": "Não. A lei é ultra-ativa (art. 3º), mesmo sendo mais gravosa."},
-    {"f": "Lei temporária expira e, depois, lei nova descriminaliza expressamente a conduta. Efeito?", "v": "Há abolitio criminis, que retroage e beneficia quem praticou o fato na vigência da lei temporária."},
-    {"f": "Sequestro começa sob lei branda e termina sob lei mais grave. Qual se aplica?", "v": "A mais grave, vigente antes de cessar a permanência (Súmula 711 do STF)."},
-    {"f": "Crime continuado: qual lei rege a série?", "v": "A vigente ao tempo do último ato, ainda que mais grave (Súmula 711 do STF)."},
-    {"f": "Aplicar a lei grave ao crime permanente em curso é retroatividade?", "v": "Não. A lei já vigorava enquanto o crime ainda era praticado."},
-    {"f": "Lei mais grave entra em vigor um dia depois da libertação da vítima de sequestro. Aplica-se?", "v": "Não. A permanência já havia cessado; seria retroatividade in pejus."},
-    {"f": "Legalidade se divide em quais princípios?", "v": "Reserva legal (só lei em sentido estrito) e anterioridade (lei vigente na data do fato)."},
-    {"f": "O art. 1º do CP vale para medidas de segurança e contravenções?", "v": "Sim, por interpretação teleológica: nenhuma infração e nenhuma sanção penal sem lei anterior."},
-    {"f": "Fato praticado durante a vacatio legis de lei incriminadora. É crime?", "v": "Não. Na vacatio a lei ainda não vigora."},
-    {"f": "Ab-rogação × derrogação.", "v": "Ab-rogação: revogação total. Derrogação: revogação parcial."},
-    {"f": "Extra-atividade da lei penal abrange quais fenômenos?", "v": "Retroatividade e ultra-atividade."},
-    {"f": "Art. 23 do CP é norma de que espécie?", "v": "Não incriminadora permissiva (exclui a ilicitude)."},
-    {"f": "Art. 327 do CP é norma de que espécie?", "v": "Não incriminadora explicativa ou complementar."},
-    {"f": "CF, art. 5º, XL: a lei penal não ____, salvo para ____ o réu.", "v": "retroagirá · beneficiar"},
-    {"f": "Lei retira majorante do roubo. Atinge quem já foi condenado definitivamente?", "v": "Sim. É lex mitior e retroage a todos, inclusive com trânsito em julgado."},
-    {"f": "Lei benéfica exige reavaliar se o réu tinha dificuldades financeiras na data do fato. Via adequada após o trânsito?", "v": "Revisão criminal, segundo a doutrina: não basta cálculo aritmético."},
-    {"f": "Abolitio criminis e reincidência futura.", "v": "A condenação pelo crime abolido não gera reincidência: é efeito penal, que desaparece."},
-    {"f": "Princípio da continuidade das leis.", "v": "A lei revogadora trata a matéria de forma ao menos um pouco diferente da revogada; do contrário seria inútil."}
+    {
+      "f": "Lei nova reduz a pena de um crime; o réu já cumpre pena com trânsito em julgado. Aplica-se? Quem aplica?",
+      "v": "Aplica-se (art. 2º, parágrafo único). Quem aplica é o juízo da execução (Súmula 611 do STF)."
+    },
+    {
+      "f": "Abolitio criminis apaga a obrigação de indenizar a vítima?",
+      "v": "Não. Cessam a execução e os efeitos penais; os efeitos extrapenais permanecem."
+    },
+    {
+      "f": "Abolitio criminis × continuidade típico-normativa.",
+      "v": "Abolitio: o fato deixa de ser crime. Continuidade: o artigo é revogado, mas a conduta passa a outro tipo; continua crime."
+    },
+    {
+      "f": "Atentado violento ao pudor após a Lei 12.015/2009: abolitio?",
+      "v": "Não. Houve continuidade típico-normativa: a conduta foi incorporada ao estupro (art. 213)."
+    },
+    {
+      "f": "CP, art. 2º: ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a ____ e os efeitos ____ da sentença condenatória.",
+      "v": "execução · penais"
+    },
+    {
+      "f": "Natureza jurídica da abolitio criminis.",
+      "v": "Causa de extinção da punibilidade (art. 107, III, do CP)."
+    },
+    {
+      "f": "Lex gravior × novatio legis incriminadora.",
+      "v": "Gravior: o fato já era crime e a lei piora a situação. Incriminadora: torna crime o que era atípico. Nenhuma retroage."
+    },
+    {
+      "f": "Lei nova só endurece a progressão de regime. Retroage?",
+      "v": "Não. Qualquer prejuízo ao réu caracteriza novatio legis in pejus."
+    },
+    {
+      "f": "Fato sob a Lei A (branda); sentença sob a Lei B (grave). Qual se aplica e que fenômeno ocorre?",
+      "v": "Lei A, por ultra-atividade da lei anterior mais benéfica."
+    },
+    {
+      "f": "Ponderação unitária × diferenciada.",
+      "v": "Unitária: aplica uma lei inteira (prevalece). Diferenciada: combina as partes benéficas de cada lei."
+    },
+    {
+      "f": "Súmula 501 do STJ, em uma linha.",
+      "v": "Lei 11.343/06 retroage se, na íntegra, for mais favorável que a Lei 6.368/76; vedada a combinação de leis."
+    },
+    {
+      "f": "Por que a combinação de leis é vedada?",
+      "v": "O juiz criaria uma terceira lei (lex tertia), violando a separação de Poderes e a reserva legal."
+    },
+    {
+      "f": "Leis A (fato), B (benéfica) e C (grave) se sucedem antes da sentença. Qual se aplica?",
+      "v": "A Lei B, intermediária: retroativa e ultra-ativa."
+    },
+    {
+      "f": "Lei temporária × lei excepcional.",
+      "v": "Temporária: prazo certo no calendário. Excepcional: dura enquanto persistir a situação anormal."
+    },
+    {
+      "f": "Lei temporária perde a vigência pelo decurso do prazo. Quem praticou o fato durante ela fica impune?",
+      "v": "Não. A lei é ultra-ativa (art. 3º), mesmo sendo mais gravosa."
+    },
+    {
+      "f": "Lei temporária expira e, depois, lei nova descriminaliza expressamente a conduta. Efeito?",
+      "v": "Há abolitio criminis, que retroage e beneficia quem praticou o fato na vigência da lei temporária."
+    },
+    {
+      "f": "Sequestro começa sob lei branda e termina sob lei mais grave. Qual se aplica?",
+      "v": "A mais grave, vigente antes de cessar a permanência (Súmula 711 do STF)."
+    },
+    {
+      "f": "Crime continuado: qual lei rege a série?",
+      "v": "A vigente ao tempo do último ato, ainda que mais grave (Súmula 711 do STF)."
+    },
+    {
+      "f": "Aplicar a lei grave ao crime permanente em curso é retroatividade?",
+      "v": "Não. A lei já vigorava enquanto o crime ainda era praticado."
+    },
+    {
+      "f": "Lei mais grave entra em vigor um dia depois da libertação da vítima de sequestro. Aplica-se?",
+      "v": "Não. A permanência já havia cessado; seria retroatividade in pejus."
+    },
+    {
+      "f": "Legalidade se divide em quais princípios?",
+      "v": "Reserva legal (só lei em sentido estrito) e anterioridade (lei vigente na data do fato)."
+    },
+    {
+      "f": "O art. 1º do CP vale para medidas de segurança e contravenções?",
+      "v": "Sim, por interpretação teleológica: nenhuma infração e nenhuma sanção penal sem lei anterior."
+    },
+    {
+      "f": "Fato praticado durante a vacatio legis de lei incriminadora. É crime?",
+      "v": "Não. Na vacatio a lei ainda não vigora."
+    },
+    {
+      "f": "Ab-rogação × derrogação.",
+      "v": "Ab-rogação: revogação total. Derrogação: revogação parcial."
+    },
+    {
+      "f": "Extra-atividade da lei penal abrange quais fenômenos?",
+      "v": "Retroatividade e ultra-atividade."
+    },
+    {
+      "f": "Art. 23 do CP é norma de que espécie?",
+      "v": "Não incriminadora permissiva (exclui a ilicitude)."
+    },
+    {
+      "f": "Art. 327 do CP é norma de que espécie?",
+      "v": "Não incriminadora explicativa ou complementar."
+    },
+    {
+      "f": "CF, art. 5º, XL: a lei penal não ____, salvo para ____ o réu.",
+      "v": "retroagirá · beneficiar"
+    },
+    {
+      "f": "Lei retira majorante do roubo. Atinge quem já foi condenado definitivamente?",
+      "v": "Sim. É lex mitior e retroage a todos, inclusive com trânsito em julgado."
+    },
+    {
+      "f": "Lei benéfica exige reavaliar se o réu tinha dificuldades financeiras na data do fato. Via adequada após o trânsito?",
+      "v": "Revisão criminal, segundo a doutrina: não basta cálculo aritmético."
+    },
+    {
+      "f": "Abolitio criminis e reincidência futura.",
+      "v": "A condenação pelo crime abolido não gera reincidência: é efeito penal, que desaparece."
+    },
+    {
+      "f": "Princípio da continuidade das leis.",
+      "v": "A lei revogadora trata a matéria de forma ao menos um pouco diferente da revogada; do contrário seria inútil."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lúcio foi condenado definitivamente e já cumpre pena quando entra em vigor lei que reduz a pena máxima do crime praticado. Nessa situação, a nova lei poderá ser aplicada a Lúcio pelo juízo da execução.", "alternativas": [], "gabarito": "C", "comentario": "A lei que de qualquer modo favorece o agente retroage mesmo após o trânsito em julgado (art. 2º, parágrafo único, do CP). Com a condenação definitiva, a competência é do juízo da execução (Súmula 611 do STF)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A superveniência de abolitio criminis faz cessar a execução da pena e todos os efeitos da sentença condenatória, inclusive a obrigação de reparar o dano causado pelo crime.", "alternativas": [], "gabarito": "E", "comentario": "O art. 2º do CP fala em cessação da execução e dos efeitos penais. Os efeitos extrapenais, como a obrigação de indenizar, permanecem."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considere que a vítima de extorsão mediante sequestro tenha permanecido em cativeiro de março a junho e que, em maio, tenha entrado em vigor lei que aumentou a pena desse crime. Nesse caso, aplica-se a lei nova aos autores, sem que isso configure retroatividade da lei penal mais gravosa.", "alternativas": [], "gabarito": "C", "comentario": "A extorsão mediante sequestro é crime permanente, e a lei nova entrou em vigor antes de cessar a permanência. Aplica-se a Súmula 711 do STF; não há retroatividade, pois a lei vigorava durante a prática do crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quando a lei posterior for mais benéfica em alguns pontos e mais gravosa em outros, o juiz deverá combinar os dispositivos favoráveis de ambas as leis, em atenção ao princípio da retroatividade benéfica.", "alternativas": [], "gabarito": "E", "comentario": "Prevalece a teoria da ponderação unitária: aplica-se por inteiro a lei mais favorável no conjunto. Combinar leis criaria uma lex tertia, o que o STJ veda (Súmula 501)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lei temporária que tipifica conduta durante determinado período continua aplicável aos fatos praticados durante sua vigência, ainda que já decorrido o prazo nela fixado.", "alternativas": [], "gabarito": "C", "comentario": "É a ultra-atividade das leis temporárias e excepcionais prevista no art. 3º do CP. Ela vale mesmo sendo a lei mais gravosa, para evitar que o réu se beneficie atrasando o processo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A revogação de um tipo penal implica, necessariamente, abolitio criminis, ainda que a mesma conduta passe a ser descrita em outro dispositivo legal.", "alternativas": [], "gabarito": "E", "comentario": "Se a conduta migra para outro tipo, há continuidade típico-normativa e o fato continua crime. Foi o que ocorreu com o atentado violento ao pudor, incorporado ao estupro pela Lei 12.015/2009."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Fato praticado sob a vigência da Lei A foi atingido pela Lei B, mais benéfica, que acabou revogada pela Lei C, mais gravosa, antes da sentença. Nessa hipótese, deverá ser aplicada a Lei B.", "alternativas": [], "gabarito": "C", "comentario": "A lei intermediária mais benéfica retroage ao fato e permanece ultra-ativa depois de revogada. A Lei C, mais gravosa, não pode retroagir."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A lei nova que torna mais rigorosos apenas os requisitos para progressão de regime pode ser aplicada aos crimes cometidos antes de sua vigência, por tratar de matéria relativa à execução penal.", "alternativas": [], "gabarito": "E", "comentario": "Qualquer piora na situação do réu caracteriza novatio legis in pejus, que não retroage (CF, art. 5º, XL). Regras de progressão afetam diretamente o cumprimento da pena."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O art. 327 do Código Penal, que conceitua funcionário público para efeitos penais, é exemplo de norma penal não incriminadora explicativa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 327 não proíbe nem permite condutas: apenas esclarece um conceito usado por outros tipos. É norma explicativa ou complementar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O princípio da legalidade, tal como previsto no art. 1º do Código Penal, aplica-se aos crimes e às penas, mas não às contravenções penais nem às medidas de segurança.", "alternativas": [], "gabarito": "E", "comentario": "Por interpretação teleológica, nenhuma infração penal e nenhuma sanção penal existem sem lei anterior. A legalidade alcança contravenções e medidas de segurança."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos cometeu crime cuja condenação definitiva foi depois alcançada por abolitio criminis. Anos mais tarde, praticou novo delito. Nesse caso, a condenação anterior não poderá ser utilizada para caracterizar reincidência.", "alternativas": [], "gabarito": "C", "comentario": "A reincidência é efeito penal da condenação e desaparece com a abolitio criminis (art. 2º do CP). Só os efeitos extrapenais subsistem."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A conduta praticada durante o período de vacatio legis de nova lei incriminadora já se submete a essa lei, pois ela foi regularmente publicada.", "alternativas": [], "gabarito": "E", "comentario": "Durante a vacatio legis a lei ainda não está em vigor e não produz efeitos. A anterioridade exige lei vigente na data do fato."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lei excepcional editada para vigorar enquanto durar estado de calamidade pública, ainda que mais severa, aplica-se aos fatos cometidos durante sua vigência, mesmo depois de encerrada a calamidade.", "alternativas": [], "gabarito": "C", "comentario": "A lei excepcional é ultra-ativa (art. 3º do CP), inclusive quando mais gravosa. O fim da situação anormal é a autorrevogação natural, que não beneficia o réu."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A lei posterior que favorece o agente só retroage se contiver disposição expressa determinando sua aplicação a fatos pretéritos.", "alternativas": [], "gabarito": "E", "comentario": "A retroatividade benéfica decorre da própria Constituição (art. 5º, XL) e do art. 2º, parágrafo único, do CP. Não depende de previsão na lei nova."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a lei penal no tempo, assinale a alternativa correta.", "alternativas": ["A) A abolitio criminis extingue os efeitos penais e civis da condenação.", "B) A lei posterior mais benéfica não se aplica aos fatos já decididos por sentença transitada em julgado.", "C) A lei excepcional ou temporária aplica-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração.", "D) A lei penal mais grave retroage nos crimes hediondos.", "E) A lei penal intermediária nunca pode ser aplicada, pois não vigorava na data do fato nem na data da sentença."], "gabarito": "C", "comentario": "C reproduz o art. 3º do CP. A erra porque os efeitos civis permanecem; B contraria o art. 2º, parágrafo único; D não tem base, pois lei gravosa nunca retroage; E erra porque a lei intermediária benéfica é retroativa e ultra-ativa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Lei nova revogou o artigo que tipificava determinada conduta, mas, no mesmo ato, passou a descrevê-la integralmente em outro tipo penal, com a mesma pena. Esse fenômeno é chamado de", "alternativas": ["A) abolitio criminis.", "B) novatio legis in mellius.", "C) continuidade típico-normativa.", "D) ultra-atividade da lei penal.", "E) novatio legis incriminadora."], "gabarito": "C", "comentario": "A conduta continua crime em outro dispositivo, o que caracteriza a continuidade típico-normativa. Não há abolitio (A), não há benefício (B), não há aplicação de lei revogada (D) nem criminalização de fato atípico (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Joana foi condenada definitivamente por furto e cumpre pena. Entra em vigor lei que reduz a pena do furto simples, bastando novo cálculo da pena. A aplicação da lei nova compete", "alternativas": ["A) ao juízo que proferiu a sentença condenatória, mediante novo julgamento.", "B) ao tribunal de segunda instância, por meio de habeas corpus obrigatório.", "C) a ninguém, porque a coisa julgada impede a retroatividade.", "D) ao juízo da execução penal.", "E) ao Supremo Tribunal Federal, por envolver garantia constitucional."], "gabarito": "D", "comentario": "Após o trânsito em julgado, compete ao juízo das execuções aplicar a lei mais benigna (Súmula 611 do STF). A coisa julgada não impede a retroatividade benéfica (C), e não há competência do juízo sentenciante (A), do tribunal (B) ou do STF (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Lei federal criminalizou determinada conduta apenas no período de 1º de janeiro a 31 de dezembro de certo ano. Pedro praticou a conduta em julho daquele ano e foi denunciado no ano seguinte. Nesse caso, Pedro", "alternativas": ["A) não pode ser punido, porque a lei já não está em vigor.", "B) pode ser punido, pois se trata de lei temporária, dotada de ultra-atividade.", "C) pode ser punido apenas se a lei for reeditada.", "D) não pode ser punido, pela retroatividade da lei posterior mais benéfica.", "E) pode ser punido, pois se trata de lei excepcional, que não perde a vigência."], "gabarito": "B", "comentario": "Lei com prazo certo é temporária e se aplica ao fato praticado durante sua vigência (art. 3º). A e D ignoram a ultra-atividade; C exige reedição sem base legal; E erra a classificação e diz que a lei não perde vigência, quando ela perde, mas continua aplicável."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta uma norma penal não incriminadora permissiva.", "alternativas": ["A) Art. 121 do CP, que tipifica o homicídio.", "B) Art. 327 do CP, que define funcionário público para fins penais.", "C) Art. 23 do CP, que prevê as causas de exclusão da ilicitude.", "D) Art. 155 do CP, que tipifica o furto.", "E) Art. 312 do CP, que tipifica o peculato."], "gabarito": "C", "comentario": "O art. 23 autoriza condutas ao afastar a ilicitude, por isso é permissivo. Os arts. 121, 155 e 312 são incriminadores, e o art. 327 é explicativo."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao crime continuado e ao crime permanente, é correto afirmar que", "alternativas": ["A) aplica-se sempre a lei vigente no início da conduta, por força da teoria da atividade.", "B) aplica-se a lei penal mais grave se sua vigência for anterior à cessação da continuidade ou da permanência.", "C) a aplicação da lei mais grave nesses casos constitui exceção constitucional à irretroatividade.", "D) a lei mais benéfica superveniente não alcança os crimes permanentes.", "E) aplica-se a lei vigente na data do recebimento da denúncia."], "gabarito": "B", "comentario": "É o texto da Súmula 711 do STF. A ignora que a conduta se prolonga; C erra porque não há retroatividade; D contraria a retroatividade benéfica; E não tem amparo, pois o marco é o fim da permanência ou o último ato."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a combinação de leis penais sucessivas, assinale a alternativa correta.", "alternativas": ["A) É sempre admitida, pois decorre diretamente do art. 5º, XL, da CF.", "B) É admitida apenas nos crimes hediondos.", "C) O STJ entende vedada a combinação, devendo ser aplicada na íntegra a lei mais favorável.", "D) O juiz deve aplicar sempre a lei vigente na data da sentença.", "E) A combinação é obrigatória quando a lei nova reduz a pena mínima."], "gabarito": "C", "comentario": "Prevalece a ponderação unitária, consolidada pelo STJ na Súmula 501. A e E defendem a lex tertia; B cria restrição inexistente; D ignora a irretroatividade da lei grave."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Durante o processo por determinado crime, entra em vigor lei que deixa de considerar o fato criminoso. O juiz deverá", "alternativas": ["A) absolver o réu por insuficiência de provas.", "B) declarar extinta a punibilidade.", "C) prosseguir com o processo, pois o fato foi praticado na vigência da lei anterior.", "D) remeter os autos ao Ministério Público para aditamento.", "E) suspender o processo até o trânsito em julgado da lei nova."], "gabarito": "B", "comentario": "A abolitio criminis é causa de extinção da punibilidade (art. 107, III, do CP) e retroage. A confunde com absolvição; C ignora a retroatividade; D e E não têm base legal."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lúcio foi condenado definitivamente e já cumpre pena quando entra em vigor lei que reduz a pena máxima do crime praticado. Nessa situação, a nova lei poderá ser aplicada a Lúcio pelo juízo da execução.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei que de qualquer modo favorece o agente retroage mesmo após o trânsito em julgado (art. 2º, parágrafo único, do CP). Com a condenação definitiva, a competência é do juízo da execução (Súmula 611 do STF)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A superveniência de abolitio criminis faz cessar a execução da pena e todos os efeitos da sentença condenatória, inclusive a obrigação de reparar o dano causado pelo crime.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 2º do CP fala em cessação da execução e dos efeitos penais. Os efeitos extrapenais, como a obrigação de indenizar, permanecem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Considere que a vítima de extorsão mediante sequestro tenha permanecido em cativeiro de março a junho e que, em maio, tenha entrado em vigor lei que aumentou a pena desse crime. Nesse caso, aplica-se a lei nova aos autores, sem que isso configure retroatividade da lei penal mais gravosa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A extorsão mediante sequestro é crime permanente, e a lei nova entrou em vigor antes de cessar a permanência. Aplica-se a Súmula 711 do STF; não há retroatividade, pois a lei vigorava durante a prática do crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quando a lei posterior for mais benéfica em alguns pontos e mais gravosa em outros, o juiz deverá combinar os dispositivos favoráveis de ambas as leis, em atenção ao princípio da retroatividade benéfica.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Prevalece a teoria da ponderação unitária: aplica-se por inteiro a lei mais favorável no conjunto. Combinar leis criaria uma lex tertia, o que o STJ veda (Súmula 501)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei temporária que tipifica conduta durante determinado período continua aplicável aos fatos praticados durante sua vigência, ainda que já decorrido o prazo nela fixado.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a ultra-atividade das leis temporárias e excepcionais prevista no art. 3º do CP. Ela vale mesmo sendo a lei mais gravosa, para evitar que o réu se beneficie atrasando o processo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A revogação de um tipo penal implica, necessariamente, abolitio criminis, ainda que a mesma conduta passe a ser descrita em outro dispositivo legal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Se a conduta migra para outro tipo, há continuidade típico-normativa e o fato continua crime. Foi o que ocorreu com o atentado violento ao pudor, incorporado ao estupro pela Lei 12.015/2009."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Fato praticado sob a vigência da Lei A foi atingido pela Lei B, mais benéfica, que acabou revogada pela Lei C, mais gravosa, antes da sentença. Nessa hipótese, deverá ser aplicada a Lei B.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei intermediária mais benéfica retroage ao fato e permanece ultra-ativa depois de revogada. A Lei C, mais gravosa, não pode retroagir."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lei nova que torna mais rigorosos apenas os requisitos para progressão de regime pode ser aplicada aos crimes cometidos antes de sua vigência, por tratar de matéria relativa à execução penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Qualquer piora na situação do réu caracteriza novatio legis in pejus, que não retroage (CF, art. 5º, XL). Regras de progressão afetam diretamente o cumprimento da pena."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O art. 327 do Código Penal, que conceitua funcionário público para efeitos penais, é exemplo de norma penal não incriminadora explicativa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 327 não proíbe nem permite condutas: apenas esclarece um conceito usado por outros tipos. É norma explicativa ou complementar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O princípio da legalidade, tal como previsto no art. 1º do Código Penal, aplica-se aos crimes e às penas, mas não às contravenções penais nem às medidas de segurança.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Por interpretação teleológica, nenhuma infração penal e nenhuma sanção penal existem sem lei anterior. A legalidade alcança contravenções e medidas de segurança."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Carlos cometeu crime cuja condenação definitiva foi depois alcançada por abolitio criminis. Anos mais tarde, praticou novo delito. Nesse caso, a condenação anterior não poderá ser utilizada para caracterizar reincidência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A reincidência é efeito penal da condenação e desaparece com a abolitio criminis (art. 2º do CP). Só os efeitos extrapenais subsistem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A conduta praticada durante o período de vacatio legis de nova lei incriminadora já se submete a essa lei, pois ela foi regularmente publicada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Durante a vacatio legis a lei ainda não está em vigor e não produz efeitos. A anterioridade exige lei vigente na data do fato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lei excepcional editada para vigorar enquanto durar estado de calamidade pública, ainda que mais severa, aplica-se aos fatos cometidos durante sua vigência, mesmo depois de encerrada a calamidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A lei excepcional é ultra-ativa (art. 3º do CP), inclusive quando mais gravosa. O fim da situação anormal é a autorrevogação natural, que não beneficia o réu."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A lei posterior que favorece o agente só retroage se contiver disposição expressa determinando sua aplicação a fatos pretéritos.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A retroatividade benéfica decorre da própria Constituição (art. 5º, XL) e do art. 2º, parágrafo único, do CP. Não depende de previsão na lei nova."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a lei penal no tempo, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A abolitio criminis extingue os efeitos penais e civis da condenação.",
+        "B) A lei posterior mais benéfica não se aplica aos fatos já decididos por sentença transitada em julgado.",
+        "C) A lei excepcional ou temporária aplica-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração.",
+        "D) A lei penal mais grave retroage nos crimes hediondos.",
+        "E) A lei penal intermediária nunca pode ser aplicada, pois não vigorava na data do fato nem na data da sentença."
+      ],
+      "gabarito": "C",
+      "comentario": "C reproduz o art. 3º do CP. A erra porque os efeitos civis permanecem; B contraria o art. 2º, parágrafo único; D não tem base, pois lei gravosa nunca retroage; E erra porque a lei intermediária benéfica é retroativa e ultra-ativa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lei nova revogou o artigo que tipificava determinada conduta, mas, no mesmo ato, passou a descrevê-la integralmente em outro tipo penal, com a mesma pena. Esse fenômeno é chamado de",
+      "alternativas": [
+        "A) abolitio criminis.",
+        "B) novatio legis in mellius.",
+        "C) continuidade típico-normativa.",
+        "D) ultra-atividade da lei penal.",
+        "E) novatio legis incriminadora."
+      ],
+      "gabarito": "C",
+      "comentario": "A conduta continua crime em outro dispositivo, o que caracteriza a continuidade típico-normativa. Não há abolitio (A), não há benefício (B), não há aplicação de lei revogada (D) nem criminalização de fato atípico (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Joana foi condenada definitivamente por furto e cumpre pena. Entra em vigor lei que reduz a pena do furto simples, bastando novo cálculo da pena. A aplicação da lei nova compete",
+      "alternativas": [
+        "A) ao juízo que proferiu a sentença condenatória, mediante novo julgamento.",
+        "B) ao tribunal de segunda instância, por meio de habeas corpus obrigatório.",
+        "C) a ninguém, porque a coisa julgada impede a retroatividade.",
+        "D) ao juízo da execução penal.",
+        "E) ao Supremo Tribunal Federal, por envolver garantia constitucional."
+      ],
+      "gabarito": "D",
+      "comentario": "Após o trânsito em julgado, compete ao juízo das execuções aplicar a lei mais benigna (Súmula 611 do STF). A coisa julgada não impede a retroatividade benéfica (C), e não há competência do juízo sentenciante (A), do tribunal (B) ou do STF (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lei federal criminalizou determinada conduta apenas no período de 1º de janeiro a 31 de dezembro de certo ano. Pedro praticou a conduta em julho daquele ano e foi denunciado no ano seguinte. Nesse caso, Pedro",
+      "alternativas": [
+        "A) não pode ser punido, porque a lei já não está em vigor.",
+        "B) pode ser punido, pois se trata de lei temporária, dotada de ultra-atividade.",
+        "C) pode ser punido apenas se a lei for reeditada.",
+        "D) não pode ser punido, pela retroatividade da lei posterior mais benéfica.",
+        "E) pode ser punido, pois se trata de lei excepcional, que não perde a vigência."
+      ],
+      "gabarito": "B",
+      "comentario": "Lei com prazo certo é temporária e se aplica ao fato praticado durante sua vigência (art. 3º). A e D ignoram a ultra-atividade; C exige reedição sem base legal; E erra a classificação e diz que a lei não perde vigência, quando ela perde, mas continua aplicável."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta uma norma penal não incriminadora permissiva.",
+      "alternativas": [
+        "A) Art. 121 do CP, que tipifica o homicídio.",
+        "B) Art. 327 do CP, que define funcionário público para fins penais.",
+        "C) Art. 23 do CP, que prevê as causas de exclusão da ilicitude.",
+        "D) Art. 155 do CP, que tipifica o furto.",
+        "E) Art. 312 do CP, que tipifica o peculato."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 23 autoriza condutas ao afastar a ilicitude, por isso é permissivo. Os arts. 121, 155 e 312 são incriminadores, e o art. 327 é explicativo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao crime continuado e ao crime permanente, é correto afirmar que",
+      "alternativas": [
+        "A) aplica-se sempre a lei vigente no início da conduta, por força da teoria da atividade.",
+        "B) aplica-se a lei penal mais grave se sua vigência for anterior à cessação da continuidade ou da permanência.",
+        "C) a aplicação da lei mais grave nesses casos constitui exceção constitucional à irretroatividade.",
+        "D) a lei mais benéfica superveniente não alcança os crimes permanentes.",
+        "E) aplica-se a lei vigente na data do recebimento da denúncia."
+      ],
+      "gabarito": "B",
+      "comentario": "É o texto da Súmula 711 do STF. A ignora que a conduta se prolonga; C erra porque não há retroatividade; D contraria a retroatividade benéfica; E não tem amparo, pois o marco é o fim da permanência ou o último ato."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a combinação de leis penais sucessivas, assinale a alternativa correta.",
+      "alternativas": [
+        "A) É sempre admitida, pois decorre diretamente do art. 5º, XL, da CF.",
+        "B) É admitida apenas nos crimes hediondos.",
+        "C) O STJ entende vedada a combinação, devendo ser aplicada na íntegra a lei mais favorável.",
+        "D) O juiz deve aplicar sempre a lei vigente na data da sentença.",
+        "E) A combinação é obrigatória quando a lei nova reduz a pena mínima."
+      ],
+      "gabarito": "C",
+      "comentario": "Prevalece a ponderação unitária, consolidada pelo STJ na Súmula 501. A e E defendem a lex tertia; B cria restrição inexistente; D ignora a irretroatividade da lei grave."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Durante o processo por determinado crime, entra em vigor lei que deixa de considerar o fato criminoso. O juiz deverá",
+      "alternativas": [
+        "A) absolver o réu por insuficiência de provas.",
+        "B) declarar extinta a punibilidade.",
+        "C) prosseguir com o processo, pois o fato foi praticado na vigência da lei anterior.",
+        "D) remeter os autos ao Ministério Público para aditamento.",
+        "E) suspender o processo até o trânsito em julgado da lei nova."
+      ],
+      "gabarito": "B",
+      "comentario": "A abolitio criminis é causa de extinção da punibilidade (art. 107, III, do CP) e retroage. A confunde com absolvição; C ignora a retroatividade; D e E não têm base legal."
+    }
   ],
   "ofic": [
-    {"banca": "FGV", "ano": "2024", "cargo": "Consultor Legislativo (Câmara dos Deputados)", "tipo": "me", "enunciado": "Em relação à aplicação da lei penal no tempo, é correto afirmar que", "alternativas": ["A) a lei penal mais branda não retroage no caso de crime permanente ou continuado.", "B) a lei penal posterior, benéfica para o réu, não pode ser aplicada se o processo já estiver na fase de execução da condenação.", "C) a lei penal superveniente mais rigorosa retroage apenas em caso de reincidência.", "D) a lei penal posterior retroage desde que seja benéfica para o réu, mesmo já tendo sido prolatada a decisão condenatória transitada em julgado.", "E) a lei penal temporária ou excepcional sempre será revogada pela legislação posterior."], "gabarito": "D", "comentario": "D é o art. 2º, parágrafo único, do CP. A lei benéfica retroage também nos crimes permanentes e na execução (A e B erradas), a lei grave nunca retroage (C), e a lei temporária é ultra-ativa, não dependendo de revogação (E)."},
-    {"banca": "FGV", "ano": "2025", "cargo": "Magistratura (ENAM)", "tipo": "me", "enunciado": "Sobre a eficácia da Lei Penal no tempo, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para a falsa. ( ) A Lei Penal temporária ou excepcional, mesmo após a sua autorrevogação, goza de ultra- atividade, sendo aplicada ao fato praticado durante a sua vigência. ( ) A lei posterior, que deixa de considerar determinado fato como criminoso, retroage para alcançar fatos anteriores, ainda que definitivamente julgados no âmbito criminal, cessando, em virtude dela, a execução e os efeitos penais e extrapenais da sentença condenatória. ( ) No crime permanente, se este é iniciado sob a eficácia de uma lei e sua situação consumativa danosa persiste já sob a vigência de uma lei nova, aplica-se esta, ainda que mais severa que a primeira, por ela revogada. As afirmativas são, respectivamente:", "alternativas": ["A) F – F – V.", "B) V – V – V.", "C) V – V – F.", "D) F – V – F.", "E) V – F – V."], "gabarito": "E", "comentario": "A primeira é verdadeira (art. 3º do CP) e a terceira também (Súmula 711 do STF). A segunda é falsa porque a abolitio não atinge os efeitos extrapenais da condenação."},
-    {"banca": "FGV", "ano": "2023", "cargo": "Conciliador (TJ-BA)", "tipo": "me", "enunciado": "Petrônio foi condenado, definitivamente, às penas de quatro anos de reclusão e dez dias-multa, em razão da prática do crime de roubo circunstanciado pelo emprego de arma de fogo. Após o trânsito em julgado da sentença penal condenatória, houve a edição da lei XYZ, que deixou de considerar o emprego de arma de fogo como causa de aumento de pena no delito de roubo. Nesse cenário, é correto afirmar que a nova legislação:", "alternativas": ["A) não retroagirá, considerando que a retroatividade da lei penal se restringe às hipóteses de abolitio criminis, quando a lei não mais considera o fato como criminoso;", "B) retroagirá, desde que a lei entre em vigor antes do início do cumprimento da pena;", "C) não retroagirá, considerando o princípio da irretroatividade da lei penal;", "D) retroagirá, considerando que a nova lei é benéfica ao acusado;", "E) não retroagirá, considerando que a lei não prejudicará a coisa julgada."], "gabarito": "D", "comentario": "A retirada de uma majorante é lex mitior, que retroage mesmo após o trânsito em julgado (art. 2º, parágrafo único). A retroatividade benéfica não se limita à abolitio nem é barrada pela coisa julgada ou pelo início da execução."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Advogado (Câmara Municipal de Fortaleza)", "tipo": "me", "enunciado": "Acerca da aplicação da lei penal, analise as disposições a seguir. I. A lei penal excepcional é dotada de ultratividade e aplica-se aos fatos praticados durante sua vigência mesmo após sua revogação. II. A regra da irretroatividade da lei penal não admite exceções. III. No tocante à definição do tempo do crime, é aplicável a teoria da atividade. Está correto o que se afirma em", "alternativas": ["A) I, apenas.", "B) II, apenas.", "C) I e II, apenas.", "D) I e III, apenas.", "E) I, II e III."], "gabarito": "D", "comentario": "I traduz o art. 3º e III o art. 4º do CP. II está errada porque a irretroatividade cede diante da lei mais benéfica (CF, art. 5º, XL)."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Delegado de Polícia (PC-SC)", "tipo": "me", "enunciado": "Um pacote legislativo resultou na aprovação de três novas leis penais no Congresso Nacional. A Lei A revogou o crime previsto no art. 28 da Lei de Drogas (Lei nº 11.343/06). Noutro giro, a Lei B alterou o texto do art. 213 do Código Penal, passando a prever para o crime de estupro a pena de 8 a 12 anos de reclusão. Por fim, a Lei C alterou o art. 155 do Código Penal, passando a prever para o crime de furto simples a pena de detenção de 1 a 5 anos. Em relação ao tema, assinale a afirmativa correta.", "alternativas": ["A) A lei A se refere à hipótese de irretroatividade da lei penal mais severa.", "B) As leis A e C constituem hipóteses de novatio legis in mellius.", "C) As leis B e C se referem à hipótese de retroatividade da lei penal mais benéfica.", "D) A lei B se refere à hipótese de ultratividade da lei anterior mais benéfica.", "E) A lei C se refere à hipótese de novatio legis incriminadora."], "gabarito": "D", "comentario": "A Lei B piora a pena do estupro, então não retroage e a lei anterior continua regendo os fatos passados (ultra-atividade). A Lei A é abolitio criminis, e a Lei C não cria crime novo: o furto já existia."},
-    {"banca": "FGV", "ano": "2023", "cargo": "Técnico - Área Administrativa (DPE-RS)", "tipo": "me", "enunciado": "1º cenário: em 01/04/2023, em razão de circunstâncias extraordinárias e de forma fundamentada, foi editada, pelo Congresso Nacional, uma lei penal excepcional. 2º cenário: em 01/04/2023, em razão de circunstâncias pontuais e de forma fundamentada, foi editada, pelo Congresso Nacional, uma lei penal temporária. Nesses cenários, à luz das disposições do Código Penal, é correto afirmar que os fatos praticados durante a vigência da lei penal excepcional:", "alternativas": ["A) somente serão por ela regidos enquanto perdurarem as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação, salvo se a nova legislação for mais benéfica ao acusado;", "B) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma, salvo se a nova legislação for mais benéfica ao acusado. Por outro lado, os fatos praticados durante a vigência da lei penal temporária somente serão por ela regidos no período de duração da legislação;", "C) somente serão por ela regidos enquanto perdurarem as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação;", "D) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma. No mesmo sentido, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação;", "E) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária somente serão por ela regidos no período de duração da legislação."], "gabarito": "D", "comentario": "O art. 3º dá o mesmo tratamento às duas espécies: ambas são ultra-ativas. Qualquer alternativa que trate excepcional e temporária de forma diferente está errada."},
-    {"banca": "FGV", "ano": "2023", "cargo": "Auditor Fiscal da Receita Estadual (SEFAZ-MG)", "tipo": "me", "enunciado": "Acerca do Princípio da Legalidade Penal, analise as afirmativas a seguir. I. O princípio da anterioridade penal impede a aplicação da lei nova que agrave a pena quando a sua vigência é posterior ao início da execução do delito, nos crimes permanentes, ainda que atinja etapa da permanência. II. A lei nova que, de qualquer forma, beneficie o acusado deve ser imediatamente aplicável; se o benefício for parcial, despreza-se a parte que prejudica o réu, aplicando-se apenas a parte benéfica. III. O princípio da legalidade da lei penal autoriza a ultratividade da lei penal em prejuízo do acusado, quando se tratar de norma legal de natureza temporária ou excepcional. Está correto o que se afirma em", "alternativas": ["A) I, apenas.", "B) II, apenas.", "C) III, apenas.", "D) II e III, apenas.", "E) I, II e III."], "gabarito": "C", "comentario": "I contraria a Súmula 711 do STF e II descreve a combinação de leis, vedada pela ponderação unitária. III é correta: as leis temporárias e excepcionais são ultra-ativas mesmo quando gravosas."},
-    {"banca": "FGV", "ano": "2022", "cargo": "Auxiliar Técnico Pericial (POLITEC-AP)", "tipo": "me", "enunciado": "Mário, com inveja de Helena, sua colega de trabalho, resolveu sequestrá-la com a finalidade de impedi-la de participar de um processo seletivo profissional. Para tanto, Mário privou Helena de sua liberdade por uma semana, período em que foram realizados os testes do processo seletivo, fazendo com que Helena perdesse a oportunidade. Ocorre que, no meio da semana em que Helena restou privada de sua liberdade, entrou em vigor nova lei recrudescendo a sanção penal para o delito de crime de sequestro e cárcere privado. Nessa situação hipotética, podemos afirmar que", "alternativas": ["A) a nova lei não poderá ser aplicada, por ser lei penal nova mais gravosa.", "B) a nova lei não poderá ser aplicada, porque o crime iniciou-se sob a égide de lei mais benéfica e, em se tratando de crime continuado, a lei menos gravosa deve ser aplicada.", "C) a nova lei não poderá ser aplicada, porque o crime iniciou-se sob a égide de lei mais benéfica e, em se tratando de crime permanente, a lei menos gravosa deve ser aplicada.", "D) a lei nova mais gravosa deverá ser aplicada, uma vez que o crime de sequestro é crime permanente.", "E) a lei nova mais gravosa deverá ser aplicada, uma vez que o crime de sequestro é crime continuado."], "gabarito": "D", "comentario": "Sequestro é crime permanente, e a lei nova entrou em vigor antes de cessar a privação da liberdade. Aplica-se a Súmula 711 do STF; E erra ao chamar o crime de continuado."},
-    {"banca": "FGV", "ano": "2022", "cargo": "Auditor de Controle Externo - Direito (TCE-TO)", "tipo": "me", "enunciado": "A respeito das normas e princípios que regem a aplicação da lei penal no tempo e no espaço, é correto afirmar que:", "alternativas": ["A) admite-se sejam as normas penais incriminadoras criadas por lei, medida provisória ou decreto legislativo;", "B) considera-se praticado o crime no momento de seu resultado, ainda que outro seja o momento da ação ou omissão;", "C) aplica-se a lei penal incriminadora mais gravosa a fatos anteriores já decididos por sentença condenatória transitada em julgado;", "D) aplicam-se as regras gerais do Código Penal aos crimes previstos em lei especial, se esta dispuser de maneira diversa;", "E) aplica-se a lei penal temporária, embora decorrido o período de sua duração, aos fatos praticados durante a sua vigência."], "gabarito": "E", "comentario": "E é o art. 3º do CP. A viola a reserva legal, B inverte a teoria da atividade, C admite retroatividade gravosa e D inverte o art. 12 (as regras gerais valem se a lei especial não dispuser de modo diverso)."},
-    {"banca": "FGV", "ano": "2022", "cargo": "Consultor Legislativo - Direito Penal (Senado Federal)", "tipo": "me", "enunciado": "A lei penal mais grave pode ser aplicada ao réu de um crime cuja execução iniciou-se antes da sua vigência", "alternativas": ["A) se for um crime considerado hediondo.", "B) se a nova lei tornar mais severa apenas a regra para a progressão de regime de cumprimento da pena.", "C) o réu for reincidente específico.", "D) a nova lei for uma lei penal temporária.", "E) a realização da ação típica estender-se para além da entrada em vigor da nova lei."], "gabarito": "E", "comentario": "Só se aplica a lei mais grave quando a conduta ainda está em curso quando ela entra em vigor (crime permanente ou continuado, Súmula 711 do STF). Hediondez, reincidência ou regra de progressão não autorizam retroatividade gravosa."},
-    {"banca": "FGV", "ano": "2022", "cargo": "Analista Técnico - Direito (TCE-TO)", "tipo": "me", "enunciado": "Manuel praticou crime de sequestro contra a vítima Carla, que se encontrava em cativeiro há três meses. Durante esse período em que a vítima se encontrava privada da sua liberdade, entrou em vigor lei penal nova, prevendo aumento de pena para o crime de sequestro, o qual só cessou após a lei nova ter entrado em vigor. Diante dessa hipótese, quanto à aplicação da lei penal no tempo, é correto afirmar que:", "alternativas": ["A) não poderá ser aplicada a lei posterior mais grave, a qual não possui ultratividade;", "B) será aplicada a lei penal posterior mais grave, cuja vigência é anterior à cessação da permanência do crime;", "C) não poderá ser aplicada a lei posterior mais grave, que só retroagirá se for mais benéfica ao réu;", "D) será aplicada a lei penal anterior, em obediência ao princípio tempus regit actum ;", "E) não poderá ser aplicada a lei penal mais grave, pois não se admite a novatio legis in pejus."], "gabarito": "B", "comentario": "B reproduz a lógica da Súmula 711 do STF. As demais tratam o caso como retroatividade gravosa, mas a lei nova vigorava enquanto o sequestro ainda era praticado."},
-    {"banca": "FGV", "ano": "2011", "cargo": "OAB - Exame de Ordem (questão adaptada)", "tipo": "ce", "enunciado": "As leis penais temporárias e excepcionais são dotadas de ultra-atividade. Por tal motivo, são aplicáveis a qualquer delito, desde que seus resultados tenham ocorrido durante sua vigência.", "alternativas": [], "gabarito": "E", "comentario": "A primeira parte está certa, mas o critério é a data da conduta, não do resultado (teoria da atividade, art. 4º). E a lei só alcança os fatos que ela própria tipifica, não qualquer delito."},
-    {"banca": "FGV", "ano": "2011", "cargo": "OAB - Exame de Ordem (questão adaptada)", "tipo": "ce", "enunciado": "Na ocorrência de sucessão de leis penais no tempo, não será possível a aplicação da lei penal intermediária mesmo se ela configurar a lei mais favorável.", "alternativas": [], "gabarito": "E", "comentario": "A lei intermediária mais benéfica é aplicada: retroage ao fato e permanece ultra-ativa depois de revogada pela lei mais grave."},
-    {"banca": "FGV", "ano": "2016", "cargo": "OAB - Exame de Ordem XIX", "tipo": "me", "enunciado": "Em razão do aumento do número de crimes de dano qualificado contra o patrimônio da União (pena: detenção de 6 meses a 3 anos e multa), foi editada uma lei que passou a prever que, entre 20 de agosto de 2015 e 31 de dezembro de 2015, tal delito (Art. 163, parágrafo único, inciso III, do Código Penal) passaria a ter pena de 2 a 5 anos de detenção. João, em 20 de dezembro de 2015, destrói dolosamente um bem de propriedade da União, razão pela qual foi denunciado, em 8 de janeiro de 2016, como incurso nas sanções do Art. 163, parágrafo único, inciso III, do Código Penal. Considerando a hipótese narrada, no momento do julgamento, em março de 2016, deverá ser considerada, em caso de condenação, a pena de", "alternativas": ["A) 6 meses a 3 anos de detenção, pois a Constituição prevê o princípio da retroatividade da lei penal mais benéfica ao réu.", "B) 2 a 5 anos de detenção, pois a lei temporária tem ultratividade gravosa.", "C) 6 meses a 3 anos de detenção, pois aplica-se o princípio do tempus regit actum (tempo rege o ato).", "D) 2 a 5 anos de detenção, pois a lei excepcional tem ultratividade gravosa."], "gabarito": "B", "comentario": "A lei tinha data certa de início e fim, portanto é temporária, e se aplica ao fato praticado em sua vigência (art. 3º). D chega à pena certa, mas classifica mal a lei."},
-    {"banca": "FGV", "ano": "2017", "cargo": "Técnico Judiciário (TJ-AL)", "tipo": "me", "enunciado": "Disposições constitucionais e disposições legais tratam do tema aplicação da lei penal no tempo, sendo certo que existem peculiaridades aplicáveis às normas de natureza penal. Sobre o tema, é correto afirmar que:", "alternativas": ["A) a lei penal posterior mais favorável possui efeitos retroativos, sendo aplicável aos fatos anteriores, desde que até o trânsito em julgado da ação penal;", "B) a abolitio criminis é causa de extinção da punibilidade, fazendo cessar os efeitos penais e civis da condenação;", "C) a lei penal excepcional, ainda que mais gravosa, possui ultratividade em relação aos fatos praticados durante sua vigência;", "D) os tipos penais temporários poderão ser criados através de medida provisória;", "E) a combinação de leis favoráveis, de acordo com a atual jurisprudência do Superior Tribunal de Justiça, é admitida no momento da aplicação da pena."], "gabarito": "C", "comentario": "C traduz o art. 3º. A ignora a retroatividade após o trânsito, B esquece que os efeitos civis permanecem, D viola a reserva legal e E contraria a Súmula 501 do STJ."},
-    {"banca": "FGV", "ano": "2017", "cargo": "Advogado Legislativo (Câmara Municipal de Salvador)", "tipo": "me", "enunciado": "Em razão da situação política do país, foi elaborada e publicada, em 01.01.2017, lei de conteúdo penal prevendo que, especificamente durante o período de 01.02.2017 até 30.11.2017, a pena do crime de corrupção passiva seria de 03 a 15 anos de reclusão e multa, ou seja, superior àquela prevista no Código Penal, sendo que, ao final do período estipulado na lei, a sanção penal do delito voltaria a ser a prevista no Art. 317 do Código Penal (02 a 12 anos de reclusão e multa). No dia 05.04.2017, determinado vereador pratica crime de corrupção passiva, mas somente vem a ser denunciado pelos fatos em 22.01.2018. Considerando a situação hipotética narrada, o advogado do vereador denunciado deverá esclarecer ao seu cliente que, em caso de condenação, será aplicada a pena de:", "alternativas": ["A) 02 a 12 anos, observando-se o princípio da irretroatividade da lei penal mais gravosa;", "B) 03 a 15 anos, diante da natureza de lei temporária da norma que vigia na data dos fatos;", "C) 02 a 12 anos, observando-se o princípio da retroatividade da lei penal mais benéfica;", "D) 03 a 15 anos, diante da natureza de lei excepcional da norma que vigia na data dos fatos;", "E) 02 a 12 anos, aplicando-se, por analogia, a lei penal mais favorável ao réu."], "gabarito": "B", "comentario": "A lei tinha período definido, logo é temporária e ultra-ativa: aplica-se ao crime cometido em abril de 2017. A volta da pena do art. 317 é a autorrevogação natural, que não beneficia o réu."},
-    {"banca": "FGV", "ano": "2019", "cargo": "Analista Processual (MP-RJ)", "tipo": "me", "enunciado": "Renato, Bruno e Diego praticaram diferentes crimes de roubo com emprego de armas brancas. Renato, no ano de 2017, foi condenado definitivamente pelo crime de roubo majorado pelo emprego de arma, pois, em 2015, teria, com grave ameaça exercida com emprego de faca, subtraído um celular. Bruno foi condenado, em primeira instância, em março de 2018, também pelo crime de roubo majorado pelo emprego de arma, já que teria utilizado um canivete para ameaçar a vítima e subtrair sua bolsa. A decisão ainda está pendente de confirmação diante de recurso do Ministério Público, apenas. Diego, por sua vez, responde à ação penal pela suposta prática de crime de roubo majorado pelo emprego de arma, que seria um martelo, por fatos que teriam ocorrido em fevereiro de 2018, estando o processo ainda em fase de instrução probatória. Ocorre que, em abril de 2018, entrou em vigor lei alterando o art. 157 do CP, sendo revogado o inciso I do parágrafo 2º, e passando a prever que apenas o crime de roubo com emprego de arma de fogo funcionaria como causa de aumento de pena. Considerando apenas as informações expostas e que a inovação legislativa não teria inconstitucionalidades, as novas previsões:", "alternativas": ["A) seriam aplicáveis a Diego, que ainda não possui sentença condenatória em seu desfavor, com base no princípio da retroatividade da lei penal benéfica, mas não seriam aplicáveis a Renato e Bruno;", "B) não seriam aplicáveis a Renato, que já possui condenação com trânsito em julgado, aplicando-se o princípio da irretroatividade da lei penal, mas deveriam ser aplicadas a Bruno e Diego;", "C) não seriam aplicáveis a Renato, Bruno nem a Diego, já que os fatos imputados teriam ocorrido antes de sua entrada em vigor, aplicando-se o princípio da irretroatividade da lei penal;", "D) seriam aplicáveis a Renato, Bruno e Diego, em razão do princípio da retroatividade da lei penal mais benéfica;", "E) seriam aplicáveis apenas a Bruno e Diego, mas não a Renato, diante do princípio do tempus regit actum."], "gabarito": "D", "comentario": "A retirada da majorante é lex mitior e alcança todos os fatos anteriores, inclusive com trânsito em julgado (art. 2º, parágrafo único). Para Renato, a aplicação cabe ao juízo da execução."},
-    {"banca": "FGV", "ano": "2021", "cargo": "Oficial de Polícia Civil (PC-RJ)", "tipo": "me", "enunciado": "O crime de atentado violento ao pudor, a partir da vigência da Lei nº 12.015/2009, deixou de estar descrito no Art. 214 do Código Penal, mas todas as elementares passaram a integrar o tipo de estupro (Art. 213 do Código Penal). A tal fenômeno se dá o nome de:", "alternativas": ["A) princípio da continuidade normativo-típica;", "B) abolitio criminis;", "C) extra-atividade;", "D) novatio legis in mellius;", "E) ultra-atividade."], "gabarito": "A", "comentario": "A conduta não deixou de ser crime: apenas mudou de dispositivo. Por isso não houve abolitio, e sim continuidade normativo-típica."},
-    {"banca": "FGV", "ano": "2020", "cargo": "Estágio - Direito (MP-RJ)", "tipo": "me", "enunciado": "Em outubro de 2019, Carlos iniciou a execução de um grande crime de extorsão mediante sequestro, sendo que a restrição da liberdade da vítima durou mais de 60 (sessenta) dias. Ocorre que, no mês de novembro de 2019, quando o delito já estava consumado, entrou em vigor lei penal que aumentou a pena do crime de extorsão mediante sequestro. A vítima apenas conseguiu sua liberdade no dia de Natal do ano de 2019, mesma data em que houve obtenção da vantagem financeira pelo autor do fato, tendo ela comparecido em janeiro de 2020 ao Ministério Público para narrar o ocorrido. Oferecida denúncia em face de Carlos pela prática do crime de extorsão mediante sequestro e confirmada a autoria em instrução probatória, o promotor de justiça poderá requerer a condenação de Carlos com base na:", "alternativas": ["A) lei em vigor em outubro de 2019, momento em que foi consumado o crime imputado, aplicando-se ao Direito Penal o princípio do tempus regit actum;", "B) lei em vigor no momento da apresentação das alegações finais, ainda que mais gravosa, aplicando-se ao Direito Penal o princípio do tempus regit actum;", "C) lei em vigor em outubro de 2019, por ser aplicável ao Direito Penal o princípio da irretroatividade da lei penal mais gravosa;", "D) inovação legislativa, pois o crime imputado somente restou consumado no dia da obtenção da vantagem indevida;", "E) inovação legislativa, ainda que mais gravosa, em razão da natureza do crime imputado."], "gabarito": "E", "comentario": "A extorsão mediante sequestro é crime permanente e se consuma com a privação da liberdade, mas a permanência durou até dezembro. Aplica-se a lei nova (Súmula 711 do STF); D erra o momento da consumação."},
-    {"banca": "FCC", "ano": "2021", "cargo": "Analista (DPE-AM)", "tipo": "me", "enunciado": "Alfredo está guardando em seu armário uma sacola contendo quase 900 gramas de entorpecentes. A sacola está em sua casa desde 11 de janeiro de 2001. Acontece que, em 14 de abril de 2001, entra em vigor, na data de sua publicação, uma lei que pune de forma mais gravosa a prática do delito de tráfico. A polícia, no dia 15 de maio de 2001, com mandado de busca e apreensão, ingressa na casa de Alfredo e localiza as drogas. Considerando as regras a respeito da lei penal no tempo,", "alternativas": ["A) uma vez que se trata de crime permanente, Alfredo se beneficiará com a lei que vigia no dia em que se iniciou sua conduta.", "B) Alfredo será beneficiado pela incidência da lei mais benéfica, ainda que se trate de crime continuado, já que estava com as drogas antes da vigência da nova lei.", "C) a defesa de Alfredo deverá alegar que o Código Penal adotou a teoria do resultado, para que se busque a aplicação da lei mais benéfica.", "D) ainda que não tenha cessado a permanência, a lei penal mais grave não pode retroagir em prejuízo do réu.", "E) é possível que Alfredo seja punido pela lei penal mais grave, uma vez que se trata de crime permanente, de modo que a lei mais grave pode ser aplicada enquanto não cessada a permanência."], "gabarito": "E", "comentario": "Guardar droga é conduta permanente, que durou até a apreensão, já sob a lei nova. Pela Súmula 711 do STF, aplica-se a lei mais grave."}
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Consultor Legislativo (Câmara dos Deputados)",
+      "tipo": "me",
+      "enunciado": "Em relação à aplicação da lei penal no tempo, é correto afirmar que",
+      "alternativas": [
+        "A) a lei penal mais branda não retroage no caso de crime permanente ou continuado.",
+        "B) a lei penal posterior, benéfica para o réu, não pode ser aplicada se o processo já estiver na fase de execução da condenação.",
+        "C) a lei penal superveniente mais rigorosa retroage apenas em caso de reincidência.",
+        "D) a lei penal posterior retroage desde que seja benéfica para o réu, mesmo já tendo sido prolatada a decisão condenatória transitada em julgado.",
+        "E) a lei penal temporária ou excepcional sempre será revogada pela legislação posterior."
+      ],
+      "gabarito": "D",
+      "comentario": "D é o art. 2º, parágrafo único, do CP. A lei benéfica retroage também nos crimes permanentes e na execução (A e B erradas), a lei grave nunca retroage (C), e a lei temporária é ultra-ativa, não dependendo de revogação (E)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Magistratura (ENAM)",
+      "tipo": "me",
+      "enunciado": "Sobre a eficácia da Lei Penal no tempo, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para a falsa. ( ) A Lei Penal temporária ou excepcional, mesmo após a sua autorrevogação, goza de ultra- atividade, sendo aplicada ao fato praticado durante a sua vigência. ( ) A lei posterior, que deixa de considerar determinado fato como criminoso, retroage para alcançar fatos anteriores, ainda que definitivamente julgados no âmbito criminal, cessando, em virtude dela, a execução e os efeitos penais e extrapenais da sentença condenatória. ( ) No crime permanente, se este é iniciado sob a eficácia de uma lei e sua situação consumativa danosa persiste já sob a vigência de uma lei nova, aplica-se esta, ainda que mais severa que a primeira, por ela revogada. As afirmativas são, respectivamente:",
+      "alternativas": [
+        "A) F – F – V.",
+        "B) V – V – V.",
+        "C) V – V – F.",
+        "D) F – V – F.",
+        "E) V – F – V."
+      ],
+      "gabarito": "E",
+      "comentario": "A primeira é verdadeira (art. 3º do CP) e a terceira também (Súmula 711 do STF). A segunda é falsa porque a abolitio não atinge os efeitos extrapenais da condenação."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Conciliador (TJ-BA)",
+      "tipo": "me",
+      "enunciado": "Petrônio foi condenado, definitivamente, às penas de quatro anos de reclusão e dez dias-multa, em razão da prática do crime de roubo circunstanciado pelo emprego de arma de fogo. Após o trânsito em julgado da sentença penal condenatória, houve a edição da lei XYZ, que deixou de considerar o emprego de arma de fogo como causa de aumento de pena no delito de roubo. Nesse cenário, é correto afirmar que a nova legislação:",
+      "alternativas": [
+        "A) não retroagirá, considerando que a retroatividade da lei penal se restringe às hipóteses de abolitio criminis, quando a lei não mais considera o fato como criminoso;",
+        "B) retroagirá, desde que a lei entre em vigor antes do início do cumprimento da pena;",
+        "C) não retroagirá, considerando o princípio da irretroatividade da lei penal;",
+        "D) retroagirá, considerando que a nova lei é benéfica ao acusado;",
+        "E) não retroagirá, considerando que a lei não prejudicará a coisa julgada."
+      ],
+      "gabarito": "D",
+      "comentario": "A retirada de uma majorante é lex mitior, que retroage mesmo após o trânsito em julgado (art. 2º, parágrafo único). A retroatividade benéfica não se limita à abolitio nem é barrada pela coisa julgada ou pelo início da execução."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Advogado (Câmara Municipal de Fortaleza)",
+      "tipo": "me",
+      "enunciado": "Acerca da aplicação da lei penal, analise as disposições a seguir. I. A lei penal excepcional é dotada de ultratividade e aplica-se aos fatos praticados durante sua vigência mesmo após sua revogação. II. A regra da irretroatividade da lei penal não admite exceções. III. No tocante à definição do tempo do crime, é aplicável a teoria da atividade. Está correto o que se afirma em",
+      "alternativas": [
+        "A) I, apenas.",
+        "B) II, apenas.",
+        "C) I e II, apenas.",
+        "D) I e III, apenas.",
+        "E) I, II e III."
+      ],
+      "gabarito": "D",
+      "comentario": "I traduz o art. 3º e III o art. 4º do CP. II está errada porque a irretroatividade cede diante da lei mais benéfica (CF, art. 5º, XL)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Delegado de Polícia (PC-SC)",
+      "tipo": "me",
+      "enunciado": "Um pacote legislativo resultou na aprovação de três novas leis penais no Congresso Nacional. A Lei A revogou o crime previsto no art. 28 da Lei de Drogas (Lei nº 11.343/06). Noutro giro, a Lei B alterou o texto do art. 213 do Código Penal, passando a prever para o crime de estupro a pena de 8 a 12 anos de reclusão. Por fim, a Lei C alterou o art. 155 do Código Penal, passando a prever para o crime de furto simples a pena de detenção de 1 a 5 anos. Em relação ao tema, assinale a afirmativa correta.",
+      "alternativas": [
+        "A) A lei A se refere à hipótese de irretroatividade da lei penal mais severa.",
+        "B) As leis A e C constituem hipóteses de novatio legis in mellius.",
+        "C) As leis B e C se referem à hipótese de retroatividade da lei penal mais benéfica.",
+        "D) A lei B se refere à hipótese de ultratividade da lei anterior mais benéfica.",
+        "E) A lei C se refere à hipótese de novatio legis incriminadora."
+      ],
+      "gabarito": "D",
+      "comentario": "A Lei B piora a pena do estupro, então não retroage e a lei anterior continua regendo os fatos passados (ultra-atividade). A Lei A é abolitio criminis, e a Lei C não cria crime novo: o furto já existia."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Técnico - Área Administrativa (DPE-RS)",
+      "tipo": "me",
+      "enunciado": "1º cenário: em 01/04/2023, em razão de circunstâncias extraordinárias e de forma fundamentada, foi editada, pelo Congresso Nacional, uma lei penal excepcional. 2º cenário: em 01/04/2023, em razão de circunstâncias pontuais e de forma fundamentada, foi editada, pelo Congresso Nacional, uma lei penal temporária. Nesses cenários, à luz das disposições do Código Penal, é correto afirmar que os fatos praticados durante a vigência da lei penal excepcional:",
+      "alternativas": [
+        "A) somente serão por ela regidos enquanto perdurarem as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação, salvo se a nova legislação for mais benéfica ao acusado;",
+        "B) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma, salvo se a nova legislação for mais benéfica ao acusado. Por outro lado, os fatos praticados durante a vigência da lei penal temporária somente serão por ela regidos no período de duração da legislação;",
+        "C) somente serão por ela regidos enquanto perdurarem as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação;",
+        "D) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma. No mesmo sentido, os fatos praticados durante a vigência da lei penal temporária serão por ela regidos, mesmo após o transcurso do período de duração da legislação;",
+        "E) serão por ela regidos, ainda que cessadas as circunstâncias que ensejaram a edição da norma. Por outro lado, os fatos praticados durante a vigência da lei penal temporária somente serão por ela regidos no período de duração da legislação."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 3º dá o mesmo tratamento às duas espécies: ambas são ultra-ativas. Qualquer alternativa que trate excepcional e temporária de forma diferente está errada."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Auditor Fiscal da Receita Estadual (SEFAZ-MG)",
+      "tipo": "me",
+      "enunciado": "Acerca do Princípio da Legalidade Penal, analise as afirmativas a seguir. I. O princípio da anterioridade penal impede a aplicação da lei nova que agrave a pena quando a sua vigência é posterior ao início da execução do delito, nos crimes permanentes, ainda que atinja etapa da permanência. II. A lei nova que, de qualquer forma, beneficie o acusado deve ser imediatamente aplicável; se o benefício for parcial, despreza-se a parte que prejudica o réu, aplicando-se apenas a parte benéfica. III. O princípio da legalidade da lei penal autoriza a ultratividade da lei penal em prejuízo do acusado, quando se tratar de norma legal de natureza temporária ou excepcional. Está correto o que se afirma em",
+      "alternativas": [
+        "A) I, apenas.",
+        "B) II, apenas.",
+        "C) III, apenas.",
+        "D) II e III, apenas.",
+        "E) I, II e III."
+      ],
+      "gabarito": "C",
+      "comentario": "I contraria a Súmula 711 do STF e II descreve a combinação de leis, vedada pela ponderação unitária. III é correta: as leis temporárias e excepcionais são ultra-ativas mesmo quando gravosas."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Auxiliar Técnico Pericial (POLITEC-AP)",
+      "tipo": "me",
+      "enunciado": "Mário, com inveja de Helena, sua colega de trabalho, resolveu sequestrá-la com a finalidade de impedi-la de participar de um processo seletivo profissional. Para tanto, Mário privou Helena de sua liberdade por uma semana, período em que foram realizados os testes do processo seletivo, fazendo com que Helena perdesse a oportunidade. Ocorre que, no meio da semana em que Helena restou privada de sua liberdade, entrou em vigor nova lei recrudescendo a sanção penal para o delito de crime de sequestro e cárcere privado. Nessa situação hipotética, podemos afirmar que",
+      "alternativas": [
+        "A) a nova lei não poderá ser aplicada, por ser lei penal nova mais gravosa.",
+        "B) a nova lei não poderá ser aplicada, porque o crime iniciou-se sob a égide de lei mais benéfica e, em se tratando de crime continuado, a lei menos gravosa deve ser aplicada.",
+        "C) a nova lei não poderá ser aplicada, porque o crime iniciou-se sob a égide de lei mais benéfica e, em se tratando de crime permanente, a lei menos gravosa deve ser aplicada.",
+        "D) a lei nova mais gravosa deverá ser aplicada, uma vez que o crime de sequestro é crime permanente.",
+        "E) a lei nova mais gravosa deverá ser aplicada, uma vez que o crime de sequestro é crime continuado."
+      ],
+      "gabarito": "D",
+      "comentario": "Sequestro é crime permanente, e a lei nova entrou em vigor antes de cessar a privação da liberdade. Aplica-se a Súmula 711 do STF; E erra ao chamar o crime de continuado."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Auditor de Controle Externo - Direito (TCE-TO)",
+      "tipo": "me",
+      "enunciado": "A respeito das normas e princípios que regem a aplicação da lei penal no tempo e no espaço, é correto afirmar que:",
+      "alternativas": [
+        "A) admite-se sejam as normas penais incriminadoras criadas por lei, medida provisória ou decreto legislativo;",
+        "B) considera-se praticado o crime no momento de seu resultado, ainda que outro seja o momento da ação ou omissão;",
+        "C) aplica-se a lei penal incriminadora mais gravosa a fatos anteriores já decididos por sentença condenatória transitada em julgado;",
+        "D) aplicam-se as regras gerais do Código Penal aos crimes previstos em lei especial, se esta dispuser de maneira diversa;",
+        "E) aplica-se a lei penal temporária, embora decorrido o período de sua duração, aos fatos praticados durante a sua vigência."
+      ],
+      "gabarito": "E",
+      "comentario": "E é o art. 3º do CP. A viola a reserva legal, B inverte a teoria da atividade, C admite retroatividade gravosa e D inverte o art. 12 (as regras gerais valem se a lei especial não dispuser de modo diverso)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Consultor Legislativo - Direito Penal (Senado Federal)",
+      "tipo": "me",
+      "enunciado": "A lei penal mais grave pode ser aplicada ao réu de um crime cuja execução iniciou-se antes da sua vigência",
+      "alternativas": [
+        "A) se for um crime considerado hediondo.",
+        "B) se a nova lei tornar mais severa apenas a regra para a progressão de regime de cumprimento da pena.",
+        "C) o réu for reincidente específico.",
+        "D) a nova lei for uma lei penal temporária.",
+        "E) a realização da ação típica estender-se para além da entrada em vigor da nova lei."
+      ],
+      "gabarito": "E",
+      "comentario": "Só se aplica a lei mais grave quando a conduta ainda está em curso quando ela entra em vigor (crime permanente ou continuado, Súmula 711 do STF). Hediondez, reincidência ou regra de progressão não autorizam retroatividade gravosa."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2022",
+      "cargo": "Analista Técnico - Direito (TCE-TO)",
+      "tipo": "me",
+      "enunciado": "Manuel praticou crime de sequestro contra a vítima Carla, que se encontrava em cativeiro há três meses. Durante esse período em que a vítima se encontrava privada da sua liberdade, entrou em vigor lei penal nova, prevendo aumento de pena para o crime de sequestro, o qual só cessou após a lei nova ter entrado em vigor. Diante dessa hipótese, quanto à aplicação da lei penal no tempo, é correto afirmar que:",
+      "alternativas": [
+        "A) não poderá ser aplicada a lei posterior mais grave, a qual não possui ultratividade;",
+        "B) será aplicada a lei penal posterior mais grave, cuja vigência é anterior à cessação da permanência do crime;",
+        "C) não poderá ser aplicada a lei posterior mais grave, que só retroagirá se for mais benéfica ao réu;",
+        "D) será aplicada a lei penal anterior, em obediência ao princípio tempus regit actum ;",
+        "E) não poderá ser aplicada a lei penal mais grave, pois não se admite a novatio legis in pejus."
+      ],
+      "gabarito": "B",
+      "comentario": "B reproduz a lógica da Súmula 711 do STF. As demais tratam o caso como retroatividade gravosa, mas a lei nova vigorava enquanto o sequestro ainda era praticado."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2011",
+      "cargo": "OAB - Exame de Ordem (questão adaptada)",
+      "tipo": "ce",
+      "enunciado": "As leis penais temporárias e excepcionais são dotadas de ultra-atividade. Por tal motivo, são aplicáveis a qualquer delito, desde que seus resultados tenham ocorrido durante sua vigência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A primeira parte está certa, mas o critério é a data da conduta, não do resultado (teoria da atividade, art. 4º). E a lei só alcança os fatos que ela própria tipifica, não qualquer delito."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2011",
+      "cargo": "OAB - Exame de Ordem (questão adaptada)",
+      "tipo": "ce",
+      "enunciado": "Na ocorrência de sucessão de leis penais no tempo, não será possível a aplicação da lei penal intermediária mesmo se ela configurar a lei mais favorável.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A lei intermediária mais benéfica é aplicada: retroage ao fato e permanece ultra-ativa depois de revogada pela lei mais grave."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2016",
+      "cargo": "OAB - Exame de Ordem XIX",
+      "tipo": "me",
+      "enunciado": "Em razão do aumento do número de crimes de dano qualificado contra o patrimônio da União (pena: detenção de 6 meses a 3 anos e multa), foi editada uma lei que passou a prever que, entre 20 de agosto de 2015 e 31 de dezembro de 2015, tal delito (Art. 163, parágrafo único, inciso III, do Código Penal) passaria a ter pena de 2 a 5 anos de detenção. João, em 20 de dezembro de 2015, destrói dolosamente um bem de propriedade da União, razão pela qual foi denunciado, em 8 de janeiro de 2016, como incurso nas sanções do Art. 163, parágrafo único, inciso III, do Código Penal. Considerando a hipótese narrada, no momento do julgamento, em março de 2016, deverá ser considerada, em caso de condenação, a pena de",
+      "alternativas": [
+        "A) 6 meses a 3 anos de detenção, pois a Constituição prevê o princípio da retroatividade da lei penal mais benéfica ao réu.",
+        "B) 2 a 5 anos de detenção, pois a lei temporária tem ultratividade gravosa.",
+        "C) 6 meses a 3 anos de detenção, pois aplica-se o princípio do tempus regit actum (tempo rege o ato).",
+        "D) 2 a 5 anos de detenção, pois a lei excepcional tem ultratividade gravosa."
+      ],
+      "gabarito": "B",
+      "comentario": "A lei tinha data certa de início e fim, portanto é temporária, e se aplica ao fato praticado em sua vigência (art. 3º). D chega à pena certa, mas classifica mal a lei."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2017",
+      "cargo": "Técnico Judiciário (TJ-AL)",
+      "tipo": "me",
+      "enunciado": "Disposições constitucionais e disposições legais tratam do tema aplicação da lei penal no tempo, sendo certo que existem peculiaridades aplicáveis às normas de natureza penal. Sobre o tema, é correto afirmar que:",
+      "alternativas": [
+        "A) a lei penal posterior mais favorável possui efeitos retroativos, sendo aplicável aos fatos anteriores, desde que até o trânsito em julgado da ação penal;",
+        "B) a abolitio criminis é causa de extinção da punibilidade, fazendo cessar os efeitos penais e civis da condenação;",
+        "C) a lei penal excepcional, ainda que mais gravosa, possui ultratividade em relação aos fatos praticados durante sua vigência;",
+        "D) os tipos penais temporários poderão ser criados através de medida provisória;",
+        "E) a combinação de leis favoráveis, de acordo com a atual jurisprudência do Superior Tribunal de Justiça, é admitida no momento da aplicação da pena."
+      ],
+      "gabarito": "C",
+      "comentario": "C traduz o art. 3º. A ignora a retroatividade após o trânsito, B esquece que os efeitos civis permanecem, D viola a reserva legal e E contraria a Súmula 501 do STJ."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2017",
+      "cargo": "Advogado Legislativo (Câmara Municipal de Salvador)",
+      "tipo": "me",
+      "enunciado": "Em razão da situação política do país, foi elaborada e publicada, em 01.01.2017, lei de conteúdo penal prevendo que, especificamente durante o período de 01.02.2017 até 30.11.2017, a pena do crime de corrupção passiva seria de 03 a 15 anos de reclusão e multa, ou seja, superior àquela prevista no Código Penal, sendo que, ao final do período estipulado na lei, a sanção penal do delito voltaria a ser a prevista no Art. 317 do Código Penal (02 a 12 anos de reclusão e multa). No dia 05.04.2017, determinado vereador pratica crime de corrupção passiva, mas somente vem a ser denunciado pelos fatos em 22.01.2018. Considerando a situação hipotética narrada, o advogado do vereador denunciado deverá esclarecer ao seu cliente que, em caso de condenação, será aplicada a pena de:",
+      "alternativas": [
+        "A) 02 a 12 anos, observando-se o princípio da irretroatividade da lei penal mais gravosa;",
+        "B) 03 a 15 anos, diante da natureza de lei temporária da norma que vigia na data dos fatos;",
+        "C) 02 a 12 anos, observando-se o princípio da retroatividade da lei penal mais benéfica;",
+        "D) 03 a 15 anos, diante da natureza de lei excepcional da norma que vigia na data dos fatos;",
+        "E) 02 a 12 anos, aplicando-se, por analogia, a lei penal mais favorável ao réu."
+      ],
+      "gabarito": "B",
+      "comentario": "A lei tinha período definido, logo é temporária e ultra-ativa: aplica-se ao crime cometido em abril de 2017. A volta da pena do art. 317 é a autorrevogação natural, que não beneficia o réu."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2019",
+      "cargo": "Analista Processual (MP-RJ)",
+      "tipo": "me",
+      "enunciado": "Renato, Bruno e Diego praticaram diferentes crimes de roubo com emprego de armas brancas. Renato, no ano de 2017, foi condenado definitivamente pelo crime de roubo majorado pelo emprego de arma, pois, em 2015, teria, com grave ameaça exercida com emprego de faca, subtraído um celular. Bruno foi condenado, em primeira instância, em março de 2018, também pelo crime de roubo majorado pelo emprego de arma, já que teria utilizado um canivete para ameaçar a vítima e subtrair sua bolsa. A decisão ainda está pendente de confirmação diante de recurso do Ministério Público, apenas. Diego, por sua vez, responde à ação penal pela suposta prática de crime de roubo majorado pelo emprego de arma, que seria um martelo, por fatos que teriam ocorrido em fevereiro de 2018, estando o processo ainda em fase de instrução probatória. Ocorre que, em abril de 2018, entrou em vigor lei alterando o art. 157 do CP, sendo revogado o inciso I do parágrafo 2º, e passando a prever que apenas o crime de roubo com emprego de arma de fogo funcionaria como causa de aumento de pena. Considerando apenas as informações expostas e que a inovação legislativa não teria inconstitucionalidades, as novas previsões:",
+      "alternativas": [
+        "A) seriam aplicáveis a Diego, que ainda não possui sentença condenatória em seu desfavor, com base no princípio da retroatividade da lei penal benéfica, mas não seriam aplicáveis a Renato e Bruno;",
+        "B) não seriam aplicáveis a Renato, que já possui condenação com trânsito em julgado, aplicando-se o princípio da irretroatividade da lei penal, mas deveriam ser aplicadas a Bruno e Diego;",
+        "C) não seriam aplicáveis a Renato, Bruno nem a Diego, já que os fatos imputados teriam ocorrido antes de sua entrada em vigor, aplicando-se o princípio da irretroatividade da lei penal;",
+        "D) seriam aplicáveis a Renato, Bruno e Diego, em razão do princípio da retroatividade da lei penal mais benéfica;",
+        "E) seriam aplicáveis apenas a Bruno e Diego, mas não a Renato, diante do princípio do tempus regit actum."
+      ],
+      "gabarito": "D",
+      "comentario": "A retirada da majorante é lex mitior e alcança todos os fatos anteriores, inclusive com trânsito em julgado (art. 2º, parágrafo único). Para Renato, a aplicação cabe ao juízo da execução."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2021",
+      "cargo": "Oficial de Polícia Civil (PC-RJ)",
+      "tipo": "me",
+      "enunciado": "O crime de atentado violento ao pudor, a partir da vigência da Lei nº 12.015/2009, deixou de estar descrito no Art. 214 do Código Penal, mas todas as elementares passaram a integrar o tipo de estupro (Art. 213 do Código Penal). A tal fenômeno se dá o nome de:",
+      "alternativas": [
+        "A) princípio da continuidade normativo-típica;",
+        "B) abolitio criminis;",
+        "C) extra-atividade;",
+        "D) novatio legis in mellius;",
+        "E) ultra-atividade."
+      ],
+      "gabarito": "A",
+      "comentario": "A conduta não deixou de ser crime: apenas mudou de dispositivo. Por isso não houve abolitio, e sim continuidade normativo-típica."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2020",
+      "cargo": "Estágio - Direito (MP-RJ)",
+      "tipo": "me",
+      "enunciado": "Em outubro de 2019, Carlos iniciou a execução de um grande crime de extorsão mediante sequestro, sendo que a restrição da liberdade da vítima durou mais de 60 (sessenta) dias. Ocorre que, no mês de novembro de 2019, quando o delito já estava consumado, entrou em vigor lei penal que aumentou a pena do crime de extorsão mediante sequestro. A vítima apenas conseguiu sua liberdade no dia de Natal do ano de 2019, mesma data em que houve obtenção da vantagem financeira pelo autor do fato, tendo ela comparecido em janeiro de 2020 ao Ministério Público para narrar o ocorrido. Oferecida denúncia em face de Carlos pela prática do crime de extorsão mediante sequestro e confirmada a autoria em instrução probatória, o promotor de justiça poderá requerer a condenação de Carlos com base na:",
+      "alternativas": [
+        "A) lei em vigor em outubro de 2019, momento em que foi consumado o crime imputado, aplicando-se ao Direito Penal o princípio do tempus regit actum;",
+        "B) lei em vigor no momento da apresentação das alegações finais, ainda que mais gravosa, aplicando-se ao Direito Penal o princípio do tempus regit actum;",
+        "C) lei em vigor em outubro de 2019, por ser aplicável ao Direito Penal o princípio da irretroatividade da lei penal mais gravosa;",
+        "D) inovação legislativa, pois o crime imputado somente restou consumado no dia da obtenção da vantagem indevida;",
+        "E) inovação legislativa, ainda que mais gravosa, em razão da natureza do crime imputado."
+      ],
+      "gabarito": "E",
+      "comentario": "A extorsão mediante sequestro é crime permanente e se consuma com a privação da liberdade, mas a permanência durou até dezembro. Aplica-se a lei nova (Súmula 711 do STF); D erra o momento da consumação."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2021",
+      "cargo": "Analista (DPE-AM)",
+      "tipo": "me",
+      "enunciado": "Alfredo está guardando em seu armário uma sacola contendo quase 900 gramas de entorpecentes. A sacola está em sua casa desde 11 de janeiro de 2001. Acontece que, em 14 de abril de 2001, entra em vigor, na data de sua publicação, uma lei que pune de forma mais gravosa a prática do delito de tráfico. A polícia, no dia 15 de maio de 2001, com mandado de busca e apreensão, ingressa na casa de Alfredo e localiza as drogas. Considerando as regras a respeito da lei penal no tempo,",
+      "alternativas": [
+        "A) uma vez que se trata de crime permanente, Alfredo se beneficiará com a lei que vigia no dia em que se iniciou sua conduta.",
+        "B) Alfredo será beneficiado pela incidência da lei mais benéfica, ainda que se trate de crime continuado, já que estava com as drogas antes da vigência da nova lei.",
+        "C) a defesa de Alfredo deverá alegar que o Código Penal adotou a teoria do resultado, para que se busque a aplicação da lei mais benéfica.",
+        "D) ainda que não tenha cessado a permanência, a lei penal mais grave não pode retroagir em prejuízo do réu.",
+        "E) é possível que Alfredo seja punido pela lei penal mais grave, uma vez que se trata de crime permanente, de modo que a lei mais grave pode ser aplicada enquanto não cessada a permanência."
+      ],
+      "gabarito": "E",
+      "comentario": "Guardar droga é conduta permanente, que durou até a apreensão, já sob a lei nova. Pela Súmula 711 do STF, aplica-se a lei mais grave."
+    }
   ],
   "lei": []
 }

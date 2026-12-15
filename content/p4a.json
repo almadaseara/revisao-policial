@@ -168,6 +168,19 @@
       ],
       "exemplo": "Janaína, desempregada, sem dinheiro para comida, subtrai quatro maçãs para alimentar os filhos famintos. Furto famélico: estado de necessidade (de terceiro).",
       "atencao": "Não confunda: legítima defesa recíproca (real × real) é impossível; estado de necessidade recíproco é possível."
+    },
+    {
+      "titulo": "K. Estado de necessidade: exemplos e requisitos",
+      "texto": [
+        "Age em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou voluntariamente, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir (CP, art. 24)."
+      ],
+      "itens": [
+        "Quebrar a porta de uma casa em chamas para resgatar criança.",
+        "Dano a veículo alheio para escapar de incêndio.",
+        "Exceção: quem tem dever legal de enfrentar o perigo, como bombeiro, não pode alegar estado de necessidade para se omitir."
+      ],
+      "exemplo": "Bombeiro que deixa de entrar num prédio em chamas, alegando perigo, não age em estado de necessidade, por dever legal.",
+      "atencao": "Pegadinha: estado de necessidade exige perigo que não foi provocado voluntariamente pelo agente."
     }
   ],
   "mnem": [],
@@ -288,79 +301,437 @@
     }
   ],
   "prova": [
-    {"ponto": "Natureza da excludente de ilicitude", "banca": "Ambas", "como": "Pergunta se a excludente afasta a tipicidade, a ilicitude ou a culpabilidade. A resposta é a ilicitude: o fato continua típico."},
-    {"ponto": "Rol do art. 23", "banca": "Ambas", "como": "Listas misturando coação irresistível, obediência hierárquica, desistência voluntária ou embriaguez com as quatro excludentes legais."},
-    {"ponto": "Perigo atual × iminente", "banca": "Ambas", "como": "Reescreve o art. 24 com \"perigo atual ou iminente\". Só o perigo atual está no texto legal."},
-    {"ponto": "Teoria unitária", "banca": "Ambas", "como": "Pede a teoria adotada pelo CP e a consequência de sacrificar bem de valor maior (crime com redução de 1/3 a 2/3)."},
-    {"ponto": "Art. 24, §2º", "banca": "Ambas", "como": "Pergunta o que ocorre quando era razoável exigir o sacrifício do direito ameaçado. Pegadinha: \"desnatura-se o estado de necessidade\" ou \"exclui a culpabilidade\"."},
-    {"ponto": "Dever legal de enfrentar o perigo", "banca": "Ambas", "como": "Caso de bombeiro ou policial. Lembre do §1º e da ressalva doutrinária de que não se exige heroísmo."},
-    {"ponto": "Perigo provocado pelo agente", "banca": "Cebraspe", "como": "Caso do sujeito que causa o naufrágio ou o incêndio e depois sacrifica outro para se salvar: não há estado de necessidade."},
-    {"ponto": "Inevitabilidade e fuga", "banca": "Ambas", "como": "Compara com a legítima defesa: no estado de necessidade, havendo outro modo de evitar o perigo, não há excludente."},
-    {"ponto": "Ataque de animal", "banca": "Ambas", "como": "Cão solto que ataca: estado de necessidade. Cão atiçado pelo dono: legítima defesa. FGV cobra os dois cenários."},
-    {"ponto": "Colete salva-vidas / paraquedas", "banca": "Ambas", "como": "Vida contra vida em naufrágio ou queda de avião: estado de necessidade justificante. Pegadinha: chamar de legítima defesa ou de inexigibilidade."},
-    {"ponto": "Estado de necessidade agressivo × defensivo", "banca": "AOCP", "como": "Pede a classificação no caso concreto (uso do carro do vizinho = agressivo)."},
-    {"ponto": "Estado de necessidade putativo", "banca": "Cebraspe", "como": "Aplica o art. 20, §1º: erro inevitável isenta de pena; erro evitável gera crime culposo, se previsto."},
-    {"ponto": "Furto famélico e miserabilidade", "banca": "Ambas", "como": "Furto de alimentos para matar a fome imediata: estado de necessidade. Mera alegação de pobreza, sem perigo atual: não basta."},
-    {"ponto": "Estado de necessidade recíproco", "banca": "Cebraspe", "como": "Afirma que é impossível, confundindo com legítima defesa recíproca. É possível se ninguém provocou o perigo."},
-    {"ponto": "Elemento subjetivo", "banca": "Cebraspe", "como": "Caso em que o agente desconhece a situação justificante: não há excludente."}
+    {
+      "ponto": "Natureza da excludente de ilicitude",
+      "banca": "Ambas",
+      "como": "Pergunta se a excludente afasta a tipicidade, a ilicitude ou a culpabilidade. A resposta é a ilicitude: o fato continua típico."
+    },
+    {
+      "ponto": "Rol do art. 23",
+      "banca": "Ambas",
+      "como": "Listas misturando coação irresistível, obediência hierárquica, desistência voluntária ou embriaguez com as quatro excludentes legais."
+    },
+    {
+      "ponto": "Perigo atual × iminente",
+      "banca": "Ambas",
+      "como": "Reescreve o art. 24 com \"perigo atual ou iminente\". Só o perigo atual está no texto legal."
+    },
+    {
+      "ponto": "Teoria unitária",
+      "banca": "Ambas",
+      "como": "Pede a teoria adotada pelo CP e a consequência de sacrificar bem de valor maior (crime com redução de 1/3 a 2/3)."
+    },
+    {
+      "ponto": "Art. 24, §2º",
+      "banca": "Ambas",
+      "como": "Pergunta o que ocorre quando era razoável exigir o sacrifício do direito ameaçado. Pegadinha: \"desnatura-se o estado de necessidade\" ou \"exclui a culpabilidade\"."
+    },
+    {
+      "ponto": "Dever legal de enfrentar o perigo",
+      "banca": "Ambas",
+      "como": "Caso de bombeiro ou policial. Lembre do §1º e da ressalva doutrinária de que não se exige heroísmo."
+    },
+    {
+      "ponto": "Perigo provocado pelo agente",
+      "banca": "Cebraspe",
+      "como": "Caso do sujeito que causa o naufrágio ou o incêndio e depois sacrifica outro para se salvar: não há estado de necessidade."
+    },
+    {
+      "ponto": "Inevitabilidade e fuga",
+      "banca": "Ambas",
+      "como": "Compara com a legítima defesa: no estado de necessidade, havendo outro modo de evitar o perigo, não há excludente."
+    },
+    {
+      "ponto": "Ataque de animal",
+      "banca": "Ambas",
+      "como": "Cão solto que ataca: estado de necessidade. Cão atiçado pelo dono: legítima defesa. FGV cobra os dois cenários."
+    },
+    {
+      "ponto": "Colete salva-vidas / paraquedas",
+      "banca": "Ambas",
+      "como": "Vida contra vida em naufrágio ou queda de avião: estado de necessidade justificante. Pegadinha: chamar de legítima defesa ou de inexigibilidade."
+    },
+    {
+      "ponto": "Estado de necessidade agressivo × defensivo",
+      "banca": "AOCP",
+      "como": "Pede a classificação no caso concreto (uso do carro do vizinho = agressivo)."
+    },
+    {
+      "ponto": "Estado de necessidade putativo",
+      "banca": "Cebraspe",
+      "como": "Aplica o art. 20, §1º: erro inevitável isenta de pena; erro evitável gera crime culposo, se previsto."
+    },
+    {
+      "ponto": "Furto famélico e miserabilidade",
+      "banca": "Ambas",
+      "como": "Furto de alimentos para matar a fome imediata: estado de necessidade. Mera alegação de pobreza, sem perigo atual: não basta."
+    },
+    {
+      "ponto": "Estado de necessidade recíproco",
+      "banca": "Cebraspe",
+      "como": "Afirma que é impossível, confundindo com legítima defesa recíproca. É possível se ninguém provocou o perigo."
+    },
+    {
+      "ponto": "Elemento subjetivo",
+      "banca": "Cebraspe",
+      "como": "Caso em que o agente desconhece a situação justificante: não há excludente."
+    }
   ],
   "flash": [
-    {"f": "Art. 23: não há crime quando o agente pratica o fato em estado de ____, em legítima ____, em estrito cumprimento de ____ ou no exercício regular de ____.", "v": "necessidade · defesa · dever legal · direito."},
-    {"f": "Com excludente de ilicitude, o fato é típico?", "v": "Sim. O fato continua típico, mas é lícito; por isso não há crime."},
-    {"f": "Tipicidade como ratio cognoscendi: qual a consequência prática?", "v": "O fato típico presume-se ilícito; quem alega a excludente deve demonstrá-la ou gerar dúvida razoável."},
-    {"f": "Excludente genérica × específica: exemplo de específica.", "v": "Genérica: art. 23, vale para todos os crimes. Específica: aborto permitido (art. 128)."},
-    {"f": "Consentimento do ofendido é excludente legal ou supralegal?", "v": "Supralegal: não está no CP, mas é aceito pela doutrina."},
-    {"f": "Coação moral irresistível exclui a ilicitude?", "v": "Não. Exclui a culpabilidade (inexigibilidade de conduta diversa), art. 22."},
-    {"f": "Estado de necessidade exige perigo atual ou admite iminente?", "v": "Só perigo atual (art. 24). A legítima defesa é que admite agressão iminente."},
-    {"f": "Bem sacrificado de valor maior que o salvo: consequência no CP.", "v": "Há crime, mas a pena pode ser reduzida de um a dois terços (art. 24, §2º)."},
-    {"f": "Teoria do estado de necessidade adotada pelo CP comum.", "v": "Unitária: o estado de necessidade é sempre justificante."},
-    {"f": "Qual diploma adota a teoria diferenciadora?", "v": "O Código Penal Militar (justificante e exculpante)."},
-    {"f": "Avião caindo, um só paraquedas; Marcos mata João para ficar com ele. Crime?", "v": "Não. Vida × vida: estado de necessidade justificante (teoria unitária)."},
-    {"f": "Agente provoca dolosamente o naufrágio e mata outro passageiro para ficar com o colete. Estado de necessidade?", "v": "Não. Perigo provocado por sua vontade afasta a excludente."},
-    {"f": "Divergência sobre \"perigo que não provocou por sua vontade\".", "v": "Uma corrente: só a provocação dolosa impede. Outra: dolosa ou culposa impedem."},
-    {"f": "Bombeiro pode alegar estado de necessidade para não entrar no incêndio?", "v": "Em regra, não (art. 24, §1º). Mas não se exige heroísmo diante de risco desproporcional."},
-    {"f": "Guarnição de 4 policiais com uma arma longa não enfrenta um bonde fortemente armado. Solução da FGV?", "v": "Estado de necessidade: o dever legal não exige ato heroico."},
-    {"f": "Estado de necessidade × legítima defesa: obrigação de fugir.", "v": "EN: se dava para evitar de outro modo, não há excludente. LD: o agredido não precisa fugir."},
-    {"f": "Estado de necessidade agressivo × defensivo.", "v": "Agressivo: sacrifica bem de terceiro inocente. Defensivo: sacrifica bem de quem causou o perigo."},
-    {"f": "Guilherme usa o carro do vizinho, sem consentimento, para levar o filho ao hospital. Classificação?", "v": "Estado de necessidade agressivo (o vizinho não causou o perigo)."},
-    {"f": "Estado de necessidade putativo por erro inevitável: consequência.", "v": "Isenção de pena (art. 20, §1º)."},
-    {"f": "Estado de necessidade putativo por erro evitável: consequência.", "v": "Responde por crime culposo, se houver previsão legal (art. 20, §1º, parte final)."},
-    {"f": "Dois náufragos lutam pela mesma tábua, nenhum causou o naufrágio. É possível estado de necessidade para ambos?", "v": "Sim: estado de necessidade recíproco."},
-    {"f": "Em estado de necessidade, Paulo atira em Mário mas acerta João. Situação?", "v": "Continua amparado: erro na execução, considera-se a vítima visada (art. 73)."},
-    {"f": "Cão de rua ataca Sérgio, que o mata com um canivete. Tese?", "v": "Estado de necessidade (ataque espontâneo de animal não é agressão injusta)."},
-    {"f": "Leandro atiça seu pitbull contra Jonas, que mata o cão. Tese?", "v": "Legítima defesa: o animal é instrumento da agressão humana."},
-    {"f": "Mera alegação de dificuldade financeira configura estado de necessidade?", "v": "Não, segundo o STJ. Pode, excepcionalmente, afastar a culpabilidade por inexigibilidade."},
-    {"f": "Mãe desempregada furta maçãs para alimentar os filhos famintos. Tese?", "v": "Furto famélico: estado de necessidade de terceiro."},
-    {"f": "O estado de necessidade se comunica aos coautores?", "v": "Sim. Afastada a ilicitude, o fato é lícito para todos."},
-    {"f": "Quem age em estado de necessidade responde por excesso?", "v": "Sim, por excesso doloso ou culposo (art. 23, parágrafo único)."},
-    {"f": "Requisito subjetivo de toda excludente.", "v": "Conhecimento da situação justificante (agir sabendo e para salvar o bem)."},
-    {"f": "Art. 24: \"nem podia de outro modo ____, direito próprio ou ____, cujo sacrifício, nas circunstâncias, não era ____ exigir-se.\"", "v": "evitar · alheio · razoável."},
-    {"f": "Art. 24, §1º: não pode alegar estado de necessidade quem tinha o ____.", "v": "dever legal de enfrentar o perigo."},
-    {"f": "A redução do §2º do art. 24 é obrigatória?", "v": "Não: \"a pena poderá ser reduzida\" (faculdade do juiz)."}
+    {
+      "f": "Art. 23: não há crime quando o agente pratica o fato em estado de ____, em legítima ____, em estrito cumprimento de ____ ou no exercício regular de ____.",
+      "v": "necessidade · defesa · dever legal · direito."
+    },
+    {
+      "f": "Com excludente de ilicitude, o fato é típico?",
+      "v": "Sim. O fato continua típico, mas é lícito; por isso não há crime."
+    },
+    {
+      "f": "Tipicidade como ratio cognoscendi: qual a consequência prática?",
+      "v": "O fato típico presume-se ilícito; quem alega a excludente deve demonstrá-la ou gerar dúvida razoável."
+    },
+    {
+      "f": "Excludente genérica × específica: exemplo de específica.",
+      "v": "Genérica: art. 23, vale para todos os crimes. Específica: aborto permitido (art. 128)."
+    },
+    {
+      "f": "Consentimento do ofendido é excludente legal ou supralegal?",
+      "v": "Supralegal: não está no CP, mas é aceito pela doutrina."
+    },
+    {
+      "f": "Coação moral irresistível exclui a ilicitude?",
+      "v": "Não. Exclui a culpabilidade (inexigibilidade de conduta diversa), art. 22."
+    },
+    {
+      "f": "Estado de necessidade exige perigo atual ou admite iminente?",
+      "v": "Só perigo atual (art. 24). A legítima defesa é que admite agressão iminente."
+    },
+    {
+      "f": "Bem sacrificado de valor maior que o salvo: consequência no CP.",
+      "v": "Há crime, mas a pena pode ser reduzida de um a dois terços (art. 24, §2º)."
+    },
+    {
+      "f": "Teoria do estado de necessidade adotada pelo CP comum.",
+      "v": "Unitária: o estado de necessidade é sempre justificante."
+    },
+    {
+      "f": "Qual diploma adota a teoria diferenciadora?",
+      "v": "O Código Penal Militar (justificante e exculpante)."
+    },
+    {
+      "f": "Avião caindo, um só paraquedas; Marcos mata João para ficar com ele. Crime?",
+      "v": "Não. Vida × vida: estado de necessidade justificante (teoria unitária)."
+    },
+    {
+      "f": "Agente provoca dolosamente o naufrágio e mata outro passageiro para ficar com o colete. Estado de necessidade?",
+      "v": "Não. Perigo provocado por sua vontade afasta a excludente."
+    },
+    {
+      "f": "Divergência sobre \"perigo que não provocou por sua vontade\".",
+      "v": "Uma corrente: só a provocação dolosa impede. Outra: dolosa ou culposa impedem."
+    },
+    {
+      "f": "Bombeiro pode alegar estado de necessidade para não entrar no incêndio?",
+      "v": "Em regra, não (art. 24, §1º). Mas não se exige heroísmo diante de risco desproporcional."
+    },
+    {
+      "f": "Guarnição de 4 policiais com uma arma longa não enfrenta um bonde fortemente armado. Solução da FGV?",
+      "v": "Estado de necessidade: o dever legal não exige ato heroico."
+    },
+    {
+      "f": "Estado de necessidade × legítima defesa: obrigação de fugir.",
+      "v": "EN: se dava para evitar de outro modo, não há excludente. LD: o agredido não precisa fugir."
+    },
+    {
+      "f": "Estado de necessidade agressivo × defensivo.",
+      "v": "Agressivo: sacrifica bem de terceiro inocente. Defensivo: sacrifica bem de quem causou o perigo."
+    },
+    {
+      "f": "Guilherme usa o carro do vizinho, sem consentimento, para levar o filho ao hospital. Classificação?",
+      "v": "Estado de necessidade agressivo (o vizinho não causou o perigo)."
+    },
+    {
+      "f": "Estado de necessidade putativo por erro inevitável: consequência.",
+      "v": "Isenção de pena (art. 20, §1º)."
+    },
+    {
+      "f": "Estado de necessidade putativo por erro evitável: consequência.",
+      "v": "Responde por crime culposo, se houver previsão legal (art. 20, §1º, parte final)."
+    },
+    {
+      "f": "Dois náufragos lutam pela mesma tábua, nenhum causou o naufrágio. É possível estado de necessidade para ambos?",
+      "v": "Sim: estado de necessidade recíproco."
+    },
+    {
+      "f": "Em estado de necessidade, Paulo atira em Mário mas acerta João. Situação?",
+      "v": "Continua amparado: erro na execução, considera-se a vítima visada (art. 73)."
+    },
+    {
+      "f": "Cão de rua ataca Sérgio, que o mata com um canivete. Tese?",
+      "v": "Estado de necessidade (ataque espontâneo de animal não é agressão injusta)."
+    },
+    {
+      "f": "Leandro atiça seu pitbull contra Jonas, que mata o cão. Tese?",
+      "v": "Legítima defesa: o animal é instrumento da agressão humana."
+    },
+    {
+      "f": "Mera alegação de dificuldade financeira configura estado de necessidade?",
+      "v": "Não, segundo o STJ. Pode, excepcionalmente, afastar a culpabilidade por inexigibilidade."
+    },
+    {
+      "f": "Mãe desempregada furta maçãs para alimentar os filhos famintos. Tese?",
+      "v": "Furto famélico: estado de necessidade de terceiro."
+    },
+    {
+      "f": "O estado de necessidade se comunica aos coautores?",
+      "v": "Sim. Afastada a ilicitude, o fato é lícito para todos."
+    },
+    {
+      "f": "Quem age em estado de necessidade responde por excesso?",
+      "v": "Sim, por excesso doloso ou culposo (art. 23, parágrafo único)."
+    },
+    {
+      "f": "Requisito subjetivo de toda excludente.",
+      "v": "Conhecimento da situação justificante (agir sabendo e para salvar o bem)."
+    },
+    {
+      "f": "Art. 24: \"nem podia de outro modo ____, direito próprio ou ____, cujo sacrifício, nas circunstâncias, não era ____ exigir-se.\"",
+      "v": "evitar · alheio · razoável."
+    },
+    {
+      "f": "Art. 24, §1º: não pode alegar estado de necessidade quem tinha o ____.",
+      "v": "dever legal de enfrentar o perigo."
+    },
+    {
+      "f": "A redução do §2º do art. 24 é obrigatória?",
+      "v": "Não: \"a pena poderá ser reduzida\" (faculdade do juiz)."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A presença de uma causa de exclusão da ilicitude torna o fato atípico, razão pela qual não há crime.", "alternativas": [], "gabarito": "E", "comentario": "A excludente afasta a ilicitude, não a tipicidade. O fato continua típico, mas é lícito; por isso não há crime (art. 23)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Adotada a concepção de que a tipicidade é indício da ilicitude, cabe ao acusado demonstrar a existência da excludente, bastando, porém, que gere dúvida razoável sobre ela.", "alternativas": [], "gabarito": "C", "comentario": "O fato típico presume-se ilícito. A defesa precisa demonstrar a justificante ou, ao menos, criar dúvida razoável, que favorece o réu."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante um incêndio florestal que ameaçava sua casa, Rui abriu uma vala no terreno do vizinho ausente para conter o fogo, danificando a plantação dele. Rui agiu em estado de necessidade.", "alternativas": [], "gabarito": "C", "comentario": "Perigo atual, não provocado por Rui, sem outro modo de evitá-lo, com sacrifício de bem de menor valor (patrimônio do vizinho) para salvar a casa e possivelmente vidas. Estado de necessidade agressivo (art. 24)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual ou iminente direito próprio ou alheio.", "alternativas": [], "gabarito": "E", "comentario": "O art. 24 exige perigo atual. O termo \"iminente\" aparece no art. 25, para a agressão na legítima defesa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a teoria unitária, adotada pelo Código Penal, quando o bem sacrificado for de valor superior ao protegido, haverá estado de necessidade exculpante, com exclusão da culpabilidade.", "alternativas": [], "gabarito": "E", "comentario": "A teoria unitária não conhece o estado de necessidade exculpante. Sacrificado bem de valor maior, há crime, e a pena pode ser reduzida de 1/3 a 2/3 (art. 24, §2º). O exculpante é da teoria diferenciadora (CPM)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lauro, para receber o seguro, ateou fogo ao próprio barco em alto-mar. Diante das chamas, tomou à força o único colete de outro tripulante, que morreu afogado. Lauro não pode invocar o estado de necessidade.", "alternativas": [], "gabarito": "C", "comentario": "Quem provoca o perigo por sua vontade não pode alegar a excludente (art. 24). Lauro criou dolosamente a situação de perigo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O bombeiro militar que, durante o combate a um incêndio de pequenas proporções, deixa de resgatar vítima por temer queimaduras leves pode alegar estado de necessidade.", "alternativas": [], "gabarito": "E", "comentario": "Quem tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade (art. 24, §1º). O risco de queimaduras leves é inerente à função e não é desproporcional."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No estado de necessidade, diferentemente do que ocorre na legítima defesa, se o agente podia evitar o perigo por outro meio, como a fuga, não se configura a excludente.", "alternativas": [], "gabarito": "C", "comentario": "A inevitabilidade (\"nem podia de outro modo evitar\") é requisito do estado de necessidade. Na legítima defesa, não se exige a fuga (commodus discessus)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carla foi atacada por um cão que fugira do quintal do dono e o matou com um pedaço de pau. Carla agiu em legítima defesa.", "alternativas": [], "gabarito": "E", "comentario": "Ataque espontâneo de animal não é agressão injusta, que pressupõe conduta humana. A hipótese é de estado de necessidade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "É admissível o estado de necessidade recíproco, como no caso de dois náufragos que disputam a mesma boia, desde que nenhum deles tenha provocado o perigo.", "alternativas": [], "gabarito": "C", "comentario": "Ambos agem para salvar a própria vida diante de perigo atual que não provocaram, e nenhum pratica agressão injusta. O recíproco é impossível apenas na legítima defesa real × real."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Supondo, por erro plenamente justificado pelas circunstâncias, estar diante de perigo atual que não existia, o agente que sacrifica bem alheio responde pelo crime na modalidade dolosa, com pena reduzida.", "alternativas": [], "gabarito": "E", "comentario": "É estado de necessidade putativo por erro de tipo permissivo. Sendo o erro plenamente justificado (inevitável), o agente é isento de pena (art. 20, §1º). Só responde por culpa se o erro for evitável e houver tipo culposo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ao agir em estado de necessidade, o agente que, por erro na execução, atinge pessoa diversa da pretendida continua amparado pela excludente.", "alternativas": [], "gabarito": "C", "comentario": "No erro na execução, consideram-se as condições da vítima visada (art. 73). Como contra ela o agente estaria em estado de necessidade, a excludente se mantém."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A mera alegação de dificuldades financeiras é suficiente para caracterizar o estado de necessidade em crimes patrimoniais, segundo o STJ.", "alternativas": [], "gabarito": "E", "comentario": "O STJ entende que a simples alegação de miserabilidade não basta. É preciso perigo atual e inevitável, como no furto famélico."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Augusto, desafeto de Bento, quebrou a janela do carro dele por vingança. Sem que Augusto soubesse, a quebra salvou uma criança que asfixiava trancada no veículo. Augusto não age amparado pelo estado de necessidade.", "alternativas": [], "gabarito": "C", "comentario": "Falta o elemento subjetivo: Augusto não conhecia a situação de perigo nem agiu para salvar a criança. Sem conhecimento da situação justificante, não há excludente."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Acerca das causas de exclusão da ilicitude previstas no Código Penal, assinale a alternativa correta.", "alternativas": ["A) A obediência hierárquica a ordem não manifestamente ilegal é causa legal de exclusão da ilicitude.", "B) O excesso punível somente é previsto para a legítima defesa.", "C) Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.", "D) O consentimento do ofendido está previsto expressamente no art. 23 do Código Penal.", "E) A presença de excludente de ilicitude afasta a tipicidade da conduta."], "gabarito": "C", "comentario": "C reproduz o art. 24, §1º. A está errada: obediência hierárquica exclui a culpabilidade (art. 22). B está errada: o excesso vale para qualquer excludente (art. 23, parágrafo único). D está errada: o consentimento é causa supralegal. E está errada: o fato permanece típico."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Durante o naufrágio de uma escuna, causado por tempestade, Davi e Elias disputaram o único colete salva-vidas. Davi venceu a luta corporal e Elias morreu afogado. Davi", "alternativas": ["A) responde por homicídio doloso, com redução de pena de um a dois terços, pois sacrificou bem de igual valor.", "B) agiu em legítima defesa, causa de exclusão da ilicitude.", "C) agiu em estado de necessidade, causa de exclusão da ilicitude.", "D) agiu sob inexigibilidade de conduta diversa, causa de exclusão da culpabilidade.", "E) agiu em estado de necessidade exculpante, causa de exclusão da culpabilidade."], "gabarito": "C", "comentario": "Vida contra vida, perigo atual não provocado e inevitável: estado de necessidade justificante (teoria unitária). A está errada: a redução do §2º só cabe quando o bem sacrificado vale mais. B está errada: Elias não praticou agressão injusta. D e E estão erradas: o CP trata a hipótese como excludente de ilicitude, não de culpabilidade."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos do art. 24, §2º, do Código Penal, embora seja razoável exigir-se o sacrifício do direito ameaçado,", "alternativas": ["A) o agente será isento de pena.", "B) a pena poderá ser reduzida de um a dois terços.", "C) a pena será obrigatoriamente reduzida de um sexto a um terço.", "D) configura-se estado de necessidade putativo.", "E) exclui-se a culpabilidade por inexigibilidade de conduta diversa."], "gabarito": "B", "comentario": "B é o texto do §2º. A e E estão erradas porque há crime e culpabilidade. C erra a fração e o caráter obrigatório (o juiz \"poderá\" reduzir). D está errada: o putativo envolve erro sobre a situação de fato, não ponderação de bens."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "São requisitos do estado de necessidade, segundo o Código Penal e a doutrina, EXCETO", "alternativas": ["A) perigo atual.", "B) perigo não provocado por vontade do agente.", "C) inexistência de dever legal de enfrentar o perigo.", "D) agressão injusta, atual ou iminente.", "E) conhecimento da situação justificante."], "gabarito": "D", "comentario": "Agressão injusta, atual ou iminente, é requisito da legítima defesa (art. 25). Os demais itens são requisitos do estado de necessidade: perigo atual, não provocado, sem dever legal de enfrentá-lo e com elemento subjetivo."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Hugo, para socorrer a esposa que sofria um infarto, arrombou o portão da garagem do vizinho, que estava viajando, e usou o carro dele para levá-la ao hospital. A conduta de Hugo caracteriza", "alternativas": ["A) legítima defesa de terceiro.", "B) estado de necessidade defensivo.", "C) estado de necessidade agressivo.", "D) exercício regular de direito.", "E) crime de dano, com atenuante genérica."], "gabarito": "C", "comentario": "Hugo sacrificou bem de terceiro inocente (o vizinho não causou o perigo) para salvar a vida da esposa: estado de necessidade agressivo. Não há agressão injusta (A), o sacrificado não causou o perigo (B), não há direito de arrombar (D) e, sendo lícito, não há crime (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o estado de necessidade, assinale a alternativa correta.", "alternativas": ["A) O Código Penal comum adota a teoria diferenciadora.", "B) Não se admite estado de necessidade para salvar direito alheio.", "C) A excludente não se comunica aos demais coautores do fato.", "D) Admite-se a modalidade putativa, aplicando-se o tratamento do art. 20, §1º, do CP.", "E) É possível alegá-lo diante de perigo meramente futuro."], "gabarito": "D", "comentario": "D: o estado de necessidade putativo é admitido e segue o art. 20, §1º. A está errada: o CP adota a unitária (a diferenciadora é do CPM). B está errada: a lei fala em direito próprio ou alheio. C está errada: a excludente se comunica. E está errada: exige-se perigo atual."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um cão de grande porte, sem dono aparente, avançou sobre uma criança na praça. Joana, para protegê-la, atingiu o animal com uma pedra, matando-o. Joana agiu em", "alternativas": ["A) legítima defesa de terceiro, que afasta a ilicitude.", "B) estado de necessidade, que afasta a culpabilidade.", "C) estado de necessidade, que afasta a ilicitude.", "D) exercício regular de direito, que afasta a ilicitude.", "E) legítima defesa putativa, que afasta a culpabilidade."], "gabarito": "C", "comentario": "Ataque espontâneo de animal gera perigo atual, não agressão injusta: estado de necessidade de terceiro, excludente de ilicitude. A erra por exigir agressão humana; B erra o efeito; D não se aplica; E supõe erro que não existiu."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto às causas de exclusão da ilicitude, assinale a alternativa correta.", "alternativas": ["A) As causas supralegais são inadmissíveis em razão do princípio da legalidade.", "B) As hipóteses de aborto permitido do art. 128 do CP são exemplos de excludentes específicas.", "C) A coação moral irresistível é excludente genérica de ilicitude.", "D) A emoção e a paixão excluem a ilicitude quando intensas.", "E) Ausente o conhecimento da situação justificante, a excludente se aplica se presentes os requisitos objetivos."], "gabarito": "B", "comentario": "B: o aborto permitido é excludente específica. A está errada: admitem-se causas supralegais, que beneficiam o réu (ex.: consentimento do ofendido). C está errada: é dirimente (art. 22). D está errada: emoção e paixão não excluem a imputabilidade (art. 28, I) e não são justificantes. E está errada: o elemento subjetivo é exigido."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A presença de uma causa de exclusão da ilicitude torna o fato atípico, razão pela qual não há crime.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A excludente afasta a ilicitude, não a tipicidade. O fato continua típico, mas é lícito; por isso não há crime (art. 23)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Adotada a concepção de que a tipicidade é indício da ilicitude, cabe ao acusado demonstrar a existência da excludente, bastando, porém, que gere dúvida razoável sobre ela.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O fato típico presume-se ilícito. A defesa precisa demonstrar a justificante ou, ao menos, criar dúvida razoável, que favorece o réu."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante um incêndio florestal que ameaçava sua casa, Rui abriu uma vala no terreno do vizinho ausente para conter o fogo, danificando a plantação dele. Rui agiu em estado de necessidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Perigo atual, não provocado por Rui, sem outro modo de evitá-lo, com sacrifício de bem de menor valor (patrimônio do vizinho) para salvar a casa e possivelmente vidas. Estado de necessidade agressivo (art. 24)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual ou iminente direito próprio ou alheio.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 24 exige perigo atual. O termo \"iminente\" aparece no art. 25, para a agressão na legítima defesa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo a teoria unitária, adotada pelo Código Penal, quando o bem sacrificado for de valor superior ao protegido, haverá estado de necessidade exculpante, com exclusão da culpabilidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A teoria unitária não conhece o estado de necessidade exculpante. Sacrificado bem de valor maior, há crime, e a pena pode ser reduzida de 1/3 a 2/3 (art. 24, §2º). O exculpante é da teoria diferenciadora (CPM)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lauro, para receber o seguro, ateou fogo ao próprio barco em alto-mar. Diante das chamas, tomou à força o único colete de outro tripulante, que morreu afogado. Lauro não pode invocar o estado de necessidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Quem provoca o perigo por sua vontade não pode alegar a excludente (art. 24). Lauro criou dolosamente a situação de perigo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O bombeiro militar que, durante o combate a um incêndio de pequenas proporções, deixa de resgatar vítima por temer queimaduras leves pode alegar estado de necessidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quem tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade (art. 24, §1º). O risco de queimaduras leves é inerente à função e não é desproporcional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No estado de necessidade, diferentemente do que ocorre na legítima defesa, se o agente podia evitar o perigo por outro meio, como a fuga, não se configura a excludente.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A inevitabilidade (\"nem podia de outro modo evitar\") é requisito do estado de necessidade. Na legítima defesa, não se exige a fuga (commodus discessus)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Carla foi atacada por um cão que fugira do quintal do dono e o matou com um pedaço de pau. Carla agiu em legítima defesa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Ataque espontâneo de animal não é agressão injusta, que pressupõe conduta humana. A hipótese é de estado de necessidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "É admissível o estado de necessidade recíproco, como no caso de dois náufragos que disputam a mesma boia, desde que nenhum deles tenha provocado o perigo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Ambos agem para salvar a própria vida diante de perigo atual que não provocaram, e nenhum pratica agressão injusta. O recíproco é impossível apenas na legítima defesa real × real."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Supondo, por erro plenamente justificado pelas circunstâncias, estar diante de perigo atual que não existia, o agente que sacrifica bem alheio responde pelo crime na modalidade dolosa, com pena reduzida.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "É estado de necessidade putativo por erro de tipo permissivo. Sendo o erro plenamente justificado (inevitável), o agente é isento de pena (art. 20, §1º). Só responde por culpa se o erro for evitável e houver tipo culposo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ao agir em estado de necessidade, o agente que, por erro na execução, atinge pessoa diversa da pretendida continua amparado pela excludente.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "No erro na execução, consideram-se as condições da vítima visada (art. 73). Como contra ela o agente estaria em estado de necessidade, a excludente se mantém."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A mera alegação de dificuldades financeiras é suficiente para caracterizar o estado de necessidade em crimes patrimoniais, segundo o STJ.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que a simples alegação de miserabilidade não basta. É preciso perigo atual e inevitável, como no furto famélico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Augusto, desafeto de Bento, quebrou a janela do carro dele por vingança. Sem que Augusto soubesse, a quebra salvou uma criança que asfixiava trancada no veículo. Augusto não age amparado pelo estado de necessidade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Falta o elemento subjetivo: Augusto não conhecia a situação de perigo nem agiu para salvar a criança. Sem conhecimento da situação justificante, não há excludente."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Acerca das causas de exclusão da ilicitude previstas no Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A obediência hierárquica a ordem não manifestamente ilegal é causa legal de exclusão da ilicitude.",
+        "B) O excesso punível somente é previsto para a legítima defesa.",
+        "C) Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.",
+        "D) O consentimento do ofendido está previsto expressamente no art. 23 do Código Penal.",
+        "E) A presença de excludente de ilicitude afasta a tipicidade da conduta."
+      ],
+      "gabarito": "C",
+      "comentario": "C reproduz o art. 24, §1º. A está errada: obediência hierárquica exclui a culpabilidade (art. 22). B está errada: o excesso vale para qualquer excludente (art. 23, parágrafo único). D está errada: o consentimento é causa supralegal. E está errada: o fato permanece típico."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Durante o naufrágio de uma escuna, causado por tempestade, Davi e Elias disputaram o único colete salva-vidas. Davi venceu a luta corporal e Elias morreu afogado. Davi",
+      "alternativas": [
+        "A) responde por homicídio doloso, com redução de pena de um a dois terços, pois sacrificou bem de igual valor.",
+        "B) agiu em legítima defesa, causa de exclusão da ilicitude.",
+        "C) agiu em estado de necessidade, causa de exclusão da ilicitude.",
+        "D) agiu sob inexigibilidade de conduta diversa, causa de exclusão da culpabilidade.",
+        "E) agiu em estado de necessidade exculpante, causa de exclusão da culpabilidade."
+      ],
+      "gabarito": "C",
+      "comentario": "Vida contra vida, perigo atual não provocado e inevitável: estado de necessidade justificante (teoria unitária). A está errada: a redução do §2º só cabe quando o bem sacrificado vale mais. B está errada: Elias não praticou agressão injusta. D e E estão erradas: o CP trata a hipótese como excludente de ilicitude, não de culpabilidade."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos do art. 24, §2º, do Código Penal, embora seja razoável exigir-se o sacrifício do direito ameaçado,",
+      "alternativas": [
+        "A) o agente será isento de pena.",
+        "B) a pena poderá ser reduzida de um a dois terços.",
+        "C) a pena será obrigatoriamente reduzida de um sexto a um terço.",
+        "D) configura-se estado de necessidade putativo.",
+        "E) exclui-se a culpabilidade por inexigibilidade de conduta diversa."
+      ],
+      "gabarito": "B",
+      "comentario": "B é o texto do §2º. A e E estão erradas porque há crime e culpabilidade. C erra a fração e o caráter obrigatório (o juiz \"poderá\" reduzir). D está errada: o putativo envolve erro sobre a situação de fato, não ponderação de bens."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "São requisitos do estado de necessidade, segundo o Código Penal e a doutrina, EXCETO",
+      "alternativas": [
+        "A) perigo atual.",
+        "B) perigo não provocado por vontade do agente.",
+        "C) inexistência de dever legal de enfrentar o perigo.",
+        "D) agressão injusta, atual ou iminente.",
+        "E) conhecimento da situação justificante."
+      ],
+      "gabarito": "D",
+      "comentario": "Agressão injusta, atual ou iminente, é requisito da legítima defesa (art. 25). Os demais itens são requisitos do estado de necessidade: perigo atual, não provocado, sem dever legal de enfrentá-lo e com elemento subjetivo."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Hugo, para socorrer a esposa que sofria um infarto, arrombou o portão da garagem do vizinho, que estava viajando, e usou o carro dele para levá-la ao hospital. A conduta de Hugo caracteriza",
+      "alternativas": [
+        "A) legítima defesa de terceiro.",
+        "B) estado de necessidade defensivo.",
+        "C) estado de necessidade agressivo.",
+        "D) exercício regular de direito.",
+        "E) crime de dano, com atenuante genérica."
+      ],
+      "gabarito": "C",
+      "comentario": "Hugo sacrificou bem de terceiro inocente (o vizinho não causou o perigo) para salvar a vida da esposa: estado de necessidade agressivo. Não há agressão injusta (A), o sacrificado não causou o perigo (B), não há direito de arrombar (D) e, sendo lícito, não há crime (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o estado de necessidade, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O Código Penal comum adota a teoria diferenciadora.",
+        "B) Não se admite estado de necessidade para salvar direito alheio.",
+        "C) A excludente não se comunica aos demais coautores do fato.",
+        "D) Admite-se a modalidade putativa, aplicando-se o tratamento do art. 20, §1º, do CP.",
+        "E) É possível alegá-lo diante de perigo meramente futuro."
+      ],
+      "gabarito": "D",
+      "comentario": "D: o estado de necessidade putativo é admitido e segue o art. 20, §1º. A está errada: o CP adota a unitária (a diferenciadora é do CPM). B está errada: a lei fala em direito próprio ou alheio. C está errada: a excludente se comunica. E está errada: exige-se perigo atual."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um cão de grande porte, sem dono aparente, avançou sobre uma criança na praça. Joana, para protegê-la, atingiu o animal com uma pedra, matando-o. Joana agiu em",
+      "alternativas": [
+        "A) legítima defesa de terceiro, que afasta a ilicitude.",
+        "B) estado de necessidade, que afasta a culpabilidade.",
+        "C) estado de necessidade, que afasta a ilicitude.",
+        "D) exercício regular de direito, que afasta a ilicitude.",
+        "E) legítima defesa putativa, que afasta a culpabilidade."
+      ],
+      "gabarito": "C",
+      "comentario": "Ataque espontâneo de animal gera perigo atual, não agressão injusta: estado de necessidade de terceiro, excludente de ilicitude. A erra por exigir agressão humana; B erra o efeito; D não se aplica; E supõe erro que não existiu."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto às causas de exclusão da ilicitude, assinale a alternativa correta.",
+      "alternativas": [
+        "A) As causas supralegais são inadmissíveis em razão do princípio da legalidade.",
+        "B) As hipóteses de aborto permitido do art. 128 do CP são exemplos de excludentes específicas.",
+        "C) A coação moral irresistível é excludente genérica de ilicitude.",
+        "D) A emoção e a paixão excluem a ilicitude quando intensas.",
+        "E) Ausente o conhecimento da situação justificante, a excludente se aplica se presentes os requisitos objetivos."
+      ],
+      "gabarito": "B",
+      "comentario": "B: o aborto permitido é excludente específica. A está errada: admitem-se causas supralegais, que beneficiam o réu (ex.: consentimento do ofendido). C está errada: é dirimente (art. 22). D está errada: emoção e paixão não excluem a imputabilidade (art. 28, I) e não são justificantes. E está errada: o elemento subjetivo é exigido."
+    }
   ],
   "ofic": [
     {

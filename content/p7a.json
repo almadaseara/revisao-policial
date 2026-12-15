@@ -178,8 +178,16 @@
     "Domínio do fato [[não se aplica]] a crimes culposos."
    ],
    "juris": [
-    {"t": "STJ, REsp 1.306.731/RJ (5ª Turma, 22/10/2013): em concurso de pessoas, não se admite condenar um corréu por homicídio doloso e outro por culposo pelo mesmo fato, por força da teoria monista. Síntese conforme o NEXO; confira o inteiro teor.", "fonte": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=REsp+1306731", "status": "atencao"},
-    {"t": "STJ, HC 235.827/SP (5ª Turma, 03/09/2013): a doutrina majoritária admite coautoria em crime culposo, se presentes pluralidade de agentes, relevância causal, liame subjetivo e identidade de infração; no caso, o pai foi absolvido por falta de relevância causal e de liame. Síntese conforme o NEXO; confira o inteiro teor.", "fonte": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=HC+235827", "status": "atencao"}
+    {
+     "t": "STJ, REsp 1.306.731/RJ (5ª Turma, 22/10/2013): em concurso de pessoas, não se admite condenar um corréu por homicídio doloso e outro por culposo pelo mesmo fato, por força da teoria monista. Síntese conforme o NEXO; confira o inteiro teor.",
+     "fonte": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=REsp+1306731",
+     "status": "atencao"
+    },
+    {
+     "t": "STJ, HC 235.827/SP (5ª Turma, 03/09/2013): a doutrina majoritária admite coautoria em crime culposo, se presentes pluralidade de agentes, relevância causal, liame subjetivo e identidade de infração; no caso, o pai foi absolvido por falta de relevância causal e de liame. Síntese conforme o NEXO; confira o inteiro teor.",
+     "fonte": "https://scon.stj.jus.br/SCON/pesquisar.jsp?b=ACOR&livre=HC+235827",
+     "status": "atencao"
+    }
    ],
    "atencao": "Cuidado com a diferença: coautoria culposa é, em regra, aceita; participação em crime culposo é rejeitada pelo STJ e por parte da doutrina."
   },
@@ -199,130 +207,858 @@
    ],
    "exemplo": "Em um tumulto, um torcedor se junta ao linchamento já em curso: responde pelo crime, com atenuante. O líder que organizou a agressão tem a pena agravada.",
    "atencao": "A atenuante só vale se o agente não provocou o tumulto. Quem o provocou ou liderou não a recebe e ainda pode ter agravante."
+  },
+  {
+   "titulo": "K. Concurso de pessoas: exemplos e requisitos",
+   "texto": [
+    "Concurso de pessoas é a participação de duas ou mais pessoas na mesma infração penal (CP, art. 29). Requisitos: pluralidade de agentes, relevância causal da conduta, liame subjetivo e identidade de infração."
+   ],
+   "itens": [
+    "Coautoria: duas pessoas que executam juntas um roubo.",
+    "Autoria mediata: quem usa outra pessoa, sem culpa, como instrumento do crime.",
+    "Induzimento: fazer surgir a ideia do crime; instigação: reforçar ideia já existente; cumplicidade: auxílio material.",
+    "Participação de menor importância: pena reduzida de 1/6 a 1/3 (art. 29, § 1º).",
+    "Cooperação dolosamente distinta: quem quis crime menos grave responde pelo menos grave, com aumento até metade se previsível (art. 29, § 2º)."
+   ],
+   "exemplo": "Motorista que espera do lado enquanto os comparsas roubam banco é coautor, se tinha domínio do fato e concorreu para o crime.",
+   "atencao": "Pegadinha: a banca diz que o partícipe responde pelo mesmo crime do autor. Em regra, responde, mas a pena pode ser reduzida (menor importância)."
   }
  ],
  "mnem": [
-  {"sigla": "Induzir cria, instigar reforça", "significado": "Macete do NEXO: induzimento faz nascer a ideia criminosa; instigação reforça a que já existia. Ambos são participação moral."},
-  {"sigla": "Elementar comunica, desde que conhecida", "significado": "Macete do NEXO: a elementar (ex.: funcionário público no peculato) se comunica ao comparsa que sabe dela; se não sabe, responde por outro crime (furto)."},
-  {"sigla": "Colateral sem liame, coautoria com liame", "significado": "Macete do NEXO: sem liame, cada um responde pelo que causou (se incerto, ambos por tentativa); com liame, todos respondem pelo crime consumado."},
-  {"sigla": "Coação moral é mediata, coação física é direta", "significado": "Macete do NEXO: na moral, o coator é autor mediato; na física, o coagido não tem conduta e o coator é autor direto."}
+  {
+   "sigla": "Induzir cria, instigar reforça",
+   "significado": "Macete do NEXO: induzimento faz nascer a ideia criminosa; instigação reforça a que já existia. Ambos são participação moral."
+  },
+  {
+   "sigla": "Elementar comunica, desde que conhecida",
+   "significado": "Macete do NEXO: a elementar (ex.: funcionário público no peculato) se comunica ao comparsa que sabe dela; se não sabe, responde por outro crime (furto)."
+  },
+  {
+   "sigla": "Colateral sem liame, coautoria com liame",
+   "significado": "Macete do NEXO: sem liame, cada um responde pelo que causou (se incerto, ambos por tentativa); com liame, todos respondem pelo crime consumado."
+  },
+  {
+   "sigla": "Coação moral é mediata, coação física é direta",
+   "significado": "Macete do NEXO: na moral, o coator é autor mediato; na física, o coagido não tem conduta e o coator é autor direto."
+  }
  ],
  "quadros": [
-  {"titulo": "Teorias do concurso de pessoas", "cor": "azul", "linhas": ["Pluralista: cada um comete um crime próprio", "Dualista: um crime para autores, outro para partícipes", "Monista: crime único para todos, pena na medida da culpabilidade", "CP: monista temperada, com exceções pluralistas", "Exceções: arts. 124 e 126, 317 e 333, 342 e 343"], "caiEmProva": "A regra do CP é a monista, nunca a pluralista."},
-  {"titulo": "Os cinco requisitos", "cor": "verde", "linhas": ["Pluralidade de agentes e de condutas", "Relevância causal da colaboração", "Liame subjetivo (sem acordo prévio)", "Identidade de infração penal", "Fato punível (ao menos tentado, art. 31)"], "caiEmProva": "Liame subjetivo não exige acordo prévio e nem exige três agentes."},
-  {"titulo": "Ajuda depois da consumação", "cor": "laranja", "linhas": ["Combinada antes: participação", "Decidida depois, para esconder o autor: favorecimento pessoal (art. 348)", "Decidida depois, para garantir o proveito: favorecimento real (art. 349)", "Adquirir ou ocultar produto de crime: receptação (art. 180)"], "caiEmProva": "A ajuda posterior só é participação se foi ajustada antes."},
-  {"titulo": "Conceitos e teorias de autor", "cor": "roxo", "linhas": ["Extensivo: quem causa é autor, sem distinguir partícipe", "Restritivo: autor realiza o núcleo do tipo (adotado pelo CP)", "Objetivo-formal: realiza o verbo do tipo", "Objetivo-material: contribuição mais importante", "Domínio do fato: controla o crime (ação, vontade ou função)"], "caiEmProva": "O domínio do fato é objetivo-subjetivo e não depende de praticar atos executórios."},
-  {"titulo": "Coautoria × autoria colateral × autoria incerta", "cor": "vermelho", "linhas": ["Coautoria: há liame, todos respondem pelo consumado", "Colateral: sem liame, cada um responde pelo que causou", "Incerta: colateral e não se sabe quem causou o resultado", "Incerta: ambos respondem por tentativa", "Com liame, a perícia inconclusiva não importa"], "caiEmProva": "Perícia inconclusiva sem liame: ambos respondem por homicídio tentado."},
-  {"titulo": "As três hipóteses de autoria mediata", "cor": "roxo", "linhas": ["Erro do executor (de tipo ou de proibição)", "Coação moral irresistível", "Inimputável sem discernimento", "Coação física irresistível: autoria direta, não mediata", "Mão própria: não admite autoria mediata", "Crime próprio: admite, se o mediato tiver a qualidade"], "caiEmProva": "Não há concurso entre autor mediato e imediato."},
-  {"titulo": "Teorias da acessoriedade", "cor": "azul", "linhas": ["Mínima: fato típico", "Limitada: fato típico e ilícito (majoritária)", "Máxima: típico, ilícito e culpável", "Hiperacessoriedade: exige ainda a punição do autor", "Autor inimputável: partícipe responde pela limitada"], "caiEmProva": "Acessoriedade limitada: típico e ilícito, e nada mais."},
-  {"titulo": "Regras do art. 30", "cor": "verde", "linhas": ["Circunstâncias pessoais: não se comunicam", "Condições pessoais: não se comunicam", "Circunstâncias objetivas: comunicam, se conhecidas", "Elementares (objetivas ou subjetivas): comunicam, se conhecidas", "Desconhecimento da elementar: responde por outro crime"], "caiEmProva": "Particular que sabe que o comparsa é servidor responde por peculato."},
-  {"titulo": "Cooperação dolosamente distinta", "cor": "laranja", "linhas": ["Base legal: art. 29, § 2º", "Combinaram crime menos grave, um fez o mais grave", "Quem quis o menos grave responde por ele", "Se o mais grave era previsível: aumento de até 1/2", "Aumento incide sobre a pena do crime menos grave", "Previsto e aceito: dolo eventual, responde pelo mais grave"], "caiEmProva": "O aumento de até metade recai sobre o crime menos grave."},
-  {"titulo": "Crimes e concurso", "cor": "vermelho", "linhas": ["Monossubjetivo: concurso eventual", "Plurissubjetivo: concurso necessário", "Crime próprio: admite coautoria e participação", "Mão própria: sem coautoria, com participação", "Omissivo próprio: ligeiramente majoritário admite só participação", "Culposo: coautoria sim, participação rejeitada pelo STJ"], "caiEmProva": "Mão própria admite participação, não coautoria."},
-  {"titulo": "Participação de menor importância e inócua", "cor": "azul", "linhas": ["Menor importância: redução de 1/6 a 1/3", "Vale só para o partícipe, não para o coautor", "Participação inócua: não é punida", "Participação em cadeia: possível", "Participação em ação alheia: não é concurso (sem liame)"], "caiEmProva": "A redução do § 1º é só para o partícipe."}
+  {
+   "titulo": "Teorias do concurso de pessoas",
+   "cor": "azul",
+   "linhas": [
+    "Pluralista: cada um comete um crime próprio",
+    "Dualista: um crime para autores, outro para partícipes",
+    "Monista: crime único para todos, pena na medida da culpabilidade",
+    "CP: monista temperada, com exceções pluralistas",
+    "Exceções: arts. 124 e 126, 317 e 333, 342 e 343"
+   ],
+   "caiEmProva": "A regra do CP é a monista, nunca a pluralista."
+  },
+  {
+   "titulo": "Os cinco requisitos",
+   "cor": "verde",
+   "linhas": [
+    "Pluralidade de agentes e de condutas",
+    "Relevância causal da colaboração",
+    "Liame subjetivo (sem acordo prévio)",
+    "Identidade de infração penal",
+    "Fato punível (ao menos tentado, art. 31)"
+   ],
+   "caiEmProva": "Liame subjetivo não exige acordo prévio e nem exige três agentes."
+  },
+  {
+   "titulo": "Ajuda depois da consumação",
+   "cor": "laranja",
+   "linhas": [
+    "Combinada antes: participação",
+    "Decidida depois, para esconder o autor: favorecimento pessoal (art. 348)",
+    "Decidida depois, para garantir o proveito: favorecimento real (art. 349)",
+    "Adquirir ou ocultar produto de crime: receptação (art. 180)"
+   ],
+   "caiEmProva": "A ajuda posterior só é participação se foi ajustada antes."
+  },
+  {
+   "titulo": "Conceitos e teorias de autor",
+   "cor": "roxo",
+   "linhas": [
+    "Extensivo: quem causa é autor, sem distinguir partícipe",
+    "Restritivo: autor realiza o núcleo do tipo (adotado pelo CP)",
+    "Objetivo-formal: realiza o verbo do tipo",
+    "Objetivo-material: contribuição mais importante",
+    "Domínio do fato: controla o crime (ação, vontade ou função)"
+   ],
+   "caiEmProva": "O domínio do fato é objetivo-subjetivo e não depende de praticar atos executórios."
+  },
+  {
+   "titulo": "Coautoria × autoria colateral × autoria incerta",
+   "cor": "vermelho",
+   "linhas": [
+    "Coautoria: há liame, todos respondem pelo consumado",
+    "Colateral: sem liame, cada um responde pelo que causou",
+    "Incerta: colateral e não se sabe quem causou o resultado",
+    "Incerta: ambos respondem por tentativa",
+    "Com liame, a perícia inconclusiva não importa"
+   ],
+   "caiEmProva": "Perícia inconclusiva sem liame: ambos respondem por homicídio tentado."
+  },
+  {
+   "titulo": "As três hipóteses de autoria mediata",
+   "cor": "roxo",
+   "linhas": [
+    "Erro do executor (de tipo ou de proibição)",
+    "Coação moral irresistível",
+    "Inimputável sem discernimento",
+    "Coação física irresistível: autoria direta, não mediata",
+    "Mão própria: não admite autoria mediata",
+    "Crime próprio: admite, se o mediato tiver a qualidade"
+   ],
+   "caiEmProva": "Não há concurso entre autor mediato e imediato."
+  },
+  {
+   "titulo": "Teorias da acessoriedade",
+   "cor": "azul",
+   "linhas": [
+    "Mínima: fato típico",
+    "Limitada: fato típico e ilícito (majoritária)",
+    "Máxima: típico, ilícito e culpável",
+    "Hiperacessoriedade: exige ainda a punição do autor",
+    "Autor inimputável: partícipe responde pela limitada"
+   ],
+   "caiEmProva": "Acessoriedade limitada: típico e ilícito, e nada mais."
+  },
+  {
+   "titulo": "Regras do art. 30",
+   "cor": "verde",
+   "linhas": [
+    "Circunstâncias pessoais: não se comunicam",
+    "Condições pessoais: não se comunicam",
+    "Circunstâncias objetivas: comunicam, se conhecidas",
+    "Elementares (objetivas ou subjetivas): comunicam, se conhecidas",
+    "Desconhecimento da elementar: responde por outro crime"
+   ],
+   "caiEmProva": "Particular que sabe que o comparsa é servidor responde por peculato."
+  },
+  {
+   "titulo": "Cooperação dolosamente distinta",
+   "cor": "laranja",
+   "linhas": [
+    "Base legal: art. 29, § 2º",
+    "Combinaram crime menos grave, um fez o mais grave",
+    "Quem quis o menos grave responde por ele",
+    "Se o mais grave era previsível: aumento de até 1/2",
+    "Aumento incide sobre a pena do crime menos grave",
+    "Previsto e aceito: dolo eventual, responde pelo mais grave"
+   ],
+   "caiEmProva": "O aumento de até metade recai sobre o crime menos grave."
+  },
+  {
+   "titulo": "Crimes e concurso",
+   "cor": "vermelho",
+   "linhas": [
+    "Monossubjetivo: concurso eventual",
+    "Plurissubjetivo: concurso necessário",
+    "Crime próprio: admite coautoria e participação",
+    "Mão própria: sem coautoria, com participação",
+    "Omissivo próprio: ligeiramente majoritário admite só participação",
+    "Culposo: coautoria sim, participação rejeitada pelo STJ"
+   ],
+   "caiEmProva": "Mão própria admite participação, não coautoria."
+  },
+  {
+   "titulo": "Participação de menor importância e inócua",
+   "cor": "azul",
+   "linhas": [
+    "Menor importância: redução de 1/6 a 1/3",
+    "Vale só para o partícipe, não para o coautor",
+    "Participação inócua: não é punida",
+    "Participação em cadeia: possível",
+    "Participação em ação alheia: não é concurso (sem liame)"
+   ],
+   "caiEmProva": "A redução do § 1º é só para o partícipe."
+  }
  ],
  "prova": [
-  {"ponto": "Teoria adotada: monista temperada e exceções pluralistas", "banca": "Ambas", "como": "Item afirma que o CP adota a pluralista como regra, ou que não admite exceções. A regra é monista, com exceções como os arts. 124/126 e 317/333."},
-  {"ponto": "Requisitos e liame subjetivo sem acordo prévio", "banca": "Ambas", "como": "Item exige \"ajuste prévio\" ou \"três ou mais agentes\". O liame é adesão consciente e bastam duas pessoas."},
-  {"ponto": "Acessoriedade limitada", "banca": "Cebraspe", "como": "Troca por \"mínima\" (só típico) ou exige culpabilidade do autor. A correta é: fato típico e ilícito."},
-  {"ponto": "Participação de menor importância (art. 29, § 1º)", "banca": "Ambas", "como": "Pegadinhas: perdão judicial em vez de redução de 1/6 a 1/3, ou aplicação ao coautor."},
-  {"ponto": "Cooperação dolosamente distinta (art. 29, § 2º)", "banca": "Ambas", "como": "Coloca o aumento de até metade sobre a pena do crime mais grave, ou aplica sem previsibilidade."},
-  {"ponto": "Art. 30: elementares e circunstâncias", "banca": "Cebraspe", "como": "Caso do particular com servidor: se sabia da condição, peculato; se não sabia, furto. Também inverte circunstâncias pessoais e objetivas."},
-  {"ponto": "Autoria colateral e autoria incerta", "banca": "Cebraspe", "como": "Dois atiradores sem ciência um do outro e laudo inconclusivo: ambos por tentativa. Pegadinha: afirmar que há liame subjetivo."},
-  {"ponto": "Autoria mediata", "banca": "Ambas", "como": "Coação moral e erro do executor geram autoria mediata; coação física, autoria direta. O inimputável com discernimento não é instrumento."},
-  {"ponto": "Domínio do fato", "banca": "Cebraspe", "como": "Afirma que diferencia autor e partícipe pela prática de atos executórios, ou que sozinho basta para acusar. É objetivo-subjetiva e não se aplica a culposos."},
-  {"ponto": "Crimes de mão própria e concurso", "banca": "Cebraspe", "como": "Não admite coautoria nem autoria mediata, mas admite participação (instigar testemunha a mentir)."},
-  {"ponto": "Ajuda após a consumação", "banca": "Ambas", "como": "Só é participação se combinada antes. Sem ajuste: favorecimento (arts. 348 e 349) ou receptação."},
-  {"ponto": "Art. 31: crime que não chega a ser tentado", "banca": "Ambas", "como": "Troca \"ao menos tentado\" por \"consumado\" ou \"tentado\" apenas. A punição exige crime ao menos tentado, salvo disposição expressa."},
-  {"ponto": "Participação inócua", "banca": "Cebraspe", "como": "Empréstimo de arma que não foi usada, sem estímulo ao autor: não há participação punível."},
-  {"ponto": "Autor inimputável e concurso", "banca": "Cebraspe", "como": "Adulto e menor de 18 anos combinam o crime: o fato de o menor ser inimputável não impede o concurso (concurso impróprio, com majorante)."},
-  {"ponto": "Crime culposo e concurso", "banca": "Ambas", "como": "\"É impossível concurso em crime culposo\" é errado: coautoria culposa é admitida. Participação dolosa em culposo não cabe."},
-  {"ponto": "Pena do autor e do partícipe", "banca": "Ambas", "como": "\"Penas necessariamente iguais\" ou \"partícipe sempre pena mais grave\" são erros: cada um responde na medida de sua culpabilidade."}
+  {
+   "ponto": "Teoria adotada: monista temperada e exceções pluralistas",
+   "banca": "Ambas",
+   "como": "Item afirma que o CP adota a pluralista como regra, ou que não admite exceções. A regra é monista, com exceções como os arts. 124/126 e 317/333."
+  },
+  {
+   "ponto": "Requisitos e liame subjetivo sem acordo prévio",
+   "banca": "Ambas",
+   "como": "Item exige \"ajuste prévio\" ou \"três ou mais agentes\". O liame é adesão consciente e bastam duas pessoas."
+  },
+  {
+   "ponto": "Acessoriedade limitada",
+   "banca": "Cebraspe",
+   "como": "Troca por \"mínima\" (só típico) ou exige culpabilidade do autor. A correta é: fato típico e ilícito."
+  },
+  {
+   "ponto": "Participação de menor importância (art. 29, § 1º)",
+   "banca": "Ambas",
+   "como": "Pegadinhas: perdão judicial em vez de redução de 1/6 a 1/3, ou aplicação ao coautor."
+  },
+  {
+   "ponto": "Cooperação dolosamente distinta (art. 29, § 2º)",
+   "banca": "Ambas",
+   "como": "Coloca o aumento de até metade sobre a pena do crime mais grave, ou aplica sem previsibilidade."
+  },
+  {
+   "ponto": "Art. 30: elementares e circunstâncias",
+   "banca": "Cebraspe",
+   "como": "Caso do particular com servidor: se sabia da condição, peculato; se não sabia, furto. Também inverte circunstâncias pessoais e objetivas."
+  },
+  {
+   "ponto": "Autoria colateral e autoria incerta",
+   "banca": "Cebraspe",
+   "como": "Dois atiradores sem ciência um do outro e laudo inconclusivo: ambos por tentativa. Pegadinha: afirmar que há liame subjetivo."
+  },
+  {
+   "ponto": "Autoria mediata",
+   "banca": "Ambas",
+   "como": "Coação moral e erro do executor geram autoria mediata; coação física, autoria direta. O inimputável com discernimento não é instrumento."
+  },
+  {
+   "ponto": "Domínio do fato",
+   "banca": "Cebraspe",
+   "como": "Afirma que diferencia autor e partícipe pela prática de atos executórios, ou que sozinho basta para acusar. É objetivo-subjetiva e não se aplica a culposos."
+  },
+  {
+   "ponto": "Crimes de mão própria e concurso",
+   "banca": "Cebraspe",
+   "como": "Não admite coautoria nem autoria mediata, mas admite participação (instigar testemunha a mentir)."
+  },
+  {
+   "ponto": "Ajuda após a consumação",
+   "banca": "Ambas",
+   "como": "Só é participação se combinada antes. Sem ajuste: favorecimento (arts. 348 e 349) ou receptação."
+  },
+  {
+   "ponto": "Art. 31: crime que não chega a ser tentado",
+   "banca": "Ambas",
+   "como": "Troca \"ao menos tentado\" por \"consumado\" ou \"tentado\" apenas. A punição exige crime ao menos tentado, salvo disposição expressa."
+  },
+  {
+   "ponto": "Participação inócua",
+   "banca": "Cebraspe",
+   "como": "Empréstimo de arma que não foi usada, sem estímulo ao autor: não há participação punível."
+  },
+  {
+   "ponto": "Autor inimputável e concurso",
+   "banca": "Cebraspe",
+   "como": "Adulto e menor de 18 anos combinam o crime: o fato de o menor ser inimputável não impede o concurso (concurso impróprio, com majorante)."
+  },
+  {
+   "ponto": "Crime culposo e concurso",
+   "banca": "Ambas",
+   "como": "\"É impossível concurso em crime culposo\" é errado: coautoria culposa é admitida. Participação dolosa em culposo não cabe."
+  },
+  {
+   "ponto": "Pena do autor e do partícipe",
+   "banca": "Ambas",
+   "como": "\"Penas necessariamente iguais\" ou \"partícipe sempre pena mais grave\" são erros: cada um responde na medida de sua culpabilidade."
+  }
  ],
  "flash": [
-  {"f": "Qual teoria o CP adotou para o concurso de pessoas?", "v": "Monista (unitária), temperada: crime único, pena na medida da culpabilidade de cada um (art. 29)."},
-  {"f": "Gestante consente no aborto e o médico o realiza. Mesmo crime para os dois?", "v": "Não. Exceção pluralista: gestante no art. 124, terceiro no art. 126."},
-  {"f": "Corruptor e funcionário que recebe a vantagem respondem pelo mesmo crime?", "v": "Não. Exceção pluralista: corrupção ativa (art. 333) e passiva (art. 317)."},
-  {"f": "Concurso eventual × concurso necessário.", "v": "Eventual: o tipo admite um só agente (furto, roubo). Necessário: o tipo exige pluralidade (rixa, associação criminosa)."},
-  {"f": "Associação criminosa, bigamia e rixa: que tipo de conduta em cada uma?", "v": "Associação: paralelas. Bigamia: convergentes. Rixa: contrapostas."},
-  {"f": "Cite os cinco requisitos do concurso de pessoas.", "v": "Pluralidade de agentes e condutas, relevância causal, liame subjetivo, identidade de infração e fato punível."},
-  {"f": "O liame subjetivo exige acordo prévio entre os agentes?", "v": "Não. Basta a adesão consciente de um à conduta do outro."},
-  {"f": "Quantos agentes no mínimo são necessários para o concurso de pessoas?", "v": "Dois."},
-  {"f": "Maria combina antes com o namorado que ele a espere na porta, após o crime, para a fuga. Ele cumpre. Qual a situação dele?", "v": "Partícipe: a ajuda posterior foi combinada antes. Sem o ajuste prévio, seria favorecimento pessoal (art. 348)."},
-  {"f": "Art. 31: o ajuste e a instigação são puníveis se o crime sequer chega a ser tentado?", "v": "Não. Só são puníveis se o crime for ao menos tentado, salvo disposição expressa em contrário."},
-  {"f": "Adulto e adolescente de 17 anos que entende o que faz praticam roubo juntos. É autoria mediata?", "v": "Não. É concurso impróprio: o adolescente responde pelo ECA e o adulto pelo roubo com majorante de concurso."},
-  {"f": "Qual conceito de autor o CP adota?", "v": "O restritivo: autor realiza o núcleo do tipo e partícipe apenas colabora (complementado pelo domínio do fato)."},
-  {"f": "Teoria objetivo-formal × objetivo-material.", "v": "Formal: autor realiza o verbo do tipo. Material: autor é quem dá a contribuição mais importante."},
-  {"f": "Quem criou e quem desenvolveu a teoria do domínio do fato?", "v": "Criada por Welzel e desenvolvida por Roxin. É teoria objetivo-subjetiva."},
-  {"f": "Três formas de domínio do fato.", "v": "Domínio da ação, da vontade (autoria mediata) e funcional do fato (divisão de tarefas essenciais)."},
-  {"f": "A teoria do domínio do fato se aplica a crimes culposos?", "v": "Não, porque o resultado não é o fim buscado pelos agentes."},
-  {"f": "Duas pessoas, sem saber uma da outra, atiram em C. Só um tiro o mata e a perícia não identifica a arma. Como respondem?", "v": "Ambos por homicídio tentado (autoria incerta)."},
-  {"f": "No caso anterior, se A e B tivessem combinado, como responderiam?", "v": "Ambos por homicídio consumado: com liame, é irrelevante saber de qual arma saiu o tiro."},
-  {"f": "Coautoria material × funcional.", "v": "Material: todos fazem a mesma conduta. Funcional: condutas diferentes que se somam (um segura, outro bate)."},
-  {"f": "Crime de mão própria admite coautoria? E participação?", "v": "Coautoria não; participação sim."},
-  {"f": "Médico manda a enfermeira aplicar veneno dizendo ser morfina. Quem responde e por quê?", "v": "O médico, como autor mediato (erro do executor). Não há concurso com a enfermeira."},
-  {"f": "Coação moral irresistível × coação física irresistível: qual a autoria do coator?", "v": "Moral: autor mediato. Física: autor direto (o coagido não tem conduta)."},
-  {"f": "Inimputável com discernimento que adere ao crime é instrumento do mandante?", "v": "Não. Não há autoria mediata; há concurso impróprio."},
-  {"f": "Induzir × instigar.", "v": "Induzir faz nascer a ideia criminosa; instigar reforça a que já existia. Ambos são participação moral."},
-  {"f": "Participação material também se chama de...", "v": "Cumplicidade (auxílio)."},
-  {"f": "Por que o partícipe é punido, se não realiza o verbo do tipo?", "v": "Pela adequação típica mediata: o art. 29 é norma de extensão."},
-  {"f": "Qual teoria da acessoriedade prevalece no Brasil?", "v": "A limitada: o fato principal deve ser típico e ilícito."},
-  {"f": "Autor é inimputável. O partícipe responde?", "v": "Sim, pela acessoriedade limitada, que exige fato típico e ilícito, não culpabilidade."},
-  {"f": "Autor age em legítima defesa. O partícipe responde?", "v": "Não, pela acessoriedade limitada, pois o fato é lícito."},
-  {"f": "Participação de menor importância: redução e destinatário.", "v": "Redução de 1/6 a 1/3 (art. 29, § 1º), só para o partícipe."},
-  {"f": "A empresta uma faca a B para matar C, mas B mata com seu revólver. A é partícipe?", "v": "Não. Participação inócua não é punida."},
-  {"f": "O servidor deixa a repartição aberta e um particular furta. Há concurso?", "v": "Não. Falta o liame subjetivo: servidor responde por peculato culposo e o particular por furto."},
-  {"f": "Particular que sabe que o amigo é servidor o ajuda a subtrair bem da repartição. Qual crime?", "v": "Peculato: a condição de funcionário é elementar e se comunica (art. 30). Se ignorasse, responderia por furto."},
-  {"f": "O motivo de relevante valor moral do mandante beneficia o executor?", "v": "Não. É circunstância pessoal e não se comunica (art. 30)."},
-  {"f": "A e B combinam furto; B comete latrocínio. A podia prever o resultado. Qual a pena de A?", "v": "Pena do furto aumentada até a metade (art. 29, § 2º)."},
-  {"f": "O aumento de até metade do art. 29, § 2º incide sobre qual pena?", "v": "A do crime menos grave (o que o agente quis), não a do mais grave."},
-  {"f": "O STJ admite condenar um corréu por homicídio doloso e outro por culposo em concurso?", "v": "Não. Pela teoria monista, o elemento subjetivo deve ser o mesmo (REsp 1.306.731/RJ)."},
-  {"f": "Multidão delinquente: atenuante e agravante.", "v": "Atenuante: agir sob influência de multidão em tumulto que não provocou (art. 65, III, e). Agravante: promover, organizar ou dirigir (art. 62, I)."}
+  {
+   "f": "Qual teoria o CP adotou para o concurso de pessoas?",
+   "v": "Monista (unitária), temperada: crime único, pena na medida da culpabilidade de cada um (art. 29)."
+  },
+  {
+   "f": "Gestante consente no aborto e o médico o realiza. Mesmo crime para os dois?",
+   "v": "Não. Exceção pluralista: gestante no art. 124, terceiro no art. 126."
+  },
+  {
+   "f": "Corruptor e funcionário que recebe a vantagem respondem pelo mesmo crime?",
+   "v": "Não. Exceção pluralista: corrupção ativa (art. 333) e passiva (art. 317)."
+  },
+  {
+   "f": "Concurso eventual × concurso necessário.",
+   "v": "Eventual: o tipo admite um só agente (furto, roubo). Necessário: o tipo exige pluralidade (rixa, associação criminosa)."
+  },
+  {
+   "f": "Associação criminosa, bigamia e rixa: que tipo de conduta em cada uma?",
+   "v": "Associação: paralelas. Bigamia: convergentes. Rixa: contrapostas."
+  },
+  {
+   "f": "Cite os cinco requisitos do concurso de pessoas.",
+   "v": "Pluralidade de agentes e condutas, relevância causal, liame subjetivo, identidade de infração e fato punível."
+  },
+  {
+   "f": "O liame subjetivo exige acordo prévio entre os agentes?",
+   "v": "Não. Basta a adesão consciente de um à conduta do outro."
+  },
+  {
+   "f": "Quantos agentes no mínimo são necessários para o concurso de pessoas?",
+   "v": "Dois."
+  },
+  {
+   "f": "Maria combina antes com o namorado que ele a espere na porta, após o crime, para a fuga. Ele cumpre. Qual a situação dele?",
+   "v": "Partícipe: a ajuda posterior foi combinada antes. Sem o ajuste prévio, seria favorecimento pessoal (art. 348)."
+  },
+  {
+   "f": "Art. 31: o ajuste e a instigação são puníveis se o crime sequer chega a ser tentado?",
+   "v": "Não. Só são puníveis se o crime for ao menos tentado, salvo disposição expressa em contrário."
+  },
+  {
+   "f": "Adulto e adolescente de 17 anos que entende o que faz praticam roubo juntos. É autoria mediata?",
+   "v": "Não. É concurso impróprio: o adolescente responde pelo ECA e o adulto pelo roubo com majorante de concurso."
+  },
+  {
+   "f": "Qual conceito de autor o CP adota?",
+   "v": "O restritivo: autor realiza o núcleo do tipo e partícipe apenas colabora (complementado pelo domínio do fato)."
+  },
+  {
+   "f": "Teoria objetivo-formal × objetivo-material.",
+   "v": "Formal: autor realiza o verbo do tipo. Material: autor é quem dá a contribuição mais importante."
+  },
+  {
+   "f": "Quem criou e quem desenvolveu a teoria do domínio do fato?",
+   "v": "Criada por Welzel e desenvolvida por Roxin. É teoria objetivo-subjetiva."
+  },
+  {
+   "f": "Três formas de domínio do fato.",
+   "v": "Domínio da ação, da vontade (autoria mediata) e funcional do fato (divisão de tarefas essenciais)."
+  },
+  {
+   "f": "A teoria do domínio do fato se aplica a crimes culposos?",
+   "v": "Não, porque o resultado não é o fim buscado pelos agentes."
+  },
+  {
+   "f": "Duas pessoas, sem saber uma da outra, atiram em C. Só um tiro o mata e a perícia não identifica a arma. Como respondem?",
+   "v": "Ambos por homicídio tentado (autoria incerta)."
+  },
+  {
+   "f": "No caso anterior, se A e B tivessem combinado, como responderiam?",
+   "v": "Ambos por homicídio consumado: com liame, é irrelevante saber de qual arma saiu o tiro."
+  },
+  {
+   "f": "Coautoria material × funcional.",
+   "v": "Material: todos fazem a mesma conduta. Funcional: condutas diferentes que se somam (um segura, outro bate)."
+  },
+  {
+   "f": "Crime de mão própria admite coautoria? E participação?",
+   "v": "Coautoria não; participação sim."
+  },
+  {
+   "f": "Médico manda a enfermeira aplicar veneno dizendo ser morfina. Quem responde e por quê?",
+   "v": "O médico, como autor mediato (erro do executor). Não há concurso com a enfermeira."
+  },
+  {
+   "f": "Coação moral irresistível × coação física irresistível: qual a autoria do coator?",
+   "v": "Moral: autor mediato. Física: autor direto (o coagido não tem conduta)."
+  },
+  {
+   "f": "Inimputável com discernimento que adere ao crime é instrumento do mandante?",
+   "v": "Não. Não há autoria mediata; há concurso impróprio."
+  },
+  {
+   "f": "Induzir × instigar.",
+   "v": "Induzir faz nascer a ideia criminosa; instigar reforça a que já existia. Ambos são participação moral."
+  },
+  {
+   "f": "Participação material também se chama de...",
+   "v": "Cumplicidade (auxílio)."
+  },
+  {
+   "f": "Por que o partícipe é punido, se não realiza o verbo do tipo?",
+   "v": "Pela adequação típica mediata: o art. 29 é norma de extensão."
+  },
+  {
+   "f": "Qual teoria da acessoriedade prevalece no Brasil?",
+   "v": "A limitada: o fato principal deve ser típico e ilícito."
+  },
+  {
+   "f": "Autor é inimputável. O partícipe responde?",
+   "v": "Sim, pela acessoriedade limitada, que exige fato típico e ilícito, não culpabilidade."
+  },
+  {
+   "f": "Autor age em legítima defesa. O partícipe responde?",
+   "v": "Não, pela acessoriedade limitada, pois o fato é lícito."
+  },
+  {
+   "f": "Participação de menor importância: redução e destinatário.",
+   "v": "Redução de 1/6 a 1/3 (art. 29, § 1º), só para o partícipe."
+  },
+  {
+   "f": "A empresta uma faca a B para matar C, mas B mata com seu revólver. A é partícipe?",
+   "v": "Não. Participação inócua não é punida."
+  },
+  {
+   "f": "O servidor deixa a repartição aberta e um particular furta. Há concurso?",
+   "v": "Não. Falta o liame subjetivo: servidor responde por peculato culposo e o particular por furto."
+  },
+  {
+   "f": "Particular que sabe que o amigo é servidor o ajuda a subtrair bem da repartição. Qual crime?",
+   "v": "Peculato: a condição de funcionário é elementar e se comunica (art. 30). Se ignorasse, responderia por furto."
+  },
+  {
+   "f": "O motivo de relevante valor moral do mandante beneficia o executor?",
+   "v": "Não. É circunstância pessoal e não se comunica (art. 30)."
+  },
+  {
+   "f": "A e B combinam furto; B comete latrocínio. A podia prever o resultado. Qual a pena de A?",
+   "v": "Pena do furto aumentada até a metade (art. 29, § 2º)."
+  },
+  {
+   "f": "O aumento de até metade do art. 29, § 2º incide sobre qual pena?",
+   "v": "A do crime menos grave (o que o agente quis), não a do mais grave."
+  },
+  {
+   "f": "O STJ admite condenar um corréu por homicídio doloso e outro por culposo em concurso?",
+   "v": "Não. Pela teoria monista, o elemento subjetivo deve ser o mesmo (REsp 1.306.731/RJ)."
+  },
+  {
+   "f": "Multidão delinquente: atenuante e agravante.",
+   "v": "Atenuante: agir sob influência de multidão em tumulto que não provocou (art. 65, III, e). Agravante: promover, organizar ou dirigir (art. 62, I)."
+  }
  ],
  "quest": [
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para o Código Penal, todos os que concorrem para o mesmo crime respondem pelo mesmo tipo penal, ainda que as penas possam ser diferentes, e há exceções a essa regra, como os crimes de corrupção ativa e passiva.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O CP adota a teoria monista temperada (art. 29), e a pluralista aparece nas exceções expressas, como os arts. 317 e 333."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a configuração do concurso de pessoas, é indispensável prévio ajuste entre os agentes, de modo que a simples adesão de um à conduta do outro não basta.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O liame subjetivo dispensa acordo prévio. Basta a adesão consciente de um à conduta do outro."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lúcia, sem combinação anterior, estava no portão da casa quando seu irmão, que acabara de cometer um furto, chegou e pediu que ela o ajudasse a esconder-se. Ela aceitou e o escondeu. Nessa situação, Lúcia é partícipe do furto.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A ajuda foi decidida depois da consumação, sem ajuste prévio. Não há participação: a conduta pode configurar favorecimento pessoal (art. 348)."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "João instigou Pedro a matar Carlos, mas Pedro desistiu e jamais iniciou a execução do crime. Segundo o CP, João não responde por crime algum pelo simples fato de ter instigado.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Pelo art. 31, a instigação só é punível se o crime chega, ao menos, a ser tentado, salvo disposição expressa em contrário."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ricardo, imputável, planejou um roubo com Paulo, de 17 anos, que entendia plenamente o caráter ilícito do fato. Realizado o roubo, Ricardo deve responder pelo crime com a majorante do concurso de pessoas, sem que se possa falar em autoria mediata.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Paulo tinha discernimento e não foi mero instrumento. É o concurso impróprio: Paulo responde pelo ECA e Ricardo pelo roubo majorado."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Dois agentes, sem conhecimento recíproco, disparam ao mesmo tempo contra a vítima, que morre por um único projétil, sem que a perícia consiga apontar a arma de origem. Nesse caso, ambos respondem por homicídio consumado, em coautoria.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Falta liame subjetivo, então é autoria colateral (incerta). Ambos respondem por homicídio tentado, por falta de prova de quem causou o resultado."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de falso testemunho, por ser de mão própria, não admite coautoria nem autoria mediata, mas admite participação, por exemplo, de quem instiga a testemunha a mentir.", "alternativas": [], "gabarito": "C", "comentario": "Correto. A conduta é infungível, então não há coautoria nem autoria mediata. A participação (instigação, induzimento) é possível."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos coagiu fisicamente, de forma irresistível, Mário a segurar uma arma e disparar contra Pedro. Nesse caso, Carlos responde como autor mediato e Mário como autor imediato.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Na coação física irresistível o coagido não tem conduta, e Carlos é autor direto. A autoria mediata exige instrumento com alguma vontade, como na coação moral."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pela teoria da acessoriedade limitada, se o autor do fato é inimputável, o partícipe não pode ser punido, pois falta culpabilidade ao fato principal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A acessoriedade limitada exige apenas fato típico e ilícito. A inimputabilidade do autor afeta só a culpabilidade dele."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Marcos e Júlia combinaram furtar uma loja. Durante a execução, sem que Júlia soubesse, Marcos agrediu o vigilante e o matou, subtraindo os bens. Júlia, que não podia prever tal desfecho, responde pela pena do furto, sem qualquer aumento.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É cooperação dolosamente distinta (art. 29, § 2º). Sem previsibilidade do resultado mais grave, responde pela pena do crime menos grave, sem o aumento."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na cooperação dolosamente distinta, quando o resultado mais grave era previsível, o aumento de até metade incide sobre a pena do crime mais grave efetivamente praticado.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O art. 29, § 2º manda aplicar a pena do crime menos grave, aumentada até a metade. O aumento não incide sobre a pena do crime mais grave."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um particular que auxilia um servidor público a subtrair bens da repartição, sabendo da condição funcional do comparsa, responde por peculato, pois a condição de funcionário público é elementar do tipo e se comunica.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Art. 30: elementares se comunicam, desde que conhecidas. Se o particular ignorasse a condição do servidor, responderia por furto."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a teoria do domínio do fato, o mandante que planeja o crime e orienta a execução sem participar dos atos executórios pode ser considerado autor, pois controla o curso dos acontecimentos.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O domínio do fato considera autor quem controla a realização do crime, ainda que não pratique o verbo do tipo. É teoria objetivo-subjetiva."},
-  {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A teoria do domínio do fato permite, por si só, a condenação do dirigente da empresa por crime de sonegação, sem necessidade de prova de sua conduta ou de seu dolo, bastando a posição hierárquica que ocupa.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O domínio do fato não dispensa a prova da conduta e do dolo, e não pode servir de responsabilidade objetiva pela posição hierárquica."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a teoria adotada pelo Código Penal brasileiro para o concurso de pessoas, assinale a alternativa correta.", "alternativas": ["A) O CP adotou a teoria pluralista, e cada agente responde por crime autônomo.", "B) O CP adotou a teoria dualista, com um crime para os autores e outro para os partícipes.", "C) O CP adotou a teoria monista temperada, com exceções pluralistas expressas em lei.", "D) O CP adotou a teoria monista pura, sem possibilidade de penas diferentes entre os agentes.", "E) O CP não adotou nenhuma teoria e deixa a questão ao arbítrio do juiz."], "gabarito": "C", "comentario": "A regra é monista, com pena na medida da culpabilidade (temperada), e há exceções pluralistas (arts. 124/126, 317/333, 342/343). A) e B) invertem a regra. D) erra porque o art. 29 manda graduar a pena. E) é falsa: o CP regula o tema nos arts. 29 a 31."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que NÃO apresenta requisito do concurso de pessoas.", "alternativas": ["A) Pluralidade de agentes e de condutas.", "B) Relevância causal da colaboração.", "C) Liame subjetivo entre os agentes.", "D) Prévio ajuste escrito entre todos os envolvidos.", "E) Existência de fato punível."], "gabarito": "D", "comentario": "Os requisitos são pluralidade, relevância causal, liame subjetivo, identidade de infração e fato punível. O liame não exige ajuste prévio, muito menos escrito. As demais alternativas são requisitos."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação à autoria mediata, assinale a alternativa correta.", "alternativas": ["A) Há concurso de pessoas entre autor mediato e autor imediato.", "B) O inimputável com plena capacidade de entender o caráter ilícito do fato que adere ao crime é sempre instrumento.", "C) A coação física irresistível configura autoria mediata do coator.", "D) A coação moral irresistível pode caracterizar autoria mediata, respondendo o coator e não o coagido.", "E) É plenamente admitida nos crimes de mão própria."], "gabarito": "D", "comentario": "Na coação moral, o coagido não é culpável e o coator é o autor mediato. A) erra: não há concurso entre mediato e imediato. B) erra: com discernimento não há instrumento. C) erra: a coação física gera autoria direta. E) erra: mão própria não admite autoria mediata."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a participação e as teorias da acessoriedade, assinale a alternativa correta.", "alternativas": ["A) Pela acessoriedade mínima, o partícipe só é punido se o autor for culpável.", "B) Pela hiperacessoriedade, basta o fato principal típico.", "C) A doutrina majoritária entende que prevalece a acessoriedade limitada: fato principal típico e ilícito.", "D) Pela acessoriedade máxima, o partícipe responde ainda que o fato seja lícito.", "E) O partícipe responde sempre com a mesma pena do autor."], "gabarito": "C", "comentario": "A limitada exige fato típico e ilícito. A) descreve a máxima, não a mínima. B) descreve a mínima. D) erra porque a máxima exige fato típico, ilícito e culpável. E) é falsa: a pena é na medida da culpabilidade e há a redução de 1/6 a 1/3 para a participação de menor importância."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Pedro e Paulo combinam furtar uma residência. Pedro aguarda no carro e Paulo entra, mas ao ser surpreendido pelo morador, o agride e o mata, subtraindo bens em seguida. Sobre a responsabilidade de Pedro, que não podia prever o resultado mais grave, assinale a alternativa correta.", "alternativas": ["A) Responde por latrocínio, pela teoria monista pura.", "B) Responde por furto, sem aumento de pena, pela cooperação dolosamente distinta.", "C) Responde por furto com aumento de metade a dois terços.", "D) Não responde por crime algum.", "E) Responde por homicídio qualificado."], "gabarito": "B", "comentario": "Aplica-se o art. 29, § 2º: quem quis participar de crime menos grave responde pela pena deste, aumentada até a metade apenas se previsível o resultado mais grave. Sem previsibilidade, sem aumento. A) ignora o § 2º. C) usa patamar inexistente. D) o furto foi combinado. E) não houve dolo de homicídio."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a comunicabilidade das circunstâncias no concurso de pessoas (art. 30 do CP), assinale a alternativa correta.", "alternativas": ["A) As circunstâncias de caráter pessoal sempre se comunicam.", "B) As elementares, objetivas ou subjetivas, comunicam-se, desde que conhecidas pelo concorrente.", "C) As condições pessoais se comunicam, ainda que não sejam elementares.", "D) Nenhuma elementar se comunica ao partícipe.", "E) As circunstâncias objetivas nunca se comunicam."], "gabarito": "B", "comentario": "O art. 30 manda não comunicar circunstâncias e condições pessoais, salvo quando elementares. As circunstâncias objetivas comunicam-se se conhecidas. A) e C) contrariam o art. 30. D) é falsa: elementares se comunicam. E) é falsa."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "A e B, em desacordo e sem conhecimento recíproco, esperam C em lugares diferentes e disparam, causando sua morte. A perícia não identifica qual disparo foi fatal. Assinale a alternativa que apresenta a correta responsabilização.", "alternativas": ["A) Coautoria em homicídio consumado.", "B) Participação de A e autoria de B.", "C) Autoria mediata de ambos.", "D) Autoria colateral incerta: ambos respondem por homicídio tentado.", "E) Concurso impróprio, com pena reduzida."], "gabarito": "D", "comentario": "Sem liame subjetivo não há coautoria nem participação: é autoria colateral e, como não se sabe quem causou a morte, autoria incerta, com ambos por tentativa. A) exige liame. B) não há participação. C) não há instrumento. E) o concurso impróprio envolve um agente sem culpabilidade."},
-  {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao concurso de pessoas nos crimes culposos, assinale a alternativa correta, segundo a posição majoritária.", "alternativas": ["A) É impossível qualquer forma de concurso em crime culposo.", "B) Admite-se coautoria em crime culposo, mas o STJ rejeita a participação.", "C) Admite-se participação dolosa em crime culposo, mas não coautoria.", "D) A teoria do domínio do fato se aplica integralmente aos crimes culposos.", "E) O concorrente culposo e o doloso respondem pelo mesmo crime, doloso."], "gabarito": "B", "comentario": "A doutrina majoritária admite coautoria culposa (STJ, HC 235.827/SP), e a participação é rejeitada pelo STJ e por parte da doutrina. A) é exagero. C) inverte. D) o domínio do fato não se aplica aos culposos. E) viola a identidade do elemento subjetivo (REsp 1.306.731/RJ)."}
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Para o Código Penal, todos os que concorrem para o mesmo crime respondem pelo mesmo tipo penal, ainda que as penas possam ser diferentes, e há exceções a essa regra, como os crimes de corrupção ativa e passiva.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O CP adota a teoria monista temperada (art. 29), e a pluralista aparece nas exceções expressas, como os arts. 317 e 333."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Para a configuração do concurso de pessoas, é indispensável prévio ajuste entre os agentes, de modo que a simples adesão de um à conduta do outro não basta.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O liame subjetivo dispensa acordo prévio. Basta a adesão consciente de um à conduta do outro."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Lúcia, sem combinação anterior, estava no portão da casa quando seu irmão, que acabara de cometer um furto, chegou e pediu que ela o ajudasse a esconder-se. Ela aceitou e o escondeu. Nessa situação, Lúcia é partícipe do furto.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A ajuda foi decidida depois da consumação, sem ajuste prévio. Não há participação: a conduta pode configurar favorecimento pessoal (art. 348)."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "João instigou Pedro a matar Carlos, mas Pedro desistiu e jamais iniciou a execução do crime. Segundo o CP, João não responde por crime algum pelo simples fato de ter instigado.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Pelo art. 31, a instigação só é punível se o crime chega, ao menos, a ser tentado, salvo disposição expressa em contrário."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Ricardo, imputável, planejou um roubo com Paulo, de 17 anos, que entendia plenamente o caráter ilícito do fato. Realizado o roubo, Ricardo deve responder pelo crime com a majorante do concurso de pessoas, sem que se possa falar em autoria mediata.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Paulo tinha discernimento e não foi mero instrumento. É o concurso impróprio: Paulo responde pelo ECA e Ricardo pelo roubo majorado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Dois agentes, sem conhecimento recíproco, disparam ao mesmo tempo contra a vítima, que morre por um único projétil, sem que a perícia consiga apontar a arma de origem. Nesse caso, ambos respondem por homicídio consumado, em coautoria.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Falta liame subjetivo, então é autoria colateral (incerta). Ambos respondem por homicídio tentado, por falta de prova de quem causou o resultado."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "O crime de falso testemunho, por ser de mão própria, não admite coautoria nem autoria mediata, mas admite participação, por exemplo, de quem instiga a testemunha a mentir.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A conduta é infungível, então não há coautoria nem autoria mediata. A participação (instigação, induzimento) é possível."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Carlos coagiu fisicamente, de forma irresistível, Mário a segurar uma arma e disparar contra Pedro. Nesse caso, Carlos responde como autor mediato e Mário como autor imediato.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Na coação física irresistível o coagido não tem conduta, e Carlos é autor direto. A autoria mediata exige instrumento com alguma vontade, como na coação moral."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Pela teoria da acessoriedade limitada, se o autor do fato é inimputável, o partícipe não pode ser punido, pois falta culpabilidade ao fato principal.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A acessoriedade limitada exige apenas fato típico e ilícito. A inimputabilidade do autor afeta só a culpabilidade dele."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Marcos e Júlia combinaram furtar uma loja. Durante a execução, sem que Júlia soubesse, Marcos agrediu o vigilante e o matou, subtraindo os bens. Júlia, que não podia prever tal desfecho, responde pela pena do furto, sem qualquer aumento.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É cooperação dolosamente distinta (art. 29, § 2º). Sem previsibilidade do resultado mais grave, responde pela pena do crime menos grave, sem o aumento."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Na cooperação dolosamente distinta, quando o resultado mais grave era previsível, o aumento de até metade incide sobre a pena do crime mais grave efetivamente praticado.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O art. 29, § 2º manda aplicar a pena do crime menos grave, aumentada até a metade. O aumento não incide sobre a pena do crime mais grave."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Um particular que auxilia um servidor público a subtrair bens da repartição, sabendo da condição funcional do comparsa, responde por peculato, pois a condição de funcionário público é elementar do tipo e se comunica.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Art. 30: elementares se comunicam, desde que conhecidas. Se o particular ignorasse a condição do servidor, responderia por furto."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "Segundo a teoria do domínio do fato, o mandante que planeja o crime e orienta a execução sem participar dos atos executórios pode ser considerado autor, pois controla o curso dos acontecimentos.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O domínio do fato considera autor quem controla a realização do crime, ainda que não pratique o verbo do tipo. É teoria objetivo-subjetiva."
+  },
+  {
+   "estilo": "Cebraspe",
+   "tipo": "ce",
+   "enunciado": "A teoria do domínio do fato permite, por si só, a condenação do dirigente da empresa por crime de sonegação, sem necessidade de prova de sua conduta ou de seu dolo, bastando a posição hierárquica que ocupa.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O domínio do fato não dispensa a prova da conduta e do dolo, e não pode servir de responsabilidade objetiva pela posição hierárquica."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a teoria adotada pelo Código Penal brasileiro para o concurso de pessoas, assinale a alternativa correta.",
+   "alternativas": [
+    "A) O CP adotou a teoria pluralista, e cada agente responde por crime autônomo.",
+    "B) O CP adotou a teoria dualista, com um crime para os autores e outro para os partícipes.",
+    "C) O CP adotou a teoria monista temperada, com exceções pluralistas expressas em lei.",
+    "D) O CP adotou a teoria monista pura, sem possibilidade de penas diferentes entre os agentes.",
+    "E) O CP não adotou nenhuma teoria e deixa a questão ao arbítrio do juiz."
+   ],
+   "gabarito": "C",
+   "comentario": "A regra é monista, com pena na medida da culpabilidade (temperada), e há exceções pluralistas (arts. 124/126, 317/333, 342/343). A) e B) invertem a regra. D) erra porque o art. 29 manda graduar a pena. E) é falsa: o CP regula o tema nos arts. 29 a 31."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Assinale a alternativa que NÃO apresenta requisito do concurso de pessoas.",
+   "alternativas": [
+    "A) Pluralidade de agentes e de condutas.",
+    "B) Relevância causal da colaboração.",
+    "C) Liame subjetivo entre os agentes.",
+    "D) Prévio ajuste escrito entre todos os envolvidos.",
+    "E) Existência de fato punível."
+   ],
+   "gabarito": "D",
+   "comentario": "Os requisitos são pluralidade, relevância causal, liame subjetivo, identidade de infração e fato punível. O liame não exige ajuste prévio, muito menos escrito. As demais alternativas são requisitos."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação à autoria mediata, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Há concurso de pessoas entre autor mediato e autor imediato.",
+    "B) O inimputável com plena capacidade de entender o caráter ilícito do fato que adere ao crime é sempre instrumento.",
+    "C) A coação física irresistível configura autoria mediata do coator.",
+    "D) A coação moral irresistível pode caracterizar autoria mediata, respondendo o coator e não o coagido.",
+    "E) É plenamente admitida nos crimes de mão própria."
+   ],
+   "gabarito": "D",
+   "comentario": "Na coação moral, o coagido não é culpável e o coator é o autor mediato. A) erra: não há concurso entre mediato e imediato. B) erra: com discernimento não há instrumento. C) erra: a coação física gera autoria direta. E) erra: mão própria não admite autoria mediata."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a participação e as teorias da acessoriedade, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Pela acessoriedade mínima, o partícipe só é punido se o autor for culpável.",
+    "B) Pela hiperacessoriedade, basta o fato principal típico.",
+    "C) A doutrina majoritária entende que prevalece a acessoriedade limitada: fato principal típico e ilícito.",
+    "D) Pela acessoriedade máxima, o partícipe responde ainda que o fato seja lícito.",
+    "E) O partícipe responde sempre com a mesma pena do autor."
+   ],
+   "gabarito": "C",
+   "comentario": "A limitada exige fato típico e ilícito. A) descreve a máxima, não a mínima. B) descreve a mínima. D) erra porque a máxima exige fato típico, ilícito e culpável. E) é falsa: a pena é na medida da culpabilidade e há a redução de 1/6 a 1/3 para a participação de menor importância."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Pedro e Paulo combinam furtar uma residência. Pedro aguarda no carro e Paulo entra, mas ao ser surpreendido pelo morador, o agride e o mata, subtraindo bens em seguida. Sobre a responsabilidade de Pedro, que não podia prever o resultado mais grave, assinale a alternativa correta.",
+   "alternativas": [
+    "A) Responde por latrocínio, pela teoria monista pura.",
+    "B) Responde por furto, sem aumento de pena, pela cooperação dolosamente distinta.",
+    "C) Responde por furto com aumento de metade a dois terços.",
+    "D) Não responde por crime algum.",
+    "E) Responde por homicídio qualificado."
+   ],
+   "gabarito": "B",
+   "comentario": "Aplica-se o art. 29, § 2º: quem quis participar de crime menos grave responde pela pena deste, aumentada até a metade apenas se previsível o resultado mais grave. Sem previsibilidade, sem aumento. A) ignora o § 2º. C) usa patamar inexistente. D) o furto foi combinado. E) não houve dolo de homicídio."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Sobre a comunicabilidade das circunstâncias no concurso de pessoas (art. 30 do CP), assinale a alternativa correta.",
+   "alternativas": [
+    "A) As circunstâncias de caráter pessoal sempre se comunicam.",
+    "B) As elementares, objetivas ou subjetivas, comunicam-se, desde que conhecidas pelo concorrente.",
+    "C) As condições pessoais se comunicam, ainda que não sejam elementares.",
+    "D) Nenhuma elementar se comunica ao partícipe.",
+    "E) As circunstâncias objetivas nunca se comunicam."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 30 manda não comunicar circunstâncias e condições pessoais, salvo quando elementares. As circunstâncias objetivas comunicam-se se conhecidas. A) e C) contrariam o art. 30. D) é falsa: elementares se comunicam. E) é falsa."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "A e B, em desacordo e sem conhecimento recíproco, esperam C em lugares diferentes e disparam, causando sua morte. A perícia não identifica qual disparo foi fatal. Assinale a alternativa que apresenta a correta responsabilização.",
+   "alternativas": [
+    "A) Coautoria em homicídio consumado.",
+    "B) Participação de A e autoria de B.",
+    "C) Autoria mediata de ambos.",
+    "D) Autoria colateral incerta: ambos respondem por homicídio tentado.",
+    "E) Concurso impróprio, com pena reduzida."
+   ],
+   "gabarito": "D",
+   "comentario": "Sem liame subjetivo não há coautoria nem participação: é autoria colateral e, como não se sabe quem causou a morte, autoria incerta, com ambos por tentativa. A) exige liame. B) não há participação. C) não há instrumento. E) o concurso impróprio envolve um agente sem culpabilidade."
+  },
+  {
+   "estilo": "AOCP",
+   "tipo": "me",
+   "enunciado": "Em relação ao concurso de pessoas nos crimes culposos, assinale a alternativa correta, segundo a posição majoritária.",
+   "alternativas": [
+    "A) É impossível qualquer forma de concurso em crime culposo.",
+    "B) Admite-se coautoria em crime culposo, mas o STJ rejeita a participação.",
+    "C) Admite-se participação dolosa em crime culposo, mas não coautoria.",
+    "D) A teoria do domínio do fato se aplica integralmente aos crimes culposos.",
+    "E) O concorrente culposo e o doloso respondem pelo mesmo crime, doloso."
+   ],
+   "gabarito": "B",
+   "comentario": "A doutrina majoritária admite coautoria culposa (STJ, HC 235.827/SP), e a participação é rejeitada pelo STJ e por parte da doutrina. A) é exagero. C) inverte. D) o domínio do fato não se aplica aos culposos. E) viola a identidade do elemento subjetivo (REsp 1.306.731/RJ)."
+  }
  ],
  "ofic": [
-  {"banca": "Cebraspe", "ano": "2023", "cargo": "Analista Judiciário, Execução Penal (TJ ES)", "tipo": "ce", "enunciado": "À luz das disposições legais de direito penal e da jurisprudência correlata, julgue o próximo item.\nQuanto ao concurso de pessoas, o Código Penal adota, como regra, a teoria unitária ou monista e, excepcionalmente, a teoria pluralista.", "alternativas": [], "gabarito": "C", "comentario": "Correto. A regra é a monista (art. 29), e a pluralista aparece em exceções como aborto (arts. 124 e 126) e corrupção ativa e passiva."},
-  {"banca": "Cebraspe", "ano": "2022", "cargo": "Perito Criminal, Tecnologia de Processamento de Dados (POLC/AL)", "tipo": "ce", "enunciado": "Em relação a aspectos do direito penal, julgue o item que se segue.\nAs circunstâncias e as condições de caráter pessoal se comunicam caso sejam elementares do crime.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É a ressalva final do art. 30: circunstâncias e condições pessoais não se comunicam, salvo quando forem elementares do crime."},
-  {"banca": "Cebraspe", "ano": "2023", "cargo": "Soldado (PM SC)", "tipo": "me", "enunciado": "Em relação ao concurso de pessoas, assinale a opção correta.", "alternativas": ["A) O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis se o crime houver sido tentado.", "B) O concurso de pessoas caracteriza-se pelo necessário ajuste prévio entre os colaboradores para a prática do delito.", "C) Se a participação for de menor importância, o juiz poderá aplicar o perdão judicial.", "D) Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua personalidade.", "E) Se a intenção de algum dos concorrentes fosse participar de crime menos grave, ser-lhe-á aplicada a pena deste, a qual será aumentada até a metade na hipótese de ter sido previsível o resultado mais grave."], "gabarito": "E", "comentario": "A alternativa E reproduz o art. 29, § 2º. A) erra: o art. 31 diz \"se o crime não chega, pelo menos, a ser tentado\". B) o ajuste prévio não é indispensável. C) a menor importância reduz a pena de 1/6 a 1/3. D) a pena é na medida da culpabilidade, não da personalidade."},
-  {"banca": "Cebraspe", "ano": "2020", "cargo": "Procurador do Ministério Público (TC DF)", "tipo": "ce", "enunciado": "Quanto a concurso de pessoas no direito penal brasileiro, julgue o próximo item.\nQuanto à punição do partícipe, a teoria majoritariamente adotada pela doutrina é a da acessoriedade mínima, exigindo-se, para tal punição, que o autor tenha praticado um fato típico.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A doutrina majoritária adota a acessoriedade limitada, que exige fato principal típico e ilícito."},
-  {"banca": "Cebraspe", "ano": "2023", "cargo": "Questão adaptada (TJPR, Juiz, 2019)", "tipo": "ce", "enunciado": "A autoria colateral é aquela em que há pluralidade de agentes e liame subjetivo entre eles para a realização da conduta.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Na autoria colateral falta justamente o liame subjetivo. Com liame, o caso seria de coautoria."},
-  {"banca": "Cebraspe", "ano": "2023", "cargo": "Questão adaptada (TJPR, Juiz, 2019)", "tipo": "ce", "enunciado": "A teoria da acessoriedade limitada entende que basta o fato principal ser típico para que o partícipe seja punido.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Isso descreve a acessoriedade mínima. A limitada exige fato típico e ilícito."},
-  {"banca": "Cebraspe", "ano": "2018", "cargo": "Analista (MPU)", "tipo": "ce", "enunciado": "Cada item a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada, a respeito da aplicação e da interpretação da lei penal, do concurso de pessoas e da culpabilidade.\nJoão e Manoel, penalmente imputáveis, decidiram matar Francisco. Sem que um soubesse da intenção do outro, João e Manoel se posicionaram de tocaia e, concomitantemente, atiraram na direção da vítima, que veio a falecer em decorrência de um dos disparos. Não foi possível determinar de qual arma foi deflagrado o projétil que atingiu fatalmente Francisco. Nessa situação, João e Manoel responderão pelo crime de homicídio na forma tentada.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Sem liame subjetivo, há autoria colateral, e como não se sabe quem produziu a morte, a autoria é incerta. Ambos respondem por tentativa."},
-  {"banca": "Cebraspe", "ano": "2018", "cargo": "Delegado da Polícia Federal (PF)", "tipo": "ce", "enunciado": "Em cada um item que se segue, é apresentada uma situação hipotética seguida de uma assertiva a ser julgada com base na legislação de regência e na jurisprudência dos tribunais superiores a respeito de aplicação de pena, cominação de penas, regime de penas, medidas de segurança e livramento condicional.\nClara, tendo descoberto uma traição amorosa de seu namorado, comentou com sua amiga Aline que tinha a intenção de matá-lo. Aline, então, começou a instigar Clara a consumar o pretendido. Nessa situação, se Clara cometer o crime, Aline poderá responder como partícipe do crime.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Aline reforçou uma ideia já existente (instigação), que é participação moral. Para ser punida, a instigação precisa ter contribuído para o crime, que foi executado."},
-  {"banca": "Cebraspe", "ano": "2018", "cargo": "Advogado (EBSERH)", "tipo": "ce", "enunciado": "Com referência à lei penal no tempo, ao erro jurídico-penal, ao concurso de agentes e aos sujeitos da infração penal, julgue o item que se segue.\nPara a punição de um partícipe que colabore com a conduta delituosa, é preciso que o fato principal seja típico, ilícito, culpável e punível.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Isso corresponde à acessoriedade máxima ou à hiperacessoriedade. A limitada, que prevalece, exige apenas fato típico e ilícito."},
-  {"banca": "Cebraspe", "ano": "2018", "cargo": "Técnico Judiciário, Área Administrativa (STJ)", "tipo": "ce", "enunciado": "Julgue o item subsequente, relativo aos delitos praticados em concurso de pessoas.\nPara a configuração do concurso de pessoas, é necessário que três ou mais agentes se auxiliem mutuamente na prática do ilícito penal.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O concurso exige pluralidade de agentes, mas bastam duas pessoas. Três ou mais agentes é requisito de outros tipos, como a associação criminosa."},
-  {"banca": "Cebraspe", "ano": "2017", "cargo": "Analista Judiciário, Área Judiciária (STM)", "tipo": "ce", "enunciado": "Acerca dos institutos do erro de tipo, do erro de proibição e do concurso de pessoas, julgue o item subsequente.\nInexiste, no ordenamento jurídico, a possibilidade de as condições e circunstâncias de caráter pessoal de um agente se comunicarem com as de outro agente que seja coautor de um crime.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Embora a regra do art. 30 seja a incomunicabilidade, as circunstâncias e condições pessoais se comunicam quando forem elementares do crime."},
-  {"banca": "Cebraspe", "ano": "2016", "cargo": "Agente de Polícia (PC PE)", "tipo": "me", "enunciado": "Roberto, Pedro e Lucas planejaram furtar uma relojoaria. Para a consecução desse objetivo, eles passaram a vigiar a movimentação da loja durante algumas noites. Quando perceberam que o lugar era habitado pela proprietária, uma senhora de setenta anos de idade, que dormia, quase todos os dias, em um quarto nos fundos do estabelecimento, eles desistiram de seu plano. Certa noite depois dessa desistência, sem a ajuda de Roberto, quando passavam pela frente da loja, Pedro e Lucas perceberam que a proprietária não estava presente e decidiram, naquele momento, realizar o furto. Pedro ficou apenas vigiando de longe as imediações, e Lucas entrou na relojoaria com uma sacola, quebrou a máquina registradora, pegou o dinheiro ali depositado e alguns relógios, saiu em seguida, encontrou-se com Pedro e deu-lhe 10% dos valores que conseguiu subtrair da loja.\nNa situação hipotética descrita, assinale a opção correta.", "alternativas": ["A) Pedro e Lucas serão responsabilizados pelo mesmo tipo penal e terão necessariamente a mesma pena.", "B) o direito penal brasileiro não distingue autor e partícipe.", "C) Pedro, partícipe, terá pena mais grave que a de Lucas, autor do crime.", "D) Roberto será considerado partícipe e, por isso, poderá ser punido em concurso de pessoas pelo crime praticado.", "E) se a atuação de Pedro for tipificada como participação de menor importância, a pena dele poderá ser diminuída."], "gabarito": "E", "comentario": "O art. 29, § 1º permite reduzir de 1/6 a 1/3 a pena do partícipe de menor importância. A) as penas são individualizadas pela culpabilidade. B) o CP adota o conceito restritivo. C) não há regra de pena maior para o partícipe. D) Roberto desistiu antes e não contribuiu para o fato."},
-  {"banca": "Cebraspe", "ano": "2016", "cargo": "Escrivão (PC PE)", "tipo": "me", "enunciado": "A respeito do concurso de pessoas, assinale a opção correta.", "alternativas": ["A) Em relação à participação no concurso de pessoas, a legislação penal brasileira adota a teoria da acessoriedade mínima.", "B) Situação hipotética: José, gerente de loja, mesmo ciente de que um dos vendedores subtraía dinheiro do caixa, nada fez para impedir o crime, agindo sem liame subjetivo e intenção de obter vantagem econômica. Assertiva: Nessa situação, o gerente responderá em coautoria pelo crime de furto, com ação omissiva.", "C) Em se tratando de crimes plurissubjetivos, como, por exemplo, o crime de rixa, não há que se falar em participação, já que a pluralidade de agentes integra o tipo penal: todos são autores.", "D) Situação hipotética: O motorista João e sua mulher, Maria, trafegavam por uma rodovia, quando ambos, deliberadamente, deixaram de prestar socorro a uma pessoa gravemente ferida, sem que houvesse risco pessoal para qualquer um deles. João foi instigado por Maria, que estava no banco do carona, a não parar o veículo, e, por fim, em acordo de vontades com Maria, assim efetivamente procedeu. Assertiva: Nessa situação, João responderá como autor pelo crime de omissão de socorro e Maria será tida como inimputável.", "E) Haverá participação culposa em crime doloso na situação em que um médico, agindo com negligência, fornece ao enfermeiro substância letal para ser ministrada a um paciente, e o enfermeiro, embora percebendo o equívoco, decide ministrá-la com a intenção de matar o paciente."], "gabarito": "C", "comentario": "Segundo a alternativa tida como correta, em crimes plurissubjetivos como a rixa os agentes são autores, pois a pluralidade integra o tipo. A) a acessoriedade que prevalece é a limitada. B) sem liame subjetivo não há coautoria. D) Maria seria partícipe, não inimputável. E) não existe participação culposa em crime doloso."},
-  {"banca": "Cebraspe", "ano": "2014", "cargo": "Agente de Polícia Legislativa (Câmara dos Deputados)", "tipo": "ce", "enunciado": "Paulo e João foram surpreendidos nas dependências da Câmara dos Deputados quando subtraíam carteiras e celulares dos casacos e bolsas de pessoas que ali transitavam. Paulo tem dezessete anos e teve acesso ao local por intermédio de João, que é servidor da Casa.\nO fato de Paulo ser inimputável impede que se reconheça o concurso de pessoas no caso narrado.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Paulo tinha discernimento e aderiu ao fato, então não é mero instrumento. O concurso (impróprio) se reconhece, com Paulo respondendo pelo ECA."},
-  {"banca": "Cebraspe", "ano": "2014", "cargo": "Analista Judiciário, Área Judiciária (TRE GO)", "tipo": "ce", "enunciado": "Julgue o item seguinte, a respeito de concurso de pessoas, tipicidade, ilicitude, culpabilidade e fixação da pena.\nCaso um indivíduo obtenha de um amigo, por empréstimo, uma arma de fogo, dando-lhe ciência de sua intenção de utilizá-la para matar outrem, o amigo que emprestar a arma será considerado partícipe do homicídio se o referido indivíduo cometer o crime pretendido, ainda que este não utilize tal arma para fazê-lo e que o amigo não o estimule a praticá-lo.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Se a arma emprestada não foi usada e o amigo não estimulou o autor, a colaboração não teve relevância causal. É participação inócua e não se pune."},
-  {"banca": "Cebraspe", "ano": "2015", "cargo": "Técnico Judiciário, Área Administrativa (TJDFT)", "tipo": "ce", "enunciado": "Em relação à improbidade administrativa, ao concurso de pessoas e às hipóteses de extinção da punibilidade, julgue o item subsecutivo.\nCaracteriza-se a autoria colateral na hipótese de dois agentes, imputáveis, cada um deles desconhecendo a conduta do outro, praticarem atos convergentes para a produção de um delito a que ambos visem, mas o resultado ocorrer em virtude do comportamento de apenas um deles.", "alternativas": [], "gabarito": "C", "comentario": "Correto. A autoria colateral exige que cada agente ignore a conduta do outro, e o resultado decorre da conduta de um só. Falta liame subjetivo, então não há concurso."},
-  {"banca": "Cebraspe", "ano": "2015", "cargo": "Oficial de Justiça Avaliador Federal (TJDFT)", "tipo": "ce", "enunciado": "A respeito do direito penal, julgue o item a seguir.\nIdealizada por Welzel e Roxin e considerada objetivo-subjetiva, a teoria do domínio do fato diferencia autoria de participação em função da prática dos atos executórios do delito.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O domínio do fato diferencia autor e partícipe pelo controle da realização do crime, e não pela prática de atos executórios. O restante do enunciado (autoria da teoria, natureza objetivo-subjetiva) está certo."},
-  {"banca": "Cebraspe", "ano": "2013", "cargo": "Policial Rodoviário Federal (PRF)", "tipo": "ce", "enunciado": "Com relação aos princípios, institutos e dispositivos da parte geral do Código Penal (CP), julgue os itens seguintes.\nEm relação ao concurso de pessoas, o CP adota a teoria monista, segundo a qual todos os que contribuem para a prática de uma mesma infração penal cometem um único crime, distinguindo-se, entretanto, os autores do delito dos partícipes.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O CP adota a teoria monista e o conceito restritivo de autor, que distingue autor e partícipe, com penas graduadas pela culpabilidade."},
-  {"banca": "Cebraspe", "ano": "2013", "cargo": "Delegado de Polícia (PC BA)", "tipo": "ce", "enunciado": "Acerca da parte geral do direito penal e seus Institutos, julgue o item seguinte.\nConsidere que Joana, penalmente imputável, tenha determinado a Francisco, também imputável, que desse uma surra em Maria e que Francisco, por questões pessoais, tenha matado Maria. Nessa situação, Francisco e Joana deverão responder pela prática do delito de homicídio, podendo Joana beneficiar-se de causa de diminuição de pena.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Joana quis participar de crime menos grave (lesão corporal) e Francisco praticou outro, mais grave. Pela cooperação dolosamente distinta (art. 29, § 2º), ela responde pela pena da lesão, e não pelo homicídio."},
-  {"banca": "Cebraspe", "ano": "2013", "cargo": "Analista, Direito (SERPRO)", "tipo": "ce", "enunciado": "A respeito das excludentes de ilicitude e do concurso de pessoas no direito penal, julgue o item que se segue.\nHavendo concurso de pessoas para a prática de crime, caso um dos agentes participe apenas de crime menos grave, será aplicada a ele a pena relativa a esse crime, desde que não seja previsível resultado mais grave.", "alternativas": [], "gabarito": "C", "comentario": "Correto. Esta é a cooperação dolosamente distinta (art. 29, § 2º). Se o resultado mais grave era previsível, a pena do crime menos grave seria aumentada até a metade."}
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Analista Judiciário, Execução Penal (TJ ES)",
+   "tipo": "ce",
+   "enunciado": "À luz das disposições legais de direito penal e da jurisprudência correlata, julgue o próximo item.\nQuanto ao concurso de pessoas, o Código Penal adota, como regra, a teoria unitária ou monista e, excepcionalmente, a teoria pluralista.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A regra é a monista (art. 29), e a pluralista aparece em exceções como aborto (arts. 124 e 126) e corrupção ativa e passiva."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2022",
+   "cargo": "Perito Criminal, Tecnologia de Processamento de Dados (POLC/AL)",
+   "tipo": "ce",
+   "enunciado": "Em relação a aspectos do direito penal, julgue o item que se segue.\nAs circunstâncias e as condições de caráter pessoal se comunicam caso sejam elementares do crime.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. É a ressalva final do art. 30: circunstâncias e condições pessoais não se comunicam, salvo quando forem elementares do crime."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Soldado (PM SC)",
+   "tipo": "me",
+   "enunciado": "Em relação ao concurso de pessoas, assinale a opção correta.",
+   "alternativas": [
+    "A) O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis se o crime houver sido tentado.",
+    "B) O concurso de pessoas caracteriza-se pelo necessário ajuste prévio entre os colaboradores para a prática do delito.",
+    "C) Se a participação for de menor importância, o juiz poderá aplicar o perdão judicial.",
+    "D) Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua personalidade.",
+    "E) Se a intenção de algum dos concorrentes fosse participar de crime menos grave, ser-lhe-á aplicada a pena deste, a qual será aumentada até a metade na hipótese de ter sido previsível o resultado mais grave."
+   ],
+   "gabarito": "E",
+   "comentario": "A alternativa E reproduz o art. 29, § 2º. A) erra: o art. 31 diz \"se o crime não chega, pelo menos, a ser tentado\". B) o ajuste prévio não é indispensável. C) a menor importância reduz a pena de 1/6 a 1/3. D) a pena é na medida da culpabilidade, não da personalidade."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2020",
+   "cargo": "Procurador do Ministério Público (TC DF)",
+   "tipo": "ce",
+   "enunciado": "Quanto a concurso de pessoas no direito penal brasileiro, julgue o próximo item.\nQuanto à punição do partícipe, a teoria majoritariamente adotada pela doutrina é a da acessoriedade mínima, exigindo-se, para tal punição, que o autor tenha praticado um fato típico.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. A doutrina majoritária adota a acessoriedade limitada, que exige fato principal típico e ilícito."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Questão adaptada (TJPR, Juiz, 2019)",
+   "tipo": "ce",
+   "enunciado": "A autoria colateral é aquela em que há pluralidade de agentes e liame subjetivo entre eles para a realização da conduta.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Na autoria colateral falta justamente o liame subjetivo. Com liame, o caso seria de coautoria."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2023",
+   "cargo": "Questão adaptada (TJPR, Juiz, 2019)",
+   "tipo": "ce",
+   "enunciado": "A teoria da acessoriedade limitada entende que basta o fato principal ser típico para que o partícipe seja punido.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Isso descreve a acessoriedade mínima. A limitada exige fato típico e ilícito."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2018",
+   "cargo": "Analista (MPU)",
+   "tipo": "ce",
+   "enunciado": "Cada item a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada, a respeito da aplicação e da interpretação da lei penal, do concurso de pessoas e da culpabilidade.\nJoão e Manoel, penalmente imputáveis, decidiram matar Francisco. Sem que um soubesse da intenção do outro, João e Manoel se posicionaram de tocaia e, concomitantemente, atiraram na direção da vítima, que veio a falecer em decorrência de um dos disparos. Não foi possível determinar de qual arma foi deflagrado o projétil que atingiu fatalmente Francisco. Nessa situação, João e Manoel responderão pelo crime de homicídio na forma tentada.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Sem liame subjetivo, há autoria colateral, e como não se sabe quem produziu a morte, a autoria é incerta. Ambos respondem por tentativa."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2018",
+   "cargo": "Delegado da Polícia Federal (PF)",
+   "tipo": "ce",
+   "enunciado": "Em cada um item que se segue, é apresentada uma situação hipotética seguida de uma assertiva a ser julgada com base na legislação de regência e na jurisprudência dos tribunais superiores a respeito de aplicação de pena, cominação de penas, regime de penas, medidas de segurança e livramento condicional.\nClara, tendo descoberto uma traição amorosa de seu namorado, comentou com sua amiga Aline que tinha a intenção de matá-lo. Aline, então, começou a instigar Clara a consumar o pretendido. Nessa situação, se Clara cometer o crime, Aline poderá responder como partícipe do crime.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Aline reforçou uma ideia já existente (instigação), que é participação moral. Para ser punida, a instigação precisa ter contribuído para o crime, que foi executado."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2018",
+   "cargo": "Advogado (EBSERH)",
+   "tipo": "ce",
+   "enunciado": "Com referência à lei penal no tempo, ao erro jurídico-penal, ao concurso de agentes e aos sujeitos da infração penal, julgue o item que se segue.\nPara a punição de um partícipe que colabore com a conduta delituosa, é preciso que o fato principal seja típico, ilícito, culpável e punível.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Isso corresponde à acessoriedade máxima ou à hiperacessoriedade. A limitada, que prevalece, exige apenas fato típico e ilícito."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2018",
+   "cargo": "Técnico Judiciário, Área Administrativa (STJ)",
+   "tipo": "ce",
+   "enunciado": "Julgue o item subsequente, relativo aos delitos praticados em concurso de pessoas.\nPara a configuração do concurso de pessoas, é necessário que três ou mais agentes se auxiliem mutuamente na prática do ilícito penal.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O concurso exige pluralidade de agentes, mas bastam duas pessoas. Três ou mais agentes é requisito de outros tipos, como a associação criminosa."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2017",
+   "cargo": "Analista Judiciário, Área Judiciária (STM)",
+   "tipo": "ce",
+   "enunciado": "Acerca dos institutos do erro de tipo, do erro de proibição e do concurso de pessoas, julgue o item subsequente.\nInexiste, no ordenamento jurídico, a possibilidade de as condições e circunstâncias de caráter pessoal de um agente se comunicarem com as de outro agente que seja coautor de um crime.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Embora a regra do art. 30 seja a incomunicabilidade, as circunstâncias e condições pessoais se comunicam quando forem elementares do crime."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2016",
+   "cargo": "Agente de Polícia (PC PE)",
+   "tipo": "me",
+   "enunciado": "Roberto, Pedro e Lucas planejaram furtar uma relojoaria. Para a consecução desse objetivo, eles passaram a vigiar a movimentação da loja durante algumas noites. Quando perceberam que o lugar era habitado pela proprietária, uma senhora de setenta anos de idade, que dormia, quase todos os dias, em um quarto nos fundos do estabelecimento, eles desistiram de seu plano. Certa noite depois dessa desistência, sem a ajuda de Roberto, quando passavam pela frente da loja, Pedro e Lucas perceberam que a proprietária não estava presente e decidiram, naquele momento, realizar o furto. Pedro ficou apenas vigiando de longe as imediações, e Lucas entrou na relojoaria com uma sacola, quebrou a máquina registradora, pegou o dinheiro ali depositado e alguns relógios, saiu em seguida, encontrou-se com Pedro e deu-lhe 10% dos valores que conseguiu subtrair da loja.\nNa situação hipotética descrita, assinale a opção correta.",
+   "alternativas": [
+    "A) Pedro e Lucas serão responsabilizados pelo mesmo tipo penal e terão necessariamente a mesma pena.",
+    "B) o direito penal brasileiro não distingue autor e partícipe.",
+    "C) Pedro, partícipe, terá pena mais grave que a de Lucas, autor do crime.",
+    "D) Roberto será considerado partícipe e, por isso, poderá ser punido em concurso de pessoas pelo crime praticado.",
+    "E) se a atuação de Pedro for tipificada como participação de menor importância, a pena dele poderá ser diminuída."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 29, § 1º permite reduzir de 1/6 a 1/3 a pena do partícipe de menor importância. A) as penas são individualizadas pela culpabilidade. B) o CP adota o conceito restritivo. C) não há regra de pena maior para o partícipe. D) Roberto desistiu antes e não contribuiu para o fato."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2016",
+   "cargo": "Escrivão (PC PE)",
+   "tipo": "me",
+   "enunciado": "A respeito do concurso de pessoas, assinale a opção correta.",
+   "alternativas": [
+    "A) Em relação à participação no concurso de pessoas, a legislação penal brasileira adota a teoria da acessoriedade mínima.",
+    "B) Situação hipotética: José, gerente de loja, mesmo ciente de que um dos vendedores subtraía dinheiro do caixa, nada fez para impedir o crime, agindo sem liame subjetivo e intenção de obter vantagem econômica. Assertiva: Nessa situação, o gerente responderá em coautoria pelo crime de furto, com ação omissiva.",
+    "C) Em se tratando de crimes plurissubjetivos, como, por exemplo, o crime de rixa, não há que se falar em participação, já que a pluralidade de agentes integra o tipo penal: todos são autores.",
+    "D) Situação hipotética: O motorista João e sua mulher, Maria, trafegavam por uma rodovia, quando ambos, deliberadamente, deixaram de prestar socorro a uma pessoa gravemente ferida, sem que houvesse risco pessoal para qualquer um deles. João foi instigado por Maria, que estava no banco do carona, a não parar o veículo, e, por fim, em acordo de vontades com Maria, assim efetivamente procedeu. Assertiva: Nessa situação, João responderá como autor pelo crime de omissão de socorro e Maria será tida como inimputável.",
+    "E) Haverá participação culposa em crime doloso na situação em que um médico, agindo com negligência, fornece ao enfermeiro substância letal para ser ministrada a um paciente, e o enfermeiro, embora percebendo o equívoco, decide ministrá-la com a intenção de matar o paciente."
+   ],
+   "gabarito": "C",
+   "comentario": "Segundo a alternativa tida como correta, em crimes plurissubjetivos como a rixa os agentes são autores, pois a pluralidade integra o tipo. A) a acessoriedade que prevalece é a limitada. B) sem liame subjetivo não há coautoria. D) Maria seria partícipe, não inimputável. E) não existe participação culposa em crime doloso."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2014",
+   "cargo": "Agente de Polícia Legislativa (Câmara dos Deputados)",
+   "tipo": "ce",
+   "enunciado": "Paulo e João foram surpreendidos nas dependências da Câmara dos Deputados quando subtraíam carteiras e celulares dos casacos e bolsas de pessoas que ali transitavam. Paulo tem dezessete anos e teve acesso ao local por intermédio de João, que é servidor da Casa.\nO fato de Paulo ser inimputável impede que se reconheça o concurso de pessoas no caso narrado.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Paulo tinha discernimento e aderiu ao fato, então não é mero instrumento. O concurso (impróprio) se reconhece, com Paulo respondendo pelo ECA."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2014",
+   "cargo": "Analista Judiciário, Área Judiciária (TRE GO)",
+   "tipo": "ce",
+   "enunciado": "Julgue o item seguinte, a respeito de concurso de pessoas, tipicidade, ilicitude, culpabilidade e fixação da pena.\nCaso um indivíduo obtenha de um amigo, por empréstimo, uma arma de fogo, dando-lhe ciência de sua intenção de utilizá-la para matar outrem, o amigo que emprestar a arma será considerado partícipe do homicídio se o referido indivíduo cometer o crime pretendido, ainda que este não utilize tal arma para fazê-lo e que o amigo não o estimule a praticá-lo.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Se a arma emprestada não foi usada e o amigo não estimulou o autor, a colaboração não teve relevância causal. É participação inócua e não se pune."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2015",
+   "cargo": "Técnico Judiciário, Área Administrativa (TJDFT)",
+   "tipo": "ce",
+   "enunciado": "Em relação à improbidade administrativa, ao concurso de pessoas e às hipóteses de extinção da punibilidade, julgue o item subsecutivo.\nCaracteriza-se a autoria colateral na hipótese de dois agentes, imputáveis, cada um deles desconhecendo a conduta do outro, praticarem atos convergentes para a produção de um delito a que ambos visem, mas o resultado ocorrer em virtude do comportamento de apenas um deles.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. A autoria colateral exige que cada agente ignore a conduta do outro, e o resultado decorre da conduta de um só. Falta liame subjetivo, então não há concurso."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2015",
+   "cargo": "Oficial de Justiça Avaliador Federal (TJDFT)",
+   "tipo": "ce",
+   "enunciado": "A respeito do direito penal, julgue o item a seguir.\nIdealizada por Welzel e Roxin e considerada objetivo-subjetiva, a teoria do domínio do fato diferencia autoria de participação em função da prática dos atos executórios do delito.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. O domínio do fato diferencia autor e partícipe pelo controle da realização do crime, e não pela prática de atos executórios. O restante do enunciado (autoria da teoria, natureza objetivo-subjetiva) está certo."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2013",
+   "cargo": "Policial Rodoviário Federal (PRF)",
+   "tipo": "ce",
+   "enunciado": "Com relação aos princípios, institutos e dispositivos da parte geral do Código Penal (CP), julgue os itens seguintes.\nEm relação ao concurso de pessoas, o CP adota a teoria monista, segundo a qual todos os que contribuem para a prática de uma mesma infração penal cometem um único crime, distinguindo-se, entretanto, os autores do delito dos partícipes.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. O CP adota a teoria monista e o conceito restritivo de autor, que distingue autor e partícipe, com penas graduadas pela culpabilidade."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2013",
+   "cargo": "Delegado de Polícia (PC BA)",
+   "tipo": "ce",
+   "enunciado": "Acerca da parte geral do direito penal e seus Institutos, julgue o item seguinte.\nConsidere que Joana, penalmente imputável, tenha determinado a Francisco, também imputável, que desse uma surra em Maria e que Francisco, por questões pessoais, tenha matado Maria. Nessa situação, Francisco e Joana deverão responder pela prática do delito de homicídio, podendo Joana beneficiar-se de causa de diminuição de pena.",
+   "alternativas": [],
+   "gabarito": "E",
+   "comentario": "Errado. Joana quis participar de crime menos grave (lesão corporal) e Francisco praticou outro, mais grave. Pela cooperação dolosamente distinta (art. 29, § 2º), ela responde pela pena da lesão, e não pelo homicídio."
+  },
+  {
+   "banca": "Cebraspe",
+   "ano": "2013",
+   "cargo": "Analista, Direito (SERPRO)",
+   "tipo": "ce",
+   "enunciado": "A respeito das excludentes de ilicitude e do concurso de pessoas no direito penal, julgue o item que se segue.\nHavendo concurso de pessoas para a prática de crime, caso um dos agentes participe apenas de crime menos grave, será aplicada a ele a pena relativa a esse crime, desde que não seja previsível resultado mais grave.",
+   "alternativas": [],
+   "gabarito": "C",
+   "comentario": "Correto. Esta é a cooperação dolosamente distinta (art. 29, § 2º). Se o resultado mais grave era previsível, a pena do crime menos grave seria aumentada até a metade."
+  }
  ],
  "lei": []
 }
