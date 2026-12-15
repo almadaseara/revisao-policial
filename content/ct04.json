@@ -105,6 +105,20 @@
       ],
       "exemplo": "Estoque com custo de R$ 5.000 e valor realizável líquido de R$ 4.200: o estoque é apresentado por R$ 4.200, com perda de R$ 800.",
       "atencao": "Estoque apresentado por valor maior que o custo é erro. A regra é o menor valor."
+    },
+    {
+      "titulo": "I. CMV, depreciação e ajuste de estoque: definições e exemplos",
+      "texto": [
+        "O custo da mercadoria vendida (CMV) é calculado como estoque inicial mais compras, menos estoque final. Depreciação é a redução do valor de bens do ativo imobilizado pelo uso e pelo tempo, registrada como despesa e pela conta de depreciação acumulada.",
+        "O estoque é avaliado pelo menor valor entre o custo e o valor realizável líquido. Se o valor de mercado cair abaixo do custo, a diferença é reconhecida como perda, e o estoque é reduzido."
+      ],
+      "itens": [
+        "Estoque inicial de R$ 100, compras de R$ 400 e estoque final de R$ 150: CMV de R$ 350.",
+        "Máquina que se deprecia por uso: despesa de depreciação e conta redutora do ativo.",
+        "Estoque com valor de mercado menor que o custo: ajuste pelo menor valor."
+      ],
+      "exemplo": "Depreciação não é um desembolso de caixa. Ela reduz o ativo e reconhece uma despesa sem que o dinheiro saia da empresa naquele momento.",
+      "atencao": "Pegadinha: a banca soma o estoque final ao CMV, em vez de subtraí-lo. Confira a fórmula: inicial, mais compras, menos final."
     }
   ],
   "mnem": [],

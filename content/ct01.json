@@ -100,6 +100,19 @@
       ],
       "exemplo": "Ativo 100.000, passivo 40.000 e PL 60.000. Compra a prazo de 20.000: ativo 120.000, passivo 60.000, PL 60.000. A equação continua válida.",
       "atencao": "Ao conferir a equação, não basta que o ativo cresça; é preciso que o crescimento seja acompanhado pelo passivo ou pelo PL."
+    },
+    {
+      "titulo": "I. Fatos permutativos, modificativos e mistos: definições e exemplos",
+      "texto": [
+        "A equação fundamental do patrimônio é Ativo = Passivo + Patrimônio Líquido. Fato permutativo é aquele que troca um elemento do ativo ou do passivo por outro, sem alterar o PL. Fato modificativo altera o PL, aumentando-o (receita) ou diminuindo-o (despesa). Fato misto altera o ativo ou o passivo e também o PL ao mesmo tempo."
+      ],
+      "itens": [
+        "Compra de mercadoria à vista: troca caixa por estoque, permutativo.",
+        "Pagamento de salário: despesa, que reduz o PL e o caixa, modificativo.",
+        "Venda de mercadoria com lucro: aumenta caixa e o PL pela receita, misto."
+      ],
+      "exemplo": "Uma compra à vista não altera o PL, porque o ativo apenas troca de composição. Já o pagamento de uma despesa reduz o PL.",
+      "atencao": "Pegadinha: a banca diz que todo fato reduz ou aumenta o patrimônio. Fato permutativo não altera o PL, e a equação deve continuar equilibrada."
     }
   ],
   "mnem": [],

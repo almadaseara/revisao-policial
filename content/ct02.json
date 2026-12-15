@@ -113,6 +113,20 @@
       ],
       "exemplo": "Venda a prazo em dezembro, com recebimento em janeiro, é registrada em dezembro, no regime de competência, e não em janeiro.",
       "atencao": "Não confunda o diário com o razão. O diário é cronológico; o razão é por conta."
+    },
+    {
+      "titulo": "I. Débito, crédito e partidas dobradas: regras e exemplos",
+      "texto": [
+        "Em contabilidade, débito e crédito são lados do lançamento, e não sinônimos de entrada ou saída. Ativo e despesa aumentam pelo débito e diminuem pelo crédito. Passivo, PL e receita aumentam pelo crédito e diminuem pelo débito.",
+        "A partida dobrada exige que todo lançamento tenha débito e crédito de mesmo valor, para que a soma dos débitos seja igual à soma dos créditos."
+      ],
+      "itens": [
+        "Compra de mercadoria à vista, R$ 1.000: débito em estoque e crédito em caixa.",
+        "Pagamento de despesa com aluguel, R$ 500: débito em despesa e crédito em caixa.",
+        "Recebimento de empréstimo: débito em caixa e crédito em passivo (empréstimos)."
+      ],
+      "exemplo": "Caixa aumenta pelo débito, mas diminui pelo crédito. Uma entrada de dinheiro é um débito, e uma saída é um crédito.",
+      "atencao": "Pegadinha: a banca confunde débito com saída e crédito com entrada. A regra depende do tipo da conta, e não da movimentação de dinheiro."
     }
   ],
   "mnem": [],

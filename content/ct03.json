@@ -121,6 +121,20 @@
       ],
       "exemplo": "Lançar R$ 300 de aluguel como despesa de salários mantém o balancete equilibrado, mas o resultado de cada grupo sai errado.",
       "atencao": "Balancete equilibrado não significa demonstração correta."
+    },
+    {
+      "titulo": "I. Regime de competência x regime de caixa: definições e exemplos",
+      "texto": [
+        "O regime de competência reconhece a receita ou a despesa no período em que o fato ocorre, independentemente do pagamento. O regime de caixa reconhece no momento da entrada ou saída do dinheiro. A contabilidade brasileira adota a competência como regra.",
+        "Juros são despesa financeira, reconhecida conforme o período a que se referem. Variação cambial de dívida em moeda estrangeira também é reconhecida no período em que ocorre."
+      ],
+      "itens": [
+        "Salário de dezembro pago em janeiro: despesa de dezembro, pelo regime de competência.",
+        "Juros de empréstimo pagos em parcelas: reconhecidos conforme o período de competência.",
+        "Venda a prazo: receita reconhecida na venda, e não no recebimento."
+      ],
+      "exemplo": "Se a empresa paga a despesa em janeiro, mas ela pertence a dezembro, o lançamento correto é em dezembro, no regime de competência.",
+      "atencao": "Pegadinha: a banca troca o registro pelo caixa. Quando a questão fala em regime de competência, o registro acompanha o fato gerador, e não o pagamento."
     }
   ],
   "mnem": [],

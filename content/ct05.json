@@ -103,6 +103,20 @@
       ],
       "exemplo": "Capital de R$ 17.000 e lucro de R$ 9.000 não distribuído: PL de R$ 26.000. Se todo o lucro for pago como dividendo, o PL volta a R$ 17.000.",
       "atencao": "Distribuição de lucro não é despesa. Ela não passa pela DRE."
+    },
+    {
+      "titulo": "I. Balancete, balanço e DRE: definições e exemplos",
+      "texto": [
+        "O balancete é a relação de contas com seus saldos, usado para verificar se a soma dos débitos é igual à soma dos créditos. O balanço patrimonial apresenta a situação do patrimônio em uma data, com Ativo igual a Passivo mais PL. A DRE apresenta receitas, despesas e o resultado do período.",
+        "O balancete pode fechar mesmo com erros. Por exemplo, lançar um valor no débito de uma conta errada, ou inverter o lado de um lançamento, não altera a igualdade de débitos e créditos."
+      ],
+      "itens": [
+        "Balancete com débitos e créditos iguais, mas com uma despesa lançada na receita: fecha, mas está errado.",
+        "Balanço em 31/12 mostrando ativo de R$ 500 e passivo mais PL de R$ 500: equilibrado.",
+        "DRE com receita de R$ 1.000 e despesas de R$ 700: resultado de R$ 300."
+      ],
+      "exemplo": "A igualdade do balancete não garante que os lançamentos estejam corretos. Ele só detecta erro de valor ou de partida, e não erro de classificação.",
+      "atencao": "Pegadinha: a banca diz que o balancete que fecha prova que a escrituração está certa. Não prova: ele não detecta lançamento na conta errada."
     }
   ],
   "mnem": [],
