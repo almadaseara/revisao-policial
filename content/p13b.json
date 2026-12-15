@@ -99,7 +99,11 @@
       ],
       "exemplo": "João, particular, oferece R$ 5 mil ao perito criminal para que descarte vestígios que incriminariam um conhecido. O perito recusa e prende João em flagrante. João responde por corrupção ativa consumada, na forma simples (crime formal).",
       "juris": [
-        {"t": "STJ (5ª Turma, AgRg no Ag no REsp 1.705.197/RJ, 2021): oferecer vantagem a mais de um funcionário no mesmo contexto fático, para que omitam o dever funcional, é crime único de corrupção ativa, não concurso formal.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ (5ª Turma, AgRg no Ag no REsp 1.705.197/RJ, 2021): oferecer vantagem a mais de um funcionário no mesmo contexto fático, para que omitam o dever funcional, é crime único de corrupção ativa, não concurso formal.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "A banca costuma apresentar o particular que paga porque o funcionário exigiu e pergunta se há corrupção ativa. Resposta: não pelo art. 333 (sem o verbo dar); o funcionário é quem responde, por concussão. Cuidado com o caso em que o particular oferece por conta própria."
     },
@@ -152,113 +156,744 @@
         "Sujeito passivo primário do desacato: o [[Estado]]."
       ],
       "juris": [
-        {"t": "STJ, 6ª Turma, AgRg no RHC 136.918/SP (rel. p/ acórdão Min. Rogerio Schietti Cruz, j. 23/3/2021): ofensa a vários funcionários no mesmo contexto fático configura um único desacato.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STJ, 5ª Turma, RHC 89.197/SC (rel. Min. Ribeiro Dantas, j. 19/10/2017): em sentido diverso, reconheceu quatro infrações distintas pelas ofensas a quatro agentes. Posição anterior e divergente: confira o entendimento atual antes de citar.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "atencao"}
+        {
+          "t": "STJ, 6ª Turma, AgRg no RHC 136.918/SP (rel. p/ acórdão Min. Rogerio Schietti Cruz, j. 23/3/2021): ofensa a vários funcionários no mesmo contexto fático configura um único desacato.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, 5ª Turma, RHC 89.197/SC (rel. Min. Ribeiro Dantas, j. 19/10/2017): em sentido diverso, reconheceu quatro infrações distintas pelas ofensas a quatro agentes. Posição anterior e divergente: confira o entendimento atual antes de citar.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "atencao"
+        }
       ],
       "atencao": "Este ponto está no material do curso junto aos crimes do bloco anterior (usurpação, resistência, desobediência e desacato). Foi mantido aqui para que você revise a divergência."
+    },
+    {
+      "titulo": "N. Tráfico de influência e corrupção ativa: exemplos",
+      "texto": [
+        "Tráfico de influência é solicitar ou receber vantagem para influir em ato de funcionário (CP, art. 332). Corrupção ativa é oferecer ou prometer vantagem indevida a funcionário público (art. 333)."
+      ],
+      "itens": [
+        "Tráfico de influência: pessoa que cobra para conseguir que um servidor aprove um projeto.",
+        "Corrupção ativa: empresário que oferece dinheiro ao fiscal para não autuar."
+      ],
+      "exemplo": "Empresário que oferece propina ao auditor pratica corrupção ativa; o auditor que aceita pratica corrupção passiva.",
+      "atencao": "Pegadinha: tráfico de influência não exige que o agente seja funcionário. Corrupção ativa, sim, exige a vantagem ao funcionário."
     }
   ],
   "mnem": [
-    {"sigla": "Venditio fumi", "significado": "Venda de fumaça: o tráfico de influência é vender uma influência que o agente não tem ou não vai exercer (expressão do curso)."}
+    {
+      "sigla": "Venditio fumi",
+      "significado": "Venda de fumaça: o tráfico de influência é vender uma influência que o agente não tem ou não vai exercer (expressão do curso)."
+    }
   ],
   "quadros": [
-    {"titulo": "Art. 332 em resumo", "cor": "azul", "linhas": ["Verbos: solicitar, exigir, cobrar ou [[obter]]", "Elemento especial: a [[pretexto]] de influir", "Pena: reclusão de [[2 a 5 anos]] e multa", "Majorante: [[metade]] se insinua que o servidor também recebe", "Quem paga: [[vítima]] (corruptor putativo)", "Crime [[comum]]; só dolo"], "caiEmProva": "Quem paga pela suposta influência não comete crime, e a majorante é de metade."},
-    {"titulo": "Art. 333 em resumo", "cor": "vermelho", "linhas": ["Verbos: [[oferecer]] ou prometer (sem «dar»)", "Fim: determinar a praticar, omitir ou retardar [[ato de ofício]]", "Pena: reclusão de [[2 a 12 anos]] e multa", "Majorante: [[1/3]] se o servidor age em razão da vantagem", "Crime [[formal]]: recusa do servidor é irrelevante", "Crime [[comum]]"], "caiEmProva": "Consuma-se com a oferta, ainda que o funcionário recuse, e não existe o verbo «dar»."},
-    {"titulo": "Corrupção ativa × passiva", "cor": "laranja", "linhas": ["Ativa (333): autor é [[qualquer pessoa]]", "Passiva (317): autor é [[funcionário]]", "Ativa: oferecer ou prometer", "Passiva: solicitar, receber ou aceitar promessa", "Ambas: pena de 2 a 12 anos e multa", "Majorante de [[1/3]] nas duas se o ato é retardado, omitido ou infringe o dever"], "caiEmProva": "Os crimes são autônomos: um pode existir sem o outro."},
-    {"titulo": "332 × 357 (alvo da influência)", "cor": "roxo", "linhas": ["332: alvo é funcionário público [[genérico]]", "357: alvo é juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou [[testemunha]]", "332: quatro verbos", "357: dois verbos: solicitar ou [[receber]]", "332: pena de 2 a 5, majorante de 1/2", "357: pena de 1 a 5, majorante de [[1/3]]"], "caiEmProva": "Descubra quem é o alvo da influência para escolher entre 332 e 357."},
-    {"titulo": "Consumação: formal ou material?", "cor": "verde", "linhas": ["332 (solicitar, exigir, cobrar): [[formal]]", "332 (obter): [[material]]", "333: [[formal]]", "337-B: formal", "357 (solicitar): formal; (receber): [[material]]", "Tentativa só se a conduta for fracionável"], "caiEmProva": "Em tráfico de influência o crime só é material no verbo «obter»."},
-    {"titulo": "Quem responde? Cenários típicos", "cor": "vermelho", "linhas": ["Cobra para «falar com o fiscal» sem intenção: [[332]] (pagador é vítima)", "Cobra e de fato corrompe o fiscal: [[333]] para o intermediário e para o pagador", "Paga porque o fiscal exigiu: pagador sem crime; fiscal em [[concussão]]", "Oferece e fiscal aceita e age: ofertante 333; fiscal [[317]]", "Dá agrado depois, sem promessa prévia: [[não é crime]]"], "caiEmProva": "A intenção real do intermediário e quem tomou a iniciativa definem o crime."},
-    {"titulo": "Majorantes do bloco", "cor": "laranja", "linhas": ["332, parágrafo único: [[+1/2]]", "333, parágrafo único: [[+1/3]]", "337-B, parágrafo único: [[+1/3]]", "357, parágrafo único: [[+1/3]]", "343, parágrafo único: [[+1/6 a 1/3]]", "337-C: [[+1/2]] se alega que parte vai ao estrangeiro"], "caiEmProva": "Só o tráfico de influência (nacional e internacional) tem aumento de metade."},
-    {"titulo": "Penas comparadas", "cor": "azul", "linhas": ["332: reclusão de [[2 a 5]] e multa", "333: reclusão de [[2 a 12]] e multa", "337-B: reclusão de [[1 a 8]] e multa", "337-C: reclusão de 2 a 5 e multa", "343: reclusão de [[3 a 4]] e multa", "357: reclusão de [[1 a 5]] e multa"], "caiEmProva": "Todas são de reclusão e com multa; decore as faixas."},
-    {"titulo": "Verbo «dar»: onde existe", "cor": "verde", "linhas": ["333: [[não tem]] «dar»", "337-B: [[tem]] (prometer, oferecer ou dar)", "343: [[tem]] (dar, oferecer ou prometer)", "332/357: não se aplica (são crimes de quem solicita ou recebe)", "Consequência: quem só cede à exigência não comete o [[333]]"], "caiEmProva": "A banca explora a ausência do «dar» no art. 333."}
+    {
+      "titulo": "Art. 332 em resumo",
+      "cor": "azul",
+      "linhas": [
+        "Verbos: solicitar, exigir, cobrar ou [[obter]]",
+        "Elemento especial: a [[pretexto]] de influir",
+        "Pena: reclusão de [[2 a 5 anos]] e multa",
+        "Majorante: [[metade]] se insinua que o servidor também recebe",
+        "Quem paga: [[vítima]] (corruptor putativo)",
+        "Crime [[comum]]; só dolo"
+      ],
+      "caiEmProva": "Quem paga pela suposta influência não comete crime, e a majorante é de metade."
+    },
+    {
+      "titulo": "Art. 333 em resumo",
+      "cor": "vermelho",
+      "linhas": [
+        "Verbos: [[oferecer]] ou prometer (sem «dar»)",
+        "Fim: determinar a praticar, omitir ou retardar [[ato de ofício]]",
+        "Pena: reclusão de [[2 a 12 anos]] e multa",
+        "Majorante: [[1/3]] se o servidor age em razão da vantagem",
+        "Crime [[formal]]: recusa do servidor é irrelevante",
+        "Crime [[comum]]"
+      ],
+      "caiEmProva": "Consuma-se com a oferta, ainda que o funcionário recuse, e não existe o verbo «dar»."
+    },
+    {
+      "titulo": "Corrupção ativa × passiva",
+      "cor": "laranja",
+      "linhas": [
+        "Ativa (333): autor é [[qualquer pessoa]]",
+        "Passiva (317): autor é [[funcionário]]",
+        "Ativa: oferecer ou prometer",
+        "Passiva: solicitar, receber ou aceitar promessa",
+        "Ambas: pena de 2 a 12 anos e multa",
+        "Majorante de [[1/3]] nas duas se o ato é retardado, omitido ou infringe o dever"
+      ],
+      "caiEmProva": "Os crimes são autônomos: um pode existir sem o outro."
+    },
+    {
+      "titulo": "332 × 357 (alvo da influência)",
+      "cor": "roxo",
+      "linhas": [
+        "332: alvo é funcionário público [[genérico]]",
+        "357: alvo é juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou [[testemunha]]",
+        "332: quatro verbos",
+        "357: dois verbos: solicitar ou [[receber]]",
+        "332: pena de 2 a 5, majorante de 1/2",
+        "357: pena de 1 a 5, majorante de [[1/3]]"
+      ],
+      "caiEmProva": "Descubra quem é o alvo da influência para escolher entre 332 e 357."
+    },
+    {
+      "titulo": "Consumação: formal ou material?",
+      "cor": "verde",
+      "linhas": [
+        "332 (solicitar, exigir, cobrar): [[formal]]",
+        "332 (obter): [[material]]",
+        "333: [[formal]]",
+        "337-B: formal",
+        "357 (solicitar): formal; (receber): [[material]]",
+        "Tentativa só se a conduta for fracionável"
+      ],
+      "caiEmProva": "Em tráfico de influência o crime só é material no verbo «obter»."
+    },
+    {
+      "titulo": "Quem responde? Cenários típicos",
+      "cor": "vermelho",
+      "linhas": [
+        "Cobra para «falar com o fiscal» sem intenção: [[332]] (pagador é vítima)",
+        "Cobra e de fato corrompe o fiscal: [[333]] para o intermediário e para o pagador",
+        "Paga porque o fiscal exigiu: pagador sem crime; fiscal em [[concussão]]",
+        "Oferece e fiscal aceita e age: ofertante 333; fiscal [[317]]",
+        "Dá agrado depois, sem promessa prévia: [[não é crime]]"
+      ],
+      "caiEmProva": "A intenção real do intermediário e quem tomou a iniciativa definem o crime."
+    },
+    {
+      "titulo": "Majorantes do bloco",
+      "cor": "laranja",
+      "linhas": [
+        "332, parágrafo único: [[+1/2]]",
+        "333, parágrafo único: [[+1/3]]",
+        "337-B, parágrafo único: [[+1/3]]",
+        "357, parágrafo único: [[+1/3]]",
+        "343, parágrafo único: [[+1/6 a 1/3]]",
+        "337-C: [[+1/2]] se alega que parte vai ao estrangeiro"
+      ],
+      "caiEmProva": "Só o tráfico de influência (nacional e internacional) tem aumento de metade."
+    },
+    {
+      "titulo": "Penas comparadas",
+      "cor": "azul",
+      "linhas": [
+        "332: reclusão de [[2 a 5]] e multa",
+        "333: reclusão de [[2 a 12]] e multa",
+        "337-B: reclusão de [[1 a 8]] e multa",
+        "337-C: reclusão de 2 a 5 e multa",
+        "343: reclusão de [[3 a 4]] e multa",
+        "357: reclusão de [[1 a 5]] e multa"
+      ],
+      "caiEmProva": "Todas são de reclusão e com multa; decore as faixas."
+    },
+    {
+      "titulo": "Verbo «dar»: onde existe",
+      "cor": "verde",
+      "linhas": [
+        "333: [[não tem]] «dar»",
+        "337-B: [[tem]] (prometer, oferecer ou dar)",
+        "343: [[tem]] (dar, oferecer ou prometer)",
+        "332/357: não se aplica (são crimes de quem solicita ou recebe)",
+        "Consequência: quem só cede à exigência não comete o [[333]]"
+      ],
+      "caiEmProva": "A banca explora a ausência do «dar» no art. 333."
+    }
   ],
   "prova": [
-    {"ponto": "Quem paga o falso intermediário no tráfico de influência", "banca": "Ambas", "como": "A prova afirma que o pagador responde por corrupção ativa ou como coautor. Ele é vítima (corruptor putativo), pois a influência era fumaça."},
-    {"ponto": "Alvo da influência: funcionário × juiz, jurado, MP, perito, testemunha", "banca": "Ambas", "como": "O caso narra um pedido de dinheiro «para falar com» alguém. Se o alvo está no rol do art. 357, é exploração de prestígio, não tráfico de influência."},
-    {"ponto": "Fração das majorantes (1/2 no 332; 1/3 no 333 e 357)", "banca": "Cebraspe", "como": "O enunciado troca a fração. Metade só no tráfico de influência; um terço nos demais."},
-    {"ponto": "Consumação do art. 333", "banca": "Ambas", "como": "Apresenta o funcionário recusando a oferta e pergunta se houve crime. Houve: é formal, consuma-se com a oferta."},
-    {"ponto": "Ausência do verbo «dar» no art. 333", "banca": "Cebraspe", "como": "O particular entrega dinheiro após a exigência do policial. Não responde por corrupção ativa; o servidor responde por concussão."},
-    {"ponto": "Influência real: intermediário que de fato corrompe", "banca": "Ambas", "como": "O intermediário leva o dinheiro ao servidor. O crime passa a ser corrupção ativa, em concurso, para ele e para quem pagou."},
-    {"ponto": "Natureza do crime: comum", "banca": "AOCP", "como": "Alternativa afirma que a corrupção ativa é crime próprio. É comum; qualquer pessoa pode praticar."},
-    {"ponto": "Modalidade culposa", "banca": "Ambas", "como": "Afirma que o art. 332 ou o 333 admite culpa. Nenhum admite."},
-    {"ponto": "Tráfico de influência: verbos e consumação", "banca": "Cebraspe", "como": "Pede para classificar o crime como formal ou material. É formal em solicitar, exigir e cobrar e material em obter."},
-    {"ponto": "Crime único em tipo misto alternativo", "banca": "Ambas", "como": "O agente solicita, cobra e recebe do mesmo modo e contra a mesma vítima. É um só crime."},
-    {"ponto": "Corrupção ativa em transação comercial internacional (337-B)", "banca": "Cebraspe", "como": "Troca o verbo ou a pena. Lembre: prometer, oferecer ou dar; 1 a 8 anos; majorante de 1/3."},
-    {"ponto": "Corrupção ativa de testemunha (art. 343)", "banca": "Ambas", "como": "Afirma que é crime contra a Administração em geral. É contra a administração da Justiça, com verbos dar, oferecer ou prometer, e pena de 3 a 4 anos."},
-    {"ponto": "Agrado posterior ao ato e «jeitinho»", "banca": "Cebraspe", "como": "Vantagem entregue depois do ato, sem promessa prévia, ou pedido sem oferta. Não configura corrupção ativa."},
-    {"ponto": "Oferta a vários funcionários no mesmo contexto", "banca": "Ambas", "como": "Pergunta se há concurso formal. Para o STJ é crime único de corrupção ativa."}
+    {
+      "ponto": "Quem paga o falso intermediário no tráfico de influência",
+      "banca": "Ambas",
+      "como": "A prova afirma que o pagador responde por corrupção ativa ou como coautor. Ele é vítima (corruptor putativo), pois a influência era fumaça."
+    },
+    {
+      "ponto": "Alvo da influência: funcionário × juiz, jurado, MP, perito, testemunha",
+      "banca": "Ambas",
+      "como": "O caso narra um pedido de dinheiro «para falar com» alguém. Se o alvo está no rol do art. 357, é exploração de prestígio, não tráfico de influência."
+    },
+    {
+      "ponto": "Fração das majorantes (1/2 no 332; 1/3 no 333 e 357)",
+      "banca": "Cebraspe",
+      "como": "O enunciado troca a fração. Metade só no tráfico de influência; um terço nos demais."
+    },
+    {
+      "ponto": "Consumação do art. 333",
+      "banca": "Ambas",
+      "como": "Apresenta o funcionário recusando a oferta e pergunta se houve crime. Houve: é formal, consuma-se com a oferta."
+    },
+    {
+      "ponto": "Ausência do verbo «dar» no art. 333",
+      "banca": "Cebraspe",
+      "como": "O particular entrega dinheiro após a exigência do policial. Não responde por corrupção ativa; o servidor responde por concussão."
+    },
+    {
+      "ponto": "Influência real: intermediário que de fato corrompe",
+      "banca": "Ambas",
+      "como": "O intermediário leva o dinheiro ao servidor. O crime passa a ser corrupção ativa, em concurso, para ele e para quem pagou."
+    },
+    {
+      "ponto": "Natureza do crime: comum",
+      "banca": "AOCP",
+      "como": "Alternativa afirma que a corrupção ativa é crime próprio. É comum; qualquer pessoa pode praticar."
+    },
+    {
+      "ponto": "Modalidade culposa",
+      "banca": "Ambas",
+      "como": "Afirma que o art. 332 ou o 333 admite culpa. Nenhum admite."
+    },
+    {
+      "ponto": "Tráfico de influência: verbos e consumação",
+      "banca": "Cebraspe",
+      "como": "Pede para classificar o crime como formal ou material. É formal em solicitar, exigir e cobrar e material em obter."
+    },
+    {
+      "ponto": "Crime único em tipo misto alternativo",
+      "banca": "Ambas",
+      "como": "O agente solicita, cobra e recebe do mesmo modo e contra a mesma vítima. É um só crime."
+    },
+    {
+      "ponto": "Corrupção ativa em transação comercial internacional (337-B)",
+      "banca": "Cebraspe",
+      "como": "Troca o verbo ou a pena. Lembre: prometer, oferecer ou dar; 1 a 8 anos; majorante de 1/3."
+    },
+    {
+      "ponto": "Corrupção ativa de testemunha (art. 343)",
+      "banca": "Ambas",
+      "como": "Afirma que é crime contra a Administração em geral. É contra a administração da Justiça, com verbos dar, oferecer ou prometer, e pena de 3 a 4 anos."
+    },
+    {
+      "ponto": "Agrado posterior ao ato e «jeitinho»",
+      "banca": "Cebraspe",
+      "como": "Vantagem entregue depois do ato, sem promessa prévia, ou pedido sem oferta. Não configura corrupção ativa."
+    },
+    {
+      "ponto": "Oferta a vários funcionários no mesmo contexto",
+      "banca": "Ambas",
+      "como": "Pergunta se há concurso formal. Para o STJ é crime único de corrupção ativa."
+    }
   ],
   "flash": [
-    {"f": "José cobra R$ 2 mil de Maria para «convencer» o servidor do Detran a apagar multas, sem intenção de falar com ele. Crime de José?", "v": "Tráfico de influência (art. 332). Maria é vítima (corruptor putativo)."},
-    {"f": "Pena do tráfico de influência.", "v": "Reclusão de 2 a 5 anos e multa."},
-    {"f": "Pena da corrupção ativa.", "v": "Reclusão de 2 a 12 anos e multa."},
-    {"f": "Verbos do art. 332.", "v": "Solicitar, exigir, cobrar ou obter."},
-    {"f": "Verbos do art. 333.", "v": "Oferecer ou prometer (não há «dar»)."},
-    {"f": "Art. 332: o agente diz que parte do dinheiro vai ao servidor. Efeito?", "v": "Aumento de metade (parágrafo único)."},
-    {"f": "Art. 333, parágrafo único: qual a fração e quando incide?", "v": "Aumento de 1/3 se, em razão da vantagem ou promessa, o funcionário retarda ou omite o ato ou o pratica infringindo o dever."},
-    {"f": "Policial exige propina e o motorista paga. O motorista pratica corrupção ativa?", "v": "Não, porque o art. 333 não tem o verbo «dar». O policial responde por concussão."},
-    {"f": "O que significa «corruptor putativo»?", "v": "Quem paga o falso intermediário acreditando estar corrompendo o servidor; é vítima do tráfico de influência."},
-    {"f": "Tráfico de influência × exploração de prestígio: o que muda?", "v": "O alvo. 332: funcionário público genérico. 357: juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha."},
-    {"f": "Art. 357: verbos, pena e majorante.", "v": "Solicitar ou receber; reclusão de 1 a 5 anos e multa; +1/3 se alega que o valor também vai a uma das pessoas listadas."},
-    {"f": "Art. 332: quais verbos são crime formal e qual é material?", "v": "Solicitar, exigir e cobrar são formais; obter é material."},
-    {"f": "O oferecimento é recusado pelo funcionário. Há corrupção ativa consumada?", "v": "Sim, é crime formal; consuma-se com a oferta."},
-    {"f": "Particular oferece propina e o servidor aceita e age ilegalmente. Quem responde pelo quê?", "v": "Particular: corrupção ativa (333) com aumento de 1/3. Servidor: corrupção passiva (317)."},
-    {"f": "O intermediário recebeu dinheiro e de fato oferece vantagem ao fiscal. Quem responde por corrupção ativa?", "v": "O intermediário e quem pagou, em concurso de agentes."},
-    {"f": "Particular dá um «agrado» ao servidor depois de ele praticar o ato, sem promessa anterior. Crime?", "v": "Não há corrupção ativa (não existe a forma subsequente para o particular)."},
-    {"f": "Particular oferece vantagem a dois fiscais na mesma ocasião. Um ou dois crimes?", "v": "Crime único, segundo o STJ (mesmo contexto fático)."},
-    {"f": "O art. 333 é crime próprio ou comum?", "v": "Comum. Qualquer pessoa pode praticar, inclusive funcionário público agindo fora da função."},
-    {"f": "Pena do art. 337-B (corrupção ativa em transação comercial internacional).", "v": "Reclusão de 1 a 8 anos e multa; aumento de 1/3 se o funcionário estrangeiro infringe o dever."},
-    {"f": "Qual a diferença de verbos entre 333 e 337-B?", "v": "O 337-B tem prometer, oferecer ou dar; o 333 só tem oferecer ou prometer."},
-    {"f": "Pena do art. 337-C e quando aumenta.", "v": "Reclusão de 2 a 5 anos e multa; aumento de metade se alega que a vantagem também vai ao funcionário estrangeiro."},
-    {"f": "Art. 343: verbos e pena.", "v": "Dar, oferecer ou prometer; reclusão de 3 a 4 anos e multa."},
-    {"f": "Art. 343: destinatários.", "v": "Testemunha, perito, contador, tradutor ou intérprete."},
-    {"f": "Art. 343, parágrafo único: aumento e condição.", "v": "De 1/6 a 1/3, se o fim é prova para processo penal ou civil em que seja parte ente da Administração direta ou indireta."},
-    {"f": "O art. 343 é crime contra a Administração em geral ou contra a Justiça?", "v": "Contra a administração da Justiça."},
-    {"f": "A tentativa é possível no tráfico de influência?", "v": "Sim, se fracionável (ex.: carta ou e-mail que não chega). Na solicitação verbal não, por ser unissubsistente."},
-    {"f": "Qual é o elemento subjetivo do tráfico de influência e da corrupção ativa?", "v": "Dolo com fim especial; não há forma culposa em nenhum dos dois."},
-    {"f": "O que é um tipo misto alternativo?", "v": "Tipo com vários verbos em que praticar mais de um, no mesmo contexto e contra a mesma vítima, é crime único. Ocorre no 332 e no 333."},
-    {"f": "Particular pede ao servidor apenas «um jeitinho» e não oferece nada. Pratica corrupção ativa?", "v": "Não, falta oferta ou promessa de vantagem."},
-    {"f": "Servidor apenas explica ao cidadão como funciona o «esquema» e o cidadão, por conta própria, oferece pagamento. Crime do cidadão?", "v": "Corrupção ativa, porque houve oferta espontânea (a banca já considerou o caso polêmico)."},
-    {"f": "Quem é o sujeito passivo primário nos crimes do bloco?", "v": "O Estado (Administração Pública); secundariamente, o servidor ou a pessoa enganada."},
-    {"f": "A corrupção ativa depende de a passiva ocorrer?", "v": "Não. São crimes autônomos, o servidor pode recusar e ainda assim o particular responde."},
-    {"f": "Um desacato contra vários funcionários no mesmo contexto: um ou vários crimes (6ª Turma do STJ, 2021)?", "v": "Crime único, pois o bem protegido (prestígio da função) é atingido uma vez; há julgado em sentido contrário da 5ª Turma."},
-    {"f": "Qual a ação penal dos crimes dos arts. 332, 333, 337-B e 343?", "v": "Pública incondicionada."}
+    {
+      "f": "José cobra R$ 2 mil de Maria para «convencer» o servidor do Detran a apagar multas, sem intenção de falar com ele. Crime de José?",
+      "v": "Tráfico de influência (art. 332). Maria é vítima (corruptor putativo)."
+    },
+    {
+      "f": "Pena do tráfico de influência.",
+      "v": "Reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Pena da corrupção ativa.",
+      "v": "Reclusão de 2 a 12 anos e multa."
+    },
+    {
+      "f": "Verbos do art. 332.",
+      "v": "Solicitar, exigir, cobrar ou obter."
+    },
+    {
+      "f": "Verbos do art. 333.",
+      "v": "Oferecer ou prometer (não há «dar»)."
+    },
+    {
+      "f": "Art. 332: o agente diz que parte do dinheiro vai ao servidor. Efeito?",
+      "v": "Aumento de metade (parágrafo único)."
+    },
+    {
+      "f": "Art. 333, parágrafo único: qual a fração e quando incide?",
+      "v": "Aumento de 1/3 se, em razão da vantagem ou promessa, o funcionário retarda ou omite o ato ou o pratica infringindo o dever."
+    },
+    {
+      "f": "Policial exige propina e o motorista paga. O motorista pratica corrupção ativa?",
+      "v": "Não, porque o art. 333 não tem o verbo «dar». O policial responde por concussão."
+    },
+    {
+      "f": "O que significa «corruptor putativo»?",
+      "v": "Quem paga o falso intermediário acreditando estar corrompendo o servidor; é vítima do tráfico de influência."
+    },
+    {
+      "f": "Tráfico de influência × exploração de prestígio: o que muda?",
+      "v": "O alvo. 332: funcionário público genérico. 357: juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha."
+    },
+    {
+      "f": "Art. 357: verbos, pena e majorante.",
+      "v": "Solicitar ou receber; reclusão de 1 a 5 anos e multa; +1/3 se alega que o valor também vai a uma das pessoas listadas."
+    },
+    {
+      "f": "Art. 332: quais verbos são crime formal e qual é material?",
+      "v": "Solicitar, exigir e cobrar são formais; obter é material."
+    },
+    {
+      "f": "O oferecimento é recusado pelo funcionário. Há corrupção ativa consumada?",
+      "v": "Sim, é crime formal; consuma-se com a oferta."
+    },
+    {
+      "f": "Particular oferece propina e o servidor aceita e age ilegalmente. Quem responde pelo quê?",
+      "v": "Particular: corrupção ativa (333) com aumento de 1/3. Servidor: corrupção passiva (317)."
+    },
+    {
+      "f": "O intermediário recebeu dinheiro e de fato oferece vantagem ao fiscal. Quem responde por corrupção ativa?",
+      "v": "O intermediário e quem pagou, em concurso de agentes."
+    },
+    {
+      "f": "Particular dá um «agrado» ao servidor depois de ele praticar o ato, sem promessa anterior. Crime?",
+      "v": "Não há corrupção ativa (não existe a forma subsequente para o particular)."
+    },
+    {
+      "f": "Particular oferece vantagem a dois fiscais na mesma ocasião. Um ou dois crimes?",
+      "v": "Crime único, segundo o STJ (mesmo contexto fático)."
+    },
+    {
+      "f": "O art. 333 é crime próprio ou comum?",
+      "v": "Comum. Qualquer pessoa pode praticar, inclusive funcionário público agindo fora da função."
+    },
+    {
+      "f": "Pena do art. 337-B (corrupção ativa em transação comercial internacional).",
+      "v": "Reclusão de 1 a 8 anos e multa; aumento de 1/3 se o funcionário estrangeiro infringe o dever."
+    },
+    {
+      "f": "Qual a diferença de verbos entre 333 e 337-B?",
+      "v": "O 337-B tem prometer, oferecer ou dar; o 333 só tem oferecer ou prometer."
+    },
+    {
+      "f": "Pena do art. 337-C e quando aumenta.",
+      "v": "Reclusão de 2 a 5 anos e multa; aumento de metade se alega que a vantagem também vai ao funcionário estrangeiro."
+    },
+    {
+      "f": "Art. 343: verbos e pena.",
+      "v": "Dar, oferecer ou prometer; reclusão de 3 a 4 anos e multa."
+    },
+    {
+      "f": "Art. 343: destinatários.",
+      "v": "Testemunha, perito, contador, tradutor ou intérprete."
+    },
+    {
+      "f": "Art. 343, parágrafo único: aumento e condição.",
+      "v": "De 1/6 a 1/3, se o fim é prova para processo penal ou civil em que seja parte ente da Administração direta ou indireta."
+    },
+    {
+      "f": "O art. 343 é crime contra a Administração em geral ou contra a Justiça?",
+      "v": "Contra a administração da Justiça."
+    },
+    {
+      "f": "A tentativa é possível no tráfico de influência?",
+      "v": "Sim, se fracionável (ex.: carta ou e-mail que não chega). Na solicitação verbal não, por ser unissubsistente."
+    },
+    {
+      "f": "Qual é o elemento subjetivo do tráfico de influência e da corrupção ativa?",
+      "v": "Dolo com fim especial; não há forma culposa em nenhum dos dois."
+    },
+    {
+      "f": "O que é um tipo misto alternativo?",
+      "v": "Tipo com vários verbos em que praticar mais de um, no mesmo contexto e contra a mesma vítima, é crime único. Ocorre no 332 e no 333."
+    },
+    {
+      "f": "Particular pede ao servidor apenas «um jeitinho» e não oferece nada. Pratica corrupção ativa?",
+      "v": "Não, falta oferta ou promessa de vantagem."
+    },
+    {
+      "f": "Servidor apenas explica ao cidadão como funciona o «esquema» e o cidadão, por conta própria, oferece pagamento. Crime do cidadão?",
+      "v": "Corrupção ativa, porque houve oferta espontânea (a banca já considerou o caso polêmico)."
+    },
+    {
+      "f": "Quem é o sujeito passivo primário nos crimes do bloco?",
+      "v": "O Estado (Administração Pública); secundariamente, o servidor ou a pessoa enganada."
+    },
+    {
+      "f": "A corrupção ativa depende de a passiva ocorrer?",
+      "v": "Não. São crimes autônomos, o servidor pode recusar e ainda assim o particular responde."
+    },
+    {
+      "f": "Um desacato contra vários funcionários no mesmo contexto: um ou vários crimes (6ª Turma do STJ, 2021)?",
+      "v": "Crime único, pois o bem protegido (prestígio da função) é atingido uma vez; há julgado em sentido contrário da 5ª Turma."
+    },
+    {
+      "f": "Qual a ação penal dos crimes dos arts. 332, 333, 337-B e 343?",
+      "v": "Pública incondicionada."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Márcio pediu R$ 3 mil a Pedro, dizendo que era amigo do fiscal que autuou a empresa de Pedro e que «resolveria» a multa. Márcio não conhecia o fiscal e queria apenas o dinheiro. Nessa situação, Márcio praticou tráfico de influência.", "alternativas": [], "gabarito": "C", "comentario": "Há solicitação de vantagem a pretexto de influir em ato de funcionário público, sem intenção real de influenciar (venda de fumaça). É o art. 332."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No tráfico de influência, o particular que paga ao intermediário, acreditando que a influência existe, responde como coautor ou por corrupção ativa.", "alternativas": [], "gabarito": "E", "comentario": "O pagador é vítima (corruptor putativo). Apenas quem solicita, exige, cobra ou obtém a vantagem comete o crime do art. 332."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente que pratica tráfico de influência alega ou insinua que a vantagem também se destina ao funcionário, sua pena é aumentada da metade.", "alternativas": [], "gabarito": "C", "comentario": "É o parágrafo único do art. 332: aumento de metade. Não confunda com o terço dos arts. 333 e 357."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de corrupção ativa só se consuma se o funcionário público aceitar a vantagem oferecida.", "alternativas": [], "gabarito": "E", "comentario": "O art. 333 é crime formal: consuma-se com a oferta ou a promessa, ainda que o funcionário recuse."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Em uma blitz, um policial rodoviário exigiu R$ 500 para não lavrar o auto de infração e o motorista entregou o valor. Nessa situação, o motorista não praticou corrupção ativa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 333 só pune oferecer ou prometer; o verbo «dar» não está no tipo. Quem cede à exigência não comete o crime; o policial responde por concussão (art. 316)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de corrupção ativa de testemunha (art. 343 do CP) se configura apenas quando o agente oferece ou promete vantagem, não alcançando quem efetivamente dá o dinheiro.", "alternativas": [], "gabarito": "E", "comentario": "O art. 343 pune quem dá, oferece ou promete. Ao contrário do art. 333, o verbo «dar» está no tipo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Carlos ofereceu, no mesmo contexto, R$ 1 mil a dois fiscais municipais para que deixassem de multar seu estabelecimento. Segundo o entendimento do STJ citado no material, Carlos cometeu crime único de corrupção ativa.", "alternativas": [], "gabarito": "C", "comentario": "Para o STJ, a oferta a mais de um funcionário no mesmo contexto fático é crime único, não concurso formal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro apenas pediu ao fiscal «um jeitinho» na fiscalização, sem oferecer ou prometer qualquer vantagem. Nesse caso, Pedro responde por corrupção ativa.", "alternativas": [], "gabarito": "E", "comentario": "Sem oferta ou promessa de vantagem indevida, não há o núcleo do art. 333; o pedido de jeitinho, por si só, é fato atípico."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Nas modalidades solicitar, exigir e cobrar, o tráfico de influência é crime formal; na modalidade obter, é crime material.", "alternativas": [], "gabarito": "C", "comentario": "Solicitar, exigir e cobrar consumam-se mesmo sem a entrega da vantagem. Em obter, o recebimento é necessário para a consumação."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A corrupção ativa em transação comercial internacional (art. 337-B do CP) pune apenas as condutas de oferecer e prometer, a exemplo da corrupção ativa do art. 333.", "alternativas": [], "gabarito": "E", "comentario": "O art. 337-B pune prometer, oferecer ou dar vantagem indevida ao funcionário público estrangeiro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Eduardo alegou ter prestígio com um perito criminal e pediu R$ 4 mil a um investigado para que o laudo lhe fosse favorável, sem pretender procurar o perito. Eduardo praticou exploração de prestígio, e não tráfico de influência.", "alternativas": [], "gabarito": "C", "comentario": "Como o suposto alvo da influência é um perito, que consta do rol do art. 357, o crime é exploração de prestígio, contra a administração da Justiça."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A causa de aumento de um terço do art. 333, parágrafo único, aplica-se sempre que o particular oferece vantagem indevida, ainda que o funcionário a recuse.", "alternativas": [], "gabarito": "E", "comentario": "O aumento exige que o funcionário, em razão da vantagem ou promessa, efetivamente retarde ou omita o ato de ofício ou o pratique infringindo dever funcional."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A solicitação de vantagem por carta, a pretexto de influir em ato de funcionário, que não chega ao destinatário por falha dos Correios, caracteriza tentativa de tráfico de influência.", "alternativas": [], "gabarito": "C", "comentario": "Há fracionamento do iter criminis (crime plurissubsistente): o agente iniciou a execução, mas a solicitação não chegou ao destinatário."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Roberto recebeu R$ 10 mil de Ana, dizendo que corromperia um servidor, e de fato procurou o servidor e lhe ofereceu vantagem para que praticasse ato ilegal. Nesse caso, apenas Roberto responde por corrupção ativa, sendo Ana vítima do tráfico de influência.", "alternativas": [], "gabarito": "E", "comentario": "Como a influência era real e houve tentativa efetiva de corromper o servidor, não há tráfico de influência. Roberto e Ana respondem por corrupção ativa em concurso de agentes."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta corretamente a pena do crime de tráfico de influência (art. 332 do Código Penal).", "alternativas": ["A) Detenção, de 6 meses a 2 anos, ou multa.", "B) Reclusão, de 1 a 5 anos, e multa.", "C) Reclusão, de 2 a 12 anos, e multa.", "D) Reclusão, de 2 a 5 anos, e multa.", "E) Reclusão, de 3 a 4 anos, e multa."], "gabarito": "D", "comentario": "A pena do art. 332 é reclusão de 2 a 5 anos e multa. A letra B é a pena da exploração de prestígio (art. 357); a C, da corrupção ativa (art. 333); a E, do art. 343; a A, do art. 335."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Pedro, particular, ofereceu R$ 5 mil a um perito criminal para que ele descartasse vestígios incriminadores. O perito recusou e deu voz de prisão a Pedro. Assinale a alternativa correta quanto à responsabilidade penal de Pedro.", "alternativas": ["A) Não responde por crime, pois o perito recusou a oferta.", "B) Responde por corrupção passiva tentada.", "C) Responde por corrupção ativa consumada, pois o crime é formal.", "D) Responde por corrupção ativa tentada, pois o crime é material.", "E) Responde por tráfico de influência."], "gabarito": "C", "comentario": "A corrupção ativa (art. 333) é crime formal: consuma-se com a oferta, ainda que recusada. A letra B inverte os polos, a D erra a natureza do crime, a A ignora a consumação, e a E não se aplica (não houve pretexto de influir)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a corrupção ativa (art. 333 do CP), assinale a alternativa correta.", "alternativas": ["A) É crime próprio, só podendo ser praticado por quem tem relação com o funcionário.", "B) Admite a forma culposa quando o agente é negligente.", "C) Consuma-se apenas quando o funcionário aceita a vantagem.", "D) É crime comum, formal, e não admite forma culposa.", "E) Pune a conduta de dar vantagem ao funcionário que a exigiu."], "gabarito": "D", "comentario": "O art. 333 é crime comum, formal e doloso. A A erra a natureza, a B afasta a regra de que não há culpa, a C ignora o caráter formal, e a E contraria o tipo, que não contém o verbo dar."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um agente, sem intenção de procurar o fiscal, cobra R$ 10 mil de um empresário para «resolver» uma autuação, dizendo que parte do valor vai ao fiscal. Assinale a alternativa que indica a tipificação correta.", "alternativas": ["A) Corrupção ativa.", "B) Exploração de prestígio, sem causas de aumento.", "C) Tráfico de influência, com aumento de metade.", "D) Tráfico de influência, com aumento de um terço.", "E) Corrupção passiva."], "gabarito": "C", "comentario": "O alvo é fiscal (funcionário público em geral), então o crime é tráfico de influência (art. 332). Como o agente insinua que parte do valor vai ao funcionário, a pena é aumentada de metade. A D troca a fração; a B erra o artigo; A e E não se aplicam."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Qual das alternativas diferencia corretamente o tráfico de influência (art. 332) da exploração de prestígio (art. 357)?", "alternativas": ["A) O art. 357 é crime próprio de funcionário público.", "B) O art. 332 exige que o agente efetivamente influencie o funcionário.", "C) O art. 357 exige que o suposto alvo da influência seja juiz, jurado, membro do MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha.", "D) O art. 332 é crime contra a administração da Justiça.", "E) Nos dois crimes o aumento é de metade."], "gabarito": "C", "comentario": "O critério distintivo é o alvo. A letra A é errada (crime comum), a B inverte a lógica do crime, a D coloca o 332 no capítulo errado (o 357 é que está contra a Justiça), e na E o art. 357 aumenta em um terço."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação à corrupção ativa em transação comercial internacional (art. 337-B do CP), é correto afirmar:", "alternativas": ["A) A pena é de reclusão de 2 a 12 anos, e multa.", "B) O tipo não admite o verbo «dar».", "C) O destinatário da vantagem é sempre funcionário público brasileiro.", "D) A pena é aumentada de 1/3 se o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional.", "E) É crime próprio do funcionário público estrangeiro."], "gabarito": "D", "comentario": "A causa de aumento de 1/3 do parágrafo único do 337-B espelha a do art. 333. A pena é de 1 a 8 anos (não 2 a 12), o verbo «dar» consta do tipo, o destinatário é funcionário estrangeiro, e o crime é comum."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao art. 343 do Código Penal (corrupção ativa de testemunha, perito, contador, tradutor ou intérprete), assinale a alternativa correta.", "alternativas": ["A) Pune apenas quem oferece ou promete vantagem, não quem dá.", "B) Tem pena de reclusão de 1 a 5 anos, e multa.", "C) É crime contra a Administração Pública em geral, praticado por particular.", "D) A pena é aumentada de 1/6 a 1/3 quando o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal.", "E) Só pode ser praticado por advogado."], "gabarito": "D", "comentario": "A majorante do parágrafo único do art. 343 existe para provas destinadas a processo penal ou a processo civil com ente público como parte. A pena é de 3 a 4 anos, o tipo inclui o verbo dar, o crime é contra a administração da Justiça e é comum."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um cidadão, após a vistoria de seu estabelecimento ser concluída sem multa, entrega uma garrafa de vinho ao fiscal como «agradecimento», sem qualquer promessa anterior. Quanto à conduta do cidadão, assinale a alternativa correta.", "alternativas": ["A) Corrupção ativa consumada.", "B) Corrupção ativa tentada.", "C) Tráfico de influência.", "D) Não configura corrupção ativa, pois a vantagem foi posterior ao ato e não houve promessa prévia.", "E) Exploração de prestígio."], "gabarito": "D", "comentario": "O art. 333 exige oferta ou promessa para determinar o funcionário a praticar, omitir ou retardar ato de ofício, ou seja, antes do ato. O agrado posterior e sem promessa prévia não configura o crime para o particular. Eventual conduta do servidor deve ser examinada à parte."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Márcio pediu R$ 3 mil a Pedro, dizendo que era amigo do fiscal que autuou a empresa de Pedro e que «resolveria» a multa. Márcio não conhecia o fiscal e queria apenas o dinheiro. Nessa situação, Márcio praticou tráfico de influência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Há solicitação de vantagem a pretexto de influir em ato de funcionário público, sem intenção real de influenciar (venda de fumaça). É o art. 332."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No tráfico de influência, o particular que paga ao intermediário, acreditando que a influência existe, responde como coautor ou por corrupção ativa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O pagador é vítima (corruptor putativo). Apenas quem solicita, exige, cobra ou obtém a vantagem comete o crime do art. 332."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o agente que pratica tráfico de influência alega ou insinua que a vantagem também se destina ao funcionário, sua pena é aumentada da metade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É o parágrafo único do art. 332: aumento de metade. Não confunda com o terço dos arts. 333 e 357."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de corrupção ativa só se consuma se o funcionário público aceitar a vantagem oferecida.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 333 é crime formal: consuma-se com a oferta ou a promessa, ainda que o funcionário recuse."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Em uma blitz, um policial rodoviário exigiu R$ 500 para não lavrar o auto de infração e o motorista entregou o valor. Nessa situação, o motorista não praticou corrupção ativa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 333 só pune oferecer ou prometer; o verbo «dar» não está no tipo. Quem cede à exigência não comete o crime; o policial responde por concussão (art. 316)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de corrupção ativa de testemunha (art. 343 do CP) se configura apenas quando o agente oferece ou promete vantagem, não alcançando quem efetivamente dá o dinheiro.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 343 pune quem dá, oferece ou promete. Ao contrário do art. 333, o verbo «dar» está no tipo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Carlos ofereceu, no mesmo contexto, R$ 1 mil a dois fiscais municipais para que deixassem de multar seu estabelecimento. Segundo o entendimento do STJ citado no material, Carlos cometeu crime único de corrupção ativa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Para o STJ, a oferta a mais de um funcionário no mesmo contexto fático é crime único, não concurso formal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pedro apenas pediu ao fiscal «um jeitinho» na fiscalização, sem oferecer ou prometer qualquer vantagem. Nesse caso, Pedro responde por corrupção ativa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Sem oferta ou promessa de vantagem indevida, não há o núcleo do art. 333; o pedido de jeitinho, por si só, é fato atípico."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nas modalidades solicitar, exigir e cobrar, o tráfico de influência é crime formal; na modalidade obter, é crime material.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Solicitar, exigir e cobrar consumam-se mesmo sem a entrega da vantagem. Em obter, o recebimento é necessário para a consumação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A corrupção ativa em transação comercial internacional (art. 337-B do CP) pune apenas as condutas de oferecer e prometer, a exemplo da corrupção ativa do art. 333.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 337-B pune prometer, oferecer ou dar vantagem indevida ao funcionário público estrangeiro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Eduardo alegou ter prestígio com um perito criminal e pediu R$ 4 mil a um investigado para que o laudo lhe fosse favorável, sem pretender procurar o perito. Eduardo praticou exploração de prestígio, e não tráfico de influência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Como o suposto alvo da influência é um perito, que consta do rol do art. 357, o crime é exploração de prestígio, contra a administração da Justiça."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A causa de aumento de um terço do art. 333, parágrafo único, aplica-se sempre que o particular oferece vantagem indevida, ainda que o funcionário a recuse.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O aumento exige que o funcionário, em razão da vantagem ou promessa, efetivamente retarde ou omita o ato de ofício ou o pratique infringindo dever funcional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A solicitação de vantagem por carta, a pretexto de influir em ato de funcionário, que não chega ao destinatário por falha dos Correios, caracteriza tentativa de tráfico de influência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Há fracionamento do iter criminis (crime plurissubsistente): o agente iniciou a execução, mas a solicitação não chegou ao destinatário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Roberto recebeu R$ 10 mil de Ana, dizendo que corromperia um servidor, e de fato procurou o servidor e lhe ofereceu vantagem para que praticasse ato ilegal. Nesse caso, apenas Roberto responde por corrupção ativa, sendo Ana vítima do tráfico de influência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Como a influência era real e houve tentativa efetiva de corromper o servidor, não há tráfico de influência. Roberto e Ana respondem por corrupção ativa em concurso de agentes."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta corretamente a pena do crime de tráfico de influência (art. 332 do Código Penal).",
+      "alternativas": [
+        "A) Detenção, de 6 meses a 2 anos, ou multa.",
+        "B) Reclusão, de 1 a 5 anos, e multa.",
+        "C) Reclusão, de 2 a 12 anos, e multa.",
+        "D) Reclusão, de 2 a 5 anos, e multa.",
+        "E) Reclusão, de 3 a 4 anos, e multa."
+      ],
+      "gabarito": "D",
+      "comentario": "A pena do art. 332 é reclusão de 2 a 5 anos e multa. A letra B é a pena da exploração de prestígio (art. 357); a C, da corrupção ativa (art. 333); a E, do art. 343; a A, do art. 335."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Pedro, particular, ofereceu R$ 5 mil a um perito criminal para que ele descartasse vestígios incriminadores. O perito recusou e deu voz de prisão a Pedro. Assinale a alternativa correta quanto à responsabilidade penal de Pedro.",
+      "alternativas": [
+        "A) Não responde por crime, pois o perito recusou a oferta.",
+        "B) Responde por corrupção passiva tentada.",
+        "C) Responde por corrupção ativa consumada, pois o crime é formal.",
+        "D) Responde por corrupção ativa tentada, pois o crime é material.",
+        "E) Responde por tráfico de influência."
+      ],
+      "gabarito": "C",
+      "comentario": "A corrupção ativa (art. 333) é crime formal: consuma-se com a oferta, ainda que recusada. A letra B inverte os polos, a D erra a natureza do crime, a A ignora a consumação, e a E não se aplica (não houve pretexto de influir)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a corrupção ativa (art. 333 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) É crime próprio, só podendo ser praticado por quem tem relação com o funcionário.",
+        "B) Admite a forma culposa quando o agente é negligente.",
+        "C) Consuma-se apenas quando o funcionário aceita a vantagem.",
+        "D) É crime comum, formal, e não admite forma culposa.",
+        "E) Pune a conduta de dar vantagem ao funcionário que a exigiu."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 333 é crime comum, formal e doloso. A A erra a natureza, a B afasta a regra de que não há culpa, a C ignora o caráter formal, e a E contraria o tipo, que não contém o verbo dar."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um agente, sem intenção de procurar o fiscal, cobra R$ 10 mil de um empresário para «resolver» uma autuação, dizendo que parte do valor vai ao fiscal. Assinale a alternativa que indica a tipificação correta.",
+      "alternativas": [
+        "A) Corrupção ativa.",
+        "B) Exploração de prestígio, sem causas de aumento.",
+        "C) Tráfico de influência, com aumento de metade.",
+        "D) Tráfico de influência, com aumento de um terço.",
+        "E) Corrupção passiva."
+      ],
+      "gabarito": "C",
+      "comentario": "O alvo é fiscal (funcionário público em geral), então o crime é tráfico de influência (art. 332). Como o agente insinua que parte do valor vai ao funcionário, a pena é aumentada de metade. A D troca a fração; a B erra o artigo; A e E não se aplicam."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Qual das alternativas diferencia corretamente o tráfico de influência (art. 332) da exploração de prestígio (art. 357)?",
+      "alternativas": [
+        "A) O art. 357 é crime próprio de funcionário público.",
+        "B) O art. 332 exige que o agente efetivamente influencie o funcionário.",
+        "C) O art. 357 exige que o suposto alvo da influência seja juiz, jurado, membro do MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha.",
+        "D) O art. 332 é crime contra a administração da Justiça.",
+        "E) Nos dois crimes o aumento é de metade."
+      ],
+      "gabarito": "C",
+      "comentario": "O critério distintivo é o alvo. A letra A é errada (crime comum), a B inverte a lógica do crime, a D coloca o 332 no capítulo errado (o 357 é que está contra a Justiça), e na E o art. 357 aumenta em um terço."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação à corrupção ativa em transação comercial internacional (art. 337-B do CP), é correto afirmar:",
+      "alternativas": [
+        "A) A pena é de reclusão de 2 a 12 anos, e multa.",
+        "B) O tipo não admite o verbo «dar».",
+        "C) O destinatário da vantagem é sempre funcionário público brasileiro.",
+        "D) A pena é aumentada de 1/3 se o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional.",
+        "E) É crime próprio do funcionário público estrangeiro."
+      ],
+      "gabarito": "D",
+      "comentario": "A causa de aumento de 1/3 do parágrafo único do 337-B espelha a do art. 333. A pena é de 1 a 8 anos (não 2 a 12), o verbo «dar» consta do tipo, o destinatário é funcionário estrangeiro, e o crime é comum."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao art. 343 do Código Penal (corrupção ativa de testemunha, perito, contador, tradutor ou intérprete), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pune apenas quem oferece ou promete vantagem, não quem dá.",
+        "B) Tem pena de reclusão de 1 a 5 anos, e multa.",
+        "C) É crime contra a Administração Pública em geral, praticado por particular.",
+        "D) A pena é aumentada de 1/6 a 1/3 quando o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal.",
+        "E) Só pode ser praticado por advogado."
+      ],
+      "gabarito": "D",
+      "comentario": "A majorante do parágrafo único do art. 343 existe para provas destinadas a processo penal ou a processo civil com ente público como parte. A pena é de 3 a 4 anos, o tipo inclui o verbo dar, o crime é contra a administração da Justiça e é comum."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um cidadão, após a vistoria de seu estabelecimento ser concluída sem multa, entrega uma garrafa de vinho ao fiscal como «agradecimento», sem qualquer promessa anterior. Quanto à conduta do cidadão, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Corrupção ativa consumada.",
+        "B) Corrupção ativa tentada.",
+        "C) Tráfico de influência.",
+        "D) Não configura corrupção ativa, pois a vantagem foi posterior ao ato e não houve promessa prévia.",
+        "E) Exploração de prestígio."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 333 exige oferta ou promessa para determinar o funcionário a praticar, omitir ou retardar ato de ofício, ou seja, antes do ato. O agrado posterior e sem promessa prévia não configura o crime para o particular. Eventual conduta do servidor deve ser examinada à parte."
+    }
   ],
   "ofic": [
-    {"banca": "FGV", "ano": "2025", "cargo": "Investigador de Polícia PC-MG", "tipo": "me", "enunciado": "Daniel, ao ter conhecimento de que um colega de trabalho foi vítima de determinado crime contra o patrimônio, ensejando elevado prejuízo financeiro, dirigiu-se a ele e, agindo com dolo, solicitou, para si, a quantia de três salários mínimos, a pretexto de influir em ato praticado por policiais civis da Delegacia de Polícia da cidade, com o objetivo de agilizar as investigações. Disse, por fim, que os referidos agentes públicos eram seus amigos há anos e que atenderiam ao seu pleito. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Daniel responderá pelo crime de", "alternativas": ["a) advocacia administrativa.", "b) exploração de prestígio.", "c) tráfico de influência.", "d) corrupção passiva.", "e) corrupção ativa."], "gabarito": "C", "comentario": "Daniel solicitou vantagem a pretexto de influir em ato de funcionários públicos (policiais civis), que não constam do rol do art. 357. O crime é tráfico de influência (art. 332)."},
-    {"banca": "FGV", "ano": "2025", "cargo": "Perito PC-MG", "tipo": "me", "enunciado": "Matheus, perito criminal, compareceu ao local de determinada infração penal perpetrada no Município de Santa Luzia/MG. Durante a realização dos trabalhos técnicos, João, particular, ofereceu R$ 5 mil para que o referido agente público descartasse todos os vestígios que pudessem incriminar um conhecido. Matheus, imediatamente, recusou a proposta, prendendo João em flagrante. Considerando as disposições do Código Penal sobre o crime praticado, ele responderá por", "alternativas": ["a) peculato consumado, na modalidade simples.", "b) corrupção passiva tentada, na modalidade simples.", "c) corrupção ativa tentada, na modalidade qualificada.", "d) corrupção ativa consumada, na modalidade simples.", "e) corrupção passiva consumada, na modalidade qualificada."], "gabarito": "D", "comentario": "João ofereceu vantagem indevida a funcionário público para que ele omitisse ato de ofício. A recusa do perito não impede a consumação, pois o art. 333 é crime formal. A majorante (1/3) exige que o funcionário aja em razão da vantagem, o que não ocorreu; logo, é modalidade simples."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Advogado (Exame de Ordem Unificado)", "tipo": "me", "enunciado": "Antônio, funcionário público, foi designado como servidor responsável por conduzir a licitação de um Hospital Público que desejava adquirir 100.000 (cem mil) doses de um determinado medicamento. Patrícia, funcionária da sociedade empresária Medicante Ltda., descobre o contato de Antônio e, de seu celular pessoal, manda um áudio no qual se oferece para dividir sua comissão com o funcionário público caso a sua empresa fosse a vencedora. O valor da comissão de Patrícia era de R$50.000,00 (cinquenta mil reais), em caso de vitória na licitação. Antônio, indignado com a proposta de Patrícia, encaminha os fatos aos seus superiores que enviam Notícia de Crime à autoridade policial com atribuição para investigar os fatos. Tomando por base o fato de não ter havido o pagamento do valor oferecido, assinale a opção que indica o crime pelo qual Patrícia poderá ser responsabilizada.", "alternativas": ["a) Corrupção passiva tentada, na medida em que o crime é material, sendo necessário o efetivo pagamento da vantagem indevida para o crime ser consumado.", "b) Corrupção passiva consumada, na medida em que o crime é formal, bastando o oferecimento da vantagem ilícita ao servidor público para a sua consumação.", "c) Corrupção ativa tentada, na medida em que o crime é material, sendo necessário o efetivo pagamento da vantagem indevida para o crime ser consumado.", "d) Corrupção ativa consumada, na medida em que o crime é formal, bastando o oferecimento da vantagem ilícita ao servidor público para a sua consumação."], "gabarito": "D", "comentario": "Quem oferece vantagem indevida a servidor pratica corrupção ativa (art. 333). É crime formal: consuma-se com a oferta, sendo irrelevante que o pagamento nunca tenha ocorrido. As letras A e B atribuem a Patrícia a corrupção passiva, que é do funcionário."},
-    {"banca": "VUNESP", "ano": "2024", "cargo": "Procurador (Prefeitura de Lins-SP)", "tipo": "me", "enunciado": "A conduta de obter, para si, promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função configura", "alternativas": ["A) Concussão.", "B) Corrupção passiva.", "C) Tráfico de Influência.", "D) Exploração de Prestígio."], "gabarito": "C", "comentario": "Obter vantagem ou promessa de vantagem a pretexto de influir em ato de funcionário público é a descrição literal do art. 332. A exploração de prestígio só ocorre quando o alvo está no rol do art. 357."},
-    {"banca": "VUNESP", "ano": "2015", "cargo": "Assessor Jurídico (Prefeitura de Caieiras-SP)", "tipo": "me", "enunciado": "Sobre o delito de corrupção ativa, pode-se afirmar que", "alternativas": ["a) é crime próprio.", "b) tem como objeto jurídico a honestidade do funcionário público.", "c) é crime formal.", "d) é crime de concurso necessário", "e) admite forma culposa."], "gabarito": "C", "comentario": "A corrupção ativa é crime comum, formal, de concurso eventual e doloso. Consuma-se com a oferta ou promessa, independentemente de o funcionário aceitar. O bem jurídico é a moralidade e probidade da Administração, não a honestidade do funcionário."},
-    {"banca": "VUNESP", "ano": "2014", "cargo": "Advogado (Desenvolve SP)", "tipo": "me", "enunciado": "A conduta de «solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função» caracteriza crime de", "alternativas": ["a) corrupção ativa.", "b) corrupção passiva.", "c) tráfico de influência.", "d) exploração de prestígio.", "e) condescendência criminosa."], "gabarito": "C", "comentario": "A descrição reproduz o art. 332. A corrupção ativa tem os verbos oferecer ou prometer; a passiva é crime funcional; a exploração de prestígio tem alvo específico."},
-    {"banca": "VUNESP", "ano": "2015", "cargo": "Advogado (Câmara de São José do Rio Preto-SP)", "tipo": "me", "enunciado": "Sobre o delito de corrupção ativa, previsto no artigo 333 do Código Penal, pode-se afirmar que", "alternativas": ["(A) é crime comum, pode ser praticado por qualquer pessoa, inclusive por um funcionário público que não esteja agindo nessa qualidade e tem como sujeito passivo o Estado.", "(B) é crime material.", "(C) mesmo quando a vantagem oferecida ou prometida for posterior à conduta praticada pelo funcionário público, ocorrerá o crime de corrupção ativa.", "(D) não se configura o delito de corrupção ativa, caso a vantagem não tenha sido endereçada ao funcionário diretamente (mas a terceira pessoa), assim como também não se configura o delito, caso o funcionário venha a repelir a vantagem oferecida pelo particular.", "(E) ocorrerá todas as vezes que o funcionário público ceder à exigência do particular para realizar, omitir ou deixar de praticar ato de ofício."], "gabarito": "A", "comentario": "O art. 333 é crime comum e o sujeito passivo primário é o Estado. É formal (B errada), exige oferta anterior ao ato (C errada), configura-se por interposta pessoa e ainda que o funcionário recuse (D errada), e o crime é cometido pelo particular, não pelo funcionário que cede (E errada)."},
-    {"banca": "VUNESP", "ano": "2015", "cargo": "Analista de Promotoria (MPE-SP)", "tipo": "me", "enunciado": "José solicita e recebe dinheiro de um empresário que participará de uma licitação pública a pretexto de ajudá-lo a vencer o certame, sob o argumento de que tem muitos amigos no comando da Administração Pública. Sobre a conduta de José, está correto afirmar que", "alternativas": ["(A) praticou o crime de usurpação da função pública (art. 328, Código Penal).", "(B) praticou o crime de corrupção ativa (art. 333, Código Penal).", "(C) praticou o crime de impedimento, perturbação ou fraude concorrência (art. 335, Código Penal).", "(D) praticou o crime de tráfico de influência (art. 332, Código Penal).", "(E) não praticou nenhum crime (fato atípico), pois quem decide o resultado de licitação é o agente público e não o particular."], "gabarito": "D", "comentario": "José solicitou e recebeu dinheiro a pretexto de influir em ato de funcionários públicos. Ele não ofereceu vantagem a ninguém nem perturbou a licitação, e o fato é típico (art. 332)."},
-    {"banca": "VUNESP", "ano": "2015", "cargo": "Auditor (Prefeitura de São José dos Campos-SP)", "tipo": "me", "enunciado": "Cidadão solicita a poda de uma árvore que se encontra no passeio público em frente a sua residência, ao agente público municipal, responsável por atividades de zeladoria urbana. Tal agente afirma que tal serviço demorará de 2 a 3 meses, mas que se o cidadão quiser maior rapidez, pode lhe pagar R$ 100,00, que enviará a equipe para realizar o serviço no dia seguinte. O interessado paga a quantia e recebe o serviço, conforme combinado. Nesse caso, as condutas do agente público municipal e do cidadão são crimes contra a Administração Pública, respectivamente previstos como", "alternativas": ["(A) corrupção passiva e corrupção ativa.", "(B) corrupção ativa e peculato.", "(C) peculato e corrupção passiva.", "(D) concussão e peculato.", "(E) corrupção ativa e concussão."], "gabarito": "A", "comentario": "Questão polêmica. Como o agente apenas descreveu o «caminho mais rápido» e não exigiu o valor, a banca entendeu que o cidadão, ao oferecer o pagamento, pratica corrupção ativa, e o agente, ao aceitar, corrupção passiva. Se o enunciado dissesse que o agente exigiu o pagamento, a leitura seria outra (concussão)."},
-    {"banca": "VUNESP", "ano": "2017", "cargo": "Procurador Legislativo (Câmara de Cotia-SP) - adaptada", "tipo": "ce", "enunciado": "O crime de tráfico de influência caracteriza-se independentemente de o agente influir em ato praticado por funcionário público no exercício da função.", "alternativas": [], "gabarito": "C", "comentario": "O crime existe quando o agente obtém vantagem sob o pretexto de influir, sendo irrelevante que ele realmente exerça influência; justamente por isso é a «venda de fumaça»."}
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Investigador de Polícia PC-MG",
+      "tipo": "me",
+      "enunciado": "Daniel, ao ter conhecimento de que um colega de trabalho foi vítima de determinado crime contra o patrimônio, ensejando elevado prejuízo financeiro, dirigiu-se a ele e, agindo com dolo, solicitou, para si, a quantia de três salários mínimos, a pretexto de influir em ato praticado por policiais civis da Delegacia de Polícia da cidade, com o objetivo de agilizar as investigações. Disse, por fim, que os referidos agentes públicos eram seus amigos há anos e que atenderiam ao seu pleito. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Daniel responderá pelo crime de",
+      "alternativas": [
+        "a) advocacia administrativa.",
+        "b) exploração de prestígio.",
+        "c) tráfico de influência.",
+        "d) corrupção passiva.",
+        "e) corrupção ativa."
+      ],
+      "gabarito": "C",
+      "comentario": "Daniel solicitou vantagem a pretexto de influir em ato de funcionários públicos (policiais civis), que não constam do rol do art. 357. O crime é tráfico de influência (art. 332)."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Perito PC-MG",
+      "tipo": "me",
+      "enunciado": "Matheus, perito criminal, compareceu ao local de determinada infração penal perpetrada no Município de Santa Luzia/MG. Durante a realização dos trabalhos técnicos, João, particular, ofereceu R$ 5 mil para que o referido agente público descartasse todos os vestígios que pudessem incriminar um conhecido. Matheus, imediatamente, recusou a proposta, prendendo João em flagrante. Considerando as disposições do Código Penal sobre o crime praticado, ele responderá por",
+      "alternativas": [
+        "a) peculato consumado, na modalidade simples.",
+        "b) corrupção passiva tentada, na modalidade simples.",
+        "c) corrupção ativa tentada, na modalidade qualificada.",
+        "d) corrupção ativa consumada, na modalidade simples.",
+        "e) corrupção passiva consumada, na modalidade qualificada."
+      ],
+      "gabarito": "D",
+      "comentario": "João ofereceu vantagem indevida a funcionário público para que ele omitisse ato de ofício. A recusa do perito não impede a consumação, pois o art. 333 é crime formal. A majorante (1/3) exige que o funcionário aja em razão da vantagem, o que não ocorreu; logo, é modalidade simples."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Advogado (Exame de Ordem Unificado)",
+      "tipo": "me",
+      "enunciado": "Antônio, funcionário público, foi designado como servidor responsável por conduzir a licitação de um Hospital Público que desejava adquirir 100.000 (cem mil) doses de um determinado medicamento. Patrícia, funcionária da sociedade empresária Medicante Ltda., descobre o contato de Antônio e, de seu celular pessoal, manda um áudio no qual se oferece para dividir sua comissão com o funcionário público caso a sua empresa fosse a vencedora. O valor da comissão de Patrícia era de R$50.000,00 (cinquenta mil reais), em caso de vitória na licitação. Antônio, indignado com a proposta de Patrícia, encaminha os fatos aos seus superiores que enviam Notícia de Crime à autoridade policial com atribuição para investigar os fatos. Tomando por base o fato de não ter havido o pagamento do valor oferecido, assinale a opção que indica o crime pelo qual Patrícia poderá ser responsabilizada.",
+      "alternativas": [
+        "a) Corrupção passiva tentada, na medida em que o crime é material, sendo necessário o efetivo pagamento da vantagem indevida para o crime ser consumado.",
+        "b) Corrupção passiva consumada, na medida em que o crime é formal, bastando o oferecimento da vantagem ilícita ao servidor público para a sua consumação.",
+        "c) Corrupção ativa tentada, na medida em que o crime é material, sendo necessário o efetivo pagamento da vantagem indevida para o crime ser consumado.",
+        "d) Corrupção ativa consumada, na medida em que o crime é formal, bastando o oferecimento da vantagem ilícita ao servidor público para a sua consumação."
+      ],
+      "gabarito": "D",
+      "comentario": "Quem oferece vantagem indevida a servidor pratica corrupção ativa (art. 333). É crime formal: consuma-se com a oferta, sendo irrelevante que o pagamento nunca tenha ocorrido. As letras A e B atribuem a Patrícia a corrupção passiva, que é do funcionário."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2024",
+      "cargo": "Procurador (Prefeitura de Lins-SP)",
+      "tipo": "me",
+      "enunciado": "A conduta de obter, para si, promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função configura",
+      "alternativas": [
+        "A) Concussão.",
+        "B) Corrupção passiva.",
+        "C) Tráfico de Influência.",
+        "D) Exploração de Prestígio."
+      ],
+      "gabarito": "C",
+      "comentario": "Obter vantagem ou promessa de vantagem a pretexto de influir em ato de funcionário público é a descrição literal do art. 332. A exploração de prestígio só ocorre quando o alvo está no rol do art. 357."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2015",
+      "cargo": "Assessor Jurídico (Prefeitura de Caieiras-SP)",
+      "tipo": "me",
+      "enunciado": "Sobre o delito de corrupção ativa, pode-se afirmar que",
+      "alternativas": [
+        "a) é crime próprio.",
+        "b) tem como objeto jurídico a honestidade do funcionário público.",
+        "c) é crime formal.",
+        "d) é crime de concurso necessário",
+        "e) admite forma culposa."
+      ],
+      "gabarito": "C",
+      "comentario": "A corrupção ativa é crime comum, formal, de concurso eventual e doloso. Consuma-se com a oferta ou promessa, independentemente de o funcionário aceitar. O bem jurídico é a moralidade e probidade da Administração, não a honestidade do funcionário."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2014",
+      "cargo": "Advogado (Desenvolve SP)",
+      "tipo": "me",
+      "enunciado": "A conduta de «solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função» caracteriza crime de",
+      "alternativas": [
+        "a) corrupção ativa.",
+        "b) corrupção passiva.",
+        "c) tráfico de influência.",
+        "d) exploração de prestígio.",
+        "e) condescendência criminosa."
+      ],
+      "gabarito": "C",
+      "comentario": "A descrição reproduz o art. 332. A corrupção ativa tem os verbos oferecer ou prometer; a passiva é crime funcional; a exploração de prestígio tem alvo específico."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2015",
+      "cargo": "Advogado (Câmara de São José do Rio Preto-SP)",
+      "tipo": "me",
+      "enunciado": "Sobre o delito de corrupção ativa, previsto no artigo 333 do Código Penal, pode-se afirmar que",
+      "alternativas": [
+        "(A) é crime comum, pode ser praticado por qualquer pessoa, inclusive por um funcionário público que não esteja agindo nessa qualidade e tem como sujeito passivo o Estado.",
+        "(B) é crime material.",
+        "(C) mesmo quando a vantagem oferecida ou prometida for posterior à conduta praticada pelo funcionário público, ocorrerá o crime de corrupção ativa.",
+        "(D) não se configura o delito de corrupção ativa, caso a vantagem não tenha sido endereçada ao funcionário diretamente (mas a terceira pessoa), assim como também não se configura o delito, caso o funcionário venha a repelir a vantagem oferecida pelo particular.",
+        "(E) ocorrerá todas as vezes que o funcionário público ceder à exigência do particular para realizar, omitir ou deixar de praticar ato de ofício."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 333 é crime comum e o sujeito passivo primário é o Estado. É formal (B errada), exige oferta anterior ao ato (C errada), configura-se por interposta pessoa e ainda que o funcionário recuse (D errada), e o crime é cometido pelo particular, não pelo funcionário que cede (E errada)."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2015",
+      "cargo": "Analista de Promotoria (MPE-SP)",
+      "tipo": "me",
+      "enunciado": "José solicita e recebe dinheiro de um empresário que participará de uma licitação pública a pretexto de ajudá-lo a vencer o certame, sob o argumento de que tem muitos amigos no comando da Administração Pública. Sobre a conduta de José, está correto afirmar que",
+      "alternativas": [
+        "(A) praticou o crime de usurpação da função pública (art. 328, Código Penal).",
+        "(B) praticou o crime de corrupção ativa (art. 333, Código Penal).",
+        "(C) praticou o crime de impedimento, perturbação ou fraude concorrência (art. 335, Código Penal).",
+        "(D) praticou o crime de tráfico de influência (art. 332, Código Penal).",
+        "(E) não praticou nenhum crime (fato atípico), pois quem decide o resultado de licitação é o agente público e não o particular."
+      ],
+      "gabarito": "D",
+      "comentario": "José solicitou e recebeu dinheiro a pretexto de influir em ato de funcionários públicos. Ele não ofereceu vantagem a ninguém nem perturbou a licitação, e o fato é típico (art. 332)."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2015",
+      "cargo": "Auditor (Prefeitura de São José dos Campos-SP)",
+      "tipo": "me",
+      "enunciado": "Cidadão solicita a poda de uma árvore que se encontra no passeio público em frente a sua residência, ao agente público municipal, responsável por atividades de zeladoria urbana. Tal agente afirma que tal serviço demorará de 2 a 3 meses, mas que se o cidadão quiser maior rapidez, pode lhe pagar R$ 100,00, que enviará a equipe para realizar o serviço no dia seguinte. O interessado paga a quantia e recebe o serviço, conforme combinado. Nesse caso, as condutas do agente público municipal e do cidadão são crimes contra a Administração Pública, respectivamente previstos como",
+      "alternativas": [
+        "(A) corrupção passiva e corrupção ativa.",
+        "(B) corrupção ativa e peculato.",
+        "(C) peculato e corrupção passiva.",
+        "(D) concussão e peculato.",
+        "(E) corrupção ativa e concussão."
+      ],
+      "gabarito": "A",
+      "comentario": "Questão polêmica. Como o agente apenas descreveu o «caminho mais rápido» e não exigiu o valor, a banca entendeu que o cidadão, ao oferecer o pagamento, pratica corrupção ativa, e o agente, ao aceitar, corrupção passiva. Se o enunciado dissesse que o agente exigiu o pagamento, a leitura seria outra (concussão)."
+    },
+    {
+      "banca": "VUNESP",
+      "ano": "2017",
+      "cargo": "Procurador Legislativo (Câmara de Cotia-SP) - adaptada",
+      "tipo": "ce",
+      "enunciado": "O crime de tráfico de influência caracteriza-se independentemente de o agente influir em ato praticado por funcionário público no exercício da função.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O crime existe quando o agente obtém vantagem sob o pretexto de influir, sendo irrelevante que ele realmente exerça influência; justamente por isso é a «venda de fumaça»."
+    }
   ],
   "lei": []
 }

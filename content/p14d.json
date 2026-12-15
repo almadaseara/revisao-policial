@@ -68,7 +68,11 @@
       ],
       "exemplo": "Um prefeito, nos últimos oito meses do mandato, assume dívida que não poderá ser paga no exercício nem tem caixa para a parcela seguinte. Responde pelo art. 359-C.",
       "juris": [
-        {"t": "STJ, HC 723.644/SP (2023): a condenação pelo art. 359-C deve especificar as despesas contraídas nos dois últimos quadrimestres do mandato, sem análise global da iliquidez do caixa.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, HC 723.644/SP (2023): a condenação pelo art. 359-C deve especificar as despesas contraídas nos dois últimos quadrimestres do mandato, sem análise global da iliquidez do caixa.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "Não basta que o órgão esteja com caixa deficitário. A acusação precisa identificar a despesa específica assumida no período."
     },
@@ -173,91 +177,541 @@
       "exemplo": "Um prefeito responde por crime de responsabilidade do Decreto-Lei 201/1967 para conduta de operação de crédito. A regra especial prevalece sobre o art. 359-A do CP, conforme o material.",
       "juris": [],
       "atencao": "O material cita o Decreto-Lei 200/1967 em um trecho e o 201/1967 em outro. Confira a norma e o inciso antes de citar em prova."
+    },
+    {
+      "titulo": "N. Crimes contra as finanças públicas: exemplos",
+      "texto": [
+        "Os crimes contra as finanças públicas punem a violação de regras fiscais e orçamentárias, como contratar operação de crédito sem autorização e ordenar despesa sem respaldo legal (CP, arts. 359-A a 359-H)."
+      ],
+      "itens": [
+        "Prefeito que contrai empréstimo sem autorização legislativa.",
+        "Ordenador de despesa que autoriza gasto sem previsão orçamentária."
+      ],
+      "exemplo": "Gestor que realiza despesa sem previsão orçamentária, sem respaldo legal, pratica crime contra as finanças públicas.",
+      "atencao": "Confira os tipos atuais, pois a legislação fiscal mudou nos últimos anos."
     }
   ],
   "mnem": [],
   "quadros": [
-    {"titulo": "Crimes contra as finanças públicas: penas", "cor": "azul", "linhas": ["359-A (operação de crédito): reclusão de 1 a 2 anos", "359-B (restos a pagar, não empenhada): detenção de 6 meses a 2 anos", "359-C (assunção no último ano): reclusão de 1 a 4 anos", "359-D (despesa não autorizada): reclusão de 1 a 4 anos", "359-E (garantia sem contragarantia): detenção de 3 meses a 1 ano", "359-F (não cancelar restos): detenção de 6 meses a 2 anos", "359-G (aumento de pessoal): reclusão de 1 a 4 anos", "359-H (títulos da dívida): reclusão de 1 a 4 anos"], "caiEmProva": "A banca troca detenção por reclusão; decore quais são de detenção."},
-    {"titulo": "Só detenção (art. 359-B, 359-E, 359-F)", "cor": "verde", "linhas": ["359-B: inscrição em restos a pagar não empenhada ou acima do limite", "359-E: prestar garantia sem contragarantia de valor igual ou superior", "359-F: não cancelar restos a pagar acima do limite", "Esses três são os únicos com detenção no capítulo"], "caiEmProva": "A questão cobra que só esses três são de detenção."},
-    {"titulo": "Prazos do capítulo", "cor": "vermelho", "linhas": ["Art. 359-C: dois últimos quadrimestres do último ano do mandato", "Art. 359-G: 180 dias antes do fim do mandato ou da legislatura", "Art. 359-F: prazo para cancelar restos a pagar, que se esgota para o agente", "Restos a pagar: despesas empenhadas e não pagas até 31 de dezembro"], "caiEmProva": "A pegadinha é trocar 180 dias por seis meses no art. 359-G."},
-    {"titulo": "Crimes omissivos e consumação", "cor": "roxo", "linhas": ["359-F: omissivo puro, consuma-se com o esgotamento do prazo e não admite tentativa", "359-A: ordenar e autorizar são formais; realizar é material", "359-D: consuma-se com a ordenação, mesmo sem realização da despesa", "359-H: na modalidade promover, exige a efetiva colocação no mercado"], "caiEmProva": "A banca cobra se a tentativa é admitida e quando o crime se consuma."},
-    {"titulo": "Quem responde por cada conduta", "cor": "laranja", "linhas": ["359-A: quem ordena, autoriza ou realiza", "359-D: somente quem ordena; quem executa não responde", "359-G: quem ordena, autoriza ou executa o ato de aumento", "Todos: somente agente público com atribuição; nos casos de 359-C e 359-G, detentor de mandato"], "caiEmProva": "A pegadinha é punir o executor no art. 359-D, que a lei não pune."},
-    {"titulo": "Operação de crédito (359-A) e parágrafo único", "cor": "verde", "linhas": ["Caput: sem prévia autorização legislativa", "Parágrafo único, I: inobservância de limite, condição ou montante", "Parágrafo único, II: ultrapassar o limite da dívida consolidada", "Parágrafo único é norma penal em branco"], "caiEmProva": "A banca cobra o parágrafo único como forma equiparada à mesma pena."},
-    {"titulo": "Comparação de tipos próximos", "cor": "azul", "linhas": ["359-B: inscrição de despesa em restos a pagar (detenção)", "359-F: não cancelar restos a pagar (detenção, omissivo)", "359-C: assumir obrigação no fim do mandato (reclusão)", "359-D: ordenar despesa sem lei (reclusão)"], "caiEmProva": "Diferencie a conduta de inscrever (359-B) da de deixar de cancelar (359-F)."},
-    {"titulo": "Regras gerais do capítulo", "cor": "roxo", "linhas": ["Todos dolosos; não há forma culposa", "Todos crimes próprios", "Ação penal pública incondicionada", "Nenhum prevê pena de multa", "Todos admitem suspensão condicional do processo", "Independem de manifestação do Tribunal de Contas"], "caiEmProva": "Quase toda questão do capítulo cobra uma dessas regras gerais."}
+    {
+      "titulo": "Crimes contra as finanças públicas: penas",
+      "cor": "azul",
+      "linhas": [
+        "359-A (operação de crédito): reclusão de 1 a 2 anos",
+        "359-B (restos a pagar, não empenhada): detenção de 6 meses a 2 anos",
+        "359-C (assunção no último ano): reclusão de 1 a 4 anos",
+        "359-D (despesa não autorizada): reclusão de 1 a 4 anos",
+        "359-E (garantia sem contragarantia): detenção de 3 meses a 1 ano",
+        "359-F (não cancelar restos): detenção de 6 meses a 2 anos",
+        "359-G (aumento de pessoal): reclusão de 1 a 4 anos",
+        "359-H (títulos da dívida): reclusão de 1 a 4 anos"
+      ],
+      "caiEmProva": "A banca troca detenção por reclusão; decore quais são de detenção."
+    },
+    {
+      "titulo": "Só detenção (art. 359-B, 359-E, 359-F)",
+      "cor": "verde",
+      "linhas": [
+        "359-B: inscrição em restos a pagar não empenhada ou acima do limite",
+        "359-E: prestar garantia sem contragarantia de valor igual ou superior",
+        "359-F: não cancelar restos a pagar acima do limite",
+        "Esses três são os únicos com detenção no capítulo"
+      ],
+      "caiEmProva": "A questão cobra que só esses três são de detenção."
+    },
+    {
+      "titulo": "Prazos do capítulo",
+      "cor": "vermelho",
+      "linhas": [
+        "Art. 359-C: dois últimos quadrimestres do último ano do mandato",
+        "Art. 359-G: 180 dias antes do fim do mandato ou da legislatura",
+        "Art. 359-F: prazo para cancelar restos a pagar, que se esgota para o agente",
+        "Restos a pagar: despesas empenhadas e não pagas até 31 de dezembro"
+      ],
+      "caiEmProva": "A pegadinha é trocar 180 dias por seis meses no art. 359-G."
+    },
+    {
+      "titulo": "Crimes omissivos e consumação",
+      "cor": "roxo",
+      "linhas": [
+        "359-F: omissivo puro, consuma-se com o esgotamento do prazo e não admite tentativa",
+        "359-A: ordenar e autorizar são formais; realizar é material",
+        "359-D: consuma-se com a ordenação, mesmo sem realização da despesa",
+        "359-H: na modalidade promover, exige a efetiva colocação no mercado"
+      ],
+      "caiEmProva": "A banca cobra se a tentativa é admitida e quando o crime se consuma."
+    },
+    {
+      "titulo": "Quem responde por cada conduta",
+      "cor": "laranja",
+      "linhas": [
+        "359-A: quem ordena, autoriza ou realiza",
+        "359-D: somente quem ordena; quem executa não responde",
+        "359-G: quem ordena, autoriza ou executa o ato de aumento",
+        "Todos: somente agente público com atribuição; nos casos de 359-C e 359-G, detentor de mandato"
+      ],
+      "caiEmProva": "A pegadinha é punir o executor no art. 359-D, que a lei não pune."
+    },
+    {
+      "titulo": "Operação de crédito (359-A) e parágrafo único",
+      "cor": "verde",
+      "linhas": [
+        "Caput: sem prévia autorização legislativa",
+        "Parágrafo único, I: inobservância de limite, condição ou montante",
+        "Parágrafo único, II: ultrapassar o limite da dívida consolidada",
+        "Parágrafo único é norma penal em branco"
+      ],
+      "caiEmProva": "A banca cobra o parágrafo único como forma equiparada à mesma pena."
+    },
+    {
+      "titulo": "Comparação de tipos próximos",
+      "cor": "azul",
+      "linhas": [
+        "359-B: inscrição de despesa em restos a pagar (detenção)",
+        "359-F: não cancelar restos a pagar (detenção, omissivo)",
+        "359-C: assumir obrigação no fim do mandato (reclusão)",
+        "359-D: ordenar despesa sem lei (reclusão)"
+      ],
+      "caiEmProva": "Diferencie a conduta de inscrever (359-B) da de deixar de cancelar (359-F)."
+    },
+    {
+      "titulo": "Regras gerais do capítulo",
+      "cor": "roxo",
+      "linhas": [
+        "Todos dolosos; não há forma culposa",
+        "Todos crimes próprios",
+        "Ação penal pública incondicionada",
+        "Nenhum prevê pena de multa",
+        "Todos admitem suspensão condicional do processo",
+        "Independem de manifestação do Tribunal de Contas"
+      ],
+      "caiEmProva": "Quase toda questão do capítulo cobra uma dessas regras gerais."
+    }
   ],
   "prova": [
-    {"ponto": "Operação de crédito sem autorização legislativa (art. 359-A)", "banca": "Ambas", "como": "A pegadinha é dizer que o crime é material em todas as modalidades; só realizar exige o resultado."},
-    {"ponto": "Parágrafo único do art. 359-A: inobservância de limite ou condição", "banca": "Cebraspe", "como": "A questão trata como crime diferente; o material diz que é a mesma pena e norma penal em branco."},
-    {"ponto": "Inscrição em restos a pagar (art. 359-B): detenção e consumação", "banca": "Ambas", "como": "Cobra-se que a inscrição não precisa se efetivar para consumar o crime."},
-    {"ponto": "Assunção de obrigação no último ano do mandato (art. 359-C)", "banca": "Cebraspe", "como": "A banca cobra o período de dois quadrimestres e exige que o agente seja detentor de mandato."},
-    {"ponto": "STJ e a iliquidez global do caixa no art. 359-C", "banca": "Cebraspe", "como": "Pegadinha: afirmar que o déficit geral basta; o STJ exige a despesa específica."},
-    {"ponto": "Ordenação de despesa não autorizada (art. 359-D): só quem ordena", "banca": "Ambas", "como": "Cobra-se que o executor não responde por este crime, ao contrário do art. 359-A."},
-    {"ponto": "Garantia sem contragarantia de valor igual ou superior (art. 359-E)", "banca": "Cebraspe", "como": "A questão troca igual ou superior por inferior, o que deixa de ser crime se a contragarantia for maior."},
-    {"ponto": "Não cancelamento de restos a pagar (art. 359-F): omissivo puro", "banca": "AOCP", "como": "Pegadinha: afirmar que se admite tentativa; o material diz que não cabe tentativa."},
-    {"ponto": "Aumento de despesa com pessoal nos 180 dias finais (art. 359-G)", "banca": "Ambas", "como": "A banca troca 180 dias por seis meses ou cento e oitenta por noventa."},
-    {"ponto": "Títulos da dívida pública sem lei ou sem registro (art. 359-H)", "banca": "Cebraspe", "como": "Cobra-se a necessidade de registro em sistema centralizado e a figura do terceiro adquirente como sujeito passivo."},
-    {"ponto": "Penas de detenção versus reclusão no capítulo", "banca": "Ambas", "como": "A banca troca a pena de detenção pela de reclusão; só 359-B, 359-E e 359-F são de detenção."},
-    {"ponto": "Dolo e ausência de forma culposa em todo o capítulo", "banca": "AOCP", "como": "A questão afirma que há forma culposa em algum dos crimes; isso está errado."},
-    {"ponto": "Ação penal pública incondicionada e ausência de multa no capítulo", "banca": "Ambas", "como": "A pegadinha é cobrar representação do ente lesado ou pena de multa cumulada."},
-    {"ponto": "Independência entre responsabilização penal e parecer do Tribunal de Contas", "banca": "Cebraspe", "como": "A banca afirma que a condenação exige reprovação das contas; isso está errado."},
-    {"ponto": "Prefeitos e o Decreto-Lei 201/1967 como regra especial", "banca": "Ambas", "como": "Cobra-se o tipo especial dos prefeitos; confira o inciso aplicável antes de responder."}
+    {
+      "ponto": "Operação de crédito sem autorização legislativa (art. 359-A)",
+      "banca": "Ambas",
+      "como": "A pegadinha é dizer que o crime é material em todas as modalidades; só realizar exige o resultado."
+    },
+    {
+      "ponto": "Parágrafo único do art. 359-A: inobservância de limite ou condição",
+      "banca": "Cebraspe",
+      "como": "A questão trata como crime diferente; o material diz que é a mesma pena e norma penal em branco."
+    },
+    {
+      "ponto": "Inscrição em restos a pagar (art. 359-B): detenção e consumação",
+      "banca": "Ambas",
+      "como": "Cobra-se que a inscrição não precisa se efetivar para consumar o crime."
+    },
+    {
+      "ponto": "Assunção de obrigação no último ano do mandato (art. 359-C)",
+      "banca": "Cebraspe",
+      "como": "A banca cobra o período de dois quadrimestres e exige que o agente seja detentor de mandato."
+    },
+    {
+      "ponto": "STJ e a iliquidez global do caixa no art. 359-C",
+      "banca": "Cebraspe",
+      "como": "Pegadinha: afirmar que o déficit geral basta; o STJ exige a despesa específica."
+    },
+    {
+      "ponto": "Ordenação de despesa não autorizada (art. 359-D): só quem ordena",
+      "banca": "Ambas",
+      "como": "Cobra-se que o executor não responde por este crime, ao contrário do art. 359-A."
+    },
+    {
+      "ponto": "Garantia sem contragarantia de valor igual ou superior (art. 359-E)",
+      "banca": "Cebraspe",
+      "como": "A questão troca igual ou superior por inferior, o que deixa de ser crime se a contragarantia for maior."
+    },
+    {
+      "ponto": "Não cancelamento de restos a pagar (art. 359-F): omissivo puro",
+      "banca": "AOCP",
+      "como": "Pegadinha: afirmar que se admite tentativa; o material diz que não cabe tentativa."
+    },
+    {
+      "ponto": "Aumento de despesa com pessoal nos 180 dias finais (art. 359-G)",
+      "banca": "Ambas",
+      "como": "A banca troca 180 dias por seis meses ou cento e oitenta por noventa."
+    },
+    {
+      "ponto": "Títulos da dívida pública sem lei ou sem registro (art. 359-H)",
+      "banca": "Cebraspe",
+      "como": "Cobra-se a necessidade de registro em sistema centralizado e a figura do terceiro adquirente como sujeito passivo."
+    },
+    {
+      "ponto": "Penas de detenção versus reclusão no capítulo",
+      "banca": "Ambas",
+      "como": "A banca troca a pena de detenção pela de reclusão; só 359-B, 359-E e 359-F são de detenção."
+    },
+    {
+      "ponto": "Dolo e ausência de forma culposa em todo o capítulo",
+      "banca": "AOCP",
+      "como": "A questão afirma que há forma culposa em algum dos crimes; isso está errado."
+    },
+    {
+      "ponto": "Ação penal pública incondicionada e ausência de multa no capítulo",
+      "banca": "Ambas",
+      "como": "A pegadinha é cobrar representação do ente lesado ou pena de multa cumulada."
+    },
+    {
+      "ponto": "Independência entre responsabilização penal e parecer do Tribunal de Contas",
+      "banca": "Cebraspe",
+      "como": "A banca afirma que a condenação exige reprovação das contas; isso está errado."
+    },
+    {
+      "ponto": "Prefeitos e o Decreto-Lei 201/1967 como regra especial",
+      "banca": "Ambas",
+      "como": "Cobra-se o tipo especial dos prefeitos; confira o inciso aplicável antes de responder."
+    }
   ],
   "flash": [
-    {"f": "Qual lei inseriu os crimes contra as finanças públicas no Código Penal?", "v": "A Lei 10.028/2000, complemento penal da Lei de Responsabilidade Fiscal."},
-    {"f": "Em que título e capítulo do CP estão os crimes contra as finanças públicas?", "v": "No Título XI (crimes contra a administração pública), Capítulo IV, arts. 359-A a 359-H."},
-    {"f": "Os crimes contra as finanças públicas admitem forma culposa?", "v": "Não. Todos são dolosos."},
-    {"f": "Qual é a natureza dos crimes contra as finanças públicas quanto ao sujeito ativo?", "v": "São crimes próprios: exigem agente público com atribuição para a conduta."},
-    {"f": "A ação penal dos crimes contra as finanças públicas depende de representação do ente lesado?", "v": "Não. É pública incondicionada, e o MP denuncia independentemente de representação."},
-    {"f": "Algum crime do capítulo tem pena de multa?", "v": "Não. Nenhum dos crimes prevê multa."},
-    {"f": "Operação de crédito sem autorização legislativa: qual a pena do art. 359-A?", "v": "Reclusão de um a dois anos."},
-    {"f": "Ordenar e autorizar operação de crédito são formais ou materiais?", "v": "Formais: consumam-se sem a efetiva realização. Realizar, contudo, exige a operação concretizada."},
-    {"f": "Ordenar e realizar operação de crédito sem autorização, no mesmo contexto, resulta em quantos crimes?", "v": "Um só crime do art. 359-A, porque as condutas se dão no mesmo contexto fático."},
-    {"f": "O parágrafo único do art. 359-A equipara a quem faz operação de crédito com inobservância de quê?", "v": "De limite, condição ou montante fixado em lei ou em resolução do Senado Federal."},
-    {"f": "Qual a pena do art. 359-B (inscrição em restos a pagar)?", "v": "Detenção de seis meses a dois anos."},
-    {"f": "Restos a pagar são o quê, segundo a Lei 4.320/1964?", "v": "Despesas empenhadas e não pagas até 31 de dezembro."},
-    {"f": "Para o crime do art. 359-B, a inscrição precisa se efetivar para consumar?", "v": "Não. A ordem ou autorização de inscrição basta, para a maioria da doutrina."},
-    {"f": "Em qual período do mandato ocorre o crime do art. 359-C?", "v": "Nos dois últimos quadrimestres do último ano do mandato ou da legislatura."},
-    {"f": "O agente do art. 359-C precisa ser servidor público comum?", "v": "Não. Exige-se detentor de mandato ou legislatura, que pode ser eletivo ou por indicação."},
-    {"f": "Para o STJ, como deve ser demonstrada a assunção de obrigação no art. 359-C?", "v": "A condenação deve indicar as despesas específicas, e a análise não pode ser global pela iliquidez do caixa."},
-    {"f": "No art. 359-D, quem responde pelo crime: quem ordena a despesa ou quem a executa?", "v": "Somente quem ordena. Quem apenas executa não é punido por este tipo."},
-    {"f": "Qual a pena do art. 359-D?", "v": "Reclusão de um a quatro anos."},
-    {"f": "Qual a pena do art. 359-E (garantia sem contragarantia)?", "v": "Detenção de três meses a um ano."},
-    {"f": "Pela LRF, a contragarantia deve ser de que valor em relação à garantia prestada?", "v": "Igual ou superior ao valor da garantia prestada."},
-    {"f": "O art. 359-F é crime omissivo ou comissivo?", "v": "Omissivo puro: deixar de ordenar, autorizar ou promover o cancelamento de restos a pagar acima do limite."},
-    {"f": "Admite-se tentativa no art. 359-F?", "v": "Não. É omissivo puro: ou o crime se consuma com o esgotamento do prazo, ou não há crime."},
-    {"f": "Qual o prazo do art. 359-G, em relação ao fim do mandato?", "v": "Cento e oitenta dias anteriores ao final do mandato ou da legislatura."},
-    {"f": "O que caracteriza o crime do art. 359-G?", "v": "Ordenar, autorizar ou executar ato que aumente a despesa total com pessoal nesse prazo."},
-    {"f": "Qual a pena do art. 359-H?", "v": "Reclusão de um a quatro anos."},
-    {"f": "Títulos da dívida pública que não foram criados por lei: podem gerar crime do art. 359-H?", "v": "Sim, se houver ordem, autorização ou promoção de oferta ou colocação no mercado."},
-    {"f": "No art. 359-H, quem pode figurar como sujeito passivo além do ente lesado?", "v": "Terceiros adquirentes dos títulos."},
-    {"f": "Quais crimes do capítulo são punidos com detenção?", "v": "Os arts. 359-B (restos a pagar não empenhada ou acima do limite), 359-E (garantia sem contragarantia) e 359-F (não cancelamento de restos a pagar)."},
-    {"f": "A falta de parecer do Tribunal de Contas impede a responsabilização criminal?", "v": "Não. As esferas são independentes; o agente pode responder mesmo sem decisão do TC."},
-    {"f": "Os crimes do capítulo admitem suspensão condicional do processo?", "v": "Sim, porque a pena mínima é igual ou inferior a um ano."}
+    {
+      "f": "Qual lei inseriu os crimes contra as finanças públicas no Código Penal?",
+      "v": "A Lei 10.028/2000, complemento penal da Lei de Responsabilidade Fiscal."
+    },
+    {
+      "f": "Em que título e capítulo do CP estão os crimes contra as finanças públicas?",
+      "v": "No Título XI (crimes contra a administração pública), Capítulo IV, arts. 359-A a 359-H."
+    },
+    {
+      "f": "Os crimes contra as finanças públicas admitem forma culposa?",
+      "v": "Não. Todos são dolosos."
+    },
+    {
+      "f": "Qual é a natureza dos crimes contra as finanças públicas quanto ao sujeito ativo?",
+      "v": "São crimes próprios: exigem agente público com atribuição para a conduta."
+    },
+    {
+      "f": "A ação penal dos crimes contra as finanças públicas depende de representação do ente lesado?",
+      "v": "Não. É pública incondicionada, e o MP denuncia independentemente de representação."
+    },
+    {
+      "f": "Algum crime do capítulo tem pena de multa?",
+      "v": "Não. Nenhum dos crimes prevê multa."
+    },
+    {
+      "f": "Operação de crédito sem autorização legislativa: qual a pena do art. 359-A?",
+      "v": "Reclusão de um a dois anos."
+    },
+    {
+      "f": "Ordenar e autorizar operação de crédito são formais ou materiais?",
+      "v": "Formais: consumam-se sem a efetiva realização. Realizar, contudo, exige a operação concretizada."
+    },
+    {
+      "f": "Ordenar e realizar operação de crédito sem autorização, no mesmo contexto, resulta em quantos crimes?",
+      "v": "Um só crime do art. 359-A, porque as condutas se dão no mesmo contexto fático."
+    },
+    {
+      "f": "O parágrafo único do art. 359-A equipara a quem faz operação de crédito com inobservância de quê?",
+      "v": "De limite, condição ou montante fixado em lei ou em resolução do Senado Federal."
+    },
+    {
+      "f": "Qual a pena do art. 359-B (inscrição em restos a pagar)?",
+      "v": "Detenção de seis meses a dois anos."
+    },
+    {
+      "f": "Restos a pagar são o quê, segundo a Lei 4.320/1964?",
+      "v": "Despesas empenhadas e não pagas até 31 de dezembro."
+    },
+    {
+      "f": "Para o crime do art. 359-B, a inscrição precisa se efetivar para consumar?",
+      "v": "Não. A ordem ou autorização de inscrição basta, para a maioria da doutrina."
+    },
+    {
+      "f": "Em qual período do mandato ocorre o crime do art. 359-C?",
+      "v": "Nos dois últimos quadrimestres do último ano do mandato ou da legislatura."
+    },
+    {
+      "f": "O agente do art. 359-C precisa ser servidor público comum?",
+      "v": "Não. Exige-se detentor de mandato ou legislatura, que pode ser eletivo ou por indicação."
+    },
+    {
+      "f": "Para o STJ, como deve ser demonstrada a assunção de obrigação no art. 359-C?",
+      "v": "A condenação deve indicar as despesas específicas, e a análise não pode ser global pela iliquidez do caixa."
+    },
+    {
+      "f": "No art. 359-D, quem responde pelo crime: quem ordena a despesa ou quem a executa?",
+      "v": "Somente quem ordena. Quem apenas executa não é punido por este tipo."
+    },
+    {
+      "f": "Qual a pena do art. 359-D?",
+      "v": "Reclusão de um a quatro anos."
+    },
+    {
+      "f": "Qual a pena do art. 359-E (garantia sem contragarantia)?",
+      "v": "Detenção de três meses a um ano."
+    },
+    {
+      "f": "Pela LRF, a contragarantia deve ser de que valor em relação à garantia prestada?",
+      "v": "Igual ou superior ao valor da garantia prestada."
+    },
+    {
+      "f": "O art. 359-F é crime omissivo ou comissivo?",
+      "v": "Omissivo puro: deixar de ordenar, autorizar ou promover o cancelamento de restos a pagar acima do limite."
+    },
+    {
+      "f": "Admite-se tentativa no art. 359-F?",
+      "v": "Não. É omissivo puro: ou o crime se consuma com o esgotamento do prazo, ou não há crime."
+    },
+    {
+      "f": "Qual o prazo do art. 359-G, em relação ao fim do mandato?",
+      "v": "Cento e oitenta dias anteriores ao final do mandato ou da legislatura."
+    },
+    {
+      "f": "O que caracteriza o crime do art. 359-G?",
+      "v": "Ordenar, autorizar ou executar ato que aumente a despesa total com pessoal nesse prazo."
+    },
+    {
+      "f": "Qual a pena do art. 359-H?",
+      "v": "Reclusão de um a quatro anos."
+    },
+    {
+      "f": "Títulos da dívida pública que não foram criados por lei: podem gerar crime do art. 359-H?",
+      "v": "Sim, se houver ordem, autorização ou promoção de oferta ou colocação no mercado."
+    },
+    {
+      "f": "No art. 359-H, quem pode figurar como sujeito passivo além do ente lesado?",
+      "v": "Terceiros adquirentes dos títulos."
+    },
+    {
+      "f": "Quais crimes do capítulo são punidos com detenção?",
+      "v": "Os arts. 359-B (restos a pagar não empenhada ou acima do limite), 359-E (garantia sem contragarantia) e 359-F (não cancelamento de restos a pagar)."
+    },
+    {
+      "f": "A falta de parecer do Tribunal de Contas impede a responsabilização criminal?",
+      "v": "Não. As esferas são independentes; o agente pode responder mesmo sem decisão do TC."
+    },
+    {
+      "f": "Os crimes do capítulo admitem suspensão condicional do processo?",
+      "v": "Sim, porque a pena mínima é igual ou inferior a um ano."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ordenar operação de crédito, interno ou externo, sem prévia autorização legislativa é conduta punida com reclusão de um a dois anos, e a consumação ocorre somente quando a operação é efetivamente realizada.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Ordenar é crime formal, que se consuma sem a realização da operação. Só a modalidade realizar exige a operação concretizada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O gestor que ordena e realiza, no mesmo contexto fático, operação de crédito sem autorização legislativa responde por crime único do art. 359-A, pois o tipo é misto alternativo.", "alternativas": [], "gabarito": "C", "comentario": "Correto. As condutas do tipo misto alternativo, praticadas no mesmo contexto, configuram crime único, e não dois crimes."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A inscrição em restos a pagar de despesa que exceda o limite legal é punida com detenção de seis meses a dois anos e consuma-se com a ordem ou autorização de inscrição, mesmo que a inscrição não se efetive.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É o art. 359-B, crime formal, consumado com a ordem ou autorização."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de assunção de obrigação nos dois últimos quadrimestres do último ano do mandato pode ser praticado por servidor comum, sem mandato, desde que a despesa não possa ser paga no mesmo exercício.", "alternativas": [], "gabarito": "E", "comentario": "Errado. A doutrina exige que o agente seja detentor de mandato ou legislatura, não apenas servidor."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo o STJ, para a condenação pelo art. 359-C basta demonstrar que o caixa do órgão público estava deficitário, sem necessidade de apontar as despesas específicas assumidas no período.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O STJ exige a indicação das despesas específicas, e a análise global da iliquidez não basta."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No crime de ordenação de despesa não autorizada por lei, o servidor que apenas executa a ordem e realiza a despesa também responde, por ser partícipe do crime do art. 359-D.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Somente quem ordena responde pelo art. 359-D; o executor não é punido por esse tipo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A prestação de garantia em operação de crédito é crime do art. 359-E quando a contragarantia é de valor igual ou superior ao da garantia prestada.", "alternativas": [], "gabarito": "E", "comentario": "Errado. O crime ocorre quando não há contragarantia de valor igual ou superior; se a contragarantia atender ao valor, não há crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de não cancelar restos a pagar inscritos acima do limite legal é omissivo puro e não admite tentativa, consumando-se com o esgotamento do prazo para o agente praticar o ato.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É o art. 359-F, crime omissivo puro, consumado com o esgotamento do prazo, com dolo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O aumento de despesa total com pessoal nos cento e oitenta dias anteriores ao final do mandato é punido pelo art. 359-G com reclusão de um a quatro anos.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É a pena do art. 359-G, que é reclusão de um a quatro anos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os crimes contra as finanças públicas admitem a forma culposa, quando o agente age sem a devida diligência na gestão orçamentária, e a ação penal depende de representação do ente lesado.", "alternativas": [], "gabarito": "E", "comentario": "Errado. Todos são dolosos, e a ação penal é pública incondicionada, sem depender de representação."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na colocação no mercado de títulos da dívida pública sem registro em sistema centralizado de liquidação e de custódia, o art. 359-H prevê reclusão de um a quatro anos, sendo sujeitos passivos também os terceiros adquirentes.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O art. 359-H prevê reclusão de um a quatro anos, e os terceiros que adquirem os títulos podem ser sujeitos passivos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A falta de manifestação do Tribunal de Contas sobre as contas do gestor impede a responsabilização criminal pelos crimes contra as finanças públicas.", "alternativas": [], "gabarito": "E", "comentario": "Errado. As esferas são independentes; não é necessária decisão do Tribunal de Contas para a persecução penal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Nenhum dos crimes contra as finanças públicas prevê pena de multa, e todos admitem suspensão condicional do processo, porque a pena mínima não ultrapassa um ano.", "alternativas": [], "gabarito": "C", "comentario": "Correto. O material de estudo confirma a ausência de multa e a admissão do sursis processual."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O gestor que presta garantia em operação de crédito sem constituir contragarantia de valor igual ou superior à garantia prestada pratica o crime do art. 359-E, punido com detenção de três meses a um ano.", "alternativas": [], "gabarito": "C", "comentario": "Correto. É a conduta e a pena do art. 359-E, crime formal que admite tentativa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de inscrição de despesas não empenhadas em restos a pagar (art. 359-B do CP), assinale a alternativa correta.", "alternativas": ["A) A pena é de reclusão de um a quatro anos.", "B) Pune-se apenas o agente que efetivamente inscreve a despesa em restos a pagar.", "C) É crime formal, consumando-se com a ordem ou autorização de inscrição, mesmo sem a efetivação.", "D) Admite forma culposa, punida com detenção.", "E) Trata-se de crime comum, que pode ser praticado por qualquer cidadão."], "gabarito": "C", "comentario": "O art. 359-B é crime formal, consumado com a ordem ou autorização de inscrição, ainda que a inscrição não se efetive. A pena é de detenção de seis meses a dois anos (A errada). A (inscrição efetiva) é exigência que a lei não prevê. D está errada porque não há forma culposa, e E errada porque é crime próprio de agente público."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de assunção de obrigação no último ano do mandato (art. 359-C do CP), assinale a alternativa correta.", "alternativas": ["A) Consuma-se somente com o prejuízo efetivo aos cofres públicos.", "B) Pode ser praticado por qualquer servidor público, independentemente de mandato.", "C) Refere-se aos dois últimos quadrimestres do último ano do mandato ou da legislatura, e exige que o agente seja detentor de mandato.", "D) Tem pena de detenção de seis meses a dois anos.", "E) Não admite tentativa em nenhuma hipótese."], "gabarito": "C", "comentario": "O art. 359-C exige a assunção de obrigação nos dois últimos quadrimestres do último ano do mandato, e o agente deve ser detentor de mandato ou legislatura. A (prejuízo efetivo) é errada, pois o crime é formal; B ignora a exigência de mandato; D confunde com a pena de reclusão de um a quatro anos; E é errada porque a tentativa é possível."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de não cancelamento de restos a pagar (art. 359-F do CP), assinale a alternativa correta.", "alternativas": ["A) É crime comissivo, praticado por ação do agente que inscreve restos a pagar acima do limite.", "B) Admite tentativa, pois a conduta pode ser fracionada em vários atos.", "C) É crime omissivo puro, consumando-se com o esgotamento do prazo, e não admite tentativa.", "D) Não exige dolo, bastando a omissão do agente.", "E) Pune o agente mesmo que o montante inscrito não ultrapasse o limite legal."], "gabarito": "C", "comentario": "O art. 359-F pune deixar de cancelar restos a pagar acima do limite; é omissivo puro, consuma-se com o esgotamento do prazo e não admite tentativa, pois ou o agente deixa o prazo passar ou não comete o crime. A (comissivo) e D (sem dolo) estão erradas, B contraria a natureza omissiva pura, e E é errada porque o montante deve ultrapassar o limite."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de aumento de despesa total com pessoal nos últimos dias do mandato (art. 359-G do CP), assinale a alternativa correta.", "alternativas": ["A) O prazo é de seis meses anteriores ao final do mandato.", "B) O prazo é de cento e oitenta dias anteriores ao final do mandato ou da legislatura, e a pena é de reclusão de um a quatro anos.", "C) O crime é punido com detenção de seis meses a dois anos.", "D) Pune somente quem executa o ato, e não quem o ordena.", "E) Exige a efetiva ocorrência de prejuízo ao erário para se consumar."], "gabarito": "B", "comentario": "O art. 359-G fixa o prazo de cento e oitenta dias, e não seis meses (A errada), com pena de reclusão de um a quatro anos (C errada). Pune quem ordena, autoriza ou executa (D errada), e o crime é formal, sem exigir prejuízo (E errada)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre os crimes contra as finanças públicas, assinale a alternativa correta.", "alternativas": ["A) Admitem forma culposa em todas as modalidades, por serem crimes de gestão.", "B) Todos são crimes próprios, cujo sujeito ativo é agente público com atribuição para a conduta.", "C) A ação penal depende de representação do ente público lesado.", "D) Todos preveem pena de multa, além da reclusão ou detenção.", "E) O parecer do Tribunal de Contas é condição necessária para a responsabilização penal."], "gabarito": "B", "comentario": "Todos os crimes do capítulo são próprios, cometidos por agente público com atribuição. A forma culposa não existe (A errada); a ação é pública incondicionada, sem representação (C errada); nenhum prevê multa (D errada); e o parecer do Tribunal de Contas não é condição (E errada)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de garantia sem contragarantia (art. 359-E do CP), assinale a alternativa correta.", "alternativas": ["A) A contragarantia pode ser de valor inferior ao da garantia prestada, desde que haja alguma contragarantia.", "B) A pena é de reclusão de um a quatro anos.", "C) Pune o gestor que presta garantia sem contragarantia de valor igual ou superior à garantia prestada.", "D) É crime material, que exige prejuízo efetivo ao erário.", "E) Não admite tentativa, por ser crime omissivo puro."], "gabarito": "C", "comentario": "O art. 359-E pune prestar garantia sem contragarantia de valor igual ou superior, e a pena é de detenção de três meses a um ano (B errada). Não exige prejuízo (D errada), e a tentativa é admitida, pois a conduta é fracionável (E errada). A (valor inferior) não atende à lei."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de ordenação de despesa não autorizada por lei (art. 359-D do CP), assinale a alternativa correta.", "alternativas": ["A) Pune quem ordena a despesa e quem a executa, em igual medida.", "B) Pune somente quem ordena a despesa não autorizada por lei, e não quem a realiza.", "C) É crime comum, praticável por qualquer pessoa.", "D) A pena é de detenção de seis meses a dois anos.", "E) Exige a efetiva realização da despesa para se consumar."], "gabarito": "B", "comentario": "O art. 359-D pune somente quem ordena, não quem executa; ao contrário do art. 359-A. É crime próprio (C errada), com pena de reclusão de um a quatro anos (D errada). Consuma-se com a ordenação, mesmo sem realização (E errada), embora parte da doutrina exija a realização para evitar a tentativa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de oferta pública ou colocação de títulos da dívida pública sem lei ou sem registro (art. 359-H do CP), assinale a alternativa correta.", "alternativas": ["A) A pena é de detenção de seis meses a dois anos.", "B) Pode ser praticado somente quando os títulos são colocados no mercado, sem a ordem prévia de qualquer agente.", "C) Os sujeitos passivos são o ente público lesado e, eventualmente, os terceiros adquirentes dos títulos.", "D) Exige prejuízo efetivo ao erário para se consumar.", "E) Não se aplica a títulos registrados em sistema centralizado de liquidação e custódia."], "gabarito": "C", "comentario": "O art. 359-H tem como sujeitos passivos o ente lesado e, eventualmente, terceiros adquirentes. A pena é de reclusão de um a quatro anos (A errada), e a conduta pode ser ordenar ou autorizar, não só colocar (B errada). O crime é formal, sem prejuízo ao erário (D errada), e a lei visa justamente títulos sem registro (E errada)."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ordenar operação de crédito, interno ou externo, sem prévia autorização legislativa é conduta punida com reclusão de um a dois anos, e a consumação ocorre somente quando a operação é efetivamente realizada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Ordenar é crime formal, que se consuma sem a realização da operação. Só a modalidade realizar exige a operação concretizada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O gestor que ordena e realiza, no mesmo contexto fático, operação de crédito sem autorização legislativa responde por crime único do art. 359-A, pois o tipo é misto alternativo.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. As condutas do tipo misto alternativo, praticadas no mesmo contexto, configuram crime único, e não dois crimes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A inscrição em restos a pagar de despesa que exceda o limite legal é punida com detenção de seis meses a dois anos e consuma-se com a ordem ou autorização de inscrição, mesmo que a inscrição não se efetive.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. É o art. 359-B, crime formal, consumado com a ordem ou autorização."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de assunção de obrigação nos dois últimos quadrimestres do último ano do mandato pode ser praticado por servidor comum, sem mandato, desde que a despesa não possa ser paga no mesmo exercício.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. A doutrina exige que o agente seja detentor de mandato ou legislatura, não apenas servidor."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo o STJ, para a condenação pelo art. 359-C basta demonstrar que o caixa do órgão público estava deficitário, sem necessidade de apontar as despesas específicas assumidas no período.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O STJ exige a indicação das despesas específicas, e a análise global da iliquidez não basta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No crime de ordenação de despesa não autorizada por lei, o servidor que apenas executa a ordem e realiza a despesa também responde, por ser partícipe do crime do art. 359-D.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Somente quem ordena responde pelo art. 359-D; o executor não é punido por esse tipo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A prestação de garantia em operação de crédito é crime do art. 359-E quando a contragarantia é de valor igual ou superior ao da garantia prestada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. O crime ocorre quando não há contragarantia de valor igual ou superior; se a contragarantia atender ao valor, não há crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de não cancelar restos a pagar inscritos acima do limite legal é omissivo puro e não admite tentativa, consumando-se com o esgotamento do prazo para o agente praticar o ato.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. É o art. 359-F, crime omissivo puro, consumado com o esgotamento do prazo, com dolo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O aumento de despesa total com pessoal nos cento e oitenta dias anteriores ao final do mandato é punido pelo art. 359-G com reclusão de um a quatro anos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. É a pena do art. 359-G, que é reclusão de um a quatro anos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes contra as finanças públicas admitem a forma culposa, quando o agente age sem a devida diligência na gestão orçamentária, e a ação penal depende de representação do ente lesado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. Todos são dolosos, e a ação penal é pública incondicionada, sem depender de representação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na colocação no mercado de títulos da dívida pública sem registro em sistema centralizado de liquidação e de custódia, o art. 359-H prevê reclusão de um a quatro anos, sendo sujeitos passivos também os terceiros adquirentes.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O art. 359-H prevê reclusão de um a quatro anos, e os terceiros que adquirem os títulos podem ser sujeitos passivos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A falta de manifestação do Tribunal de Contas sobre as contas do gestor impede a responsabilização criminal pelos crimes contra as finanças públicas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Errado. As esferas são independentes; não é necessária decisão do Tribunal de Contas para a persecução penal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Nenhum dos crimes contra as finanças públicas prevê pena de multa, e todos admitem suspensão condicional do processo, porque a pena mínima não ultrapassa um ano.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. O material de estudo confirma a ausência de multa e a admissão do sursis processual."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O gestor que presta garantia em operação de crédito sem constituir contragarantia de valor igual ou superior à garantia prestada pratica o crime do art. 359-E, punido com detenção de três meses a um ano.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Correto. É a conduta e a pena do art. 359-E, crime formal que admite tentativa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de inscrição de despesas não empenhadas em restos a pagar (art. 359-B do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) A pena é de reclusão de um a quatro anos.",
+        "B) Pune-se apenas o agente que efetivamente inscreve a despesa em restos a pagar.",
+        "C) É crime formal, consumando-se com a ordem ou autorização de inscrição, mesmo sem a efetivação.",
+        "D) Admite forma culposa, punida com detenção.",
+        "E) Trata-se de crime comum, que pode ser praticado por qualquer cidadão."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 359-B é crime formal, consumado com a ordem ou autorização de inscrição, ainda que a inscrição não se efetive. A pena é de detenção de seis meses a dois anos (A errada). A (inscrição efetiva) é exigência que a lei não prevê. D está errada porque não há forma culposa, e E errada porque é crime próprio de agente público."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de assunção de obrigação no último ano do mandato (art. 359-C do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Consuma-se somente com o prejuízo efetivo aos cofres públicos.",
+        "B) Pode ser praticado por qualquer servidor público, independentemente de mandato.",
+        "C) Refere-se aos dois últimos quadrimestres do último ano do mandato ou da legislatura, e exige que o agente seja detentor de mandato.",
+        "D) Tem pena de detenção de seis meses a dois anos.",
+        "E) Não admite tentativa em nenhuma hipótese."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 359-C exige a assunção de obrigação nos dois últimos quadrimestres do último ano do mandato, e o agente deve ser detentor de mandato ou legislatura. A (prejuízo efetivo) é errada, pois o crime é formal; B ignora a exigência de mandato; D confunde com a pena de reclusão de um a quatro anos; E é errada porque a tentativa é possível."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de não cancelamento de restos a pagar (art. 359-F do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) É crime comissivo, praticado por ação do agente que inscreve restos a pagar acima do limite.",
+        "B) Admite tentativa, pois a conduta pode ser fracionada em vários atos.",
+        "C) É crime omissivo puro, consumando-se com o esgotamento do prazo, e não admite tentativa.",
+        "D) Não exige dolo, bastando a omissão do agente.",
+        "E) Pune o agente mesmo que o montante inscrito não ultrapasse o limite legal."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 359-F pune deixar de cancelar restos a pagar acima do limite; é omissivo puro, consuma-se com o esgotamento do prazo e não admite tentativa, pois ou o agente deixa o prazo passar ou não comete o crime. A (comissivo) e D (sem dolo) estão erradas, B contraria a natureza omissiva pura, e E é errada porque o montante deve ultrapassar o limite."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de aumento de despesa total com pessoal nos últimos dias do mandato (art. 359-G do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) O prazo é de seis meses anteriores ao final do mandato.",
+        "B) O prazo é de cento e oitenta dias anteriores ao final do mandato ou da legislatura, e a pena é de reclusão de um a quatro anos.",
+        "C) O crime é punido com detenção de seis meses a dois anos.",
+        "D) Pune somente quem executa o ato, e não quem o ordena.",
+        "E) Exige a efetiva ocorrência de prejuízo ao erário para se consumar."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 359-G fixa o prazo de cento e oitenta dias, e não seis meses (A errada), com pena de reclusão de um a quatro anos (C errada). Pune quem ordena, autoriza ou executa (D errada), e o crime é formal, sem exigir prejuízo (E errada)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre os crimes contra as finanças públicas, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admitem forma culposa em todas as modalidades, por serem crimes de gestão.",
+        "B) Todos são crimes próprios, cujo sujeito ativo é agente público com atribuição para a conduta.",
+        "C) A ação penal depende de representação do ente público lesado.",
+        "D) Todos preveem pena de multa, além da reclusão ou detenção.",
+        "E) O parecer do Tribunal de Contas é condição necessária para a responsabilização penal."
+      ],
+      "gabarito": "B",
+      "comentario": "Todos os crimes do capítulo são próprios, cometidos por agente público com atribuição. A forma culposa não existe (A errada); a ação é pública incondicionada, sem representação (C errada); nenhum prevê multa (D errada); e o parecer do Tribunal de Contas não é condição (E errada)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de garantia sem contragarantia (art. 359-E do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) A contragarantia pode ser de valor inferior ao da garantia prestada, desde que haja alguma contragarantia.",
+        "B) A pena é de reclusão de um a quatro anos.",
+        "C) Pune o gestor que presta garantia sem contragarantia de valor igual ou superior à garantia prestada.",
+        "D) É crime material, que exige prejuízo efetivo ao erário.",
+        "E) Não admite tentativa, por ser crime omissivo puro."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 359-E pune prestar garantia sem contragarantia de valor igual ou superior, e a pena é de detenção de três meses a um ano (B errada). Não exige prejuízo (D errada), e a tentativa é admitida, pois a conduta é fracionável (E errada). A (valor inferior) não atende à lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de ordenação de despesa não autorizada por lei (art. 359-D do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pune quem ordena a despesa e quem a executa, em igual medida.",
+        "B) Pune somente quem ordena a despesa não autorizada por lei, e não quem a realiza.",
+        "C) É crime comum, praticável por qualquer pessoa.",
+        "D) A pena é de detenção de seis meses a dois anos.",
+        "E) Exige a efetiva realização da despesa para se consumar."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 359-D pune somente quem ordena, não quem executa; ao contrário do art. 359-A. É crime próprio (C errada), com pena de reclusão de um a quatro anos (D errada). Consuma-se com a ordenação, mesmo sem realização (E errada), embora parte da doutrina exija a realização para evitar a tentativa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de oferta pública ou colocação de títulos da dívida pública sem lei ou sem registro (art. 359-H do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) A pena é de detenção de seis meses a dois anos.",
+        "B) Pode ser praticado somente quando os títulos são colocados no mercado, sem a ordem prévia de qualquer agente.",
+        "C) Os sujeitos passivos são o ente público lesado e, eventualmente, os terceiros adquirentes dos títulos.",
+        "D) Exige prejuízo efetivo ao erário para se consumar.",
+        "E) Não se aplica a títulos registrados em sistema centralizado de liquidação e custódia."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 359-H tem como sujeitos passivos o ente lesado e, eventualmente, terceiros adquirentes. A pena é de reclusão de um a quatro anos (A errada), e a conduta pode ser ordenar ou autorizar, não só colocar (B errada). O crime é formal, sem prejuízo ao erário (D errada), e a lei visa justamente títulos sem registro (E errada)."
+    }
   ],
   "ofic": [],
   "lei": []

@@ -70,7 +70,11 @@
       ],
       "exemplo": "Matheus, servidor estadual, prevalecendo-se do cargo, falsifica em parte um livro mercantil que lhe foi apresentado. Responde por falsificação de documento público (o livro mercantil é equiparado), modalidade simples, com o aumento de 1/6 do §1º.",
       "juris": [
-        {"t": "STJ, RHC 42.599/SP (5ª Turma, 2014): a OAB não é autarquia nem integra a Administração Indireta; por isso os documentos por ela emitidos são particulares, não se enquadrando no §2º do art. 297.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, RHC 42.599/SP (5ª Turma, 2014): a OAB não é autarquia nem integra a Administração Indireta; por isso os documentos por ela emitidos são particulares, não se enquadrando no §2º do art. 297.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "A banca costuma dizer que testamento particular ou cheque são \"documento particular\". Errado: estão no §2º do art. 297. E o cartão de crédito vai no sentido oposto: é equiparado a documento particular (art. 298, parágrafo único)."
     },
@@ -138,7 +142,11 @@
       ],
       "exemplo": "Lúcio pega um receituário em branco, já carimbado pelo médico, e o preenche atestando que precisa de cinco dias de repouso. Como se apoderou ilicitamente do papel em branco, a falsidade é material, de documento particular (art. 298), e não ideológica.",
       "juris": [
-        {"t": "STJ, RHC 81.451/RJ (6ª Turma, 2017): inserir informação falsa no currículo Lattes é atípico, porque o currículo não é documento digital assinado e, como todo currículo, precisa ser conferido por quem tem interesse.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, RHC 81.451/RJ (6ª Turma, 2017): inserir informação falsa no currículo Lattes é atípico, porque o currículo não é documento digital assinado e, como todo currículo, precisa ser conferido por quem tem interesse.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "A omissão involuntária (por esquecimento) não configura o crime: não há forma culposa e falta o dolo específico. E cuidado com a declaração sujeita a verificação obrigatória: a jurisprudência a considera sem potencialidade lesiva."
     },
@@ -225,9 +233,21 @@
       ],
       "exemplo": "José falsifica um passaporte e o entrega a Pedro, que o usa no aeroporto. José responde pelo art. 297; Pedro, pelo art. 304, com a mesma pena do art. 297.",
       "juris": [
-        {"t": "STJ, HC 228.280/BA (5ª Turma, 2014): quando o próprio falsário usa o documento, o uso é mero exaurimento da falsidade, e a competência é a do local da falsificação (se desconhecido, a do local do uso).", "fonte": "https://scon.stj.jus.br/SCON/", "status": "divergencia"},
-        {"t": "STJ, AgRg no AgRg no AREsp 2.077.019/RJ (5ª Turma, 2024): em sentido contrário, entendeu que o crime-meio (falsidade ideológica) exaure sua potencialidade no crime-fim (uso), respondendo o agente só pelo uso.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "divergencia"},
-        {"t": "STJ, Súmula 546: a competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+        {
+          "t": "STJ, HC 228.280/BA (5ª Turma, 2014): quando o próprio falsário usa o documento, o uso é mero exaurimento da falsidade, e a competência é a do local da falsificação (se desconhecido, a do local do uso).",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "divergencia"
+        },
+        {
+          "t": "STJ, AgRg no AgRg no AREsp 2.077.019/RJ (5ª Turma, 2024): em sentido contrário, entendeu que o crime-meio (falsidade ideológica) exaure sua potencialidade no crime-fim (uso), respondendo o agente só pelo uso.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "divergencia"
+        },
+        {
+          "t": "STJ, Súmula 546: a competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
       ],
       "atencao": "CNH falsa (expedida pelo Detran) apresentada à PRF: Justiça Federal. A mesma CNH apresentada à PM: Justiça Estadual. Quem decide é o órgão que recebeu o documento, não o que supostamente o expediu."
     },
@@ -248,9 +268,21 @@
       ],
       "exemplo": "Alfredo, com cheque em branco do empregador, falsifica a assinatura e compra um bem, enganando o comerciante. O cheque se esgotou naquele golpe: responde só por estelionato.",
       "juris": [
-        {"t": "STJ, Súmula 17: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"},
-        {"t": "STJ, AgRg no AREsp 356.859/PE (5ª Turma, 2014): recibos odontológicos falsos usados só para burlar o Fisco ficam absorvidos pelo crime tributário, aplicando-se a lógica da Súmula 17.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STF, HC 116.979 AgR: se o documento falso conserva potencialidade lesiva além do estelionato, há concurso de crimes (citado no NEXO; confira o inteiro teor se for usar em discursiva).", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "atencao"}
+        {
+          "t": "STJ, Súmula 17: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        },
+        {
+          "t": "STJ, AgRg no AREsp 356.859/PE (5ª Turma, 2014): recibos odontológicos falsos usados só para burlar o Fisco ficam absorvidos pelo crime tributário, aplicando-se a lógica da Súmula 17.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, HC 116.979 AgR: se o documento falso conserva potencialidade lesiva além do estelionato, há concurso de crimes (citado no NEXO; confira o inteiro teor se for usar em discursiva).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "atencao"
+        }
       ],
       "atencao": "Questão que fala em \"princípio da subsidiariedade\" para a absorção do falso pelo crime tributário ou pelo estelionato está errada: é consunção."
     },
@@ -273,110 +305,615 @@
       "exemplo": "Um herdeiro queima o testamento verdadeiro do pai para não ser preterido na partilha: art. 305, com a pena do documento público (o testamento particular é equiparado).",
       "juris": [],
       "atencao": "A pena do art. 305 depende da natureza do documento: destruir documento público é mais grave que destruir particular. Questão que iguala as penas está errada."
+    },
+    {
+      "titulo": "N. Falsidade documental: definições e exemplos",
+      "texto": [
+        "Falsificar documento é fabricá-lo ou alterá-lo (CP, arts. 297 e 298). Falsidade ideológica é inserir declaração falsa em documento verdadeiro (art. 299). Usar documento falso é outra conduta autônoma (art. 304)."
+      ],
+      "itens": [
+        "Falsificação de documento público: alterar carteira de identidade emitida pelo órgão.",
+        "Falsificação de documento particular: alterar recibo de pagamento.",
+        "Falsidade ideológica: declarar em escritura pública um fato que não ocorreu.",
+        "Uso de documento falso: apresentar documento falso em órgão público ou em banco."
+      ],
+      "exemplo": "Quem altera o valor de um cheque e o entrega pratica falsificação de documento; quem o usa depois pratica o art. 304.",
+      "atencao": "Pegadinha: falsidade ideológica exige documento verdadeiro com conteúdo falso. Falsificação exige documento falso."
     }
   ],
   "mnem": [
-    {"sigla": "Forma × conteúdo", "significado": "Material: a forma é falsa. Ideológica: a forma é verdadeira, o conteúdo é falso (macete do NEXO)."},
-    {"sigla": "Particular pesa mais que ideológica", "significado": "Falsificar documento particular (1 a 5) tem pena maior que a falsidade ideológica de documento particular (1 a 3) (macete do NEXO)."},
-    {"sigla": "Quem apresenta, define", "significado": "No uso de documento falso, a competência segue o órgão a quem se apresentou o documento (Súmula 546) (macete do NEXO)."}
+    {
+      "sigla": "Forma × conteúdo",
+      "significado": "Material: a forma é falsa. Ideológica: a forma é verdadeira, o conteúdo é falso (macete do NEXO)."
+    },
+    {
+      "sigla": "Particular pesa mais que ideológica",
+      "significado": "Falsificar documento particular (1 a 5) tem pena maior que a falsidade ideológica de documento particular (1 a 3) (macete do NEXO)."
+    },
+    {
+      "sigla": "Quem apresenta, define",
+      "significado": "No uso de documento falso, a competência segue o órgão a quem se apresentou o documento (Súmula 546) (macete do NEXO)."
+    }
   ],
   "quadros": [
-    {"titulo": "Falsidade material × ideológica", "cor": "azul", "linhas": ["Material (297/298): a [[forma]] é falsa (fabricação ou adulteração).", "Ideológica (299): forma verdadeira, [[conteúdo]] falso.", "Material: dolo genérico.", "Ideológica: dolo específico (prejudicar direito, criar obrigação, alterar a verdade).", "Folha em branco obtida ilicitamente: material.", "Folha em branco recebida em confiança e preenchida abusivamente: ideológica."], "caiEmProva": "A banca descreve o caso e pede o enquadramento: olhe quem escreveu e se o papel foi mexido."},
-    {"titulo": "Penas da falsidade documental", "cor": "vermelho", "linhas": ["296 selo/sinal público: reclusão 2 a 6.", "297 documento público: reclusão [[2 a 6]].", "298 documento particular: reclusão [[1 a 5]].", "299 ideológica: 1 a 5 (público) / 1 a 3 (particular).", "300 firma ou letra: 1 a 5 / 1 a 3.", "301 caput: detenção 2 m a 1 a; §1º: detenção 3 m a 2 a.", "302 atestado médico: detenção 1 m a 1 a.", "305 supressão: 2 a 6 / 1 a 5."], "caiEmProva": "Comparações de pena (particular × ideológica particular) são pegadinha frequente."},
-    {"titulo": "Equiparados a documento público (297, §2º)", "cor": "verde", "linhas": ["Emanado de entidade [[paraestatal]].", "Título ao portador ou transmissível por [[endosso]] (cheque, promissória, duplicata).", "Ações de sociedade comercial.", "Livros [[mercantis]].", "Testamento [[particular]].", "Rol taxativo; documento da OAB fica fora (particular)."], "caiEmProva": "Pergunta clássica: qual destes NÃO se equipara a documento público (resposta típica: cartão de crédito, nota fiscal, atestado médico particular)."},
-    {"titulo": "Cartão × testamento × cheque", "cor": "roxo", "linhas": ["Cartão de crédito ou débito: documento [[particular]] por equiparação (298, p. ú.).", "Testamento particular: documento [[público]] por equiparação.", "Cheque e nota promissória: documento público por equiparação.", "Clonagem de cartão: crime antes de qualquer uso."], "caiEmProva": "Cebraspe costuma inverter a equiparação do cartão e do testamento."},
-    {"titulo": "Aumento de 1/6 para funcionário público", "cor": "laranja", "linhas": ["296, §2º: sim, se se prevalece do cargo.", "297, §1º: sim, se se prevalece do cargo.", "298: [[não há]] aumento.", "299, p. ú.: sim (cargo) e também se for [[registro civil]].", "300, 301, 302: crimes próprios ou específicos, sem esse aumento."], "caiEmProva": "Ser funcionário sem se prevalecer do cargo não aumenta a pena."},
-    {"titulo": "Consumação e tentativa", "cor": "azul", "linhas": ["296, 297, 298: consumam com a falsificação; admitem tentativa.", "299 comissivo: admite tentativa; 299 omitir: [[não admite]].", "297, §4º (omitir): não admite tentativa.", "300: consuma com o reconhecimento.", "302: consuma com a [[entrega]] do atestado.", "304: consuma com a apresentação; prevalece que não admite tentativa."], "caiEmProva": "Todos são formais: dispensam prejuízo efetivo."},
-    {"titulo": "Quem pode ser sujeito ativo", "cor": "verde", "linhas": ["Comuns: 296, 297, 298, 299, 301 §1º, 304, 305.", "Próprio: 300 (função pública de reconhecimento).", "Próprio: 301 caput (funcionário, em razão da função).", "Próprio: 302 (só o [[médico]]).", "Dentista ou psicólogo com atestado falso: 299."], "caiEmProva": "\"Falsidade ideológica é crime próprio\": errado, é comum."},
-    {"titulo": "Uso de documento falso: situações", "cor": "vermelho", "linhas": ["Apresentar por exigência do policial: [[há crime]].", "Falsário que usa o próprio documento: só a falsificação (prevalente).", "Terceiro que usa: art. 304 com a pena da falsificação.", "Competência: órgão a quem foi apresentado (Súm. 546).", "Falsificação grosseira: não há crime (sem imitatio veri)."], "caiEmProva": "Casos de blitz e CNH falsa caem em toda prova policial."},
-    {"titulo": "Absorção do falso", "cor": "roxo", "linhas": ["Falso exaurido no estelionato: só estelionato (Súm. [[17]]).", "Documento ainda apto a enganar: concurso.", "Falso só para sonegar tributo: só o crime tributário.", "Princípio: [[consunção]]."], "caiEmProva": "Trocar consunção por subsidiariedade é a pegadinha preferida."},
-    {"titulo": "Atipicidades reconhecidas", "cor": "laranja", "linhas": ["Currículo Lattes com dado falso: [[atípico]] (STJ).", "Declaração sujeita a conferência obrigatória: sem potencialidade lesiva.", "Xerox sem autenticação: não é documento.", "Brincadeira (animus jocandi): sem dolo específico.", "Omissão involuntária: sem forma culposa."], "caiEmProva": "A banca apresenta a conduta como falsidade ideológica para ver se você reconhece a atipicidade."}
+    {
+      "titulo": "Falsidade material × ideológica",
+      "cor": "azul",
+      "linhas": [
+        "Material (297/298): a [[forma]] é falsa (fabricação ou adulteração).",
+        "Ideológica (299): forma verdadeira, [[conteúdo]] falso.",
+        "Material: dolo genérico.",
+        "Ideológica: dolo específico (prejudicar direito, criar obrigação, alterar a verdade).",
+        "Folha em branco obtida ilicitamente: material.",
+        "Folha em branco recebida em confiança e preenchida abusivamente: ideológica."
+      ],
+      "caiEmProva": "A banca descreve o caso e pede o enquadramento: olhe quem escreveu e se o papel foi mexido."
+    },
+    {
+      "titulo": "Penas da falsidade documental",
+      "cor": "vermelho",
+      "linhas": [
+        "296 selo/sinal público: reclusão 2 a 6.",
+        "297 documento público: reclusão [[2 a 6]].",
+        "298 documento particular: reclusão [[1 a 5]].",
+        "299 ideológica: 1 a 5 (público) / 1 a 3 (particular).",
+        "300 firma ou letra: 1 a 5 / 1 a 3.",
+        "301 caput: detenção 2 m a 1 a; §1º: detenção 3 m a 2 a.",
+        "302 atestado médico: detenção 1 m a 1 a.",
+        "305 supressão: 2 a 6 / 1 a 5."
+      ],
+      "caiEmProva": "Comparações de pena (particular × ideológica particular) são pegadinha frequente."
+    },
+    {
+      "titulo": "Equiparados a documento público (297, §2º)",
+      "cor": "verde",
+      "linhas": [
+        "Emanado de entidade [[paraestatal]].",
+        "Título ao portador ou transmissível por [[endosso]] (cheque, promissória, duplicata).",
+        "Ações de sociedade comercial.",
+        "Livros [[mercantis]].",
+        "Testamento [[particular]].",
+        "Rol taxativo; documento da OAB fica fora (particular)."
+      ],
+      "caiEmProva": "Pergunta clássica: qual destes NÃO se equipara a documento público (resposta típica: cartão de crédito, nota fiscal, atestado médico particular)."
+    },
+    {
+      "titulo": "Cartão × testamento × cheque",
+      "cor": "roxo",
+      "linhas": [
+        "Cartão de crédito ou débito: documento [[particular]] por equiparação (298, p. ú.).",
+        "Testamento particular: documento [[público]] por equiparação.",
+        "Cheque e nota promissória: documento público por equiparação.",
+        "Clonagem de cartão: crime antes de qualquer uso."
+      ],
+      "caiEmProva": "Cebraspe costuma inverter a equiparação do cartão e do testamento."
+    },
+    {
+      "titulo": "Aumento de 1/6 para funcionário público",
+      "cor": "laranja",
+      "linhas": [
+        "296, §2º: sim, se se prevalece do cargo.",
+        "297, §1º: sim, se se prevalece do cargo.",
+        "298: [[não há]] aumento.",
+        "299, p. ú.: sim (cargo) e também se for [[registro civil]].",
+        "300, 301, 302: crimes próprios ou específicos, sem esse aumento."
+      ],
+      "caiEmProva": "Ser funcionário sem se prevalecer do cargo não aumenta a pena."
+    },
+    {
+      "titulo": "Consumação e tentativa",
+      "cor": "azul",
+      "linhas": [
+        "296, 297, 298: consumam com a falsificação; admitem tentativa.",
+        "299 comissivo: admite tentativa; 299 omitir: [[não admite]].",
+        "297, §4º (omitir): não admite tentativa.",
+        "300: consuma com o reconhecimento.",
+        "302: consuma com a [[entrega]] do atestado.",
+        "304: consuma com a apresentação; prevalece que não admite tentativa."
+      ],
+      "caiEmProva": "Todos são formais: dispensam prejuízo efetivo."
+    },
+    {
+      "titulo": "Quem pode ser sujeito ativo",
+      "cor": "verde",
+      "linhas": [
+        "Comuns: 296, 297, 298, 299, 301 §1º, 304, 305.",
+        "Próprio: 300 (função pública de reconhecimento).",
+        "Próprio: 301 caput (funcionário, em razão da função).",
+        "Próprio: 302 (só o [[médico]]).",
+        "Dentista ou psicólogo com atestado falso: 299."
+      ],
+      "caiEmProva": "\"Falsidade ideológica é crime próprio\": errado, é comum."
+    },
+    {
+      "titulo": "Uso de documento falso: situações",
+      "cor": "vermelho",
+      "linhas": [
+        "Apresentar por exigência do policial: [[há crime]].",
+        "Falsário que usa o próprio documento: só a falsificação (prevalente).",
+        "Terceiro que usa: art. 304 com a pena da falsificação.",
+        "Competência: órgão a quem foi apresentado (Súm. 546).",
+        "Falsificação grosseira: não há crime (sem imitatio veri)."
+      ],
+      "caiEmProva": "Casos de blitz e CNH falsa caem em toda prova policial."
+    },
+    {
+      "titulo": "Absorção do falso",
+      "cor": "roxo",
+      "linhas": [
+        "Falso exaurido no estelionato: só estelionato (Súm. [[17]]).",
+        "Documento ainda apto a enganar: concurso.",
+        "Falso só para sonegar tributo: só o crime tributário.",
+        "Princípio: [[consunção]]."
+      ],
+      "caiEmProva": "Trocar consunção por subsidiariedade é a pegadinha preferida."
+    },
+    {
+      "titulo": "Atipicidades reconhecidas",
+      "cor": "laranja",
+      "linhas": [
+        "Currículo Lattes com dado falso: [[atípico]] (STJ).",
+        "Declaração sujeita a conferência obrigatória: sem potencialidade lesiva.",
+        "Xerox sem autenticação: não é documento.",
+        "Brincadeira (animus jocandi): sem dolo específico.",
+        "Omissão involuntária: sem forma culposa."
+      ],
+      "caiEmProva": "A banca apresenta a conduta como falsidade ideológica para ver se você reconhece a atipicidade."
+    }
   ],
   "prova": [
-    {"ponto": "Distinção material × ideológica", "banca": "Ambas", "como": "Casos concretos com folha em branco, formulário preenchido por terceiro ou declaração mentirosa do próprio declarante."},
-    {"ponto": "Rol do art. 297, §2º", "banca": "Ambas", "como": "Pede o que se equipara (ou não) a documento público; cheque, testamento e livros mercantis são públicos; cartão e nota fiscal não."},
-    {"ponto": "Cartão de crédito ou débito", "banca": "Ambas", "como": "Afirma que a clonagem é atípica, documento público ou falsidade ideológica; o certo é falsificação de documento particular."},
-    {"ponto": "CTPS e folha de pagamento", "banca": "Cebraspe", "como": "Diz que é falsidade ideológica; o certo é art. 297, §3º (falsificação de documento público por equiparação)."},
-    {"ponto": "Dolo específico do art. 299", "banca": "Cebraspe", "como": "Afirma que basta inserir declaração diversa, mesmo sem a finalidade do tipo: errado."},
-    {"ponto": "Natureza formal dos crimes de falso", "banca": "Ambas", "como": "Diz que a consumação exige dano efetivo ou apresentação do documento: errado."},
-    {"ponto": "Causas de aumento de 1/6", "banca": "Cebraspe", "como": "Afirma que o funcionário recebe a mesma pena ou que basta ser funcionário sem se valer do cargo."},
-    {"ponto": "Atestado médico falso (302)", "banca": "AOCP", "como": "Troca o sujeito ativo (dentista) ou diz que só há detenção com intuito de lucro."},
-    {"ponto": "Uso de documento falso exigido pela autoridade", "banca": "Cebraspe", "como": "Diz que é atípico porque a apresentação não foi espontânea: errado."},
-    {"ponto": "Falsário que usa o documento", "banca": "Ambas", "como": "Pergunta se há concurso; prevalece que responde só pela falsificação (uso como pós-fato impunível)."},
-    {"ponto": "Súmula 546 (competência)", "banca": "Ambas", "como": "Troca o critério para o órgão expedidor."},
-    {"ponto": "Súmula 17 e consunção", "banca": "Ambas", "como": "Diz que sempre há concurso, ou nomeia o princípio da subsidiariedade."},
-    {"ponto": "Falso reconhecimento de firma (300)", "banca": "Cebraspe", "como": "Pergunta sujeito ativo, sujeito passivo, tentativa e forma culposa (não há)."},
-    {"ponto": "Art. 296, §1º, III", "banca": "AOCP", "como": "Uso indevido de logotipo ou símbolo de órgão público em carro ou empresa privada."},
-    {"ponto": "Supressão de documento (305)", "banca": "AOCP", "como": "Exige documento verdadeiro e indisponível; penas diferentes para público e particular."},
-    {"ponto": "Falsidade grosseira", "banca": "Ambas", "como": "Afasta o falso por falta de imitatio veri (crime impossível)."}
+    {
+      "ponto": "Distinção material × ideológica",
+      "banca": "Ambas",
+      "como": "Casos concretos com folha em branco, formulário preenchido por terceiro ou declaração mentirosa do próprio declarante."
+    },
+    {
+      "ponto": "Rol do art. 297, §2º",
+      "banca": "Ambas",
+      "como": "Pede o que se equipara (ou não) a documento público; cheque, testamento e livros mercantis são públicos; cartão e nota fiscal não."
+    },
+    {
+      "ponto": "Cartão de crédito ou débito",
+      "banca": "Ambas",
+      "como": "Afirma que a clonagem é atípica, documento público ou falsidade ideológica; o certo é falsificação de documento particular."
+    },
+    {
+      "ponto": "CTPS e folha de pagamento",
+      "banca": "Cebraspe",
+      "como": "Diz que é falsidade ideológica; o certo é art. 297, §3º (falsificação de documento público por equiparação)."
+    },
+    {
+      "ponto": "Dolo específico do art. 299",
+      "banca": "Cebraspe",
+      "como": "Afirma que basta inserir declaração diversa, mesmo sem a finalidade do tipo: errado."
+    },
+    {
+      "ponto": "Natureza formal dos crimes de falso",
+      "banca": "Ambas",
+      "como": "Diz que a consumação exige dano efetivo ou apresentação do documento: errado."
+    },
+    {
+      "ponto": "Causas de aumento de 1/6",
+      "banca": "Cebraspe",
+      "como": "Afirma que o funcionário recebe a mesma pena ou que basta ser funcionário sem se valer do cargo."
+    },
+    {
+      "ponto": "Atestado médico falso (302)",
+      "banca": "AOCP",
+      "como": "Troca o sujeito ativo (dentista) ou diz que só há detenção com intuito de lucro."
+    },
+    {
+      "ponto": "Uso de documento falso exigido pela autoridade",
+      "banca": "Cebraspe",
+      "como": "Diz que é atípico porque a apresentação não foi espontânea: errado."
+    },
+    {
+      "ponto": "Falsário que usa o documento",
+      "banca": "Ambas",
+      "como": "Pergunta se há concurso; prevalece que responde só pela falsificação (uso como pós-fato impunível)."
+    },
+    {
+      "ponto": "Súmula 546 (competência)",
+      "banca": "Ambas",
+      "como": "Troca o critério para o órgão expedidor."
+    },
+    {
+      "ponto": "Súmula 17 e consunção",
+      "banca": "Ambas",
+      "como": "Diz que sempre há concurso, ou nomeia o princípio da subsidiariedade."
+    },
+    {
+      "ponto": "Falso reconhecimento de firma (300)",
+      "banca": "Cebraspe",
+      "como": "Pergunta sujeito ativo, sujeito passivo, tentativa e forma culposa (não há)."
+    },
+    {
+      "ponto": "Art. 296, §1º, III",
+      "banca": "AOCP",
+      "como": "Uso indevido de logotipo ou símbolo de órgão público em carro ou empresa privada."
+    },
+    {
+      "ponto": "Supressão de documento (305)",
+      "banca": "AOCP",
+      "como": "Exige documento verdadeiro e indisponível; penas diferentes para público e particular."
+    },
+    {
+      "ponto": "Falsidade grosseira",
+      "banca": "Ambas",
+      "como": "Afasta o falso por falta de imitatio veri (crime impossível)."
+    }
   ],
   "flash": [
-    {"f": "Funcionário da imobiliária altera a renda que a cliente declarou. Material ou ideológica?", "v": "Material: o documento deixou de representar o que a autora escreveu."},
-    {"f": "Cliente declara no formulário renda que não tem. Material ou ideológica?", "v": "Ideológica (art. 299): forma verdadeira, conteúdo falso."},
-    {"f": "Folha assinada em branco, entregue em confiança, preenchida de forma abusiva.", "v": "Falsidade ideológica."},
-    {"f": "Receituário carimbado em branco furtado e preenchido com atestado de repouso.", "v": "Falsidade material de documento particular (art. 298)."},
-    {"f": "Pena do art. 297 × art. 298.", "v": "297: reclusão de 2 a 6 anos e multa. 298: reclusão de 1 a 5 anos e multa."},
-    {"f": "Pena do art. 299 para documento público × particular.", "v": "Público: 1 a 5 anos. Particular: 1 a 3 anos (reclusão e multa)."},
-    {"f": "Equiparam-se a documento público: emanado de ______, título ao portador ou transmissível por ______, ações de sociedade comercial, livros ______ e testamento ______.", "v": "Entidade paraestatal; endosso; mercantis; particular."},
-    {"f": "Falsificar cheque: documento público ou particular?", "v": "Público por equiparação (título transmissível por endosso)."},
-    {"f": "Clonar cartão de débito de banco privado.", "v": "Falsificação de documento particular (art. 298, parágrafo único)."},
-    {"f": "Servidor, prevalecendo-se do cargo, falsifica testamento particular.", "v": "Art. 297 (documento público por equiparação) com aumento de 1/6."},
-    {"f": "Documento emitido pela OAB: público ou particular?", "v": "Particular (STJ, RHC 42.599/SP): a OAB não integra a Administração."},
-    {"f": "Empregador anota salário menor na CTPS.", "v": "Art. 297, §3º, II: falsificação de documento público por equiparação."},
-    {"f": "Art. 297, §4º (omitir dados) admite tentativa?", "v": "Não: é omissivo próprio, unissubsistente."},
-    {"f": "Por brincadeira, declara ter casas em Roma num formulário público.", "v": "Atípico: falta o dolo específico do art. 299 (animus jocandi)."},
-    {"f": "Aumento de 1/6 no art. 299: quais hipóteses?", "v": "Funcionário que se prevalece do cargo ou falsidade em assentamento de registro civil."},
-    {"f": "Condutor sem CNH registra BO de perda de uma habilitação que nunca teve.", "v": "Falsidade ideológica (inseriu declaração falsa em documento público)."},
-    {"f": "Inserir dado falso no currículo Lattes.", "v": "Atípico (STJ): não é documento digital e depende de conferência."},
-    {"f": "Declaração falsa de pobreza para justiça gratuita.", "v": "Não configura falsidade ideológica: a declaração é sujeita a comprovação."},
-    {"f": "Tabelião reconhece como verdadeira assinatura que sabe ser falsa.", "v": "Art. 300 (falso reconhecimento de firma); crime próprio, formal, admite tentativa."},
-    {"f": "Perito judicial atesta que a assinatura é do réu, sabendo que não é.", "v": "Falsa perícia (art. 342), não art. 300."},
-    {"f": "Fabricar sinal público de tabelião para simular reconhecimento de firma.", "v": "Art. 296, II."},
-    {"f": "Empresa privada usa o logotipo da Polícia Federal nos carros.", "v": "Art. 296, §1º, III."},
-    {"f": "Art. 301 caput × §1º: sujeito ativo e pena.", "v": "Caput: funcionário (próprio), detenção 2 m a 1 a. §1º: qualquer pessoa, detenção 3 m a 2 a."},
-    {"f": "Dentista emite atestado falso de doença.", "v": "Art. 299 (o art. 302 é exclusivo do médico)."},
-    {"f": "Médico redige atestado falso, mas desiste e não entrega.", "v": "Não há consumação do art. 302: consuma-se com a entrega."},
-    {"f": "Paciente usa o atestado falso para abonar faltas.", "v": "Uso de documento falso (art. 304); o médico responde pelo art. 302."},
-    {"f": "Selo filatélico reproduzido com a anotação \"reprodução\" visível no verso.", "v": "Fato atípico (ressalva do art. 303)."},
-    {"f": "Pena do uso de documento falso.", "v": "A mesma cominada à falsificação ou alteração do documento usado."},
-    {"f": "Motorista mostra CNH falsa porque o PM exigiu.", "v": "Uso de documento falso: a apresentação a pedido da autoridade não afasta o crime."},
-    {"f": "CNH falsa apresentada à PRF. Justiça competente?", "v": "Federal (Súmula 546: órgão a quem foi apresentado)."},
-    {"f": "Quem falsifica e depois usa o mesmo documento responde por quê?", "v": "Prevalece: só pela falsificação (uso = pós-fato impunível). Há julgado de 2024 do STJ em sentido contrário."},
-    {"f": "RG falso usado para abrir uma conta e descartado depois.", "v": "Só estelionato (Súmula 17)."},
-    {"f": "Recibos médicos falsos usados apenas para aumentar a restituição do IR.", "v": "Só o crime tributário (consunção)."},
-    {"f": "Esconder a CNH falsificada do irmão.", "v": "Não é art. 305: o documento ocultado precisa ser verdadeiro."},
-    {"f": "Rasgar a própria carteira de sócio do clube.", "v": "Atípico: o agente podia dispor do documento."},
-    {"f": "Penas do art. 305.", "v": "Reclusão de 2 a 6 (público) ou 1 a 5 (particular), e multa."}
+    {
+      "f": "Funcionário da imobiliária altera a renda que a cliente declarou. Material ou ideológica?",
+      "v": "Material: o documento deixou de representar o que a autora escreveu."
+    },
+    {
+      "f": "Cliente declara no formulário renda que não tem. Material ou ideológica?",
+      "v": "Ideológica (art. 299): forma verdadeira, conteúdo falso."
+    },
+    {
+      "f": "Folha assinada em branco, entregue em confiança, preenchida de forma abusiva.",
+      "v": "Falsidade ideológica."
+    },
+    {
+      "f": "Receituário carimbado em branco furtado e preenchido com atestado de repouso.",
+      "v": "Falsidade material de documento particular (art. 298)."
+    },
+    {
+      "f": "Pena do art. 297 × art. 298.",
+      "v": "297: reclusão de 2 a 6 anos e multa. 298: reclusão de 1 a 5 anos e multa."
+    },
+    {
+      "f": "Pena do art. 299 para documento público × particular.",
+      "v": "Público: 1 a 5 anos. Particular: 1 a 3 anos (reclusão e multa)."
+    },
+    {
+      "f": "Equiparam-se a documento público: emanado de ______, título ao portador ou transmissível por ______, ações de sociedade comercial, livros ______ e testamento ______.",
+      "v": "Entidade paraestatal; endosso; mercantis; particular."
+    },
+    {
+      "f": "Falsificar cheque: documento público ou particular?",
+      "v": "Público por equiparação (título transmissível por endosso)."
+    },
+    {
+      "f": "Clonar cartão de débito de banco privado.",
+      "v": "Falsificação de documento particular (art. 298, parágrafo único)."
+    },
+    {
+      "f": "Servidor, prevalecendo-se do cargo, falsifica testamento particular.",
+      "v": "Art. 297 (documento público por equiparação) com aumento de 1/6."
+    },
+    {
+      "f": "Documento emitido pela OAB: público ou particular?",
+      "v": "Particular (STJ, RHC 42.599/SP): a OAB não integra a Administração."
+    },
+    {
+      "f": "Empregador anota salário menor na CTPS.",
+      "v": "Art. 297, §3º, II: falsificação de documento público por equiparação."
+    },
+    {
+      "f": "Art. 297, §4º (omitir dados) admite tentativa?",
+      "v": "Não: é omissivo próprio, unissubsistente."
+    },
+    {
+      "f": "Por brincadeira, declara ter casas em Roma num formulário público.",
+      "v": "Atípico: falta o dolo específico do art. 299 (animus jocandi)."
+    },
+    {
+      "f": "Aumento de 1/6 no art. 299: quais hipóteses?",
+      "v": "Funcionário que se prevalece do cargo ou falsidade em assentamento de registro civil."
+    },
+    {
+      "f": "Condutor sem CNH registra BO de perda de uma habilitação que nunca teve.",
+      "v": "Falsidade ideológica (inseriu declaração falsa em documento público)."
+    },
+    {
+      "f": "Inserir dado falso no currículo Lattes.",
+      "v": "Atípico (STJ): não é documento digital e depende de conferência."
+    },
+    {
+      "f": "Declaração falsa de pobreza para justiça gratuita.",
+      "v": "Não configura falsidade ideológica: a declaração é sujeita a comprovação."
+    },
+    {
+      "f": "Tabelião reconhece como verdadeira assinatura que sabe ser falsa.",
+      "v": "Art. 300 (falso reconhecimento de firma); crime próprio, formal, admite tentativa."
+    },
+    {
+      "f": "Perito judicial atesta que a assinatura é do réu, sabendo que não é.",
+      "v": "Falsa perícia (art. 342), não art. 300."
+    },
+    {
+      "f": "Fabricar sinal público de tabelião para simular reconhecimento de firma.",
+      "v": "Art. 296, II."
+    },
+    {
+      "f": "Empresa privada usa o logotipo da Polícia Federal nos carros.",
+      "v": "Art. 296, §1º, III."
+    },
+    {
+      "f": "Art. 301 caput × §1º: sujeito ativo e pena.",
+      "v": "Caput: funcionário (próprio), detenção 2 m a 1 a. §1º: qualquer pessoa, detenção 3 m a 2 a."
+    },
+    {
+      "f": "Dentista emite atestado falso de doença.",
+      "v": "Art. 299 (o art. 302 é exclusivo do médico)."
+    },
+    {
+      "f": "Médico redige atestado falso, mas desiste e não entrega.",
+      "v": "Não há consumação do art. 302: consuma-se com a entrega."
+    },
+    {
+      "f": "Paciente usa o atestado falso para abonar faltas.",
+      "v": "Uso de documento falso (art. 304); o médico responde pelo art. 302."
+    },
+    {
+      "f": "Selo filatélico reproduzido com a anotação \"reprodução\" visível no verso.",
+      "v": "Fato atípico (ressalva do art. 303)."
+    },
+    {
+      "f": "Pena do uso de documento falso.",
+      "v": "A mesma cominada à falsificação ou alteração do documento usado."
+    },
+    {
+      "f": "Motorista mostra CNH falsa porque o PM exigiu.",
+      "v": "Uso de documento falso: a apresentação a pedido da autoridade não afasta o crime."
+    },
+    {
+      "f": "CNH falsa apresentada à PRF. Justiça competente?",
+      "v": "Federal (Súmula 546: órgão a quem foi apresentado)."
+    },
+    {
+      "f": "Quem falsifica e depois usa o mesmo documento responde por quê?",
+      "v": "Prevalece: só pela falsificação (uso = pós-fato impunível). Há julgado de 2024 do STJ em sentido contrário."
+    },
+    {
+      "f": "RG falso usado para abrir uma conta e descartado depois.",
+      "v": "Só estelionato (Súmula 17)."
+    },
+    {
+      "f": "Recibos médicos falsos usados apenas para aumentar a restituição do IR.",
+      "v": "Só o crime tributário (consunção)."
+    },
+    {
+      "f": "Esconder a CNH falsificada do irmão.",
+      "v": "Não é art. 305: o documento ocultado precisa ser verdadeiro."
+    },
+    {
+      "f": "Rasgar a própria carteira de sócio do clube.",
+      "v": "Atípico: o agente podia dispor do documento."
+    },
+    {
+      "f": "Penas do art. 305.",
+      "v": "Reclusão de 2 a 6 (público) ou 1 a 5 (particular), e multa."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Ana, gerente de uma loja, recebeu de uma cliente uma folha assinada em branco, para que ali fosse redigida uma autorização de débito de R$ 300,00. Ana, porém, preencheu o documento com autorização de débito de R$ 3.000,00. Nessa situação, Ana cometeu falsidade ideológica.", "alternativas": [], "gabarito": "C", "comentario": "A folha foi entregue em confiança a Ana, que tinha legitimidade para preenchê-la e o fez de forma abusiva. A forma é verdadeira e o conteúdo é falso: falsidade ideológica (art. 299). Se Ana tivesse se apoderado ilicitamente da folha, a falsidade seria material."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A falsificação de cheque configura o crime de falsificação de documento particular, pois o cheque é emitido por pessoa física ou jurídica de direito privado.", "alternativas": [], "gabarito": "E", "comentario": "O cheque é título transmissível por endosso e, por isso, equipara-se a documento público para efeitos penais (art. 297, §2º). Quem emite o título não importa; vale a equiparação legal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Policial militar, durante fiscalização de trânsito, exigiu de Rui a carteira de habilitação. Rui apresentou CNH falsificada por terceiro, sabendo da falsidade. Rui praticou uso de documento falso, ainda que a apresentação tenha decorrido de exigência policial.", "alternativas": [], "gabarito": "C", "comentario": "O art. 304 se consuma com a apresentação do documento falso, espontânea ou não. A exigência da autoridade não afasta o dolo nem a tipicidade. A competência será da Justiça Estadual, porque o documento foi apresentado à PM (Súmula 546)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a Súmula 546 do STJ, a competência para julgar o uso de CNH falsa é sempre da justiça estadual, porque a CNH é expedida pelo departamento estadual de trânsito.", "alternativas": [], "gabarito": "E", "comentario": "A Súmula 546 manda observar o órgão ao qual o documento foi apresentado, não o órgão expedidor. CNH falsa apresentada à Polícia Rodoviária Federal atrai a Justiça Federal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O empregador que, para reduzir encargos, registra na carteira de trabalho do empregado remuneração inferior à efetivamente paga comete o crime de falsificação de documento público, por expressa equiparação legal.", "alternativas": [], "gabarito": "C", "comentario": "O art. 297, §3º, II pune a inserção de declaração falsa ou diversa na CTPS com a pena da falsificação de documento público. Embora a natureza seja ideológica, prevalece a norma específica."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a configuração da falsidade ideológica, é suficiente que o agente insira declaração falsa em documento público, independentemente de qualquer finalidade específica.", "alternativas": [], "gabarito": "E", "comentario": "O art. 299 exige dolo específico: o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. Sem essa finalidade, como numa brincadeira, não há crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um fisioterapeuta que, no exercício da profissão, fornece atestado falso a paciente comete o crime de falsidade de atestado médico.", "alternativas": [], "gabarito": "E", "comentario": "O art. 302 é crime próprio do médico. Outros profissionais de saúde que emitem atestado falso respondem por falsidade ideológica (art. 299), em respeito à legalidade estrita."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Joaquim falsificou uma certidão de nascimento e, dias depois, utilizou-a para obter benefício. Segundo a corrente prevalente, Joaquim responde apenas pela falsificação, sendo o uso pós-fato impunível.", "alternativas": [], "gabarito": "C", "comentario": "A doutrina majoritária e a jurisprudência clássica do STJ consideram o uso pelo próprio falsário mero exaurimento da falsificação. Atenção: há julgado da 5ª Turma de 2024 em sentido contrário, mas não é a corrente consolidada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A falsificação de documento público é crime material, que só se consuma quando o documento falsificado é efetivamente utilizado e causa prejuízo a alguém.", "alternativas": [], "gabarito": "E", "comentario": "O art. 297 é crime formal: consuma-se com a falsificação ou alteração, sem necessidade de uso ou de prejuízo. Admite tentativa por ser plurissubsistente."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem, para obter vantagem própria, oculta documento público verdadeiro de que não podia dispor comete o crime de supressão de documento, cuja pena é maior do que a prevista para a mesma conduta com documento particular.", "alternativas": [], "gabarito": "C", "comentario": "O art. 305 abrange destruir, suprimir ou ocultar. Para documento público a pena é de 2 a 6 anos; para particular, de 1 a 5 anos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de falso reconhecimento de firma ou letra é crime próprio, mas admite participação de particular que conheça a condição funcional do autor.", "alternativas": [], "gabarito": "C", "comentario": "O art. 300 exige que o reconhecimento ocorra no exercício de função pública. Pelo art. 30 do CP, a condição pessoal elementar comunica-se ao particular que dela tem ciência, permitindo coautoria e participação."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Golpista que usa carteira de identidade falsa para abrir conta bancária e obter empréstimo, mantendo o documento consigo para utilizá-lo em outros golpes, responde apenas por estelionato, nos termos da Súmula 17 do STJ.", "alternativas": [], "gabarito": "E", "comentario": "A Súmula 17 só se aplica quando o falso se exaure no estelionato, sem mais potencialidade lesiva. Se o documento continua apto a enganar, há concurso de crimes."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A conduta do servidor que atesta falsamente, em razão da função, que um candidato não possui antecedentes criminais, para que ele possa tomar posse em cargo público, configura certidão ou atestado ideologicamente falso.", "alternativas": [], "gabarito": "C", "comentario": "O art. 301, caput, pune o funcionário que atesta ou certifica falsamente, em razão da função, fato que habilite alguém a obter cargo público. Pena de detenção de 2 meses a 1 ano, com multa se houver fim de lucro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A fotocópia sem autenticação de documento público pode ser objeto material do crime de falsificação de documento público, pois reproduz fielmente o original.", "alternativas": [], "gabarito": "E", "comentario": "A cópia não autenticada não tem força probante e, por isso, não é documento para fins penais. Só a cópia autenticada tem o valor do original (art. 232, parágrafo único, do CPP)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que apresenta documento que NÃO se equipara a documento público para fins penais.", "alternativas": ["A) Testamento particular.", "B) Nota promissória.", "C) Cartão de crédito.", "D) Livro mercantil facultativo.", "E) Ações de sociedade comercial."], "gabarito": "C", "comentario": "O cartão de crédito ou débito é equiparado a documento particular (art. 298, parágrafo único). Testamento particular, título transmissível por endosso (nota promissória), livros mercantis (obrigatórios ou facultativos) e ações de sociedade comercial estão no rol do art. 297, §2º."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a falsidade ideológica (art. 299 do CP), assinale a alternativa correta.", "alternativas": ["A) É crime próprio de funcionário público.", "B) Exige, para a consumação, a apresentação do documento a terceiro.", "C) Tem a pena aumentada de um sexto se a falsificação ou alteração é de assentamento de registro civil.", "D) Admite tentativa em todas as suas modalidades.", "E) Tem a mesma pena, seja o documento público ou particular."], "gabarito": "C", "comentario": "O parágrafo único do art. 299 prevê o aumento de 1/6 para o funcionário que se prevalece do cargo e para a falsidade em registro civil. A: é crime comum. B: é formal. D: a modalidade omitir não admite tentativa. E: as penas são 1 a 5 (público) e 1 a 3 (particular)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Carlos, médico de clínica particular, emitiu atestado falso de doença para que um paciente faltasse ao trabalho, cobrando por isso R$ 500,00. O paciente apresentou o atestado à empresa. É correto afirmar que",
-     "alternativas": ["A) Carlos responde por falsidade ideológica e o paciente por falsa identidade.", "B) Carlos responde pelo art. 302, com detenção e multa; o paciente, por uso de documento falso.", "C) Carlos só responde por crime porque teve intuito de lucro.", "D) Carlos e o paciente respondem ambos pelo art. 302.", "E) o paciente não comete crime, pois não falsificou o atestado."], "gabarito": "B", "comentario": "O médico que dá atestado falso no exercício da profissão comete o art. 302 (detenção de 1 mês a 1 ano); como houve fim de lucro, aplica-se também multa. Quem usa o atestado falso responde pelo art. 304. C: a detenção existe com ou sem lucro. A, D e E erram o enquadramento."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Pedro, funcionário de um cartório, percebeu que José, seu irmão, havia escondido no quintal uma CNH falsificada. Revoltado, Pedro destruiu o documento. Quanto à conduta de Pedro, é correto afirmar que",
-     "alternativas": ["A) cometeu supressão de documento público.", "B) cometeu supressão de documento particular.", "C) não cometeu o crime de supressão de documento, que exige documento verdadeiro.", "D) cometeu favorecimento real.", "E) cometeu falsificação de documento público na forma omissiva."], "gabarito": "C", "comentario": "O art. 305 tem como objeto documento público ou particular verdadeiro, de que o agente não podia dispor. Destruir documento falso não configura o crime. As demais alternativas não descrevem a conduta."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Lívia, sem ser médica, adultera certidão verdadeira expedida por órgão público, aumentando o tempo de serviço nela indicado, para comprovar requisito e tomar posse em cargo público. Lívia cometeu",
-     "alternativas": ["A) certidão ou atestado ideologicamente falso (art. 301, caput).", "B) falsidade material de atestado ou certidão (art. 301, §1º).", "C) falsidade de atestado médico (art. 302).", "D) falsidade ideológica (art. 299).", "E) supressão de documento (art. 305)."], "gabarito": "B", "comentario": "Alterar o teor de certidão verdadeira para provar fato que habilite alguém a cargo público é o art. 301, §1º, crime comum com detenção de 3 meses a 2 anos. O caput é crime próprio do funcionário que atesta falsamente; o art. 302 é do médico; o art. 299 cede à norma específica."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao uso de documento falso (art. 304 do CP), assinale a alternativa correta.",
-     "alternativas": ["A) A pena é fixa, independentemente do documento utilizado.", "B) Só se configura se o documento for materialmente falso.", "C) A competência é definida pelo órgão expedidor do documento.", "D) A pena é a cominada à falsificação ou alteração do documento utilizado.", "E) É crime material, exigindo prejuízo à vítima."], "gabarito": "D", "comentario": "O art. 304 é tipo remetido: a pena é a da falsificação correspondente. A está errada pelo mesmo motivo. B: também abrange documento ideologicamente falso. C: vale o órgão a quem foi apresentado (Súmula 546). E: é crime formal."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Roberto, empresário, mandou colar nos veículos da sua empresa de vigilância adesivos com o brasão e a sigla da Polícia Civil, para passar maior credibilidade aos clientes. A conduta configura, em tese,",
-     "alternativas": ["A) falsidade ideológica.", "B) usurpação de função pública, apenas.", "C) falsificação do selo ou sinal público, na forma do art. 296, §1º, III.", "D) fato atípico, por ausência de documento.", "E) uso de documento falso."], "gabarito": "C", "comentario": "O art. 296, §1º, III pune quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou símbolos de órgãos da Administração Pública. Não há documento envolvido, o que afasta 299 e 304, e a usurpação exige exercício de função."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Marcos falsificou recibos de despesas odontológicas e os utilizou exclusivamente para reduzir o imposto de renda devido, sem outra potencialidade lesiva. Segundo o STJ,",
-     "alternativas": ["A) há concurso material entre falsificação de documento particular e crime tributário.", "B) responde apenas pelo crime tributário, em razão da consunção.", "C) responde apenas pelo falso, por ter pena maior.", "D) responde apenas pelo crime tributário, em razão da subsidiariedade.", "E) o fato é atípico, pois recibos não são documentos."], "gabarito": "B", "comentario": "O STJ aplica a lógica da Súmula 17: o falso usado só para sonegar tributo é absorvido pelo crime tributário (AgRg no AREsp 356.859/PE). O princípio é a consunção, e não a subsidiariedade (D). A pena maior do falso não impede a absorção (C)."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Ana, gerente de uma loja, recebeu de uma cliente uma folha assinada em branco, para que ali fosse redigida uma autorização de débito de R$ 300,00. Ana, porém, preencheu o documento com autorização de débito de R$ 3.000,00. Nessa situação, Ana cometeu falsidade ideológica.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A folha foi entregue em confiança a Ana, que tinha legitimidade para preenchê-la e o fez de forma abusiva. A forma é verdadeira e o conteúdo é falso: falsidade ideológica (art. 299). Se Ana tivesse se apoderado ilicitamente da folha, a falsidade seria material."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A falsificação de cheque configura o crime de falsificação de documento particular, pois o cheque é emitido por pessoa física ou jurídica de direito privado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O cheque é título transmissível por endosso e, por isso, equipara-se a documento público para efeitos penais (art. 297, §2º). Quem emite o título não importa; vale a equiparação legal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Policial militar, durante fiscalização de trânsito, exigiu de Rui a carteira de habilitação. Rui apresentou CNH falsificada por terceiro, sabendo da falsidade. Rui praticou uso de documento falso, ainda que a apresentação tenha decorrido de exigência policial.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 304 se consuma com a apresentação do documento falso, espontânea ou não. A exigência da autoridade não afasta o dolo nem a tipicidade. A competência será da Justiça Estadual, porque o documento foi apresentado à PM (Súmula 546)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo a Súmula 546 do STJ, a competência para julgar o uso de CNH falsa é sempre da justiça estadual, porque a CNH é expedida pelo departamento estadual de trânsito.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 546 manda observar o órgão ao qual o documento foi apresentado, não o órgão expedidor. CNH falsa apresentada à Polícia Rodoviária Federal atrai a Justiça Federal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O empregador que, para reduzir encargos, registra na carteira de trabalho do empregado remuneração inferior à efetivamente paga comete o crime de falsificação de documento público, por expressa equiparação legal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 297, §3º, II pune a inserção de declaração falsa ou diversa na CTPS com a pena da falsificação de documento público. Embora a natureza seja ideológica, prevalece a norma específica."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a configuração da falsidade ideológica, é suficiente que o agente insira declaração falsa em documento público, independentemente de qualquer finalidade específica.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 299 exige dolo específico: o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante. Sem essa finalidade, como numa brincadeira, não há crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um fisioterapeuta que, no exercício da profissão, fornece atestado falso a paciente comete o crime de falsidade de atestado médico.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 302 é crime próprio do médico. Outros profissionais de saúde que emitem atestado falso respondem por falsidade ideológica (art. 299), em respeito à legalidade estrita."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Joaquim falsificou uma certidão de nascimento e, dias depois, utilizou-a para obter benefício. Segundo a corrente prevalente, Joaquim responde apenas pela falsificação, sendo o uso pós-fato impunível.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A doutrina majoritária e a jurisprudência clássica do STJ consideram o uso pelo próprio falsário mero exaurimento da falsificação. Atenção: há julgado da 5ª Turma de 2024 em sentido contrário, mas não é a corrente consolidada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A falsificação de documento público é crime material, que só se consuma quando o documento falsificado é efetivamente utilizado e causa prejuízo a alguém.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 297 é crime formal: consuma-se com a falsificação ou alteração, sem necessidade de uso ou de prejuízo. Admite tentativa por ser plurissubsistente."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem, para obter vantagem própria, oculta documento público verdadeiro de que não podia dispor comete o crime de supressão de documento, cuja pena é maior do que a prevista para a mesma conduta com documento particular.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 305 abrange destruir, suprimir ou ocultar. Para documento público a pena é de 2 a 6 anos; para particular, de 1 a 5 anos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de falso reconhecimento de firma ou letra é crime próprio, mas admite participação de particular que conheça a condição funcional do autor.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 300 exige que o reconhecimento ocorra no exercício de função pública. Pelo art. 30 do CP, a condição pessoal elementar comunica-se ao particular que dela tem ciência, permitindo coautoria e participação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Golpista que usa carteira de identidade falsa para abrir conta bancária e obter empréstimo, mantendo o documento consigo para utilizá-lo em outros golpes, responde apenas por estelionato, nos termos da Súmula 17 do STJ.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Súmula 17 só se aplica quando o falso se exaure no estelionato, sem mais potencialidade lesiva. Se o documento continua apto a enganar, há concurso de crimes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A conduta do servidor que atesta falsamente, em razão da função, que um candidato não possui antecedentes criminais, para que ele possa tomar posse em cargo público, configura certidão ou atestado ideologicamente falso.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 301, caput, pune o funcionário que atesta ou certifica falsamente, em razão da função, fato que habilite alguém a obter cargo público. Pena de detenção de 2 meses a 1 ano, com multa se houver fim de lucro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A fotocópia sem autenticação de documento público pode ser objeto material do crime de falsificação de documento público, pois reproduz fielmente o original.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A cópia não autenticada não tem força probante e, por isso, não é documento para fins penais. Só a cópia autenticada tem o valor do original (art. 232, parágrafo único, do CPP)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que apresenta documento que NÃO se equipara a documento público para fins penais.",
+      "alternativas": [
+        "A) Testamento particular.",
+        "B) Nota promissória.",
+        "C) Cartão de crédito.",
+        "D) Livro mercantil facultativo.",
+        "E) Ações de sociedade comercial."
+      ],
+      "gabarito": "C",
+      "comentario": "O cartão de crédito ou débito é equiparado a documento particular (art. 298, parágrafo único). Testamento particular, título transmissível por endosso (nota promissória), livros mercantis (obrigatórios ou facultativos) e ações de sociedade comercial estão no rol do art. 297, §2º."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a falsidade ideológica (art. 299 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) É crime próprio de funcionário público.",
+        "B) Exige, para a consumação, a apresentação do documento a terceiro.",
+        "C) Tem a pena aumentada de um sexto se a falsificação ou alteração é de assentamento de registro civil.",
+        "D) Admite tentativa em todas as suas modalidades.",
+        "E) Tem a mesma pena, seja o documento público ou particular."
+      ],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 299 prevê o aumento de 1/6 para o funcionário que se prevalece do cargo e para a falsidade em registro civil. A: é crime comum. B: é formal. D: a modalidade omitir não admite tentativa. E: as penas são 1 a 5 (público) e 1 a 3 (particular)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Carlos, médico de clínica particular, emitiu atestado falso de doença para que um paciente faltasse ao trabalho, cobrando por isso R$ 500,00. O paciente apresentou o atestado à empresa. É correto afirmar que",
+      "alternativas": [
+        "A) Carlos responde por falsidade ideológica e o paciente por falsa identidade.",
+        "B) Carlos responde pelo art. 302, com detenção e multa; o paciente, por uso de documento falso.",
+        "C) Carlos só responde por crime porque teve intuito de lucro.",
+        "D) Carlos e o paciente respondem ambos pelo art. 302.",
+        "E) o paciente não comete crime, pois não falsificou o atestado."
+      ],
+      "gabarito": "B",
+      "comentario": "O médico que dá atestado falso no exercício da profissão comete o art. 302 (detenção de 1 mês a 1 ano); como houve fim de lucro, aplica-se também multa. Quem usa o atestado falso responde pelo art. 304. C: a detenção existe com ou sem lucro. A, D e E erram o enquadramento."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Pedro, funcionário de um cartório, percebeu que José, seu irmão, havia escondido no quintal uma CNH falsificada. Revoltado, Pedro destruiu o documento. Quanto à conduta de Pedro, é correto afirmar que",
+      "alternativas": [
+        "A) cometeu supressão de documento público.",
+        "B) cometeu supressão de documento particular.",
+        "C) não cometeu o crime de supressão de documento, que exige documento verdadeiro.",
+        "D) cometeu favorecimento real.",
+        "E) cometeu falsificação de documento público na forma omissiva."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 305 tem como objeto documento público ou particular verdadeiro, de que o agente não podia dispor. Destruir documento falso não configura o crime. As demais alternativas não descrevem a conduta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Lívia, sem ser médica, adultera certidão verdadeira expedida por órgão público, aumentando o tempo de serviço nela indicado, para comprovar requisito e tomar posse em cargo público. Lívia cometeu",
+      "alternativas": [
+        "A) certidão ou atestado ideologicamente falso (art. 301, caput).",
+        "B) falsidade material de atestado ou certidão (art. 301, §1º).",
+        "C) falsidade de atestado médico (art. 302).",
+        "D) falsidade ideológica (art. 299).",
+        "E) supressão de documento (art. 305)."
+      ],
+      "gabarito": "B",
+      "comentario": "Alterar o teor de certidão verdadeira para provar fato que habilite alguém a cargo público é o art. 301, §1º, crime comum com detenção de 3 meses a 2 anos. O caput é crime próprio do funcionário que atesta falsamente; o art. 302 é do médico; o art. 299 cede à norma específica."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao uso de documento falso (art. 304 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) A pena é fixa, independentemente do documento utilizado.",
+        "B) Só se configura se o documento for materialmente falso.",
+        "C) A competência é definida pelo órgão expedidor do documento.",
+        "D) A pena é a cominada à falsificação ou alteração do documento utilizado.",
+        "E) É crime material, exigindo prejuízo à vítima."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 304 é tipo remetido: a pena é a da falsificação correspondente. A está errada pelo mesmo motivo. B: também abrange documento ideologicamente falso. C: vale o órgão a quem foi apresentado (Súmula 546). E: é crime formal."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Roberto, empresário, mandou colar nos veículos da sua empresa de vigilância adesivos com o brasão e a sigla da Polícia Civil, para passar maior credibilidade aos clientes. A conduta configura, em tese,",
+      "alternativas": [
+        "A) falsidade ideológica.",
+        "B) usurpação de função pública, apenas.",
+        "C) falsificação do selo ou sinal público, na forma do art. 296, §1º, III.",
+        "D) fato atípico, por ausência de documento.",
+        "E) uso de documento falso."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 296, §1º, III pune quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou símbolos de órgãos da Administração Pública. Não há documento envolvido, o que afasta 299 e 304, e a usurpação exige exercício de função."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Marcos falsificou recibos de despesas odontológicas e os utilizou exclusivamente para reduzir o imposto de renda devido, sem outra potencialidade lesiva. Segundo o STJ,",
+      "alternativas": [
+        "A) há concurso material entre falsificação de documento particular e crime tributário.",
+        "B) responde apenas pelo crime tributário, em razão da consunção.",
+        "C) responde apenas pelo falso, por ter pena maior.",
+        "D) responde apenas pelo crime tributário, em razão da subsidiariedade.",
+        "E) o fato é atípico, pois recibos não são documentos."
+      ],
+      "gabarito": "B",
+      "comentario": "O STJ aplica a lógica da Súmula 17: o falso usado só para sonegar tributo é absorvido pelo crime tributário (AgRg no AREsp 356.859/PE). O princípio é a consunção, e não a subsidiariedade (D). A pena maior do falso não impede a absorção (C)."
+    }
   ],
   "ofic": [],
   "lei": []

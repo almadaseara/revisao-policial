@@ -160,6 +160,19 @@
       "exemplo": "Um servidor de comissão de licitação abre antecipadamente as propostas sigilosas e avisa um concorrente. Hoje o fato é julgado pelo art. 337-J, e não pelo art. 326.",
       "juris": [],
       "atencao": "Se a questão cobra a pena de 3 meses a 1 ano como pena atual, a alternativa está errada. Confira sempre se o dispositivo ainda está em vigor."
+    },
+    {
+      "titulo": "N. Prevaricação, condescendência criminosa e advocacia administrativa: exemplos",
+      "texto": [
+        "Prevaricação é retardar ou deixar de praticar ato de ofício, ou praticá-lo contra disposição legal, para satisfazer interesse pessoal (CP, art. 319). Condescendência criminosa é deixar de responsabilizar subordinado (art. 320). Advocacia administrativa é patrocinar interesse privado perante a administração (art. 321)."
+      ],
+      "itens": [
+        "Prevaricação: delegado que deixa de instaurar inquérito contra amigo, para satisfazer interesse pessoal.",
+        "Condescendência criminosa: chefe que não pune subordinado que faltou ao serviço, por omissão.",
+        "Advocacia administrativa: servidor que defende interesse de empresa perante seu próprio órgão."
+      ],
+      "exemplo": "Delegado que deixa de instaurar inquérito contra amigo, em troca de favor pessoal, pratica prevaricação.",
+      "atencao": "Pegadinha: prevaricação exige o interesse pessoal (sentimento ou vantagem). Sem ele, o fato pode ser outro crime ou nenhum."
     }
   ],
   "mnem": [],
@@ -334,69 +347,412 @@
     }
   ],
   "flash": [
-    {"f": "Servidor deixa de punir colega de mesmo nível por vingança. Qual crime?", "v": "Não é condescendência (exige hierarquia superior). Se o motivo é sentimento pessoal, é prevaricação, art. 319."},
-    {"f": "Qual é o motivo do crime de prevaricação (art. 319)?", "v": "Satisfazer interesse ou sentimento pessoal."},
-    {"f": "Qual é o motivo da condescendência criminosa (art. 320)?", "v": "Indulgência, isto é, tolerância com a falta do subordinado."},
-    {"f": "Servidor atende pedido de amigo e atrasa um ato, sem receber nada. Qual crime?", "v": "Corrupção passiva privilegiada, art. 317, § 2º (detenção de 3 meses a 1 ano ou multa)."},
-    {"f": "Pena da prevaricação (art. 319)?", "v": "Detenção de três meses a um ano, e multa."},
-    {"f": "Pena da condescendência criminosa (art. 320)?", "v": "Detenção de quinze dias a um mês, ou multa."},
-    {"f": "Prevaricação imprópria (art. 319-A) exige dolo específico?", "v": "Não. Basta o dolo genérico."},
-    {"f": "Admite tentativa a prevaricação imprópria (art. 319-A)?", "v": "Não. A doutrina afirma que o tipo é omissão pura, sem fracionamento."},
-    {"f": "Qual é o sujeito ativo do art. 319-A?", "v": "Diretor de penitenciária ou agente público que deixa de vedar o acesso do preso a aparelho de comunicação."},
-    {"f": "Condescendência criminosa admite tentativa?", "v": "Não. É crime omissivo puro."},
-    {"f": "Advocacia administrativa com interesse legítimo: pena?", "v": "Detenção de um a três meses, ou multa."},
-    {"f": "Advocacia administrativa com interesse ilegítimo: pena?", "v": "Detenção de três meses a um ano, além da multa (forma qualificada)."},
-    {"f": "Na advocacia administrativa, interesse ilegítimo gera aumento em dobro?", "v": "Não. É forma qualificada, com pena própria."},
-    {"f": "Admite forma culposa a advocacia administrativa?", "v": "Não. Só dolo."},
-    {"f": "Pode haver concurso de pessoas na advocacia administrativa?", "v": "Sim, se o particular souber que o agente é funcionário público."},
-    {"f": "Qual é a pena da violência arbitrária (art. 322)?", "v": "Detenção de seis meses a três anos, além da pena correspondente à violência."},
-    {"f": "Violência arbitrária: a pena da violência é absorvida?", "v": "Não. Há cúmulo material obrigatório."},
-    {"f": "Pegadinha: violência arbitrária exige estar em serviço no momento?", "v": "Não. Basta agir a pretexto de exercer a função."},
-    {"f": "Qual é o sujeito ativo do abandono de função (art. 323)?", "v": "Ocupante de cargo público, segundo a doutrina (conceito restrito)."},
-    {"f": "Greve configura abandono de função?", "v": "Não, segundo a doutrina."},
-    {"f": "Pena do abandono de cargo (art. 323, caput)?", "v": "Detenção de quinze dias a um mês, ou multa."},
-    {"f": "Abandono com prejuízo público (§ 1º): pena?", "v": "Detenção de três meses a um ano, e multa."},
-    {"f": "Abandono em faixa de fronteira (§ 2º): pena?", "v": "Detenção de um a três anos, e multa."},
-    {"f": "Qual é a faixa de fronteira do art. 323, § 2º?", "v": "Extensão de 150 km ao longo das fronteiras terrestres."},
-    {"f": "Admite tentativa o abandono de função?", "v": "Não, segundo a doutrina."},
-    {"f": "Exercício funcional ilegal (art. 324): quando o crime começa após a saída?", "v": "Depois de o agente saber oficialmente da exoneração, remoção, substituição ou suspensão."},
-    {"f": "Pena do art. 324?", "v": "Detenção de quinze dias a um mês, ou multa."},
-    {"f": "Violação de sigilo funcional (art. 325, caput): pena?", "v": "Detenção de seis meses a dois anos, ou multa, se não houver crime mais grave."},
-    {"f": "Empresta senha de sistema da administração a alguém não autorizado: qual crime?", "v": "Art. 325, § 1º, I, na forma equiparada."},
-    {"f": "Violação de sigilo com dano à administração (§ 2º): pena?", "v": "Reclusão de dois a seis anos, e multa."},
-    {"f": "Admite forma culposa o sigilo funcional?", "v": "Não. Um descuido que permite acesso de terceiro não é crime."},
-    {"f": "Revelar operação de instituição financeira: qual lei?", "v": "Lei 7.492/86, art. 18, e não o art. 325."},
-    {"f": "O art. 326 (sigilo de proposta) está em vigor?", "v": "Foi tacitamente revogado pelo art. 337-J, incluído pela Lei 14.133/2021."},
-    {"f": "Pena atual do sigilo de proposta de concorrência (art. 337-J)?", "v": "Detenção de dois a três anos, e multa."}
+    {
+      "f": "Servidor deixa de punir colega de mesmo nível por vingança. Qual crime?",
+      "v": "Não é condescendência (exige hierarquia superior). Se o motivo é sentimento pessoal, é prevaricação, art. 319."
+    },
+    {
+      "f": "Qual é o motivo do crime de prevaricação (art. 319)?",
+      "v": "Satisfazer interesse ou sentimento pessoal."
+    },
+    {
+      "f": "Qual é o motivo da condescendência criminosa (art. 320)?",
+      "v": "Indulgência, isto é, tolerância com a falta do subordinado."
+    },
+    {
+      "f": "Servidor atende pedido de amigo e atrasa um ato, sem receber nada. Qual crime?",
+      "v": "Corrupção passiva privilegiada, art. 317, § 2º (detenção de 3 meses a 1 ano ou multa)."
+    },
+    {
+      "f": "Pena da prevaricação (art. 319)?",
+      "v": "Detenção de três meses a um ano, e multa."
+    },
+    {
+      "f": "Pena da condescendência criminosa (art. 320)?",
+      "v": "Detenção de quinze dias a um mês, ou multa."
+    },
+    {
+      "f": "Prevaricação imprópria (art. 319-A) exige dolo específico?",
+      "v": "Não. Basta o dolo genérico."
+    },
+    {
+      "f": "Admite tentativa a prevaricação imprópria (art. 319-A)?",
+      "v": "Não. A doutrina afirma que o tipo é omissão pura, sem fracionamento."
+    },
+    {
+      "f": "Qual é o sujeito ativo do art. 319-A?",
+      "v": "Diretor de penitenciária ou agente público que deixa de vedar o acesso do preso a aparelho de comunicação."
+    },
+    {
+      "f": "Condescendência criminosa admite tentativa?",
+      "v": "Não. É crime omissivo puro."
+    },
+    {
+      "f": "Advocacia administrativa com interesse legítimo: pena?",
+      "v": "Detenção de um a três meses, ou multa."
+    },
+    {
+      "f": "Advocacia administrativa com interesse ilegítimo: pena?",
+      "v": "Detenção de três meses a um ano, além da multa (forma qualificada)."
+    },
+    {
+      "f": "Na advocacia administrativa, interesse ilegítimo gera aumento em dobro?",
+      "v": "Não. É forma qualificada, com pena própria."
+    },
+    {
+      "f": "Admite forma culposa a advocacia administrativa?",
+      "v": "Não. Só dolo."
+    },
+    {
+      "f": "Pode haver concurso de pessoas na advocacia administrativa?",
+      "v": "Sim, se o particular souber que o agente é funcionário público."
+    },
+    {
+      "f": "Qual é a pena da violência arbitrária (art. 322)?",
+      "v": "Detenção de seis meses a três anos, além da pena correspondente à violência."
+    },
+    {
+      "f": "Violência arbitrária: a pena da violência é absorvida?",
+      "v": "Não. Há cúmulo material obrigatório."
+    },
+    {
+      "f": "Pegadinha: violência arbitrária exige estar em serviço no momento?",
+      "v": "Não. Basta agir a pretexto de exercer a função."
+    },
+    {
+      "f": "Qual é o sujeito ativo do abandono de função (art. 323)?",
+      "v": "Ocupante de cargo público, segundo a doutrina (conceito restrito)."
+    },
+    {
+      "f": "Greve configura abandono de função?",
+      "v": "Não, segundo a doutrina."
+    },
+    {
+      "f": "Pena do abandono de cargo (art. 323, caput)?",
+      "v": "Detenção de quinze dias a um mês, ou multa."
+    },
+    {
+      "f": "Abandono com prejuízo público (§ 1º): pena?",
+      "v": "Detenção de três meses a um ano, e multa."
+    },
+    {
+      "f": "Abandono em faixa de fronteira (§ 2º): pena?",
+      "v": "Detenção de um a três anos, e multa."
+    },
+    {
+      "f": "Qual é a faixa de fronteira do art. 323, § 2º?",
+      "v": "Extensão de 150 km ao longo das fronteiras terrestres."
+    },
+    {
+      "f": "Admite tentativa o abandono de função?",
+      "v": "Não, segundo a doutrina."
+    },
+    {
+      "f": "Exercício funcional ilegal (art. 324): quando o crime começa após a saída?",
+      "v": "Depois de o agente saber oficialmente da exoneração, remoção, substituição ou suspensão."
+    },
+    {
+      "f": "Pena do art. 324?",
+      "v": "Detenção de quinze dias a um mês, ou multa."
+    },
+    {
+      "f": "Violação de sigilo funcional (art. 325, caput): pena?",
+      "v": "Detenção de seis meses a dois anos, ou multa, se não houver crime mais grave."
+    },
+    {
+      "f": "Empresta senha de sistema da administração a alguém não autorizado: qual crime?",
+      "v": "Art. 325, § 1º, I, na forma equiparada."
+    },
+    {
+      "f": "Violação de sigilo com dano à administração (§ 2º): pena?",
+      "v": "Reclusão de dois a seis anos, e multa."
+    },
+    {
+      "f": "Admite forma culposa o sigilo funcional?",
+      "v": "Não. Um descuido que permite acesso de terceiro não é crime."
+    },
+    {
+      "f": "Revelar operação de instituição financeira: qual lei?",
+      "v": "Lei 7.492/86, art. 18, e não o art. 325."
+    },
+    {
+      "f": "O art. 326 (sigilo de proposta) está em vigor?",
+      "v": "Foi tacitamente revogado pelo art. 337-J, incluído pela Lei 14.133/2021."
+    },
+    {
+      "f": "Pena atual do sigilo de proposta de concorrência (art. 337-J)?",
+      "v": "Detenção de dois a três anos, e multa."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um chefe de setor que, por simpatia pessoal, deixa de aplicar advertência a um subordinado que cometeu falta funcional pratica, em tese, condescendência criminosa, desde que seja hierarquicamente superior ao faltoso.", "alternativas": [], "gabarito": "C", "comentario": "A indulgência é o motivo do art. 320, e a exigência de hierarquia superior é requisito do tipo. Nesse caso, a simpatia é a forma de indulgência, e a conduta se enquadra na condescendência criminosa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A condescendência criminosa admite tentativa, pois se trata de crime comissivo que pode ser fracionado em mais de um ato.", "alternativas": [], "gabarito": "E", "comentario": "O tipo descreve uma omissão, deixar de responsabilizar o subordinado, o que o torna omissivo puro. Por isso não há tentativa, porque ou o agente omite e o crime se consuma, ou não omite e não há crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um servidor que deixa de agir para evitar a retaliação de um subordinado, que conhece situações constrangedoras da vida pessoal do chefe, pratica prevaricação, pois age por interesse próprio.", "alternativas": [], "gabarito": "C", "comentario": "Quando o chefe deixa de agir por medo ou por interesse próprio, a conduta não é indulgência, e sim sentimento pessoal, o que caracteriza a prevaricação do art. 319."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um servidor que deixa de punir um subordinado por indulgência comete prevaricação, pois a indulgência é um sentimento pessoal que basta para caracterizar o art. 319.", "alternativas": [], "gabarito": "E", "comentario": "A indulgência é o motivo do art. 320, condescendência criminosa, e não do art. 319. A prevaricação exige a satisfação de interesse ou sentimento pessoal, o que é diferente do perdão ao subordinado."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de advocacia administrativa se configura quando o servidor, valendo-se da qualidade de funcionário, patrocina interesse privado de terceiro perante a administração pública.", "alternativas": [], "gabarito": "C", "comentario": "Essa é a descrição do caput do art. 321: patrocinar, direta ou indiretamente, interesse privado perante a administração, valendo-se da qualidade de funcionário."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na advocacia administrativa, se o interesse patrocinado é ilegítimo, a pena é aumentada em dobro, em razão de majorante específica do artigo 321.", "alternativas": [], "gabarito": "E", "comentario": "O interesse ilegítimo gera a forma qualificada do parágrafo único, com detenção de três meses a um ano, além da multa. Não há majorante de dobro no artigo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um servidor que, valendo-se da função, patrocina interesse privado ilegítimo perante a administração pública pode responder pela forma qualificada do crime de advocacia administrativa, com detenção de três meses a um ano, além da multa.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 321 descreve exatamente esta hipótese. A qualificadora de interesse ilegítimo tem pena própria, e a multa é cumulativa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A advocacia administrativa admite a forma culposa, desde que o servidor não tenha tido intenção de patrocinar o interesse privado.", "alternativas": [], "gabarito": "E", "comentario": "O crime é doloso e não admite forma culposa. Não basta a falta de intenção de patrocinar: se não há dolo, não há crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de violência arbitrária pode ser praticado pelo funcionário que, a pretexto de exercer a função, agride um cidadão fora do horário de serviço.", "alternativas": [], "gabarito": "C", "comentario": "O art. 322 exige apenas que a violência seja praticada no exercício da função ou a pretexto de exercê-la. Não é necessário estar em serviço no momento exato."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na violência arbitrária, a pena do crime fica absorvida pela pena da lesão corporal que o agente causa ao praticar a violência.", "alternativas": [], "gabarito": "E", "comentario": "A doutrina reconhece cúmulo material obrigatório: o agente responde pela violência arbitrária e pela lesão corporal, com as penas somadas."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Segundo a doutrina, o crime de abandono de função somente pode ser praticado por quem ocupa cargo público, não se configurando pelo exercício do direito de greve.", "alternativas": [], "gabarito": "C", "comentario": "O tipo fala em abandonar cargo, o que restringe o sujeito ativo ao ocupante de cargo. A greve, segundo a doutrina, não configura o crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de abandono de função admite tentativa, pois a conduta de ausentar-se do cargo pode ser fracionada em diferentes dias de falta.", "alternativas": [], "gabarito": "E", "comentario": "A doutrina não admite tentativa no abandono de cargo. A falta é uma conduta única de abandono, e não se fraciona em atos que possam ser interrompidos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o abandono de cargo ocorre em lugar compreendido na faixa de fronteira, a pena é de detenção, de um a três anos, e multa.", "alternativas": [], "gabarito": "C", "comentario": "É a qualificadora do § 2º do art. 323. Nas formas qualificadas, a multa é cumulativa com a detenção, e não alternativa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na violação de sigilo funcional, a forma qualificada prevista no § 2º do art. 325, com dano à administração, é punida apenas com detenção, sem multa cumulativa.", "alternativas": [], "gabarito": "E", "comentario": "O § 2º prevê reclusão de dois a seis anos e multa, cumulativamente. A pena de detenção alternativa com multa é a do caput, e não a qualificada."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta acerca do crime de prevaricação.", "alternativas": ["A) Configura-se quando o servidor deixa de punir subordinado por indulgência.", "B) Configura-se quando o servidor retarda ato de ofício para satisfazer sentimento pessoal, como vingança contra um colega.", "C) Admite a forma culposa, quando o servidor age sem o cuidado devido.", "D) É punida com reclusão de um a três anos, além da multa.", "E) Consuma-se apenas com a ocorrência de dano ao erário."], "gabarito": "B", "comentario": "O art. 319 pune quem atua para satisfazer interesse ou sentimento pessoal, o que a alternativa B descreve. A alternativa A é condescendência criminosa (art. 320). A C erra porque não há forma culposa. A D erra quanto à pena, que é de detenção de três meses a um ano, e multa. A E erra porque o crime não exige dano ao erário."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de condescendência criminosa, assinale a alternativa correta.", "alternativas": ["A) Pode ser praticado por qualquer servidor, mesmo sem relação hierárquica com o faltoso.", "B) Admite tentativa, por se tratar de crime comissivo.", "C) Exige o dolo específico de satisfazer interesse próprio.", "D) Consuma-se com a omissão de quem, por indulgência, deixa de responsabilizar o subordinado, e não admite tentativa.", "E) A pena é de reclusão de dois a seis anos, e multa."], "gabarito": "D", "comentario": "A alternativa D reúne a omissão por indulgência e a ausência de tentativa, que são os traços do crime omissivo puro. A A erra porque exige hierarquia superior. A B erra porque o crime é omissivo. A C descreve a prevaricação. A E erra porque a pena é de detenção de quinze dias a um mês, ou multa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um servidor, valendo-se da qualidade de funcionário, patrocina perante a administração pública um interesse privado legítimo de um parente. Assinale a alternativa correta sobre a conduta.", "alternativas": ["A) Corrupção passiva privilegiada, pois atende a pedido de terceiro.", "B) Prevaricação, na forma simples, pois atua por sentimento pessoal.", "C) Advocacia administrativa, na forma simples, com detenção de um a três meses, ou multa.", "D) Advocacia administrativa, na forma qualificada, com detenção de três meses a um ano, além da multa.", "E) Violência arbitrária, pois o servidor usa a função para agir."], "gabarito": "C", "comentario": "Patrocinar interesse privado valendo-se da função é advocacia administrativa, e o interesse legítimo leva à forma simples, com detenção de um a três meses, ou multa. A A erra porque não há corrupção, já que o servidor não recebe vantagem. A B erra porque o motivo é o patrocínio, não a satisfação de sentimento pessoal. A D erra porque o interesse é legítimo. A E erra porque não há violência."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de advocacia administrativa, assinale a alternativa correta.", "alternativas": ["A) Se o interesse patrocinado é ilegítimo, a forma é qualificada, com detenção de três meses a um ano, além da multa.", "B) Se o interesse patrocinado é ilegítimo, a pena é aumentada em dobro.", "C) É crime de mão própria, que nunca admite concurso de pessoas.", "D) Admite a forma culposa, quando o servidor age por descuido.", "E) Consuma-se apenas com a obtenção de vantagem pelo funcionário."], "gabarito": "A", "comentario": "O parágrafo único do art. 321 prevê a forma qualificada com a pena indicada na alternativa A. A B confunde qualificadora com dobro. A C erra porque o crime é próprio e admite concurso de pessoas, se o particular conhecer a condição. A D erra porque não há forma culposa. A E descreve outro tipo, de corrupção."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto ao crime de abandono de função, previsto no art. 323 do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Admite a forma culposa, quando o servidor se ausenta por descuido.", "B) Pode ser praticado por quem exerce função sem ser ocupante de cargo, como um contratado temporário, segundo a doutrina.", "C) A greve configura o abandono, se a paralisação durar mais de trinta dias.", "D) Admite tentativa, pois a conduta pode ser fracionada.", "E) Se do fato resultar prejuízo público, a pena é de detenção de três meses a um ano, e multa."], "gabarito": "E", "comentario": "O § 1º do art. 323 prevê detenção de três meses a um ano, e multa, quando há prejuízo público. A A erra porque só há dolo. A B erra porque, segundo a doutrina, o sujeito ativo é o ocupante de cargo. A C erra porque a greve não configura o crime. A D erra porque a doutrina não admite tentativa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a violação de sigilo funcional, previsto no art. 325 do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Admite forma culposa, pois basta o descuido que permita o acesso de terceiro.", "B) Quem empresta a senha de acesso a sistema da administração a pessoa não autorizada pratica a forma equiparada do § 1º, com as mesmas penas do caput.", "C) Com dano à administração, a pena é de detenção ou multa, como no caput.", "D) Se a revelação se refere a operação de instituição financeira, o crime é o do art. 325, e não o da Lei 7.492/86.", "E) É crime comum, que qualquer pessoa pode praticar, sem qualquer condição."], "gabarito": "B", "comentario": "O § 1º, I, equipara ao caput quem permite ou facilita o acesso de pessoa não autorizada por meio de senha, com as mesmas penas. A A erra porque o crime é doloso. A C erra porque, com dano, a pena é de reclusão e multa. A D erra porque a revelação de instituição financeira é crime da Lei 7.492/86, art. 18. A E erra porque o tipo caput é próprio, e apenas o § 1º, II, é comum."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a violação de sigilo de proposta de concorrência pública, assinale a alternativa correta.", "alternativas": ["A) Continua prevista no art. 326 do Código Penal, com pena de detenção de três meses a um ano, sem qualquer alteração.", "B) Está prevista no art. 337-J do Código Penal, com pena de detenção de três meses a um ano.", "C) Trata-se de crime de ação penal privada, dependente de queixa.", "D) Foi tacitamente revogada pelo art. 337-J do Código Penal, incluído pela Lei 14.133/2021, que prevê pena maior.", "E) Só pode ser praticada por particular, nunca por servidor público."], "gabarito": "D", "comentario": "A alternativa D traz a revogação tácita e a pena maior do art. 337-J. A A erra porque o art. 326 foi revogado. A B erra porque a pena do art. 337-J é de detenção de dois a três anos, e multa. A C erra porque a ação é pública incondicionada. A E erra porque a conduta pode ser praticada por servidor."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de violência arbitrária, previsto no art. 322 do Código Penal, assinale a alternativa correta.", "alternativas": ["A) A pena do crime fica absorvida pela pena da violência praticada.", "B) Só se configura quando o agente está no efetivo exercício da função no momento da violência.", "C) Acarreta cúmulo material obrigatório com a pena da violência praticada, como a lesão corporal.", "D) É crime culposo, punido por negligência do servidor.", "E) Só é punido na forma consumada, não admitindo tentativa."], "gabarito": "C", "comentario": "A doutrina reconhece o cúmulo material obrigatório, o que torna a alternativa C correta. A A erra porque as penas se somam. A B erra porque basta agir a pretexto de exercer a função. A D erra porque o crime é doloso. A E erra porque a tentativa é plenamente possível, segundo a doutrina."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um chefe de setor que, por simpatia pessoal, deixa de aplicar advertência a um subordinado que cometeu falta funcional pratica, em tese, condescendência criminosa, desde que seja hierarquicamente superior ao faltoso.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A indulgência é o motivo do art. 320, e a exigência de hierarquia superior é requisito do tipo. Nesse caso, a simpatia é a forma de indulgência, e a conduta se enquadra na condescendência criminosa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A condescendência criminosa admite tentativa, pois se trata de crime comissivo que pode ser fracionado em mais de um ato.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O tipo descreve uma omissão, deixar de responsabilizar o subordinado, o que o torna omissivo puro. Por isso não há tentativa, porque ou o agente omite e o crime se consuma, ou não omite e não há crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um servidor que deixa de agir para evitar a retaliação de um subordinado, que conhece situações constrangedoras da vida pessoal do chefe, pratica prevaricação, pois age por interesse próprio.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Quando o chefe deixa de agir por medo ou por interesse próprio, a conduta não é indulgência, e sim sentimento pessoal, o que caracteriza a prevaricação do art. 319."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um servidor que deixa de punir um subordinado por indulgência comete prevaricação, pois a indulgência é um sentimento pessoal que basta para caracterizar o art. 319.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A indulgência é o motivo do art. 320, condescendência criminosa, e não do art. 319. A prevaricação exige a satisfação de interesse ou sentimento pessoal, o que é diferente do perdão ao subordinado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de advocacia administrativa se configura quando o servidor, valendo-se da qualidade de funcionário, patrocina interesse privado de terceiro perante a administração pública.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Essa é a descrição do caput do art. 321: patrocinar, direta ou indiretamente, interesse privado perante a administração, valendo-se da qualidade de funcionário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na advocacia administrativa, se o interesse patrocinado é ilegítimo, a pena é aumentada em dobro, em razão de majorante específica do artigo 321.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O interesse ilegítimo gera a forma qualificada do parágrafo único, com detenção de três meses a um ano, além da multa. Não há majorante de dobro no artigo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um servidor que, valendo-se da função, patrocina interesse privado ilegítimo perante a administração pública pode responder pela forma qualificada do crime de advocacia administrativa, com detenção de três meses a um ano, além da multa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 321 descreve exatamente esta hipótese. A qualificadora de interesse ilegítimo tem pena própria, e a multa é cumulativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A advocacia administrativa admite a forma culposa, desde que o servidor não tenha tido intenção de patrocinar o interesse privado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O crime é doloso e não admite forma culposa. Não basta a falta de intenção de patrocinar: se não há dolo, não há crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de violência arbitrária pode ser praticado pelo funcionário que, a pretexto de exercer a função, agride um cidadão fora do horário de serviço.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 322 exige apenas que a violência seja praticada no exercício da função ou a pretexto de exercê-la. Não é necessário estar em serviço no momento exato."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na violência arbitrária, a pena do crime fica absorvida pela pena da lesão corporal que o agente causa ao praticar a violência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A doutrina reconhece cúmulo material obrigatório: o agente responde pela violência arbitrária e pela lesão corporal, com as penas somadas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Segundo a doutrina, o crime de abandono de função somente pode ser praticado por quem ocupa cargo público, não se configurando pelo exercício do direito de greve.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O tipo fala em abandonar cargo, o que restringe o sujeito ativo ao ocupante de cargo. A greve, segundo a doutrina, não configura o crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de abandono de função admite tentativa, pois a conduta de ausentar-se do cargo pode ser fracionada em diferentes dias de falta.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A doutrina não admite tentativa no abandono de cargo. A falta é uma conduta única de abandono, e não se fraciona em atos que possam ser interrompidos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o abandono de cargo ocorre em lugar compreendido na faixa de fronteira, a pena é de detenção, de um a três anos, e multa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a qualificadora do § 2º do art. 323. Nas formas qualificadas, a multa é cumulativa com a detenção, e não alternativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na violação de sigilo funcional, a forma qualificada prevista no § 2º do art. 325, com dano à administração, é punida apenas com detenção, sem multa cumulativa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O § 2º prevê reclusão de dois a seis anos e multa, cumulativamente. A pena de detenção alternativa com multa é a do caput, e não a qualificada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta acerca do crime de prevaricação.",
+      "alternativas": [
+        "A) Configura-se quando o servidor deixa de punir subordinado por indulgência.",
+        "B) Configura-se quando o servidor retarda ato de ofício para satisfazer sentimento pessoal, como vingança contra um colega.",
+        "C) Admite a forma culposa, quando o servidor age sem o cuidado devido.",
+        "D) É punida com reclusão de um a três anos, além da multa.",
+        "E) Consuma-se apenas com a ocorrência de dano ao erário."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 319 pune quem atua para satisfazer interesse ou sentimento pessoal, o que a alternativa B descreve. A alternativa A é condescendência criminosa (art. 320). A C erra porque não há forma culposa. A D erra quanto à pena, que é de detenção de três meses a um ano, e multa. A E erra porque o crime não exige dano ao erário."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de condescendência criminosa, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Pode ser praticado por qualquer servidor, mesmo sem relação hierárquica com o faltoso.",
+        "B) Admite tentativa, por se tratar de crime comissivo.",
+        "C) Exige o dolo específico de satisfazer interesse próprio.",
+        "D) Consuma-se com a omissão de quem, por indulgência, deixa de responsabilizar o subordinado, e não admite tentativa.",
+        "E) A pena é de reclusão de dois a seis anos, e multa."
+      ],
+      "gabarito": "D",
+      "comentario": "A alternativa D reúne a omissão por indulgência e a ausência de tentativa, que são os traços do crime omissivo puro. A A erra porque exige hierarquia superior. A B erra porque o crime é omissivo. A C descreve a prevaricação. A E erra porque a pena é de detenção de quinze dias a um mês, ou multa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um servidor, valendo-se da qualidade de funcionário, patrocina perante a administração pública um interesse privado legítimo de um parente. Assinale a alternativa correta sobre a conduta.",
+      "alternativas": [
+        "A) Corrupção passiva privilegiada, pois atende a pedido de terceiro.",
+        "B) Prevaricação, na forma simples, pois atua por sentimento pessoal.",
+        "C) Advocacia administrativa, na forma simples, com detenção de um a três meses, ou multa.",
+        "D) Advocacia administrativa, na forma qualificada, com detenção de três meses a um ano, além da multa.",
+        "E) Violência arbitrária, pois o servidor usa a função para agir."
+      ],
+      "gabarito": "C",
+      "comentario": "Patrocinar interesse privado valendo-se da função é advocacia administrativa, e o interesse legítimo leva à forma simples, com detenção de um a três meses, ou multa. A A erra porque não há corrupção, já que o servidor não recebe vantagem. A B erra porque o motivo é o patrocínio, não a satisfação de sentimento pessoal. A D erra porque o interesse é legítimo. A E erra porque não há violência."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de advocacia administrativa, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Se o interesse patrocinado é ilegítimo, a forma é qualificada, com detenção de três meses a um ano, além da multa.",
+        "B) Se o interesse patrocinado é ilegítimo, a pena é aumentada em dobro.",
+        "C) É crime de mão própria, que nunca admite concurso de pessoas.",
+        "D) Admite a forma culposa, quando o servidor age por descuido.",
+        "E) Consuma-se apenas com a obtenção de vantagem pelo funcionário."
+      ],
+      "gabarito": "A",
+      "comentario": "O parágrafo único do art. 321 prevê a forma qualificada com a pena indicada na alternativa A. A B confunde qualificadora com dobro. A C erra porque o crime é próprio e admite concurso de pessoas, se o particular conhecer a condição. A D erra porque não há forma culposa. A E descreve outro tipo, de corrupção."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto ao crime de abandono de função, previsto no art. 323 do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admite a forma culposa, quando o servidor se ausenta por descuido.",
+        "B) Pode ser praticado por quem exerce função sem ser ocupante de cargo, como um contratado temporário, segundo a doutrina.",
+        "C) A greve configura o abandono, se a paralisação durar mais de trinta dias.",
+        "D) Admite tentativa, pois a conduta pode ser fracionada.",
+        "E) Se do fato resultar prejuízo público, a pena é de detenção de três meses a um ano, e multa."
+      ],
+      "gabarito": "E",
+      "comentario": "O § 1º do art. 323 prevê detenção de três meses a um ano, e multa, quando há prejuízo público. A A erra porque só há dolo. A B erra porque, segundo a doutrina, o sujeito ativo é o ocupante de cargo. A C erra porque a greve não configura o crime. A D erra porque a doutrina não admite tentativa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a violação de sigilo funcional, previsto no art. 325 do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Admite forma culposa, pois basta o descuido que permita o acesso de terceiro.",
+        "B) Quem empresta a senha de acesso a sistema da administração a pessoa não autorizada pratica a forma equiparada do § 1º, com as mesmas penas do caput.",
+        "C) Com dano à administração, a pena é de detenção ou multa, como no caput.",
+        "D) Se a revelação se refere a operação de instituição financeira, o crime é o do art. 325, e não o da Lei 7.492/86.",
+        "E) É crime comum, que qualquer pessoa pode praticar, sem qualquer condição."
+      ],
+      "gabarito": "B",
+      "comentario": "O § 1º, I, equipara ao caput quem permite ou facilita o acesso de pessoa não autorizada por meio de senha, com as mesmas penas. A A erra porque o crime é doloso. A C erra porque, com dano, a pena é de reclusão e multa. A D erra porque a revelação de instituição financeira é crime da Lei 7.492/86, art. 18. A E erra porque o tipo caput é próprio, e apenas o § 1º, II, é comum."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a violação de sigilo de proposta de concorrência pública, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Continua prevista no art. 326 do Código Penal, com pena de detenção de três meses a um ano, sem qualquer alteração.",
+        "B) Está prevista no art. 337-J do Código Penal, com pena de detenção de três meses a um ano.",
+        "C) Trata-se de crime de ação penal privada, dependente de queixa.",
+        "D) Foi tacitamente revogada pelo art. 337-J do Código Penal, incluído pela Lei 14.133/2021, que prevê pena maior.",
+        "E) Só pode ser praticada por particular, nunca por servidor público."
+      ],
+      "gabarito": "D",
+      "comentario": "A alternativa D traz a revogação tácita e a pena maior do art. 337-J. A A erra porque o art. 326 foi revogado. A B erra porque a pena do art. 337-J é de detenção de dois a três anos, e multa. A C erra porque a ação é pública incondicionada. A E erra porque a conduta pode ser praticada por servidor."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de violência arbitrária, previsto no art. 322 do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A pena do crime fica absorvida pela pena da violência praticada.",
+        "B) Só se configura quando o agente está no efetivo exercício da função no momento da violência.",
+        "C) Acarreta cúmulo material obrigatório com a pena da violência praticada, como a lesão corporal.",
+        "D) É crime culposo, punido por negligência do servidor.",
+        "E) Só é punido na forma consumada, não admitindo tentativa."
+      ],
+      "gabarito": "C",
+      "comentario": "A doutrina reconhece o cúmulo material obrigatório, o que torna a alternativa C correta. A A erra porque as penas se somam. A B erra porque basta agir a pretexto de exercer a função. A D erra porque o crime é doloso. A E erra porque a tentativa é plenamente possível, segundo a doutrina."
+    }
   ],
   "ofic": [
-    {"banca": "FGV", "ano": "2015", "cargo": "Agente de Fiscalização - Administração (TCM SP)", "tipo": "me", "enunciado": "José, juiz de direito do Tribunal de Justiça de São Paulo, depara-se com um processo em que figura na condição de ré uma grande amiga de infância de sua filha. Não havendo causa de impedimento ou suspeição, separa o processo para proferir, com calma, na manhã seguinte, uma sentença condenatória bem fundamentada, pois sabe que sua filha ficaria chateada diante de sua decisão. Ocorre que, por descuido, esqueceu o processo no armário de seu gabinete por 06 meses, causando a prescrição da pretensão punitiva. Considerando a hipótese narrada, é correto afirmar que a conduta de José:", "alternativas": ["A) é atípica, sob o ponto de vista do Direito Penal;", "B) configura a prática do crime de prevaricação, pois presente o elemento subjetivo da satisfação de sentimento pessoal;", "C) configura a prática do crime de condescendência criminosa;", "D) configura a prática do crime de prevaricação, bastando para tanto o dolo genérico;", "E) configura a prática do crime de corrupção passiva."], "gabarito": "A", "comentario": "A conduta é atípica porque o esquecimento decorreu de descuido, e não de satisfação de sentimento pessoal, e o crime de prevaricação não admite a forma culposa. A questão ilustra que o motivo do agente decide o enquadramento, e que a falta de dolo afasta o art. 319. Nenhuma das outras alternativas descreve corretamente a conduta."},
-    {"banca": "FGV", "ano": "2016", "cargo": "Analista Administrativo (MP RJ)", "tipo": "me", "enunciado": "Paulo é chefe de uma repartição pública, onde também trabalha Julia, sob a sua supervisão e subordinação. Tomando conhecimento de uma falta funcional praticada por esta sua funcionária, deixa de tomar as providências próprias exigidas por seu cargo e de responsabilizá-la, pois sabendo que ela é mãe de três filhos, acredita que necessita continuar exercendo suas funções sem mácula na ficha funcional. Descoberto o fato, em tese, a conduta de Paulo:", "alternativas": ["A) é atípica;", "B) configura crime de corrupção passiva;", "C) configura crime de prevaricação;", "D) configura crime de condescendência criminosa;", "E) configura crime de advocacia administrativa."], "gabarito": "D", "comentario": "Paulo é superior hierárquico de Julia e deixa de responsabilizá-la por indulgência, o que caracteriza a condescendência criminosa do art. 320. A prevaricação não se aplica, porque o motivo é a tolerância, e não a satisfação de sentimento pessoal em benefício próprio. A advocacia administrativa exige o patrocínio de interesse privado perante a administração."},
-    {"banca": "FGV", "ano": "2023", "cargo": "Oficial de Promotoria (MPE SP)", "tipo": "ce", "enunciado": "A pena da advocacia administrativa é aplicada em dobro se o interesse patrocinado for ilegítimo ou se estiver prescrito.", "alternativas": [], "gabarito": "E", "comentario": "O interesse ilegítimo gera a forma qualificada do parágrafo único do art. 321, com pena própria de detenção de três meses a um ano, além da multa, e não uma majorante de dobro. Além disso, a prescrição do interesse não é hipótese de aumento de pena."}
+    {
+      "banca": "FGV",
+      "ano": "2015",
+      "cargo": "Agente de Fiscalização - Administração (TCM SP)",
+      "tipo": "me",
+      "enunciado": "José, juiz de direito do Tribunal de Justiça de São Paulo, depara-se com um processo em que figura na condição de ré uma grande amiga de infância de sua filha. Não havendo causa de impedimento ou suspeição, separa o processo para proferir, com calma, na manhã seguinte, uma sentença condenatória bem fundamentada, pois sabe que sua filha ficaria chateada diante de sua decisão. Ocorre que, por descuido, esqueceu o processo no armário de seu gabinete por 06 meses, causando a prescrição da pretensão punitiva. Considerando a hipótese narrada, é correto afirmar que a conduta de José:",
+      "alternativas": [
+        "A) é atípica, sob o ponto de vista do Direito Penal;",
+        "B) configura a prática do crime de prevaricação, pois presente o elemento subjetivo da satisfação de sentimento pessoal;",
+        "C) configura a prática do crime de condescendência criminosa;",
+        "D) configura a prática do crime de prevaricação, bastando para tanto o dolo genérico;",
+        "E) configura a prática do crime de corrupção passiva."
+      ],
+      "gabarito": "A",
+      "comentario": "A conduta é atípica porque o esquecimento decorreu de descuido, e não de satisfação de sentimento pessoal, e o crime de prevaricação não admite a forma culposa. A questão ilustra que o motivo do agente decide o enquadramento, e que a falta de dolo afasta o art. 319. Nenhuma das outras alternativas descreve corretamente a conduta."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2016",
+      "cargo": "Analista Administrativo (MP RJ)",
+      "tipo": "me",
+      "enunciado": "Paulo é chefe de uma repartição pública, onde também trabalha Julia, sob a sua supervisão e subordinação. Tomando conhecimento de uma falta funcional praticada por esta sua funcionária, deixa de tomar as providências próprias exigidas por seu cargo e de responsabilizá-la, pois sabendo que ela é mãe de três filhos, acredita que necessita continuar exercendo suas funções sem mácula na ficha funcional. Descoberto o fato, em tese, a conduta de Paulo:",
+      "alternativas": [
+        "A) é atípica;",
+        "B) configura crime de corrupção passiva;",
+        "C) configura crime de prevaricação;",
+        "D) configura crime de condescendência criminosa;",
+        "E) configura crime de advocacia administrativa."
+      ],
+      "gabarito": "D",
+      "comentario": "Paulo é superior hierárquico de Julia e deixa de responsabilizá-la por indulgência, o que caracteriza a condescendência criminosa do art. 320. A prevaricação não se aplica, porque o motivo é a tolerância, e não a satisfação de sentimento pessoal em benefício próprio. A advocacia administrativa exige o patrocínio de interesse privado perante a administração."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Oficial de Promotoria (MPE SP)",
+      "tipo": "ce",
+      "enunciado": "A pena da advocacia administrativa é aplicada em dobro se o interesse patrocinado for ilegítimo ou se estiver prescrito.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O interesse ilegítimo gera a forma qualificada do parágrafo único do art. 321, com pena própria de detenção de três meses a um ano, além da multa, e não uma majorante de dobro. Além disso, a prescrição do interesse não é hipótese de aumento de pena."
+    }
   ],
   "lei": []
 }

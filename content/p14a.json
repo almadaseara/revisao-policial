@@ -107,6 +107,18 @@
       "exemplo": "Um intermediário diz a um empresário que parte da quantia 'vai para o fiscal estrangeiro'. Se ele cobrar a vantagem, a pena do 337-C é aumentada da metade.",
       "juris": [],
       "atencao": "A majorante de metade (337-C) e a de um terço (337-B) são as pegadinhas numéricas mais comuns. Não troque uma pela outra."
+    },
+    {
+      "titulo": "N. Crimes contra a administração pública estrangeira: exemplos",
+      "texto": [
+        "Crimes contra a administração pública estrangeira protegem a administração de outros países e de organismos internacionais (CP, arts. 337-B a 337-D). Incluem corrupção de funcionário estrangeiro e fraude em licitação internacional."
+      ],
+      "itens": [
+        "Empresa brasileira que paga propina a funcionário de país estrangeiro para vencer licitação.",
+        "Funcionário que recebe vantagem de empresa estrangeira para favorecê-la."
+      ],
+      "exemplo": "Empresa que oferece dinheiro a funcionário de outro país para fechar contrato pratica corrupção de funcionário estrangeiro.",
+      "atencao": "Confira os artigos, pois a numeração foi incluída recentemente no Código Penal."
     }
   ],
   "mnem": [],
@@ -271,63 +283,364 @@
     }
   ],
   "flash": [
-    {"f": "Art. 337-D: quem exerce função estatal estrangeira sem receber remuneração é funcionário público estrangeiro?", "v": "Sim. A lei inclui quem atua transitoriamente ou sem remuneração."},
-    {"f": "Empregado de empresa controlada pelo Estado estrangeiro é funcionário público estrangeiro?", "v": "Sim, por equiparação do parágrafo único do art. 337-D."},
-    {"f": "Quem atua em organização pública internacional entra no conceito de funcionário estrangeiro?", "v": "Sim, pela equiparação do parágrafo único do art. 337-D."},
-    {"f": "Pena da corrupção ativa em transação comercial internacional (art. 337-B)?", "v": "Reclusão de 1 a 8 anos e multa."},
-    {"f": "Pena do tráfico de influência em transação comercial internacional (art. 337-C)?", "v": "Reclusão de 2 a 5 anos e multa."},
-    {"f": "Majorante do art. 337-B: quanto aumenta?", "v": "Um terço, se o funcionário retarda ou omite o ato, ou o pratica infringindo dever, por causa da vantagem."},
-    {"f": "Majorante do art. 337-C: quanto aumenta?", "v": "Metade, se o agente alega ou insinua que o funcionário também recebe."},
-    {"f": "Pena da corrupção ativa de funcionário brasileiro (art. 333)?", "v": "Reclusão de 2 a 12 anos e multa."},
-    {"f": "Pena do tráfico de influência comum (art. 332)?", "v": "Reclusão de 2 a 5 anos e multa."},
-    {"f": "Caso: empresa oferece vantagem a fiscal estrangeiro para acelerar a importação. Qual o tipo?", "v": "Art. 337-B. A oferta se consuma quando chega ao conhecimento do funcionário."},
-    {"f": "Caso: intermediário cobra de empresário para falar com agente estrangeiro, sem ligação real com ele. Qual o tipo?", "v": "Art. 337-C. Cobrar basta, e não é preciso ter influência real."},
-    {"f": "Na modalidade dar do art. 337-B, quando o crime se consuma?", "v": "Com a entrega efetiva da vantagem ao funcionário."},
-    {"f": "No art. 337-C, a modalidade obter é formal ou material?", "v": "Material: exige que a vantagem seja efetivamente obtida."},
-    {"f": "Solicitar, exigir ou cobrar (art. 337-C) é crime formal ou material?", "v": "Formal: consuma-se com o pedido, a exigência ou a cobrança."},
-    {"f": "Há forma culposa nos arts. 337-B e 337-C?", "v": "Não. Os crimes são dolosos."},
-    {"f": "Qual é a ação penal nos arts. 337-B e 337-C?", "v": "Pública incondicionada."},
-    {"f": "Qual é o sujeito ativo do art. 337-B?", "v": "Qualquer pessoa: é crime comum."},
-    {"f": "O sujeito passivo do art. 337-B é consenso na doutrina?", "v": "Não. Há divergência: administração estrangeira ou credibilidade do comércio internacional."},
-    {"f": "Em quais modalidades do art. 337-B a tentativa é possível?", "v": "Nas três: prometer, oferecer e dar."},
-    {"f": "Qual é o critério para distinguir o art. 333 do art. 337-B?", "v": "O alvo: funcionário brasileiro (333) ou estrangeiro em transação comercial internacional (337-B)."},
-    {"f": "Qual é o critério para distinguir o art. 332 do art. 337-C?", "v": "O alvo: funcionário brasileiro (332) ou estrangeiro em transação comercial internacional (337-C)."},
-    {"f": "O que significa a expressão a pretexto de influir (art. 337-C)?", "v": "A promessa de intervenção, que pode ser falsa. O crime existe mesmo sem influência real."},
-    {"f": "Em que capítulo do CP ficam os crimes contra a administração estrangeira?", "v": "Capítulo II-A do Título XI, arts. 337-B a 337-D."},
-    {"f": "Qual lei introduziu os crimes contra a administração pública estrangeira no CP?", "v": "Lei 10.467/2002."},
-    {"f": "Qual princípio constitucional o curso cita como base desses crimes?", "v": "Cooperação internacional para o progresso da humanidade (art. 4º, IX, CF)."},
-    {"f": "Caso: servidor brasileiro recebe vantagem para liberar licitação nacional. Qual tipo se aplica ao servidor?", "v": "Não é o art. 337-B. Como o servidor é brasileiro e não há transação internacional, o caso é de corrupção passiva (art. 317)."},
-    {"f": "Quem oferece vantagem a funcionário brasileiro para um ato de ofício responde por qual crime?", "v": "Corrupção ativa, art. 333."},
-    {"f": "Em qual modalidade do art. 337-C a tentativa é mais fácil de visualizar?", "v": "Na obtenção, porque o crime é material."},
-    {"f": "Quando a lei não diz a natureza da ação penal, qual é a regra?", "v": "Ação penal pública incondicionada."},
-    {"f": "Caso: o agente dá um agrado após o ato de ofício, sem promessa anterior. Há corrupção ativa?", "v": "Não. Sem oferta ou promessa anterior, não há o verbo do tipo."},
-    {"f": "No golpe do falso intermediário, quem paga a vantagem é o que para o direito?", "v": "Vítima do golpe, e não o autor do 337-C."},
-    {"f": "Qual é o aumento de pena do art. 337-C se o intermediário insinua que o funcionário também recebe?", "v": "Metade."},
-    {"f": "Qual a finalidade específica exigida no art. 337-B?", "v": "Levar o funcionário a praticar, omitir ou retardar ato de ofício."}
+    {
+      "f": "Art. 337-D: quem exerce função estatal estrangeira sem receber remuneração é funcionário público estrangeiro?",
+      "v": "Sim. A lei inclui quem atua transitoriamente ou sem remuneração."
+    },
+    {
+      "f": "Empregado de empresa controlada pelo Estado estrangeiro é funcionário público estrangeiro?",
+      "v": "Sim, por equiparação do parágrafo único do art. 337-D."
+    },
+    {
+      "f": "Quem atua em organização pública internacional entra no conceito de funcionário estrangeiro?",
+      "v": "Sim, pela equiparação do parágrafo único do art. 337-D."
+    },
+    {
+      "f": "Pena da corrupção ativa em transação comercial internacional (art. 337-B)?",
+      "v": "Reclusão de 1 a 8 anos e multa."
+    },
+    {
+      "f": "Pena do tráfico de influência em transação comercial internacional (art. 337-C)?",
+      "v": "Reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Majorante do art. 337-B: quanto aumenta?",
+      "v": "Um terço, se o funcionário retarda ou omite o ato, ou o pratica infringindo dever, por causa da vantagem."
+    },
+    {
+      "f": "Majorante do art. 337-C: quanto aumenta?",
+      "v": "Metade, se o agente alega ou insinua que o funcionário também recebe."
+    },
+    {
+      "f": "Pena da corrupção ativa de funcionário brasileiro (art. 333)?",
+      "v": "Reclusão de 2 a 12 anos e multa."
+    },
+    {
+      "f": "Pena do tráfico de influência comum (art. 332)?",
+      "v": "Reclusão de 2 a 5 anos e multa."
+    },
+    {
+      "f": "Caso: empresa oferece vantagem a fiscal estrangeiro para acelerar a importação. Qual o tipo?",
+      "v": "Art. 337-B. A oferta se consuma quando chega ao conhecimento do funcionário."
+    },
+    {
+      "f": "Caso: intermediário cobra de empresário para falar com agente estrangeiro, sem ligação real com ele. Qual o tipo?",
+      "v": "Art. 337-C. Cobrar basta, e não é preciso ter influência real."
+    },
+    {
+      "f": "Na modalidade dar do art. 337-B, quando o crime se consuma?",
+      "v": "Com a entrega efetiva da vantagem ao funcionário."
+    },
+    {
+      "f": "No art. 337-C, a modalidade obter é formal ou material?",
+      "v": "Material: exige que a vantagem seja efetivamente obtida."
+    },
+    {
+      "f": "Solicitar, exigir ou cobrar (art. 337-C) é crime formal ou material?",
+      "v": "Formal: consuma-se com o pedido, a exigência ou a cobrança."
+    },
+    {
+      "f": "Há forma culposa nos arts. 337-B e 337-C?",
+      "v": "Não. Os crimes são dolosos."
+    },
+    {
+      "f": "Qual é a ação penal nos arts. 337-B e 337-C?",
+      "v": "Pública incondicionada."
+    },
+    {
+      "f": "Qual é o sujeito ativo do art. 337-B?",
+      "v": "Qualquer pessoa: é crime comum."
+    },
+    {
+      "f": "O sujeito passivo do art. 337-B é consenso na doutrina?",
+      "v": "Não. Há divergência: administração estrangeira ou credibilidade do comércio internacional."
+    },
+    {
+      "f": "Em quais modalidades do art. 337-B a tentativa é possível?",
+      "v": "Nas três: prometer, oferecer e dar."
+    },
+    {
+      "f": "Qual é o critério para distinguir o art. 333 do art. 337-B?",
+      "v": "O alvo: funcionário brasileiro (333) ou estrangeiro em transação comercial internacional (337-B)."
+    },
+    {
+      "f": "Qual é o critério para distinguir o art. 332 do art. 337-C?",
+      "v": "O alvo: funcionário brasileiro (332) ou estrangeiro em transação comercial internacional (337-C)."
+    },
+    {
+      "f": "O que significa a expressão a pretexto de influir (art. 337-C)?",
+      "v": "A promessa de intervenção, que pode ser falsa. O crime existe mesmo sem influência real."
+    },
+    {
+      "f": "Em que capítulo do CP ficam os crimes contra a administração estrangeira?",
+      "v": "Capítulo II-A do Título XI, arts. 337-B a 337-D."
+    },
+    {
+      "f": "Qual lei introduziu os crimes contra a administração pública estrangeira no CP?",
+      "v": "Lei 10.467/2002."
+    },
+    {
+      "f": "Qual princípio constitucional o curso cita como base desses crimes?",
+      "v": "Cooperação internacional para o progresso da humanidade (art. 4º, IX, CF)."
+    },
+    {
+      "f": "Caso: servidor brasileiro recebe vantagem para liberar licitação nacional. Qual tipo se aplica ao servidor?",
+      "v": "Não é o art. 337-B. Como o servidor é brasileiro e não há transação internacional, o caso é de corrupção passiva (art. 317)."
+    },
+    {
+      "f": "Quem oferece vantagem a funcionário brasileiro para um ato de ofício responde por qual crime?",
+      "v": "Corrupção ativa, art. 333."
+    },
+    {
+      "f": "Em qual modalidade do art. 337-C a tentativa é mais fácil de visualizar?",
+      "v": "Na obtenção, porque o crime é material."
+    },
+    {
+      "f": "Quando a lei não diz a natureza da ação penal, qual é a regra?",
+      "v": "Ação penal pública incondicionada."
+    },
+    {
+      "f": "Caso: o agente dá um agrado após o ato de ofício, sem promessa anterior. Há corrupção ativa?",
+      "v": "Não. Sem oferta ou promessa anterior, não há o verbo do tipo."
+    },
+    {
+      "f": "No golpe do falso intermediário, quem paga a vantagem é o que para o direito?",
+      "v": "Vítima do golpe, e não o autor do 337-C."
+    },
+    {
+      "f": "Qual é o aumento de pena do art. 337-C se o intermediário insinua que o funcionário também recebe?",
+      "v": "Metade."
+    },
+    {
+      "f": "Qual a finalidade específica exigida no art. 337-B?",
+      "v": "Levar o funcionário a praticar, omitir ou retardar ato de ofício."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considere-se funcionário público estrangeiro, para fins penais, o empregado de empresa controlada, direta ou indiretamente, pelo poder público de país estrangeiro.", "alternativas": [], "gabarito": "C", "comentario": "A resposta está no parágrafo único do art. 337-D, que equipara a funcionário público estrangeiro quem atua em empresa controlada pelo poder público estrangeiro. A equiparação vale para os efeitos penais, mesmo sem cargo estatal direto."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um servidor público brasileiro que recebe vantagem indevida para retardar um ato de ofício de sua repartição, sem ligação com transação internacional, responde pelo crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B do CP.", "alternativas": [], "gabarito": "E", "comentario": "O 337-B pune quem oferece a vantagem a funcionário estrangeiro em transação internacional, e não o servidor brasileiro que a recebe. No caso, o funcionário é brasileiro, então a conduta, se houver, é de corrupção passiva ou de outro crime funcional, e não do 337-B."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na corrupção ativa em transação comercial internacional, a tentativa é admissível nas modalidades prometer, oferecer e dar.", "alternativas": [], "gabarito": "C", "comentario": "O crime admite tentativa nas três modalidades do art. 337-B. Como a oferta e a promessa se consumam com a ciência do funcionário, a tentativa ocorre quando a proposta não chega a ele, por exemplo se for interceptada no caminho."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a consumação da corrupção ativa em transação comercial internacional, na modalidade de oferta, é indispensável que o funcionário público estrangeiro efetivamente receba a vantagem.", "alternativas": [], "gabarito": "E", "comentario": "Na oferta e na promessa, o crime se consuma quando a proposta chega ao conhecimento do funcionário, independentemente de ele aceitar ou receber algo. A entrega só é exigida na modalidade dar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um intermediário solicita a um empresário uma quantia para influir em ato de funcionário público estrangeiro relacionado a transação comercial internacional, sem ter qualquer ligação real com esse funcionário. Nessa situação, o intermediário pratica o crime de tráfico de influência em transação comercial internacional, mesmo sem intenção de cumprir a promessa.", "alternativas": [], "gabarito": "C", "comentario": "O art. 337-C usa a expressão a pretexto de influir, o que significa que o pretexto pode ser fingido. O agente que pede a vantagem sem ter real influência comete o crime, porque a conduta de solicitar já está tipificada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o intermediário do crime de tráfico de influência em transação comercial internacional alega que parte da vantagem será destinada ao funcionário estrangeiro, a pena deve ser aumentada de um terço.", "alternativas": [], "gabarito": "E", "comentario": "O parágrafo único do art. 337-C prevê aumento de metade, e não de um terço. O aumento de um terço é o do art. 337-B, que trata do funcionário que retarda ou omite o ato em razão da vantagem."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na modalidade obter do crime de tráfico de influência em transação comercial internacional, o crime é material, pois exige que a vantagem seja efetivamente obtida pelo agente.", "alternativas": [], "gabarito": "C", "comentario": "Os núcleos solicitar, exigir e cobrar consumam o crime com o pedido, a exigência ou a cobrança, por isso são formais. Já o núcleo obter depende de a vantagem chegar ao agente, o que torna o crime material nessa modalidade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os crimes previstos nos arts. 337-B e 337-C do Código Penal são de ação penal privada, dependendo de queixa do ofendido.", "alternativas": [], "gabarito": "E", "comentario": "Os dois crimes são de ação penal pública incondicionada. A lei não exige representação nem queixa, e a regra geral do sistema penal é a da ação pública incondicionada quando a lei não diz o contrário."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os crimes contra a administração pública estrangeira, previstos nos arts. 337-B a 337-D do Código Penal, são punidos somente a título de dolo, não havendo previsão de forma culposa.", "alternativas": [], "gabarito": "C", "comentario": "Esses crimes exigem dolo e a finalidade específica de agir do tipo. Não há modalidade culposa, e a ausência de previsão legal impede a punição por culpa."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um funcionário público brasileiro que, em licitação nacional, recebe vantagem para favorecer uma empresa estrangeira pratica o crime do art. 337-B do Código Penal.", "alternativas": [], "gabarito": "E", "comentario": "O 337-B pune quem oferece a vantagem a funcionário estrangeiro em transação comercial internacional, e não o funcionário brasileiro que recebe. Para o servidor brasileiro, o caso seria de corrupção passiva, art. 317, e a licitação nacional não é transação comercial internacional."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um intermediário que cobra de um empresário estrangeiro uma quantia para influir em ato de funcionário de outro país, afirmando que parte dela será destinada ao próprio funcionário, responde pelo crime do art. 337-C com a pena aumentada de metade.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 337-C aumenta a pena da metade quando o agente alega ou insinua que a vantagem também vai ao funcionário estrangeiro. A hipótese descrita se encaixa nessa majorante."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Os crimes dos arts. 337-B e 337-C do Código Penal são crimes próprios, cujo sujeito ativo deve ser, obrigatoriamente, funcionário público estrangeiro.", "alternativas": [], "gabarito": "E", "comentario": "Os sujeitos ativos são comuns, ou seja, qualquer pessoa pode praticar os crimes. O funcionário estrangeiro é o alvo da vantagem, e não o autor do crime."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B do Código Penal, é punido com reclusão, de um a oito anos, e multa, para quem oferece vantagem indevida a funcionário público estrangeiro.", "alternativas": [], "gabarito": "C", "comentario": "A pena do caput do art. 337-B é de reclusão de um a oito anos e multa. A conduta de oferecer a vantagem a funcionário estrangeiro para o ato ligado à transação comercial internacional está dentro do tipo."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pela regra do Código Penal, a pena do art. 337-B é aumentada de metade quando, em razão da vantagem, o funcionário público estrangeiro retarda ou omite o ato de ofício.", "alternativas": [], "gabarito": "E", "comentario": "A majorante do art. 337-B é de um terço, e não de metade. O aumento de metade é o do parágrafo único do art. 337-C, que trata de alegação de que o funcionário também recebe."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta acerca dos crimes contra a administração pública estrangeira.", "alternativas": ["A) Quem oferece vantagem a funcionário estrangeiro responde por corrupção ativa comum, prevista no art. 333 do CP.", "B) O conceito de funcionário público estrangeiro exclui quem atua em representações diplomáticas.", "C) A corrupção ativa em transação comercial internacional é punida com reclusão de um a oito anos e multa.", "D) O crime do art. 337-C é de ação penal privada.", "E) O crime do art. 337-B é punido também na forma culposa."], "gabarito": "C", "comentario": "O art. 337-B prevê reclusão de um a oito anos e multa, e esta é a alternativa correta. A alternativa A erra porque o art. 333 é para funcionário brasileiro. A B erra porque o art. 337-D inclui representações diplomáticas. A D erra porque a ação é pública incondicionada, e a E erra porque não há forma culposa."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um intermediário solicita a um empresário certa quantia para influir em ato de funcionário público estrangeiro relacionado a transação comercial internacional, sem nenhuma ligação real com esse funcionário. Sobre o caso, assinale a alternativa correta.", "alternativas": ["A) O intermediário responde por corrupção ativa em transação comercial internacional, pois é quem oferece a vantagem.", "B) Não há crime, pois o intermediário não tem influência real sobre o funcionário.", "C) Responde por tráfico de influência em transação comercial internacional, previsto no art. 337-C, pois a solicitação consuma o crime, ainda que não haja influência real.", "D) Responde por estelionato, pois o Código Penal exige fraude patrimonial para este tipo de conduta.", "E) Responde por tráfico de influência comum, previsto no art. 332, por se tratar de funcionário estrangeiro."], "gabarito": "C", "comentario": "A conduta de solicitar a vantagem a pretexto de influir se enquadra no art. 337-C, cuja consumação é formal. A alternativa A confunde o intermediário com quem oferece, que seria o 337-B. A B erra porque o pretexto pode ser falso. A D erra porque o caso não exige fraude patrimonial. A E erra porque o art. 332 trata de funcionário brasileiro."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Ana oferece uma vantagem indevida a um funcionário de órgão estrangeiro para que ele retarde um ato de ofício ligado a uma transação comercial internacional. Em razão da vantagem, o funcionário retarda o ato e infringe dever funcional. Sobre a pena de Ana, assinale a alternativa correta.", "alternativas": ["A) Não pode ser aumentada, pois o crime é de oferta e não de recebimento.", "B) Deve ser de dois a doze anos, por seguir o regime do art. 333.", "C) É de reclusão de um a oito anos, sem majorante, pois a majorante vale apenas para o funcionário.", "D) É de reclusão de um a oito anos, aumentada de um terço, pois o funcionário retardou o ato em razão da vantagem.", "E) É de dois a cinco anos, por seguir o tráfico de influência."], "gabarito": "D", "comentario": "O caput do art. 337-B tem pena de um a oito anos, e o parágrafo único aumenta de um terço quando o funcionário retarda ou omite o ato em razão da vantagem. A alternativa A erra, pois a majorante do 337-B não depende de quem recebe. A B erra porque o funcionário é estrangeiro. A C erra porque a majorante existe. A E erra porque o tráfico de influência não se aplica à oferta."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a distinção entre os arts. 333 e 337-B do Código Penal, assinale a alternativa correta.", "alternativas": ["A) O art. 333 se aplica a funcionário estrangeiro em qualquer transação, e o 337-B, a funcionário brasileiro.", "B) O art. 333 pune a oferta a funcionário público brasileiro, com pena de dois a doze anos; o 337-B pune a oferta a funcionário estrangeiro ligada à transação comercial internacional, com pena de um a oito anos.", "C) Ambos têm pena de um a oito anos.", "D) O art. 337-B exige que a vantagem seja efetivamente recebida em todas as modalidades.", "E) Ambos admitem a forma culposa."], "gabarito": "B", "comentario": "A alternativa B traz o alvo e a pena corretos de cada tipo. A A inverte os alvos. A C erra porque o 333 tem pena de dois a doze anos. A D erra porque na oferta e na promessa basta a ciência do funcionário. A E erra porque os dois crimes são dolosos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à consumação e à tentativa no crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B, assinale a alternativa correta.", "alternativas": ["A) A tentativa não é possível em nenhuma modalidade.", "B) A oferta se consuma apenas com o pagamento da vantagem.", "C) A promessa se consuma no momento em que o funcionário recebe a vantagem.", "D) A modalidade dar se consuma com a simples oferta.", "E) A tentativa é possível nas três modalidades, e a modalidade dar se consuma com a entrega da vantagem."], "gabarito": "E", "comentario": "A alternativa E resume as duas regras: a tentativa vale para prometer, oferecer e dar, e a entrega consuma a modalidade dar. A A erra porque a tentativa é possível. A B e a C erram porque oferta e promessa se consumam com a ciência do funcionário. A D erra porque a modalidade dar exige a entrega."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o funcionário público estrangeiro para fins penais, assinale a alternativa correta.", "alternativas": ["A) Considera-se quem exerce função em entidade estatal de outro país, ainda que transitoriamente ou sem remuneração.", "B) Não se considera quem trabalha em representação diplomática, pois não é entidade estatal.", "C) Exige-se remuneração e vínculo permanente com o Estado estrangeiro.", "D) Organização pública internacional não entra no conceito, nem por equiparação.", "E) Empresas controladas pelo Estado estrangeiro estão fora do conceito."], "gabarito": "A", "comentario": "O caput do art. 337-D inclui quem atua de forma transitória ou sem remuneração, e por isso a alternativa A está correta. A B erra porque o próprio art. 337-D inclui representações diplomáticas. A C erra porque a lei dispensa remuneração e vínculo permanente. A D e a E erram porque o parágrafo único equipara organizações internacionais e empresas controladas."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de tráfico de influência em transação comercial internacional, previsto no art. 337-C do Código Penal, assinale a alternativa correta.", "alternativas": ["A) Tem pena de dois a doze anos de reclusão.", "B) Só se consuma com a efetiva obtenção da vantagem, em todas as modalidades.", "C) A majorante é de um terço quando o agente insinua que o funcionário também recebe.", "D) A majorante é de metade quando o agente alega ou insinua que a vantagem também é destinada ao funcionário estrangeiro.", "E) É de ação penal privada, dependendo de queixa do ofendido."], "gabarito": "D", "comentario": "O parágrafo único do art. 337-C prevê aumento de metade nessa hipótese, o que torna a alternativa D correta. A A traz a pena do art. 333. A B erra porque solicitar e cobrar são formais. A C erra porque a majorante é de metade. A E erra porque a ação é pública incondicionada."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Um servidor público brasileiro, em licitação nacional, pede vantagem para si. Assinale a alternativa que indica corretamente se a conduta se enquadra no art. 337-C do Código Penal.", "alternativas": ["A) Sim, pois o crime é de tráfico de influência em transação comercial internacional.", "B) Não, porque o art. 337-C trata de funcionário estrangeiro em transação comercial internacional, e o caso seria de outro tipo penal, como a corrupção passiva.", "C) Sim, pois qualquer funcionário pode ser sujeito passivo do art. 337-C.", "D) Não, porque o crime é de ação penal pública condicionada.", "E) Sim, pois a tentativa não é admitida neste crime."], "gabarito": "B", "comentario": "O art. 337-C exige funcionário estrangeiro e transação comercial internacional, o que não ocorre no caso. A conduta do servidor brasileiro, se típica, é de outro crime funcional, como a corrupção passiva. A A, a C e a E erram porque o tipo não se aplica. A D erra porque a ação é pública incondicionada."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Considere-se funcionário público estrangeiro, para fins penais, o empregado de empresa controlada, direta ou indiretamente, pelo poder público de país estrangeiro.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A resposta está no parágrafo único do art. 337-D, que equipara a funcionário público estrangeiro quem atua em empresa controlada pelo poder público estrangeiro. A equiparação vale para os efeitos penais, mesmo sem cargo estatal direto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um servidor público brasileiro que recebe vantagem indevida para retardar um ato de ofício de sua repartição, sem ligação com transação internacional, responde pelo crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B do CP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O 337-B pune quem oferece a vantagem a funcionário estrangeiro em transação internacional, e não o servidor brasileiro que a recebe. No caso, o funcionário é brasileiro, então a conduta, se houver, é de corrupção passiva ou de outro crime funcional, e não do 337-B."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na corrupção ativa em transação comercial internacional, a tentativa é admissível nas modalidades prometer, oferecer e dar.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O crime admite tentativa nas três modalidades do art. 337-B. Como a oferta e a promessa se consumam com a ciência do funcionário, a tentativa ocorre quando a proposta não chega a ele, por exemplo se for interceptada no caminho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a consumação da corrupção ativa em transação comercial internacional, na modalidade de oferta, é indispensável que o funcionário público estrangeiro efetivamente receba a vantagem.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Na oferta e na promessa, o crime se consuma quando a proposta chega ao conhecimento do funcionário, independentemente de ele aceitar ou receber algo. A entrega só é exigida na modalidade dar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um intermediário solicita a um empresário uma quantia para influir em ato de funcionário público estrangeiro relacionado a transação comercial internacional, sem ter qualquer ligação real com esse funcionário. Nessa situação, o intermediário pratica o crime de tráfico de influência em transação comercial internacional, mesmo sem intenção de cumprir a promessa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 337-C usa a expressão a pretexto de influir, o que significa que o pretexto pode ser fingido. O agente que pede a vantagem sem ter real influência comete o crime, porque a conduta de solicitar já está tipificada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o intermediário do crime de tráfico de influência em transação comercial internacional alega que parte da vantagem será destinada ao funcionário estrangeiro, a pena deve ser aumentada de um terço.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O parágrafo único do art. 337-C prevê aumento de metade, e não de um terço. O aumento de um terço é o do art. 337-B, que trata do funcionário que retarda ou omite o ato em razão da vantagem."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na modalidade obter do crime de tráfico de influência em transação comercial internacional, o crime é material, pois exige que a vantagem seja efetivamente obtida pelo agente.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Os núcleos solicitar, exigir e cobrar consumam o crime com o pedido, a exigência ou a cobrança, por isso são formais. Já o núcleo obter depende de a vantagem chegar ao agente, o que torna o crime material nessa modalidade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes previstos nos arts. 337-B e 337-C do Código Penal são de ação penal privada, dependendo de queixa do ofendido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Os dois crimes são de ação penal pública incondicionada. A lei não exige representação nem queixa, e a regra geral do sistema penal é a da ação pública incondicionada quando a lei não diz o contrário."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes contra a administração pública estrangeira, previstos nos arts. 337-B a 337-D do Código Penal, são punidos somente a título de dolo, não havendo previsão de forma culposa.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Esses crimes exigem dolo e a finalidade específica de agir do tipo. Não há modalidade culposa, e a ausência de previsão legal impede a punição por culpa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um funcionário público brasileiro que, em licitação nacional, recebe vantagem para favorecer uma empresa estrangeira pratica o crime do art. 337-B do Código Penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O 337-B pune quem oferece a vantagem a funcionário estrangeiro em transação comercial internacional, e não o funcionário brasileiro que recebe. Para o servidor brasileiro, o caso seria de corrupção passiva, art. 317, e a licitação nacional não é transação comercial internacional."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um intermediário que cobra de um empresário estrangeiro uma quantia para influir em ato de funcionário de outro país, afirmando que parte dela será destinada ao próprio funcionário, responde pelo crime do art. 337-C com a pena aumentada de metade.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 337-C aumenta a pena da metade quando o agente alega ou insinua que a vantagem também vai ao funcionário estrangeiro. A hipótese descrita se encaixa nessa majorante."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Os crimes dos arts. 337-B e 337-C do Código Penal são crimes próprios, cujo sujeito ativo deve ser, obrigatoriamente, funcionário público estrangeiro.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Os sujeitos ativos são comuns, ou seja, qualquer pessoa pode praticar os crimes. O funcionário estrangeiro é o alvo da vantagem, e não o autor do crime."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B do Código Penal, é punido com reclusão, de um a oito anos, e multa, para quem oferece vantagem indevida a funcionário público estrangeiro.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A pena do caput do art. 337-B é de reclusão de um a oito anos e multa. A conduta de oferecer a vantagem a funcionário estrangeiro para o ato ligado à transação comercial internacional está dentro do tipo."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pela regra do Código Penal, a pena do art. 337-B é aumentada de metade quando, em razão da vantagem, o funcionário público estrangeiro retarda ou omite o ato de ofício.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A majorante do art. 337-B é de um terço, e não de metade. O aumento de metade é o do parágrafo único do art. 337-C, que trata de alegação de que o funcionário também recebe."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta acerca dos crimes contra a administração pública estrangeira.",
+      "alternativas": [
+        "A) Quem oferece vantagem a funcionário estrangeiro responde por corrupção ativa comum, prevista no art. 333 do CP.",
+        "B) O conceito de funcionário público estrangeiro exclui quem atua em representações diplomáticas.",
+        "C) A corrupção ativa em transação comercial internacional é punida com reclusão de um a oito anos e multa.",
+        "D) O crime do art. 337-C é de ação penal privada.",
+        "E) O crime do art. 337-B é punido também na forma culposa."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 337-B prevê reclusão de um a oito anos e multa, e esta é a alternativa correta. A alternativa A erra porque o art. 333 é para funcionário brasileiro. A B erra porque o art. 337-D inclui representações diplomáticas. A D erra porque a ação é pública incondicionada, e a E erra porque não há forma culposa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um intermediário solicita a um empresário certa quantia para influir em ato de funcionário público estrangeiro relacionado a transação comercial internacional, sem nenhuma ligação real com esse funcionário. Sobre o caso, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O intermediário responde por corrupção ativa em transação comercial internacional, pois é quem oferece a vantagem.",
+        "B) Não há crime, pois o intermediário não tem influência real sobre o funcionário.",
+        "C) Responde por tráfico de influência em transação comercial internacional, previsto no art. 337-C, pois a solicitação consuma o crime, ainda que não haja influência real.",
+        "D) Responde por estelionato, pois o Código Penal exige fraude patrimonial para este tipo de conduta.",
+        "E) Responde por tráfico de influência comum, previsto no art. 332, por se tratar de funcionário estrangeiro."
+      ],
+      "gabarito": "C",
+      "comentario": "A conduta de solicitar a vantagem a pretexto de influir se enquadra no art. 337-C, cuja consumação é formal. A alternativa A confunde o intermediário com quem oferece, que seria o 337-B. A B erra porque o pretexto pode ser falso. A D erra porque o caso não exige fraude patrimonial. A E erra porque o art. 332 trata de funcionário brasileiro."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Ana oferece uma vantagem indevida a um funcionário de órgão estrangeiro para que ele retarde um ato de ofício ligado a uma transação comercial internacional. Em razão da vantagem, o funcionário retarda o ato e infringe dever funcional. Sobre a pena de Ana, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Não pode ser aumentada, pois o crime é de oferta e não de recebimento.",
+        "B) Deve ser de dois a doze anos, por seguir o regime do art. 333.",
+        "C) É de reclusão de um a oito anos, sem majorante, pois a majorante vale apenas para o funcionário.",
+        "D) É de reclusão de um a oito anos, aumentada de um terço, pois o funcionário retardou o ato em razão da vantagem.",
+        "E) É de dois a cinco anos, por seguir o tráfico de influência."
+      ],
+      "gabarito": "D",
+      "comentario": "O caput do art. 337-B tem pena de um a oito anos, e o parágrafo único aumenta de um terço quando o funcionário retarda ou omite o ato em razão da vantagem. A alternativa A erra, pois a majorante do 337-B não depende de quem recebe. A B erra porque o funcionário é estrangeiro. A C erra porque a majorante existe. A E erra porque o tráfico de influência não se aplica à oferta."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a distinção entre os arts. 333 e 337-B do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O art. 333 se aplica a funcionário estrangeiro em qualquer transação, e o 337-B, a funcionário brasileiro.",
+        "B) O art. 333 pune a oferta a funcionário público brasileiro, com pena de dois a doze anos; o 337-B pune a oferta a funcionário estrangeiro ligada à transação comercial internacional, com pena de um a oito anos.",
+        "C) Ambos têm pena de um a oito anos.",
+        "D) O art. 337-B exige que a vantagem seja efetivamente recebida em todas as modalidades.",
+        "E) Ambos admitem a forma culposa."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B traz o alvo e a pena corretos de cada tipo. A A inverte os alvos. A C erra porque o 333 tem pena de dois a doze anos. A D erra porque na oferta e na promessa basta a ciência do funcionário. A E erra porque os dois crimes são dolosos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à consumação e à tentativa no crime de corrupção ativa em transação comercial internacional, previsto no art. 337-B, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A tentativa não é possível em nenhuma modalidade.",
+        "B) A oferta se consuma apenas com o pagamento da vantagem.",
+        "C) A promessa se consuma no momento em que o funcionário recebe a vantagem.",
+        "D) A modalidade dar se consuma com a simples oferta.",
+        "E) A tentativa é possível nas três modalidades, e a modalidade dar se consuma com a entrega da vantagem."
+      ],
+      "gabarito": "E",
+      "comentario": "A alternativa E resume as duas regras: a tentativa vale para prometer, oferecer e dar, e a entrega consuma a modalidade dar. A A erra porque a tentativa é possível. A B e a C erram porque oferta e promessa se consumam com a ciência do funcionário. A D erra porque a modalidade dar exige a entrega."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o funcionário público estrangeiro para fins penais, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Considera-se quem exerce função em entidade estatal de outro país, ainda que transitoriamente ou sem remuneração.",
+        "B) Não se considera quem trabalha em representação diplomática, pois não é entidade estatal.",
+        "C) Exige-se remuneração e vínculo permanente com o Estado estrangeiro.",
+        "D) Organização pública internacional não entra no conceito, nem por equiparação.",
+        "E) Empresas controladas pelo Estado estrangeiro estão fora do conceito."
+      ],
+      "gabarito": "A",
+      "comentario": "O caput do art. 337-D inclui quem atua de forma transitória ou sem remuneração, e por isso a alternativa A está correta. A B erra porque o próprio art. 337-D inclui representações diplomáticas. A C erra porque a lei dispensa remuneração e vínculo permanente. A D e a E erram porque o parágrafo único equipara organizações internacionais e empresas controladas."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de tráfico de influência em transação comercial internacional, previsto no art. 337-C do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Tem pena de dois a doze anos de reclusão.",
+        "B) Só se consuma com a efetiva obtenção da vantagem, em todas as modalidades.",
+        "C) A majorante é de um terço quando o agente insinua que o funcionário também recebe.",
+        "D) A majorante é de metade quando o agente alega ou insinua que a vantagem também é destinada ao funcionário estrangeiro.",
+        "E) É de ação penal privada, dependendo de queixa do ofendido."
+      ],
+      "gabarito": "D",
+      "comentario": "O parágrafo único do art. 337-C prevê aumento de metade nessa hipótese, o que torna a alternativa D correta. A A traz a pena do art. 333. A B erra porque solicitar e cobrar são formais. A C erra porque a majorante é de metade. A E erra porque a ação é pública incondicionada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Um servidor público brasileiro, em licitação nacional, pede vantagem para si. Assinale a alternativa que indica corretamente se a conduta se enquadra no art. 337-C do Código Penal.",
+      "alternativas": [
+        "A) Sim, pois o crime é de tráfico de influência em transação comercial internacional.",
+        "B) Não, porque o art. 337-C trata de funcionário estrangeiro em transação comercial internacional, e o caso seria de outro tipo penal, como a corrupção passiva.",
+        "C) Sim, pois qualquer funcionário pode ser sujeito passivo do art. 337-C.",
+        "D) Não, porque o crime é de ação penal pública condicionada.",
+        "E) Sim, pois a tentativa não é admitida neste crime."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 337-C exige funcionário estrangeiro e transação comercial internacional, o que não ocorre no caso. A conduta do servidor brasileiro, se típica, é de outro crime funcional, como a corrupção passiva. A A, a C e a E erram porque o tipo não se aplica. A D erra porque a ação é pública incondicionada."
+    }
   ],
   "ofic": [],
   "lei": []
