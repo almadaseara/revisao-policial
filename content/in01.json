@@ -99,6 +99,20 @@
       ],
       "exemplo": "Quem aperta Win+S abre a pesquisa, não a captura. A diferença é a tecla Shift.",
       "atencao": "Win+V só mostra o histórico se a função estiver ligada nas configurações do sistema. Confira o status no seu computador."
+    },
+    {
+      "titulo": "I. Arquivos, pastas e atalhos do Windows: definições e exemplos",
+      "texto": [
+        "Arquivo é o conjunto de dados com nome e extensão, e pasta é o contêiner que organiza arquivos e outras pastas. Excluir um arquivo do disco pela tecla Delete o envia para a Lixeira, de onde pode ser restaurado, enquanto Shift+Delete o exclui de forma definitiva, sem passar pela Lixeira.",
+        "Copiar (Ctrl+C) mantém o original no lugar de origem; recortar (Ctrl+X) move o item ao colar. Renomear é feito com F2, e a seleção de vários itens usa Ctrl ou Shift com o clique."
+      ],
+      "itens": [
+        "Relatorio.docx enviado para a Lixeira com Delete: pode ser restaurado.",
+        "Mesmo arquivo excluído com Shift+Delete: exclusão definitiva.",
+        "Ctrl+X seguido de Ctrl+V: o item é movido, e não copiado."
+      ],
+      "exemplo": "Um arquivo removido da Lixeira, ou excluído com Shift+Delete, não pode ser recuperado pelo próprio Explorador de Arquivos.",
+      "atencao": "Pegadinha: a banca confunde Ctrl+C com Ctrl+X. Copiar mantém o original, e recortar remove o original ao colar."
     }
   ],
   "mnem": [],
@@ -193,74 +207,498 @@
     }
   ],
   "prova": [
-    {"ponto": "Requisitos mínimos do Windows 11 (RAM, armazenamento, TPM 2.0)", "banca": "Cebraspe", "como": "A banca troca um número. Memorize 4 GB, 64 GB e TPM 2.0."},
-    {"ponto": "Win+E abre o Explorador de Arquivos", "banca": "Cebraspe", "como": "Troca de tecla com Win+R ou Win+I é o erro típico."},
-    {"ponto": "Criar pasta: Ctrl+Shift+N", "banca": "Cebraspe", "como": "Ctrl+N abre nova janela, e a banca usa essa diferença."},
-    {"ponto": "Renomear com F2", "banca": "Cebraspe", "como": "F2 é a resposta; outras teclas de função aparecem como distratores."},
-    {"ponto": "Excluir sem Lixeira: Shift+Del", "banca": "Cebraspe", "como": "Del envia para a Lixeira; Shift+Del não envia. A alternativa que diz o contrário é errada."},
-    {"ponto": "Arrastar entre unidades copia; na mesma unidade move", "banca": "Cebraspe", "como": "Item que afirma que arrastar entre unidades move é errado. Ctrl força cópia, Shift força movimento."},
-    {"ponto": "Extensões de arquivo ocultas por padrão", "banca": "Cebraspe", "como": "Caminho do menu Exibir, Mostrar, Extensões de nome de arquivo."},
-    {"ponto": "Seleção: Ctrl para não contíguos, Shift para intervalo", "banca": "Cebraspe", "como": "Troca de Ctrl por Shift torna a alternativa errada."},
-    {"ponto": "Desfazer (Ctrl+Z) e refazer (Ctrl+Y)", "banca": "Cebraspe", "como": "Ctrl+Z e Ctrl+Y são pares fáceis de inverter."},
-    {"ponto": "Gerenciador de Tarefas: Ctrl+Shift+Esc", "banca": "Cebraspe", "como": "Ctrl+Esc abre o Menu Iniciar, e a banca usa essa confusão."},
-    {"ponto": "Captura de tela: Win+Shift+S", "banca": "Cebraspe", "como": "Win+S abre a pesquisa; a captura exige Shift."},
-    {"ponto": "Configurações: Win+I e Windows Update", "banca": "Cebraspe", "como": "Painel de Controle e Configurações são interfaces diferentes."}
+    {
+      "ponto": "Requisitos mínimos do Windows 11 (RAM, armazenamento, TPM 2.0)",
+      "banca": "Cebraspe",
+      "como": "A banca troca um número. Memorize 4 GB, 64 GB e TPM 2.0."
+    },
+    {
+      "ponto": "Win+E abre o Explorador de Arquivos",
+      "banca": "Cebraspe",
+      "como": "Troca de tecla com Win+R ou Win+I é o erro típico."
+    },
+    {
+      "ponto": "Criar pasta: Ctrl+Shift+N",
+      "banca": "Cebraspe",
+      "como": "Ctrl+N abre nova janela, e a banca usa essa diferença."
+    },
+    {
+      "ponto": "Renomear com F2",
+      "banca": "Cebraspe",
+      "como": "F2 é a resposta; outras teclas de função aparecem como distratores."
+    },
+    {
+      "ponto": "Excluir sem Lixeira: Shift+Del",
+      "banca": "Cebraspe",
+      "como": "Del envia para a Lixeira; Shift+Del não envia. A alternativa que diz o contrário é errada."
+    },
+    {
+      "ponto": "Arrastar entre unidades copia; na mesma unidade move",
+      "banca": "Cebraspe",
+      "como": "Item que afirma que arrastar entre unidades move é errado. Ctrl força cópia, Shift força movimento."
+    },
+    {
+      "ponto": "Extensões de arquivo ocultas por padrão",
+      "banca": "Cebraspe",
+      "como": "Caminho do menu Exibir, Mostrar, Extensões de nome de arquivo."
+    },
+    {
+      "ponto": "Seleção: Ctrl para não contíguos, Shift para intervalo",
+      "banca": "Cebraspe",
+      "como": "Troca de Ctrl por Shift torna a alternativa errada."
+    },
+    {
+      "ponto": "Desfazer (Ctrl+Z) e refazer (Ctrl+Y)",
+      "banca": "Cebraspe",
+      "como": "Ctrl+Z e Ctrl+Y são pares fáceis de inverter."
+    },
+    {
+      "ponto": "Gerenciador de Tarefas: Ctrl+Shift+Esc",
+      "banca": "Cebraspe",
+      "como": "Ctrl+Esc abre o Menu Iniciar, e a banca usa essa confusão."
+    },
+    {
+      "ponto": "Captura de tela: Win+Shift+S",
+      "banca": "Cebraspe",
+      "como": "Win+S abre a pesquisa; a captura exige Shift."
+    },
+    {
+      "ponto": "Configurações: Win+I e Windows Update",
+      "banca": "Cebraspe",
+      "como": "Painel de Controle e Configurações são interfaces diferentes."
+    }
   ],
   "flash": [
-    {"f": "Requisito mínimo de RAM do Windows 11", "v": "4 GB."},
-    {"f": "Requisito mínimo de armazenamento do Windows 11", "v": "64 GB."},
-    {"f": "Chip de segurança exigido pelo Windows 11", "v": "TPM 2.0."},
-    {"f": "Atalho para abrir o Explorador de Arquivos", "v": "Win+E."},
-    {"f": "Atalho para abrir Configurações", "v": "Win+I."},
-    {"f": "Atalho para abrir Executar", "v": "Win+R."},
-    {"f": "Atalho para o menu de atalhos rápidos", "v": "Win+X."},
-    {"f": "Atalho para bloquear a sessão", "v": "Win+L."},
-    {"f": "Atalho para renomear um item", "v": "F2."},
-    {"f": "Atalho para ver propriedades", "v": "Alt+Enter."},
-    {"f": "Atalho para criar nova pasta no Explorador", "v": "Ctrl+Shift+N."},
-    {"f": "Atalho para atualizar a exibição da pasta", "v": "F5."},
-    {"f": "Atalho para pesquisar no Explorador", "v": "Ctrl+E ou Ctrl+F."},
-    {"f": "Atalho para subir um nível de pasta", "v": "Alt+seta para cima."},
-    {"f": "Arrastar arquivo na mesma unidade", "v": "Move por padrão."},
-    {"f": "Arrastar arquivo entre unidades diferentes", "v": "Copia por padrão."},
-    {"f": "Tecla para forçar cópia ao arrastar", "v": "Ctrl."},
-    {"f": "Tecla para forçar movimento ao arrastar", "v": "Shift."},
-    {"f": "Del", "v": "Envia o item para a Lixeira."},
-    {"f": "Shift+Del", "v": "Exclui sem passar pela Lixeira."},
-    {"f": "Esvaziar a Lixeira", "v": "Elimina os itens em definitivo."},
-    {"f": "Seleção de itens não contíguos", "v": "Ctrl+clique."},
-    {"f": "Seleção de intervalo", "v": "Shift+clique."},
-    {"f": "Selecionar tudo na pasta", "v": "Ctrl+A."},
-    {"f": "Extensões de arquivo no Windows 11", "v": "Ficam ocultas por padrão."},
-    {"f": "Caminho para mostrar extensões", "v": "Exibir, Mostrar, Extensões de nome de arquivo."},
-    {"f": "Atalho para o Gerenciador de Tarefas", "v": "Ctrl+Shift+Esc."},
-    {"f": "Atalho para o histórico da área de transferência", "v": "Win+V."},
-    {"f": "Atalho para captura de parte da tela", "v": "Win+Shift+S."},
-    {"f": "Caminho para atualização do Windows", "v": "Configurações, depois Windows Update."}
+    {
+      "f": "Requisito mínimo de RAM do Windows 11",
+      "v": "4 GB."
+    },
+    {
+      "f": "Requisito mínimo de armazenamento do Windows 11",
+      "v": "64 GB."
+    },
+    {
+      "f": "Chip de segurança exigido pelo Windows 11",
+      "v": "TPM 2.0."
+    },
+    {
+      "f": "Atalho para abrir o Explorador de Arquivos",
+      "v": "Win+E."
+    },
+    {
+      "f": "Atalho para abrir Configurações",
+      "v": "Win+I."
+    },
+    {
+      "f": "Atalho para abrir Executar",
+      "v": "Win+R."
+    },
+    {
+      "f": "Atalho para o menu de atalhos rápidos",
+      "v": "Win+X."
+    },
+    {
+      "f": "Atalho para bloquear a sessão",
+      "v": "Win+L."
+    },
+    {
+      "f": "Atalho para renomear um item",
+      "v": "F2."
+    },
+    {
+      "f": "Atalho para ver propriedades",
+      "v": "Alt+Enter."
+    },
+    {
+      "f": "Atalho para criar nova pasta no Explorador",
+      "v": "Ctrl+Shift+N."
+    },
+    {
+      "f": "Atalho para atualizar a exibição da pasta",
+      "v": "F5."
+    },
+    {
+      "f": "Atalho para pesquisar no Explorador",
+      "v": "Ctrl+E ou Ctrl+F."
+    },
+    {
+      "f": "Atalho para subir um nível de pasta",
+      "v": "Alt+seta para cima."
+    },
+    {
+      "f": "Arrastar arquivo na mesma unidade",
+      "v": "Move por padrão."
+    },
+    {
+      "f": "Arrastar arquivo entre unidades diferentes",
+      "v": "Copia por padrão."
+    },
+    {
+      "f": "Tecla para forçar cópia ao arrastar",
+      "v": "Ctrl."
+    },
+    {
+      "f": "Tecla para forçar movimento ao arrastar",
+      "v": "Shift."
+    },
+    {
+      "f": "Del",
+      "v": "Envia o item para a Lixeira."
+    },
+    {
+      "f": "Shift+Del",
+      "v": "Exclui sem passar pela Lixeira."
+    },
+    {
+      "f": "Esvaziar a Lixeira",
+      "v": "Elimina os itens em definitivo."
+    },
+    {
+      "f": "Seleção de itens não contíguos",
+      "v": "Ctrl+clique."
+    },
+    {
+      "f": "Seleção de intervalo",
+      "v": "Shift+clique."
+    },
+    {
+      "f": "Selecionar tudo na pasta",
+      "v": "Ctrl+A."
+    },
+    {
+      "f": "Extensões de arquivo no Windows 11",
+      "v": "Ficam ocultas por padrão."
+    },
+    {
+      "f": "Caminho para mostrar extensões",
+      "v": "Exibir, Mostrar, Extensões de nome de arquivo."
+    },
+    {
+      "f": "Atalho para o Gerenciador de Tarefas",
+      "v": "Ctrl+Shift+Esc."
+    },
+    {
+      "f": "Atalho para o histórico da área de transferência",
+      "v": "Win+V."
+    },
+    {
+      "f": "Atalho para captura de parte da tela",
+      "v": "Win+Shift+S."
+    },
+    {
+      "f": "Caminho para atualização do Windows",
+      "v": "Configurações, depois Windows Update."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho para abrir o Explorador de Arquivos no Windows 11.", "alternativas": ["A) Win+E", "B) Win+R", "C) Win+I", "D) Win+V", "E) Win+D"], "gabarito": "A", "comentario": "Win+E abre o Explorador de Arquivos. Win+R abre Executar, Win+I abre Configurações, Win+V abre o histórico da área de transferência e Win+D mostra a área de trabalho."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho para criar uma nova pasta dentro da janela do Explorador de Arquivos.", "alternativas": ["A) Ctrl+N", "B) Ctrl+Shift+N", "C) Ctrl+M", "D) Alt+N", "E) F7"], "gabarito": "B", "comentario": "Ctrl+Shift+N cria nova pasta. Ctrl+N abre uma nova janela do Explorador, o que é a pegadinha mais comum."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a tecla usada para renomear o item selecionado no Explorador de Arquivos.", "alternativas": ["A) F1", "B) F3", "C) F2", "D) F6", "E) F9"], "gabarito": "C", "comentario": "F2 renomeia o item selecionado. As demais teclas de função não têm essa função padrão no Explorador."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a combinação de teclas que exclui um arquivo sem enviá-lo para a Lixeira.", "alternativas": ["A) Del", "B) Ctrl+X", "C) Ctrl+D", "D) Shift+Del", "E) Alt+Del"], "gabarito": "D", "comentario": "Shift+Del exclui em definitivo, sem passar pela Lixeira. Del envia o item para a Lixeira, e Ctrl+X recorta."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre o comportamento de arrastar arquivos no Windows 11. A quantidade de itens certos é igual a: I. Arrastar dentro da mesma unidade move o arquivo por padrão. II. Arrastar para uma unidade diferente move o arquivo por padrão. III. Segurar Ctrl ao arrastar força a cópia. IV. Segurar Shift ao arrastar força o movimento.", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "D", "comentario": "Itens I, III e IV estão certos. O item II está errado, porque entre unidades diferentes o padrão é copiar."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o caminho para exibir as extensões dos arquivos no Explorador de Arquivos do Windows 11.", "alternativas": ["A) Configurações, depois Personalização, depois Fontes", "B) Exibir, depois Mostrar, depois Extensões de nome de arquivo", "C) Painel de Controle, depois Windows Update", "D) Ctrl+E e depois Teclado", "E) Painel de Controle, depois Teclado"], "gabarito": "B", "comentario": "O caminho certo está no menu Exibir do Explorador. Os demais caminhos levam a outras configurações ou a outro programa."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho para abrir o aplicativo Configurações do Windows 11.", "alternativas": ["A) Win+C", "B) Win+S", "C) Win+I", "D) Win+P", "E) Win+K"], "gabarito": "C", "comentario": "Win+I abre Configurações. Win+S abre a pesquisa, Win+P trata de projeção de tela e Win+K é de conexão de dispositivos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre os requisitos mínimos do Windows 11. A quantidade de itens certos é igual a: I. Armazenamento de 64 GB. II. Memória RAM de 4 GB. III. Chip TPM versão 2.0. IV. Memória RAM de 2 GB.", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "D", "comentario": "Itens I, II e III estão certos. O item IV está errado, pois 2 GB não atende ao mínimo de 4 GB."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que descreve corretamente o destino de um arquivo excluído com a tecla Del.", "alternativas": ["A) Vai direto para o lixo do sistema e não pode ser restaurado.", "B) Vai para a Lixeira, de onde pode ser restaurado até que ela seja esvaziada.", "C) É apagado do computador sem chance de recuperação.", "D) Fica salvo na memória RAM até o desligamento.", "E) É copiado automaticamente para o pendrive."], "gabarito": "B", "comentario": "Del envia o item para a Lixeira, e ele pode ser restaurado até que a Lixeira seja esvaziada. As demais descrições não correspondem ao comportamento padrão."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o caminho correto para verificar atualizações do Windows 11.", "alternativas": ["A) Painel de Controle, depois Mouse", "B) Exibir, depois Atualizar", "C) Win+E, depois Configurações", "D) Ctrl+Shift+Esc, depois Atualizações", "E) Configurações, depois Windows Update"], "gabarito": "E", "comentario": "A atualização fica em Configurações, na opção Windows Update. As demais opções levam a outros locais ou não existem com esse nome."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a tecla usada para selecionar itens não contíguos, um a um, no Explorador de Arquivos.", "alternativas": ["A) Ctrl+clique", "B) Shift+clique", "C) Alt+clique", "D) Clique duplo", "E) Ctrl+Shift+clique"], "gabarito": "A", "comentario": "Ctrl+clique seleciona itens não contíguos. Shift+clique seleciona um intervalo, o que é a confusão mais comum."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho que abre as propriedades do item selecionado.", "alternativas": ["A) Ctrl+N", "B) Alt+Enter", "C) F5", "D) Alt+F4", "E) Win+X"], "gabarito": "B", "comentario": "Alt+Enter abre as propriedades. Ctrl+N abre nova janela, F5 atualiza a exibição, Alt+F4 fecha a janela e Win+X abre o menu de atalhos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a tecla que atualiza a exibição da pasta no Explorador de Arquivos.", "alternativas": ["A) F2", "B) F3", "C) F5", "D) F8", "E) F12"], "gabarito": "C", "comentario": "F5 atualiza a exibição. F2 renomeia, e as demais teclas não têm essa função padrão no Explorador."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho que abre o histórico da área de transferência do Windows 11, quando a função está ativa.", "alternativas": ["A) Win+Tab", "B) Win+D", "C) Win+L", "D) Win+V", "E) Win+S"], "gabarito": "D", "comentario": "Win+V abre o histórico da área de transferência. Win+Tab abre a exibição de tarefas, Win+D mostra a área de trabalho, Win+L bloqueia a sessão e Win+S abre a pesquisa."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho que inicia a captura de parte da tela no Windows 11.", "alternativas": ["A) Win+Shift+C", "B) Win+C", "C) Ctrl+Shift+P", "D) Alt+Shift+S", "E) Win+Shift+S"], "gabarito": "E", "comentario": "Win+Shift+S abre a ferramenta de recorte. As demais combinações não são o atalho padrão de captura."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Julgue os itens sobre atalhos do Windows 11. A quantidade de itens certos é igual a: I. Win+I abre Configurações. II. Win+R abre Configurações. III. Win+L bloqueia a sessão. IV. Alt+F4 abre o Gerenciador de Tarefas.", "alternativas": ["A) 0", "B) 1", "C) 2", "D) 3", "E) 4"], "gabarito": "C", "comentario": "Itens I e III estão certos. O item II está errado, pois Win+R abre Executar. O item IV está errado, pois Alt+F4 fecha a janela ativa."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho para desfazer a última ação no Explorador de Arquivos.", "alternativas": ["A) Ctrl+X", "B) Ctrl+Y", "C) Ctrl+D", "D) Ctrl+U", "E) Ctrl+Z"], "gabarito": "E", "comentario": "Ctrl+Z desfaz. Ctrl+Y refaz a ação desfeita, Ctrl+X recorta, e as demais combinações não são padrão do Explorador."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a sequência correta para copiar um arquivo e colá-lo em outra pasta.", "alternativas": ["A) Ctrl+C para copiar e Ctrl+V para colar", "B) Ctrl+X para copiar e Ctrl+C para colar", "C) Ctrl+V para copiar e Ctrl+X para colar", "D) Ctrl+C para recortar e Ctrl+V para copiar", "E) Ctrl+X para colar e Ctrl+C para copiar"], "gabarito": "A", "comentario": "Ctrl+C copia, Ctrl+V cola. Ctrl+X recorta, o que move o arquivo ao colar. As demais inverteram a função de uma das teclas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o caminho para criar uma nova pasta pelo menu da barra de comandos do Explorador.", "alternativas": ["A) Exibir, depois Pasta", "B) Arquivo, depois Nova", "C) Novo, depois Pasta", "D) Configurações, depois Pasta", "E) Propriedades, depois Criar"], "gabarito": "C", "comentario": "O botão Novo, na barra de comandos, tem a opção Pasta. Os demais caminhos não correspondem ao menu padrão."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho para o campo de pesquisa do Explorador de Arquivos.", "alternativas": ["A) Ctrl+Q", "B) Ctrl+E", "C) Ctrl+B", "D) Ctrl+J", "E) Ctrl+G"], "gabarito": "B", "comentario": "Ctrl+E (ou Ctrl+F) leva o cursor à caixa de pesquisa do Explorador. As demais combinações não têm essa função padrão."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica o atalho que sobe um nível na hierarquia de pastas no Explorador de Arquivos.", "alternativas": ["A) Alt+seta para a esquerda", "B) Ctrl+seta para baixo", "C) Shift+seta para a direita", "D) Alt+seta para cima", "E) F5"], "gabarito": "D", "comentario": "Alt+seta para cima sobe um nível. Alt+seta para a esquerda volta à pasta anterior, o que é a confusão mais comum."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a alternativa que indica a combinação de teclas que abre diretamente o Gerenciador de Tarefas do Windows 11.", "alternativas": ["A) Win+T", "B) Shift+Esc", "C) Alt+Esc", "D) Ctrl+Esc", "E) Ctrl+Shift+Esc"], "gabarito": "E", "comentario": "Ctrl+Shift+Esc abre o Gerenciador de Tarefas diretamente. Ctrl+Esc abre o Menu Iniciar, e as demais combinações não são o atalho padrão."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho para abrir o Explorador de Arquivos no Windows 11.",
+      "alternativas": [
+        "A) Win+E",
+        "B) Win+R",
+        "C) Win+I",
+        "D) Win+V",
+        "E) Win+D"
+      ],
+      "gabarito": "A",
+      "comentario": "Win+E abre o Explorador de Arquivos. Win+R abre Executar, Win+I abre Configurações, Win+V abre o histórico da área de transferência e Win+D mostra a área de trabalho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho para criar uma nova pasta dentro da janela do Explorador de Arquivos.",
+      "alternativas": [
+        "A) Ctrl+N",
+        "B) Ctrl+Shift+N",
+        "C) Ctrl+M",
+        "D) Alt+N",
+        "E) F7"
+      ],
+      "gabarito": "B",
+      "comentario": "Ctrl+Shift+N cria nova pasta. Ctrl+N abre uma nova janela do Explorador, o que é a pegadinha mais comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a tecla usada para renomear o item selecionado no Explorador de Arquivos.",
+      "alternativas": [
+        "A) F1",
+        "B) F3",
+        "C) F2",
+        "D) F6",
+        "E) F9"
+      ],
+      "gabarito": "C",
+      "comentario": "F2 renomeia o item selecionado. As demais teclas de função não têm essa função padrão no Explorador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a combinação de teclas que exclui um arquivo sem enviá-lo para a Lixeira.",
+      "alternativas": [
+        "A) Del",
+        "B) Ctrl+X",
+        "C) Ctrl+D",
+        "D) Shift+Del",
+        "E) Alt+Del"
+      ],
+      "gabarito": "D",
+      "comentario": "Shift+Del exclui em definitivo, sem passar pela Lixeira. Del envia o item para a Lixeira, e Ctrl+X recorta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre o comportamento de arrastar arquivos no Windows 11. A quantidade de itens certos é igual a: I. Arrastar dentro da mesma unidade move o arquivo por padrão. II. Arrastar para uma unidade diferente move o arquivo por padrão. III. Segurar Ctrl ao arrastar força a cópia. IV. Segurar Shift ao arrastar força o movimento.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Itens I, III e IV estão certos. O item II está errado, porque entre unidades diferentes o padrão é copiar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o caminho para exibir as extensões dos arquivos no Explorador de Arquivos do Windows 11.",
+      "alternativas": [
+        "A) Configurações, depois Personalização, depois Fontes",
+        "B) Exibir, depois Mostrar, depois Extensões de nome de arquivo",
+        "C) Painel de Controle, depois Windows Update",
+        "D) Ctrl+E e depois Teclado",
+        "E) Painel de Controle, depois Teclado"
+      ],
+      "gabarito": "B",
+      "comentario": "O caminho certo está no menu Exibir do Explorador. Os demais caminhos levam a outras configurações ou a outro programa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho para abrir o aplicativo Configurações do Windows 11.",
+      "alternativas": [
+        "A) Win+C",
+        "B) Win+S",
+        "C) Win+I",
+        "D) Win+P",
+        "E) Win+K"
+      ],
+      "gabarito": "C",
+      "comentario": "Win+I abre Configurações. Win+S abre a pesquisa, Win+P trata de projeção de tela e Win+K é de conexão de dispositivos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre os requisitos mínimos do Windows 11. A quantidade de itens certos é igual a: I. Armazenamento de 64 GB. II. Memória RAM de 4 GB. III. Chip TPM versão 2.0. IV. Memória RAM de 2 GB.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "D",
+      "comentario": "Itens I, II e III estão certos. O item IV está errado, pois 2 GB não atende ao mínimo de 4 GB."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que descreve corretamente o destino de um arquivo excluído com a tecla Del.",
+      "alternativas": [
+        "A) Vai direto para o lixo do sistema e não pode ser restaurado.",
+        "B) Vai para a Lixeira, de onde pode ser restaurado até que ela seja esvaziada.",
+        "C) É apagado do computador sem chance de recuperação.",
+        "D) Fica salvo na memória RAM até o desligamento.",
+        "E) É copiado automaticamente para o pendrive."
+      ],
+      "gabarito": "B",
+      "comentario": "Del envia o item para a Lixeira, e ele pode ser restaurado até que a Lixeira seja esvaziada. As demais descrições não correspondem ao comportamento padrão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o caminho correto para verificar atualizações do Windows 11.",
+      "alternativas": [
+        "A) Painel de Controle, depois Mouse",
+        "B) Exibir, depois Atualizar",
+        "C) Win+E, depois Configurações",
+        "D) Ctrl+Shift+Esc, depois Atualizações",
+        "E) Configurações, depois Windows Update"
+      ],
+      "gabarito": "E",
+      "comentario": "A atualização fica em Configurações, na opção Windows Update. As demais opções levam a outros locais ou não existem com esse nome."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a tecla usada para selecionar itens não contíguos, um a um, no Explorador de Arquivos.",
+      "alternativas": [
+        "A) Ctrl+clique",
+        "B) Shift+clique",
+        "C) Alt+clique",
+        "D) Clique duplo",
+        "E) Ctrl+Shift+clique"
+      ],
+      "gabarito": "A",
+      "comentario": "Ctrl+clique seleciona itens não contíguos. Shift+clique seleciona um intervalo, o que é a confusão mais comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho que abre as propriedades do item selecionado.",
+      "alternativas": [
+        "A) Ctrl+N",
+        "B) Alt+Enter",
+        "C) F5",
+        "D) Alt+F4",
+        "E) Win+X"
+      ],
+      "gabarito": "B",
+      "comentario": "Alt+Enter abre as propriedades. Ctrl+N abre nova janela, F5 atualiza a exibição, Alt+F4 fecha a janela e Win+X abre o menu de atalhos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a tecla que atualiza a exibição da pasta no Explorador de Arquivos.",
+      "alternativas": [
+        "A) F2",
+        "B) F3",
+        "C) F5",
+        "D) F8",
+        "E) F12"
+      ],
+      "gabarito": "C",
+      "comentario": "F5 atualiza a exibição. F2 renomeia, e as demais teclas não têm essa função padrão no Explorador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho que abre o histórico da área de transferência do Windows 11, quando a função está ativa.",
+      "alternativas": [
+        "A) Win+Tab",
+        "B) Win+D",
+        "C) Win+L",
+        "D) Win+V",
+        "E) Win+S"
+      ],
+      "gabarito": "D",
+      "comentario": "Win+V abre o histórico da área de transferência. Win+Tab abre a exibição de tarefas, Win+D mostra a área de trabalho, Win+L bloqueia a sessão e Win+S abre a pesquisa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho que inicia a captura de parte da tela no Windows 11.",
+      "alternativas": [
+        "A) Win+Shift+C",
+        "B) Win+C",
+        "C) Ctrl+Shift+P",
+        "D) Alt+Shift+S",
+        "E) Win+Shift+S"
+      ],
+      "gabarito": "E",
+      "comentario": "Win+Shift+S abre a ferramenta de recorte. As demais combinações não são o atalho padrão de captura."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Julgue os itens sobre atalhos do Windows 11. A quantidade de itens certos é igual a: I. Win+I abre Configurações. II. Win+R abre Configurações. III. Win+L bloqueia a sessão. IV. Alt+F4 abre o Gerenciador de Tarefas.",
+      "alternativas": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) 3",
+        "E) 4"
+      ],
+      "gabarito": "C",
+      "comentario": "Itens I e III estão certos. O item II está errado, pois Win+R abre Executar. O item IV está errado, pois Alt+F4 fecha a janela ativa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho para desfazer a última ação no Explorador de Arquivos.",
+      "alternativas": [
+        "A) Ctrl+X",
+        "B) Ctrl+Y",
+        "C) Ctrl+D",
+        "D) Ctrl+U",
+        "E) Ctrl+Z"
+      ],
+      "gabarito": "E",
+      "comentario": "Ctrl+Z desfaz. Ctrl+Y refaz a ação desfeita, Ctrl+X recorta, e as demais combinações não são padrão do Explorador."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a sequência correta para copiar um arquivo e colá-lo em outra pasta.",
+      "alternativas": [
+        "A) Ctrl+C para copiar e Ctrl+V para colar",
+        "B) Ctrl+X para copiar e Ctrl+C para colar",
+        "C) Ctrl+V para copiar e Ctrl+X para colar",
+        "D) Ctrl+C para recortar e Ctrl+V para copiar",
+        "E) Ctrl+X para colar e Ctrl+C para copiar"
+      ],
+      "gabarito": "A",
+      "comentario": "Ctrl+C copia, Ctrl+V cola. Ctrl+X recorta, o que move o arquivo ao colar. As demais inverteram a função de uma das teclas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o caminho para criar uma nova pasta pelo menu da barra de comandos do Explorador.",
+      "alternativas": [
+        "A) Exibir, depois Pasta",
+        "B) Arquivo, depois Nova",
+        "C) Novo, depois Pasta",
+        "D) Configurações, depois Pasta",
+        "E) Propriedades, depois Criar"
+      ],
+      "gabarito": "C",
+      "comentario": "O botão Novo, na barra de comandos, tem a opção Pasta. Os demais caminhos não correspondem ao menu padrão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho para o campo de pesquisa do Explorador de Arquivos.",
+      "alternativas": [
+        "A) Ctrl+Q",
+        "B) Ctrl+E",
+        "C) Ctrl+B",
+        "D) Ctrl+J",
+        "E) Ctrl+G"
+      ],
+      "gabarito": "B",
+      "comentario": "Ctrl+E (ou Ctrl+F) leva o cursor à caixa de pesquisa do Explorador. As demais combinações não têm essa função padrão."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica o atalho que sobe um nível na hierarquia de pastas no Explorador de Arquivos.",
+      "alternativas": [
+        "A) Alt+seta para a esquerda",
+        "B) Ctrl+seta para baixo",
+        "C) Shift+seta para a direita",
+        "D) Alt+seta para cima",
+        "E) F5"
+      ],
+      "gabarito": "D",
+      "comentario": "Alt+seta para cima sobe um nível. Alt+seta para a esquerda volta à pasta anterior, o que é a confusão mais comum."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica a combinação de teclas que abre diretamente o Gerenciador de Tarefas do Windows 11.",
+      "alternativas": [
+        "A) Win+T",
+        "B) Shift+Esc",
+        "C) Alt+Esc",
+        "D) Ctrl+Esc",
+        "E) Ctrl+Shift+Esc"
+      ],
+      "gabarito": "E",
+      "comentario": "Ctrl+Shift+Esc abre o Gerenciador de Tarefas diretamente. Ctrl+Esc abre o Menu Iniciar, e as demais combinações não são o atalho padrão."
+    }
   ],
   "ofic": [],
   "lei": []

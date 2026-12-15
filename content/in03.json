@@ -154,6 +154,20 @@
       "exemplo": "Em =PROCV(\"Zélia\";A2:C6;3;FALSO), se Zélia não existir na lista, o resultado é #N/D. Com =SEERRO(...;0), o resultado vira 0.",
       "juris": [],
       "atencao": "Não confunda #N/D com #VALOR!. O primeiro indica busca sem resultado; o segundo indica tipo de dado incompatível."
+    },
+    {
+      "titulo": "I. Referências absolutas, PROCV e erros do Excel: definições e exemplos",
+      "texto": [
+        "Uma referência relativa (A1) muda ao copiar a fórmula para outra célula. Uma referência absoluta ($A$1) permanece fixa, e é obtida com a tecla F4. A referência mista ($A1 ou A$1) fixa apenas a coluna ou apenas a linha.",
+        "PROCV procura um valor na primeira coluna de uma tabela e retorna um dado da mesma linha, em outra coluna indicada. Quando não encontra o valor, retorna #N/D. Divisão por zero gera #DIV/0!, e uso de um tipo de dado incompatível gera #VALOR!."
+      ],
+      "itens": [
+        "Fórmula =A1*2 copiada uma linha abaixo vira =A2*2: referência relativa, que muda com a cópia.",
+        "=PROCV(valor; tabela; 2; FALSO): busca exata, retornando a segunda coluna.",
+        "Valor não existente na tabela: #N/D."
+      ],
+      "exemplo": "Em PROCV com busca aproximada, a primeira coluna da tabela precisa estar em ordem crescente, ou o resultado pode ser incorreto.",
+      "atencao": "Pegadinha: a banca confunde o erro #N/D (não encontrado) com #VALOR! (tipo errado). Também cobra a diferença entre referência relativa e absoluta."
     }
   ],
   "mnem": [],

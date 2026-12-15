@@ -154,6 +154,20 @@
       "exemplo": "Um e-mail diz que a conta bancária foi bloqueada e traz um link. O usuário digita o endereço do banco diretamente no navegador, em vez de clicar no link.",
       "juris": [],
       "atencao": "Antivírus e firewall reduzem riscos, mas nenhum deles impede o phishing sozinho."
+    },
+    {
+      "titulo": "I. HTTPS, phishing e certificados: definições e exemplos",
+      "texto": [
+        "HTTPS é a versão segura do HTTP, que criptografa a comunicação entre o navegador e o site por meio de certificado digital. O cadeado na barra de endereços indica conexão criptografada, mas não garante que o site seja legítimo.",
+        "Phishing é a fraude que imita um site ou mensagem confiável para obter dados, como senhas. A conexão HTTPS não impede que a página seja falsa."
+      ],
+      "itens": [
+        "Site com cadeado, mas com domínio falso imitando um banco: phishing.",
+        "E-mail pedindo senha por link suspeito: tentativa de phishing.",
+        "Conexão HTTP sem criptografia em formulário de senha: risco de interceptação."
+      ],
+      "exemplo": "Um site com HTTPS e cadeado pode ser fraudulento. O cadeado prova a criptografia, e não a identidade do dono do site.",
+      "atencao": "Pegadinha: a banca diz que HTTPS garante segurança total. Ele garante apenas a criptografia da comunicação, e não a confiança no site."
     }
   ],
   "mnem": [],
@@ -253,76 +267,506 @@
     }
   ],
   "prova": [
-    {"ponto": "Intranet é de acesso restrito a uma organização", "banca": "Cebraspe", "como": "Afirma que a intranet é acessível a qualquer usuário da internet. A afirmação é errada."},
-    {"ponto": "Porta padrão do HTTPS é 443", "banca": "Cebraspe", "como": "Troca a porta do HTTPS pela do HTTP. HTTP usa 80, e HTTPS usa 443."},
-    {"ponto": "DNS converte nome de domínio em endereço IP", "banca": "Cebraspe", "como": "Inverte a conversão e afirma que o DNS converte IP em nome. Correto: nome para IP."},
-    {"ponto": "Cookies são arquivos de texto, e não programas", "banca": "Cebraspe", "como": "Descreve cookies como programas que executam ações no computador. Eles são arquivos de texto guardados pelo navegador."},
-    {"ponto": "Cookie de sessão e cookie persistente", "banca": "Cebraspe", "como": "Pergunta qual tipo é apagado ao fechar o navegador. A resposta é o de sessão; o persistente tem data de validade."},
-    {"ponto": "Modo anônimo não oculta o IP nem a atividade do provedor", "banca": "Cebraspe", "como": "Afirma que o modo anônimo torna o usuário invisível na rede. A afirmação é errada, porque ele só limpa dados locais."},
-    {"ponto": "SMTP envia e POP3 e IMAP recebem mensagens", "banca": "Cebraspe", "como": "Atribui ao SMTP o recebimento de mensagens. O correto é que o SMTP envia."},
-    {"ponto": "Cco oculta os destinatários dos demais", "banca": "Cebraspe", "como": "Confunde Cc com Cco. Em Cc, todos veem os destinatários; em Cco, não."},
-    {"ponto": "POP3 x IMAP: onde as mensagens ficam", "banca": "Cebraspe", "como": "Inverte as características dos dois protocolos. O IMAP mantém as mensagens no servidor e sincroniza."},
-    {"ponto": "Cadeado do HTTPS indica conexão criptografada, não legitimidade", "banca": "Cebraspe", "como": "Afirma que o cadeado garante que o site é confiável. Ele indica apenas criptografia com certificado."},
-    {"ponto": "Phishing e engenharia social", "banca": "Cebraspe", "como": "Descreve a fraude por mensagem falsa e pede o nome do ataque. A resposta é phishing."},
-    {"ponto": "URL: consulta após o ponto de interrogação e fragmento após o sinal de cerquilha", "banca": "Cebraspe", "como": "Troca os nomes dos trechos da URL. Consulta vem após o ponto de interrogação, e fragmento após o sinal de cerquilha."}
+    {
+      "ponto": "Intranet é de acesso restrito a uma organização",
+      "banca": "Cebraspe",
+      "como": "Afirma que a intranet é acessível a qualquer usuário da internet. A afirmação é errada."
+    },
+    {
+      "ponto": "Porta padrão do HTTPS é 443",
+      "banca": "Cebraspe",
+      "como": "Troca a porta do HTTPS pela do HTTP. HTTP usa 80, e HTTPS usa 443."
+    },
+    {
+      "ponto": "DNS converte nome de domínio em endereço IP",
+      "banca": "Cebraspe",
+      "como": "Inverte a conversão e afirma que o DNS converte IP em nome. Correto: nome para IP."
+    },
+    {
+      "ponto": "Cookies são arquivos de texto, e não programas",
+      "banca": "Cebraspe",
+      "como": "Descreve cookies como programas que executam ações no computador. Eles são arquivos de texto guardados pelo navegador."
+    },
+    {
+      "ponto": "Cookie de sessão e cookie persistente",
+      "banca": "Cebraspe",
+      "como": "Pergunta qual tipo é apagado ao fechar o navegador. A resposta é o de sessão; o persistente tem data de validade."
+    },
+    {
+      "ponto": "Modo anônimo não oculta o IP nem a atividade do provedor",
+      "banca": "Cebraspe",
+      "como": "Afirma que o modo anônimo torna o usuário invisível na rede. A afirmação é errada, porque ele só limpa dados locais."
+    },
+    {
+      "ponto": "SMTP envia e POP3 e IMAP recebem mensagens",
+      "banca": "Cebraspe",
+      "como": "Atribui ao SMTP o recebimento de mensagens. O correto é que o SMTP envia."
+    },
+    {
+      "ponto": "Cco oculta os destinatários dos demais",
+      "banca": "Cebraspe",
+      "como": "Confunde Cc com Cco. Em Cc, todos veem os destinatários; em Cco, não."
+    },
+    {
+      "ponto": "POP3 x IMAP: onde as mensagens ficam",
+      "banca": "Cebraspe",
+      "como": "Inverte as características dos dois protocolos. O IMAP mantém as mensagens no servidor e sincroniza."
+    },
+    {
+      "ponto": "Cadeado do HTTPS indica conexão criptografada, não legitimidade",
+      "banca": "Cebraspe",
+      "como": "Afirma que o cadeado garante que o site é confiável. Ele indica apenas criptografia com certificado."
+    },
+    {
+      "ponto": "Phishing e engenharia social",
+      "banca": "Cebraspe",
+      "como": "Descreve a fraude por mensagem falsa e pede o nome do ataque. A resposta é phishing."
+    },
+    {
+      "ponto": "URL: consulta após o ponto de interrogação e fragmento após o sinal de cerquilha",
+      "banca": "Cebraspe",
+      "como": "Troca os nomes dos trechos da URL. Consulta vem após o ponto de interrogação, e fragmento após o sinal de cerquilha."
+    }
   ],
   "flash": [
-    {"f": "O que é uma intranet?", "v": "Rede privada de uma organização, de acesso restrito, que usa as tecnologias da internet."},
-    {"f": "O que é uma extranet?", "v": "Extensão da intranet que dá acesso parcial a pessoas externas autorizadas."},
-    {"f": "Qual o conjunto de protocolos base da internet?", "v": "TCP/IP."},
-    {"f": "O que é um endereço IPv4 válido em cada grupo?", "v": "Números de 0 a 255, em quatro grupos separados por ponto."},
-    {"f": "Qual protocolo atribui endereços IP automaticamente?", "v": "DHCP."},
-    {"f": "Qual a porta padrão do HTTP?", "v": "80."},
-    {"f": "Qual a porta padrão do HTTPS?", "v": "443."},
-    {"f": "Qual protocolo criptografa a comunicação do HTTPS?", "v": "TLS."},
-    {"f": "Em uma URL, o que é a consulta?", "v": "O trecho após o ponto de interrogação, com parâmetros enviados ao servidor."},
-    {"f": "Em uma URL, o que é o fragmento?", "v": "O trecho após o sinal de cerquilha, que indica posição na página e não vai ao servidor."},
-    {"f": "Qual a função do DNS?", "v": "Converter nome de domínio em endereço IP."},
-    {"f": "Qual a porta usada pelo DNS?", "v": "53."},
-    {"f": "O que são cookies?", "v": "Pequenos arquivos de texto enviados pelo servidor e guardados pelo navegador."},
-    {"f": "O que é um cookie de sessão?", "v": "Cookie apagado ao fechar o navegador."},
-    {"f": "O que é um cookie persistente?", "v": "Cookie com data de validade, que permanece após fechar o navegador."},
-    {"f": "O que é um cookie de terceiros?", "v": "Cookie enviado por domínio diferente do que aparece na barra de endereço."},
-    {"f": "O que faz o atributo Secure de um cookie?", "v": "Envia o cookie somente por conexão HTTPS."},
-    {"f": "O que o modo anônimo faz ao fechar a janela?", "v": "Não guarda histórico, cookies e dados de formulário da sessão."},
-    {"f": "O modo anônimo oculta o endereço IP do usuário?", "v": "Não. O IP continua visível ao provedor e aos sites visitados."},
-    {"f": "Qual atalho abre uma nova janela anônima no Chrome?", "v": "Ctrl+Shift+N."},
-    {"f": "Qual atalho abre o histórico de navegação?", "v": "Ctrl+H."},
-    {"f": "Qual atalho reabre a última aba fechada?", "v": "Ctrl+Shift+T."},
-    {"f": "Qual atalho seleciona a barra de endereço?", "v": "Ctrl+L."},
-    {"f": "Qual atalho atualiza a página?", "v": "F5."},
-    {"f": "Qual protocolo é usado para enviar e-mails?", "v": "SMTP."},
-    {"f": "Qual protocolo baixa mensagens e, em geral, as remove do servidor?", "v": "POP3."},
-    {"f": "Qual protocolo mantém as mensagens no servidor e sincroniza as pastas?", "v": "IMAP."},
-    {"f": "O que é o campo Cco de um e-mail?", "v": "Cópia oculta: os destinatários não aparecem para os demais."},
-    {"f": "O que é o campo Cc de um e-mail?", "v": "Cópia visível a todos os destinatários."},
-    {"f": "O que é phishing?", "v": "Fraude que usa mensagem ou site falso para roubar senhas e dados."},
-    {"f": "O que é VPN?", "v": "Rede privada virtual: canal criptografado sobre uma rede pública."},
-    {"f": "O cadeado no navegador garante que o site é honesto?", "v": "Não. Indica conexão criptografada com certificado digital."}
+    {
+      "f": "O que é uma intranet?",
+      "v": "Rede privada de uma organização, de acesso restrito, que usa as tecnologias da internet."
+    },
+    {
+      "f": "O que é uma extranet?",
+      "v": "Extensão da intranet que dá acesso parcial a pessoas externas autorizadas."
+    },
+    {
+      "f": "Qual o conjunto de protocolos base da internet?",
+      "v": "TCP/IP."
+    },
+    {
+      "f": "O que é um endereço IPv4 válido em cada grupo?",
+      "v": "Números de 0 a 255, em quatro grupos separados por ponto."
+    },
+    {
+      "f": "Qual protocolo atribui endereços IP automaticamente?",
+      "v": "DHCP."
+    },
+    {
+      "f": "Qual a porta padrão do HTTP?",
+      "v": "80."
+    },
+    {
+      "f": "Qual a porta padrão do HTTPS?",
+      "v": "443."
+    },
+    {
+      "f": "Qual protocolo criptografa a comunicação do HTTPS?",
+      "v": "TLS."
+    },
+    {
+      "f": "Em uma URL, o que é a consulta?",
+      "v": "O trecho após o ponto de interrogação, com parâmetros enviados ao servidor."
+    },
+    {
+      "f": "Em uma URL, o que é o fragmento?",
+      "v": "O trecho após o sinal de cerquilha, que indica posição na página e não vai ao servidor."
+    },
+    {
+      "f": "Qual a função do DNS?",
+      "v": "Converter nome de domínio em endereço IP."
+    },
+    {
+      "f": "Qual a porta usada pelo DNS?",
+      "v": "53."
+    },
+    {
+      "f": "O que são cookies?",
+      "v": "Pequenos arquivos de texto enviados pelo servidor e guardados pelo navegador."
+    },
+    {
+      "f": "O que é um cookie de sessão?",
+      "v": "Cookie apagado ao fechar o navegador."
+    },
+    {
+      "f": "O que é um cookie persistente?",
+      "v": "Cookie com data de validade, que permanece após fechar o navegador."
+    },
+    {
+      "f": "O que é um cookie de terceiros?",
+      "v": "Cookie enviado por domínio diferente do que aparece na barra de endereço."
+    },
+    {
+      "f": "O que faz o atributo Secure de um cookie?",
+      "v": "Envia o cookie somente por conexão HTTPS."
+    },
+    {
+      "f": "O que o modo anônimo faz ao fechar a janela?",
+      "v": "Não guarda histórico, cookies e dados de formulário da sessão."
+    },
+    {
+      "f": "O modo anônimo oculta o endereço IP do usuário?",
+      "v": "Não. O IP continua visível ao provedor e aos sites visitados."
+    },
+    {
+      "f": "Qual atalho abre uma nova janela anônima no Chrome?",
+      "v": "Ctrl+Shift+N."
+    },
+    {
+      "f": "Qual atalho abre o histórico de navegação?",
+      "v": "Ctrl+H."
+    },
+    {
+      "f": "Qual atalho reabre a última aba fechada?",
+      "v": "Ctrl+Shift+T."
+    },
+    {
+      "f": "Qual atalho seleciona a barra de endereço?",
+      "v": "Ctrl+L."
+    },
+    {
+      "f": "Qual atalho atualiza a página?",
+      "v": "F5."
+    },
+    {
+      "f": "Qual protocolo é usado para enviar e-mails?",
+      "v": "SMTP."
+    },
+    {
+      "f": "Qual protocolo baixa mensagens e, em geral, as remove do servidor?",
+      "v": "POP3."
+    },
+    {
+      "f": "Qual protocolo mantém as mensagens no servidor e sincroniza as pastas?",
+      "v": "IMAP."
+    },
+    {
+      "f": "O que é o campo Cco de um e-mail?",
+      "v": "Cópia oculta: os destinatários não aparecem para os demais."
+    },
+    {
+      "f": "O que é o campo Cc de um e-mail?",
+      "v": "Cópia visível a todos os destinatários."
+    },
+    {
+      "f": "O que é phishing?",
+      "v": "Fraude que usa mensagem ou site falso para roubar senhas e dados."
+    },
+    {
+      "f": "O que é VPN?",
+      "v": "Rede privada virtual: canal criptografado sobre uma rede pública."
+    },
+    {
+      "f": "O cadeado no navegador garante que o site é honesto?",
+      "v": "Não. Indica conexão criptografada com certificado digital."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que descreve corretamente uma intranet.", "alternativas": ["A) Rede privada de uma organização, de acesso restrito, que pode usar tecnologias da internet.", "B) Rede pública acessível a qualquer usuário sem autenticação.", "C) Rede mundial de servidores de e-mail.", "D) Protocolo de transferência de arquivos.", "E) Serviço de tradução de nomes de domínio."], "gabarito": "A", "comentario": "A) Correta: a intranet é privada e restrita, e usa tecnologias da internet. B) Errada: é o conceito de internet aberta, não de intranet. C) Errada: não descreve a intranet. D) Errada: é o FTP. E) Errada: é o DNS."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Em https://www.exemplo.gov.br/servicos?id=2#topo, o trecho ?id=2 corresponde a:", "alternativas": ["A) protocolo", "B) consulta, também chamada de query string", "C) fragmento", "D) domínio", "E) caminho"], "gabarito": "B", "comentario": "B) Correta: o trecho após o ponto de interrogação é a consulta. A) Errada: o protocolo é https. C) Errada: o fragmento é #topo. D) Errada: o domínio é www.exemplo.gov.br. E) Errada: o caminho é /servicos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica a porta padrão do HTTPS.", "alternativas": ["A) 21", "B) 80", "C) 443", "D) 25", "E) 53"], "gabarito": "C", "comentario": "C) Correta: o HTTPS usa a porta 443. A) Errada: é a porta do FTP. B) Errada: é a porta do HTTP sem criptografia. D) Errada: é a porta do SMTP. E) Errada: é a porta do DNS."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre DNS.", "alternativas": ["A) Criptografa mensagens de e-mail.", "B) Converte endereço IP em nome de domínio.", "C) Transfere arquivos entre computadores.", "D) Converte nome de domínio em endereço IP.", "E) Envia mensagens de e-mail."], "gabarito": "D", "comentario": "D) Correta: o DNS converte o nome em IP. B) Errada: a conversão é no sentido inverso. A) Errada: o DNS não criptografa e-mails. C) Errada: a transferência de arquivos é outro serviço. E) Errada: quem envia e-mail é o SMTP."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre cookies.", "alternativas": ["A) São programas que se propagam pela rede.", "B) São arquivos executáveis que o navegador roda ao abrir a página.", "C) São cópias de segurança da pasta de downloads.", "D) Só existem em navegadores de celular.", "E) São pequenos arquivos de texto, enviados pelo servidor e guardados pelo navegador."], "gabarito": "E", "comentario": "E) Correta: cookies são arquivos de texto. A) Errada: não são vírus. B) Errada: não são programas. C) Errada: não têm relação com downloads. D) Errada: existem em computadores e celulares."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre cookies de sessão.", "alternativas": ["A) São apagados quando o navegador é fechado.", "B) Permanecem guardados por anos.", "C) Só são usados em sites HTTPS.", "D) São cópias do histórico de navegação.", "E) São programas executáveis."], "gabarito": "A", "comentario": "A) Correta: o cookie de sessão não tem validade longa e some ao fechar o navegador. B) Errada: é o cookie persistente. C) Errada: não depende de HTTPS. D) Errada: histórico é outro recurso. E) Errada: cookies não são programas."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre o modo anônimo ou privado dos navegadores.", "alternativas": ["A) Oculta o endereço IP do usuário e as atividades do provedor.", "B) Não guarda histórico, cookies e dados de formulário após fechar a janela, mas não oculta a navegação do provedor, do empregador ou dos sites.", "C) Impede a instalação de vírus no computador.", "D) Criptografa todos os downloads.", "E) Apaga os arquivos baixados ao fechar a janela."], "gabarito": "B", "comentario": "B) Correta: o modo limpa dados locais, mas não torna o usuário anônimo na rede. A) Errada: o IP continua visível. C) Errada: não substitui o antivírus. D) Errada: não criptografa downloads. E) Errada: os downloads permanecem no disco."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o protocolo usado para enviar mensagens de e-mail.", "alternativas": ["A) POP3", "B) IMAP", "C) SMTP", "D) HTTP", "E) DNS"], "gabarito": "C", "comentario": "C) Correta: o SMTP é o protocolo de envio. A) Errada: POP3 baixa mensagens. B) Errada: IMAP sincroniza. D) Errada: HTTP transfere páginas. E) Errada: DNS resolve nomes."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre a diferença entre IMAP e POP3.", "alternativas": ["A) O IMAP sempre apaga a mensagem do servidor.", "B) O IMAP serve apenas para enviar mensagens.", "C) O POP3 sincroniza pastas entre dispositivos.", "D) O IMAP mantém as mensagens no servidor e sincroniza as pastas entre dispositivos.", "E) O IMAP usa a porta 25 por padrão."], "gabarito": "D", "comentario": "D) Correta: essa é a característica do IMAP. A) Errada: é o oposto do que costuma acontecer. B) Errada: envio é o SMTP. C) Errada: a sincronização é do IMAP. E) Errada: a porta 25 é do SMTP."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um servidor envia um comunicado a 40 colegas, todos em Cco. Assinale a opção correta.", "alternativas": ["A) Os destinatários em Cco aparecem para os demais.", "B) Apenas o primeiro destinatário recebe a mensagem.", "C) Cco é o mesmo que o campo Assunto.", "D) Cco permite que os destinatários vejam os endereços dos demais, no campo Para.", "E) Os endereços em Cco não são visíveis aos demais destinatários."], "gabarito": "E", "comentario": "E) Correta: em Cco, os endereços ficam ocultos. A) Errada: o oposto. B) Errada: todos recebem. C) Errada: Assunto é outro campo. D) Errada: o oposto do que é Cco."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o nome da fraude em que uma mensagem falsa, com link para página que imita um banco, busca obter senhas do usuário.", "alternativas": ["A) Phishing", "B) Backup incremental", "C) Criptografia de chave pública", "D) VPN", "E) Resolução de nomes"], "gabarito": "A", "comentario": "A) Correta: phishing é a fraude por mensagem ou site falso. B) Errada: backup é cópia de segurança. C) Errada: é técnica de criptografia. D) Errada: VPN é rede privada virtual. E) Errada: é o que o DNS faz."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção correta sobre HTTP e HTTPS.", "alternativas": ["A) HTTP transmite dados criptografados, e HTTPS, não.", "B) HTTPS usa TLS para criptografar a comunicação, e a porta padrão é 443.", "C) HTTP usa a porta 443.", "D) HTTPS dispensa certificado digital.", "E) HTTPS é protocolo de e-mail."], "gabarito": "B", "comentario": "B) Correta: HTTPS usa TLS e a porta 443. A) Errada: a inversão torna a afirmação falsa. C) Errada: HTTP usa a porta 80. D) Errada: o certificado é necessário. E) Errada: HTTPS é de navegação web."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o protocolo de transferência de arquivos cuja porta de controle é 21.", "alternativas": ["A) SMTP", "B) DHCP", "C) FTP", "D) POP3", "E) DNS"], "gabarito": "C", "comentario": "C) Correta: o FTP usa a porta 21 para controle. A) Errada: SMTP envia e-mail. B) Errada: DHCP atribui IP. D) Errada: POP3 baixa e-mail. E) Errada: DNS resolve nomes."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens sobre redes: I) a internet é uma rede mundial de redes interligadas por TCP/IP; II) a intranet é acessível a qualquer usuário da internet; III) a extranet dá acesso parcial a pessoas externas autorizadas; IV) a intranet usa tecnologias da internet, como navegadores. Quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 2", "C) 4", "D) 3", "E) 0"], "gabarito": "D", "comentario": "D) Correta: I, III e IV estão certos. II está errado, porque a intranet é de acesso restrito. A) Errada: há três certos. B) Errada: há três certos. C) Errada: II está errado. E) Errada: há três certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que descreve corretamente uma VPN.", "alternativas": ["A) Rede pública gratuita sem criptografia.", "B) Protocolo para envio de e-mail.", "C) Sistema de nomes de domínio.", "D) Navegador com histórico de páginas.", "E) Rede privada virtual que cria um canal criptografado sobre a internet."], "gabarito": "E", "comentario": "E) Correta: a VPN cria um túnel criptografado. A) Errada: VPN não é rede pública sem criptografia. B) Errada: é o SMTP. C) Errada: é o DNS. D) Errada: navegador não é VPN."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o atalho que abre o histórico de navegação no Chrome e no Edge.", "alternativas": ["A) Ctrl+H", "B) Ctrl+J", "C) Ctrl+D", "D) Ctrl+T", "E) Ctrl+L"], "gabarito": "A", "comentario": "A) Correta: Ctrl+H abre o histórico. B) Errada: Ctrl+J abre downloads. C) Errada: Ctrl+D salva favorito. D) Errada: Ctrl+T abre nova aba. E) Errada: Ctrl+L seleciona a barra de endereço."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o atalho que abre uma nova janela anônima no Chrome.", "alternativas": ["A) Ctrl+Shift+P", "B) Ctrl+Shift+N", "C) Ctrl+N", "D) Ctrl+Shift+T", "E) Ctrl+T"], "gabarito": "B", "comentario": "B) Correta: no Chrome, Ctrl+Shift+N abre janela anônima. A) Errada: é a janela privativa do Firefox. C) Errada: abre nova janela comum. D) Errada: reabre a última aba fechada. E) Errada: abre nova aba."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Considere os itens sobre e-mail e protocolos: I) SMTP é usado para envio; II) POP3 e IMAP são usados para recebimento; III) DNS é o protocolo de envio de e-mails; IV) HTTPS usa a porta 443. Quantidade de itens certos é igual a:", "alternativas": ["A) 1", "B) 2", "C) 3", "D) 4", "E) 0"], "gabarito": "C", "comentario": "C) Correta: I, II e IV estão certos. III está errado, porque quem envia e-mail é o SMTP, e o DNS resolve nomes. A) Errada: há três certos. B) Errada: há três certos. D) Errada: III está errado. E) Errada: há três certos."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Um site lembra o idioma escolhido pelo usuário por 30 dias, por meio de um cookie. Assinale a opção que indica o tipo desse cookie.", "alternativas": ["A) De sessão, apagado ao fechar o navegador.", "B) Criptografado pelo protocolo HTTPS.", "C) De DNS.", "D) Persistente, com data de validade.", "E) De download."], "gabarito": "D", "comentario": "D) Correta: o cookie persiste por 30 dias, o que caracteriza o persistente. A) Errada: o de sessão não dura 30 dias. B) Errada: HTTPS é protocolo de conexão, não tipo de cookie. C) Errada: DNS não é tipo de cookie. E) Errada: download não é tipo de cookie."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Ao acessar um site bancário, o usuário vê o cadeado e o prefixo https na barra de endereço. Assinale a opção que interpreta corretamente esse sinal.", "alternativas": ["A) Que o site é garantidamente legítimo e livre de vírus.", "B) Que o computador está protegido contra phishing.", "C) Que os dados são apagados ao fechar a janela.", "D) Que o site é uma intranet.", "E) Que a conexão com o servidor é criptografada por certificado digital."], "gabarito": "E", "comentario": "E) Correta: o cadeado indica conexão criptografada com certificado. A) Errada: o cadeado não garante legitimidade. B) Errada: não protege contra phishing sozinho. C) Errada: não há relação com apagar dados. D) Errada: site público com HTTPS não é intranet."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica um endereço IPv4 válido.", "alternativas": ["A) 192.168.0.1", "B) 192.168.0.256", "C) 300.1.1.1", "D) 192.168.0", "E) 192-168-0-1"], "gabarito": "A", "comentario": "A) Correta: quatro grupos de números de 0 a 255, separados por ponto. B) Errada: 256 não é válido. C) Errada: 300 não é válido. D) Errada: faltam grupos. E) Errada: o separador é o ponto."},
-    {"estilo": "Cebraspe", "tipo": "me", "enunciado": "Assinale a opção que indica o protocolo que atribui automaticamente endereços IP aos equipamentos de uma rede.", "alternativas": ["A) DNS", "B) DHCP", "C) FTP", "D) SMTP", "E) IMAP"], "gabarito": "B", "comentario": "B) Correta: o DHCP atribui IPs automaticamente. A) Errada: DNS converte nomes em IP. C) Errada: FTP transfere arquivos. D) Errada: SMTP envia e-mail. E) Errada: IMAP sincroniza mensagens."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que descreve corretamente uma intranet.",
+      "alternativas": [
+        "A) Rede privada de uma organização, de acesso restrito, que pode usar tecnologias da internet.",
+        "B) Rede pública acessível a qualquer usuário sem autenticação.",
+        "C) Rede mundial de servidores de e-mail.",
+        "D) Protocolo de transferência de arquivos.",
+        "E) Serviço de tradução de nomes de domínio."
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: a intranet é privada e restrita, e usa tecnologias da internet. B) Errada: é o conceito de internet aberta, não de intranet. C) Errada: não descreve a intranet. D) Errada: é o FTP. E) Errada: é o DNS."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em https://www.exemplo.gov.br/servicos?id=2#topo, o trecho ?id=2 corresponde a:",
+      "alternativas": [
+        "A) protocolo",
+        "B) consulta, também chamada de query string",
+        "C) fragmento",
+        "D) domínio",
+        "E) caminho"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: o trecho após o ponto de interrogação é a consulta. A) Errada: o protocolo é https. C) Errada: o fragmento é #topo. D) Errada: o domínio é www.exemplo.gov.br. E) Errada: o caminho é /servicos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica a porta padrão do HTTPS.",
+      "alternativas": [
+        "A) 21",
+        "B) 80",
+        "C) 443",
+        "D) 25",
+        "E) 53"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: o HTTPS usa a porta 443. A) Errada: é a porta do FTP. B) Errada: é a porta do HTTP sem criptografia. D) Errada: é a porta do SMTP. E) Errada: é a porta do DNS."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre DNS.",
+      "alternativas": [
+        "A) Criptografa mensagens de e-mail.",
+        "B) Converte endereço IP em nome de domínio.",
+        "C) Transfere arquivos entre computadores.",
+        "D) Converte nome de domínio em endereço IP.",
+        "E) Envia mensagens de e-mail."
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: o DNS converte o nome em IP. B) Errada: a conversão é no sentido inverso. A) Errada: o DNS não criptografa e-mails. C) Errada: a transferência de arquivos é outro serviço. E) Errada: quem envia e-mail é o SMTP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre cookies.",
+      "alternativas": [
+        "A) São programas que se propagam pela rede.",
+        "B) São arquivos executáveis que o navegador roda ao abrir a página.",
+        "C) São cópias de segurança da pasta de downloads.",
+        "D) Só existem em navegadores de celular.",
+        "E) São pequenos arquivos de texto, enviados pelo servidor e guardados pelo navegador."
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: cookies são arquivos de texto. A) Errada: não são vírus. B) Errada: não são programas. C) Errada: não têm relação com downloads. D) Errada: existem em computadores e celulares."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre cookies de sessão.",
+      "alternativas": [
+        "A) São apagados quando o navegador é fechado.",
+        "B) Permanecem guardados por anos.",
+        "C) Só são usados em sites HTTPS.",
+        "D) São cópias do histórico de navegação.",
+        "E) São programas executáveis."
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: o cookie de sessão não tem validade longa e some ao fechar o navegador. B) Errada: é o cookie persistente. C) Errada: não depende de HTTPS. D) Errada: histórico é outro recurso. E) Errada: cookies não são programas."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre o modo anônimo ou privado dos navegadores.",
+      "alternativas": [
+        "A) Oculta o endereço IP do usuário e as atividades do provedor.",
+        "B) Não guarda histórico, cookies e dados de formulário após fechar a janela, mas não oculta a navegação do provedor, do empregador ou dos sites.",
+        "C) Impede a instalação de vírus no computador.",
+        "D) Criptografa todos os downloads.",
+        "E) Apaga os arquivos baixados ao fechar a janela."
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: o modo limpa dados locais, mas não torna o usuário anônimo na rede. A) Errada: o IP continua visível. C) Errada: não substitui o antivírus. D) Errada: não criptografa downloads. E) Errada: os downloads permanecem no disco."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o protocolo usado para enviar mensagens de e-mail.",
+      "alternativas": [
+        "A) POP3",
+        "B) IMAP",
+        "C) SMTP",
+        "D) HTTP",
+        "E) DNS"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: o SMTP é o protocolo de envio. A) Errada: POP3 baixa mensagens. B) Errada: IMAP sincroniza. D) Errada: HTTP transfere páginas. E) Errada: DNS resolve nomes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre a diferença entre IMAP e POP3.",
+      "alternativas": [
+        "A) O IMAP sempre apaga a mensagem do servidor.",
+        "B) O IMAP serve apenas para enviar mensagens.",
+        "C) O POP3 sincroniza pastas entre dispositivos.",
+        "D) O IMAP mantém as mensagens no servidor e sincroniza as pastas entre dispositivos.",
+        "E) O IMAP usa a porta 25 por padrão."
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: essa é a característica do IMAP. A) Errada: é o oposto do que costuma acontecer. B) Errada: envio é o SMTP. C) Errada: a sincronização é do IMAP. E) Errada: a porta 25 é do SMTP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um servidor envia um comunicado a 40 colegas, todos em Cco. Assinale a opção correta.",
+      "alternativas": [
+        "A) Os destinatários em Cco aparecem para os demais.",
+        "B) Apenas o primeiro destinatário recebe a mensagem.",
+        "C) Cco é o mesmo que o campo Assunto.",
+        "D) Cco permite que os destinatários vejam os endereços dos demais, no campo Para.",
+        "E) Os endereços em Cco não são visíveis aos demais destinatários."
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: em Cco, os endereços ficam ocultos. A) Errada: o oposto. B) Errada: todos recebem. C) Errada: Assunto é outro campo. D) Errada: o oposto do que é Cco."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o nome da fraude em que uma mensagem falsa, com link para página que imita um banco, busca obter senhas do usuário.",
+      "alternativas": [
+        "A) Phishing",
+        "B) Backup incremental",
+        "C) Criptografia de chave pública",
+        "D) VPN",
+        "E) Resolução de nomes"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: phishing é a fraude por mensagem ou site falso. B) Errada: backup é cópia de segurança. C) Errada: é técnica de criptografia. D) Errada: VPN é rede privada virtual. E) Errada: é o que o DNS faz."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção correta sobre HTTP e HTTPS.",
+      "alternativas": [
+        "A) HTTP transmite dados criptografados, e HTTPS, não.",
+        "B) HTTPS usa TLS para criptografar a comunicação, e a porta padrão é 443.",
+        "C) HTTP usa a porta 443.",
+        "D) HTTPS dispensa certificado digital.",
+        "E) HTTPS é protocolo de e-mail."
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: HTTPS usa TLS e a porta 443. A) Errada: a inversão torna a afirmação falsa. C) Errada: HTTP usa a porta 80. D) Errada: o certificado é necessário. E) Errada: HTTPS é de navegação web."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o protocolo de transferência de arquivos cuja porta de controle é 21.",
+      "alternativas": [
+        "A) SMTP",
+        "B) DHCP",
+        "C) FTP",
+        "D) POP3",
+        "E) DNS"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: o FTP usa a porta 21 para controle. A) Errada: SMTP envia e-mail. B) Errada: DHCP atribui IP. D) Errada: POP3 baixa e-mail. E) Errada: DNS resolve nomes."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os itens sobre redes: I) a internet é uma rede mundial de redes interligadas por TCP/IP; II) a intranet é acessível a qualquer usuário da internet; III) a extranet dá acesso parcial a pessoas externas autorizadas; IV) a intranet usa tecnologias da internet, como navegadores. Quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1",
+        "B) 2",
+        "C) 4",
+        "D) 3",
+        "E) 0"
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: I, III e IV estão certos. II está errado, porque a intranet é de acesso restrito. A) Errada: há três certos. B) Errada: há três certos. C) Errada: II está errado. E) Errada: há três certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que descreve corretamente uma VPN.",
+      "alternativas": [
+        "A) Rede pública gratuita sem criptografia.",
+        "B) Protocolo para envio de e-mail.",
+        "C) Sistema de nomes de domínio.",
+        "D) Navegador com histórico de páginas.",
+        "E) Rede privada virtual que cria um canal criptografado sobre a internet."
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: a VPN cria um túnel criptografado. A) Errada: VPN não é rede pública sem criptografia. B) Errada: é o SMTP. C) Errada: é o DNS. D) Errada: navegador não é VPN."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o atalho que abre o histórico de navegação no Chrome e no Edge.",
+      "alternativas": [
+        "A) Ctrl+H",
+        "B) Ctrl+J",
+        "C) Ctrl+D",
+        "D) Ctrl+T",
+        "E) Ctrl+L"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: Ctrl+H abre o histórico. B) Errada: Ctrl+J abre downloads. C) Errada: Ctrl+D salva favorito. D) Errada: Ctrl+T abre nova aba. E) Errada: Ctrl+L seleciona a barra de endereço."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o atalho que abre uma nova janela anônima no Chrome.",
+      "alternativas": [
+        "A) Ctrl+Shift+P",
+        "B) Ctrl+Shift+N",
+        "C) Ctrl+N",
+        "D) Ctrl+Shift+T",
+        "E) Ctrl+T"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: no Chrome, Ctrl+Shift+N abre janela anônima. A) Errada: é a janela privativa do Firefox. C) Errada: abre nova janela comum. D) Errada: reabre a última aba fechada. E) Errada: abre nova aba."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Considere os itens sobre e-mail e protocolos: I) SMTP é usado para envio; II) POP3 e IMAP são usados para recebimento; III) DNS é o protocolo de envio de e-mails; IV) HTTPS usa a porta 443. Quantidade de itens certos é igual a:",
+      "alternativas": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 4",
+        "E) 0"
+      ],
+      "gabarito": "C",
+      "comentario": "C) Correta: I, II e IV estão certos. III está errado, porque quem envia e-mail é o SMTP, e o DNS resolve nomes. A) Errada: há três certos. B) Errada: há três certos. D) Errada: III está errado. E) Errada: há três certos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Um site lembra o idioma escolhido pelo usuário por 30 dias, por meio de um cookie. Assinale a opção que indica o tipo desse cookie.",
+      "alternativas": [
+        "A) De sessão, apagado ao fechar o navegador.",
+        "B) Criptografado pelo protocolo HTTPS.",
+        "C) De DNS.",
+        "D) Persistente, com data de validade.",
+        "E) De download."
+      ],
+      "gabarito": "D",
+      "comentario": "D) Correta: o cookie persiste por 30 dias, o que caracteriza o persistente. A) Errada: o de sessão não dura 30 dias. B) Errada: HTTPS é protocolo de conexão, não tipo de cookie. C) Errada: DNS não é tipo de cookie. E) Errada: download não é tipo de cookie."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Ao acessar um site bancário, o usuário vê o cadeado e o prefixo https na barra de endereço. Assinale a opção que interpreta corretamente esse sinal.",
+      "alternativas": [
+        "A) Que o site é garantidamente legítimo e livre de vírus.",
+        "B) Que o computador está protegido contra phishing.",
+        "C) Que os dados são apagados ao fechar a janela.",
+        "D) Que o site é uma intranet.",
+        "E) Que a conexão com o servidor é criptografada por certificado digital."
+      ],
+      "gabarito": "E",
+      "comentario": "E) Correta: o cadeado indica conexão criptografada com certificado. A) Errada: o cadeado não garante legitimidade. B) Errada: não protege contra phishing sozinho. C) Errada: não há relação com apagar dados. D) Errada: site público com HTTPS não é intranet."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica um endereço IPv4 válido.",
+      "alternativas": [
+        "A) 192.168.0.1",
+        "B) 192.168.0.256",
+        "C) 300.1.1.1",
+        "D) 192.168.0",
+        "E) 192-168-0-1"
+      ],
+      "gabarito": "A",
+      "comentario": "A) Correta: quatro grupos de números de 0 a 255, separados por ponto. B) Errada: 256 não é válido. C) Errada: 300 não é válido. D) Errada: faltam grupos. E) Errada: o separador é o ponto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Assinale a opção que indica o protocolo que atribui automaticamente endereços IP aos equipamentos de uma rede.",
+      "alternativas": [
+        "A) DNS",
+        "B) DHCP",
+        "C) FTP",
+        "D) SMTP",
+        "E) IMAP"
+      ],
+      "gabarito": "B",
+      "comentario": "B) Correta: o DHCP atribui IPs automaticamente. A) Errada: DNS converte nomes em IP. C) Errada: FTP transfere arquivos. D) Errada: SMTP envia e-mail. E) Errada: IMAP sincroniza mensagens."
+    }
   ],
   "ofic": [],
   "lei": []
