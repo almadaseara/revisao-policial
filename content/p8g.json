@@ -172,6 +172,20 @@
       "exemplo": "Um colega pega o celular de outro, já desbloqueado, e lê e-mails e mensagens privadas. Comete a forma do §3º, sem precisar quebrar senha.",
       "juris": [],
       "atencao": "A fração do §4º é de um a dois terços, conforme o texto legal. Não a confunda com a do §2º, que é de um terço a dois terços."
+    },
+    {
+      "titulo": "N. Violação de domicílio, correspondência, segredo e invasão de dispositivo: exemplos",
+      "texto": [
+        "O domicílio protegido inclui a casa, o quarto de hotel e outros espaços ocupados. A violação de correspondência, a de segredo profissional e a invasão de dispositivo informático também são crimes."
+      ],
+      "itens": [
+        "Violação de domicílio (art. 150): entrar em casa alheia sem consentimento, fora das hipóteses legais.",
+        "Violação de correspondência (art. 151): abrir carta endereçada a outra pessoa.",
+        "Violação de segredo profissional (art. 154): médico que divulga o diagnóstico do paciente, sem justa causa.",
+        "Invasão de dispositivo informático (art. 154-A): acessar celular alheio, violando mecanismo de segurança, sem autorização."
+      ],
+      "exemplo": "Advogado que divulga informação sigilosa do cliente pratica violação de segredo profissional (art. 154).",
+      "atencao": "Pegadinha: violação de domicílio admite entrada sem consentimento em flagrante ou por socorro, sem ser crime. A banca cobra essas exceções."
     }
   ],
   "mnem": [],
@@ -268,88 +282,492 @@
     }
   ],
   "prova": [
-    {"ponto": "Violação de domicílio: consumação", "banca": "Ambas", "como": "Cobrada como crime de mera conduta, sem resultado. A pegadinha é dizer que o dano ou a posse do imóvel é elemento do tipo."},
-    {"ponto": "Casa para fins penais", "banca": "Cebraspe", "como": "Banca testa escritório, consultório e aposento de hotel. Hospedaria aberta não é casa, mas o aposento ocupado é."},
-    {"ponto": "Dependência: obstáculo visível", "banca": "Cebraspe", "como": "Jardim ou quintal sem cerca ou muro não são dependências. A banca costuma cobrar com caso concreto."},
-    {"ponto": "Violação qualificada (§1º)", "banca": "Ambas", "como": "Noite, lugar ermo, violência, arma e concurso de pessoas. A pegadinha é a ameaça, que não qualifica."},
-    {"ponto": "Exclusão do crime (§3º)", "banca": "Ambas", "como": "Entrada de dia para diligência com formalidades, ou a qualquer hora se há crime em curso ou na iminência. Atenção aos dois incisos."},
-    {"ponto": "Abuso de autoridade no domicílio", "banca": "Cebraspe", "como": "Busca após 21h ou antes das 5h gera abuso de autoridade (Lei 13.869, art. 22, §1º, III), e não art. 150."},
-    {"ponto": "Consunção: violação e furto", "banca": "Ambas", "como": "Quem entra para furtar responde só por furto, porque a violação é crime-meio absorvido pelo crime-fim."},
-    {"ponto": "Divulgação de segredo (153) × revelação (154)", "banca": "Ambas", "como": "A divulgação exige número indeterminado de pessoas; a revelação basta uma. A banca troca os dois."},
-    {"ponto": "Divulgação de informação sigilosa (153, §1º-A)", "banca": "Cebraspe", "como": "Pena de detenção de um a quatro anos e multa; ação incondicionada se houver prejuízo para a Administração."},
-    {"ponto": "Violação de sigilo funcional (art. 325)", "banca": "AOCP", "como": "É o servidor que revela fato que sabe em razão do cargo. A banca compara com o art. 153, §1º-A."},
-    {"ponto": "Violação do segredo profissional (art. 154)", "banca": "Ambas", "como": "Detenção de três meses a um ano, ou multa; representação. Pegadinha: a notificação compulsória é justa causa."},
-    {"ponto": "Invasão de dispositivo (154-A)", "banca": "Cebraspe", "como": "Não exige violação de senha desde 2021. A banca cobra as faixas de pena do caput, do §3º e dos aumentos."},
-    {"ponto": "Ação penal da invasão (154-B)", "banca": "Ambas", "como": "Representação, salvo contra a administração pública ou concessionárias. Pegadinha típica sobre quem é a vítima."},
-    {"ponto": "Correspondência comercial (art. 152)", "banca": "AOCP", "como": "Crime próprio, praticado por sócio ou empregado; pena de detenção de três meses a dois anos."},
-    {"ponto": "Interceptação telefônica ilegal", "banca": "Cebraspe", "como": "Não está no art. 151; está na Lei 9.296/1996. A banca troca a lei especial pelo Código Penal."},
-    {"ponto": "Confidentes necessários e justa causa", "banca": "AOCP", "como": "Médico, advogado e padre. A comunicação de doença de notificação compulsória é justa causa, não é crime."}
+    {
+      "ponto": "Violação de domicílio: consumação",
+      "banca": "Ambas",
+      "como": "Cobrada como crime de mera conduta, sem resultado. A pegadinha é dizer que o dano ou a posse do imóvel é elemento do tipo."
+    },
+    {
+      "ponto": "Casa para fins penais",
+      "banca": "Cebraspe",
+      "como": "Banca testa escritório, consultório e aposento de hotel. Hospedaria aberta não é casa, mas o aposento ocupado é."
+    },
+    {
+      "ponto": "Dependência: obstáculo visível",
+      "banca": "Cebraspe",
+      "como": "Jardim ou quintal sem cerca ou muro não são dependências. A banca costuma cobrar com caso concreto."
+    },
+    {
+      "ponto": "Violação qualificada (§1º)",
+      "banca": "Ambas",
+      "como": "Noite, lugar ermo, violência, arma e concurso de pessoas. A pegadinha é a ameaça, que não qualifica."
+    },
+    {
+      "ponto": "Exclusão do crime (§3º)",
+      "banca": "Ambas",
+      "como": "Entrada de dia para diligência com formalidades, ou a qualquer hora se há crime em curso ou na iminência. Atenção aos dois incisos."
+    },
+    {
+      "ponto": "Abuso de autoridade no domicílio",
+      "banca": "Cebraspe",
+      "como": "Busca após 21h ou antes das 5h gera abuso de autoridade (Lei 13.869, art. 22, §1º, III), e não art. 150."
+    },
+    {
+      "ponto": "Consunção: violação e furto",
+      "banca": "Ambas",
+      "como": "Quem entra para furtar responde só por furto, porque a violação é crime-meio absorvido pelo crime-fim."
+    },
+    {
+      "ponto": "Divulgação de segredo (153) × revelação (154)",
+      "banca": "Ambas",
+      "como": "A divulgação exige número indeterminado de pessoas; a revelação basta uma. A banca troca os dois."
+    },
+    {
+      "ponto": "Divulgação de informação sigilosa (153, §1º-A)",
+      "banca": "Cebraspe",
+      "como": "Pena de detenção de um a quatro anos e multa; ação incondicionada se houver prejuízo para a Administração."
+    },
+    {
+      "ponto": "Violação de sigilo funcional (art. 325)",
+      "banca": "AOCP",
+      "como": "É o servidor que revela fato que sabe em razão do cargo. A banca compara com o art. 153, §1º-A."
+    },
+    {
+      "ponto": "Violação do segredo profissional (art. 154)",
+      "banca": "Ambas",
+      "como": "Detenção de três meses a um ano, ou multa; representação. Pegadinha: a notificação compulsória é justa causa."
+    },
+    {
+      "ponto": "Invasão de dispositivo (154-A)",
+      "banca": "Cebraspe",
+      "como": "Não exige violação de senha desde 2021. A banca cobra as faixas de pena do caput, do §3º e dos aumentos."
+    },
+    {
+      "ponto": "Ação penal da invasão (154-B)",
+      "banca": "Ambas",
+      "como": "Representação, salvo contra a administração pública ou concessionárias. Pegadinha típica sobre quem é a vítima."
+    },
+    {
+      "ponto": "Correspondência comercial (art. 152)",
+      "banca": "AOCP",
+      "como": "Crime próprio, praticado por sócio ou empregado; pena de detenção de três meses a dois anos."
+    },
+    {
+      "ponto": "Interceptação telefônica ilegal",
+      "banca": "Cebraspe",
+      "como": "Não está no art. 151; está na Lei 9.296/1996. A banca troca a lei especial pelo Código Penal."
+    },
+    {
+      "ponto": "Confidentes necessários e justa causa",
+      "banca": "AOCP",
+      "como": "Médico, advogado e padre. A comunicação de doença de notificação compulsória é justa causa, não é crime."
+    }
   ],
   "flash": [
-    {"f": "Violação de domicílio é crime de resultado?", "v": "Não. É de mera conduta: basta entrar ou permanecer sem autorização."},
-    {"f": "Permanecer: o que é preciso para o crime?", "v": "Que o agente tenha entrado licitamente e se recuse a sair após a revogação da permissão."},
-    {"f": "Quem é o sujeito passivo do art. 150?", "v": "O morador ou ocupante, independentemente de ser dono do imóvel."},
-    {"f": "A pena do caput de violação de domicílio?", "v": "Detenção de um a três meses, ou multa, em alternativa."},
-    {"f": "O aposento ocupado de hotel é casa?", "v": "Sim, aposento ocupado de habitação coletiva é casa (§4º, II)."},
-    {"f": "Hospedaria aberta é casa?", "v": "Não (§5º, I), salvo o aposento ocupado."},
-    {"f": "Escritório fechado ao público é casa?", "v": "Sim, o compartimento não aberto ao público onde se exerce profissão (§4º, III)."},
-    {"f": "Jardim sem cerca ou muro: é dependência?", "v": "Não, porque falta obstáculo físico visível."},
-    {"f": "Imóvel abandonado: pode ser objeto do art. 150?", "v": "Não. Pode configurar esbulho (art. 161, §1º, II)."},
-    {"f": "Qualificadora do §1º: quais as quatro circunstâncias?", "v": "Noite, lugar ermo, violência ou arma, e duas ou mais pessoas."},
-    {"f": "A ameaça qualifica a violação de domicílio?", "v": "Não. Ameaça não é violência para o §1º."},
-    {"f": "Arrombar a porta: qualifica?", "v": "Sim, violência contra a coisa é violência para o §1º."},
-    {"f": "Pena da forma qualificada do art. 150?", "v": "Detenção de seis meses a dois anos, além da pena da violência."},
-    {"f": "Flagrante de crime permite entrar em casa alheia a qualquer hora?", "v": "Sim (§3º, II), na iminência ou em curso do crime."},
-    {"f": "Diligência de prisão: quando a entrada é lícita?", "v": "De dia, com as formalidades legais (§3º, I)."},
-    {"f": "Busca domiciliar após as 21h sem flagrante: qual crime?", "v": "Abuso de autoridade (Lei 13.869, art. 22, §1º, III)."},
-    {"f": "O antigo §2º do art. 150 ainda existe?", "v": "Não. Foi revogado pela Lei 13.869/2019."},
-    {"f": "Quem entra para furtar responde por furto e violação?", "v": "Só por furto: a violação é crime-meio, absorvido (consunção)."},
-    {"f": "Erro sobre o local, acreditando ser a própria casa, é crime?", "v": "Não, há erro de tipo que afasta o dolo."},
-    {"f": "Art. 152: quem pode cometer o crime?", "v": "Sócio ou empregado de estabelecimento comercial ou industrial, por ser crime próprio."},
-    {"f": "Art. 151: a correspondência precisa ser de que tipo?", "v": "Fechada e dirigida a outrem."},
-    {"f": "Pena de detenção do art. 152?", "v": "De três meses a dois anos."},
-    {"f": "Divulgar (art. 153) exige quantas pessoas?", "v": "Número indeterminado de pessoas."},
-    {"f": "Revelar (art. 154) exige quantas pessoas?", "v": "Basta uma pessoa."},
-    {"f": "Pena do art. 153, §1º-A (informações sigilosas da Administração)?", "v": "Detenção de um a quatro anos, e multa."},
-    {"f": "Art. 153: quando a ação penal é incondicionada?", "v": "Se a divulgação resultar prejuízo para a Administração (§2º)."},
-    {"f": "Violação de sigilo funcional: qual artigo?", "v": "Art. 325, quando o servidor revela fato que sabe em razão do cargo."},
-    {"f": "Art. 154: pena e ação penal?", "v": "Detenção de três meses a um ano, ou multa; ação dependente de representação."},
-    {"f": "Notificação compulsória comunicada pelo médico: crime?", "v": "Não. É justa causa; quem deixa de comunicar pode incidir no art. 269."},
-    {"f": "Invasão de dispositivo informático exige violação de senha?", "v": "Não, desde a Lei 14.155/2021."},
-    {"f": "Pena do caput do art. 154-A?", "v": "Reclusão de um a quatro anos, e multa."},
-    {"f": "Art. 154-A, §3º: pena?", "v": "Reclusão de dois a cinco anos, e multa."},
-    {"f": "Art. 154-A, §2º: aumento?", "v": "De um terço a dois terços, se houver prejuízo econômico."},
-    {"f": "Art. 154-A, §4º: aumento e requisito?", "v": "De um a dois terços, se houver divulgação, comercialização ou transmissão dos dados."},
-    {"f": "Art. 154-B: quando se procede mediante representação?", "v": "Em regra; a ação é incondicionada contra a administração pública ou concessionárias."},
-    {"f": "Interceptação telefônica ilegal está em que lei?", "v": "Lei 9.296/1996, art. 10."}
+    {
+      "f": "Violação de domicílio é crime de resultado?",
+      "v": "Não. É de mera conduta: basta entrar ou permanecer sem autorização."
+    },
+    {
+      "f": "Permanecer: o que é preciso para o crime?",
+      "v": "Que o agente tenha entrado licitamente e se recuse a sair após a revogação da permissão."
+    },
+    {
+      "f": "Quem é o sujeito passivo do art. 150?",
+      "v": "O morador ou ocupante, independentemente de ser dono do imóvel."
+    },
+    {
+      "f": "A pena do caput de violação de domicílio?",
+      "v": "Detenção de um a três meses, ou multa, em alternativa."
+    },
+    {
+      "f": "O aposento ocupado de hotel é casa?",
+      "v": "Sim, aposento ocupado de habitação coletiva é casa (§4º, II)."
+    },
+    {
+      "f": "Hospedaria aberta é casa?",
+      "v": "Não (§5º, I), salvo o aposento ocupado."
+    },
+    {
+      "f": "Escritório fechado ao público é casa?",
+      "v": "Sim, o compartimento não aberto ao público onde se exerce profissão (§4º, III)."
+    },
+    {
+      "f": "Jardim sem cerca ou muro: é dependência?",
+      "v": "Não, porque falta obstáculo físico visível."
+    },
+    {
+      "f": "Imóvel abandonado: pode ser objeto do art. 150?",
+      "v": "Não. Pode configurar esbulho (art. 161, §1º, II)."
+    },
+    {
+      "f": "Qualificadora do §1º: quais as quatro circunstâncias?",
+      "v": "Noite, lugar ermo, violência ou arma, e duas ou mais pessoas."
+    },
+    {
+      "f": "A ameaça qualifica a violação de domicílio?",
+      "v": "Não. Ameaça não é violência para o §1º."
+    },
+    {
+      "f": "Arrombar a porta: qualifica?",
+      "v": "Sim, violência contra a coisa é violência para o §1º."
+    },
+    {
+      "f": "Pena da forma qualificada do art. 150?",
+      "v": "Detenção de seis meses a dois anos, além da pena da violência."
+    },
+    {
+      "f": "Flagrante de crime permite entrar em casa alheia a qualquer hora?",
+      "v": "Sim (§3º, II), na iminência ou em curso do crime."
+    },
+    {
+      "f": "Diligência de prisão: quando a entrada é lícita?",
+      "v": "De dia, com as formalidades legais (§3º, I)."
+    },
+    {
+      "f": "Busca domiciliar após as 21h sem flagrante: qual crime?",
+      "v": "Abuso de autoridade (Lei 13.869, art. 22, §1º, III)."
+    },
+    {
+      "f": "O antigo §2º do art. 150 ainda existe?",
+      "v": "Não. Foi revogado pela Lei 13.869/2019."
+    },
+    {
+      "f": "Quem entra para furtar responde por furto e violação?",
+      "v": "Só por furto: a violação é crime-meio, absorvido (consunção)."
+    },
+    {
+      "f": "Erro sobre o local, acreditando ser a própria casa, é crime?",
+      "v": "Não, há erro de tipo que afasta o dolo."
+    },
+    {
+      "f": "Art. 152: quem pode cometer o crime?",
+      "v": "Sócio ou empregado de estabelecimento comercial ou industrial, por ser crime próprio."
+    },
+    {
+      "f": "Art. 151: a correspondência precisa ser de que tipo?",
+      "v": "Fechada e dirigida a outrem."
+    },
+    {
+      "f": "Pena de detenção do art. 152?",
+      "v": "De três meses a dois anos."
+    },
+    {
+      "f": "Divulgar (art. 153) exige quantas pessoas?",
+      "v": "Número indeterminado de pessoas."
+    },
+    {
+      "f": "Revelar (art. 154) exige quantas pessoas?",
+      "v": "Basta uma pessoa."
+    },
+    {
+      "f": "Pena do art. 153, §1º-A (informações sigilosas da Administração)?",
+      "v": "Detenção de um a quatro anos, e multa."
+    },
+    {
+      "f": "Art. 153: quando a ação penal é incondicionada?",
+      "v": "Se a divulgação resultar prejuízo para a Administração (§2º)."
+    },
+    {
+      "f": "Violação de sigilo funcional: qual artigo?",
+      "v": "Art. 325, quando o servidor revela fato que sabe em razão do cargo."
+    },
+    {
+      "f": "Art. 154: pena e ação penal?",
+      "v": "Detenção de três meses a um ano, ou multa; ação dependente de representação."
+    },
+    {
+      "f": "Notificação compulsória comunicada pelo médico: crime?",
+      "v": "Não. É justa causa; quem deixa de comunicar pode incidir no art. 269."
+    },
+    {
+      "f": "Invasão de dispositivo informático exige violação de senha?",
+      "v": "Não, desde a Lei 14.155/2021."
+    },
+    {
+      "f": "Pena do caput do art. 154-A?",
+      "v": "Reclusão de um a quatro anos, e multa."
+    },
+    {
+      "f": "Art. 154-A, §3º: pena?",
+      "v": "Reclusão de dois a cinco anos, e multa."
+    },
+    {
+      "f": "Art. 154-A, §2º: aumento?",
+      "v": "De um terço a dois terços, se houver prejuízo econômico."
+    },
+    {
+      "f": "Art. 154-A, §4º: aumento e requisito?",
+      "v": "De um a dois terços, se houver divulgação, comercialização ou transmissão dos dados."
+    },
+    {
+      "f": "Art. 154-B: quando se procede mediante representação?",
+      "v": "Em regra; a ação é incondicionada contra a administração pública ou concessionárias."
+    },
+    {
+      "f": "Interceptação telefônica ilegal está em que lei?",
+      "v": "Lei 9.296/1996, art. 10."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um convidado que, após o dono da casa mandar que ele saísse, se recusa a deixar o imóvel comete violação de domicílio na modalidade permanecer.", "alternativas": [], "gabarito": "C", "comentario": "A entrada foi lícita, e a recusa em sair após a revogação da permissão caracteriza a modalidade permanecer (art. 150). Por isso a afirmação está certa." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A violação de domicílio é crime de resultado, que se consuma apenas quando o agente obtém a posse do imóvel alheio.", "alternativas": [], "gabarito": "E", "comentario": "O crime é de mera conduta: consuma-se com a entrada ou permanência, sem necessidade de posse ou de qualquer resultado. A afirmação está errada." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Policiais que cumprem mandado de busca domiciliar às 22 horas podem responder por abuso de autoridade, nos termos da Lei 13.869/2019.", "alternativas": [], "gabarito": "C", "comentario": "A Lei 13.869, art. 22, §1º, III, pune a busca domiciliar após as 21h ou antes das 5h. A afirmação está correta, e a resposta não é o art. 150." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A violação de domicílio admite a forma culposa, de modo que quem entra por engano em casa alheia responde a título de culpa.", "alternativas": [], "gabarito": "E", "comentario": "Não há modalidade culposa; o crime exige dolo. O erro sobre o local afasta o dolo e, portanto, não há responsabilização culposa." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem entra em casa alheia por engano, achando ser a própria residência, age sob erro de tipo, o que afasta o dolo e torna a conduta atípica.", "alternativas": [], "gabarito": "C", "comentario": "O erro sobre elemento do tipo afasta o dolo, e o crime sem dolo é atípico. A hipótese se encaixa no erro de tipo essencial." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um imóvel abandonado, cercado por muro, é considerado casa para fins de violação de domicílio, porque o muro indica a destinação habitacional.", "alternativas": [], "gabarito": "E", "comentario": "Imóvel abandonado ou desocupado não é objeto material do art. 150. O muro não o transforma em casa, e a situação pode configurar esbulho." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O quintal de uma residência, protegido por obstáculo físico visível, como um muro ou uma cerca, pode ser considerado dependência da casa para fins do crime de violação de domicílio.", "alternativas": [], "gabarito": "C", "comentario": "Dependências são espaços como quintal e garagem desde que protegidos por obstáculo físico visível. A afirmação está correta." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Hospedaria aberta ao público é considerada casa para fins de violação de domicílio, em qualquer hipótese.", "alternativas": [], "gabarito": "E", "comentario": "A hospedaria aberta não é casa (art. 150, §5º, I), salvo o aposento ocupado, que é casa pelo §4º, II. A afirmação generaliza e por isso está errada." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A violação de domicílio qualificada ocorre quando o crime é praticado durante a noite, em lugar ermo, com emprego de violência ou de arma, ou por duas ou mais pessoas, hipótese em que a pena é de detenção de seis meses a dois anos, além da pena correspondente à violência.", "alternativas": [], "gabarito": "C", "comentario": "A descrição reproduz o §1º do art. 150, com a pena prevista. A afirmação está correta." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na violação de domicílio, a ameaça dirigida ao morador para que permita a entrada qualifica o crime, por configurar emprego de violência.", "alternativas": [], "gabarito": "E", "comentario": "Ameaça não é violência para o §1º. A qualificadora depende de violência física, inclusive contra a coisa, ou de arma." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime do art. 152 do Código Penal é próprio, pois só pode ser cometido por sócio ou empregado de estabelecimento comercial ou industrial que abusa dessa condição.", "alternativas": [], "gabarito": "C", "comentario": "O art. 152 exige a condição de sócio ou empregado para a prática, o que o torna crime próprio. A afirmação está correta." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A divulgação de segredo do art. 153 exige que a revelação atinja uma só pessoa, enquanto a violação de segredo profissional do art. 154 exige a divulgação a número indeterminado de pessoas.", "alternativas": [], "gabarito": "E", "comentario": "A relação está invertida: o art. 153 exige divulgação a número indeterminado de pessoas, e o art. 154 se consuma com a revelação a uma só pessoa." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem revela, sem justa causa, segredo de que tem ciência em razão de profissão, como o advogado, comete o crime do art. 154, cuja ação penal depende de representação.", "alternativas": [], "gabarito": "C", "comentario": "O parágrafo único do art. 154 exige representação. A conduta de revelar segredo profissional sem justa causa está descrita no caput." },
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Na invasão de dispositivo informático, é necessário que o agente viole mecanismo de segurança do dispositivo para que o crime se configure.", "alternativas": [], "gabarito": "E", "comentario": "Desde a Lei 14.155/2021, o art. 154-A não exige a violação de mecanismo de segurança. A afirmação está errada." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a violação de domicílio.", "alternativas": ["A) O crime é culposo, admitindo punição quando o agente entra por descuido em casa alheia.", "B) O crime se consuma com a entrada ou permanência não autorizada, sendo crime de mera conduta.", "C) Exige, para a consumação, que o morador sofra algum dano material.", "D) Admite a forma qualificada apenas quando há emprego de arma de fogo.", "E) Não admite tentativa em nenhuma das modalidades."], "gabarito": "B", "comentario": "A alternativa B descreve corretamente a consumação do art. 150, como crime de mera conduta. A letra A erra ao falar em culpa, a C exige resultado que não existe, a D restringe indevidamente as qualificadoras, e a E ignora a tentativa na modalidade entrar." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito da casa para fins penais, assinale a alternativa correta.", "alternativas": ["A) Compreende a hospedaria aberta ao público, em qualquer caso.", "B) Abrange a taverna e a casa de jogo.", "C) Compreende imóvel totalmente desocupado e abandonado.", "D) Compreende o compartimento não aberto ao público onde alguém exerce profissão ou atividade.", "E) Compreende apenas o imóvel de propriedade do morador."], "gabarito": "D", "comentario": "A letra D reproduz o §4º, III do art. 150. A letra A contraria o §5º, I, a B contraria o §5º, II, a C erra porque imóvel desocupado não é objeto do crime, e a E ignora que o morador pode não ser o proprietário." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que trata de hipótese em que não há crime de violação de domicílio.", "alternativas": ["A) Entrar em casa alheia, a qualquer hora, quando algum crime está sendo praticado ali ou na iminência de sê-lo.", "B) Entrar em casa alheia, à noite, para fins de cumprimento de mandado de prisão.", "C) Permanecer em casa alheia após ser mandado sair pelo morador, desde que o local seja uma hospedaria.", "D) Entrar em casa alheia à noite, com a finalidade de cumprir mandado de busca domiciliar, sem qualquer outra circunstância.", "E) Entrar em casa alheia sem consentimento, mesmo estando o morador ausente."], "gabarito": "A", "comentario": "A letra A reproduz a excludente do §3º, II. A letra B erra, porque a prisão só autoriza entrada de dia, e a D erra porque a busca noturna não é excludente sem outra circunstância. A letra E é hipótese de violação, pois a ausência do morador não afasta o crime." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de correspondência, assinale a alternativa correta.", "alternativas": ["A) Devassar correspondência aberta dirigida a outrem configura o crime do art. 151 na modalidade simples.", "B) O crime do art. 151 é de ação penal privada, sempre.", "C) Devassar indevidamente o conteúdo de correspondência fechada dirigida a outrem é a conduta do art. 151, com pena de detenção de um a seis meses, ou multa.", "D) Abusar da condição de empregado para subtrair correspondência é crime do art. 151, e não do art. 152.", "E) A interceptação ilegal de comunicação telefônica está no art. 151 do Código Penal."], "gabarito": "C", "comentario": "A letra C reproduz o art. 151 e sua pena. A letra A erra porque o artigo exige correspondência fechada, a B erra sobre a ação, a D inverte o art. 152, que é crime próprio, e a E confunde o art. 151 com a Lei 9.296/1996." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à divulgação de segredo e aos crimes correlatos, assinale a opção correta.", "alternativas": ["A) O crime do art. 153, caput, depende de resultado de dano para se consumar, e a pena é de reclusão.", "B) A ação penal do art. 153, §1º, é pública incondicionada em todos os casos.", "C) O crime do art. 154 é de ação penal pública incondicionada, sempre.", "D) Divulgar informações sigilosas da Administração Pública, sem justa causa, tem pena de reclusão de um a quatro anos e multa.", "E) Revelar, sem justa causa, segredo de que se tem ciência em razão de ofício, cuja revelação possa produzir dano, é crime do art. 154, que depende de representação."], "gabarito": "E", "comentario": "A letra E reproduz o art. 154 e a exigência de representação. A letra A erra ao falar em reclusão e em resultado de dano, a B e a C erram sobre a ação penal, e a D erra porque a pena do §1º-A é de detenção." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre a invasão de dispositivo informático (art. 154-A).", "alternativas": ["A) A conduta exige a violação de senha ou mecanismo de segurança, sem o que não se configura o crime.", "B) Quem obtém conteúdo de comunicações eletrônicas privadas por meio da invasão responde por reclusão de dois a cinco anos e multa.", "C) A pena do caput é de detenção de seis meses a dois anos, e multa.", "D) A ação penal é sempre pública incondicionada, mesmo contra particulares.", "E) Quem produz programa para permitir a invasão não comete o crime, pois apenas o invasor é punido."], "gabarito": "B", "comentario": "A letra B reproduz a faixa de pena do §3º do art. 154-A. A letra A ignora a alteração de 2021, a C confunde a pena do caput, que é de reclusão de um a quatro anos, a D erra sobre a ação penal, e a E ignora o §1º, que pune quem produz o programa." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Caio entra clandestinamente em casa alheia para furtar objetos e os subtrai. Assinale a alternativa correta.", "alternativas": ["A) Responde por violação de domicílio e furto, em concurso material, sempre.", "B) Responde por violação de domicílio qualificada, pois o furto não se consumou.", "C) Responde apenas por violação de domicílio, pois o furto é crime-meio.", "D) Responde apenas por furto, pois a violação de domicílio é crime-meio absorvido pelo crime-fim.", "E) Não responde por nada, pois o agente entrou com a permissão tácita dos moradores."], "gabarito": "D", "comentario": "A violação é meio para o furto, e o crime-fim absorve o crime-meio pelo princípio da consunção. A letra A cria concurso sem base, B e C erram sobre o meio e o fim, e E contraria a clandestinidade do ingresso." },
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre a violação do segredo profissional, assinale a alternativa correta.", "alternativas": ["A) Não comete crime o médico que comunica à autoridade doença de notificação compulsória, ainda que o paciente não autorize.", "B) Só se configura se a revelação atinge número indeterminado de pessoas.", "C) A pena é de reclusão de um a três anos.", "D) A ação penal é pública incondicionada por natureza.", "E) O crime é culposo, admitindo punição a título de culpa."], "gabarito": "A", "comentario": "A comunicação de doença de notificação compulsória é justa causa, e a letra A traduz esse ponto. A letra B confunde com o art. 153, a C erra a pena, que é detenção de três meses a um ano, a D e a E erram sobre a ação e o dolo." }
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um convidado que, após o dono da casa mandar que ele saísse, se recusa a deixar o imóvel comete violação de domicílio na modalidade permanecer.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A entrada foi lícita, e a recusa em sair após a revogação da permissão caracteriza a modalidade permanecer (art. 150). Por isso a afirmação está certa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A violação de domicílio é crime de resultado, que se consuma apenas quando o agente obtém a posse do imóvel alheio.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O crime é de mera conduta: consuma-se com a entrada ou permanência, sem necessidade de posse ou de qualquer resultado. A afirmação está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Policiais que cumprem mandado de busca domiciliar às 22 horas podem responder por abuso de autoridade, nos termos da Lei 13.869/2019.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A Lei 13.869, art. 22, §1º, III, pune a busca domiciliar após as 21h ou antes das 5h. A afirmação está correta, e a resposta não é o art. 150."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A violação de domicílio admite a forma culposa, de modo que quem entra por engano em casa alheia responde a título de culpa.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Não há modalidade culposa; o crime exige dolo. O erro sobre o local afasta o dolo e, portanto, não há responsabilização culposa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem entra em casa alheia por engano, achando ser a própria residência, age sob erro de tipo, o que afasta o dolo e torna a conduta atípica.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O erro sobre elemento do tipo afasta o dolo, e o crime sem dolo é atípico. A hipótese se encaixa no erro de tipo essencial."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um imóvel abandonado, cercado por muro, é considerado casa para fins de violação de domicílio, porque o muro indica a destinação habitacional.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Imóvel abandonado ou desocupado não é objeto material do art. 150. O muro não o transforma em casa, e a situação pode configurar esbulho."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O quintal de uma residência, protegido por obstáculo físico visível, como um muro ou uma cerca, pode ser considerado dependência da casa para fins do crime de violação de domicílio.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Dependências são espaços como quintal e garagem desde que protegidos por obstáculo físico visível. A afirmação está correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Hospedaria aberta ao público é considerada casa para fins de violação de domicílio, em qualquer hipótese.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A hospedaria aberta não é casa (art. 150, §5º, I), salvo o aposento ocupado, que é casa pelo §4º, II. A afirmação generaliza e por isso está errada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A violação de domicílio qualificada ocorre quando o crime é praticado durante a noite, em lugar ermo, com emprego de violência ou de arma, ou por duas ou mais pessoas, hipótese em que a pena é de detenção de seis meses a dois anos, além da pena correspondente à violência.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A descrição reproduz o §1º do art. 150, com a pena prevista. A afirmação está correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na violação de domicílio, a ameaça dirigida ao morador para que permita a entrada qualifica o crime, por configurar emprego de violência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Ameaça não é violência para o §1º. A qualificadora depende de violência física, inclusive contra a coisa, ou de arma."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime do art. 152 do Código Penal é próprio, pois só pode ser cometido por sócio ou empregado de estabelecimento comercial ou industrial que abusa dessa condição.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 152 exige a condição de sócio ou empregado para a prática, o que o torna crime próprio. A afirmação está correta."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A divulgação de segredo do art. 153 exige que a revelação atinja uma só pessoa, enquanto a violação de segredo profissional do art. 154 exige a divulgação a número indeterminado de pessoas.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A relação está invertida: o art. 153 exige divulgação a número indeterminado de pessoas, e o art. 154 se consuma com a revelação a uma só pessoa."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem revela, sem justa causa, segredo de que tem ciência em razão de profissão, como o advogado, comete o crime do art. 154, cuja ação penal depende de representação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O parágrafo único do art. 154 exige representação. A conduta de revelar segredo profissional sem justa causa está descrita no caput."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Na invasão de dispositivo informático, é necessário que o agente viole mecanismo de segurança do dispositivo para que o crime se configure.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Desde a Lei 14.155/2021, o art. 154-A não exige a violação de mecanismo de segurança. A afirmação está errada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a violação de domicílio.",
+      "alternativas": [
+        "A) O crime é culposo, admitindo punição quando o agente entra por descuido em casa alheia.",
+        "B) O crime se consuma com a entrada ou permanência não autorizada, sendo crime de mera conduta.",
+        "C) Exige, para a consumação, que o morador sofra algum dano material.",
+        "D) Admite a forma qualificada apenas quando há emprego de arma de fogo.",
+        "E) Não admite tentativa em nenhuma das modalidades."
+      ],
+      "gabarito": "B",
+      "comentario": "A alternativa B descreve corretamente a consumação do art. 150, como crime de mera conduta. A letra A erra ao falar em culpa, a C exige resultado que não existe, a D restringe indevidamente as qualificadoras, e a E ignora a tentativa na modalidade entrar."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A respeito da casa para fins penais, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Compreende a hospedaria aberta ao público, em qualquer caso.",
+        "B) Abrange a taverna e a casa de jogo.",
+        "C) Compreende imóvel totalmente desocupado e abandonado.",
+        "D) Compreende o compartimento não aberto ao público onde alguém exerce profissão ou atividade.",
+        "E) Compreende apenas o imóvel de propriedade do morador."
+      ],
+      "gabarito": "D",
+      "comentario": "A letra D reproduz o §4º, III do art. 150. A letra A contraria o §5º, I, a B contraria o §5º, II, a C erra porque imóvel desocupado não é objeto do crime, e a E ignora que o morador pode não ser o proprietário."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que trata de hipótese em que não há crime de violação de domicílio.",
+      "alternativas": [
+        "A) Entrar em casa alheia, a qualquer hora, quando algum crime está sendo praticado ali ou na iminência de sê-lo.",
+        "B) Entrar em casa alheia, à noite, para fins de cumprimento de mandado de prisão.",
+        "C) Permanecer em casa alheia após ser mandado sair pelo morador, desde que o local seja uma hospedaria.",
+        "D) Entrar em casa alheia à noite, com a finalidade de cumprir mandado de busca domiciliar, sem qualquer outra circunstância.",
+        "E) Entrar em casa alheia sem consentimento, mesmo estando o morador ausente."
+      ],
+      "gabarito": "A",
+      "comentario": "A letra A reproduz a excludente do §3º, II. A letra B erra, porque a prisão só autoriza entrada de dia, e a D erra porque a busca noturna não é excludente sem outra circunstância. A letra E é hipótese de violação, pois a ausência do morador não afasta o crime."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de correspondência, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Devassar correspondência aberta dirigida a outrem configura o crime do art. 151 na modalidade simples.",
+        "B) O crime do art. 151 é de ação penal privada, sempre.",
+        "C) Devassar indevidamente o conteúdo de correspondência fechada dirigida a outrem é a conduta do art. 151, com pena de detenção de um a seis meses, ou multa.",
+        "D) Abusar da condição de empregado para subtrair correspondência é crime do art. 151, e não do art. 152.",
+        "E) A interceptação ilegal de comunicação telefônica está no art. 151 do Código Penal."
+      ],
+      "gabarito": "C",
+      "comentario": "A letra C reproduz o art. 151 e sua pena. A letra A erra porque o artigo exige correspondência fechada, a B erra sobre a ação, a D inverte o art. 152, que é crime próprio, e a E confunde o art. 151 com a Lei 9.296/1996."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à divulgação de segredo e aos crimes correlatos, assinale a opção correta.",
+      "alternativas": [
+        "A) O crime do art. 153, caput, depende de resultado de dano para se consumar, e a pena é de reclusão.",
+        "B) A ação penal do art. 153, §1º, é pública incondicionada em todos os casos.",
+        "C) O crime do art. 154 é de ação penal pública incondicionada, sempre.",
+        "D) Divulgar informações sigilosas da Administração Pública, sem justa causa, tem pena de reclusão de um a quatro anos e multa.",
+        "E) Revelar, sem justa causa, segredo de que se tem ciência em razão de ofício, cuja revelação possa produzir dano, é crime do art. 154, que depende de representação."
+      ],
+      "gabarito": "E",
+      "comentario": "A letra E reproduz o art. 154 e a exigência de representação. A letra A erra ao falar em reclusão e em resultado de dano, a B e a C erram sobre a ação penal, e a D erra porque a pena do §1º-A é de detenção."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre a invasão de dispositivo informático (art. 154-A).",
+      "alternativas": [
+        "A) A conduta exige a violação de senha ou mecanismo de segurança, sem o que não se configura o crime.",
+        "B) Quem obtém conteúdo de comunicações eletrônicas privadas por meio da invasão responde por reclusão de dois a cinco anos e multa.",
+        "C) A pena do caput é de detenção de seis meses a dois anos, e multa.",
+        "D) A ação penal é sempre pública incondicionada, mesmo contra particulares.",
+        "E) Quem produz programa para permitir a invasão não comete o crime, pois apenas o invasor é punido."
+      ],
+      "gabarito": "B",
+      "comentario": "A letra B reproduz a faixa de pena do §3º do art. 154-A. A letra A ignora a alteração de 2021, a C confunde a pena do caput, que é de reclusão de um a quatro anos, a D erra sobre a ação penal, e a E ignora o §1º, que pune quem produz o programa."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Caio entra clandestinamente em casa alheia para furtar objetos e os subtrai. Assinale a alternativa correta.",
+      "alternativas": [
+        "A) Responde por violação de domicílio e furto, em concurso material, sempre.",
+        "B) Responde por violação de domicílio qualificada, pois o furto não se consumou.",
+        "C) Responde apenas por violação de domicílio, pois o furto é crime-meio.",
+        "D) Responde apenas por furto, pois a violação de domicílio é crime-meio absorvido pelo crime-fim.",
+        "E) Não responde por nada, pois o agente entrou com a permissão tácita dos moradores."
+      ],
+      "gabarito": "D",
+      "comentario": "A violação é meio para o furto, e o crime-fim absorve o crime-meio pelo princípio da consunção. A letra A cria concurso sem base, B e C erram sobre o meio e o fim, e E contraria a clandestinidade do ingresso."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre a violação do segredo profissional, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Não comete crime o médico que comunica à autoridade doença de notificação compulsória, ainda que o paciente não autorize.",
+        "B) Só se configura se a revelação atinge número indeterminado de pessoas.",
+        "C) A pena é de reclusão de um a três anos.",
+        "D) A ação penal é pública incondicionada por natureza.",
+        "E) O crime é culposo, admitindo punição a título de culpa."
+      ],
+      "gabarito": "A",
+      "comentario": "A comunicação de doença de notificação compulsória é justa causa, e a letra A traduz esse ponto. A letra B confunde com o art. 153, a C erra a pena, que é detenção de três meses a um ano, a D e a E erram sobre a ação e o dolo."
+    }
   ],
   "ofic": [
-    {"banca": "FGV", "ano": "2025", "cargo": "Remoção (TJ-ES)", "tipo": "me", "enunciado": "Caio, agindo com dolo, invadiu o telefone celular de Matheus, grande empresário do setor farmacológico, com o fim de obter informações sem autorização expressa ou tácita do usuário do dispositivo. Registre-se que, em razão do evento, Matheus sofreu consideráveis prejuízos econômicos na sua atividade laborativa. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de invasão de dispositivo informático, na modalidade:", "alternativas": ["a) qualificada, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;", "b) simples, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;", "c) simples, sem causas de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;", "d) simples, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública incondicionada;", "e) qualificada, sem causas de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública incondicionada;"], "gabarito": "B", "comentario": "A conduta é a do caput do art. 154-A, com aumento do §2º pelo prejuízo econômico, e a ação depende de representação, salvo exceções do art. 154-B. A resposta B reúne esses pontos. As demais erram na forma qualificada, na ausência de aumento ou na ação penal." },
-    {"banca": "FGV", "ano": "2023", "cargo": "Analista Judiciário - Área Judiciária (TJ-RN)", "tipo": "me", "enunciado": "João, ao tomar ciência de que os proprietários de um imóvel saíram para jantar, por volta das 20h, resolve ingressar no local, visando à subtração de bens variados. O indivíduo, então, escala o muro da parte de trás da casa, ingressando no seu interior por uma janela que estava aberta. João, antes de subtrair qualquer bem, ao lembrar dos ensinamentos de sua genitora, resolve ir embora. No cenário narrado, à luz das disposições do Código Penal, é correto afirmar que João responderá pelo crime de:", "alternativas": ["a) furto qualificado, na modalidade tentada, considerando que não houve a inversão da posse de qualquer bem;", "b) furto simples, na modalidade tentada, considerando que não houve a inversão da posse de qualquer bem;", "c) violação de domicílio qualificado, considerando a incidência do arrependimento posterior;", "d) violação de domicílio qualificado, considerando a incidência da desistência voluntária;", "e) violação de domicílio simples, considerando a incidência do arrependimento eficaz."], "gabarito": "D", "comentario": "O crime de violação de domicílio se consumou com a entrada clandestina, e a noite qualifica o fato (§1º). A desistência voluntária afasta a tentativa de furto, e não o crime de violação já consumado, o que torna a letra D a resposta dada pela banca, mas merece conferência." }
+    {
+      "banca": "FGV",
+      "ano": "2025",
+      "cargo": "Remoção (TJ-ES)",
+      "tipo": "me",
+      "enunciado": "Caio, agindo com dolo, invadiu o telefone celular de Matheus, grande empresário do setor farmacológico, com o fim de obter informações sem autorização expressa ou tácita do usuário do dispositivo. Registre-se que, em razão do evento, Matheus sofreu consideráveis prejuízos econômicos na sua atividade laborativa. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de invasão de dispositivo informático, na modalidade:",
+      "alternativas": [
+        "a) qualificada, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;",
+        "b) simples, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;",
+        "c) simples, sem causas de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública condicionada à representação do ofendido;",
+        "d) simples, com a incidência de uma causa de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública incondicionada;",
+        "e) qualificada, sem causas de aumento de pena, sendo certo que o delito é persequível mediante ação penal pública incondicionada;"
+      ],
+      "gabarito": "B",
+      "comentario": "A conduta é a do caput do art. 154-A, com aumento do §2º pelo prejuízo econômico, e a ação depende de representação, salvo exceções do art. 154-B. A resposta B reúne esses pontos. As demais erram na forma qualificada, na ausência de aumento ou na ação penal."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Analista Judiciário - Área Judiciária (TJ-RN)",
+      "tipo": "me",
+      "enunciado": "João, ao tomar ciência de que os proprietários de um imóvel saíram para jantar, por volta das 20h, resolve ingressar no local, visando à subtração de bens variados. O indivíduo, então, escala o muro da parte de trás da casa, ingressando no seu interior por uma janela que estava aberta. João, antes de subtrair qualquer bem, ao lembrar dos ensinamentos de sua genitora, resolve ir embora. No cenário narrado, à luz das disposições do Código Penal, é correto afirmar que João responderá pelo crime de:",
+      "alternativas": [
+        "a) furto qualificado, na modalidade tentada, considerando que não houve a inversão da posse de qualquer bem;",
+        "b) furto simples, na modalidade tentada, considerando que não houve a inversão da posse de qualquer bem;",
+        "c) violação de domicílio qualificado, considerando a incidência do arrependimento posterior;",
+        "d) violação de domicílio qualificado, considerando a incidência da desistência voluntária;",
+        "e) violação de domicílio simples, considerando a incidência do arrependimento eficaz."
+      ],
+      "gabarito": "D",
+      "comentario": "O crime de violação de domicílio se consumou com a entrada clandestina, e a noite qualifica o fato (§1º). A desistência voluntária afasta a tentativa de furto, e não o crime de violação já consumado, o que torna a letra D a resposta dada pela banca, mas merece conferência."
+    }
   ],
   "lei": []
 }

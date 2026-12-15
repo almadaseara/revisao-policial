@@ -226,12 +226,35 @@
       ],
       "exemplo": "Em rixa com dez pessoas, A desfere facada que mata B. Todos os rixosos respondem por rixa qualificada; A responde também por homicídio. C, que só chegou depois da morte, responde por rixa simples.",
       "atencao": "A vítima da lesão grave ou da morte pode ser até um terceiro que não participava da briga: a qualificadora continua incidindo."
+    },
+    {
+      "titulo": "N. Periclitação, abandono, omissão de socorro e rixa: exemplos",
+      "texto": [
+        "São crimes de perigo: a lei pune a exposição a risco, sem exigir dano efetivo. São exemplos o perigo de contágio, o abandono de incapaz e a omissão de socorro. A rixa é a briga entre três ou mais pessoas."
+      ],
+      "itens": [
+        "Perigo de contágio venéreo (art. 130): relação sexual com pessoa sabidamente contaminada.",
+        "Abandono de incapaz (art. 133): deixar criança sozinha, sem assistência, com risco.",
+        "Omissão de socorro (art. 135): não prestar socorro a pessoa ferida, quando possível sem risco pessoal.",
+        "Rixa (art. 137): briga de três ou mais pessoas, com agressão recíproca e sem ataque de um contra um."
+      ],
+      "exemplo": "Mãe que deixa o bebê sozinho no quarto, sem assistência e com perigo, pratica abandono de incapaz.",
+      "atencao": "Pegadinha: omissão de socorro não exige que a pessoa esteja sob a guarda do agente. Já o abandono de incapaz exige o dever de guarda."
     }
   ],
   "mnem": [
-    {"sigla": "Quem pode, ajuda; quem não pode, pede", "significado": "Na omissão de socorro, quem pode prestar assistência sem risco pessoal deve prestá-la; pedir socorro à autoridade só vale quando a ajuda direta não é possível."},
-    {"sigla": "Artigo 134 ficou para trás", "significado": "A Lei 15.163/2025 mudou as penas dos arts. 133 e 136, mas o art. 134 continua com detenção."},
-    {"sigla": "Rixa qualificada pune todos", "significado": "Com morte ou lesão grave, todos os rixosos respondem pela forma qualificada; quem causou o resultado responde também pelo crime correspondente."}
+    {
+      "sigla": "Quem pode, ajuda; quem não pode, pede",
+      "significado": "Na omissão de socorro, quem pode prestar assistência sem risco pessoal deve prestá-la; pedir socorro à autoridade só vale quando a ajuda direta não é possível."
+    },
+    {
+      "sigla": "Artigo 134 ficou para trás",
+      "significado": "A Lei 15.163/2025 mudou as penas dos arts. 133 e 136, mas o art. 134 continua com detenção."
+    },
+    {
+      "sigla": "Rixa qualificada pune todos",
+      "significado": "Com morte ou lesão grave, todos os rixosos respondem pela forma qualificada; quem causou o resultado responde também pelo crime correspondente."
+    }
   ],
   "quadros": [
     {
@@ -357,93 +380,536 @@
     }
   ],
   "prova": [
-    {"ponto": "Ação penal do art. 130", "banca": "Ambas", "como": "Pergunta qual crime do capítulo depende de representação. Só o art. 130 (§2º); a pegadinha estende isso ao art. 131."},
-    {"ponto": "Elemento subjetivo do art. 131", "banca": "Ambas", "como": "Diz que basta dolo genérico ou dolo eventual. Errado: exige o fim de transmitir (dolo específico)."},
-    {"ponto": "Consumação dos crimes de contágio", "banca": "Cebraspe", "como": "Afirma que o crime exige a efetiva transmissão. Errado: são formais; o contágio é exaurimento."},
-    {"ponto": "Subsidiariedade do art. 132", "banca": "Cebraspe", "como": "Caso em que o agente expõe a perigo querendo matar: responde por tentativa de homicídio, não pelo art. 132."},
-    {"ponto": "Novas penas dos arts. 133 e 136", "banca": "Ambas", "como": "Cobra a moldura 2 a 5, 3 a 7 e 8 a 14 (Lei 15.163/2025) e tenta incluir o art. 134 na mudança."},
-    {"ponto": "Majorantes do art. 133, §3º", "banca": "AOCP", "como": "Lista com hipóteses verdadeiras (lugar ermo, ascendente, maior de 60) misturadas a falsas (menor de 14, aglomeração, horas de abandono)."},
-    {"ponto": "Conceito de incapaz no art. 133", "banca": "Cebraspe", "como": "Afirma que basta a incapacidade civil. Errado: é a incapacidade concreta de se defender dos riscos."},
-    {"ponto": "Art. 134 e o fim de ocultar desonra", "banca": "Ambas", "como": "Abandono de recém-nascido por outro motivo (superstição, pobreza) é art. 133, não 134."},
-    {"ponto": "Assistência direta × indireta", "banca": "Cebraspe", "como": "Diz que quem pode socorrer cumpre o dever chamando o SAMU. Errado: só quando a ajuda direta gera risco pessoal."},
-    {"ponto": "Omissão de socorro × garantidor", "banca": "Ambas", "como": "Caso do amigo que não socorre: sem dever de garantidor, é art. 135 com aumento, não homicídio."},
-    {"ponto": "Aumentos do art. 135 e do 135-A", "banca": "AOCP", "como": "Troca metade/triplo do art. 135 com até o dobro/até o triplo do art. 135-A."},
-    {"ponto": "Omissão de socorro no trânsito", "banca": "Cebraspe", "como": "Condutor envolvido responde pelo CTB, art. 304; quem apenas passava, pelo art. 135 do CP."},
-    {"ponto": "Maus-tratos: finalidade e distinções", "banca": "Ambas", "como": "Exige o fim de educação, ensino, tratamento ou custódia; contrapõe a tortura-castigo e o ECA, art. 232."},
-    {"ponto": "Maus-tratos com apropriação da pensão", "banca": "AOCP", "como": "Mãe que gasta a pensão do filho e o priva de alimentos: maus-tratos majorado em concurso com apropriação indébita."},
-    {"ponto": "Requisitos da rixa", "banca": "Ambas", "como": "Exige três ou mais pessoas sem grupos definidos; briga entre dois grupos identificáveis não é rixa."},
-    {"ponto": "Rixa qualificada", "banca": "Cebraspe", "como": "Pergunta quem responde pela qualificada: todos, inclusive quem saiu antes; quem entrou depois responde pela simples."},
-    {"ponto": "Tentativa na rixa e na omissão de socorro", "banca": "Cebraspe", "como": "Rixa ex proposito admite tentativa; omissão de socorro, nunca."}
+    {
+      "ponto": "Ação penal do art. 130",
+      "banca": "Ambas",
+      "como": "Pergunta qual crime do capítulo depende de representação. Só o art. 130 (§2º); a pegadinha estende isso ao art. 131."
+    },
+    {
+      "ponto": "Elemento subjetivo do art. 131",
+      "banca": "Ambas",
+      "como": "Diz que basta dolo genérico ou dolo eventual. Errado: exige o fim de transmitir (dolo específico)."
+    },
+    {
+      "ponto": "Consumação dos crimes de contágio",
+      "banca": "Cebraspe",
+      "como": "Afirma que o crime exige a efetiva transmissão. Errado: são formais; o contágio é exaurimento."
+    },
+    {
+      "ponto": "Subsidiariedade do art. 132",
+      "banca": "Cebraspe",
+      "como": "Caso em que o agente expõe a perigo querendo matar: responde por tentativa de homicídio, não pelo art. 132."
+    },
+    {
+      "ponto": "Novas penas dos arts. 133 e 136",
+      "banca": "Ambas",
+      "como": "Cobra a moldura 2 a 5, 3 a 7 e 8 a 14 (Lei 15.163/2025) e tenta incluir o art. 134 na mudança."
+    },
+    {
+      "ponto": "Majorantes do art. 133, §3º",
+      "banca": "AOCP",
+      "como": "Lista com hipóteses verdadeiras (lugar ermo, ascendente, maior de 60) misturadas a falsas (menor de 14, aglomeração, horas de abandono)."
+    },
+    {
+      "ponto": "Conceito de incapaz no art. 133",
+      "banca": "Cebraspe",
+      "como": "Afirma que basta a incapacidade civil. Errado: é a incapacidade concreta de se defender dos riscos."
+    },
+    {
+      "ponto": "Art. 134 e o fim de ocultar desonra",
+      "banca": "Ambas",
+      "como": "Abandono de recém-nascido por outro motivo (superstição, pobreza) é art. 133, não 134."
+    },
+    {
+      "ponto": "Assistência direta × indireta",
+      "banca": "Cebraspe",
+      "como": "Diz que quem pode socorrer cumpre o dever chamando o SAMU. Errado: só quando a ajuda direta gera risco pessoal."
+    },
+    {
+      "ponto": "Omissão de socorro × garantidor",
+      "banca": "Ambas",
+      "como": "Caso do amigo que não socorre: sem dever de garantidor, é art. 135 com aumento, não homicídio."
+    },
+    {
+      "ponto": "Aumentos do art. 135 e do 135-A",
+      "banca": "AOCP",
+      "como": "Troca metade/triplo do art. 135 com até o dobro/até o triplo do art. 135-A."
+    },
+    {
+      "ponto": "Omissão de socorro no trânsito",
+      "banca": "Cebraspe",
+      "como": "Condutor envolvido responde pelo CTB, art. 304; quem apenas passava, pelo art. 135 do CP."
+    },
+    {
+      "ponto": "Maus-tratos: finalidade e distinções",
+      "banca": "Ambas",
+      "como": "Exige o fim de educação, ensino, tratamento ou custódia; contrapõe a tortura-castigo e o ECA, art. 232."
+    },
+    {
+      "ponto": "Maus-tratos com apropriação da pensão",
+      "banca": "AOCP",
+      "como": "Mãe que gasta a pensão do filho e o priva de alimentos: maus-tratos majorado em concurso com apropriação indébita."
+    },
+    {
+      "ponto": "Requisitos da rixa",
+      "banca": "Ambas",
+      "como": "Exige três ou mais pessoas sem grupos definidos; briga entre dois grupos identificáveis não é rixa."
+    },
+    {
+      "ponto": "Rixa qualificada",
+      "banca": "Cebraspe",
+      "como": "Pergunta quem responde pela qualificada: todos, inclusive quem saiu antes; quem entrou depois responde pela simples."
+    },
+    {
+      "ponto": "Tentativa na rixa e na omissão de socorro",
+      "banca": "Cebraspe",
+      "como": "Rixa ex proposito admite tentativa; omissão de socorro, nunca."
+    }
   ],
   "flash": [
-    {"f": "Qual é o único crime da periclitação da vida e da saúde que depende de representação?", "v": "O perigo de contágio venéreo (art. 130, §2º). Os demais são de ação pública incondicionada."},
-    {"f": "Art. 130, caput × art. 130, §1º.", "v": "Caput: dolo de perigo (sabe ou deve saber da contaminação), detenção de 3 meses a 1 ano ou multa. §1º: intenção de transmitir, reclusão de 1 a 4 anos e multa."},
-    {"f": "José, com doença venérea, mantém relação sem preservativo com a namorada, que consente sabendo do risco. Crime?", "v": "Sim, art. 130. O consentimento da vítima é irrelevante, pois a saúde não é disponível para esse fim."},
-    {"f": "A vítima do art. 130 já tinha a mesma doença venérea. Qual a consequência?", "v": "Crime impossível, por absoluta impropriedade do objeto."},
-    {"f": "O art. 130 é de forma livre ou vinculada?", "v": "Vinculada: só por relação sexual ou ato libidinoso. O art. 131 é de forma livre."},
-    {"f": "Pena do art. 131.", "v": "Reclusão de 1 a 4 anos, e multa."},
-    {"f": "Art. 131 admite dolo eventual?", "v": "Não. Exige o fim específico de transmitir a moléstia grave."},
-    {"f": "Pelo art. 131, o agente transmite a doença e a vítima sofre só lesão leve. Como fica?", "v": "A lesão leve é absorvida pelo art. 131. Se fosse grave, gravíssima ou morte, responderia pelo resultado."},
-    {"f": "Com uma só conduta, o agente pratica ato capaz de contaminar várias pessoas (art. 131). Que concurso?", "v": "Concurso formal (art. 70 do CP)."},
-    {"f": "Art. 132: qual a natureza da subsidiariedade?", "v": "Expressa: “se o fato não constitui crime mais grave”."},
-    {"f": "Art. 132, parágrafo único: hipótese e fração.", "v": "Perigo decorrente do transporte de pessoas para prestação de serviços em desacordo com as normas legais; aumento de 1/6 a 1/3."},
-    {"f": "Penas do abandono de incapaz após a Lei 15.163/2025.", "v": "Reclusão de 2 a 5 anos; 3 a 7 se lesão grave; 8 a 14 se morte."},
-    {"f": "Majorantes do art. 133, §3º.", "v": "+1/3 se: lugar ermo; agente ascendente, descendente, cônjuge, irmão, tutor ou curador; vítima maior de 60 anos."},
-    {"f": "Pais saem para almoçar e deixam o filho de 15 anos, maduro, sozinho por 3 horas. Abandono de incapaz?", "v": "Não. Incapaz é quem não pode se defender dos riscos concretos do abandono; o adolescente, nessas condições, pode."},
-    {"f": "Mãe abandona o bebê de 3 meses em matagal isolado à beira da rodovia. Crime?", "v": "Homicídio (tentado ou consumado), por haver ao menos dolo eventual de matar."},
-    {"f": "Abandono de incapaz com morte, praticado pela mãe.", "v": "Art. 133, §2º (8 a 14 anos) com aumento de 1/3 por ser ascendente (§3º, II)."},
-    {"f": "Art. 134: qual o especial fim de agir?", "v": "Ocultar desonra própria."},
-    {"f": "Penas do art. 134.", "v": "Detenção: 6 meses a 2 anos; 1 a 3 se lesão grave; 2 a 6 se morte. Não foram alteradas pela Lei 15.163/2025."},
-    {"f": "Mãe deixa o recém-nascido na porta do convento, toca a campainha e só vai embora depois que a freira o pega. Crime?", "v": "Fato atípico para a doutrina: não houve perigo concreto."},
-    {"f": "Omissão de socorro admite tentativa?", "v": "Não. É crime omissivo próprio."},
-    {"f": "Podendo socorrer sem risco, o agente apenas liga para o SAMU e vai embora. Crime?", "v": "Sim, art. 135. A assistência indireta só cumpre o dever quando a direta não é possível sem risco pessoal."},
-    {"f": "Aumentos da omissão de socorro.", "v": "Metade, se resulta lesão grave; pena triplicada, se resulta morte."},
-    {"f": "Motorista envolvido no acidente e pedestre que passava; nenhum socorre. Crimes?", "v": "Motorista: CTB, art. 304. Pedestre: CP, art. 135."},
-    {"f": "José esfaqueia Bruno para matá-lo e o deixa agonizando. Responde também por omissão de socorro?", "v": "Não. O dolo de dano absorve o dolo de perigo: responde só por homicídio (tentado ou consumado)."},
-    {"f": "Vítima recusa o socorro. O agente fica livre do dever?", "v": "Não, salvo se a recusa tornar o socorro impossível."},
-    {"f": "Art. 135-A: condutas e aumento.", "v": "Exigir cheque-caução, nota promissória, garantia ou formulários prévios como condição do atendimento emergencial. Aumento até o dobro (lesão grave) e até o triplo (morte)."},
-    {"f": "Maus-tratos: quais as finalidades do tipo?", "v": "Educação, ensino, tratamento ou custódia."},
-    {"f": "Maus-tratos × tortura-castigo.", "v": "Maus-tratos: perigo à vida ou saúde por abuso dos meios de correção. Tortura (Lei 9.455/97, art. 1º, II): intenso sofrimento físico ou mental como castigo."},
-    {"f": "Mãe obriga a filha de 13 anos a ir à escola com orelhas de burro, sem risco à saúde.", "v": "ECA, art. 232 (vexame ou constrangimento), e não maus-tratos."},
-    {"f": "Mãe usa a pensão do filho de 13 anos em bebida e cigarros e deixa de alimentá-lo.", "v": "Maus-tratos com aumento de 1/3 (menor de 14) em concurso com apropriação indébita."},
-    {"f": "Maus-tratos contra pessoa de 70 anos.", "v": "Estatuto da Pessoa Idosa, art. 99, por especialidade."},
-    {"f": "Número mínimo de pessoas na rixa.", "v": "Três, agredindo-se reciprocamente, sem grupos definidos (inimputáveis contam)."},
-    {"f": "Briga entre duas torcidas organizadas bem identificadas.", "v": "Não há rixa: cada grupo responde pelas lesões causadas ao outro."},
-    {"f": "Pena da rixa simples e da qualificada.", "v": "Simples: detenção de 15 dias a 2 meses, ou multa. Qualificada (morte ou lesão grave): detenção de 6 meses a 2 anos."},
-    {"f": "B entrou na rixa depois que a vítima já havia morrido.", "v": "Responde por rixa simples."},
-    {"f": "C saiu da rixa antes da morte de um participante.", "v": "Responde por rixa qualificada, porque contribuiu para a briga."},
-    {"f": "Em uma rixa ocorrem duas mortes. Quantos crimes de rixa?", "v": "Um só crime de rixa qualificada; a pluralidade de resultados pesa na dosimetria."},
-    {"f": "Rixa admite tentativa?", "v": "Prevalece que sim na rixa ex proposito (combinada) e não na ex improviso."}
+    {
+      "f": "Qual é o único crime da periclitação da vida e da saúde que depende de representação?",
+      "v": "O perigo de contágio venéreo (art. 130, §2º). Os demais são de ação pública incondicionada."
+    },
+    {
+      "f": "Art. 130, caput × art. 130, §1º.",
+      "v": "Caput: dolo de perigo (sabe ou deve saber da contaminação), detenção de 3 meses a 1 ano ou multa. §1º: intenção de transmitir, reclusão de 1 a 4 anos e multa."
+    },
+    {
+      "f": "José, com doença venérea, mantém relação sem preservativo com a namorada, que consente sabendo do risco. Crime?",
+      "v": "Sim, art. 130. O consentimento da vítima é irrelevante, pois a saúde não é disponível para esse fim."
+    },
+    {
+      "f": "A vítima do art. 130 já tinha a mesma doença venérea. Qual a consequência?",
+      "v": "Crime impossível, por absoluta impropriedade do objeto."
+    },
+    {
+      "f": "O art. 130 é de forma livre ou vinculada?",
+      "v": "Vinculada: só por relação sexual ou ato libidinoso. O art. 131 é de forma livre."
+    },
+    {
+      "f": "Pena do art. 131.",
+      "v": "Reclusão de 1 a 4 anos, e multa."
+    },
+    {
+      "f": "Art. 131 admite dolo eventual?",
+      "v": "Não. Exige o fim específico de transmitir a moléstia grave."
+    },
+    {
+      "f": "Pelo art. 131, o agente transmite a doença e a vítima sofre só lesão leve. Como fica?",
+      "v": "A lesão leve é absorvida pelo art. 131. Se fosse grave, gravíssima ou morte, responderia pelo resultado."
+    },
+    {
+      "f": "Com uma só conduta, o agente pratica ato capaz de contaminar várias pessoas (art. 131). Que concurso?",
+      "v": "Concurso formal (art. 70 do CP)."
+    },
+    {
+      "f": "Art. 132: qual a natureza da subsidiariedade?",
+      "v": "Expressa: “se o fato não constitui crime mais grave”."
+    },
+    {
+      "f": "Art. 132, parágrafo único: hipótese e fração.",
+      "v": "Perigo decorrente do transporte de pessoas para prestação de serviços em desacordo com as normas legais; aumento de 1/6 a 1/3."
+    },
+    {
+      "f": "Penas do abandono de incapaz após a Lei 15.163/2025.",
+      "v": "Reclusão de 2 a 5 anos; 3 a 7 se lesão grave; 8 a 14 se morte."
+    },
+    {
+      "f": "Majorantes do art. 133, §3º.",
+      "v": "+1/3 se: lugar ermo; agente ascendente, descendente, cônjuge, irmão, tutor ou curador; vítima maior de 60 anos."
+    },
+    {
+      "f": "Pais saem para almoçar e deixam o filho de 15 anos, maduro, sozinho por 3 horas. Abandono de incapaz?",
+      "v": "Não. Incapaz é quem não pode se defender dos riscos concretos do abandono; o adolescente, nessas condições, pode."
+    },
+    {
+      "f": "Mãe abandona o bebê de 3 meses em matagal isolado à beira da rodovia. Crime?",
+      "v": "Homicídio (tentado ou consumado), por haver ao menos dolo eventual de matar."
+    },
+    {
+      "f": "Abandono de incapaz com morte, praticado pela mãe.",
+      "v": "Art. 133, §2º (8 a 14 anos) com aumento de 1/3 por ser ascendente (§3º, II)."
+    },
+    {
+      "f": "Art. 134: qual o especial fim de agir?",
+      "v": "Ocultar desonra própria."
+    },
+    {
+      "f": "Penas do art. 134.",
+      "v": "Detenção: 6 meses a 2 anos; 1 a 3 se lesão grave; 2 a 6 se morte. Não foram alteradas pela Lei 15.163/2025."
+    },
+    {
+      "f": "Mãe deixa o recém-nascido na porta do convento, toca a campainha e só vai embora depois que a freira o pega. Crime?",
+      "v": "Fato atípico para a doutrina: não houve perigo concreto."
+    },
+    {
+      "f": "Omissão de socorro admite tentativa?",
+      "v": "Não. É crime omissivo próprio."
+    },
+    {
+      "f": "Podendo socorrer sem risco, o agente apenas liga para o SAMU e vai embora. Crime?",
+      "v": "Sim, art. 135. A assistência indireta só cumpre o dever quando a direta não é possível sem risco pessoal."
+    },
+    {
+      "f": "Aumentos da omissão de socorro.",
+      "v": "Metade, se resulta lesão grave; pena triplicada, se resulta morte."
+    },
+    {
+      "f": "Motorista envolvido no acidente e pedestre que passava; nenhum socorre. Crimes?",
+      "v": "Motorista: CTB, art. 304. Pedestre: CP, art. 135."
+    },
+    {
+      "f": "José esfaqueia Bruno para matá-lo e o deixa agonizando. Responde também por omissão de socorro?",
+      "v": "Não. O dolo de dano absorve o dolo de perigo: responde só por homicídio (tentado ou consumado)."
+    },
+    {
+      "f": "Vítima recusa o socorro. O agente fica livre do dever?",
+      "v": "Não, salvo se a recusa tornar o socorro impossível."
+    },
+    {
+      "f": "Art. 135-A: condutas e aumento.",
+      "v": "Exigir cheque-caução, nota promissória, garantia ou formulários prévios como condição do atendimento emergencial. Aumento até o dobro (lesão grave) e até o triplo (morte)."
+    },
+    {
+      "f": "Maus-tratos: quais as finalidades do tipo?",
+      "v": "Educação, ensino, tratamento ou custódia."
+    },
+    {
+      "f": "Maus-tratos × tortura-castigo.",
+      "v": "Maus-tratos: perigo à vida ou saúde por abuso dos meios de correção. Tortura (Lei 9.455/97, art. 1º, II): intenso sofrimento físico ou mental como castigo."
+    },
+    {
+      "f": "Mãe obriga a filha de 13 anos a ir à escola com orelhas de burro, sem risco à saúde.",
+      "v": "ECA, art. 232 (vexame ou constrangimento), e não maus-tratos."
+    },
+    {
+      "f": "Mãe usa a pensão do filho de 13 anos em bebida e cigarros e deixa de alimentá-lo.",
+      "v": "Maus-tratos com aumento de 1/3 (menor de 14) em concurso com apropriação indébita."
+    },
+    {
+      "f": "Maus-tratos contra pessoa de 70 anos.",
+      "v": "Estatuto da Pessoa Idosa, art. 99, por especialidade."
+    },
+    {
+      "f": "Número mínimo de pessoas na rixa.",
+      "v": "Três, agredindo-se reciprocamente, sem grupos definidos (inimputáveis contam)."
+    },
+    {
+      "f": "Briga entre duas torcidas organizadas bem identificadas.",
+      "v": "Não há rixa: cada grupo responde pelas lesões causadas ao outro."
+    },
+    {
+      "f": "Pena da rixa simples e da qualificada.",
+      "v": "Simples: detenção de 15 dias a 2 meses, ou multa. Qualificada (morte ou lesão grave): detenção de 6 meses a 2 anos."
+    },
+    {
+      "f": "B entrou na rixa depois que a vítima já havia morrido.",
+      "v": "Responde por rixa simples."
+    },
+    {
+      "f": "C saiu da rixa antes da morte de um participante.",
+      "v": "Responde por rixa qualificada, porque contribuiu para a briga."
+    },
+    {
+      "f": "Em uma rixa ocorrem duas mortes. Quantos crimes de rixa?",
+      "v": "Um só crime de rixa qualificada; a pluralidade de resultados pesa na dosimetria."
+    },
+    {
+      "f": "Rixa admite tentativa?",
+      "v": "Prevalece que sim na rixa ex proposito (combinada) e não na ex improviso."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pedro, sabendo ser portador de doença venérea, manteve relação sexual desprotegida com Ana, que consentiu mesmo ciente da doença. Ana não foi contaminada. Nessa situação, Pedro não cometeu crime, pois o consentimento da vítima e a ausência de contágio afastam a tipicidade.", "alternativas": [], "gabarito": "E", "comentario": "O art. 130 se consuma com a exposição ao risco, independentemente do contágio, e o consentimento da vítima é irrelevante porque a saúde não é bem disponível para esse fim. Pedro responde pelo art. 130, caput."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Entre os crimes de periclitação da vida e da saúde, apenas o perigo de contágio venéreo é de ação penal pública condicionada à representação.", "alternativas": [], "gabarito": "C", "comentario": "Art. 130, §2º. Todos os demais crimes do capítulo, inclusive o art. 131, são de ação penal pública incondicionada."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de perigo de contágio de moléstia grave admite dolo eventual e somente se consuma com a efetiva transmissão da doença à vítima.", "alternativas": [], "gabarito": "E", "comentario": "O art. 131 exige o fim específico de transmitir (dolo direto com elemento subjetivo especial) e é crime formal: consuma-se com o ato capaz de produzir o contágio. A transmissão é mero exaurimento."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se o agente expõe a vida de outrem a perigo direto e iminente com a intenção de matá-lo, não ocorrendo a morte, responderá por tentativa de homicídio, e não pelo crime do art. 132 do CP.", "alternativas": [], "gabarito": "C", "comentario": "O art. 132 é expressamente subsidiário (“se o fato não constitui crime mais grave”) e exige dolo de perigo. Havendo dolo de dano, aplica-se o crime mais grave, no caso o homicídio tentado."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O empresário que transporta trabalhadores para a prestação de serviços em sua fábrica na carroceria aberta de um caminhão, em desacordo com as normas legais, expondo-os a perigo, responde pelo crime do art. 132 do CP com a pena aumentada de um sexto a um terço.", "alternativas": [], "gabarito": "C", "comentario": "É a hipótese do art. 132, parágrafo único: perigo decorrente do transporte de pessoas para prestação de serviços em desacordo com as normas legais. Atenção à fração (um sexto a um terço), diferente do um terço fixo do art. 133, §3º."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a configuração do abandono de incapaz, a vítima deve ser civilmente incapaz, nos termos do Código Civil.", "alternativas": [], "gabarito": "E", "comentario": "A incapacidade do art. 133 é concreta: é a impossibilidade de a vítima se defender dos riscos daquele abandono. Pode haver crime contra adulto civilmente capaz (ex.: enfermo) e não haver crime contra adolescente civilmente incapaz que consegue se cuidar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Lúcia, que tem a guarda do filho de dois anos, deixou-o sozinho em casa durante a madrugada para ir a uma festa, e a criança morreu engasgada. Nessa situação, Lúcia responde por abandono de incapaz qualificado pela morte, com aumento de pena de um terço por ser ascendente da vítima.", "alternativas": [], "gabarito": "C", "comentario": "Art. 133, §2º (reclusão de 8 a 14 anos, após a Lei 15.163/2025) com a majorante do §3º, II. A qualificadora pelo resultado e a majorante podem incidir em conjunto."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A Lei 15.163/2025 elevou as penas do abandono de incapaz e dos maus-tratos, que passaram a ser de reclusão, mas manteve as penas de detenção do crime de exposição ou abandono de recém-nascido.", "alternativas": [], "gabarito": "C", "comentario": "Arts. 133 e 136 passaram a ter reclusão de 2 a 5, 3 a 7 e 8 a 14 anos. O art. 134 continua com detenção de 6 meses a 2 anos, 1 a 3 e 2 a 6 anos."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Pai que, por acreditar na previsão de uma vidente de que o filho traria infelicidade à família, deixa o recém-nascido na porta de uma casa comete o crime de exposição ou abandono de recém-nascido.", "alternativas": [], "gabarito": "E", "comentario": "O art. 134 exige o especial fim de ocultar desonra própria. Ausente essa finalidade, a conduta de quem tem o dever de cuidado configura abandono de incapaz (art. 133)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem encontra pessoa gravemente ferida e pode socorrê-la sem risco pessoal não comete omissão de socorro se, em vez de prestar assistência, apenas aciona o serviço público de emergência.", "alternativas": [], "gabarito": "E", "comentario": "A assistência indireta (pedir o socorro da autoridade) só é alternativa válida quando a assistência direta não é possível sem risco pessoal. Podendo ajudar, o agente deve ajudar."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Condutor de veículo envolvido em acidente de trânsito que deixa de prestar socorro à vítima responde pelo crime específico do Código de Trânsito Brasileiro, e não pelo art. 135 do CP.", "alternativas": [], "gabarito": "C", "comentario": "Pelo princípio da especialidade aplica-se o art. 304 do CTB ao condutor envolvido no sinistro. O terceiro que apenas presenciou o acidente e se omitiu responde pelo art. 135 do CP."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Professor que, para disciplinar aluno de dez anos, o submete a vexame diante da turma, sem expor a perigo sua vida ou saúde, pratica o crime de maus-tratos com a pena aumentada de um terço.", "alternativas": [], "gabarito": "E", "comentario": "Maus-tratos exigem exposição a perigo concreto da vida ou da saúde. Submeter criança sob sua autoridade a vexame ou constrangimento, sem esse perigo, configura o crime do art. 232 do ECA."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Considere que, em briga generalizada entre vários participantes, sem grupos definidos, um deles tenha morrido em razão de golpe desferido por outro. Nessa situação, conforme entendimento prevalente, todos os participantes respondem por rixa qualificada, e o autor do golpe responde também por homicídio.", "alternativas": [], "gabarito": "C", "comentario": "Art. 137, parágrafo único: a pena qualificada se aplica pelo fato da participação. Prevalece que o autor identificado do resultado responde, ainda, pelo crime correspondente, em concurso."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O participante que ingressa na rixa depois que já ocorreu a lesão corporal grave em um dos contendores responde pela rixa qualificada, pois aderiu à contenda já em curso.", "alternativas": [], "gabarito": "E", "comentario": "Quem entra depois do resultado agravador não contribuiu para ele e responde por rixa simples. Já quem saiu antes do resultado responde pela forma qualificada."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de perigo de contágio de moléstia grave (art. 131 do CP), assinale a alternativa correta.", "alternativas": ["A) Só pode ser praticado por meio de relação sexual ou ato libidinoso.", "B) Admite a modalidade culposa.", "C) Consuma-se com a prática de ato capaz de produzir o contágio, ainda que a doença não seja transmitida.", "D) É crime de ação penal pública condicionada à representação.", "E) Contenta-se com o dolo eventual quanto à transmissão."], "gabarito": "C", "comentario": "O art. 131 é crime formal e se consuma com o ato capaz de produzir o contágio. A está errada porque o meio é livre (vinculado é o art. 130); B, não há forma culposa; D, a ação é incondicionada (representação só no art. 130); E, exige-se o fim de transmitir, o que afasta o dolo eventual."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Nos termos do art. 133, §3º, do CP, as penas do abandono de incapaz aumentam-se de um terço quando:", "alternativas": ["A) a vítima é menor de 14 anos.", "B) o abandono ocorre em lugar ermo.", "C) o agente é padrasto ou madrasta da vítima.", "D) o abandono se prolonga por mais de 24 horas.", "E) o abandono ocorre em local de aglomeração de pessoas."], "gabarito": "B", "comentario": "O §3º prevê aumento de 1/3 para lugar ermo, agente ascendente, descendente, cônjuge, irmão, tutor ou curador, e vítima maior de 60 anos. Vítima menor de 14 é majorante dos maus-tratos (art. 136, §3º), e as demais hipóteses não estão na lei."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Após a Lei 15.163/2025, a pena do crime de maus-tratos de que resulta morte é de:", "alternativas": ["A) detenção, de 2 a 6 anos.", "B) reclusão, de 4 a 12 anos.", "C) reclusão, de 3 a 7 anos.", "D) reclusão, de 8 a 14 anos.", "E) reclusão, de 12 a 30 anos."], "gabarito": "D", "comentario": "Art. 136, §2º: reclusão de 8 a 14 anos. A (2 a 6, detenção) é a pena do art. 134 com morte; C (3 a 7) é a forma com lesão grave; B não existe no capítulo; E é a pena do homicídio qualificado."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Carlos presenciou um atropelamento do qual não participou e, podendo socorrer a vítima sem risco pessoal, foi embora sem prestar assistência nem chamar socorro. A vítima morreu, e ficou provado que o socorro imediato teria evitado a morte. Carlos responde por:", "alternativas": ["A) homicídio culposo.", "B) omissão de socorro do art. 304 do CTB.", "C) omissão de socorro do art. 135 do CP, com pena triplicada.", "D) omissão de socorro do art. 135 do CP, com pena aumentada de metade.", "E) homicídio doloso por omissão, como garantidor."], "gabarito": "C", "comentario": "Carlos não estava envolvido no sinistro, então não se aplica o CTB (B); não era garantidor, o que afasta o homicídio por omissão (A e E). Resultando a morte, a pena do art. 135 é triplicada; o aumento de metade (D) é para a lesão grave."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "A respeito do crime previsto no art. 135-A do CP (condicionamento de atendimento médico-hospitalar emergencial), assinale a alternativa correta.", "alternativas": ["A) Só se configura quando a exigência é de garantia financeira.", "B) Aplica-se a qualquer atendimento médico, emergencial ou eletivo.", "C) A pena é aumentada até o dobro se resulta lesão grave e até o triplo se resulta morte.", "D) A pena é aumentada de metade se resulta lesão grave e triplicada se resulta morte.", "E) É crime de ação penal privada."], "gabarito": "C", "comentario": "É a literalidade do parágrafo único do art. 135-A. A está errada porque também se pune exigir formulários administrativos; B, só o atendimento emergencial; D traz as frações do art. 135; E, a ação é pública incondicionada."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Mãe que, com o fim de corrigir o filho de 12 anos, o submete a castigos excessivos que lhe causam lesão corporal grave pratica:", "alternativas": ["A) maus-tratos simples, absorvida a lesão grave.", "B) maus-tratos qualificado pela lesão grave, com aumento de um terço pela idade da vítima.", "C) lesão corporal grave em concurso com maus-tratos simples.", "D) abandono de incapaz qualificado.", "E) exposição a perigo da vida ou saúde de outrem (art. 132)."], "gabarito": "B", "comentario": "Art. 136, §1º (3 a 7 anos) com a majorante do §3º (vítima menor de 14). Só a lesão leve é absorvida (A); a lesão grave é qualificadora, não crime autônomo em concurso (C); não houve abandono (D); e o art. 132 é subsidiário (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de rixa, assinale a alternativa correta.", "alternativas": ["A) Configura-se com duas pessoas que se agridem mutuamente.", "B) Quem intervém para separar os contendores responde por rixa simples.", "C) A briga entre duas torcidas organizadas perfeitamente identificáveis configura rixa.", "D) Resultando morte, todos os participantes respondem pela forma qualificada, pelo fato da participação.", "E) Cada morte ocorrida gera um crime autônomo de rixa qualificada."], "gabarito": "D", "comentario": "Art. 137, parágrafo único. A rixa exige ao menos três pessoas (A); quem entra para separar não comete crime (B); grupos identificáveis afastam a rixa (C); e a pluralidade de resultados não multiplica a rixa, que continua única (E)."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Assinale a alternativa que indica crime de perigo cuja tentativa NÃO é admitida.", "alternativas": ["A) Perigo de contágio venéreo.", "B) Perigo de contágio de moléstia grave.", "C) Omissão de socorro.", "D) Abandono de incapaz praticado por ação.", "E) Rixa previamente combinada (ex proposito)."], "gabarito": "C", "comentario": "A omissão de socorro é crime omissivo próprio: ou o agente se omite e consuma, ou age e não há crime. As demais figuras admitem tentativa por serem plurissubsistentes; na rixa, prevalece a possibilidade de tentativa na modalidade ex proposito."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pedro, sabendo ser portador de doença venérea, manteve relação sexual desprotegida com Ana, que consentiu mesmo ciente da doença. Ana não foi contaminada. Nessa situação, Pedro não cometeu crime, pois o consentimento da vítima e a ausência de contágio afastam a tipicidade.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 130 se consuma com a exposição ao risco, independentemente do contágio, e o consentimento da vítima é irrelevante porque a saúde não é bem disponível para esse fim. Pedro responde pelo art. 130, caput."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Entre os crimes de periclitação da vida e da saúde, apenas o perigo de contágio venéreo é de ação penal pública condicionada à representação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 130, §2º. Todos os demais crimes do capítulo, inclusive o art. 131, são de ação penal pública incondicionada."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de perigo de contágio de moléstia grave admite dolo eventual e somente se consuma com a efetiva transmissão da doença à vítima.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 131 exige o fim específico de transmitir (dolo direto com elemento subjetivo especial) e é crime formal: consuma-se com o ato capaz de produzir o contágio. A transmissão é mero exaurimento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se o agente expõe a vida de outrem a perigo direto e iminente com a intenção de matá-lo, não ocorrendo a morte, responderá por tentativa de homicídio, e não pelo crime do art. 132 do CP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 132 é expressamente subsidiário (“se o fato não constitui crime mais grave”) e exige dolo de perigo. Havendo dolo de dano, aplica-se o crime mais grave, no caso o homicídio tentado."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O empresário que transporta trabalhadores para a prestação de serviços em sua fábrica na carroceria aberta de um caminhão, em desacordo com as normas legais, expondo-os a perigo, responde pelo crime do art. 132 do CP com a pena aumentada de um sexto a um terço.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "É a hipótese do art. 132, parágrafo único: perigo decorrente do transporte de pessoas para prestação de serviços em desacordo com as normas legais. Atenção à fração (um sexto a um terço), diferente do um terço fixo do art. 133, §3º."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a configuração do abandono de incapaz, a vítima deve ser civilmente incapaz, nos termos do Código Civil.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A incapacidade do art. 133 é concreta: é a impossibilidade de a vítima se defender dos riscos daquele abandono. Pode haver crime contra adulto civilmente capaz (ex.: enfermo) e não haver crime contra adolescente civilmente incapaz que consegue se cuidar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Lúcia, que tem a guarda do filho de dois anos, deixou-o sozinho em casa durante a madrugada para ir a uma festa, e a criança morreu engasgada. Nessa situação, Lúcia responde por abandono de incapaz qualificado pela morte, com aumento de pena de um terço por ser ascendente da vítima.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 133, §2º (reclusão de 8 a 14 anos, após a Lei 15.163/2025) com a majorante do §3º, II. A qualificadora pelo resultado e a majorante podem incidir em conjunto."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A Lei 15.163/2025 elevou as penas do abandono de incapaz e dos maus-tratos, que passaram a ser de reclusão, mas manteve as penas de detenção do crime de exposição ou abandono de recém-nascido.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Arts. 133 e 136 passaram a ter reclusão de 2 a 5, 3 a 7 e 8 a 14 anos. O art. 134 continua com detenção de 6 meses a 2 anos, 1 a 3 e 2 a 6 anos."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Pai que, por acreditar na previsão de uma vidente de que o filho traria infelicidade à família, deixa o recém-nascido na porta de uma casa comete o crime de exposição ou abandono de recém-nascido.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 134 exige o especial fim de ocultar desonra própria. Ausente essa finalidade, a conduta de quem tem o dever de cuidado configura abandono de incapaz (art. 133)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem encontra pessoa gravemente ferida e pode socorrê-la sem risco pessoal não comete omissão de socorro se, em vez de prestar assistência, apenas aciona o serviço público de emergência.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A assistência indireta (pedir o socorro da autoridade) só é alternativa válida quando a assistência direta não é possível sem risco pessoal. Podendo ajudar, o agente deve ajudar."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Condutor de veículo envolvido em acidente de trânsito que deixa de prestar socorro à vítima responde pelo crime específico do Código de Trânsito Brasileiro, e não pelo art. 135 do CP.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Pelo princípio da especialidade aplica-se o art. 304 do CTB ao condutor envolvido no sinistro. O terceiro que apenas presenciou o acidente e se omitiu responde pelo art. 135 do CP."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Professor que, para disciplinar aluno de dez anos, o submete a vexame diante da turma, sem expor a perigo sua vida ou saúde, pratica o crime de maus-tratos com a pena aumentada de um terço.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Maus-tratos exigem exposição a perigo concreto da vida ou da saúde. Submeter criança sob sua autoridade a vexame ou constrangimento, sem esse perigo, configura o crime do art. 232 do ECA."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Considere que, em briga generalizada entre vários participantes, sem grupos definidos, um deles tenha morrido em razão de golpe desferido por outro. Nessa situação, conforme entendimento prevalente, todos os participantes respondem por rixa qualificada, e o autor do golpe responde também por homicídio.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 137, parágrafo único: a pena qualificada se aplica pelo fato da participação. Prevalece que o autor identificado do resultado responde, ainda, pelo crime correspondente, em concurso."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O participante que ingressa na rixa depois que já ocorreu a lesão corporal grave em um dos contendores responde pela rixa qualificada, pois aderiu à contenda já em curso.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "Quem entra depois do resultado agravador não contribuiu para ele e responde por rixa simples. Já quem saiu antes do resultado responde pela forma qualificada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de perigo de contágio de moléstia grave (art. 131 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Só pode ser praticado por meio de relação sexual ou ato libidinoso.",
+        "B) Admite a modalidade culposa.",
+        "C) Consuma-se com a prática de ato capaz de produzir o contágio, ainda que a doença não seja transmitida.",
+        "D) É crime de ação penal pública condicionada à representação.",
+        "E) Contenta-se com o dolo eventual quanto à transmissão."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 131 é crime formal e se consuma com o ato capaz de produzir o contágio. A está errada porque o meio é livre (vinculado é o art. 130); B, não há forma culposa; D, a ação é incondicionada (representação só no art. 130); E, exige-se o fim de transmitir, o que afasta o dolo eventual."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Nos termos do art. 133, §3º, do CP, as penas do abandono de incapaz aumentam-se de um terço quando:",
+      "alternativas": [
+        "A) a vítima é menor de 14 anos.",
+        "B) o abandono ocorre em lugar ermo.",
+        "C) o agente é padrasto ou madrasta da vítima.",
+        "D) o abandono se prolonga por mais de 24 horas.",
+        "E) o abandono ocorre em local de aglomeração de pessoas."
+      ],
+      "gabarito": "B",
+      "comentario": "O §3º prevê aumento de 1/3 para lugar ermo, agente ascendente, descendente, cônjuge, irmão, tutor ou curador, e vítima maior de 60 anos. Vítima menor de 14 é majorante dos maus-tratos (art. 136, §3º), e as demais hipóteses não estão na lei."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Após a Lei 15.163/2025, a pena do crime de maus-tratos de que resulta morte é de:",
+      "alternativas": [
+        "A) detenção, de 2 a 6 anos.",
+        "B) reclusão, de 4 a 12 anos.",
+        "C) reclusão, de 3 a 7 anos.",
+        "D) reclusão, de 8 a 14 anos.",
+        "E) reclusão, de 12 a 30 anos."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 136, §2º: reclusão de 8 a 14 anos. A (2 a 6, detenção) é a pena do art. 134 com morte; C (3 a 7) é a forma com lesão grave; B não existe no capítulo; E é a pena do homicídio qualificado."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Carlos presenciou um atropelamento do qual não participou e, podendo socorrer a vítima sem risco pessoal, foi embora sem prestar assistência nem chamar socorro. A vítima morreu, e ficou provado que o socorro imediato teria evitado a morte. Carlos responde por:",
+      "alternativas": [
+        "A) homicídio culposo.",
+        "B) omissão de socorro do art. 304 do CTB.",
+        "C) omissão de socorro do art. 135 do CP, com pena triplicada.",
+        "D) omissão de socorro do art. 135 do CP, com pena aumentada de metade.",
+        "E) homicídio doloso por omissão, como garantidor."
+      ],
+      "gabarito": "C",
+      "comentario": "Carlos não estava envolvido no sinistro, então não se aplica o CTB (B); não era garantidor, o que afasta o homicídio por omissão (A e E). Resultando a morte, a pena do art. 135 é triplicada; o aumento de metade (D) é para a lesão grave."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "A respeito do crime previsto no art. 135-A do CP (condicionamento de atendimento médico-hospitalar emergencial), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Só se configura quando a exigência é de garantia financeira.",
+        "B) Aplica-se a qualquer atendimento médico, emergencial ou eletivo.",
+        "C) A pena é aumentada até o dobro se resulta lesão grave e até o triplo se resulta morte.",
+        "D) A pena é aumentada de metade se resulta lesão grave e triplicada se resulta morte.",
+        "E) É crime de ação penal privada."
+      ],
+      "gabarito": "C",
+      "comentario": "É a literalidade do parágrafo único do art. 135-A. A está errada porque também se pune exigir formulários administrativos; B, só o atendimento emergencial; D traz as frações do art. 135; E, a ação é pública incondicionada."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Mãe que, com o fim de corrigir o filho de 12 anos, o submete a castigos excessivos que lhe causam lesão corporal grave pratica:",
+      "alternativas": [
+        "A) maus-tratos simples, absorvida a lesão grave.",
+        "B) maus-tratos qualificado pela lesão grave, com aumento de um terço pela idade da vítima.",
+        "C) lesão corporal grave em concurso com maus-tratos simples.",
+        "D) abandono de incapaz qualificado.",
+        "E) exposição a perigo da vida ou saúde de outrem (art. 132)."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 136, §1º (3 a 7 anos) com a majorante do §3º (vítima menor de 14). Só a lesão leve é absorvida (A); a lesão grave é qualificadora, não crime autônomo em concurso (C); não houve abandono (D); e o art. 132 é subsidiário (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de rixa, assinale a alternativa correta.",
+      "alternativas": [
+        "A) Configura-se com duas pessoas que se agridem mutuamente.",
+        "B) Quem intervém para separar os contendores responde por rixa simples.",
+        "C) A briga entre duas torcidas organizadas perfeitamente identificáveis configura rixa.",
+        "D) Resultando morte, todos os participantes respondem pela forma qualificada, pelo fato da participação.",
+        "E) Cada morte ocorrida gera um crime autônomo de rixa qualificada."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 137, parágrafo único. A rixa exige ao menos três pessoas (A); quem entra para separar não comete crime (B); grupos identificáveis afastam a rixa (C); e a pluralidade de resultados não multiplica a rixa, que continua única (E)."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa que indica crime de perigo cuja tentativa NÃO é admitida.",
+      "alternativas": [
+        "A) Perigo de contágio venéreo.",
+        "B) Perigo de contágio de moléstia grave.",
+        "C) Omissão de socorro.",
+        "D) Abandono de incapaz praticado por ação.",
+        "E) Rixa previamente combinada (ex proposito)."
+      ],
+      "gabarito": "C",
+      "comentario": "A omissão de socorro é crime omissivo próprio: ou o agente se omite e consuma, ou age e não há crime. As demais figuras admitem tentativa por serem plurissubsistentes; na rixa, prevalece a possibilidade de tentativa na modalidade ex proposito."
+    }
   ],
   "ofic": [
-    {"banca": "VUNESP", "ano": "2025", "cargo": "Juiz Substituto TJ-SP", "tipo": "me", "enunciado": "Assinale a alternativa correta sobre o crime de perigo de contágio de moléstia grave, previsto no art. 131 do CP.", "alternativas": ["a) Admite-se o concurso formal.", "b) Trata-se de crime material, exigindo a ocorrência do resultado naturalístico.", "c) Exige dolo genérico e se consuma com a efetiva transmissão da moléstia.", "d) Admite-se a forma culposa."], "gabarito": "A", "comentario": "Uma única conduta pode expor várias pessoas ao contágio, gerando concurso formal (art. 70). O art. 131 é formal, exige o fim específico de transmitir e não tem modalidade culposa, o que derruba as demais."},
-    {"banca": "FGV", "ano": "2024", "cargo": "Juiz Estadual TJ-SC", "tipo": "me", "enunciado": "Camila, mãe de Júnior, de 13 anos de idade e destinatário de pensão alimentícia do pai, utiliza os valores assim pagos ao menor, exclusivamente para o custeio de despesas pessoais dela, notadamente alimentação fora de casa (contas de botequim), cigarros e bebidas alcoólicas, deixando de fornecer ao filho os alimentos indispensáveis às suas necessidades.\nDiante do caso narrado, Camila deverá responder por:", "alternativas": ["a) maus-tratos;", "b) maus-tratos, com a pena aumentada;", "c) abandono de incapaz e apropriação indébita;", "d) abandono de incapaz e apropriação indébita qualificada;", "e) maus-tratos, com a pena aumentada, e apropriação indébita."], "gabarito": "E", "comentario": "Privar de alimentos pessoa sob sua guarda configura maus-tratos, com aumento de um terço por ser a vítima menor de 14 anos (art. 136, §3º). Desviar a pensão, que pertence ao filho, é apropriação indébita (art. 168), em concurso. Não houve abandono."},
-    {"banca": "FGV", "ano": "2023", "cargo": "Juiz Estadual TJ-MS", "tipo": "me", "enunciado": "Agostinho, experiente surfista, está surfando na companhia de Hegel, quando começa a se afogar em razão de uma cãibra muito forte. Hegel, após ver o colega se afogando, decide, ainda assim, surfar uma onda que estava muito favorável. Contudo, ao regressar já não é possível ajudar Agostinho, que só é encontrado, sem vida, horas depois.\nDiante dessa situação, é correto afirmar que Hegel:", "alternativas": ["a) não deve responder por qualquer crime, uma vez que não há tipicidade em sua conduta;", "b) não deve responder por qualquer crime, uma vez que inexigível conduta diversa, afastando a culpabilidade;", "c) deverá responder pelo crime de homicídio doloso, uma vez que estava na posição de garantidor e sua omissão é penalmente relevante;", "d) deverá responder pelo crime de homicídio culposo, uma vez que estava na posição de garantidor e sua omissão é penalmente relevante;", "e) deverá responder pelo crime de omissão de socorro, com pena triplicada, tendo em vista que a vítima se achava em grave e iminente perigo e, da omissão, resultou sua morte."], "gabarito": "E", "comentario": "Surfar junto não cria, por si, o dever de garantidor do art. 13, §2º, então não há homicídio por omissão. Hegel deixou de socorrer pessoa em grave e iminente perigo quando podia fazê-lo, e da omissão resultou a morte: art. 135, parágrafo único, pena triplicada."},
-    {"banca": "FCC", "ano": "2022", "cargo": "TRT-5", "tipo": "me", "enunciado": "Laio, ao receber a notícia de sua mulher, Jocasta, de que seria pai, foi consultar uma vidente para saber sobre o destino de seu futuro filho. Ao receber a informação de que a criança traria grande infelicidade para o casal, Laio, assim, que seu filho nasceu, veio a deixá-lo na porta de uma residência simples situada na periferia da cidade. Momentos depois, a criança foi resgatada pelo morador da referida residência com sua saúde e integridade física preservadas.\nConsiderando a situação narrada, Laio, em tese, deve ser responsabilizado pelo crime de", "alternativas": ["A) exposição ou abandono de recém-nascido.", "B) tentativa de homicídio culposo.", "C) abandono de incapaz.", "D) perigo para a vida ou saúde de outrem.", "E) tentativa de infanticídio."], "gabarito": "C", "comentario": "O art. 134 exige o fim de ocultar desonra própria, ausente no caso, pois Laio agiu por superstição. Como pai, tinha o dever de cuidado e abandonou pessoa incapaz de se defender: art. 133. Homicídio culposo não admite tentativa e não houve puerpério nem dolo de matar."}
+    {
+      "banca": "VUNESP",
+      "ano": "2025",
+      "cargo": "Juiz Substituto TJ-SP",
+      "tipo": "me",
+      "enunciado": "Assinale a alternativa correta sobre o crime de perigo de contágio de moléstia grave, previsto no art. 131 do CP.",
+      "alternativas": [
+        "a) Admite-se o concurso formal.",
+        "b) Trata-se de crime material, exigindo a ocorrência do resultado naturalístico.",
+        "c) Exige dolo genérico e se consuma com a efetiva transmissão da moléstia.",
+        "d) Admite-se a forma culposa."
+      ],
+      "gabarito": "A",
+      "comentario": "Uma única conduta pode expor várias pessoas ao contágio, gerando concurso formal (art. 70). O art. 131 é formal, exige o fim específico de transmitir e não tem modalidade culposa, o que derruba as demais."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2024",
+      "cargo": "Juiz Estadual TJ-SC",
+      "tipo": "me",
+      "enunciado": "Camila, mãe de Júnior, de 13 anos de idade e destinatário de pensão alimentícia do pai, utiliza os valores assim pagos ao menor, exclusivamente para o custeio de despesas pessoais dela, notadamente alimentação fora de casa (contas de botequim), cigarros e bebidas alcoólicas, deixando de fornecer ao filho os alimentos indispensáveis às suas necessidades.\nDiante do caso narrado, Camila deverá responder por:",
+      "alternativas": [
+        "a) maus-tratos;",
+        "b) maus-tratos, com a pena aumentada;",
+        "c) abandono de incapaz e apropriação indébita;",
+        "d) abandono de incapaz e apropriação indébita qualificada;",
+        "e) maus-tratos, com a pena aumentada, e apropriação indébita."
+      ],
+      "gabarito": "E",
+      "comentario": "Privar de alimentos pessoa sob sua guarda configura maus-tratos, com aumento de um terço por ser a vítima menor de 14 anos (art. 136, §3º). Desviar a pensão, que pertence ao filho, é apropriação indébita (art. 168), em concurso. Não houve abandono."
+    },
+    {
+      "banca": "FGV",
+      "ano": "2023",
+      "cargo": "Juiz Estadual TJ-MS",
+      "tipo": "me",
+      "enunciado": "Agostinho, experiente surfista, está surfando na companhia de Hegel, quando começa a se afogar em razão de uma cãibra muito forte. Hegel, após ver o colega se afogando, decide, ainda assim, surfar uma onda que estava muito favorável. Contudo, ao regressar já não é possível ajudar Agostinho, que só é encontrado, sem vida, horas depois.\nDiante dessa situação, é correto afirmar que Hegel:",
+      "alternativas": [
+        "a) não deve responder por qualquer crime, uma vez que não há tipicidade em sua conduta;",
+        "b) não deve responder por qualquer crime, uma vez que inexigível conduta diversa, afastando a culpabilidade;",
+        "c) deverá responder pelo crime de homicídio doloso, uma vez que estava na posição de garantidor e sua omissão é penalmente relevante;",
+        "d) deverá responder pelo crime de homicídio culposo, uma vez que estava na posição de garantidor e sua omissão é penalmente relevante;",
+        "e) deverá responder pelo crime de omissão de socorro, com pena triplicada, tendo em vista que a vítima se achava em grave e iminente perigo e, da omissão, resultou sua morte."
+      ],
+      "gabarito": "E",
+      "comentario": "Surfar junto não cria, por si, o dever de garantidor do art. 13, §2º, então não há homicídio por omissão. Hegel deixou de socorrer pessoa em grave e iminente perigo quando podia fazê-lo, e da omissão resultou a morte: art. 135, parágrafo único, pena triplicada."
+    },
+    {
+      "banca": "FCC",
+      "ano": "2022",
+      "cargo": "TRT-5",
+      "tipo": "me",
+      "enunciado": "Laio, ao receber a notícia de sua mulher, Jocasta, de que seria pai, foi consultar uma vidente para saber sobre o destino de seu futuro filho. Ao receber a informação de que a criança traria grande infelicidade para o casal, Laio, assim, que seu filho nasceu, veio a deixá-lo na porta de uma residência simples situada na periferia da cidade. Momentos depois, a criança foi resgatada pelo morador da referida residência com sua saúde e integridade física preservadas.\nConsiderando a situação narrada, Laio, em tese, deve ser responsabilizado pelo crime de",
+      "alternativas": [
+        "A) exposição ou abandono de recém-nascido.",
+        "B) tentativa de homicídio culposo.",
+        "C) abandono de incapaz.",
+        "D) perigo para a vida ou saúde de outrem.",
+        "E) tentativa de infanticídio."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 134 exige o fim de ocultar desonra própria, ausente no caso, pois Laio agiu por superstição. Como pai, tinha o dever de cuidado e abandonou pessoa incapaz de se defender: art. 133. Homicídio culposo não admite tentativa e não houve puerpério nem dolo de matar."
+    }
   ],
   "lei": []
 }

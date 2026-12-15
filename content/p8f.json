@@ -97,7 +97,11 @@
       ],
       "exemplo": "Matheus persegue a ex-companheira Maria de forma reiterada, ameaçando-a com arma de fogo. Há perseguição com duas majorantes (mulher por razões de gênero e arma), em ação pública condicionada à representação (FGV/PC-PI 2026).",
       "juris": [
-        {"t": "Lei 14.132/2021: criou o art. 147-A e revogou o art. 65 da LCP, em vigor desde 01/04/2021.", "fonte": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14132.htm", "status": "vigente"}
+        {
+          "t": "Lei 14.132/2021: criou o art. 147-A e revogou o art. 65 da LCP, em vigor desde 01/04/2021.",
+          "fonte": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14132.htm",
+          "status": "vigente"
+        }
       ],
       "atencao": "O inciso II do §1º ainda remete ao §2º-A do art. 121, que foi revogado pela Lei 14.994/2024: o conceito hoje está no art. 121-A, §1º. Na perseguição de gênero, a ação continua condicionada; na ameaça de gênero, é incondicionada."
     },
@@ -121,8 +125,16 @@
       ],
       "exemplo": "O marido, por ciúme possessivo, passa a impedir a esposa de ver amigas e familiares e a humilha em público, causando dano emocional comprovado: violência psicológica (147-B). Se a tranca em casa, o crime é o de sequestro ou cárcere privado.",
       "juris": [
-        {"t": "STJ, Informativo 893 (Inq 1.802/DF, jun/2026, conforme o material de estudo): a violência psicológica contra a mulher exige dano emocional, e não dano psíquico, e pode ser comprovada de qualquer forma, dispensando prova técnica. Confira o informativo antes de citar.", "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/", "status": "atencao"},
-        {"t": "STJ, Súmula 600: para configuração da violência doméstica e familiar do art. 5º da Lei 11.340/2006 não se exige coabitação entre autor e vítima.", "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp", "status": "vigente"}
+        {
+          "t": "STJ, Informativo 893 (Inq 1.802/DF, jun/2026, conforme o material de estudo): a violência psicológica contra a mulher exige dano emocional, e não dano psíquico, e pode ser comprovada de qualquer forma, dispensando prova técnica. Confira o informativo antes de citar.",
+          "fonte": "https://processo.stj.jus.br/jurisprudencia/externo/informativo/",
+          "status": "atencao"
+        },
+        {
+          "t": "STJ, Súmula 600: para configuração da violência doméstica e familiar do art. 5º da Lei 11.340/2006 não se exige coabitação entre autor e vítima.",
+          "fonte": "https://scon.stj.jus.br/SCON/sumanot/toc.jsp",
+          "status": "vigente"
+        }
       ],
       "atencao": "A VUNESP/MPE-SP 2025 trouxe a pegadinha: IA no 147-B é MAJORANTE de metade, não qualificadora. E o 147-B não é crime habitual, embora costume ocorrer em contexto de repetição."
     },
@@ -167,8 +179,16 @@
       ],
       "exemplo": "O empregador cerceia o uso de qualquer meio de transporte do trabalhador e se apodera de seus documentos e objetos pessoais, para retê-lo no local de trabalho: redução a condição análoga à de escravo, pelo §1º, I e II (FGV/TRT-24 2025).",
       "juris": [
-        {"t": "STJ, AgRg no REsp 1.969.868/MT (5ª Turma, 12/09/2023): o crime de redução a condição análoga à de escravo pode ocorrer independentemente da restrição à liberdade de locomoção; submeter o trabalhador a condições degradantes também ofende a liberdade de autodeterminação.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"},
-        {"t": "STF, RE 459.510 (Plenário, 26/11/2015): compete à Justiça Federal processar e julgar o crime do art. 149 do CP, por configurar crime contra a organização do trabalho (CF, art. 109, VI).", "fonte": "https://jurisprudencia.stf.jus.br/pages/search", "status": "vigente"}
+        {
+          "t": "STJ, AgRg no REsp 1.969.868/MT (5ª Turma, 12/09/2023): o crime de redução a condição análoga à de escravo pode ocorrer independentemente da restrição à liberdade de locomoção; submeter o trabalhador a condições degradantes também ofende a liberdade de autodeterminação.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        },
+        {
+          "t": "STF, RE 459.510 (Plenário, 26/11/2015): compete à Justiça Federal processar e julgar o crime do art. 149 do CP, por configurar crime contra a organização do trabalho (CF, art. 109, VI).",
+          "fonte": "https://jurisprudencia.stf.jus.br/pages/search",
+          "status": "vigente"
+        }
       ],
       "atencao": "Alojamento precário e jornada exaustiva bastam: não precisa de grilhões nem de dívida. As formas equiparadas do §1º exigem o fim especial de reter o trabalhador. Para a polícia civil, lembre que a investigação tende a ser da Polícia Federal."
     },
@@ -192,7 +212,11 @@
       ],
       "exemplo": "Tício, reincidente, transporta um adolescente de São Paulo para o Mato Grosso do Sul para submetê-lo a trabalho escravo. Responde por tráfico de pessoas simples, com uma causa de aumento (vítima adolescente, §1º, II); a mudança de estado não aumenta, e a minorante é afastada pela reincidência (FGV/MPU 2025).",
       "juris": [
-        {"t": "STJ, AgRg no REsp 1.815.734/GO (6ª Turma, 06/03/2023): após a Lei 13.344/2016, somente há tráfico de pessoas para exploração sexual de maior de 18 anos se houver ameaça, uso da força, coação, rapto, fraude, engano ou abuso de vulnerabilidade, em contexto de exploração do trabalho sexual.", "fonte": "https://scon.stj.jus.br/SCON/", "status": "vigente"}
+        {
+          "t": "STJ, AgRg no REsp 1.815.734/GO (6ª Turma, 06/03/2023): após a Lei 13.344/2016, somente há tráfico de pessoas para exploração sexual de maior de 18 anos se houver ameaça, uso da força, coação, rapto, fraude, engano ou abuso de vulnerabilidade, em contexto de exploração do trabalho sexual.",
+          "fonte": "https://scon.stj.jus.br/SCON/",
+          "status": "vigente"
+        }
       ],
       "atencao": "Funcionário público no tráfico de pessoas é CAUSA DE AUMENTO (1/3 até a metade), não qualificadora. A redução do §2º exige primariedade E não integrar organização criminosa. Quem é reincidente não tem direito à minorante."
     },
@@ -211,99 +235,588 @@
         "Tráfico: aumento de [[1/3 até a metade]]; constrangimento: pena em [[dobro]]."
       ],
       "atencao": "Quando um caso reúne ameaça, injúria e perseguição contra a mulher, a ação penal é mista: ameaça incondicionada, perseguição condicionada e injúria privada (FGV/DPE-PE 2025)."
+    },
+    {
+      "titulo": "N. Liberdade pessoal: ameaça, perseguição, sequestro e redução a escravo, com exemplos",
+      "texto": [
+        "Os crimes contra a liberdade pessoal protegem a autodeterminação. São exemplos a ameaça, a perseguição (stalking), o sequestro e a redução à condição análoga à de escravo."
+      ],
+      "itens": [
+        "Ameaça (art. 147): dizer que vai matar alguém, causando temor.",
+        "Perseguição (art. 147-A): ameaçar, seguir ou invadir a esfera de convivência de alguém, de forma reiterada, causando temor.",
+        "Sequestro e cárcere privado (art. 148): privar alguém da liberdade, por tempo que pode ser longo.",
+        "Redução à condição análoga à de escravo (art. 149): submeter trabalhador a condições degradantes ou a trabalho forçado."
+      ],
+      "exemplo": "Ex-companheiro que manda mensagens e aparece na porta de casa, reiteradamente, pratica perseguição (art. 147-A).",
+      "atencao": "Pegadinha: ameaça depende de representação da vítima, e perseguição é ação pública condicionada a representação, conforme a lei. Confira."
     }
   ],
   "mnem": [],
   "quadros": [
-    {"titulo": "Penas dos crimes contra a liberdade pessoal", "cor": "azul", "linhas": ["Constrangimento (146): detenção de [[3 meses a 1 ano]], ou multa.", "Bullying (146-A): [[multa]]; cyberbullying: reclusão de 2 a 4 anos e multa.", "Ameaça (147): detenção de 1 a 6 meses, ou multa; 147-C: reclusão de 1 a 3.", "Perseguição (147-A): reclusão de 6 meses a 2 anos e multa.", "Violência psicológica (147-B): reclusão de 6 meses a 2 anos e multa.", "Sequestro (148): reclusão de 1 a 3; escravo (149): 2 a 8; tráfico (149-A): [[4 a 8]]."], "caiEmProva": "A banca pergunta a pena de cada tipo; decore os números e a natureza (detenção ou reclusão)."},
-    {"titulo": "Ação penal na ameaça e na perseguição", "cor": "vermelho", "linhas": ["Ameaça, regra: pública [[condicionada à representação]].", "Ameaça contra mulher por razões do sexo feminino: pena em dobro e ação [[incondicionada]].", "Ameaça contra pessoa idosa: continua [[condicionada]].", "Perseguição: sempre condicionada à representação (§3º).", "Perseguição de gênero: aumento de metade, mas ação [[condicionada]]."], "caiEmProva": "Incondicionada só na ameaça de gênero; a perseguição de gênero é condicionada."},
-    {"titulo": "Majorantes por tipo: quanto aumenta", "cor": "laranja", "linhas": ["Constrangimento: [[em dobro]] e cumulativamente (mais de 3 pessoas ou armas).", "Perseguição: [[1/2]] (criança, adolescente, idoso; mulher; 2+ pessoas ou arma).", "Violência psicológica: [[1/2]] (IA ou recurso que altere imagem ou som).", "Escravidão: [[1/2]] (criança ou adolescente; preconceito).", "Tráfico: [[1/3 até 1/2]] (funcionário público; vítimas vulneráveis; prevalecimento; saída do país)."], "caiEmProva": "Número de pessoas: constrangimento exige mais de três; perseguição, duas ou mais."},
-    {"titulo": "Sequestro e cárcere privado: qualificadoras", "cor": "roxo", "linhas": ["Simples: reclusão de 1 a 3 anos.", "§1º (2 a 5): ascendente, descendente, cônjuge, companheiro ou [[maior de 60]].", "§1º: hospital; mais de [[15 dias]]; menor de 18; fins libidinosos.", "§2º (2 a 8): [[grave sofrimento]] físico ou moral.", "§3º (12 a 20): facção, milícia ou grupo paramilitar (Lei 15.358/2026).", "Hediondo: só contra [[menor de 18]]."], "caiEmProva": "Mais de 15 dias; maior de 60; menor de 18 são as hipóteses mais cobradas."},
-    {"titulo": "Trabalho escravo: quatro formas e equiparadas", "cor": "verde", "linhas": ["Trabalhos [[forçados]].", "Jornada [[exaustiva]].", "Condições [[degradantes]].", "Dívida com restrição de locomoção (truck system).", "§1º equiparadas: cercear transporte; vigilância ostensiva; apoderar-se de documentos, tudo com fim de [[reter]].", "Competência: Justiça [[Federal]]."], "caiEmProva": "Restrição de locomoção não é essencial; condições degradantes bastam."},
-    {"titulo": "Tráfico de pessoas: meios × finalidades", "cor": "azul", "linhas": ["Condutas: agenciar, aliciar, recrutar, [[transportar]], transferir, comprar, alojar, acolher.", "Meios: grave ameaça, violência, [[coação]], fraude ou abuso.", "Finalidades: remoção de órgãos; trabalho escravo; servidão; adoção ilegal; [[exploração sexual]].", "Majorante §1º: 1/3 até a metade.", "Minorante §2º: [[primário]] e não integrante de organização criminosa."], "caiEmProva": "Mudar de estado não aumenta a pena; sair do território nacional, sim."},
-    {"titulo": "Constrangimento × ameaça × perseguição", "cor": "laranja", "linhas": ["Constrangimento: obriga a fazer ou não fazer; crime [[material]].", "Ameaça: promessa de mal injusto e grave; crime [[formal]].", "Perseguição: conduta [[reiterada]]; crime habitual.", "Bullying: intimidação [[sistemática]] com violência física ou psicológica.", "Violência psicológica: dano emocional à [[mulher]]; crime material."], "caiEmProva": "Identifique o crime pelo núcleo: coagir, prometer mal, perseguir reiteradamente, intimidar sistematicamente."},
-    {"titulo": "Crimes habituais e não habituais", "cor": "vermelho", "linhas": ["Habituais: [[bullying]] e [[perseguição]].", "Habitual não admite, em regra, tentativa (bullying).", "Violência psicológica: [[não habitual]].", "Sequestro e escravidão: [[permanentes]].", "Ameaça: [[formal]], só tentativa na forma escrita."], "caiEmProva": "A banca troca \"habitual\" por \"permanente\"; não são sinônimos."},
-    {"titulo": "Subsidiariedade e absorção", "cor": "roxo", "linhas": ["Constrangimento: não vale se for [[crime mais grave]] (estupro).", "Bullying: só se não constituir crime mais grave.", "Violência psicológica: absorvida por [[sequestro]] ou lesão corporal.", "Violência psicológica absorve injúria e dano como meio.", "Perseguição e escravidão: pena da [[violência]] cumulada."], "caiEmProva": "Se o enunciado dá crime mais grave, as figuras subsidiárias saem."},
-    {"titulo": "Novidades legislativas dos crimes contra a liberdade", "cor": "verde", "linhas": ["Lei 14.132/2021: [[perseguição]]; revoga o art. 65 da LCP.", "Lei 14.188/2021: violência psicológica contra a mulher.", "Lei 14.811/2024: [[bullying]] e cyberbullying; hediondez para sequestro e tráfico de vítima menor.", "Lei 14.994/2024: ameaça contra a mulher (dobro; ação incondicionada).", "Lei 15.123/2025: majorante de [[IA]] no 147-B.", "Lei 15.358/2026: art. [[147-C]] e §3º do art. 148."], "caiEmProva": "Número da lei e conteúdo; as bancas gostam das leis recentes."}
+    {
+      "titulo": "Penas dos crimes contra a liberdade pessoal",
+      "cor": "azul",
+      "linhas": [
+        "Constrangimento (146): detenção de [[3 meses a 1 ano]], ou multa.",
+        "Bullying (146-A): [[multa]]; cyberbullying: reclusão de 2 a 4 anos e multa.",
+        "Ameaça (147): detenção de 1 a 6 meses, ou multa; 147-C: reclusão de 1 a 3.",
+        "Perseguição (147-A): reclusão de 6 meses a 2 anos e multa.",
+        "Violência psicológica (147-B): reclusão de 6 meses a 2 anos e multa.",
+        "Sequestro (148): reclusão de 1 a 3; escravo (149): 2 a 8; tráfico (149-A): [[4 a 8]]."
+      ],
+      "caiEmProva": "A banca pergunta a pena de cada tipo; decore os números e a natureza (detenção ou reclusão)."
+    },
+    {
+      "titulo": "Ação penal na ameaça e na perseguição",
+      "cor": "vermelho",
+      "linhas": [
+        "Ameaça, regra: pública [[condicionada à representação]].",
+        "Ameaça contra mulher por razões do sexo feminino: pena em dobro e ação [[incondicionada]].",
+        "Ameaça contra pessoa idosa: continua [[condicionada]].",
+        "Perseguição: sempre condicionada à representação (§3º).",
+        "Perseguição de gênero: aumento de metade, mas ação [[condicionada]]."
+      ],
+      "caiEmProva": "Incondicionada só na ameaça de gênero; a perseguição de gênero é condicionada."
+    },
+    {
+      "titulo": "Majorantes por tipo: quanto aumenta",
+      "cor": "laranja",
+      "linhas": [
+        "Constrangimento: [[em dobro]] e cumulativamente (mais de 3 pessoas ou armas).",
+        "Perseguição: [[1/2]] (criança, adolescente, idoso; mulher; 2+ pessoas ou arma).",
+        "Violência psicológica: [[1/2]] (IA ou recurso que altere imagem ou som).",
+        "Escravidão: [[1/2]] (criança ou adolescente; preconceito).",
+        "Tráfico: [[1/3 até 1/2]] (funcionário público; vítimas vulneráveis; prevalecimento; saída do país)."
+      ],
+      "caiEmProva": "Número de pessoas: constrangimento exige mais de três; perseguição, duas ou mais."
+    },
+    {
+      "titulo": "Sequestro e cárcere privado: qualificadoras",
+      "cor": "roxo",
+      "linhas": [
+        "Simples: reclusão de 1 a 3 anos.",
+        "§1º (2 a 5): ascendente, descendente, cônjuge, companheiro ou [[maior de 60]].",
+        "§1º: hospital; mais de [[15 dias]]; menor de 18; fins libidinosos.",
+        "§2º (2 a 8): [[grave sofrimento]] físico ou moral.",
+        "§3º (12 a 20): facção, milícia ou grupo paramilitar (Lei 15.358/2026).",
+        "Hediondo: só contra [[menor de 18]]."
+      ],
+      "caiEmProva": "Mais de 15 dias; maior de 60; menor de 18 são as hipóteses mais cobradas."
+    },
+    {
+      "titulo": "Trabalho escravo: quatro formas e equiparadas",
+      "cor": "verde",
+      "linhas": [
+        "Trabalhos [[forçados]].",
+        "Jornada [[exaustiva]].",
+        "Condições [[degradantes]].",
+        "Dívida com restrição de locomoção (truck system).",
+        "§1º equiparadas: cercear transporte; vigilância ostensiva; apoderar-se de documentos, tudo com fim de [[reter]].",
+        "Competência: Justiça [[Federal]]."
+      ],
+      "caiEmProva": "Restrição de locomoção não é essencial; condições degradantes bastam."
+    },
+    {
+      "titulo": "Tráfico de pessoas: meios × finalidades",
+      "cor": "azul",
+      "linhas": [
+        "Condutas: agenciar, aliciar, recrutar, [[transportar]], transferir, comprar, alojar, acolher.",
+        "Meios: grave ameaça, violência, [[coação]], fraude ou abuso.",
+        "Finalidades: remoção de órgãos; trabalho escravo; servidão; adoção ilegal; [[exploração sexual]].",
+        "Majorante §1º: 1/3 até a metade.",
+        "Minorante §2º: [[primário]] e não integrante de organização criminosa."
+      ],
+      "caiEmProva": "Mudar de estado não aumenta a pena; sair do território nacional, sim."
+    },
+    {
+      "titulo": "Constrangimento × ameaça × perseguição",
+      "cor": "laranja",
+      "linhas": [
+        "Constrangimento: obriga a fazer ou não fazer; crime [[material]].",
+        "Ameaça: promessa de mal injusto e grave; crime [[formal]].",
+        "Perseguição: conduta [[reiterada]]; crime habitual.",
+        "Bullying: intimidação [[sistemática]] com violência física ou psicológica.",
+        "Violência psicológica: dano emocional à [[mulher]]; crime material."
+      ],
+      "caiEmProva": "Identifique o crime pelo núcleo: coagir, prometer mal, perseguir reiteradamente, intimidar sistematicamente."
+    },
+    {
+      "titulo": "Crimes habituais e não habituais",
+      "cor": "vermelho",
+      "linhas": [
+        "Habituais: [[bullying]] e [[perseguição]].",
+        "Habitual não admite, em regra, tentativa (bullying).",
+        "Violência psicológica: [[não habitual]].",
+        "Sequestro e escravidão: [[permanentes]].",
+        "Ameaça: [[formal]], só tentativa na forma escrita."
+      ],
+      "caiEmProva": "A banca troca \"habitual\" por \"permanente\"; não são sinônimos."
+    },
+    {
+      "titulo": "Subsidiariedade e absorção",
+      "cor": "roxo",
+      "linhas": [
+        "Constrangimento: não vale se for [[crime mais grave]] (estupro).",
+        "Bullying: só se não constituir crime mais grave.",
+        "Violência psicológica: absorvida por [[sequestro]] ou lesão corporal.",
+        "Violência psicológica absorve injúria e dano como meio.",
+        "Perseguição e escravidão: pena da [[violência]] cumulada."
+      ],
+      "caiEmProva": "Se o enunciado dá crime mais grave, as figuras subsidiárias saem."
+    },
+    {
+      "titulo": "Novidades legislativas dos crimes contra a liberdade",
+      "cor": "verde",
+      "linhas": [
+        "Lei 14.132/2021: [[perseguição]]; revoga o art. 65 da LCP.",
+        "Lei 14.188/2021: violência psicológica contra a mulher.",
+        "Lei 14.811/2024: [[bullying]] e cyberbullying; hediondez para sequestro e tráfico de vítima menor.",
+        "Lei 14.994/2024: ameaça contra a mulher (dobro; ação incondicionada).",
+        "Lei 15.123/2025: majorante de [[IA]] no 147-B.",
+        "Lei 15.358/2026: art. [[147-C]] e §3º do art. 148."
+      ],
+      "caiEmProva": "Número da lei e conteúdo; as bancas gostam das leis recentes."
+    }
   ],
   "prova": [
-    {"ponto": "Ação penal na ameaça", "banca": "Ambas", "como": "Regra: representação. Exceção: contra a mulher por razões do sexo feminino (incondicionada). A pegadinha inclui \"idoso\" na exceção ou diz que é incondicionada sempre."},
-    {"ponto": "Ação penal na perseguição", "banca": "Ambas", "como": "Sempre condicionada à representação (§3º), inclusive quando a vítima é mulher. A banca afirma que contra a mulher seria incondicionada."},
-    {"ponto": "Perseguição: majorantes e pena", "banca": "Ambas", "como": "Aumento de metade por mulher (razões de gênero) e por arma. Caso com ex-companheira e arma de fogo: duas majorantes, ação condicionada (FGV/PC-PI 2026)."},
-    {"ponto": "Perseguição é crime habitual e revogou o art. 65 da LCP", "banca": "Cebraspe", "como": "Ato isolado não configura. Exige ameaça, restrição à locomoção ou invasão da esfera de liberdade e privacidade. Dolo específico de causar mal não é exigido."},
-    {"ponto": "Violência psicológica: majorante de IA", "banca": "Ambas", "como": "A IA é causa de aumento de metade, não qualificadora. Crime material e não habitual."},
-    {"ponto": "Bullying e cyberbullying", "banca": "Ambas", "como": "Caput só com multa; virtual: reclusão de 2 a 4 anos. Crime habitual, subsidiário. A VUNESP trouxe o cyberbullying como qualificado."},
-    {"ponto": "Constrangimento ilegal: mais de três pessoas ou armas", "banca": "Ambas", "como": "Penas cumulativas e em dobro. A banca troca por \"três pessoas\" ou diz que só arma de fogo vale."},
-    {"ponto": "Constrangimento × estupro (subsidiariedade)", "banca": "Cebraspe", "como": "Coação para relação sexual é estupro. Constrangimento só sobra quando não há crime mais grave."},
-    {"ponto": "Sequestro: qualificadoras e hediondez", "banca": "Ambas", "como": "Cônjuge (homem ou mulher), maior de 60, hospital, mais de 15 dias, menor de 18, fins libidinosos. Hediondo só contra menor de 18."},
-    {"ponto": "Sequestro é crime permanente e admite tentativa", "banca": "Ambas", "como": "VUNESP trocou \"permanente\" por \"continuado\" e afirmou que não admite tentativa. Também não exige finalidade patrimonial."},
-    {"ponto": "Redução a condição análoga à de escravo: formas e equiparadas", "banca": "Ambas", "como": "Cercear transporte e apoderar-se de documentos é o §1º do art. 149. A banca oferece constrangimento, tráfico ou perseguição como distratores."},
-    {"ponto": "Condições degradantes dispensam restrição de locomoção", "banca": "Cebraspe", "como": "Posição do STJ. A banca afirma que sem cerceamento de liberdade não há crime."},
-    {"ponto": "Competência da Justiça Federal no art. 149", "banca": "Cebraspe", "como": "STF, RE 459.510. A banca coloca a Justiça Estadual como competente."},
-    {"ponto": "Tráfico de pessoas: aumento e diminuição", "banca": "Ambas", "como": "Adolescente = aumento de 1/3 até a metade. Mudança de estado não aumenta; saída do país, sim. A diminuição exige primário e sem organização criminosa."},
-    {"ponto": "Ameaça de facção (art. 147-C) e antifacção", "banca": "Ambas", "como": "Tipo autônomo de 1 a 3 anos, não majorante do 147. Sequestro por facção: 12 a 20 anos."},
-    {"ponto": "Ameaça: consumação e tentativa", "banca": "Cebraspe", "como": "Crime formal, consuma-se quando a vítima toma conhecimento; tentativa só na forma escrita. A banca afirma que exige a intenção de cumprir."}
+    {
+      "ponto": "Ação penal na ameaça",
+      "banca": "Ambas",
+      "como": "Regra: representação. Exceção: contra a mulher por razões do sexo feminino (incondicionada). A pegadinha inclui \"idoso\" na exceção ou diz que é incondicionada sempre."
+    },
+    {
+      "ponto": "Ação penal na perseguição",
+      "banca": "Ambas",
+      "como": "Sempre condicionada à representação (§3º), inclusive quando a vítima é mulher. A banca afirma que contra a mulher seria incondicionada."
+    },
+    {
+      "ponto": "Perseguição: majorantes e pena",
+      "banca": "Ambas",
+      "como": "Aumento de metade por mulher (razões de gênero) e por arma. Caso com ex-companheira e arma de fogo: duas majorantes, ação condicionada (FGV/PC-PI 2026)."
+    },
+    {
+      "ponto": "Perseguição é crime habitual e revogou o art. 65 da LCP",
+      "banca": "Cebraspe",
+      "como": "Ato isolado não configura. Exige ameaça, restrição à locomoção ou invasão da esfera de liberdade e privacidade. Dolo específico de causar mal não é exigido."
+    },
+    {
+      "ponto": "Violência psicológica: majorante de IA",
+      "banca": "Ambas",
+      "como": "A IA é causa de aumento de metade, não qualificadora. Crime material e não habitual."
+    },
+    {
+      "ponto": "Bullying e cyberbullying",
+      "banca": "Ambas",
+      "como": "Caput só com multa; virtual: reclusão de 2 a 4 anos. Crime habitual, subsidiário. A VUNESP trouxe o cyberbullying como qualificado."
+    },
+    {
+      "ponto": "Constrangimento ilegal: mais de três pessoas ou armas",
+      "banca": "Ambas",
+      "como": "Penas cumulativas e em dobro. A banca troca por \"três pessoas\" ou diz que só arma de fogo vale."
+    },
+    {
+      "ponto": "Constrangimento × estupro (subsidiariedade)",
+      "banca": "Cebraspe",
+      "como": "Coação para relação sexual é estupro. Constrangimento só sobra quando não há crime mais grave."
+    },
+    {
+      "ponto": "Sequestro: qualificadoras e hediondez",
+      "banca": "Ambas",
+      "como": "Cônjuge (homem ou mulher), maior de 60, hospital, mais de 15 dias, menor de 18, fins libidinosos. Hediondo só contra menor de 18."
+    },
+    {
+      "ponto": "Sequestro é crime permanente e admite tentativa",
+      "banca": "Ambas",
+      "como": "VUNESP trocou \"permanente\" por \"continuado\" e afirmou que não admite tentativa. Também não exige finalidade patrimonial."
+    },
+    {
+      "ponto": "Redução a condição análoga à de escravo: formas e equiparadas",
+      "banca": "Ambas",
+      "como": "Cercear transporte e apoderar-se de documentos é o §1º do art. 149. A banca oferece constrangimento, tráfico ou perseguição como distratores."
+    },
+    {
+      "ponto": "Condições degradantes dispensam restrição de locomoção",
+      "banca": "Cebraspe",
+      "como": "Posição do STJ. A banca afirma que sem cerceamento de liberdade não há crime."
+    },
+    {
+      "ponto": "Competência da Justiça Federal no art. 149",
+      "banca": "Cebraspe",
+      "como": "STF, RE 459.510. A banca coloca a Justiça Estadual como competente."
+    },
+    {
+      "ponto": "Tráfico de pessoas: aumento e diminuição",
+      "banca": "Ambas",
+      "como": "Adolescente = aumento de 1/3 até a metade. Mudança de estado não aumenta; saída do país, sim. A diminuição exige primário e sem organização criminosa."
+    },
+    {
+      "ponto": "Ameaça de facção (art. 147-C) e antifacção",
+      "banca": "Ambas",
+      "como": "Tipo autônomo de 1 a 3 anos, não majorante do 147. Sequestro por facção: 12 a 20 anos."
+    },
+    {
+      "ponto": "Ameaça: consumação e tentativa",
+      "banca": "Cebraspe",
+      "como": "Crime formal, consuma-se quando a vítima toma conhecimento; tentativa só na forma escrita. A banca afirma que exige a intenção de cumprir."
+    }
   ],
   "flash": [
-    {"f": "Coagir alguém, com arma, a manter relação sexual: constrangimento ilegal ou outro crime?", "v": "Estupro. O constrangimento é subsidiário e cede ao crime mais grave."},
-    {"f": "Constrangimento ilegal com quatro pessoas reunidas, sem arma: aplica-se o §1º?", "v": "Sim: \"mais de três pessoas\" são quatro ou mais. Penas cumuladas e em dobro."},
-    {"f": "Médico opera sem consentimento para salvar a vida do paciente em perigo iminente: constrangimento?", "v": "Não. O §3º, I, do art. 146 exclui o crime."},
-    {"f": "Pena do constrangimento ilegal e natureza.", "v": "Detenção de 3 meses a 1 ano, ou multa. Crime material, subsidiário."},
-    {"f": "Bullying (caput): pena e natureza.", "v": "Somente multa, se não for crime mais grave. Crime habitual; infração de menor potencial ofensivo."},
-    {"f": "Cyberbullying: pena e consequência para o JECrim.", "v": "Reclusão de 2 a 4 anos e multa. Não é infração de menor potencial ofensivo."},
-    {"f": "Adolescente pratica bullying sistemático. Responde por crime?", "v": "Não. Responde por ato infracional análogo, nos termos do ECA."},
-    {"f": "Ameaçar alguém dizendo que irá à delegacia registrar o crime que sofreu: é ameaça?", "v": "Não. O mal precisa ser injusto; exercer um direito não é ameaça."},
-    {"f": "A ameaça exige que o agente pretenda cumprir o mal prometido?", "v": "Não. Basta a vontade de ameaçar; o crime é formal e se consuma quando a vítima toma conhecimento."},
-    {"f": "Em que forma a ameaça admite tentativa?", "v": "Só na forma escrita (carta perdida, por exemplo)."},
-    {"f": "Ameaça contra a mulher por razões do sexo feminino: pena e ação penal.", "v": "Pena em dobro (§1º) e ação pública incondicionada (§2º, exceção)."},
-    {"f": "Ameaça contra pessoa idosa: ação penal?", "v": "Condicionada à representação (regra). Não há exceção para idoso."},
-    {"f": "Integrante de facção ameaça alguém no contexto da atuação do grupo: art. 147 majorado ou outro tipo?", "v": "Art. 147-C, tipo autônomo, reclusão de 1 a 3 anos (Lei 15.358/2026)."},
-    {"f": "Matheus persegue ex-companheira reiteradamente com arma de fogo, para reatar. Quais majorantes e ação penal?", "v": "Duas majorantes (mulher por razões do sexo feminino e arma), cada uma de metade; ação condicionada à representação."},
-    {"f": "Perseguição: arma branca conta para a majorante?", "v": "Sim. A lei fala em arma, sem exigir arma de fogo."},
-    {"f": "Perseguição: pena e lei que a criou.", "v": "Reclusão de 6 meses a 2 anos e multa. Lei 14.132/2021, que revogou o art. 65 da LCP."},
-    {"f": "O perseguidor precisa querer causar mal à vítima?", "v": "Não. Basta perseguir reiteradamente, com um dos efeitos do tipo (ameaça, restrição à locomoção ou invasão/perturbação da liberdade ou privacidade)."},
-    {"f": "O que é cúmulo material obrigatório na perseguição?", "v": "§2º: as penas aplicam-se sem prejuízo das correspondentes à violência. Se houver lesão, soma-se."},
-    {"f": "Violência psicológica contra a mulher: crime material ou formal? Habitual?", "v": "Material (exige dano emocional) e não habitual (um ato basta)."},
-    {"f": "Marido tranca a esposa em casa e causa dano emocional. Qual crime?", "v": "Sequestro ou cárcere privado, crime mais grave que absorve a violência psicológica (subsidiariedade)."},
-    {"f": "Montagem de vídeo sexual com IA contra a mulher: majorante do 147-B?", "v": "Não. É o art. 216-B, parágrafo único (registro não autorizado da intimidade sexual)."},
-    {"f": "Aumento do 147-B, parágrafo único, e quem o criou.", "v": "Metade, se o crime é cometido com IA ou recurso que altere imagem ou som. Lei 15.123/2025."},
-    {"f": "Sequestro: qual a diferença para o cárcere privado?", "v": "O cárcere privado é espécie de sequestro com confinamento em recinto fechado."},
-    {"f": "Sequestro dura 16 dias. Qual a pena?", "v": "Qualificado (§1º, III): reclusão de 2 a 5 anos."},
-    {"f": "Sequestro de um adolescente: pena e hediondez.", "v": "Qualificado (§1º, IV): 2 a 5 anos, e hediondo (Lei 8.072, art. 1º, XI), para fatos após 15/01/2024."},
-    {"f": "Sequestro cometido por milícia no contexto de sua atuação: pena?", "v": "Reclusão de 12 a 20 anos (§3º, Lei 15.358/2026). Súmula 711 do STF para fatos em permanência."},
-    {"f": "Por que a Súmula 711 do STF importa no sequestro?", "v": "Por ser crime permanente, a lei mais grave que entra em vigor durante a permanência se aplica ao fato."},
-    {"f": "Empregador impede o uso de transporte e retém documentos do trabalhador para mantê-lo no local: crime?", "v": "Redução a condição análoga à de escravo (art. 149, §1º, I e II). Dolo específico de reter."},
-    {"f": "Para configurar a redução à escravidão é preciso restringir a locomoção?", "v": "Não (STJ). Condições degradantes ou jornada exaustiva bastam."},
-    {"f": "Quem julga o crime do art. 149?", "v": "Justiça Federal (STF, RE 459.510)."},
-    {"f": "Aumento de metade no art. 149: quais hipóteses?", "v": "Crime contra criança ou adolescente, ou por preconceito de raça, cor, etnia, religião ou origem."},
-    {"f": "Tráfico de pessoas: pena e finalidades.", "v": "Reclusão de 4 a 8 anos e multa. Finalidades: órgãos, trabalho escravo, servidão, adoção ilegal, exploração sexual."},
-    {"f": "Tício, reincidente, transporta adolescente de SP ao MS para trabalho escravo. Qual a pena e os aumentos?", "v": "Tráfico simples com um aumento (vítima adolescente, §1º, II). A mudança de estado não aumenta e a reincidência afasta a minorante."},
-    {"f": "Tráfico de pessoas: requisitos da minorante do §2º.", "v": "Agente primário e não integrante de organização criminosa (cumulativos), redução de 1 a 2/3."},
-    {"f": "Qual tráfico de pessoas é hediondo?", "v": "O cometido contra criança ou adolescente (Lei 8.072, art. 1º, XII, Lei 14.811/2024)."},
-    {"f": "Funcionário público no tráfico de pessoas: qualificadora ou majorante?", "v": "Majorante de 1/3 até a metade (§1º, I)."}
+    {
+      "f": "Coagir alguém, com arma, a manter relação sexual: constrangimento ilegal ou outro crime?",
+      "v": "Estupro. O constrangimento é subsidiário e cede ao crime mais grave."
+    },
+    {
+      "f": "Constrangimento ilegal com quatro pessoas reunidas, sem arma: aplica-se o §1º?",
+      "v": "Sim: \"mais de três pessoas\" são quatro ou mais. Penas cumuladas e em dobro."
+    },
+    {
+      "f": "Médico opera sem consentimento para salvar a vida do paciente em perigo iminente: constrangimento?",
+      "v": "Não. O §3º, I, do art. 146 exclui o crime."
+    },
+    {
+      "f": "Pena do constrangimento ilegal e natureza.",
+      "v": "Detenção de 3 meses a 1 ano, ou multa. Crime material, subsidiário."
+    },
+    {
+      "f": "Bullying (caput): pena e natureza.",
+      "v": "Somente multa, se não for crime mais grave. Crime habitual; infração de menor potencial ofensivo."
+    },
+    {
+      "f": "Cyberbullying: pena e consequência para o JECrim.",
+      "v": "Reclusão de 2 a 4 anos e multa. Não é infração de menor potencial ofensivo."
+    },
+    {
+      "f": "Adolescente pratica bullying sistemático. Responde por crime?",
+      "v": "Não. Responde por ato infracional análogo, nos termos do ECA."
+    },
+    {
+      "f": "Ameaçar alguém dizendo que irá à delegacia registrar o crime que sofreu: é ameaça?",
+      "v": "Não. O mal precisa ser injusto; exercer um direito não é ameaça."
+    },
+    {
+      "f": "A ameaça exige que o agente pretenda cumprir o mal prometido?",
+      "v": "Não. Basta a vontade de ameaçar; o crime é formal e se consuma quando a vítima toma conhecimento."
+    },
+    {
+      "f": "Em que forma a ameaça admite tentativa?",
+      "v": "Só na forma escrita (carta perdida, por exemplo)."
+    },
+    {
+      "f": "Ameaça contra a mulher por razões do sexo feminino: pena e ação penal.",
+      "v": "Pena em dobro (§1º) e ação pública incondicionada (§2º, exceção)."
+    },
+    {
+      "f": "Ameaça contra pessoa idosa: ação penal?",
+      "v": "Condicionada à representação (regra). Não há exceção para idoso."
+    },
+    {
+      "f": "Integrante de facção ameaça alguém no contexto da atuação do grupo: art. 147 majorado ou outro tipo?",
+      "v": "Art. 147-C, tipo autônomo, reclusão de 1 a 3 anos (Lei 15.358/2026)."
+    },
+    {
+      "f": "Matheus persegue ex-companheira reiteradamente com arma de fogo, para reatar. Quais majorantes e ação penal?",
+      "v": "Duas majorantes (mulher por razões do sexo feminino e arma), cada uma de metade; ação condicionada à representação."
+    },
+    {
+      "f": "Perseguição: arma branca conta para a majorante?",
+      "v": "Sim. A lei fala em arma, sem exigir arma de fogo."
+    },
+    {
+      "f": "Perseguição: pena e lei que a criou.",
+      "v": "Reclusão de 6 meses a 2 anos e multa. Lei 14.132/2021, que revogou o art. 65 da LCP."
+    },
+    {
+      "f": "O perseguidor precisa querer causar mal à vítima?",
+      "v": "Não. Basta perseguir reiteradamente, com um dos efeitos do tipo (ameaça, restrição à locomoção ou invasão/perturbação da liberdade ou privacidade)."
+    },
+    {
+      "f": "O que é cúmulo material obrigatório na perseguição?",
+      "v": "§2º: as penas aplicam-se sem prejuízo das correspondentes à violência. Se houver lesão, soma-se."
+    },
+    {
+      "f": "Violência psicológica contra a mulher: crime material ou formal? Habitual?",
+      "v": "Material (exige dano emocional) e não habitual (um ato basta)."
+    },
+    {
+      "f": "Marido tranca a esposa em casa e causa dano emocional. Qual crime?",
+      "v": "Sequestro ou cárcere privado, crime mais grave que absorve a violência psicológica (subsidiariedade)."
+    },
+    {
+      "f": "Montagem de vídeo sexual com IA contra a mulher: majorante do 147-B?",
+      "v": "Não. É o art. 216-B, parágrafo único (registro não autorizado da intimidade sexual)."
+    },
+    {
+      "f": "Aumento do 147-B, parágrafo único, e quem o criou.",
+      "v": "Metade, se o crime é cometido com IA ou recurso que altere imagem ou som. Lei 15.123/2025."
+    },
+    {
+      "f": "Sequestro: qual a diferença para o cárcere privado?",
+      "v": "O cárcere privado é espécie de sequestro com confinamento em recinto fechado."
+    },
+    {
+      "f": "Sequestro dura 16 dias. Qual a pena?",
+      "v": "Qualificado (§1º, III): reclusão de 2 a 5 anos."
+    },
+    {
+      "f": "Sequestro de um adolescente: pena e hediondez.",
+      "v": "Qualificado (§1º, IV): 2 a 5 anos, e hediondo (Lei 8.072, art. 1º, XI), para fatos após 15/01/2024."
+    },
+    {
+      "f": "Sequestro cometido por milícia no contexto de sua atuação: pena?",
+      "v": "Reclusão de 12 a 20 anos (§3º, Lei 15.358/2026). Súmula 711 do STF para fatos em permanência."
+    },
+    {
+      "f": "Por que a Súmula 711 do STF importa no sequestro?",
+      "v": "Por ser crime permanente, a lei mais grave que entra em vigor durante a permanência se aplica ao fato."
+    },
+    {
+      "f": "Empregador impede o uso de transporte e retém documentos do trabalhador para mantê-lo no local: crime?",
+      "v": "Redução a condição análoga à de escravo (art. 149, §1º, I e II). Dolo específico de reter."
+    },
+    {
+      "f": "Para configurar a redução à escravidão é preciso restringir a locomoção?",
+      "v": "Não (STJ). Condições degradantes ou jornada exaustiva bastam."
+    },
+    {
+      "f": "Quem julga o crime do art. 149?",
+      "v": "Justiça Federal (STF, RE 459.510)."
+    },
+    {
+      "f": "Aumento de metade no art. 149: quais hipóteses?",
+      "v": "Crime contra criança ou adolescente, ou por preconceito de raça, cor, etnia, religião ou origem."
+    },
+    {
+      "f": "Tráfico de pessoas: pena e finalidades.",
+      "v": "Reclusão de 4 a 8 anos e multa. Finalidades: órgãos, trabalho escravo, servidão, adoção ilegal, exploração sexual."
+    },
+    {
+      "f": "Tício, reincidente, transporta adolescente de SP ao MS para trabalho escravo. Qual a pena e os aumentos?",
+      "v": "Tráfico simples com um aumento (vítima adolescente, §1º, II). A mudança de estado não aumenta e a reincidência afasta a minorante."
+    },
+    {
+      "f": "Tráfico de pessoas: requisitos da minorante do §2º.",
+      "v": "Agente primário e não integrante de organização criminosa (cumulativos), redução de 1 a 2/3."
+    },
+    {
+      "f": "Qual tráfico de pessoas é hediondo?",
+      "v": "O cometido contra criança ou adolescente (Lei 8.072, art. 1º, XII, Lei 14.811/2024)."
+    },
+    {
+      "f": "Funcionário público no tráfico de pessoas: qualificadora ou majorante?",
+      "v": "Majorante de 1/3 até a metade (§1º, I)."
+    }
   ],
   "quest": [
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Durante uma discussão, Paulo obrigou Marcos, mediante violência, a manter relação sexual com ele. Nessa situação, Paulo praticou o crime de constrangimento ilegal, pois constrangeu a vítima a fazer o que a lei não permite.", "alternativas": [], "gabarito": "E", "comentario": "O constrangimento ilegal é subsidiário: só se aplica se a conduta não configurar crime mais grave. Coagir alguém a ter relação sexual é estupro (art. 213)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Se, para executar o constrangimento ilegal, se reúnem três pessoas, aplicam-se as penas cumulativamente e em dobro, conforme o art. 146, §1º, do CP.", "alternativas": [], "gabarito": "E", "comentario": "O §1º exige \"mais de três pessoas\", ou seja, quatro ou mais, ou o emprego de armas. Com três pessoas e sem arma não se aplica o aumento."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O médico que realiza intervenção cirúrgica sem o consentimento do paciente, quando justificada por iminente perigo de vida, não pratica constrangimento ilegal.", "alternativas": [], "gabarito": "C", "comentario": "O art. 146, §3º, I, exclui a tipicidade da intervenção médica ou cirúrgica sem consentimento justificada por iminente perigo de vida. O inciso II também exclui a coação para impedir suicídio."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de ameaça, mesmo quando praticado contra a mulher por razões da condição do sexo feminino, depende de representação da vítima para a instauração da ação penal.", "alternativas": [], "gabarito": "E", "comentario": "O §2º do art. 147 (Lei 14.994/2024) prevê a representação como regra, mas excepciona a ameaça do §1º (contra a mulher por razões do sexo feminino), em que a ação é pública incondicionada, com pena em dobro."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A ameaça, crime formal, consuma-se quando chega ao conhecimento da vítima, e a tentativa é possível, em tese, na forma escrita.", "alternativas": [], "gabarito": "C", "comentario": "A ameaça se consuma com o conhecimento da vítima, sem exigir a intenção de cumprir o mal. A tentativa é admitida apenas na forma escrita, em que o iter é fracionável."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Fábio, integrante de facção criminosa ultraviolenta, ameaçou um comerciante de causar-lhe mal grave, no contexto da atuação do grupo para impor controle territorial. Nesse caso, o crime é o de ameaça do art. 147, com a pena aumentada de 2/3.", "alternativas": [], "gabarito": "E", "comentario": "A Lei 15.358/2026 criou o art. 147-C, tipo autônomo de ameaça no contexto de facção, milícia ou grupo paramilitar, com reclusão de 1 a 3 anos. Não se trata de majorante do art. 147."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Quem, de forma reiterada, persegue a ex-namorada, ameaçando-lhe a integridade física com arma branca, pratica perseguição com aumento de pena de metade, e a ação penal depende de representação.", "alternativas": [], "gabarito": "C", "comentario": "O art. 147-A, §1º, III, aumenta a pena de metade se há emprego de arma, qualquer que seja (inclusive branca). O §3º exige representação. Se houver ainda razões do sexo feminino, soma-se o inciso II."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O crime de perseguição, quando praticado contra mulher por razões da condição do sexo feminino, é de ação penal pública incondicionada.", "alternativas": [], "gabarito": "E", "comentario": "O art. 147-A, §3º, prevê que somente se procede mediante representação, sem exceção para a mulher. O aumento de metade do §1º, II, não altera a ação penal."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Um único ato isolado de perturbação da tranquilidade de alguém, por mensagem insistente enviada uma vez, basta para configurar o crime de perseguição.", "alternativas": [], "gabarito": "E", "comentario": "A perseguição é crime habitual: exige conduta reiterada. Um ato isolado não configura o art. 147-A, e a contravenção do art. 65 da LCP foi revogada pela Lei 14.132/2021."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "A violência psicológica contra a mulher (art. 147-B) é crime material, não habitual, e a pena é aumentada de metade se o crime é cometido com uso de inteligência artificial que altere a imagem ou o som da vítima.", "alternativas": [], "gabarito": "C", "comentario": "O dano emocional é o resultado exigido para a consumação (crime material), e um ato basta (não habitual). O parágrafo único, incluído pela Lei 15.123/2025, prevê a majorante de metade."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O marido que, por ciúmes, tranca a esposa em casa causando-lhe dano emocional responde por violência psicológica contra a mulher, pois esse crime é mais grave que o de cárcere privado.", "alternativas": [], "gabarito": "E", "comentario": "A violência psicológica é subsidiária (\"se a conduta não constitui crime mais grave\"). A privação de liberdade configura o sequestro ou cárcere privado (art. 148), crime mais grave, que a absorve."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "O sequestro ou cárcere privado qualificado pela duração da privação exige que esta ultrapasse quinze dias, e o crime é hediondo quando a vítima é menor de dezoito anos.", "alternativas": [], "gabarito": "C", "comentario": "O art. 148, §1º, III, exige mais de 15 dias. A Lei 8.072/90, art. 1º, XI (Lei 14.811/2024), torna hediondo o sequestro contra menor de 18 anos (art. 148, §1º, IV)."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "Para a caracterização do crime de redução a condição análoga à de escravo, a jurisprudência do STJ exige a restrição à liberdade de locomoção do trabalhador, não bastando submetê-lo a condições degradantes de trabalho.", "alternativas": [], "gabarito": "E", "comentario": "O STJ entende que a restrição da locomoção é apenas uma das formas do crime; as condições degradantes de trabalho e a jornada exaustiva já configuram o art. 149, por ofender a liberdade de autodeterminação."},
-    {"estilo": "Cebraspe", "tipo": "ce", "enunciado": "No crime de tráfico de pessoas, a pena é diminuída de um a dois terços se o agente é primário e não integra organização criminosa, requisitos que devem estar presentes simultaneamente.", "alternativas": [], "gabarito": "C", "comentario": "Art. 149-A, §2º: minorante de 1 a 2/3, que exige primariedade e não integração em organização criminosa, requisitos cumulativos."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Com relação ao crime de perseguição, previsto no art. 147-A do Código Penal, assinale a alternativa correta.", "alternativas": ["A) A ação penal é pública incondicionada quando a vítima é mulher.", "B) A pena é de detenção de 1 a 6 meses.", "C) O crime não admite qualquer causa de aumento de pena.", "D) É crime habitual, e a ação penal é pública condicionada à representação.", "E) A pena independe da pena correspondente à violência, que é absorvida."], "gabarito": "D", "comentario": "O art. 147-A exige reiteração (habitual) e o §3º impõe a representação, sem exceção. A) é falsa. B) a pena é de reclusão de 6 meses a 2 anos e multa. C) o §1º prevê aumento de metade. E) o §2º determina que as penas se aplicam sem prejuízo das da violência."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de ameaça (art. 147 do CP), é correto afirmar que", "alternativas": ["A) consuma-se com a execução do mal prometido.", "B) exige que o agente tenha a intenção de cumprir o que prometeu.", "C) a ação penal é incondicionada quando praticada contra pessoa idosa.", "D) admite tentativa, em regra, em qualquer modalidade.", "E) praticada contra a mulher por razões da condição do sexo feminino, tem a pena em dobro e a ação é pública incondicionada."], "gabarito": "E", "comentario": "Art. 147, §§1º e 2º (Lei 14.994/2024). A) consuma-se com o conhecimento da vítima. B) a intenção de cumprir é irrelevante. C) idoso não altera a ação, que é condicionada. D) só admite tentativa na forma escrita."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o crime de intimidação sistemática (bullying), previsto no art. 146-A do CP, assinale a alternativa correta.", "alternativas": ["A) O caput é punido com reclusão de 2 a 4 anos.", "B) É crime habitual, e o caput tem apenas pena de multa, se a conduta não constituir crime mais grave.", "C) O adolescente que o pratica responde por crime e pena de multa.", "D) A intimidação por meio digital é causa de aumento de 1/3.", "E) Exige que a vítima sofra dano psíquico para a consumação."], "gabarito": "B", "comentario": "O art. 146-A exige intimidação sistemática (habitual) e comina multa ao caput, com subsidiariedade expressa. A) a reclusão de 2 a 4 anos é do cyberbullying. C) adolescente responde por ato infracional. D) o meio digital é forma qualificada com pena própria. E) a consumação não exige abalo da vítima."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Em relação ao crime de sequestro ou cárcere privado (art. 148 do CP), assinale a alternativa correta.", "alternativas": ["A) Tem como bens jurídicos a liberdade individual e o patrimônio.", "B) É crime instantâneo, consumando-se no momento da privação.", "C) Não admite tentativa.", "D) É qualificado se a vítima é cônjuge do agente, seja ele homem ou mulher.", "E) Só se consuma se o agente tiver intenção de obter vantagem econômica."], "gabarito": "D", "comentario": "O §1º, I, qualifica o crime se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 anos, sem restrição de sexo. A) o bem é a liberdade (patrimônio é da extorsão mediante sequestro). B) é permanente. C) admite tentativa. E) o caput não exige fim econômico."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "O empregador, para reter o trabalhador no local de trabalho, cerceia o uso de qualquer meio de transporte e se apodera de seus documentos e objetos pessoais. Essa conduta caracteriza o crime de", "alternativas": ["A) constrangimento ilegal.", "B) redução a condição análoga à de escravo.", "C) tráfico de pessoas.", "D) intimidação sistemática.", "E) perseguição."], "gabarito": "B", "comentario": "É a forma equiparada do art. 149, §1º, I e II, que exige o fim de reter o trabalhador no local. Não é tráfico de pessoas (que exige as condutas de agenciar, aliciar, transportar etc., com as finalidades do 149-A), nem constrangimento, bullying ou perseguição."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Sobre o tráfico de pessoas (art. 149-A do CP), é correto afirmar que", "alternativas": ["A) é qualificado quando praticado por funcionário público no exercício da função.", "B) a pena aumenta se a vítima é levada para outro estado da federação.", "C) a pena é aumentada de 1/3 até a metade se a vítima é adolescente.", "D) a diminuição de pena exige apenas que o agente seja primário.", "E) é sempre hediondo, qualquer que seja a vítima."], "gabarito": "C", "comentario": "Art. 149-A, §1º, II: aumento de 1/3 até a metade se a vítima é criança, adolescente, idosa ou com deficiência. A) funcionário público é causa de aumento. B) só a saída do território nacional aumenta. D) exige também não integrar organização criminosa. E) só é hediondo contra criança ou adolescente."},
-    {"estilo": "AOCP", "tipo": "me", "enunciado": "Quanto à violência psicológica contra a mulher (art. 147-B do CP), assinale a alternativa correta.", "alternativas": ["A) Exige reiteração de condutas, sendo crime habitual.", "B) A inteligência artificial que altere a imagem da vítima qualifica o crime, elevando-o a reclusão de 2 a 4 anos.", "C) É crime material, e a pena é aumentada de metade se há uso de IA que altere imagem ou som da vítima.", "D) A ação penal é pública condicionada à representação.", "E) É crime formal, que se consuma com a mera conduta."], "gabarito": "C", "comentario": "O art. 147-B exige dano emocional (material) e o parágrafo único aumenta a pena de metade pelo uso de IA que altere imagem ou som. A) não é habitual. B) é majorante, não qualificadora. D) a ação é incondicionada. E) é material."}
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Durante uma discussão, Paulo obrigou Marcos, mediante violência, a manter relação sexual com ele. Nessa situação, Paulo praticou o crime de constrangimento ilegal, pois constrangeu a vítima a fazer o que a lei não permite.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O constrangimento ilegal é subsidiário: só se aplica se a conduta não configurar crime mais grave. Coagir alguém a ter relação sexual é estupro (art. 213)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Se, para executar o constrangimento ilegal, se reúnem três pessoas, aplicam-se as penas cumulativamente e em dobro, conforme o art. 146, §1º, do CP.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O §1º exige \"mais de três pessoas\", ou seja, quatro ou mais, ou o emprego de armas. Com três pessoas e sem arma não se aplica o aumento."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O médico que realiza intervenção cirúrgica sem o consentimento do paciente, quando justificada por iminente perigo de vida, não pratica constrangimento ilegal.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 146, §3º, I, exclui a tipicidade da intervenção médica ou cirúrgica sem consentimento justificada por iminente perigo de vida. O inciso II também exclui a coação para impedir suicídio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de ameaça, mesmo quando praticado contra a mulher por razões da condição do sexo feminino, depende de representação da vítima para a instauração da ação penal.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O §2º do art. 147 (Lei 14.994/2024) prevê a representação como regra, mas excepciona a ameaça do §1º (contra a mulher por razões do sexo feminino), em que a ação é pública incondicionada, com pena em dobro."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A ameaça, crime formal, consuma-se quando chega ao conhecimento da vítima, e a tentativa é possível, em tese, na forma escrita.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "A ameaça se consuma com o conhecimento da vítima, sem exigir a intenção de cumprir o mal. A tentativa é admitida apenas na forma escrita, em que o iter é fracionável."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Fábio, integrante de facção criminosa ultraviolenta, ameaçou um comerciante de causar-lhe mal grave, no contexto da atuação do grupo para impor controle territorial. Nesse caso, o crime é o de ameaça do art. 147, com a pena aumentada de 2/3.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A Lei 15.358/2026 criou o art. 147-C, tipo autônomo de ameaça no contexto de facção, milícia ou grupo paramilitar, com reclusão de 1 a 3 anos. Não se trata de majorante do art. 147."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Quem, de forma reiterada, persegue a ex-namorada, ameaçando-lhe a integridade física com arma branca, pratica perseguição com aumento de pena de metade, e a ação penal depende de representação.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 147-A, §1º, III, aumenta a pena de metade se há emprego de arma, qualquer que seja (inclusive branca). O §3º exige representação. Se houver ainda razões do sexo feminino, soma-se o inciso II."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O crime de perseguição, quando praticado contra mulher por razões da condição do sexo feminino, é de ação penal pública incondicionada.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O art. 147-A, §3º, prevê que somente se procede mediante representação, sem exceção para a mulher. O aumento de metade do §1º, II, não altera a ação penal."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Um único ato isolado de perturbação da tranquilidade de alguém, por mensagem insistente enviada uma vez, basta para configurar o crime de perseguição.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A perseguição é crime habitual: exige conduta reiterada. Um ato isolado não configura o art. 147-A, e a contravenção do art. 65 da LCP foi revogada pela Lei 14.132/2021."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "A violência psicológica contra a mulher (art. 147-B) é crime material, não habitual, e a pena é aumentada de metade se o crime é cometido com uso de inteligência artificial que altere a imagem ou o som da vítima.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O dano emocional é o resultado exigido para a consumação (crime material), e um ato basta (não habitual). O parágrafo único, incluído pela Lei 15.123/2025, prevê a majorante de metade."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O marido que, por ciúmes, tranca a esposa em casa causando-lhe dano emocional responde por violência psicológica contra a mulher, pois esse crime é mais grave que o de cárcere privado.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "A violência psicológica é subsidiária (\"se a conduta não constitui crime mais grave\"). A privação de liberdade configura o sequestro ou cárcere privado (art. 148), crime mais grave, que a absorve."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "O sequestro ou cárcere privado qualificado pela duração da privação exige que esta ultrapasse quinze dias, e o crime é hediondo quando a vítima é menor de dezoito anos.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "O art. 148, §1º, III, exige mais de 15 dias. A Lei 8.072/90, art. 1º, XI (Lei 14.811/2024), torna hediondo o sequestro contra menor de 18 anos (art. 148, §1º, IV)."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "Para a caracterização do crime de redução a condição análoga à de escravo, a jurisprudência do STJ exige a restrição à liberdade de locomoção do trabalhador, não bastando submetê-lo a condições degradantes de trabalho.",
+      "alternativas": [],
+      "gabarito": "E",
+      "comentario": "O STJ entende que a restrição da locomoção é apenas uma das formas do crime; as condições degradantes de trabalho e a jornada exaustiva já configuram o art. 149, por ofender a liberdade de autodeterminação."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "ce",
+      "enunciado": "No crime de tráfico de pessoas, a pena é diminuída de um a dois terços se o agente é primário e não integra organização criminosa, requisitos que devem estar presentes simultaneamente.",
+      "alternativas": [],
+      "gabarito": "C",
+      "comentario": "Art. 149-A, §2º: minorante de 1 a 2/3, que exige primariedade e não integração em organização criminosa, requisitos cumulativos."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Com relação ao crime de perseguição, previsto no art. 147-A do Código Penal, assinale a alternativa correta.",
+      "alternativas": [
+        "A) A ação penal é pública incondicionada quando a vítima é mulher.",
+        "B) A pena é de detenção de 1 a 6 meses.",
+        "C) O crime não admite qualquer causa de aumento de pena.",
+        "D) É crime habitual, e a ação penal é pública condicionada à representação.",
+        "E) A pena independe da pena correspondente à violência, que é absorvida."
+      ],
+      "gabarito": "D",
+      "comentario": "O art. 147-A exige reiteração (habitual) e o §3º impõe a representação, sem exceção. A) é falsa. B) a pena é de reclusão de 6 meses a 2 anos e multa. C) o §1º prevê aumento de metade. E) o §2º determina que as penas se aplicam sem prejuízo das da violência."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de ameaça (art. 147 do CP), é correto afirmar que",
+      "alternativas": [
+        "A) consuma-se com a execução do mal prometido.",
+        "B) exige que o agente tenha a intenção de cumprir o que prometeu.",
+        "C) a ação penal é incondicionada quando praticada contra pessoa idosa.",
+        "D) admite tentativa, em regra, em qualquer modalidade.",
+        "E) praticada contra a mulher por razões da condição do sexo feminino, tem a pena em dobro e a ação é pública incondicionada."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 147, §§1º e 2º (Lei 14.994/2024). A) consuma-se com o conhecimento da vítima. B) a intenção de cumprir é irrelevante. C) idoso não altera a ação, que é condicionada. D) só admite tentativa na forma escrita."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o crime de intimidação sistemática (bullying), previsto no art. 146-A do CP, assinale a alternativa correta.",
+      "alternativas": [
+        "A) O caput é punido com reclusão de 2 a 4 anos.",
+        "B) É crime habitual, e o caput tem apenas pena de multa, se a conduta não constituir crime mais grave.",
+        "C) O adolescente que o pratica responde por crime e pena de multa.",
+        "D) A intimidação por meio digital é causa de aumento de 1/3.",
+        "E) Exige que a vítima sofra dano psíquico para a consumação."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 146-A exige intimidação sistemática (habitual) e comina multa ao caput, com subsidiariedade expressa. A) a reclusão de 2 a 4 anos é do cyberbullying. C) adolescente responde por ato infracional. D) o meio digital é forma qualificada com pena própria. E) a consumação não exige abalo da vítima."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Em relação ao crime de sequestro ou cárcere privado (art. 148 do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Tem como bens jurídicos a liberdade individual e o patrimônio.",
+        "B) É crime instantâneo, consumando-se no momento da privação.",
+        "C) Não admite tentativa.",
+        "D) É qualificado se a vítima é cônjuge do agente, seja ele homem ou mulher.",
+        "E) Só se consuma se o agente tiver intenção de obter vantagem econômica."
+      ],
+      "gabarito": "D",
+      "comentario": "O §1º, I, qualifica o crime se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 anos, sem restrição de sexo. A) o bem é a liberdade (patrimônio é da extorsão mediante sequestro). B) é permanente. C) admite tentativa. E) o caput não exige fim econômico."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "O empregador, para reter o trabalhador no local de trabalho, cerceia o uso de qualquer meio de transporte e se apodera de seus documentos e objetos pessoais. Essa conduta caracteriza o crime de",
+      "alternativas": [
+        "A) constrangimento ilegal.",
+        "B) redução a condição análoga à de escravo.",
+        "C) tráfico de pessoas.",
+        "D) intimidação sistemática.",
+        "E) perseguição."
+      ],
+      "gabarito": "B",
+      "comentario": "É a forma equiparada do art. 149, §1º, I e II, que exige o fim de reter o trabalhador no local. Não é tráfico de pessoas (que exige as condutas de agenciar, aliciar, transportar etc., com as finalidades do 149-A), nem constrangimento, bullying ou perseguição."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Sobre o tráfico de pessoas (art. 149-A do CP), é correto afirmar que",
+      "alternativas": [
+        "A) é qualificado quando praticado por funcionário público no exercício da função.",
+        "B) a pena aumenta se a vítima é levada para outro estado da federação.",
+        "C) a pena é aumentada de 1/3 até a metade se a vítima é adolescente.",
+        "D) a diminuição de pena exige apenas que o agente seja primário.",
+        "E) é sempre hediondo, qualquer que seja a vítima."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 149-A, §1º, II: aumento de 1/3 até a metade se a vítima é criança, adolescente, idosa ou com deficiência. A) funcionário público é causa de aumento. B) só a saída do território nacional aumenta. D) exige também não integrar organização criminosa. E) só é hediondo contra criança ou adolescente."
+    },
+    {
+      "estilo": "AOCP",
+      "tipo": "me",
+      "enunciado": "Quanto à violência psicológica contra a mulher (art. 147-B do CP), assinale a alternativa correta.",
+      "alternativas": [
+        "A) Exige reiteração de condutas, sendo crime habitual.",
+        "B) A inteligência artificial que altere a imagem da vítima qualifica o crime, elevando-o a reclusão de 2 a 4 anos.",
+        "C) É crime material, e a pena é aumentada de metade se há uso de IA que altere imagem ou som da vítima.",
+        "D) A ação penal é pública condicionada à representação.",
+        "E) É crime formal, que se consuma com a mera conduta."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 147-B exige dano emocional (material) e o parágrafo único aumenta a pena de metade pelo uso de IA que altere imagem ou som. A) não é habitual. B) é majorante, não qualificadora. D) a ação é incondicionada. E) é material."
+    }
   ],
   "ofic": [],
   "lei": []
