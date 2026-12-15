@@ -121,6 +121,19 @@
       ],
       "exemplo": "Custo = 200 + 15x e receita = 40x. Igualando: 40x = 200 + 15x → 25x = 200 → x = 8. Confere: receita 320 e custo 320.",
       "atencao": "Não confunda custo fixo com custo variável: o fixo não muda com a quantidade, e o variável é multiplicado por x."
+    },
+    {
+      "titulo": "I. Equação do 2º grau, soma e produto das raízes: exemplos",
+      "texto": [
+        "A equação do 2º grau ax² + bx + c = 0 tem Δ = b² − 4ac. Se Δ é positivo, há duas raízes reais distintas; se é zero, uma raiz real dupla; se é negativo, não há raízes reais. A soma das raízes é −b/a e o produto é c/a, o que permite conferir resultados sem resolver a equação."
+      ],
+      "itens": [
+        "x² − 5x + 6 = 0: Δ = 1, raízes 2 e 3; soma 5 e produto 6.",
+        "x² + 1 = 0: Δ negativo, sem raízes reais.",
+        "Ponto de equilíbrio: receita igual ao custo."
+      ],
+      "exemplo": "Em uma equação em que a é negativo, a parábola é voltada para baixo. Ao resolver uma inequação, inverter o sinal da desigualdade quando se multiplica por número negativo é obrigatório.",
+      "atencao": "Pegadinha: a banca esquece o sinal negativo do coeficiente a e erra o sinal da inequação. Confira o sinal de a antes de concluir."
     }
   ],
   "mnem": [],

@@ -136,6 +136,20 @@
       "exemplo": "Urna com 3 bolas vermelhas e 2 azuis, duas retiradas sem reposição: P(duas vermelhas) = 3/5 x 2/4 = 3/10. Com reposição, seria 3/5 x 3/5 = 9/25.",
       "juris": [],
       "atencao": "O caso sem reposição é a pegadinha mais frequente em probabilidade do Cebraspe. Não use a mesma fração duas vezes."
+    },
+    {
+      "titulo": "I. Probabilidade condicional, união e arranjos: exemplos",
+      "texto": [
+        "A probabilidade de um evento é o número de casos favoráveis dividido pelo total de casos possíveis. Na união de dois eventos, P(A ∪ B) = P(A) + P(B) − P(A ∩ B), para não contar a interseção duas vezes. Eventos independentes têm P(A ∩ B) = P(A)·P(B).",
+        "A probabilidade condicional P(A|B) = P(A ∩ B) / P(B) considera que B já ocorreu. Na extração sem reposição, cada retirada altera o total de casos, e a conta deve refletir isso."
+      ],
+      "itens": [
+        "Urna com 3 vermelhas e 2 azuis, duas bolas retiradas sem reposição, ambas vermelhas: 3/5 · 2/4 = 3/10.",
+        "Dado jogado uma vez: probabilidade de sair número par é 3/6, ou 1/2.",
+        "Arranjo de 3 letras em 5 posições: 5 · 4 · 3 = 60."
+      ],
+      "exemplo": "Na extração com reposição, a segunda retirada tem o mesmo total de bolas da primeira, o que muda o cálculo e a resposta.",
+      "atencao": "Pegadinha: a banca troca com reposição por sem reposição, e confunde evento independente com evento excludente. Dois eventos excludentes não podem ocorrer juntos."
     }
   ],
   "mnem": [],

@@ -123,6 +123,20 @@
       ],
       "exemplo": "Capital de R$ 1 000,00 a 10% ao ano, por 2 anos. Simples: 1000 × (1 + 0,2) = R$ 1 200,00. Compostos: 1000 × 1,1² = R$ 1 210,00. Diferença: R$ 10,00 = C · i².",
       "atencao": "O erro típico é dizer que a diferença é de 20 (o dobro do juro simples do primeiro ano). O juro sobre o juro do segundo ano é só 10."
+    },
+    {
+      "titulo": "I. Porcentagem sucessiva e juros: definições e exemplos",
+      "texto": [
+        "Porcentagem é uma razão com denominador 100. Aumentos e descontos sucessivos não se somam: um aumento de 10% seguido de um desconto de 10% deixa o valor 1% abaixo do original, porque cada percentual incide sobre um valor diferente.",
+        "Juros simples incidem sempre sobre o capital inicial (M = C·(1 + i·n)). Juros compostos incidem sobre o montante do período anterior (M = C·(1 + i)^n). Em prazos curtos as duas formas podem parecer próximas, mas se afastam com o tempo."
+      ],
+      "itens": [
+        "Preço de R$ 100 com aumento de 10% e depois desconto de 10%: fica R$ 99, e não R$ 100.",
+        "R$ 1.000 a 10% ao mês, por dois meses, em juros compostos: R$ 1.210.",
+        "R$ 1.000 a 10% ao mês, por dois meses, em juros simples: R$ 1.200."
+      ],
+      "exemplo": "Um aumento de 50% seguido de um desconto de 50% não volta ao valor original: o resultado é 25% abaixo dele.",
+      "atencao": "Pegadinha: a banca soma percentuais sucessivos e troca juros simples por compostos. Faça a conta passo a passo, sem somar os percentuais."
     }
   ],
   "mnem": [],

@@ -120,6 +120,20 @@
       "exemplo": "Para x + y = 3 e x - y = 1: D = -2; Dx = 3 x (-1) - 1 x 1 = -4; Dy = 1 x 1 - 1 x 3 = -2. Logo x = -4 / -2 = 2 e y = -2 / -2 = 1.",
       "juris": [],
       "atencao": "Confira o sinal ao trocar a coluna. Uma troca errada muda o valor de x ou de y e leva a uma alternativa plausível, porém errada."
+    },
+    {
+      "titulo": "I. Progressão aritmética e geométrica: termos, soma e exemplos",
+      "texto": [
+        "Em uma progressão aritmética, cada termo é o anterior somado a uma razão constante r: aₙ = a₁ + (n − 1)·r. A soma dos n primeiros termos é (a₁ + aₙ)·n / 2.",
+        "Em uma progressão geométrica, cada termo é o anterior multiplicado por uma razão constante q: aₙ = a₁·q^(n−1). Na matriz 2 × 2, o determinante é ad − bc, que serve para resolver sistemas lineares."
+      ],
+      "itens": [
+        "PA 2, 5, 8, …: razão 3; o 4º termo é 2 + 3·3 = 11.",
+        "PG 2, 6, 18, …: razão 3; o 4º termo é 2 · 3³ = 54.",
+        "Matriz com determinante zero: sistema sem solução única."
+      ],
+      "exemplo": "Se o determinante de um sistema linear for zero, o sistema não tem solução única, e a regra de Cramer não se aplica.",
+      "atencao": "Pegadinha: a banca troca a fórmula da PA pela da PG, ou erra o expoente. Conte quantos saltos há entre o primeiro termo e o termo pedido."
     }
   ],
   "mnem": [],

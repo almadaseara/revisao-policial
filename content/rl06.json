@@ -121,6 +121,20 @@
       ],
       "exemplo": "Para formar uma equipe de 3 policiais entre 8, a ordem não importa: C(8, 3) = 56. Para escolher um comandante, um adjunto e um motorista, a ordem importa: A(8, 3) = 336.",
       "atencao": "Antes de calcular, pergunte se a ordem importa. Confundir combinação com arranjo produz um resultado seis vezes maior nesse exemplo."
+    },
+    {
+      "titulo": "I. Quantificadores e operações com conjuntos: definições e exemplos",
+      "texto": [
+        "Quantificador universal («todo») e existencial («algum») mudam na negação: a negação de «todo» é «algum ... não», e a de «algum» é «nenhum». Assim, a negação de «todos os presos fugiram» é «algum preso não fugiu».",
+        "Na união de dois conjuntos, n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Um conjunto com n elementos tem 2ⁿ subconjuntos, incluindo o vazio e o próprio conjunto."
+      ],
+      "itens": [
+        "Conjunto com 4 elementos: 2⁴ = 16 subconjuntos.",
+        "Dois grupos de 10 e 8 pessoas com 3 em comum: 10 + 8 − 3 = 15 pessoas no total.",
+        "Negação de «Algum agente é honesto»: «Nenhum agente é honesto»."
+      ],
+      "exemplo": "Negar «todo» não equivale a «nenhum»: basta um elemento que não cumpra a regra para a negação ser verdadeira.",
+      "atencao": "Pegadinha: a banca confunde a negação de «todo» com «nenhum». Lembre que a negação de «todo» é «algum não»."
     }
   ],
   "mnem": [],

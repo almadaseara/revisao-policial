@@ -120,6 +120,20 @@
       "exemplo": "Todo servidor é concursado; algum policial é servidor; logo algum policial é concursado: válido. Já 'algum servidor é aprovado; algum policial é servidor; logo algum policial é aprovado' é inválido, porque o servidor aprovado pode não ser policial.",
       "juris": [],
       "atencao": "Premissas com 'algum' não garantem conclusões com 'todo'. Desenhe os conjuntos quando houver dúvida."
+    },
+    {
+      "titulo": "I. Negação de proposições e silogismos: regras e exemplos",
+      "texto": [
+        "A negação de «p e q» é «não p ou não q». A negação de «se p, então q» é «p e não q». A contrapositiva de «se p, então q» é «se não q, então não p», que é equivalente à original.",
+        "A negação de «todo A é B» é «existe A que não é B», e não «nenhum A é B». Silogismo é um argumento com duas premissas e uma conclusão, cuja validade depende apenas da forma, e não do conteúdo."
+      ],
+      "itens": [
+        "Negação de «Todo policial é honesto»: «Existe policial que não é honesto».",
+        "«Se chove, então a rua molha»: contrapositiva «se a rua não molha, então não chove».",
+        "Silogismo: todo A é B; todo B é C; logo, todo A é C."
+      ],
+      "exemplo": "A negação de «se p, então q» não é «se não p, então não q», que é a forma da inversa, não equivalente à original.",
+      "atencao": "Pegadinha: a banca usa «se p então q» e sua inversa como se fossem equivalentes. Só a contrapositiva é equivalente."
     }
   ],
   "mnem": [],
