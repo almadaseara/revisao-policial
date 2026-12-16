@@ -85,6 +85,7 @@ details.sec summary::-webkit-details-marker{display:none}
 details.sec summary::after{content:"+";color:var(--red);font-size:20px;line-height:1}
 details.sec[open] summary::after{content:"–"}
 .sb{padding:0 16px 14px}.sb p{margin:0 0 10px}.sb ul{margin:4px 0 12px;padding-left:20px}.sb li{margin:5px 0}
+.ttsbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;justify-content:center;padding:10px;background:var(--bg);border-top:1px solid var(--line);z-index:11}.ttsbar[hidden]{display:none}.ttsbar button{min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--bg);font-size:15px}
 .ouvir{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg);font-size:14px;margin-bottom:10px}
 .box{border-radius:10px;padding:10px 12px;margin:10px 0;border-left:5px solid var(--b);background:var(--c)}
 .box>b{color:var(--b);font-size:14px}.box p{margin:4px 0 0;white-space:pre-line}.box ul{margin:4px 0 0}
@@ -144,6 +145,7 @@ mark{background:#ffe08a;padding:0 2px;border-radius:3px}</style>
 <section id="rev" role="dialog" aria-modal="true" aria-labelledby="rtitle">
 <div class="rh"><div class="row"><h2 id="rtitle"></h2><button class="x" id="close" aria-label="Fechar">×</button></div><div class="tabs" role="tablist" id="tabs"></div></div>
 <div class="rb" id="rbody"><div id="rin"></div></div>
+<div id="ttsbar" class="ttsbar" hidden><button id="ttspp">⏸ Pausar</button><button id="ttsstop">■ Parar</button></div>
 </section>
 <script src="app.js"></script>
 </body>
