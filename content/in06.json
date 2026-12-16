@@ -1,0 +1,141 @@
+{
+  "id": "in06",
+  "titulo": "Redes de computadores: conceitos, topologias e meios de transmissão",
+  "resumo": [
+    {
+      "titulo": "A. Extensão e arquitetura das redes",
+      "texto": [
+        "Quanto à extensão, as redes são classificadas em PAN (pessoal, como o Bluetooth do celular), LAN (local, como a rede de um prédio), MAN (metropolitana, que cobre uma cidade) e WAN (de longa distância, que cobre países ou continentes).",
+        "Quanto à arquitetura, a rede ponto a ponto é aquela em que todos os computadores têm o mesmo papel e compartilham recursos. Na cliente/servidor, há máquinas servidoras que fornecem serviços e máquinas clientes que os utilizam."
+      ],
+      "itens": [
+        "PAN: rede de um celular com fone de ouvido Bluetooth.",
+        "LAN: rede de um escritório ou de uma repartição.",
+        "WAN: rede que liga filiais de empresa em cidades diferentes."
+      ],
+      "exemplo": "Uma rede de escritório em que um servidor de arquivos atende todos os computadores é do tipo cliente/servidor, e é classificada como LAN.",
+      "atencao": "Pegadinha: a banca diz que a classificação de extensão depende da topologia. Não depende: a extensão é o alcance geográfico, e a topologia é o desenho da ligação."
+    },
+    {
+      "titulo": "B. Tipo de enlace e direção da transmissão",
+      "texto": [
+        "Enlace ponto-a-ponto é o link dedicado entre dois dispositivos. Enlace ponto-multiponto é o link compartilhado por mais de dois dispositivos.",
+        "Quanto à direção, a transmissão pode ser simplex (apenas em um sentido), half-duplex (nos dois sentidos, mas não ao mesmo tempo) ou full-duplex (nos dois sentidos, simultaneamente)."
+      ],
+      "itens": [
+        "Cabo ligando diretamente dois computadores: ponto-a-ponto.",
+        "Rádio em que apenas uma estação fala por vez, com troca de turno: half-duplex.",
+        "Telefone em que as duas pessoas falam ao mesmo tempo: full-duplex."
+      ],
+      "exemplo": "Em um canal half-duplex, a transmissão nos dois sentidos acontece, mas alternadamente. Só o full-duplex permite envio e recebimento simultâneos.",
+      "atencao": "Pegadinha: a banca confunde half-duplex com full-duplex. Pergunte se os dois sentidos funcionam ao mesmo tempo."
+    },
+    {
+      "titulo": "C. Modos de envio: unicast, multicast e broadcast",
+      "texto": [
+        "No unicast, a mensagem vai de uma origem para um único destinatário. No multicast, ela vai para um grupo definido de destinatários. No broadcast, ela vai para todos os dispositivos da rede.",
+        "Os prefixos ajudam a memorizar: uni = um, multi = vários e broad = todos, em todos os casos seguidos de cast, que significa transmitir."
+      ],
+      "itens": [
+        "Envio de e-mail para uma pessoa: unicast.",
+        "Transmissão de vídeo para um grupo inscrito: multicast.",
+        "Mensagem enviada a todos os computadores de um segmento: broadcast."
+      ],
+      "exemplo": "Uma mensagem enviada a um grupo específico de destinatários não é broadcast, mesmo que o grupo seja grande.",
+      "atencao": "Pegadinha: broadcast não é qualquer envio para vários. É o envio para todos os dispositivos da rede, e multicast é para um grupo definido."
+    },
+    {
+      "titulo": "D. Topologias e meios de transmissão",
+      "texto": [
+        "As topologias físicas mais cobradas são barramento, anel, estrela e malha. Na estrela, todos os dispositivos se ligam a um concentrador central. Na malha, há ligações entre os dispositivos de forma redundante.",
+        "Os meios guiados são o cabo coaxial, o par trançado e a fibra óptica. O par trançado é conectado por meio do conector RJ-45. Os meios não guiados, como o ar, transmitem por ondas de rádio ou infravermelho."
+      ],
+      "itens": [
+        "Rede de escritório com switch central e computadores ligados a ele: topologia em estrela.",
+        "Cabo de fibra óptica para longas distâncias: meio guiado.",
+        "Rede wi-fi: meio não guiado."
+      ],
+      "exemplo": "Quando a questão não diz a topologia, a topologia física é a assumida, e a figura costuma indicar a resposta correta.",
+      "atencao": "Pegadinha: a banca confunde topologia física com lógica. A estrela é física; o que você vê no desenho é a forma física da ligação."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Modos de envio",
+      "cor": "azul",
+      "linhas": [
+        "Unicast: um para um",
+        "Multicast: um para um grupo",
+        "Broadcast: um para todos"
+      ]
+    },
+    {
+      "titulo": "Direção da transmissão",
+      "cor": "verde",
+      "linhas": [
+        "Simplex: só um sentido",
+        "Half-duplex: dois sentidos, em turnos",
+        "Full-duplex: dois sentidos ao mesmo tempo"
+      ]
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Direção da transmissão: simplex, half-duplex e full-duplex",
+      "banca": "Cebraspe",
+      "como": "Identificar a direção a partir do enunciado. Pegadinha: confundir half-duplex com full-duplex."
+    },
+    {
+      "ponto": "Modos de envio: unicast, multicast e broadcast",
+      "banca": "Cebraspe",
+      "como": "Identificar o número de destinatários. Pegadinha: chamar de broadcast um envio a um grupo específico."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Qual modo de envio é dirigido a todos os dispositivos da rede?",
+      "v": "Broadcast."
+    },
+    {
+      "f": "Qual direção de transmissão permite envio e recebimento ao mesmo tempo?",
+      "v": "Full-duplex."
+    },
+    {
+      "f": "Qual conector é usado no par trançado de rede?",
+      "v": "RJ-45."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Uma mensagem é enviada a todos os dispositivos de um segmento de rede, sem endereçamento a um destinatário específico. Esse modo de envio é o:",
+      "alternativas": [
+        "A) unicast",
+        "B) multicast",
+        "C) broadcast",
+        "D) simplex",
+        "E) half-duplex"
+      ],
+      "gabarito": "C",
+      "comentario": "Broadcast é o envio para todos os dispositivos da rede. Unicast vai a um destinatário, multicast a um grupo. Simplex e half-duplex são direções de transmissão, não modos de envio."
+    },
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "Em uma rede local em que todos os computadores se ligam a um concentrador central, a topologia física é a:",
+      "alternativas": [
+        "A) barramento",
+        "B) anel",
+        "C) estrela",
+        "D) malha",
+        "E) cliente/servidor"
+      ],
+      "gabarito": "C",
+      "comentario": "A estrela liga todos os dispositivos a um concentrador central. Cliente/servidor é arquitetura, não topologia."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}

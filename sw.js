@@ -1,6 +1,6 @@
 /* Revisão Policial — service worker. Guarda o app inteiro no aparelho na primeira visita;
    depois abre do cache (funciona sem internet) e busca atualizações em segundo plano. */
-const VERSAO='2026-12-15-penal-processo-aprofundado';
+const VERSAO='2026-12-15-trilha-redes-proparox';
 const CACHE='rp-'+VERSAO;
 self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);
   const lista=await (await fetch('files.json',{cache:'no-store'})).json();
