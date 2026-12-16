@@ -1,0 +1,112 @@
+{
+  "id": "ed01",
+  "titulo": "Sobre a prova: formato, datas e remuneração (PC-PE, Agente de Polícia)",
+  "resumo": [
+    {
+      "titulo": "A. Banca, vagas e remuneração",
+      "texto": [
+        "A banca organizadora é o Cebraspe. O concurso para Agente de Polícia da Polícia Civil de Pernambuco tem 1.200 vagas, com caráter eliminatório e classificatório em todas as etapas.",
+        "A remuneração inicial é de R$ 5.667,92, nos termos da Lei Complementar estadual nº 551/2024."
+      ],
+      "itens": [
+        "Concurso com caráter eliminatório e classificatório: não basta passar no corte, é preciso ficar bem colocado.",
+        "Remuneração inicial de R$ 5.667,92, conforme a LC 551/2024."
+      ],
+      "exemplo": "Mesmo quem passa do corte mínimo só tem a redação corrigida se estiver entre os mais bem classificados nas objetivas, dentro do limite de vagas do edital.",
+      "atencao": "Confira a remuneração e as vagas no edital antes de usar a informação em qualquer decisão."
+    },
+    {
+      "titulo": "B. Prova objetiva",
+      "texto": [
+        "A prova objetiva tem 60 questões de múltipla escolha, com cinco opções cada e uma única correta. São 20 questões de Noções de Direito (Legislação Estadual, Constitucional, Administrativo, Penal e Processual Penal) e 40 de Conhecimentos Específicos (Português, Informática, Raciocínio Lógico, Contabilidade Geral e Estatística).",
+        "Cada acerto vale 1 ponto e não há desconto por erro. Está eliminado quem fizer menos de 30 pontos nas objetivas, ou seja, menos da metade da prova."
+      ],
+      "itens": [
+        "Questão de Noções de Direito Penal: integra o bloco de 20 questões.",
+        "Candidato que acerta 29 questões: eliminado, por ficar abaixo de 30 pontos.",
+        "Candidato que erra 10 questões e acerta 50: 50 pontos, sem desconto por erro."
+      ],
+      "exemplo": "Sem desconto por erro, responder todas as questões aumenta a pontuação. Deixar em branco não ajuda, pois não há ganho.",
+      "atencao": "Pegadinha: a banca fala em desconto por erro em outras provas. Neste concurso, o edital não prevê desconto, conforme a trilha de referência."
+    },
+    {
+      "titulo": "C. Prova discursiva (redação)",
+      "texto": [
+        "A redação tem até 30 linhas sobre tema atual da área de segurança pública e vale 30 pontos. É preciso tirar pelo menos 15 pontos, e erro de português desconta nota.",
+        "A redação só é corrigida para os candidatos mais bem classificados nas objetivas, dentro do limite de vagas fixado no edital."
+      ],
+      "itens": [
+        "Redação com 16 pontos: atinge o mínimo.",
+        "Redação com 14 pontos: eliminado na discursiva, mesmo que tenha boa nota objetiva.",
+        "Tema sobre segurança pública, atual, dentro do recorte do enunciado."
+      ],
+      "exemplo": "A nota final da primeira etapa é a soma da nota objetiva com a nota da redação.",
+      "atencao": "Pegadinha: a banca confunde a regra de correção. A redação só é corrigida para quem está bem colocado nas objetivas, e não para todos que passaram do corte."
+    },
+    {
+      "titulo": "D. Data, horário e locais",
+      "texto": [
+        "As provas objetiva e discursiva acontecem no mesmo dia, com 4 horas no total, no turno da tarde. A data prevista é 7 de março de 2027, nas cidades de Arcoverde, Caruaru, Petrolina e Recife.",
+        "Depois da primeira etapa vêm as etapas eliminatórias de aptidão, que não dependem de conteúdo."
+      ],
+      "itens": [
+        "Prova em Recife: uma das cidades previstas para a aplicação.",
+        "Prova das duas partes no mesmo dia, em 4 horas."
+      ],
+      "exemplo": "A data e os locais podem mudar. O edital publicado prevalece sobre esta informação.",
+      "atencao": "Pegadinha: a banca confunde a fase de aptidão com a prova objetiva. A aptidão não exige conteúdo, e vem depois da primeira etapa."
+    }
+  ],
+  "mnem": [],
+  "quadros": [
+    {
+      "titulo": "Como a nota é formada",
+      "cor": "azul",
+      "linhas": [
+        "Objetiva: 60 questões, 1 ponto cada",
+        "Eliminado se objetiva < 30 pontos",
+        "Redação: até 30 pontos, mínimo 15",
+        "Nota final = objetiva + redação"
+      ]
+    }
+  ],
+  "prova": [
+    {
+      "ponto": "Eliminação: menos de 30 pontos nas objetivas",
+      "banca": "Cebraspe",
+      "como": "Saber que a eliminação é pela metade da prova. Pegadinha: confundir com o mínimo da redação (15 pontos)."
+    }
+  ],
+  "flash": [
+    {
+      "f": "Quantos pontos nas objetivas eliminam o candidato?",
+      "v": "Menos de 30 pontos."
+    },
+    {
+      "f": "Quanto vale a redação e qual o mínimo?",
+      "v": "Até 30 pontos, com mínimo de 15."
+    },
+    {
+      "f": "Quantas questões objetivas o concurso tem?",
+      "v": "60, sendo 20 de Noções de Direito e 40 de Conhecimentos Específicos."
+    }
+  ],
+  "quest": [
+    {
+      "estilo": "Cebraspe",
+      "tipo": "me",
+      "enunciado": "No concurso para Agente de Polícia da PC-PE, um candidato acerta 29 das 60 questões objetivas, sem desconto por erro. Nessa situação, ele:",
+      "alternativas": [
+        "A) é aprovado, porque não há desconto por erro",
+        "B) é eliminado, porque fez menos de 30 pontos nas objetivas",
+        "C) segue para a redação, porque o corte é de 15 pontos",
+        "D) recebe pontuação negativa pelos erros",
+        "E) é reclassificado para a segunda fase"
+      ],
+      "gabarito": "B",
+      "comentario": "Cada acerto vale 1 ponto e a eliminação ocorre com menos de 30 pontos nas objetivas. O corte de 15 pontos é o da redação, e não há desconto por erro."
+    }
+  ],
+  "ofic": [],
+  "lei": []
+}
