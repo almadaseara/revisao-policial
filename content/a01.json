@@ -6,35 +6,49 @@
       "titulo": "A. Estado, governo e administração pública",
       "texto": [
         "O Estado reúne três elementos: povo, território e governo soberano, voltado a uma finalidade. A palavra governo tem sentidos diferentes: em sentido material, é o conjunto das funções políticas de direção; em sentido formal, é o conjunto dos Poderes; em sentido operacional, é a atividade de conduzir os negócios públicos.",
-        "Administração pública também tem dois sentidos. Em sentido objetivo, é a atividade administrativa, a função administrativa. Em sentido subjetivo, é o conjunto de órgãos, entidades e agentes que a exercem. A função administrativa não é exclusiva do Executivo: o Legislativo e o Judiciário a exercem de forma atípica, por exemplo ao realizar concurso para os próprios servidores."
+        "Administração pública também tem dois sentidos. Em sentido objetivo, é a atividade administrativa, a função administrativa. Em sentido subjetivo, é o conjunto de órgãos, entidades e agentes que a exercem. A função administrativa não é exclusiva do Executivo: o Legislativo e o Judiciário a exercem de forma atípica, por exemplo ao realizar concurso para os próprios servidores.",
+        "Ente é a pessoa jurídica de direito público política ou administrativa: União, Estados, Distrito Federal e Municípios (CF, art. 18).",
+        "Entidade é a pessoa jurídica criada para exercer função administrativa, como autarquias, fundações, empresas públicas e sociedades de economia mista.",
+        "Órgão é uma unidade interna, sem personalidade jurídica própria, que integra um ente ou entidade.",
+        "Em sentido objetivo, administração pública é a atividade do Estado para atender ao interesse coletivo. As principais atividades são o serviço público, o poder de polícia, o fomento e a intervenção."
       ],
       "lei": "CF, art. 37, caput: a administração pública direta e indireta de qualquer dos Poderes obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.",
       "itens": [
         "Estado = [[povo]], território e governo soberano.",
         "Administração em sentido objetivo é a [[função administrativa]]; em sentido subjetivo, órgãos, entidades e agentes.",
         "Governo em sentido material são as [[funções políticas]] de direção do Estado.",
-        "A função administrativa é exercida também pelo Legislativo e pelo Judiciário de forma [[atípica]]."
+        "A função administrativa é exercida também pelo Legislativo e pelo Judiciário de forma [[atípica]].",
+        "Ente: União, Estado de Pernambuco, Município de Salvador, Distrito Federal.",
+        "Entidade (indireta): INSS (autarquia), Fiocruz (fundação pública), Caixa Econômica Federal (empresa pública), Banco do Brasil e Petrobras (sociedades de economia mista).",
+        "Órgão: Ministério da Justiça, Secretaria de Segurança Pública, Polícia Civil, Tribunal de Contas.",
+        "Serviço público: saúde pública prestada pelo SUS, transporte coletivo por concessionária.",
+        "Poder de polícia: fiscalização sanitária de restaurantes, limite de velocidade, embargo de obra.",
+        "Fomento: incentivo a atividades de interesse público, como crédito subsidiado para pequenas empresas ou bolsas de pesquisa.",
+        "Intervenção: regulação de preços, controle de abastecimento, intervenção no domínio econômico."
       ],
-      "exemplo": "Um tribunal que contrata servidores por concurso exerce função administrativa, embora seja órgão do Judiciário.",
+      "exemplo": "Um tribunal que contrata servidores por concurso exerce função administrativa, embora seja órgão do Judiciário. A Polícia Civil de Pernambuco é órgão do Estado de Pernambuco: não tem CNPJ próprio, age em nome do ente. Quando a Prefeitura embarga uma obra sem licença, exerce poder de polícia, que é uma atividade administrativa.",
       "juris": [],
-      "atencao": "Não confunda governo, que dirige politicamente, com administração, que executa. A banca usa essa distinção para montar itens falsos."
+      "atencao": "Não confunda governo, que dirige politicamente, com administração, que executa. A banca usa essa distinção para montar itens falsos. Pegadinha: órgão não tem personalidade jurídica, mas pode ter capacidade processual em certos casos (mandado de segurança). Não confunda órgão com entidade. Atividade de fomento não é coerção: o particular adere voluntariamente ao incentivo, ao contrário do poder de polícia."
     },
     {
       "titulo": "B. Regime jurídico-administrativo",
       "texto": [
         "Os dois pilares do regime são a supremacia do interesse público sobre o privado e a indisponibilidade do interesse público. A supremacia gera prerrogativas, como a autoexecutoriedade, as cláusulas exorbitantes e a desapropriação. A indisponibilidade gera sujeições, como o concurso, a licitação e o controle.",
-        "A doutrina fala em juridicidade: a Administração se vincula ao Direito como um todo, e não apenas à lei formal. Há exceções à legalidade estrita, como as medidas provisórias, o estado de defesa, o estado de sítio e o decreto autônomo (CF, art. 84, VI)."
+        "A doutrina fala em juridicidade: a Administração se vincula ao Direito como um todo, e não apenas à lei formal. Há exceções à legalidade estrita, como as medidas provisórias, o estado de defesa, o estado de sítio e o decreto autônomo (CF, art. 84, VI).",
+        "Juridicidade é a vinculação da Administração ao direito como um todo (Constituição, princípios e leis), e não apenas à lei formal."
       ],
       "lei": "CF, art. 84, VI: decreto autônomo, nos casos previstos na Constituição, é exceção à legalidade estrita.",
       "itens": [
         "Supremacia gera [[prerrogativas]], como a autoexecutoriedade e a desapropriação.",
         "Indisponibilidade gera [[sujeições]], como concurso, licitação e controle.",
         "A Administração só faz o que a [[lei]] autoriza; o particular faz o que a lei não proíbe.",
-        "O decreto autônomo é exceção à legalidade [[estrita]]."
+        "O decreto autônomo é exceção à legalidade [[estrita]].",
+        "Juridicidade amplia a legalidade: inclui princípios e a Constituição.",
+        "Supremacia do interesse público: prerrogativas da Administração, limitadas pela lei e pelos direitos fundamentais."
       ],
-      "exemplo": "Uma prefeitura que desapropria um imóvel usa prerrogativa; quando faz concurso para contratar, cumpre uma sujeição.",
+      "exemplo": "Uma prefeitura que desapropria um imóvel usa prerrogativa; quando faz concurso para contratar, cumpre uma sujeição. Um órgão de licenciamento que aplica a lei de forma contrária a um princípio constitucional age contra a juridicidade, mesmo sem violar a letra da lei.",
       "juris": [],
-      "atencao": "A banca troca os efeitos dos pilares. Prerrogativa vem da supremacia; dever de concurso e de licitação vem da indisponibilidade."
+      "atencao": "A banca troca os efeitos dos pilares. Prerrogativa vem da supremacia; dever de concurso e de licitação vem da indisponibilidade. Doutrina mais recente questiona o alcance absoluto da supremacia do interesse público; em prova, cobra-se a leitura tradicional, mas vale saber a crítica."
     },
     {
       "titulo": "C. Interesse público primário e secundário",
@@ -56,16 +70,40 @@
       "titulo": "D. Princípios expressos do art. 37, caput: visão geral",
       "texto": [
         "A Constituição enumera cinco princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência, reunidos na sigla LIMPE. A eficiência foi incluída pela EC 19/1998 e exige resultados, economicidade e avaliação de desempenho.",
-        "A impessoalidade veda a promoção pessoal na publicidade oficial: não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores (art. 37, § 1º). A moralidade é a base da vedação ao nepotismo, que o STF reconheceu pela Súmula Vinculante 13 sem exigir lei."
+        "A impessoalidade veda a promoção pessoal na publicidade oficial: não podem constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores (art. 37, § 1º). A moralidade é a base da vedação ao nepotismo, que o STF reconheceu pela Súmula Vinculante 13 sem exigir lei.",
+        "**Legalidade (art. 37, caput).** Na Administração Pública, a legalidade significa que o agente só pode fazer o que a lei autoriza. Para o particular vale a regra inversa: pode fazer tudo o que a lei não proíbe. A doutrina atual fala em juridicidade: a atuação administrativa deve respeitar a lei, a Constituição e os princípios, o que amplia o conceito de legalidade.",
+        "**Impessoalidade (art. 37, caput e § 1º).** A impessoalidade tem dois sentidos: a atuação pública deve buscar o interesse público, e não o interesse pessoal de quem governa ou de um grupo; e os administrados devem ser tratados com igualdade, sem favoritismo nem perseguição. Na publicidade oficial, a Constituição veda a promoção pessoal: nomes, símbolos ou imagens de autoridades ou servidores não podem constar dela.",
+        "**Moralidade (art. 37, caput e § 4º).** A moralidade exige que o agente público atue com honestidade, boa-fé e lealdade às instituições, mesmo quando o ato é formalmente legal. Ela sustenta instrumentos de controle como a ação de improbidade administrativa, regulada pela Lei 8.429/1992, com as alterações da Lei 14.230/2021.",
+        "**Publicidade (art. 37, caput; art. 5º, XXXIII).** A publicidade dá conhecimento à sociedade dos atos da Administração e permite o controle social. Em regra, atos e informações públicos são acessíveis a todos. Há exceções: o sigilo é admitido quando imprescindível à segurança da sociedade e do Estado, nos termos da lei.",
+        "**Eficiência (art. 37, caput).** A eficiência foi incluída no art. 37 pela EC 19/1998. Exige que a Administração atue com presteza, qualidade e bons resultados, com economicidade e uso racional dos recursos. É um princípio de resultado aplicado dentro da lei: não autoriza descumprir a legalidade para ser mais rápido.",
+        "**Exceções à legalidade e a outros princípios.** A legalidade é a regra, mas admite exceções previstas na própria Constituição: medidas provisórias, decreto autônomo e atos praticados em estado de defesa e de sítio. Em situações de urgência, a Administração pode agir com base em juízo de proporcionalidade, desde que a medida seja justificada e controlável."
       ],
       "lei": "CF, art. 37, caput e § 1º: a administração obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência; a publicidade oficial não poderá conter nomes, símbolos ou imagens que caracterizem promoção pessoal.",
       "itens": [
         "LIMPE: legalidade, impessoalidade, moralidade, publicidade e [[eficiência]].",
         "A eficiência foi incluída no art. 37 pela [[EC 19/1998]].",
         "Publicidade oficial com nome ou imagem de autoridade viola a vedação de [[promoção pessoal]] (art. 37, § 1º).",
-        "O nepotismo é vedado pela SV 13 mesmo [[sem lei]] específica."
+        "O nepotismo é vedado pela SV 13 mesmo [[sem lei]] específica.",
+        "Particular: pode tudo o que a lei não proíbe. Administração: só o que a lei autoriza.",
+        "Ato ilegal deve ser anulado pela própria Administração (Súmula 473 do STF).",
+        "Exceções ao sentido estrito: medidas provisórias e decreto autônomo (CF, art. 84, VI).",
+        "Dois sentidos: finalidade pública e igualdade no tratamento dos administrados.",
+        "A vedação de promoção pessoal concretiza a impessoalidade.",
+        "A impessoalidade fundamenta também a vedação ao nepotismo, reconhecida pelo STF (SV 13).",
+        "Moralidade vai além da legalidade: um ato pode ser legal e ainda assim ofender a moralidade.",
+        "Improbidade administrativa é a forma qualificada de violação da moralidade.",
+        "O STF aplicou a moralidade e a impessoalidade para vedar o nepotismo (ADC 12 e SV 13).",
+        "Publicidade é requisito de eficácia do ato, não de existência.",
+        "O acesso à informação é regulado pela Lei 12.527/2011 (Lei de Acesso à Informação).",
+        "Publicidade oficial informa o cidadão; promoção pessoal exalta a autoridade e é vedada.",
+        "Eficiência está ligada a resultados, economicidade e qualidade do serviço.",
+        "A avaliação periódica de desempenho pode levar à perda do cargo do servidor estável (CF, art. 41, § 1º, III), na forma de lei complementar.",
+        "Eficiência não justifica violar a legalidade.",
+        "Medida provisória e decreto autônomo (CF, art. 84, VI) são exceções à legalidade estrita.",
+        "Estado de defesa e de sítio restringem direitos com base na Constituição (arts. 136 e 137).",
+        "Exceções não autorizam desvio de finalidade."
       ],
-      "exemplo": "Prefeito que coloca seu nome e sua foto em placas de obras públicas viola a impessoalidade.",
+      "exemplo": "Prefeito que coloca seu nome e sua foto em placas de obras públicas viola a impessoalidade. Servidor que concede gratificação sem previsão em lei viola a legalidade, ainda que tenha boa intenção. Obra pública com a foto e o nome do prefeito em placa viola a impessoalidade. Servidor que usa o cargo para favorecer um amigo em licitação, mesmo com procedimento formalmente correto, ofende a moralidade. Nomeação publicada no Diário Oficial passa a produzir efeitos a partir dessa publicação. Órgão que compra material por preço muito acima do mercado, sem justificativa, afronta a economicidade, componente da eficiência. Decreto autônomo não pode criar obrigação nova para o particular, somente organizar a administração nos casos previstos.",
       "juris": [
         {
           "t": "STF, Súmula Vinculante 13: a nomeação de cônjuge, companheiro ou parente, em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou de confiança, ou ainda de função gratificada na administração pública direta e indireta, em qualquer dos Poderes, viola a Constituição (confira o texto integral no site do STF). Não alcança, em regra, cargos políticos, conforme o STF.",
@@ -78,82 +116,7 @@
           "status": "vigente"
         }
       ],
-      "atencao": "A publicidade é requisito de eficácia do ato, não de existência. Cuidado com o item que inverte isso."
-    },
-    {
-      "titulo": "D.1 Legalidade (art. 37, caput)",
-      "texto": [
-        "Na Administração Pública, a legalidade significa que o agente só pode fazer o que a lei autoriza. Para o particular vale a regra inversa: pode fazer tudo o que a lei não proíbe.",
-        "A doutrina atual fala em juridicidade: a atuação administrativa deve respeitar a lei, a Constituição e os princípios, o que amplia o conceito de legalidade."
-      ],
-      "lei": "CF, art. 37, caput: a administração pública obedece, entre outros, ao princípio da legalidade.",
-      "itens": [
-        "Particular: pode tudo o que a lei não proíbe. Administração: só o que a lei autoriza.",
-        "Ato ilegal deve ser anulado pela própria Administração (Súmula 473 do STF).",
-        "Exceções ao sentido estrito: medidas provisórias e decreto autônomo (CF, art. 84, VI)."
-      ],
-      "exemplo": "Servidor que concede gratificação sem previsão em lei viola a legalidade, ainda que tenha boa intenção.",
-      "atencao": "Não confunda a legalidade do administrador com a do particular, que é a mais ampla."
-    },
-    {
-      "titulo": "D.2 Impessoalidade (art. 37, caput e § 1º)",
-      "texto": [
-        "A impessoalidade tem dois sentidos: a atuação pública deve buscar o interesse público, e não o interesse pessoal de quem governa ou de um grupo; e os administrados devem ser tratados com igualdade, sem favoritismo nem perseguição.",
-        "Na publicidade oficial, a Constituição veda a promoção pessoal: nomes, símbolos ou imagens de autoridades ou servidores não podem constar dela."
-      ],
-      "lei": "CF, art. 37, caput e § 1º: publicidade oficial não poderá conter nomes, símbolos ou imagens que caracterizem promoção pessoal.",
-      "itens": [
-        "Dois sentidos: finalidade pública e igualdade no tratamento dos administrados.",
-        "A vedação de promoção pessoal concretiza a impessoalidade.",
-        "A impessoalidade fundamenta também a vedação ao nepotismo, reconhecida pelo STF (SV 13)."
-      ],
-      "exemplo": "Obra pública com a foto e o nome do prefeito em placa viola a impessoalidade.",
-      "atencao": "Quando a banca traz nome ou imagem de autoridade em publicidade, a resposta costuma ser impessoalidade."
-    },
-    {
-      "titulo": "D.3 Moralidade (art. 37, caput e § 4º)",
-      "texto": [
-        "A moralidade exige que o agente público atue com honestidade, boa-fé e lealdade às instituições, mesmo quando o ato é formalmente legal.",
-        "Ela sustenta instrumentos de controle como a ação de improbidade administrativa, regulada pela Lei 8.429/1992, com as alterações da Lei 14.230/2021."
-      ],
-      "lei": "CF, art. 37, § 4º: os atos de improbidade importarão suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento ao erário, na forma da lei.",
-      "itens": [
-        "Moralidade vai além da legalidade: um ato pode ser legal e ainda assim ofender a moralidade.",
-        "Improbidade administrativa é a forma qualificada de violação da moralidade.",
-        "O STF aplicou a moralidade e a impessoalidade para vedar o nepotismo (ADC 12 e SV 13)."
-      ],
-      "exemplo": "Servidor que usa o cargo para favorecer um amigo em licitação, mesmo com procedimento formalmente correto, ofende a moralidade.",
-      "atencao": "Moralidade administrativa não é moral comum: o parâmetro é a probidade e a boa-fé no exercício da função."
-    },
-    {
-      "titulo": "D.4 Publicidade (art. 37, caput; art. 5º, XXXIII)",
-      "texto": [
-        "A publicidade dá conhecimento à sociedade dos atos da Administração e permite o controle social. Em regra, atos e informações públicos são acessíveis a todos.",
-        "Há exceções: o sigilo é admitido quando imprescindível à segurança da sociedade e do Estado, nos termos da lei."
-      ],
-      "lei": "CF, art. 5º, XXXIII: direito de receber informações dos órgãos públicos, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado.",
-      "itens": [
-        "Publicidade é requisito de eficácia do ato, não de existência.",
-        "O acesso à informação é regulado pela Lei 12.527/2011 (Lei de Acesso à Informação).",
-        "Publicidade oficial informa o cidadão; promoção pessoal exalta a autoridade e é vedada."
-      ],
-      "exemplo": "Nomeação publicada no Diário Oficial passa a produzir efeitos a partir dessa publicação.",
-      "atencao": "Cuidado com o item que diz que a publicidade é condição de existência do ato: a banca costuma usar essa inversão."
-    },
-    {
-      "titulo": "D.5 Eficiência (art. 37, caput)",
-      "texto": [
-        "A eficiência foi incluída no art. 37 pela EC 19/1998. Exige que a Administração atue com presteza, qualidade e bons resultados, com economicidade e uso racional dos recursos.",
-        "É um princípio de resultado aplicado dentro da lei: não autoriza descumprir a legalidade para ser mais rápido."
-      ],
-      "lei": "CF, art. 41, § 1º, III: perda do cargo do servidor estável mediante procedimento de avaliação periódica de desempenho, assegurada ampla defesa.",
-      "itens": [
-        "Eficiência está ligada a resultados, economicidade e qualidade do serviço.",
-        "A avaliação periódica de desempenho pode levar à perda do cargo do servidor estável (CF, art. 41, § 1º, III), na forma de lei complementar.",
-        "Eficiência não justifica violar a legalidade."
-      ],
-      "exemplo": "Órgão que compra material por preço muito acima do mercado, sem justificativa, afronta a economicidade, componente da eficiência.",
-      "atencao": "A banca gosta de perguntar quando a eficiência entrou no art. 37: foi pela EC 19/1998."
+      "atencao": "A publicidade é requisito de eficácia do ato, não de existência. Cuidado com o item que inverte isso. Não confunda a legalidade do administrador com a do particular, que é a mais ampla. Quando a banca traz nome ou imagem de autoridade em publicidade, a resposta costuma ser impessoalidade. Moralidade administrativa não é moral comum: o parâmetro é a probidade e a boa-fé no exercício da função. Cuidado com o item que diz que a publicidade é condição de existência do ato: a banca costuma usar essa inversão. A banca gosta de perguntar quando a eficiência entrou no art. 37: foi pela EC 19/1998. Não confunda decreto autônomo com decreto regulamentar: o primeiro substitui a lei em hipóteses constitucionais, o segundo só a complementa."
     },
     {
       "titulo": "E. Princípios legais e implícitos (Lei 9.784, art. 2º)",
@@ -165,11 +128,12 @@
       "itens": [
         "Razoabilidade: [[congruência lógica]] e bom senso.",
         "Proporcionalidade: adequação, [[necessidade]] e proporcionalidade estrita.",
-        "Razoabilidade não consta do caput do art. 37; já a [[impessoalidade]] consta."
+        "Razoabilidade não consta do caput do art. 37; já a [[impessoalidade]] consta.",
+        "Razoabilidade e finalidade são implícitos (Lei 9.784, art. 2º), não estão no caput do art. 37."
       ],
-      "exemplo": "Sanção desproporcional ao fato praticado afronta a proporcionalidade, mesmo sem previsão expressa no art. 37.",
+      "exemplo": "Sanção desproporcional ao fato praticado afronta a proporcionalidade, mesmo sem previsão expressa no art. 37. Questão que diz que a razoabilidade integra o caput do art. 37 está errada.",
       "juris": [],
-      "atencao": "Razoabilidade e proporcionalidade são confundidas com frequência. A proporcionalidade tem três critérios; a razoabilidade é o bom senso."
+      "atencao": "Razoabilidade e proporcionalidade são confundidas com frequência. A proporcionalidade tem três critérios; a razoabilidade é o bom senso. Quando a alternativa mistura um princípio expresso com um implícito, verifique a lista do caput antes de marcar."
     },
     {
       "titulo": "F. Autotutela, decadência e segurança jurídica",
@@ -226,76 +190,6 @@
       "exemplo": "Parecerista que erra, sem dolo nem erro grosseiro, ao interpretar norma controvertida não responde pessoalmente.",
       "juris": [],
       "atencao": "A banca cobra o art. 28 como se qualquer erro bastasse. A lei exige dolo ou erro grosseiro."
-    },
-    {
-      "titulo": "I. Definições-chave: administração pública e seus sentidos",
-      "texto": [
-        "Em sentido subjetivo, administração pública é o conjunto de órgãos e entidades que exercem função administrativa. Em sentido objetivo (ou material), é a própria atividade administrativa: gerir bens e serviços para satisfazer necessidades coletivas.",
-        "Juridicidade é a vinculação da Administração ao direito como um todo (Constituição, princípios e leis), e não apenas à lei formal."
-      ],
-      "itens": [
-        "Subjetivo: quem administra (órgãos e entidades). Objetivo: o que se faz (a função).",
-        "Juridicidade amplia a legalidade: inclui princípios e a Constituição.",
-        "Supremacia do interesse público: prerrogativas da Administração, limitadas pela lei e pelos direitos fundamentais."
-      ],
-      "exemplo": "Um órgão de licenciamento que aplica a lei de forma contrária a um princípio constitucional age contra a juridicidade, mesmo sem violar a letra da lei.",
-      "atencao": "Doutrina mais recente questiona o alcance absoluto da supremacia do interesse público; em prova, cobra-se a leitura tradicional, mas vale saber a crítica."
-    },
-    {
-      "titulo": "J. Exceções à regra geral da legalidade e de outros princípios",
-      "texto": [
-        "A legalidade é a regra, mas admite exceções previstas na própria Constituição: medidas provisórias, decreto autônomo e atos praticados em estado de defesa e de sítio.",
-        "Em situações de urgência, a Administração pode agir com base em juízo de proporcionalidade, desde que a medida seja justificada e controlável."
-      ],
-      "itens": [
-        "Medida provisória e decreto autônomo (CF, art. 84, VI) são exceções à legalidade estrita.",
-        "Estado de defesa e de sítio restringem direitos com base na Constituição (arts. 136 e 137).",
-        "Exceções não autorizam desvio de finalidade."
-      ],
-      "exemplo": "Decreto autônomo não pode criar obrigação nova para o particular, somente organizar a administração nos casos previstos.",
-      "atencao": "Não confunda decreto autônomo com decreto regulamentar: o primeiro substitui a lei em hipóteses constitucionais, o segundo só a complementa."
-    },
-    {
-      "titulo": "K. Pegadinhas de prova sobre os princípios",
-      "texto": [
-        "As bancas trocam princípios expressos e implícitos, e trocam também a função de cada um."
-      ],
-      "itens": [
-        "Razoabilidade e finalidade são implícitos (Lei 9.784, art. 2º), não estão no caput do art. 37.",
-        "Publicidade é requisito de eficácia, não de existência.",
-        "Eficiência é o princípio mais recente do caput, incluído pela EC 19/1998."
-      ],
-      "exemplo": "Questão que diz que a razoabilidade integra o caput do art. 37 está errada.",
-      "atencao": "Quando a alternativa mistura um princípio expresso com um implícito, verifique a lista do caput antes de marcar."
-    },
-    {
-      "titulo": "M. Administração pública: entes, entidades e órgãos (com exemplos)",
-      "texto": [
-        "Ente é a pessoa jurídica de direito público política ou administrativa: União, Estados, Distrito Federal e Municípios (CF, art. 18).",
-        "Entidade é a pessoa jurídica criada para exercer função administrativa, como autarquias, fundações, empresas públicas e sociedades de economia mista.",
-        "Órgão é uma unidade interna, sem personalidade jurídica própria, que integra um ente ou entidade."
-      ],
-      "itens": [
-        "Ente: União, Estado de Pernambuco, Município de Salvador, Distrito Federal.",
-        "Entidade (indireta): INSS (autarquia), Fiocruz (fundação pública), Caixa Econômica Federal (empresa pública), Banco do Brasil e Petrobras (sociedades de economia mista).",
-        "Órgão: Ministério da Justiça, Secretaria de Segurança Pública, Polícia Civil, Tribunal de Contas."
-      ],
-      "exemplo": "A Polícia Civil de Pernambuco é órgão do Estado de Pernambuco: não tem CNPJ próprio, age em nome do ente.",
-      "atencao": "Pegadinha: órgão não tem personalidade jurídica, mas pode ter capacidade processual em certos casos (mandado de segurança). Não confunda órgão com entidade."
-    },
-    {
-      "titulo": "N. Sentido objetivo (atividades) com exemplos",
-      "texto": [
-        "Em sentido objetivo, administração pública é a atividade do Estado para atender ao interesse coletivo. As principais atividades são o serviço público, o poder de polícia, o fomento e a intervenção."
-      ],
-      "itens": [
-        "Serviço público: saúde pública prestada pelo SUS, transporte coletivo por concessionária.",
-        "Poder de polícia: fiscalização sanitária de restaurantes, limite de velocidade, embargo de obra.",
-        "Fomento: incentivo a atividades de interesse público, como crédito subsidiado para pequenas empresas ou bolsas de pesquisa.",
-        "Intervenção: regulação de preços, controle de abastecimento, intervenção no domínio econômico."
-      ],
-      "exemplo": "Quando a Prefeitura embarga uma obra sem licença, exerce poder de polícia, que é uma atividade administrativa.",
-      "atencao": "Atividade de fomento não é coerção: o particular adere voluntariamente ao incentivo, ao contrário do poder de polícia."
     }
   ],
   "mnem": [
